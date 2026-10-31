@@ -1,0 +1,20 @@
+.E
+======================================================================
+ERROR: test_joint_mapping_uses_each_site_assigned_objective_once (__main__.BranchSemanticsUnits.test_joint_mapping_uses_each_site_assigned_objective_once)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/f3c063132eda/v17_independent_audit/assay_branch_semantics_units.py", line 35, in test_joint_mapping_uses_each_site_assigned_objective_once
+    result=branches.run_joint(w,dict(seed=0,condition='favorable',permutation=permutation),decisions,Path(tmp)/'joint',base,'unit_source','unit_commitment')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/f3c063132eda/institutional_lab_v17/validation/v17_assay/branches.py", line 90, in run_joint
+    metadata=dict(joint=cell,base_snapshot_hash=snapshot_hash,base_physical_hash=physical_hash(snapshot),source_hash=source_hash,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/f3c063132eda/institutional_lab_v17/validation/v17_assay/branches.py", line 48, in trajectory
+    write_json(destination/'initialization.json',dict(**metadata,initial_tick=initial_tick,initial_state_hash=initial_hash,physical_hash=physical_hash(world),globals_hash=global_hash,
+                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: dict() got multiple values for keyword argument 'initial_actions'
+
+----------------------------------------------------------------------
+Ran 2 tests in 1.320s
+
+FAILED (errors=1)

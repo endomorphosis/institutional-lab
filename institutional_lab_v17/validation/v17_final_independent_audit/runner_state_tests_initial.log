@@ -1,0 +1,33 @@
+test_exact_evaluation_clone_and_independent_steps (__main__.RunnerStateTests.test_exact_evaluation_clone_and_independent_steps) ... ok
+test_fraction_subclass_rejected (__main__.RunnerStateTests.test_fraction_subclass_rejected) ... ok
+test_full_mutable_state_coverage (__main__.RunnerStateTests.test_full_mutable_state_coverage) ... ERROR
+test_hidden_slotted_dataclass_rejected (__main__.RunnerStateTests.test_hidden_slotted_dataclass_rejected) ... FAIL
+test_nested_extra_rng_rejected (__main__.RunnerStateTests.test_nested_extra_rng_rejected) ... ok
+test_planning_independent_of_evaluation_rng (__main__.RunnerStateTests.test_planning_independent_of_evaluation_rng) ... ok
+test_planning_never_reads_evaluation_getstate (__main__.RunnerStateTests.test_planning_never_reads_evaluation_getstate) ... ok
+test_rng_alias_rejected (__main__.RunnerStateTests.test_rng_alias_rejected) ... ok
+test_streams_domain_separated (__main__.RunnerStateTests.test_streams_domain_separated) ... ok
+
+======================================================================
+ERROR: test_full_mutable_state_coverage (__main__.RunnerStateTests.test_full_mutable_state_coverage)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/f3c063132eda/v17_independent_audit/runner_state_tests.py", line 42, in test_full_mutable_state_coverage
+    a.claim_books[0].slots[0].beneficiary=None;self.assertNotEqual(a.claim_books[0].slots[0].beneficiary,w.claim_books[0].slots[0].beneficiary)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 4, in __setattr__
+dataclasses.FrozenInstanceError: cannot assign to field 'beneficiary'
+
+======================================================================
+FAIL: test_hidden_slotted_dataclass_rejected (__main__.RunnerStateTests.test_hidden_slotted_dataclass_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/f3c063132eda/v17_independent_audit/runner_state_tests.py", line 50, in test_hidden_slotted_dataclass_rejected
+    with self.assertRaises((RuntimeError,TypeError)):s.typed(bad)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: (<class 'RuntimeError'>, <class 'TypeError'>) not raised
+
+----------------------------------------------------------------------
+Ran 9 tests in 2.034s
+
+FAILED (failures=1, errors=1)

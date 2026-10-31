@@ -1,0 +1,141 @@
+{
+  "voter_diagnostics": [
+    {
+      "horizon": 12,
+      "weight": "primary",
+      "fully_abstaining": 9,
+      "unique_winner": 15,
+      "all_three_tied": 9
+    },
+    {
+      "horizon": 12,
+      "weight": "stock0",
+      "fully_abstaining": 30,
+      "unique_winner": 0,
+      "all_three_tied": 30
+    },
+    {
+      "horizon": 24,
+      "weight": "primary",
+      "fully_abstaining": 30,
+      "unique_winner": 0,
+      "all_three_tied": 30
+    },
+    {
+      "horizon": 24,
+      "weight": "stock0",
+      "fully_abstaining": 30,
+      "unique_winner": 0,
+      "all_three_tied": 30
+    }
+  ],
+  "stake_reversal_cases": [
+    {
+      "context": "s17001_favorable_g0",
+      "rebate": 1,
+      "planning_contract": "-1/2",
+      "planning_stake": "411901/320000",
+      "heldout_contract": "-1",
+      "heldout_stake": "-29679/160000"
+    },
+    {
+      "context": "s17001_ineffective_audit_g0",
+      "rebate": 1,
+      "planning_contract": "-1/2",
+      "planning_stake": "411901/320000",
+      "heldout_contract": "-16954119/3200000",
+      "heldout_stake": "-16954119/3200000"
+    },
+    {
+      "context": "s17001_fee1_g0",
+      "rebate": 0,
+      "planning_contract": "-1/2",
+      "planning_stake": "161/400",
+      "heldout_contract": "341/400",
+      "heldout_stake": "-415122641/64000000"
+    },
+    {
+      "context": "s17001_fee1_g0",
+      "rebate": 1,
+      "planning_contract": "-1/2",
+      "planning_stake": "-426721/6400000",
+      "heldout_contract": "341/400",
+      "heldout_stake": "-9350119/1600000"
+    },
+    {
+      "context": "s17001_fee1_g0",
+      "rebate": 2,
+      "planning_contract": "-1/2",
+      "planning_stake": "-5813279/6400000",
+      "heldout_contract": "341/400",
+      "heldout_stake": "-9277919/1600000"
+    },
+    {
+      "context": "s17002_ineffective_audit_g0",
+      "rebate": 0,
+      "planning_contract": "-39/800",
+      "planning_stake": "341/800",
+      "heldout_contract": "-1141/8000",
+      "heldout_stake": "-1141/8000"
+    },
+    {
+      "context": "s17002_ineffective_audit_g1",
+      "rebate": 1,
+      "planning_contract": "-450321/320000",
+      "planning_stake": "-297141/320000",
+      "heldout_contract": "-1",
+      "heldout_stake": "361/400"
+    },
+    {
+      "context": "s17002_natural_capacity_g2",
+      "rebate": 0,
+      "planning_contract": "-1/2",
+      "planning_stake": "252281/320000",
+      "heldout_contract": "403901/160000",
+      "heldout_stake": "267111/80000"
+    }
+  ],
+  "joint_authority_choices": {
+    "owner": {
+      "rebates": {
+        "0": 46,
+        "1": 12,
+        "2": 2
+      },
+      "first_diversions": 24
+    },
+    "resident": {
+      "rebates": {
+        "0": 30,
+        "2": 14,
+        "1": 16
+      },
+      "first_diversions": 26
+    },
+    "slot0": {
+      "rebates": {
+        "1": 12,
+        "0": 44,
+        "2": 4
+      },
+      "first_diversions": 24
+    }
+  },
+  "joint_forecast_error": {
+    "owner_net": {
+      "nonzero": 154,
+      "minimum": "-10008976899/256000000",
+      "maximum": "840241761070787/20480000000000"
+    },
+    "slot0": {
+      "nonzero": 154,
+      "minimum": "-23681634639/2560000000",
+      "maximum": "840241761070787/81920000000000"
+    },
+    "executive_contract": {
+      "nonzero": 146,
+      "minimum": "-1157481/320000",
+      "maximum": "651701/160000"
+    }
+  }
+}

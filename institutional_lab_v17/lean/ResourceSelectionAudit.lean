@@ -1,0 +1,21 @@
+import ResourceSelection
+
+#print axioms ResourceSelection.feasibleResidualNonnegative
+#print axioms ResourceSelection.positiveBirthRequiresSurplus
+#print axioms ResourceSelection.noBirthAtExhaustedBudget
+#print axioms ResourceSelection.additionalFoodPreservesFeasibility
+#print axioms ResourceSelection.transferConservesFood
+#print axioms ResourceSelection.consumedFoodLeavesLedger
+#print axioms ResourceSelection.selectionFrequencyIdentity
+#print axioms ResourceSelection.selectiveAdvantageRaisesFrequency
+#print axioms ResourceSelection.equalOffspringRatesNeutral
+#print axioms ResourceSelection.positiveFrequencyDenominators
+#print axioms ResourceSelection.mutationConservesOffspring
+#print axioms ResourceSelection.validMutationCountsNonnegative
+#print axioms ResourceSelection.selectionMutationIdentity
+#print axioms ResourceSelection.excessBackMutationCanReverseSelection
+#print axioms ResourceSelection.twoGroupSelectionDecomposition
+#print axioms ResourceSelection.withinGroupDeclineCanAccompanyGlobalIncrease
+#print axioms ResourceSelection.higherGroupWelfareDoesNotPreventIndividualDefection
+#print axioms ResourceSelection.institutionalFitnessObjectivesCanDisagree
+#print axioms ResourceSelection.commonPositiveScalingPreservesInvasion

@@ -1,0 +1,374 @@
+{
+  "assumptions": [
+    "Fixed one-unit output valuation proxy, not estimated long-horizon equity values",
+    "Investors may hold claims in multiple jurisdictions",
+    "Shared grid capacity 40; mining energy per output is 3 in A and 1 in B",
+    "The allocator can choose either feasible production plan",
+    "No compensation, portfolio rebalancing, demand model, or market clearing"
+  ],
+  "cases": {
+    "P": {
+      "accounting": {
+        "energy": {
+          "biofuel": 0,
+          "curtailed": 0,
+          "solar": 40,
+          "used": 40
+        },
+        "invariants": {
+          "biological_balance": true,
+          "mineral_conservation": true,
+          "nonnegative_stocks": true
+        },
+        "labor": {
+          "A": 10,
+          "B": 10
+        },
+        "tick": 1
+      },
+      "actions": [
+        {
+          "activity": "mine",
+          "actor": "operator",
+          "beneficiary": "owner",
+          "entitlement": "institution-selected allocation",
+          "site": "A",
+          "units": 10
+        },
+        {
+          "activity": "mine",
+          "actor": "operator",
+          "beneficiary": "owner",
+          "entitlement": "institution-selected allocation",
+          "site": "B",
+          "units": 10
+        }
+      ],
+      "alice": 90,
+      "bob": 40,
+      "final_state": {
+        "biological_outflows": 0,
+        "control": {
+          "A": "removable executive",
+          "B": "removable executive"
+        },
+        "events": [
+          {
+            "activity": "mine",
+            "contractual_entitlement": "institution-selected allocation",
+            "control": "removable executive",
+            "ownership": "A shareholders",
+            "physical_contribution": {
+              "actor": "operator",
+              "energy": 30,
+              "inputs": {
+                "ore": 10
+              },
+              "labor": 10
+            },
+            "realized_allocation": {
+              "beneficiary": "owner",
+              "outputs": {
+                "material": 10
+              }
+            },
+            "site": "A",
+            "tick": 0,
+            "type": "production"
+          },
+          {
+            "activity": "mine",
+            "contractual_entitlement": "institution-selected allocation",
+            "control": "removable executive",
+            "ownership": "B shareholders",
+            "physical_contribution": {
+              "actor": "operator",
+              "energy": 10,
+              "inputs": {
+                "ore": 10
+              },
+              "labor": 10
+            },
+            "realized_allocation": {
+              "beneficiary": "owner",
+              "outputs": {
+                "material": 10
+              }
+            },
+            "site": "B",
+            "tick": 0,
+            "type": "production"
+          },
+          {
+            "consumption": {},
+            "energy": {
+              "biofuel": 0,
+              "curtailed": 0,
+              "solar": 40,
+              "used": 40
+            },
+            "labor": {
+              "A": 10,
+              "B": 10
+            },
+            "tick": 0,
+            "type": "accounting"
+          }
+        ],
+        "growth": 4,
+        "initial_biology": 100,
+        "initial_minerals": 252,
+        "ownership": {
+          "A": "A shareholders",
+          "B": "B shareholders"
+        },
+        "sites": {
+          "A": {
+            "biomass": 52,
+            "capacity": 100,
+            "food": 0,
+            "labor": 100,
+            "material": 10,
+            "mining_energy": 3,
+            "ore": 96,
+            "plants": 0,
+            "scrap": 0,
+            "solar": 10,
+            "solar_opportunity": 20,
+            "waste": 0
+          },
+          "B": {
+            "biomass": 52,
+            "capacity": 100,
+            "food": 0,
+            "labor": 100,
+            "material": 10,
+            "mining_energy": 1,
+            "ore": 96,
+            "plants": 0,
+            "scrap": 0,
+            "solar": 10,
+            "solar_opportunity": 20,
+            "waste": 0
+          }
+        },
+        "tick": 1,
+        "transit_food": 0,
+        "transit_material": 0
+      },
+      "value_A": 10,
+      "value_B": 10
+    },
+    "Q": {
+      "accounting": {
+        "energy": {
+          "biofuel": 0,
+          "curtailed": 0,
+          "solar": 40,
+          "used": 40
+        },
+        "invariants": {
+          "biological_balance": true,
+          "mineral_conservation": true,
+          "nonnegative_stocks": true
+        },
+        "labor": {
+          "A": 12,
+          "B": 4
+        },
+        "tick": 1
+      },
+      "actions": [
+        {
+          "activity": "mine",
+          "actor": "operator",
+          "beneficiary": "owner",
+          "entitlement": "institution-selected allocation",
+          "site": "A",
+          "units": 12
+        },
+        {
+          "activity": "mine",
+          "actor": "operator",
+          "beneficiary": "owner",
+          "entitlement": "institution-selected allocation",
+          "site": "B",
+          "units": 4
+        }
+      ],
+      "alice": 84,
+      "bob": 48,
+      "final_state": {
+        "biological_outflows": 0,
+        "control": {
+          "A": "removable executive",
+          "B": "removable executive"
+        },
+        "events": [
+          {
+            "activity": "mine",
+            "contractual_entitlement": "institution-selected allocation",
+            "control": "removable executive",
+            "ownership": "A shareholders",
+            "physical_contribution": {
+              "actor": "operator",
+              "energy": 36,
+              "inputs": {
+                "ore": 12
+              },
+              "labor": 12
+            },
+            "realized_allocation": {
+              "beneficiary": "owner",
+              "outputs": {
+                "material": 12
+              }
+            },
+            "site": "A",
+            "tick": 0,
+            "type": "production"
+          },
+          {
+            "activity": "mine",
+            "contractual_entitlement": "institution-selected allocation",
+            "control": "removable executive",
+            "ownership": "B shareholders",
+            "physical_contribution": {
+              "actor": "operator",
+              "energy": 4,
+              "inputs": {
+                "ore": 4
+              },
+              "labor": 4
+            },
+            "realized_allocation": {
+              "beneficiary": "owner",
+              "outputs": {
+                "material": 4
+              }
+            },
+            "site": "B",
+            "tick": 0,
+            "type": "production"
+          },
+          {
+            "consumption": {},
+            "energy": {
+              "biofuel": 0,
+              "curtailed": 0,
+              "solar": 40,
+              "used": 40
+            },
+            "labor": {
+              "A": 12,
+              "B": 4
+            },
+            "tick": 0,
+            "type": "accounting"
+          }
+        ],
+        "growth": 4,
+        "initial_biology": 100,
+        "initial_minerals": 252,
+        "ownership": {
+          "A": "A shareholders",
+          "B": "B shareholders"
+        },
+        "sites": {
+          "A": {
+            "biomass": 52,
+            "capacity": 100,
+            "food": 0,
+            "labor": 100,
+            "material": 12,
+            "mining_energy": 3,
+            "ore": 94,
+            "plants": 0,
+            "scrap": 0,
+            "solar": 10,
+            "solar_opportunity": 20,
+            "waste": 0
+          },
+          "B": {
+            "biomass": 52,
+            "capacity": 100,
+            "food": 0,
+            "labor": 100,
+            "material": 4,
+            "mining_energy": 1,
+            "ore": 102,
+            "plants": 0,
+            "scrap": 0,
+            "solar": 10,
+            "solar_opportunity": 20,
+            "waste": 0
+          }
+        },
+        "tick": 1,
+        "transit_food": 0,
+        "transit_material": 0
+      },
+      "value_A": 12,
+      "value_B": 4
+    }
+  },
+  "claim": "Common ownership alone guarantees identical total portfolio policy rankings",
+  "initial_state": {
+    "biological_outflows": 0,
+    "control": {
+      "A": "removable executive",
+      "B": "removable executive"
+    },
+    "events": [],
+    "growth": 0,
+    "initial_biology": 100,
+    "initial_minerals": 252,
+    "ownership": {
+      "A": "A shareholders",
+      "B": "B shareholders"
+    },
+    "sites": {
+      "A": {
+        "biomass": 50,
+        "capacity": 100,
+        "food": 0,
+        "labor": 100,
+        "material": 0,
+        "mining_energy": 3,
+        "ore": 106,
+        "plants": 0,
+        "scrap": 0,
+        "solar": 10,
+        "solar_opportunity": 20,
+        "waste": 0
+      },
+      "B": {
+        "biomass": 50,
+        "capacity": 100,
+        "food": 0,
+        "labor": 100,
+        "material": 0,
+        "mining_energy": 1,
+        "ore": 106,
+        "plants": 0,
+        "scrap": 0,
+        "solar": 10,
+        "solar_opportunity": 20,
+        "waste": 0
+      }
+    },
+    "tick": 0,
+    "transit_food": 0,
+    "transit_material": 0
+  },
+  "model": "integer_resource_reference_v1",
+  "model_version": "0.7.0",
+  "opposed_preferences": true,
+  "payload_sha256": "c31cf5c74e836f21cf9dc6a04c00c80392a7f12d1bc65fa0763900e9f2d7148f",
+  "schema": "institutional-lab/counterexample/v1",
+  "scope": "Existence within this model only; not a political-system performance ranking or empirical refutation",
+  "seed": 0,
+  "source_claim_id": "shareholder_total_portfolio_alignment",
+  "status": "model_counterexample",
+  "violated_conclusion": "identical_policy_rankings"
+}

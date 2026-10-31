@@ -1,0 +1,981 @@
+{
+  "schema": "institutional-lab/strategic-design-freeze/v1",
+  "frozen_utc": "2026-10-29T19:49:04.864441+00:00",
+  "provenance": {
+    "files_sha256": {
+      "institutional_lab/strategic.py": "9795d8a178a7729ef23e1f96cd0dea814404eb208259af392071a3f15a4d9309",
+      "institutional_lab/conflict.py": "cc8399cc499b050de8cfa184261156b48507b7dfe7ac05c4c57c24dcb2ad265c",
+      "institutional_lab/multilevel.py": "887eb7c440ac9bdfdceb7d5f35c7a27e72b483b603706c2510be95c2a8a753e7",
+      "institutional_lab/strategic_experiments.py": "3cb80e78abfc955f79f742a544b4aa8dae94a6a59578c444cd666ddb85e9e530",
+      "institutional_lab/conflict_experiments.py": "e41775a93e7b9cc62f018a62de9bf8b2acc5adda755509e1eaa95d9c0991493b",
+      "institutional_lab/stress_experiments.py": "373b8a879b2e41e409f5386d52ddaeb2944d03d755f0363b6c8405fbcb53da5e",
+      "examples/generate_strategic.py": "4a4f517ebe90b233add11634aa28e36f09161d8eb8efda8d02897ea9363a1cab",
+      "docs/STRATEGIC_EXPERIMENTS.md": "43490c7cbfc27f86cd6d2d3f88c5e7aa5c76d7c712906fec90d337a2bba7d959",
+      "validation/v06_experiment_verification.py": "b33f52e7e96d348a81286303db699a4a815455a0b3a9b794ce3700112f887c8e"
+    },
+    "combined_sha256": "ccbb655a6f5f1f7859325d5e9447842cce0b9c885392f788c70e8de9f301545e"
+  },
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "horizon": 30,
+  "panel": "all",
+  "designs": {
+    "mechanisms": [
+      {
+        "condition_id": "abundant/reference",
+        "environment": "abundant",
+        "scenario": "reference",
+        "engine": "v06",
+        "overrides": {}
+      },
+      {
+        "condition_id": "abundant/legacy_v05",
+        "environment": "abundant",
+        "scenario": "legacy_v05",
+        "engine": "v05",
+        "overrides": {}
+      },
+      {
+        "condition_id": "abundant/disabled_v06",
+        "environment": "abundant",
+        "scenario": "disabled_v06",
+        "engine": "v06",
+        "overrides": {
+          "strategic_enabled": false
+        }
+      },
+      {
+        "condition_id": "abundant/armed_peace",
+        "environment": "abundant",
+        "scenario": "armed_peace",
+        "engine": "v06",
+        "overrides": {
+          "raids_enabled": false,
+          "theft_probability": 0.0
+        }
+      },
+      {
+        "condition_id": "abundant/demilitarized",
+        "environment": "abundant",
+        "scenario": "demilitarized",
+        "engine": "v06",
+        "overrides": {
+          "raids_enabled": false,
+          "theft_probability": 0.0,
+          "defense_investment": 0
+        }
+      },
+      {
+        "condition_id": "abundant/no_defense",
+        "environment": "abundant",
+        "scenario": "no_defense",
+        "engine": "v06",
+        "overrides": {
+          "defense_investment": 0
+        }
+      },
+      {
+        "condition_id": "abundant/no_opportunity_cost",
+        "environment": "abundant",
+        "scenario": "no_opportunity_cost",
+        "engine": "v06",
+        "overrides": {
+          "opportunity_cost_weight": 0.0
+        }
+      },
+      {
+        "condition_id": "abundant/no_authorization",
+        "environment": "abundant",
+        "scenario": "no_authorization",
+        "engine": "v06",
+        "overrides": {
+          "institutional_authorization": false
+        }
+      },
+      {
+        "condition_id": "abundant/no_treaties",
+        "environment": "abundant",
+        "scenario": "no_treaties",
+        "engine": "v06",
+        "overrides": {
+          "treaty_mode": "none"
+        }
+      },
+      {
+        "condition_id": "abundant/cheap_talk",
+        "environment": "abundant",
+        "scenario": "cheap_talk",
+        "engine": "v06",
+        "overrides": {
+          "treaty_mode": "cheap_talk"
+        }
+      },
+      {
+        "condition_id": "abundant/no_policy_learning",
+        "environment": "abundant",
+        "scenario": "no_policy_learning",
+        "engine": "v06",
+        "overrides": {
+          "policy_learning": false
+        }
+      },
+      {
+        "condition_id": "abundant/no_ideology_preferences",
+        "environment": "abundant",
+        "scenario": "no_ideology_preferences",
+        "engine": "v06",
+        "overrides": {
+          "ideology_preferences_enabled": false
+        }
+      },
+      {
+        "condition_id": "abundant/no_credit",
+        "environment": "abundant",
+        "scenario": "no_credit",
+        "engine": "v06",
+        "overrides": {
+          "credit_enabled": false
+        }
+      },
+      {
+        "condition_id": "constrained/reference",
+        "environment": "constrained",
+        "scenario": "reference",
+        "engine": "v06",
+        "overrides": {}
+      },
+      {
+        "condition_id": "constrained/legacy_v05",
+        "environment": "constrained",
+        "scenario": "legacy_v05",
+        "engine": "v05",
+        "overrides": {}
+      },
+      {
+        "condition_id": "constrained/disabled_v06",
+        "environment": "constrained",
+        "scenario": "disabled_v06",
+        "engine": "v06",
+        "overrides": {
+          "strategic_enabled": false
+        }
+      },
+      {
+        "condition_id": "constrained/armed_peace",
+        "environment": "constrained",
+        "scenario": "armed_peace",
+        "engine": "v06",
+        "overrides": {
+          "raids_enabled": false,
+          "theft_probability": 0.0
+        }
+      },
+      {
+        "condition_id": "constrained/demilitarized",
+        "environment": "constrained",
+        "scenario": "demilitarized",
+        "engine": "v06",
+        "overrides": {
+          "raids_enabled": false,
+          "theft_probability": 0.0,
+          "defense_investment": 0
+        }
+      },
+      {
+        "condition_id": "constrained/no_defense",
+        "environment": "constrained",
+        "scenario": "no_defense",
+        "engine": "v06",
+        "overrides": {
+          "defense_investment": 0
+        }
+      },
+      {
+        "condition_id": "constrained/no_opportunity_cost",
+        "environment": "constrained",
+        "scenario": "no_opportunity_cost",
+        "engine": "v06",
+        "overrides": {
+          "opportunity_cost_weight": 0.0
+        }
+      },
+      {
+        "condition_id": "constrained/no_authorization",
+        "environment": "constrained",
+        "scenario": "no_authorization",
+        "engine": "v06",
+        "overrides": {
+          "institutional_authorization": false
+        }
+      },
+      {
+        "condition_id": "constrained/no_treaties",
+        "environment": "constrained",
+        "scenario": "no_treaties",
+        "engine": "v06",
+        "overrides": {
+          "treaty_mode": "none"
+        }
+      },
+      {
+        "condition_id": "constrained/cheap_talk",
+        "environment": "constrained",
+        "scenario": "cheap_talk",
+        "engine": "v06",
+        "overrides": {
+          "treaty_mode": "cheap_talk"
+        }
+      },
+      {
+        "condition_id": "constrained/no_policy_learning",
+        "environment": "constrained",
+        "scenario": "no_policy_learning",
+        "engine": "v06",
+        "overrides": {
+          "policy_learning": false
+        }
+      },
+      {
+        "condition_id": "constrained/no_ideology_preferences",
+        "environment": "constrained",
+        "scenario": "no_ideology_preferences",
+        "engine": "v06",
+        "overrides": {
+          "ideology_preferences_enabled": false
+        }
+      },
+      {
+        "condition_id": "constrained/no_credit",
+        "environment": "constrained",
+        "scenario": "no_credit",
+        "engine": "v06",
+        "overrides": {
+          "credit_enabled": false
+        }
+      },
+      {
+        "condition_id": "scarce/reference",
+        "environment": "scarce",
+        "scenario": "reference",
+        "engine": "v06",
+        "overrides": {}
+      },
+      {
+        "condition_id": "scarce/legacy_v05",
+        "environment": "scarce",
+        "scenario": "legacy_v05",
+        "engine": "v05",
+        "overrides": {}
+      },
+      {
+        "condition_id": "scarce/disabled_v06",
+        "environment": "scarce",
+        "scenario": "disabled_v06",
+        "engine": "v06",
+        "overrides": {
+          "strategic_enabled": false
+        }
+      },
+      {
+        "condition_id": "scarce/armed_peace",
+        "environment": "scarce",
+        "scenario": "armed_peace",
+        "engine": "v06",
+        "overrides": {
+          "raids_enabled": false,
+          "theft_probability": 0.0
+        }
+      },
+      {
+        "condition_id": "scarce/demilitarized",
+        "environment": "scarce",
+        "scenario": "demilitarized",
+        "engine": "v06",
+        "overrides": {
+          "raids_enabled": false,
+          "theft_probability": 0.0,
+          "defense_investment": 0
+        }
+      },
+      {
+        "condition_id": "scarce/no_defense",
+        "environment": "scarce",
+        "scenario": "no_defense",
+        "engine": "v06",
+        "overrides": {
+          "defense_investment": 0
+        }
+      },
+      {
+        "condition_id": "scarce/no_opportunity_cost",
+        "environment": "scarce",
+        "scenario": "no_opportunity_cost",
+        "engine": "v06",
+        "overrides": {
+          "opportunity_cost_weight": 0.0
+        }
+      },
+      {
+        "condition_id": "scarce/no_authorization",
+        "environment": "scarce",
+        "scenario": "no_authorization",
+        "engine": "v06",
+        "overrides": {
+          "institutional_authorization": false
+        }
+      },
+      {
+        "condition_id": "scarce/no_treaties",
+        "environment": "scarce",
+        "scenario": "no_treaties",
+        "engine": "v06",
+        "overrides": {
+          "treaty_mode": "none"
+        }
+      },
+      {
+        "condition_id": "scarce/cheap_talk",
+        "environment": "scarce",
+        "scenario": "cheap_talk",
+        "engine": "v06",
+        "overrides": {
+          "treaty_mode": "cheap_talk"
+        }
+      },
+      {
+        "condition_id": "scarce/no_policy_learning",
+        "environment": "scarce",
+        "scenario": "no_policy_learning",
+        "engine": "v06",
+        "overrides": {
+          "policy_learning": false
+        }
+      },
+      {
+        "condition_id": "scarce/no_ideology_preferences",
+        "environment": "scarce",
+        "scenario": "no_ideology_preferences",
+        "engine": "v06",
+        "overrides": {
+          "ideology_preferences_enabled": false
+        }
+      },
+      {
+        "condition_id": "scarce/no_credit",
+        "environment": "scarce",
+        "scenario": "no_credit",
+        "engine": "v06",
+        "overrides": {
+          "credit_enabled": false
+        }
+      }
+    ],
+    "institutions": [
+      {
+        "condition_id": "abundant/reference",
+        "environment": "abundant",
+        "scenario": "reference",
+        "engine": "v06",
+        "overrides": {}
+      },
+      {
+        "condition_id": "abundant/legacy_v05",
+        "environment": "abundant",
+        "scenario": "legacy_v05",
+        "engine": "v05",
+        "overrides": {}
+      },
+      {
+        "condition_id": "abundant/armed_peace",
+        "environment": "abundant",
+        "scenario": "armed_peace",
+        "engine": "v06",
+        "overrides": {
+          "raids_enabled": false,
+          "theft_probability": 0.0
+        }
+      },
+      {
+        "condition_id": "abundant/no_authorization",
+        "environment": "abundant",
+        "scenario": "no_authorization",
+        "engine": "v06",
+        "overrides": {
+          "institutional_authorization": false
+        }
+      },
+      {
+        "condition_id": "abundant/no_treaties",
+        "environment": "abundant",
+        "scenario": "no_treaties",
+        "engine": "v06",
+        "overrides": {
+          "treaty_mode": "none"
+        }
+      },
+      {
+        "condition_id": "abundant/cheap_talk",
+        "environment": "abundant",
+        "scenario": "cheap_talk",
+        "engine": "v06",
+        "overrides": {
+          "treaty_mode": "cheap_talk"
+        }
+      },
+      {
+        "condition_id": "constrained/reference",
+        "environment": "constrained",
+        "scenario": "reference",
+        "engine": "v06",
+        "overrides": {}
+      },
+      {
+        "condition_id": "constrained/legacy_v05",
+        "environment": "constrained",
+        "scenario": "legacy_v05",
+        "engine": "v05",
+        "overrides": {}
+      },
+      {
+        "condition_id": "constrained/armed_peace",
+        "environment": "constrained",
+        "scenario": "armed_peace",
+        "engine": "v06",
+        "overrides": {
+          "raids_enabled": false,
+          "theft_probability": 0.0
+        }
+      },
+      {
+        "condition_id": "constrained/no_authorization",
+        "environment": "constrained",
+        "scenario": "no_authorization",
+        "engine": "v06",
+        "overrides": {
+          "institutional_authorization": false
+        }
+      },
+      {
+        "condition_id": "constrained/no_treaties",
+        "environment": "constrained",
+        "scenario": "no_treaties",
+        "engine": "v06",
+        "overrides": {
+          "treaty_mode": "none"
+        }
+      },
+      {
+        "condition_id": "constrained/cheap_talk",
+        "environment": "constrained",
+        "scenario": "cheap_talk",
+        "engine": "v06",
+        "overrides": {
+          "treaty_mode": "cheap_talk"
+        }
+      },
+      {
+        "condition_id": "scarce/reference",
+        "environment": "scarce",
+        "scenario": "reference",
+        "engine": "v06",
+        "overrides": {}
+      },
+      {
+        "condition_id": "scarce/legacy_v05",
+        "environment": "scarce",
+        "scenario": "legacy_v05",
+        "engine": "v05",
+        "overrides": {}
+      },
+      {
+        "condition_id": "scarce/armed_peace",
+        "environment": "scarce",
+        "scenario": "armed_peace",
+        "engine": "v06",
+        "overrides": {
+          "raids_enabled": false,
+          "theft_probability": 0.0
+        }
+      },
+      {
+        "condition_id": "scarce/no_authorization",
+        "environment": "scarce",
+        "scenario": "no_authorization",
+        "engine": "v06",
+        "overrides": {
+          "institutional_authorization": false
+        }
+      },
+      {
+        "condition_id": "scarce/no_treaties",
+        "environment": "scarce",
+        "scenario": "no_treaties",
+        "engine": "v06",
+        "overrides": {
+          "treaty_mode": "none"
+        }
+      },
+      {
+        "condition_id": "scarce/cheap_talk",
+        "environment": "scarce",
+        "scenario": "cheap_talk",
+        "engine": "v06",
+        "overrides": {
+          "treaty_mode": "cheap_talk"
+        }
+      }
+    ],
+    "sensitivity": [
+      {
+        "condition_id": "abundant/reference",
+        "environment": "abundant",
+        "scenario": "reference",
+        "engine": "v06",
+        "overrides": {}
+      },
+      {
+        "condition_id": "abundant/noise_free_signals",
+        "environment": "abundant",
+        "scenario": "noise_free_signals",
+        "engine": "v06",
+        "overrides": {
+          "intelligence_noise": 0.0
+        }
+      },
+      {
+        "condition_id": "abundant/noisy_signals",
+        "environment": "abundant",
+        "scenario": "noisy_signals",
+        "engine": "v06",
+        "overrides": {
+          "intelligence_noise": 1.0
+        }
+      },
+      {
+        "condition_id": "abundant/half_opportunity_cost",
+        "environment": "abundant",
+        "scenario": "half_opportunity_cost",
+        "engine": "v06",
+        "overrides": {
+          "opportunity_cost_weight": 0.5
+        }
+      },
+      {
+        "condition_id": "abundant/double_opportunity_cost",
+        "environment": "abundant",
+        "scenario": "double_opportunity_cost",
+        "engine": "v06",
+        "overrides": {
+          "opportunity_cost_weight": 2.0
+        }
+      },
+      {
+        "condition_id": "abundant/no_casualties",
+        "environment": "abundant",
+        "scenario": "no_casualties",
+        "engine": "v06",
+        "overrides": {
+          "casualty_probability": 0.0
+        }
+      },
+      {
+        "condition_id": "abundant/no_raid_fee",
+        "environment": "abundant",
+        "scenario": "no_raid_fee",
+        "engine": "v06",
+        "overrides": {
+          "raid_cost": 0
+        }
+      },
+      {
+        "condition_id": "abundant/short_treaty_valuation",
+        "environment": "abundant",
+        "scenario": "short_treaty_valuation",
+        "engine": "v06",
+        "overrides": {
+          "security_horizon": 1
+        }
+      },
+      {
+        "condition_id": "abundant/long_treaty_valuation",
+        "environment": "abundant",
+        "scenario": "long_treaty_valuation",
+        "engine": "v06",
+        "overrides": {
+          "security_horizon": 5
+        }
+      },
+      {
+        "condition_id": "abundant/low_productivity",
+        "environment": "abundant",
+        "scenario": "low_productivity",
+        "engine": "v06",
+        "overrides": {
+          "defection_temptation": 3
+        }
+      },
+      {
+        "condition_id": "abundant/high_productivity",
+        "environment": "abundant",
+        "scenario": "high_productivity",
+        "engine": "v06",
+        "overrides": {
+          "defection_temptation": 7
+        }
+      },
+      {
+        "condition_id": "abundant/high_loot_opportunity",
+        "environment": "abundant",
+        "scenario": "high_loot_opportunity",
+        "engine": "v06",
+        "overrides": {
+          "raid_loot_cap": 36
+        }
+      },
+      {
+        "condition_id": "abundant/high_loot_no_authorization",
+        "environment": "abundant",
+        "scenario": "high_loot_no_authorization",
+        "engine": "v06",
+        "overrides": {
+          "raid_loot_cap": 36,
+          "institutional_authorization": false
+        }
+      },
+      {
+        "condition_id": "abundant/high_loot_no_treaties",
+        "environment": "abundant",
+        "scenario": "high_loot_no_treaties",
+        "engine": "v06",
+        "overrides": {
+          "raid_loot_cap": 36,
+          "treaty_mode": "none"
+        }
+      },
+      {
+        "condition_id": "abundant/high_loot_cheap_talk",
+        "environment": "abundant",
+        "scenario": "high_loot_cheap_talk",
+        "engine": "v06",
+        "overrides": {
+          "raid_loot_cap": 36,
+          "treaty_mode": "cheap_talk"
+        }
+      },
+      {
+        "condition_id": "abundant/high_loot_no_policy_learning",
+        "environment": "abundant",
+        "scenario": "high_loot_no_policy_learning",
+        "engine": "v06",
+        "overrides": {
+          "raid_loot_cap": 36,
+          "policy_learning": false
+        }
+      },
+      {
+        "condition_id": "constrained/reference",
+        "environment": "constrained",
+        "scenario": "reference",
+        "engine": "v06",
+        "overrides": {}
+      },
+      {
+        "condition_id": "constrained/noise_free_signals",
+        "environment": "constrained",
+        "scenario": "noise_free_signals",
+        "engine": "v06",
+        "overrides": {
+          "intelligence_noise": 0.0
+        }
+      },
+      {
+        "condition_id": "constrained/noisy_signals",
+        "environment": "constrained",
+        "scenario": "noisy_signals",
+        "engine": "v06",
+        "overrides": {
+          "intelligence_noise": 1.0
+        }
+      },
+      {
+        "condition_id": "constrained/half_opportunity_cost",
+        "environment": "constrained",
+        "scenario": "half_opportunity_cost",
+        "engine": "v06",
+        "overrides": {
+          "opportunity_cost_weight": 0.5
+        }
+      },
+      {
+        "condition_id": "constrained/double_opportunity_cost",
+        "environment": "constrained",
+        "scenario": "double_opportunity_cost",
+        "engine": "v06",
+        "overrides": {
+          "opportunity_cost_weight": 2.0
+        }
+      },
+      {
+        "condition_id": "constrained/no_casualties",
+        "environment": "constrained",
+        "scenario": "no_casualties",
+        "engine": "v06",
+        "overrides": {
+          "casualty_probability": 0.0
+        }
+      },
+      {
+        "condition_id": "constrained/no_raid_fee",
+        "environment": "constrained",
+        "scenario": "no_raid_fee",
+        "engine": "v06",
+        "overrides": {
+          "raid_cost": 0
+        }
+      },
+      {
+        "condition_id": "constrained/short_treaty_valuation",
+        "environment": "constrained",
+        "scenario": "short_treaty_valuation",
+        "engine": "v06",
+        "overrides": {
+          "security_horizon": 1
+        }
+      },
+      {
+        "condition_id": "constrained/long_treaty_valuation",
+        "environment": "constrained",
+        "scenario": "long_treaty_valuation",
+        "engine": "v06",
+        "overrides": {
+          "security_horizon": 5
+        }
+      },
+      {
+        "condition_id": "constrained/low_productivity",
+        "environment": "constrained",
+        "scenario": "low_productivity",
+        "engine": "v06",
+        "overrides": {
+          "defection_temptation": 3
+        }
+      },
+      {
+        "condition_id": "constrained/high_productivity",
+        "environment": "constrained",
+        "scenario": "high_productivity",
+        "engine": "v06",
+        "overrides": {
+          "defection_temptation": 7
+        }
+      },
+      {
+        "condition_id": "constrained/high_loot_opportunity",
+        "environment": "constrained",
+        "scenario": "high_loot_opportunity",
+        "engine": "v06",
+        "overrides": {
+          "raid_loot_cap": 36
+        }
+      },
+      {
+        "condition_id": "constrained/high_loot_no_authorization",
+        "environment": "constrained",
+        "scenario": "high_loot_no_authorization",
+        "engine": "v06",
+        "overrides": {
+          "raid_loot_cap": 36,
+          "institutional_authorization": false
+        }
+      },
+      {
+        "condition_id": "constrained/high_loot_no_treaties",
+        "environment": "constrained",
+        "scenario": "high_loot_no_treaties",
+        "engine": "v06",
+        "overrides": {
+          "raid_loot_cap": 36,
+          "treaty_mode": "none"
+        }
+      },
+      {
+        "condition_id": "constrained/high_loot_cheap_talk",
+        "environment": "constrained",
+        "scenario": "high_loot_cheap_talk",
+        "engine": "v06",
+        "overrides": {
+          "raid_loot_cap": 36,
+          "treaty_mode": "cheap_talk"
+        }
+      },
+      {
+        "condition_id": "constrained/high_loot_no_policy_learning",
+        "environment": "constrained",
+        "scenario": "high_loot_no_policy_learning",
+        "engine": "v06",
+        "overrides": {
+          "raid_loot_cap": 36,
+          "policy_learning": false
+        }
+      },
+      {
+        "condition_id": "scarce/reference",
+        "environment": "scarce",
+        "scenario": "reference",
+        "engine": "v06",
+        "overrides": {}
+      },
+      {
+        "condition_id": "scarce/noise_free_signals",
+        "environment": "scarce",
+        "scenario": "noise_free_signals",
+        "engine": "v06",
+        "overrides": {
+          "intelligence_noise": 0.0
+        }
+      },
+      {
+        "condition_id": "scarce/noisy_signals",
+        "environment": "scarce",
+        "scenario": "noisy_signals",
+        "engine": "v06",
+        "overrides": {
+          "intelligence_noise": 1.0
+        }
+      },
+      {
+        "condition_id": "scarce/half_opportunity_cost",
+        "environment": "scarce",
+        "scenario": "half_opportunity_cost",
+        "engine": "v06",
+        "overrides": {
+          "opportunity_cost_weight": 0.5
+        }
+      },
+      {
+        "condition_id": "scarce/double_opportunity_cost",
+        "environment": "scarce",
+        "scenario": "double_opportunity_cost",
+        "engine": "v06",
+        "overrides": {
+          "opportunity_cost_weight": 2.0
+        }
+      },
+      {
+        "condition_id": "scarce/no_casualties",
+        "environment": "scarce",
+        "scenario": "no_casualties",
+        "engine": "v06",
+        "overrides": {
+          "casualty_probability": 0.0
+        }
+      },
+      {
+        "condition_id": "scarce/no_raid_fee",
+        "environment": "scarce",
+        "scenario": "no_raid_fee",
+        "engine": "v06",
+        "overrides": {
+          "raid_cost": 0
+        }
+      },
+      {
+        "condition_id": "scarce/short_treaty_valuation",
+        "environment": "scarce",
+        "scenario": "short_treaty_valuation",
+        "engine": "v06",
+        "overrides": {
+          "security_horizon": 1
+        }
+      },
+      {
+        "condition_id": "scarce/long_treaty_valuation",
+        "environment": "scarce",
+        "scenario": "long_treaty_valuation",
+        "engine": "v06",
+        "overrides": {
+          "security_horizon": 5
+        }
+      },
+      {
+        "condition_id": "scarce/low_productivity",
+        "environment": "scarce",
+        "scenario": "low_productivity",
+        "engine": "v06",
+        "overrides": {
+          "defection_temptation": 3
+        }
+      },
+      {
+        "condition_id": "scarce/high_productivity",
+        "environment": "scarce",
+        "scenario": "high_productivity",
+        "engine": "v06",
+        "overrides": {
+          "defection_temptation": 7
+        }
+      },
+      {
+        "condition_id": "scarce/high_loot_opportunity",
+        "environment": "scarce",
+        "scenario": "high_loot_opportunity",
+        "engine": "v06",
+        "overrides": {
+          "raid_loot_cap": 36
+        }
+      },
+      {
+        "condition_id": "scarce/high_loot_no_authorization",
+        "environment": "scarce",
+        "scenario": "high_loot_no_authorization",
+        "engine": "v06",
+        "overrides": {
+          "raid_loot_cap": 36,
+          "institutional_authorization": false
+        }
+      },
+      {
+        "condition_id": "scarce/high_loot_no_treaties",
+        "environment": "scarce",
+        "scenario": "high_loot_no_treaties",
+        "engine": "v06",
+        "overrides": {
+          "raid_loot_cap": 36,
+          "treaty_mode": "none"
+        }
+      },
+      {
+        "condition_id": "scarce/high_loot_cheap_talk",
+        "environment": "scarce",
+        "scenario": "high_loot_cheap_talk",
+        "engine": "v06",
+        "overrides": {
+          "raid_loot_cap": 36,
+          "treaty_mode": "cheap_talk"
+        }
+      },
+      {
+        "condition_id": "scarce/high_loot_no_policy_learning",
+        "environment": "scarce",
+        "scenario": "high_loot_no_policy_learning",
+        "engine": "v06",
+        "overrides": {
+          "raid_loot_cap": 36,
+          "policy_learning": false
+        }
+      }
+    ]
+  }
+}

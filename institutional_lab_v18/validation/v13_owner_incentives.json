@@ -1,0 +1,54 @@
+{
+  "scope": "Exact conditional synthetic two-action game, not measured social or engine payoffs",
+  "cases": [
+    {
+      "gain": 3,
+      "inputs": {
+        "p": "1/2",
+        "C": 2,
+        "delta": "3/4",
+        "s": 1,
+        "alpha": "1/2",
+        "DeltaV": 8
+      },
+      "sanction": "1",
+      "continuation": "3",
+      "margin": "1",
+      "honest_weakly_optimal": true,
+      "honest_strictly_optimal": true
+    },
+    {
+      "gain": 4,
+      "inputs": {
+        "p": "1/2",
+        "C": 2,
+        "delta": "3/4",
+        "s": 1,
+        "alpha": "1/2",
+        "DeltaV": 8
+      },
+      "sanction": "1",
+      "continuation": "3",
+      "margin": "0",
+      "honest_weakly_optimal": true,
+      "honest_strictly_optimal": false
+    },
+    {
+      "gain": 5,
+      "inputs": {
+        "p": "1/2",
+        "C": 2,
+        "delta": "3/4",
+        "s": 1,
+        "alpha": "1/2",
+        "DeltaV": 8
+      },
+      "sanction": "1",
+      "continuation": "3",
+      "margin": "-1",
+      "honest_weakly_optimal": false,
+      "honest_strictly_optimal": false
+    }
+  ],
+  "permanent_loss_example": "3"
+}

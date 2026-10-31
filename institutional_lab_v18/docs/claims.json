@@ -1,0 +1,140 @@
+{
+  "schema_version": "1.0",
+  "purpose": "Source-to-model ledger for narrowly scoped falsification experiments",
+  "verification": {
+    "primary_urls": "Primary pages reviewed on 2026-10-28. Interpretation and model assumptions remain separately auditable.",
+    "empirical_validation": false,
+    "scope": "Formal results concern encoded definitions and assumptions. No historical regression, real-world causal validation, or universal political-system ranking is established."
+  },
+  "sources": [
+    {
+      "id": "yarvin_killing_ghosts",
+      "url": "https://graymirror.substack.com/p/killing-the-ghosts",
+      "title": "Killing the ghosts",
+      "quote": "And every shareholder has the exact same interest.",
+      "summary": "The quoted shareholder-alignment assertion motivates a distinction between interests in one firm's shares and interests in an investor's whole portfolio. The experiment tests a broad interpretation of policy-preference alignment, not a claim that the narrow same-share return relationship is false."
+    },
+    {
+      "id": "yarvin_patchwork_1",
+      "url": "https://www.unqualified-reservations.org/2008/11/patchwork-positive-vision-part-1/",
+      "title": "Patchwork: A positive vision, part 1",
+      "summary": "Context for sovereign corporate jurisdictions and their governance. The model must distinguish a proprietor-controlled executive from a conventional hereditary monarch. A hypothetical failure of hereditary succession is not by itself a counterexample to shareholder selection."
+    },
+    {
+      "id": "yarvin_patchwork_2",
+      "url": "https://www.unqualified-reservations.org/2008/11/patchwork-2-profit-strategies-for-our/",
+      "title": "Patchwork 2: Profit strategies for our new corporate overlords",
+      "summary": "Context for the proposed financial incentives of sovereign corporations. Diagnostic exit and commitment games do not by themselves evaluate the full argument concerning competition, long-run value and resident protection. Those mechanisms require explicit favorable assumptions and separate tests."
+    }
+  ],
+  "claims": [
+    {
+      "id": "shareholder_total_portfolio_alignment",
+      "sources": [
+        "yarvin_killing_ghosts",
+        "yarvin_patchwork_1"
+      ],
+      "status": "Broad formal interpretation, not an attributed mathematical theorem",
+      "formal_interpretation": "Any two rational financially motivated owners of A have identical rankings over A's feasible sovereign policies, even if they hold other affected assets.",
+      "assumptions": [
+        "Both actors hold positive A shares",
+        "Actors rank policies by total portfolio value",
+        "Policies may affect another held asset B",
+        "Shareholder command may function perfectly"
+      ],
+      "counterexample": {
+        "policies": {
+          "P": {
+            "A": 10,
+            "B": 10
+          },
+          "Q": {
+            "A": 12,
+            "B": 4
+          }
+        },
+        "holdings": {
+          "Alice": {
+            "A": 6,
+            "B": 3
+          },
+          "Bob": {
+            "A": 4,
+            "B": 0
+          }
+        },
+        "portfolio_values": {
+          "Alice": {
+            "P": 90,
+            "Q": 84
+          },
+          "Bob": {
+            "P": 40,
+            "Q": 48
+          }
+        }
+      },
+      "strongest_objection": "The passage may intend only aligned returns on the same shares, holding all other interests fixed. Compensation, asset trades or governance constraints might also mitigate disagreement.",
+      "narrow_true_version": "Holding all other payoffs fixed, an increase in A's value increases each positive A shareholder's financial return from those shares.",
+      "result_scope": "A checked counterexample defeats the broad total-portfolio implication only; disagreement alone does not prove institutional failure."
+    },
+    {
+      "id": "exit_participation_not_welfare_maximum",
+      "sources": [
+        "yarvin_patchwork_2"
+      ],
+      "status": "Diagnostic model proposition, not a literal universal claim attributed to Yarvin",
+      "formal_interpretation": "A resident's ability and willingness to stay does not alone establish that the owner's chosen policy maximizes resident welfare.",
+      "assumptions": [
+        "Resident stay payoff y-r",
+        "Exit payoff o-c",
+        "Stay is individually rational when y-r >= o-c"
+      ],
+      "strongest_objection": "A local game omits jurisdictional competition, entry, portability, credible contracts and dynamic reputation that could improve outcomes.",
+      "result_scope": "Proves only the participation/welfare distinction under the encoded game. Favorable low-cost-exit and competitive-entry cases remain necessary."
+    },
+    {
+      "id": "commitment_incentive_condition",
+      "sources": [
+        "yarvin_patchwork_1",
+        "yarvin_patchwork_2"
+      ],
+      "status": "Research diagnostic, not an attributed theorem",
+      "formal_interpretation": "With honor utility V and repudiation utility V+G-D-S in comparable units, honoring is weakly optimal exactly when G <= D+S.",
+      "assumptions": [
+        "Both actions feasible unless separately restricted",
+        "G,D,S measured in comparable present-value utility units"
+      ],
+      "strongest_objection": "The algebra does not establish empirically correct values or institutional mechanisms for gains, reputation losses and sanctions.",
+      "result_scope": "An incentive identity, not evidence that any regime systematically violates commitments."
+    },
+    {
+      "id": "invasion_nash_obstruction",
+      "sources": [],
+      "status": "Researchers' evolutionary game-theory target, not Yarvin's formulated ESS claim",
+      "formal_interpretation": "A mutant earning more against residents than resident self-play contradicts the resident strategy's symmetric Nash condition.",
+      "assumptions": [
+        "Specified symmetric payoff game",
+        "Specified admissible strategy set"
+      ],
+      "strongest_objection": "A finite game abstraction is not the full demographic, coalitional or institutional transmission process.",
+      "result_scope": "A prerequisite failure only; no general multilevel ESS or historical conclusion."
+    },
+    {
+      "id": "environmental_resilience_conditional",
+      "sources": [
+        "yarvin_patchwork_2"
+      ],
+      "interpretation": "Owner-removable executive governance may retain productive residents and sustain proprietor returns through accountability and exit incentives under environmental stress.",
+      "formal_target": "Conditional resource-feasibility and selection identities; no theorem of general regime stability.",
+      "assumptions": [
+        "Explicit toy governance menus and objectives",
+        "Abstract behavior-linked inheritance distinct from cultural transmission",
+        "Measured resource adequacy rather than ecology labels alone",
+        "Actual mechanism-specific incentives with no regime productivity bonus"
+      ],
+      "strongest_objection": "A food-based population and internal ownership proxy omits sovereign security, nonresident capital markets, technology and strategic long-horizon optimization. Results evaluate the implementation, not all neocameralist designs.",
+      "result_scope": "Matched synthetic stress and invasion diagnostics; aggregate welfare, persistence, institutional copying and biological selection are separately reported. None alone certifies multilevel ESS."
+    }
+  ]
+}

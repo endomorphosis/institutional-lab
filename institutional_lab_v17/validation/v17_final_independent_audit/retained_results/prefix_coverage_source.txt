@@ -1,0 +1,14 @@
+import sys,json,gzip,hashlib
+from pathlib import Path
+base=Path('/workspace/scratch/f3c063132eda');sys.path.insert(0,str(base/'v17_independent_audit'))
+import runner_panel as p
+root=base/'institutional_lab_v17/validation/v17_assay/results';pairs=[]
+for context in p.contexts():
+ for stream,rebate,divert in p.itertools.product((0,1),(0,1,2),(False,True)):
+  paths=[root/'planning'/context['id']/f'plan_h{h}_s{stream}_r{rebate}_d{int(divert)}'/'ticks.jsonl.gz' for h in (12,24)];rows=[]
+  for path in paths:
+   with gzip.open(path,'rt') as f:rows.append([json.loads(line) for line in f])
+  p.a.require(len(rows[0])==12 and len(rows[1])==24 and rows[0]==rows[1][:12],'prefix '+context['id'])
+  pairs.append(dict(context=context['id'],stream=stream,rebate=rebate,first_divert=divert,short_path=str(paths[0].relative_to(root)),long_path=str(paths[1].relative_to(root)),short_sha256=hashlib.sha256(paths[0].read_bytes()).hexdigest(),long_sha256=hashlib.sha256(paths[1].read_bytes()).hexdigest(),exact_full_row_prefix=True))
+p.a.require(len(pairs)==360,'exact prefix pair coverage');out=dict(contexts=30,actions_per_context=6,streams_per_action=2,prefix_pairs=360,short_observations_compared=4320,all_exact=True,pairs=pairs)
+(base/'v17_independent_audit/retained_results/PREFIX_COVERAGE.json').write_text(json.dumps(out,indent=2)+'\n');print('VERIFIED30_CONTEXTS_360_EXACT_PREFIX_PAIRS_4320_SHORT_OBSERVATIONS')

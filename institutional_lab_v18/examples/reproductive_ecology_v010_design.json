@@ -1,0 +1,2409 @@
+{
+  "schema": "institutional-lab/reproductive-ecology-experiments/v1",
+  "frozen_utc": "2026-10-30T04:04:29.164414+00:00",
+  "provenance": {
+    "files_sha256": {
+      "institutional_lab/__init__.py": "09c82591f932516b7c0f386a54d026afc9d6a1a97b985dab0679b8d53fe897ad",
+      "institutional_lab/reproductive_ecology.py": "d34eebee2913d858cf5ab8440dc49dc863cb1c42dd31928e933260a598f20636",
+      "institutional_lab/reproductive_ecology_experiments.py": "f8934d60bc68fbf63ce7f9e947fa8f681e2b98bae183cdb76991f771bfaa8231",
+      "institutional_lab/social_genetics.py": "223deaa90ad96c29b03d8f13ecd06f99a22e2da128c8ac85d3b8d9403ea11124",
+      "institutional_lab/resistance.py": "09561b4414acd78d99647fa74d52c07ce06ede8b36226e6b0cd4a058a1253cfa",
+      "institutional_lab/coevolution.py": "d099068da1a90afb4b074bbaf2191fb699e5c7cbe3da1562d5dcba27feb27248",
+      "institutional_lab/strategic.py": "9795d8a178a7729ef23e1f96cd0dea814404eb208259af392071a3f15a4d9309",
+      "institutional_lab/conflict.py": "cc8399cc499b050de8cfa184261156b48507b7dfe7ac05c4c57c24dcb2ad265c",
+      "institutional_lab/multilevel.py": "887eb7c440ac9bdfdceb7d5f35c7a27e72b483b603706c2510be95c2a8a753e7",
+      "institutional_lab/coevolution_experiments.py": "b9f407f735ce158f79faf57071bf9eacac9b1a59bb2e39d349429dd76121b1e1",
+      "institutional_lab/conflict_experiments.py": "e41775a93e7b9cc62f018a62de9bf8b2acc5adda755509e1eaa95d9c0991493b",
+      "institutional_lab/strategic_experiments.py": "3cb80e78abfc955f79f742a544b4aa8dae94a6a59578c444cd666ddb85e9e530",
+      "institutional_lab/stress_experiments.py": "373b8a879b2e41e409f5386d52ddaeb2944d03d755f0363b6c8405fbcb53da5e",
+      "docs/REPRODUCTIVE_ECOLOGY_EXPERIMENTS.md": "6641e52d6058c9aad717d45ecd4fae8f8ba4f0cb060cb4851b51e3961309a559",
+      "tests/test_reproductive_ecology_experiments.py": "7757d13c06eaeabb2240d3270eb96862434ea394b510604c8ac06891ee038788",
+      "tests/test_reproductive_ecology.py": "cd8410cf33e4b5d2263c534af87548dc8bb2da1cd01fe4047b8b38e9a321be9e",
+      "tests/test_reproductive_ecology_audit.py": "4c1c6d165edc9d80bd81571d2bb86a7051db80edcfb92be5b572732455f230c7"
+    },
+    "combined_sha256": "3a20da35b5494d306a7ab9b94fbf5d497f9906be87f22054a88663691c39e4cf"
+  },
+  "python_version": "3.12.14",
+  "designs": {
+    "individual": [
+      {
+        "panel": "individual",
+        "environment": "abundant",
+        "condition_id": "abundant/neutral_high_fertility",
+        "scenario": "neutral_high_fertility",
+        "locus": "fertility",
+        "resident_value": 0,
+        "value": 0,
+        "arm": "neutral",
+        "baseline": "neutral_high_fertility",
+        "overrides": {}
+      },
+      {
+        "panel": "individual",
+        "environment": "abundant",
+        "condition_id": "abundant/rare_high_fertility",
+        "scenario": "rare_high_fertility",
+        "locus": "fertility",
+        "resident_value": 0,
+        "value": 1,
+        "arm": "rare",
+        "baseline": "neutral_high_fertility",
+        "overrides": {}
+      },
+      {
+        "panel": "individual",
+        "environment": "abundant",
+        "condition_id": "abundant/neutral_low_fertility",
+        "scenario": "neutral_low_fertility",
+        "locus": "fertility",
+        "resident_value": 1,
+        "value": 1,
+        "arm": "neutral",
+        "baseline": "neutral_low_fertility",
+        "overrides": {}
+      },
+      {
+        "panel": "individual",
+        "environment": "abundant",
+        "condition_id": "abundant/rare_low_fertility",
+        "scenario": "rare_low_fertility",
+        "locus": "fertility",
+        "resident_value": 1,
+        "value": 0,
+        "arm": "rare",
+        "baseline": "neutral_low_fertility",
+        "overrides": {}
+      },
+      {
+        "panel": "individual",
+        "environment": "abundant",
+        "condition_id": "abundant/neutral_high_investment",
+        "scenario": "neutral_high_investment",
+        "locus": "investment",
+        "resident_value": 0,
+        "value": 0,
+        "arm": "neutral",
+        "baseline": "neutral_high_investment",
+        "overrides": {}
+      },
+      {
+        "panel": "individual",
+        "environment": "abundant",
+        "condition_id": "abundant/rare_high_investment",
+        "scenario": "rare_high_investment",
+        "locus": "investment",
+        "resident_value": 0,
+        "value": 1,
+        "arm": "rare",
+        "baseline": "neutral_high_investment",
+        "overrides": {}
+      },
+      {
+        "panel": "individual",
+        "environment": "abundant",
+        "condition_id": "abundant/neutral_low_investment",
+        "scenario": "neutral_low_investment",
+        "locus": "investment",
+        "resident_value": 1,
+        "value": 1,
+        "arm": "neutral",
+        "baseline": "neutral_low_investment",
+        "overrides": {}
+      },
+      {
+        "panel": "individual",
+        "environment": "abundant",
+        "condition_id": "abundant/rare_low_investment",
+        "scenario": "rare_low_investment",
+        "locus": "investment",
+        "resident_value": 1,
+        "value": 0,
+        "arm": "rare",
+        "baseline": "neutral_low_investment",
+        "overrides": {}
+      },
+      {
+        "panel": "individual",
+        "environment": "abundant",
+        "condition_id": "abundant/neutral_high_status_choice",
+        "scenario": "neutral_high_status_choice",
+        "locus": "status_choice",
+        "resident_value": 0,
+        "value": 0,
+        "arm": "neutral",
+        "baseline": "neutral_high_status_choice",
+        "overrides": {}
+      },
+      {
+        "panel": "individual",
+        "environment": "abundant",
+        "condition_id": "abundant/rare_high_status_choice",
+        "scenario": "rare_high_status_choice",
+        "locus": "status_choice",
+        "resident_value": 0,
+        "value": 1,
+        "arm": "rare",
+        "baseline": "neutral_high_status_choice",
+        "overrides": {}
+      },
+      {
+        "panel": "individual",
+        "environment": "abundant",
+        "condition_id": "abundant/neutral_low_status_choice",
+        "scenario": "neutral_low_status_choice",
+        "locus": "status_choice",
+        "resident_value": 1,
+        "value": 1,
+        "arm": "neutral",
+        "baseline": "neutral_low_status_choice",
+        "overrides": {}
+      },
+      {
+        "panel": "individual",
+        "environment": "abundant",
+        "condition_id": "abundant/rare_low_status_choice",
+        "scenario": "rare_low_status_choice",
+        "locus": "status_choice",
+        "resident_value": 1,
+        "value": 0,
+        "arm": "rare",
+        "baseline": "neutral_low_status_choice",
+        "overrides": {}
+      },
+      {
+        "panel": "individual",
+        "environment": "abundant",
+        "condition_id": "abundant/neutral_high_pair_capacity",
+        "scenario": "neutral_high_pair_capacity",
+        "locus": "pair_capacity",
+        "resident_value": 0,
+        "value": 0,
+        "arm": "neutral",
+        "baseline": "neutral_high_pair_capacity",
+        "overrides": {}
+      },
+      {
+        "panel": "individual",
+        "environment": "abundant",
+        "condition_id": "abundant/rare_high_pair_capacity",
+        "scenario": "rare_high_pair_capacity",
+        "locus": "pair_capacity",
+        "resident_value": 0,
+        "value": 1,
+        "arm": "rare",
+        "baseline": "neutral_high_pair_capacity",
+        "overrides": {}
+      },
+      {
+        "panel": "individual",
+        "environment": "abundant",
+        "condition_id": "abundant/neutral_low_pair_capacity",
+        "scenario": "neutral_low_pair_capacity",
+        "locus": "pair_capacity",
+        "resident_value": 1,
+        "value": 1,
+        "arm": "neutral",
+        "baseline": "neutral_low_pair_capacity",
+        "overrides": {}
+      },
+      {
+        "panel": "individual",
+        "environment": "abundant",
+        "condition_id": "abundant/rare_low_pair_capacity",
+        "scenario": "rare_low_pair_capacity",
+        "locus": "pair_capacity",
+        "resident_value": 1,
+        "value": 0,
+        "arm": "rare",
+        "baseline": "neutral_low_pair_capacity",
+        "overrides": {}
+      },
+      {
+        "panel": "individual",
+        "environment": "abundant",
+        "condition_id": "abundant/neutral_high_stewardship",
+        "scenario": "neutral_high_stewardship",
+        "locus": "stewardship",
+        "resident_value": 0,
+        "value": 0,
+        "arm": "neutral",
+        "baseline": "neutral_high_stewardship",
+        "overrides": {}
+      },
+      {
+        "panel": "individual",
+        "environment": "abundant",
+        "condition_id": "abundant/rare_high_stewardship",
+        "scenario": "rare_high_stewardship",
+        "locus": "stewardship",
+        "resident_value": 0,
+        "value": 1,
+        "arm": "rare",
+        "baseline": "neutral_high_stewardship",
+        "overrides": {}
+      },
+      {
+        "panel": "individual",
+        "environment": "abundant",
+        "condition_id": "abundant/neutral_low_stewardship",
+        "scenario": "neutral_low_stewardship",
+        "locus": "stewardship",
+        "resident_value": 1,
+        "value": 1,
+        "arm": "neutral",
+        "baseline": "neutral_low_stewardship",
+        "overrides": {}
+      },
+      {
+        "panel": "individual",
+        "environment": "abundant",
+        "condition_id": "abundant/rare_low_stewardship",
+        "scenario": "rare_low_stewardship",
+        "locus": "stewardship",
+        "resident_value": 1,
+        "value": 0,
+        "arm": "rare",
+        "baseline": "neutral_low_stewardship",
+        "overrides": {}
+      },
+      {
+        "panel": "individual",
+        "environment": "constrained",
+        "condition_id": "constrained/neutral_high_fertility",
+        "scenario": "neutral_high_fertility",
+        "locus": "fertility",
+        "resident_value": 0,
+        "value": 0,
+        "arm": "neutral",
+        "baseline": "neutral_high_fertility",
+        "overrides": {}
+      },
+      {
+        "panel": "individual",
+        "environment": "constrained",
+        "condition_id": "constrained/rare_high_fertility",
+        "scenario": "rare_high_fertility",
+        "locus": "fertility",
+        "resident_value": 0,
+        "value": 1,
+        "arm": "rare",
+        "baseline": "neutral_high_fertility",
+        "overrides": {}
+      },
+      {
+        "panel": "individual",
+        "environment": "constrained",
+        "condition_id": "constrained/neutral_low_fertility",
+        "scenario": "neutral_low_fertility",
+        "locus": "fertility",
+        "resident_value": 1,
+        "value": 1,
+        "arm": "neutral",
+        "baseline": "neutral_low_fertility",
+        "overrides": {}
+      },
+      {
+        "panel": "individual",
+        "environment": "constrained",
+        "condition_id": "constrained/rare_low_fertility",
+        "scenario": "rare_low_fertility",
+        "locus": "fertility",
+        "resident_value": 1,
+        "value": 0,
+        "arm": "rare",
+        "baseline": "neutral_low_fertility",
+        "overrides": {}
+      },
+      {
+        "panel": "individual",
+        "environment": "constrained",
+        "condition_id": "constrained/neutral_high_investment",
+        "scenario": "neutral_high_investment",
+        "locus": "investment",
+        "resident_value": 0,
+        "value": 0,
+        "arm": "neutral",
+        "baseline": "neutral_high_investment",
+        "overrides": {}
+      },
+      {
+        "panel": "individual",
+        "environment": "constrained",
+        "condition_id": "constrained/rare_high_investment",
+        "scenario": "rare_high_investment",
+        "locus": "investment",
+        "resident_value": 0,
+        "value": 1,
+        "arm": "rare",
+        "baseline": "neutral_high_investment",
+        "overrides": {}
+      },
+      {
+        "panel": "individual",
+        "environment": "constrained",
+        "condition_id": "constrained/neutral_low_investment",
+        "scenario": "neutral_low_investment",
+        "locus": "investment",
+        "resident_value": 1,
+        "value": 1,
+        "arm": "neutral",
+        "baseline": "neutral_low_investment",
+        "overrides": {}
+      },
+      {
+        "panel": "individual",
+        "environment": "constrained",
+        "condition_id": "constrained/rare_low_investment",
+        "scenario": "rare_low_investment",
+        "locus": "investment",
+        "resident_value": 1,
+        "value": 0,
+        "arm": "rare",
+        "baseline": "neutral_low_investment",
+        "overrides": {}
+      },
+      {
+        "panel": "individual",
+        "environment": "constrained",
+        "condition_id": "constrained/neutral_high_status_choice",
+        "scenario": "neutral_high_status_choice",
+        "locus": "status_choice",
+        "resident_value": 0,
+        "value": 0,
+        "arm": "neutral",
+        "baseline": "neutral_high_status_choice",
+        "overrides": {}
+      },
+      {
+        "panel": "individual",
+        "environment": "constrained",
+        "condition_id": "constrained/rare_high_status_choice",
+        "scenario": "rare_high_status_choice",
+        "locus": "status_choice",
+        "resident_value": 0,
+        "value": 1,
+        "arm": "rare",
+        "baseline": "neutral_high_status_choice",
+        "overrides": {}
+      },
+      {
+        "panel": "individual",
+        "environment": "constrained",
+        "condition_id": "constrained/neutral_low_status_choice",
+        "scenario": "neutral_low_status_choice",
+        "locus": "status_choice",
+        "resident_value": 1,
+        "value": 1,
+        "arm": "neutral",
+        "baseline": "neutral_low_status_choice",
+        "overrides": {}
+      },
+      {
+        "panel": "individual",
+        "environment": "constrained",
+        "condition_id": "constrained/rare_low_status_choice",
+        "scenario": "rare_low_status_choice",
+        "locus": "status_choice",
+        "resident_value": 1,
+        "value": 0,
+        "arm": "rare",
+        "baseline": "neutral_low_status_choice",
+        "overrides": {}
+      },
+      {
+        "panel": "individual",
+        "environment": "constrained",
+        "condition_id": "constrained/neutral_high_pair_capacity",
+        "scenario": "neutral_high_pair_capacity",
+        "locus": "pair_capacity",
+        "resident_value": 0,
+        "value": 0,
+        "arm": "neutral",
+        "baseline": "neutral_high_pair_capacity",
+        "overrides": {}
+      },
+      {
+        "panel": "individual",
+        "environment": "constrained",
+        "condition_id": "constrained/rare_high_pair_capacity",
+        "scenario": "rare_high_pair_capacity",
+        "locus": "pair_capacity",
+        "resident_value": 0,
+        "value": 1,
+        "arm": "rare",
+        "baseline": "neutral_high_pair_capacity",
+        "overrides": {}
+      },
+      {
+        "panel": "individual",
+        "environment": "constrained",
+        "condition_id": "constrained/neutral_low_pair_capacity",
+        "scenario": "neutral_low_pair_capacity",
+        "locus": "pair_capacity",
+        "resident_value": 1,
+        "value": 1,
+        "arm": "neutral",
+        "baseline": "neutral_low_pair_capacity",
+        "overrides": {}
+      },
+      {
+        "panel": "individual",
+        "environment": "constrained",
+        "condition_id": "constrained/rare_low_pair_capacity",
+        "scenario": "rare_low_pair_capacity",
+        "locus": "pair_capacity",
+        "resident_value": 1,
+        "value": 0,
+        "arm": "rare",
+        "baseline": "neutral_low_pair_capacity",
+        "overrides": {}
+      },
+      {
+        "panel": "individual",
+        "environment": "constrained",
+        "condition_id": "constrained/neutral_high_stewardship",
+        "scenario": "neutral_high_stewardship",
+        "locus": "stewardship",
+        "resident_value": 0,
+        "value": 0,
+        "arm": "neutral",
+        "baseline": "neutral_high_stewardship",
+        "overrides": {}
+      },
+      {
+        "panel": "individual",
+        "environment": "constrained",
+        "condition_id": "constrained/rare_high_stewardship",
+        "scenario": "rare_high_stewardship",
+        "locus": "stewardship",
+        "resident_value": 0,
+        "value": 1,
+        "arm": "rare",
+        "baseline": "neutral_high_stewardship",
+        "overrides": {}
+      },
+      {
+        "panel": "individual",
+        "environment": "constrained",
+        "condition_id": "constrained/neutral_low_stewardship",
+        "scenario": "neutral_low_stewardship",
+        "locus": "stewardship",
+        "resident_value": 1,
+        "value": 1,
+        "arm": "neutral",
+        "baseline": "neutral_low_stewardship",
+        "overrides": {}
+      },
+      {
+        "panel": "individual",
+        "environment": "constrained",
+        "condition_id": "constrained/rare_low_stewardship",
+        "scenario": "rare_low_stewardship",
+        "locus": "stewardship",
+        "resident_value": 1,
+        "value": 0,
+        "arm": "rare",
+        "baseline": "neutral_low_stewardship",
+        "overrides": {}
+      },
+      {
+        "panel": "individual",
+        "environment": "scarce",
+        "condition_id": "scarce/neutral_high_fertility",
+        "scenario": "neutral_high_fertility",
+        "locus": "fertility",
+        "resident_value": 0,
+        "value": 0,
+        "arm": "neutral",
+        "baseline": "neutral_high_fertility",
+        "overrides": {}
+      },
+      {
+        "panel": "individual",
+        "environment": "scarce",
+        "condition_id": "scarce/rare_high_fertility",
+        "scenario": "rare_high_fertility",
+        "locus": "fertility",
+        "resident_value": 0,
+        "value": 1,
+        "arm": "rare",
+        "baseline": "neutral_high_fertility",
+        "overrides": {}
+      },
+      {
+        "panel": "individual",
+        "environment": "scarce",
+        "condition_id": "scarce/neutral_low_fertility",
+        "scenario": "neutral_low_fertility",
+        "locus": "fertility",
+        "resident_value": 1,
+        "value": 1,
+        "arm": "neutral",
+        "baseline": "neutral_low_fertility",
+        "overrides": {}
+      },
+      {
+        "panel": "individual",
+        "environment": "scarce",
+        "condition_id": "scarce/rare_low_fertility",
+        "scenario": "rare_low_fertility",
+        "locus": "fertility",
+        "resident_value": 1,
+        "value": 0,
+        "arm": "rare",
+        "baseline": "neutral_low_fertility",
+        "overrides": {}
+      },
+      {
+        "panel": "individual",
+        "environment": "scarce",
+        "condition_id": "scarce/neutral_high_investment",
+        "scenario": "neutral_high_investment",
+        "locus": "investment",
+        "resident_value": 0,
+        "value": 0,
+        "arm": "neutral",
+        "baseline": "neutral_high_investment",
+        "overrides": {}
+      },
+      {
+        "panel": "individual",
+        "environment": "scarce",
+        "condition_id": "scarce/rare_high_investment",
+        "scenario": "rare_high_investment",
+        "locus": "investment",
+        "resident_value": 0,
+        "value": 1,
+        "arm": "rare",
+        "baseline": "neutral_high_investment",
+        "overrides": {}
+      },
+      {
+        "panel": "individual",
+        "environment": "scarce",
+        "condition_id": "scarce/neutral_low_investment",
+        "scenario": "neutral_low_investment",
+        "locus": "investment",
+        "resident_value": 1,
+        "value": 1,
+        "arm": "neutral",
+        "baseline": "neutral_low_investment",
+        "overrides": {}
+      },
+      {
+        "panel": "individual",
+        "environment": "scarce",
+        "condition_id": "scarce/rare_low_investment",
+        "scenario": "rare_low_investment",
+        "locus": "investment",
+        "resident_value": 1,
+        "value": 0,
+        "arm": "rare",
+        "baseline": "neutral_low_investment",
+        "overrides": {}
+      },
+      {
+        "panel": "individual",
+        "environment": "scarce",
+        "condition_id": "scarce/neutral_high_status_choice",
+        "scenario": "neutral_high_status_choice",
+        "locus": "status_choice",
+        "resident_value": 0,
+        "value": 0,
+        "arm": "neutral",
+        "baseline": "neutral_high_status_choice",
+        "overrides": {}
+      },
+      {
+        "panel": "individual",
+        "environment": "scarce",
+        "condition_id": "scarce/rare_high_status_choice",
+        "scenario": "rare_high_status_choice",
+        "locus": "status_choice",
+        "resident_value": 0,
+        "value": 1,
+        "arm": "rare",
+        "baseline": "neutral_high_status_choice",
+        "overrides": {}
+      },
+      {
+        "panel": "individual",
+        "environment": "scarce",
+        "condition_id": "scarce/neutral_low_status_choice",
+        "scenario": "neutral_low_status_choice",
+        "locus": "status_choice",
+        "resident_value": 1,
+        "value": 1,
+        "arm": "neutral",
+        "baseline": "neutral_low_status_choice",
+        "overrides": {}
+      },
+      {
+        "panel": "individual",
+        "environment": "scarce",
+        "condition_id": "scarce/rare_low_status_choice",
+        "scenario": "rare_low_status_choice",
+        "locus": "status_choice",
+        "resident_value": 1,
+        "value": 0,
+        "arm": "rare",
+        "baseline": "neutral_low_status_choice",
+        "overrides": {}
+      },
+      {
+        "panel": "individual",
+        "environment": "scarce",
+        "condition_id": "scarce/neutral_high_pair_capacity",
+        "scenario": "neutral_high_pair_capacity",
+        "locus": "pair_capacity",
+        "resident_value": 0,
+        "value": 0,
+        "arm": "neutral",
+        "baseline": "neutral_high_pair_capacity",
+        "overrides": {}
+      },
+      {
+        "panel": "individual",
+        "environment": "scarce",
+        "condition_id": "scarce/rare_high_pair_capacity",
+        "scenario": "rare_high_pair_capacity",
+        "locus": "pair_capacity",
+        "resident_value": 0,
+        "value": 1,
+        "arm": "rare",
+        "baseline": "neutral_high_pair_capacity",
+        "overrides": {}
+      },
+      {
+        "panel": "individual",
+        "environment": "scarce",
+        "condition_id": "scarce/neutral_low_pair_capacity",
+        "scenario": "neutral_low_pair_capacity",
+        "locus": "pair_capacity",
+        "resident_value": 1,
+        "value": 1,
+        "arm": "neutral",
+        "baseline": "neutral_low_pair_capacity",
+        "overrides": {}
+      },
+      {
+        "panel": "individual",
+        "environment": "scarce",
+        "condition_id": "scarce/rare_low_pair_capacity",
+        "scenario": "rare_low_pair_capacity",
+        "locus": "pair_capacity",
+        "resident_value": 1,
+        "value": 0,
+        "arm": "rare",
+        "baseline": "neutral_low_pair_capacity",
+        "overrides": {}
+      },
+      {
+        "panel": "individual",
+        "environment": "scarce",
+        "condition_id": "scarce/neutral_high_stewardship",
+        "scenario": "neutral_high_stewardship",
+        "locus": "stewardship",
+        "resident_value": 0,
+        "value": 0,
+        "arm": "neutral",
+        "baseline": "neutral_high_stewardship",
+        "overrides": {}
+      },
+      {
+        "panel": "individual",
+        "environment": "scarce",
+        "condition_id": "scarce/rare_high_stewardship",
+        "scenario": "rare_high_stewardship",
+        "locus": "stewardship",
+        "resident_value": 0,
+        "value": 1,
+        "arm": "rare",
+        "baseline": "neutral_high_stewardship",
+        "overrides": {}
+      },
+      {
+        "panel": "individual",
+        "environment": "scarce",
+        "condition_id": "scarce/neutral_low_stewardship",
+        "scenario": "neutral_low_stewardship",
+        "locus": "stewardship",
+        "resident_value": 1,
+        "value": 1,
+        "arm": "neutral",
+        "baseline": "neutral_low_stewardship",
+        "overrides": {}
+      },
+      {
+        "panel": "individual",
+        "environment": "scarce",
+        "condition_id": "scarce/rare_low_stewardship",
+        "scenario": "rare_low_stewardship",
+        "locus": "stewardship",
+        "resident_value": 1,
+        "value": 0,
+        "arm": "rare",
+        "baseline": "neutral_low_stewardship",
+        "overrides": {}
+      }
+    ],
+    "kin": [
+      {
+        "panel": "kin",
+        "environment": "abundant",
+        "condition_id": "abundant/neutral_high_investment",
+        "scenario": "neutral_high_investment",
+        "locus": "investment",
+        "resident_value": 0,
+        "value": 0,
+        "arm": "neutral",
+        "baseline": "neutral_high_investment",
+        "overrides": {}
+      },
+      {
+        "panel": "kin",
+        "environment": "abundant",
+        "condition_id": "abundant/rare_high_investment",
+        "scenario": "rare_high_investment",
+        "locus": "investment",
+        "resident_value": 0,
+        "value": 1,
+        "arm": "rare",
+        "baseline": "neutral_high_investment",
+        "overrides": {}
+      },
+      {
+        "panel": "kin",
+        "environment": "abundant",
+        "condition_id": "abundant/neutral_low_investment",
+        "scenario": "neutral_low_investment",
+        "locus": "investment",
+        "resident_value": 1,
+        "value": 1,
+        "arm": "neutral",
+        "baseline": "neutral_low_investment",
+        "overrides": {}
+      },
+      {
+        "panel": "kin",
+        "environment": "abundant",
+        "condition_id": "abundant/rare_low_investment",
+        "scenario": "rare_low_investment",
+        "locus": "investment",
+        "resident_value": 1,
+        "value": 0,
+        "arm": "rare",
+        "baseline": "neutral_low_investment",
+        "overrides": {}
+      },
+      {
+        "panel": "kin",
+        "environment": "abundant",
+        "condition_id": "abundant/neutral_high_stewardship",
+        "scenario": "neutral_high_stewardship",
+        "locus": "stewardship",
+        "resident_value": 0,
+        "value": 0,
+        "arm": "neutral",
+        "baseline": "neutral_high_stewardship",
+        "overrides": {}
+      },
+      {
+        "panel": "kin",
+        "environment": "abundant",
+        "condition_id": "abundant/rare_high_stewardship",
+        "scenario": "rare_high_stewardship",
+        "locus": "stewardship",
+        "resident_value": 0,
+        "value": 1,
+        "arm": "rare",
+        "baseline": "neutral_high_stewardship",
+        "overrides": {}
+      },
+      {
+        "panel": "kin",
+        "environment": "abundant",
+        "condition_id": "abundant/neutral_low_stewardship",
+        "scenario": "neutral_low_stewardship",
+        "locus": "stewardship",
+        "resident_value": 1,
+        "value": 1,
+        "arm": "neutral",
+        "baseline": "neutral_low_stewardship",
+        "overrides": {}
+      },
+      {
+        "panel": "kin",
+        "environment": "abundant",
+        "condition_id": "abundant/rare_low_stewardship",
+        "scenario": "rare_low_stewardship",
+        "locus": "stewardship",
+        "resident_value": 1,
+        "value": 0,
+        "arm": "rare",
+        "baseline": "neutral_low_stewardship",
+        "overrides": {}
+      },
+      {
+        "panel": "kin",
+        "environment": "constrained",
+        "condition_id": "constrained/neutral_high_investment",
+        "scenario": "neutral_high_investment",
+        "locus": "investment",
+        "resident_value": 0,
+        "value": 0,
+        "arm": "neutral",
+        "baseline": "neutral_high_investment",
+        "overrides": {}
+      },
+      {
+        "panel": "kin",
+        "environment": "constrained",
+        "condition_id": "constrained/rare_high_investment",
+        "scenario": "rare_high_investment",
+        "locus": "investment",
+        "resident_value": 0,
+        "value": 1,
+        "arm": "rare",
+        "baseline": "neutral_high_investment",
+        "overrides": {}
+      },
+      {
+        "panel": "kin",
+        "environment": "constrained",
+        "condition_id": "constrained/neutral_low_investment",
+        "scenario": "neutral_low_investment",
+        "locus": "investment",
+        "resident_value": 1,
+        "value": 1,
+        "arm": "neutral",
+        "baseline": "neutral_low_investment",
+        "overrides": {}
+      },
+      {
+        "panel": "kin",
+        "environment": "constrained",
+        "condition_id": "constrained/rare_low_investment",
+        "scenario": "rare_low_investment",
+        "locus": "investment",
+        "resident_value": 1,
+        "value": 0,
+        "arm": "rare",
+        "baseline": "neutral_low_investment",
+        "overrides": {}
+      },
+      {
+        "panel": "kin",
+        "environment": "constrained",
+        "condition_id": "constrained/neutral_high_stewardship",
+        "scenario": "neutral_high_stewardship",
+        "locus": "stewardship",
+        "resident_value": 0,
+        "value": 0,
+        "arm": "neutral",
+        "baseline": "neutral_high_stewardship",
+        "overrides": {}
+      },
+      {
+        "panel": "kin",
+        "environment": "constrained",
+        "condition_id": "constrained/rare_high_stewardship",
+        "scenario": "rare_high_stewardship",
+        "locus": "stewardship",
+        "resident_value": 0,
+        "value": 1,
+        "arm": "rare",
+        "baseline": "neutral_high_stewardship",
+        "overrides": {}
+      },
+      {
+        "panel": "kin",
+        "environment": "constrained",
+        "condition_id": "constrained/neutral_low_stewardship",
+        "scenario": "neutral_low_stewardship",
+        "locus": "stewardship",
+        "resident_value": 1,
+        "value": 1,
+        "arm": "neutral",
+        "baseline": "neutral_low_stewardship",
+        "overrides": {}
+      },
+      {
+        "panel": "kin",
+        "environment": "constrained",
+        "condition_id": "constrained/rare_low_stewardship",
+        "scenario": "rare_low_stewardship",
+        "locus": "stewardship",
+        "resident_value": 1,
+        "value": 0,
+        "arm": "rare",
+        "baseline": "neutral_low_stewardship",
+        "overrides": {}
+      },
+      {
+        "panel": "kin",
+        "environment": "scarce",
+        "condition_id": "scarce/neutral_high_investment",
+        "scenario": "neutral_high_investment",
+        "locus": "investment",
+        "resident_value": 0,
+        "value": 0,
+        "arm": "neutral",
+        "baseline": "neutral_high_investment",
+        "overrides": {}
+      },
+      {
+        "panel": "kin",
+        "environment": "scarce",
+        "condition_id": "scarce/rare_high_investment",
+        "scenario": "rare_high_investment",
+        "locus": "investment",
+        "resident_value": 0,
+        "value": 1,
+        "arm": "rare",
+        "baseline": "neutral_high_investment",
+        "overrides": {}
+      },
+      {
+        "panel": "kin",
+        "environment": "scarce",
+        "condition_id": "scarce/neutral_low_investment",
+        "scenario": "neutral_low_investment",
+        "locus": "investment",
+        "resident_value": 1,
+        "value": 1,
+        "arm": "neutral",
+        "baseline": "neutral_low_investment",
+        "overrides": {}
+      },
+      {
+        "panel": "kin",
+        "environment": "scarce",
+        "condition_id": "scarce/rare_low_investment",
+        "scenario": "rare_low_investment",
+        "locus": "investment",
+        "resident_value": 1,
+        "value": 0,
+        "arm": "rare",
+        "baseline": "neutral_low_investment",
+        "overrides": {}
+      },
+      {
+        "panel": "kin",
+        "environment": "scarce",
+        "condition_id": "scarce/neutral_high_stewardship",
+        "scenario": "neutral_high_stewardship",
+        "locus": "stewardship",
+        "resident_value": 0,
+        "value": 0,
+        "arm": "neutral",
+        "baseline": "neutral_high_stewardship",
+        "overrides": {}
+      },
+      {
+        "panel": "kin",
+        "environment": "scarce",
+        "condition_id": "scarce/rare_high_stewardship",
+        "scenario": "rare_high_stewardship",
+        "locus": "stewardship",
+        "resident_value": 0,
+        "value": 1,
+        "arm": "rare",
+        "baseline": "neutral_high_stewardship",
+        "overrides": {}
+      },
+      {
+        "panel": "kin",
+        "environment": "scarce",
+        "condition_id": "scarce/neutral_low_stewardship",
+        "scenario": "neutral_low_stewardship",
+        "locus": "stewardship",
+        "resident_value": 1,
+        "value": 1,
+        "arm": "neutral",
+        "baseline": "neutral_low_stewardship",
+        "overrides": {}
+      },
+      {
+        "panel": "kin",
+        "environment": "scarce",
+        "condition_id": "scarce/rare_low_stewardship",
+        "scenario": "rare_low_stewardship",
+        "locus": "stewardship",
+        "resident_value": 1,
+        "value": 0,
+        "arm": "rare",
+        "baseline": "neutral_low_stewardship",
+        "overrides": {}
+      }
+    ],
+    "roles": [
+      {
+        "panel": "roles",
+        "environment": "abundant",
+        "condition_id": "abundant/neutral_high_pair_capacity",
+        "scenario": "neutral_high_pair_capacity",
+        "locus": "pair_capacity",
+        "resident_value": 0,
+        "value": 0,
+        "arm": "neutral",
+        "baseline": "neutral_high_pair_capacity",
+        "overrides": {
+          "reproductive_roles": "complementary"
+        }
+      },
+      {
+        "panel": "roles",
+        "environment": "abundant",
+        "condition_id": "abundant/rare_high_pair_capacity",
+        "scenario": "rare_high_pair_capacity",
+        "locus": "pair_capacity",
+        "resident_value": 0,
+        "value": 1,
+        "arm": "rare",
+        "baseline": "neutral_high_pair_capacity",
+        "overrides": {
+          "reproductive_roles": "complementary"
+        }
+      },
+      {
+        "panel": "roles",
+        "environment": "abundant",
+        "condition_id": "abundant/neutral_low_pair_capacity",
+        "scenario": "neutral_low_pair_capacity",
+        "locus": "pair_capacity",
+        "resident_value": 1,
+        "value": 1,
+        "arm": "neutral",
+        "baseline": "neutral_low_pair_capacity",
+        "overrides": {
+          "reproductive_roles": "complementary"
+        }
+      },
+      {
+        "panel": "roles",
+        "environment": "abundant",
+        "condition_id": "abundant/rare_low_pair_capacity",
+        "scenario": "rare_low_pair_capacity",
+        "locus": "pair_capacity",
+        "resident_value": 1,
+        "value": 0,
+        "arm": "rare",
+        "baseline": "neutral_low_pair_capacity",
+        "overrides": {
+          "reproductive_roles": "complementary"
+        }
+      },
+      {
+        "panel": "roles",
+        "environment": "abundant",
+        "condition_id": "abundant/neutral_high_status_choice",
+        "scenario": "neutral_high_status_choice",
+        "locus": "status_choice",
+        "resident_value": 0,
+        "value": 0,
+        "arm": "neutral",
+        "baseline": "neutral_high_status_choice",
+        "overrides": {
+          "reproductive_roles": "complementary"
+        }
+      },
+      {
+        "panel": "roles",
+        "environment": "abundant",
+        "condition_id": "abundant/rare_high_status_choice",
+        "scenario": "rare_high_status_choice",
+        "locus": "status_choice",
+        "resident_value": 0,
+        "value": 1,
+        "arm": "rare",
+        "baseline": "neutral_high_status_choice",
+        "overrides": {
+          "reproductive_roles": "complementary"
+        }
+      },
+      {
+        "panel": "roles",
+        "environment": "abundant",
+        "condition_id": "abundant/neutral_low_status_choice",
+        "scenario": "neutral_low_status_choice",
+        "locus": "status_choice",
+        "resident_value": 1,
+        "value": 1,
+        "arm": "neutral",
+        "baseline": "neutral_low_status_choice",
+        "overrides": {
+          "reproductive_roles": "complementary"
+        }
+      },
+      {
+        "panel": "roles",
+        "environment": "abundant",
+        "condition_id": "abundant/rare_low_status_choice",
+        "scenario": "rare_low_status_choice",
+        "locus": "status_choice",
+        "resident_value": 1,
+        "value": 0,
+        "arm": "rare",
+        "baseline": "neutral_low_status_choice",
+        "overrides": {
+          "reproductive_roles": "complementary"
+        }
+      },
+      {
+        "panel": "roles",
+        "environment": "constrained",
+        "condition_id": "constrained/neutral_high_pair_capacity",
+        "scenario": "neutral_high_pair_capacity",
+        "locus": "pair_capacity",
+        "resident_value": 0,
+        "value": 0,
+        "arm": "neutral",
+        "baseline": "neutral_high_pair_capacity",
+        "overrides": {
+          "reproductive_roles": "complementary"
+        }
+      },
+      {
+        "panel": "roles",
+        "environment": "constrained",
+        "condition_id": "constrained/rare_high_pair_capacity",
+        "scenario": "rare_high_pair_capacity",
+        "locus": "pair_capacity",
+        "resident_value": 0,
+        "value": 1,
+        "arm": "rare",
+        "baseline": "neutral_high_pair_capacity",
+        "overrides": {
+          "reproductive_roles": "complementary"
+        }
+      },
+      {
+        "panel": "roles",
+        "environment": "constrained",
+        "condition_id": "constrained/neutral_low_pair_capacity",
+        "scenario": "neutral_low_pair_capacity",
+        "locus": "pair_capacity",
+        "resident_value": 1,
+        "value": 1,
+        "arm": "neutral",
+        "baseline": "neutral_low_pair_capacity",
+        "overrides": {
+          "reproductive_roles": "complementary"
+        }
+      },
+      {
+        "panel": "roles",
+        "environment": "constrained",
+        "condition_id": "constrained/rare_low_pair_capacity",
+        "scenario": "rare_low_pair_capacity",
+        "locus": "pair_capacity",
+        "resident_value": 1,
+        "value": 0,
+        "arm": "rare",
+        "baseline": "neutral_low_pair_capacity",
+        "overrides": {
+          "reproductive_roles": "complementary"
+        }
+      },
+      {
+        "panel": "roles",
+        "environment": "constrained",
+        "condition_id": "constrained/neutral_high_status_choice",
+        "scenario": "neutral_high_status_choice",
+        "locus": "status_choice",
+        "resident_value": 0,
+        "value": 0,
+        "arm": "neutral",
+        "baseline": "neutral_high_status_choice",
+        "overrides": {
+          "reproductive_roles": "complementary"
+        }
+      },
+      {
+        "panel": "roles",
+        "environment": "constrained",
+        "condition_id": "constrained/rare_high_status_choice",
+        "scenario": "rare_high_status_choice",
+        "locus": "status_choice",
+        "resident_value": 0,
+        "value": 1,
+        "arm": "rare",
+        "baseline": "neutral_high_status_choice",
+        "overrides": {
+          "reproductive_roles": "complementary"
+        }
+      },
+      {
+        "panel": "roles",
+        "environment": "constrained",
+        "condition_id": "constrained/neutral_low_status_choice",
+        "scenario": "neutral_low_status_choice",
+        "locus": "status_choice",
+        "resident_value": 1,
+        "value": 1,
+        "arm": "neutral",
+        "baseline": "neutral_low_status_choice",
+        "overrides": {
+          "reproductive_roles": "complementary"
+        }
+      },
+      {
+        "panel": "roles",
+        "environment": "constrained",
+        "condition_id": "constrained/rare_low_status_choice",
+        "scenario": "rare_low_status_choice",
+        "locus": "status_choice",
+        "resident_value": 1,
+        "value": 0,
+        "arm": "rare",
+        "baseline": "neutral_low_status_choice",
+        "overrides": {
+          "reproductive_roles": "complementary"
+        }
+      },
+      {
+        "panel": "roles",
+        "environment": "scarce",
+        "condition_id": "scarce/neutral_high_pair_capacity",
+        "scenario": "neutral_high_pair_capacity",
+        "locus": "pair_capacity",
+        "resident_value": 0,
+        "value": 0,
+        "arm": "neutral",
+        "baseline": "neutral_high_pair_capacity",
+        "overrides": {
+          "reproductive_roles": "complementary"
+        }
+      },
+      {
+        "panel": "roles",
+        "environment": "scarce",
+        "condition_id": "scarce/rare_high_pair_capacity",
+        "scenario": "rare_high_pair_capacity",
+        "locus": "pair_capacity",
+        "resident_value": 0,
+        "value": 1,
+        "arm": "rare",
+        "baseline": "neutral_high_pair_capacity",
+        "overrides": {
+          "reproductive_roles": "complementary"
+        }
+      },
+      {
+        "panel": "roles",
+        "environment": "scarce",
+        "condition_id": "scarce/neutral_low_pair_capacity",
+        "scenario": "neutral_low_pair_capacity",
+        "locus": "pair_capacity",
+        "resident_value": 1,
+        "value": 1,
+        "arm": "neutral",
+        "baseline": "neutral_low_pair_capacity",
+        "overrides": {
+          "reproductive_roles": "complementary"
+        }
+      },
+      {
+        "panel": "roles",
+        "environment": "scarce",
+        "condition_id": "scarce/rare_low_pair_capacity",
+        "scenario": "rare_low_pair_capacity",
+        "locus": "pair_capacity",
+        "resident_value": 1,
+        "value": 0,
+        "arm": "rare",
+        "baseline": "neutral_low_pair_capacity",
+        "overrides": {
+          "reproductive_roles": "complementary"
+        }
+      },
+      {
+        "panel": "roles",
+        "environment": "scarce",
+        "condition_id": "scarce/neutral_high_status_choice",
+        "scenario": "neutral_high_status_choice",
+        "locus": "status_choice",
+        "resident_value": 0,
+        "value": 0,
+        "arm": "neutral",
+        "baseline": "neutral_high_status_choice",
+        "overrides": {
+          "reproductive_roles": "complementary"
+        }
+      },
+      {
+        "panel": "roles",
+        "environment": "scarce",
+        "condition_id": "scarce/rare_high_status_choice",
+        "scenario": "rare_high_status_choice",
+        "locus": "status_choice",
+        "resident_value": 0,
+        "value": 1,
+        "arm": "rare",
+        "baseline": "neutral_high_status_choice",
+        "overrides": {
+          "reproductive_roles": "complementary"
+        }
+      },
+      {
+        "panel": "roles",
+        "environment": "scarce",
+        "condition_id": "scarce/neutral_low_status_choice",
+        "scenario": "neutral_low_status_choice",
+        "locus": "status_choice",
+        "resident_value": 1,
+        "value": 1,
+        "arm": "neutral",
+        "baseline": "neutral_low_status_choice",
+        "overrides": {
+          "reproductive_roles": "complementary"
+        }
+      },
+      {
+        "panel": "roles",
+        "environment": "scarce",
+        "condition_id": "scarce/rare_low_status_choice",
+        "scenario": "rare_low_status_choice",
+        "locus": "status_choice",
+        "resident_value": 1,
+        "value": 0,
+        "arm": "rare",
+        "baseline": "neutral_low_status_choice",
+        "overrides": {
+          "reproductive_roles": "complementary"
+        }
+      }
+    ],
+    "bundles": [
+      {
+        "panel": "bundles",
+        "environment": "abundant",
+        "condition_id": "abundant/neutral_high_fertility_investment",
+        "scenario": "neutral_high_fertility_investment",
+        "loci": [
+          "fertility",
+          "investment"
+        ],
+        "resident_value": 0,
+        "value": 0,
+        "arm": "neutral",
+        "baseline": "neutral_high_fertility_investment",
+        "overrides": {}
+      },
+      {
+        "panel": "bundles",
+        "environment": "abundant",
+        "condition_id": "abundant/rare_high_fertility_investment",
+        "scenario": "rare_high_fertility_investment",
+        "loci": [
+          "fertility",
+          "investment"
+        ],
+        "resident_value": 0,
+        "value": 1,
+        "arm": "rare",
+        "baseline": "neutral_high_fertility_investment",
+        "overrides": {}
+      },
+      {
+        "panel": "bundles",
+        "environment": "abundant",
+        "condition_id": "abundant/neutral_low_fertility_investment",
+        "scenario": "neutral_low_fertility_investment",
+        "loci": [
+          "fertility",
+          "investment"
+        ],
+        "resident_value": 1,
+        "value": 1,
+        "arm": "neutral",
+        "baseline": "neutral_low_fertility_investment",
+        "overrides": {}
+      },
+      {
+        "panel": "bundles",
+        "environment": "abundant",
+        "condition_id": "abundant/rare_low_fertility_investment",
+        "scenario": "rare_low_fertility_investment",
+        "loci": [
+          "fertility",
+          "investment"
+        ],
+        "resident_value": 1,
+        "value": 0,
+        "arm": "rare",
+        "baseline": "neutral_low_fertility_investment",
+        "overrides": {}
+      },
+      {
+        "panel": "bundles",
+        "environment": "abundant",
+        "condition_id": "abundant/neutral_high_pair_capacity_status_choice",
+        "scenario": "neutral_high_pair_capacity_status_choice",
+        "loci": [
+          "pair_capacity",
+          "status_choice"
+        ],
+        "resident_value": 0,
+        "value": 0,
+        "arm": "neutral",
+        "baseline": "neutral_high_pair_capacity_status_choice",
+        "overrides": {}
+      },
+      {
+        "panel": "bundles",
+        "environment": "abundant",
+        "condition_id": "abundant/rare_high_pair_capacity_status_choice",
+        "scenario": "rare_high_pair_capacity_status_choice",
+        "loci": [
+          "pair_capacity",
+          "status_choice"
+        ],
+        "resident_value": 0,
+        "value": 1,
+        "arm": "rare",
+        "baseline": "neutral_high_pair_capacity_status_choice",
+        "overrides": {}
+      },
+      {
+        "panel": "bundles",
+        "environment": "abundant",
+        "condition_id": "abundant/neutral_low_pair_capacity_status_choice",
+        "scenario": "neutral_low_pair_capacity_status_choice",
+        "loci": [
+          "pair_capacity",
+          "status_choice"
+        ],
+        "resident_value": 1,
+        "value": 1,
+        "arm": "neutral",
+        "baseline": "neutral_low_pair_capacity_status_choice",
+        "overrides": {}
+      },
+      {
+        "panel": "bundles",
+        "environment": "abundant",
+        "condition_id": "abundant/rare_low_pair_capacity_status_choice",
+        "scenario": "rare_low_pair_capacity_status_choice",
+        "loci": [
+          "pair_capacity",
+          "status_choice"
+        ],
+        "resident_value": 1,
+        "value": 0,
+        "arm": "rare",
+        "baseline": "neutral_low_pair_capacity_status_choice",
+        "overrides": {}
+      },
+      {
+        "panel": "bundles",
+        "environment": "constrained",
+        "condition_id": "constrained/neutral_high_fertility_investment",
+        "scenario": "neutral_high_fertility_investment",
+        "loci": [
+          "fertility",
+          "investment"
+        ],
+        "resident_value": 0,
+        "value": 0,
+        "arm": "neutral",
+        "baseline": "neutral_high_fertility_investment",
+        "overrides": {}
+      },
+      {
+        "panel": "bundles",
+        "environment": "constrained",
+        "condition_id": "constrained/rare_high_fertility_investment",
+        "scenario": "rare_high_fertility_investment",
+        "loci": [
+          "fertility",
+          "investment"
+        ],
+        "resident_value": 0,
+        "value": 1,
+        "arm": "rare",
+        "baseline": "neutral_high_fertility_investment",
+        "overrides": {}
+      },
+      {
+        "panel": "bundles",
+        "environment": "constrained",
+        "condition_id": "constrained/neutral_low_fertility_investment",
+        "scenario": "neutral_low_fertility_investment",
+        "loci": [
+          "fertility",
+          "investment"
+        ],
+        "resident_value": 1,
+        "value": 1,
+        "arm": "neutral",
+        "baseline": "neutral_low_fertility_investment",
+        "overrides": {}
+      },
+      {
+        "panel": "bundles",
+        "environment": "constrained",
+        "condition_id": "constrained/rare_low_fertility_investment",
+        "scenario": "rare_low_fertility_investment",
+        "loci": [
+          "fertility",
+          "investment"
+        ],
+        "resident_value": 1,
+        "value": 0,
+        "arm": "rare",
+        "baseline": "neutral_low_fertility_investment",
+        "overrides": {}
+      },
+      {
+        "panel": "bundles",
+        "environment": "constrained",
+        "condition_id": "constrained/neutral_high_pair_capacity_status_choice",
+        "scenario": "neutral_high_pair_capacity_status_choice",
+        "loci": [
+          "pair_capacity",
+          "status_choice"
+        ],
+        "resident_value": 0,
+        "value": 0,
+        "arm": "neutral",
+        "baseline": "neutral_high_pair_capacity_status_choice",
+        "overrides": {}
+      },
+      {
+        "panel": "bundles",
+        "environment": "constrained",
+        "condition_id": "constrained/rare_high_pair_capacity_status_choice",
+        "scenario": "rare_high_pair_capacity_status_choice",
+        "loci": [
+          "pair_capacity",
+          "status_choice"
+        ],
+        "resident_value": 0,
+        "value": 1,
+        "arm": "rare",
+        "baseline": "neutral_high_pair_capacity_status_choice",
+        "overrides": {}
+      },
+      {
+        "panel": "bundles",
+        "environment": "constrained",
+        "condition_id": "constrained/neutral_low_pair_capacity_status_choice",
+        "scenario": "neutral_low_pair_capacity_status_choice",
+        "loci": [
+          "pair_capacity",
+          "status_choice"
+        ],
+        "resident_value": 1,
+        "value": 1,
+        "arm": "neutral",
+        "baseline": "neutral_low_pair_capacity_status_choice",
+        "overrides": {}
+      },
+      {
+        "panel": "bundles",
+        "environment": "constrained",
+        "condition_id": "constrained/rare_low_pair_capacity_status_choice",
+        "scenario": "rare_low_pair_capacity_status_choice",
+        "loci": [
+          "pair_capacity",
+          "status_choice"
+        ],
+        "resident_value": 1,
+        "value": 0,
+        "arm": "rare",
+        "baseline": "neutral_low_pair_capacity_status_choice",
+        "overrides": {}
+      },
+      {
+        "panel": "bundles",
+        "environment": "scarce",
+        "condition_id": "scarce/neutral_high_fertility_investment",
+        "scenario": "neutral_high_fertility_investment",
+        "loci": [
+          "fertility",
+          "investment"
+        ],
+        "resident_value": 0,
+        "value": 0,
+        "arm": "neutral",
+        "baseline": "neutral_high_fertility_investment",
+        "overrides": {}
+      },
+      {
+        "panel": "bundles",
+        "environment": "scarce",
+        "condition_id": "scarce/rare_high_fertility_investment",
+        "scenario": "rare_high_fertility_investment",
+        "loci": [
+          "fertility",
+          "investment"
+        ],
+        "resident_value": 0,
+        "value": 1,
+        "arm": "rare",
+        "baseline": "neutral_high_fertility_investment",
+        "overrides": {}
+      },
+      {
+        "panel": "bundles",
+        "environment": "scarce",
+        "condition_id": "scarce/neutral_low_fertility_investment",
+        "scenario": "neutral_low_fertility_investment",
+        "loci": [
+          "fertility",
+          "investment"
+        ],
+        "resident_value": 1,
+        "value": 1,
+        "arm": "neutral",
+        "baseline": "neutral_low_fertility_investment",
+        "overrides": {}
+      },
+      {
+        "panel": "bundles",
+        "environment": "scarce",
+        "condition_id": "scarce/rare_low_fertility_investment",
+        "scenario": "rare_low_fertility_investment",
+        "loci": [
+          "fertility",
+          "investment"
+        ],
+        "resident_value": 1,
+        "value": 0,
+        "arm": "rare",
+        "baseline": "neutral_low_fertility_investment",
+        "overrides": {}
+      },
+      {
+        "panel": "bundles",
+        "environment": "scarce",
+        "condition_id": "scarce/neutral_high_pair_capacity_status_choice",
+        "scenario": "neutral_high_pair_capacity_status_choice",
+        "loci": [
+          "pair_capacity",
+          "status_choice"
+        ],
+        "resident_value": 0,
+        "value": 0,
+        "arm": "neutral",
+        "baseline": "neutral_high_pair_capacity_status_choice",
+        "overrides": {}
+      },
+      {
+        "panel": "bundles",
+        "environment": "scarce",
+        "condition_id": "scarce/rare_high_pair_capacity_status_choice",
+        "scenario": "rare_high_pair_capacity_status_choice",
+        "loci": [
+          "pair_capacity",
+          "status_choice"
+        ],
+        "resident_value": 0,
+        "value": 1,
+        "arm": "rare",
+        "baseline": "neutral_high_pair_capacity_status_choice",
+        "overrides": {}
+      },
+      {
+        "panel": "bundles",
+        "environment": "scarce",
+        "condition_id": "scarce/neutral_low_pair_capacity_status_choice",
+        "scenario": "neutral_low_pair_capacity_status_choice",
+        "loci": [
+          "pair_capacity",
+          "status_choice"
+        ],
+        "resident_value": 1,
+        "value": 1,
+        "arm": "neutral",
+        "baseline": "neutral_low_pair_capacity_status_choice",
+        "overrides": {}
+      },
+      {
+        "panel": "bundles",
+        "environment": "scarce",
+        "condition_id": "scarce/rare_low_pair_capacity_status_choice",
+        "scenario": "rare_low_pair_capacity_status_choice",
+        "loci": [
+          "pair_capacity",
+          "status_choice"
+        ],
+        "resident_value": 1,
+        "value": 0,
+        "arm": "rare",
+        "baseline": "neutral_low_pair_capacity_status_choice",
+        "overrides": {}
+      }
+    ],
+    "institutions": [
+      {
+        "panel": "institutions",
+        "environment": "abundant",
+        "condition_id": "abundant/neo_monarchy_to_neo_monarchy",
+        "scenario": "neo_monarchy_to_neo_monarchy",
+        "resident_regime": "neo_monarchy",
+        "challenger_regime": "neo_monarchy",
+        "arm": "neutral",
+        "baseline": "neo_monarchy_to_neo_monarchy",
+        "overrides": {}
+      },
+      {
+        "panel": "institutions",
+        "environment": "abundant",
+        "condition_id": "abundant/neo_monarchy_to_resident_vote",
+        "scenario": "neo_monarchy_to_resident_vote",
+        "resident_regime": "neo_monarchy",
+        "challenger_regime": "resident_vote",
+        "arm": "rare",
+        "baseline": "neo_monarchy_to_neo_monarchy",
+        "overrides": {}
+      },
+      {
+        "panel": "institutions",
+        "environment": "abundant",
+        "condition_id": "abundant/neo_monarchy_to_hereditary",
+        "scenario": "neo_monarchy_to_hereditary",
+        "resident_regime": "neo_monarchy",
+        "challenger_regime": "hereditary",
+        "arm": "rare",
+        "baseline": "neo_monarchy_to_neo_monarchy",
+        "overrides": {}
+      },
+      {
+        "panel": "institutions",
+        "environment": "abundant",
+        "condition_id": "abundant/resident_vote_to_neo_monarchy",
+        "scenario": "resident_vote_to_neo_monarchy",
+        "resident_regime": "resident_vote",
+        "challenger_regime": "neo_monarchy",
+        "arm": "rare",
+        "baseline": "resident_vote_to_resident_vote",
+        "overrides": {}
+      },
+      {
+        "panel": "institutions",
+        "environment": "abundant",
+        "condition_id": "abundant/resident_vote_to_resident_vote",
+        "scenario": "resident_vote_to_resident_vote",
+        "resident_regime": "resident_vote",
+        "challenger_regime": "resident_vote",
+        "arm": "neutral",
+        "baseline": "resident_vote_to_resident_vote",
+        "overrides": {}
+      },
+      {
+        "panel": "institutions",
+        "environment": "abundant",
+        "condition_id": "abundant/resident_vote_to_hereditary",
+        "scenario": "resident_vote_to_hereditary",
+        "resident_regime": "resident_vote",
+        "challenger_regime": "hereditary",
+        "arm": "rare",
+        "baseline": "resident_vote_to_resident_vote",
+        "overrides": {}
+      },
+      {
+        "panel": "institutions",
+        "environment": "abundant",
+        "condition_id": "abundant/hereditary_to_neo_monarchy",
+        "scenario": "hereditary_to_neo_monarchy",
+        "resident_regime": "hereditary",
+        "challenger_regime": "neo_monarchy",
+        "arm": "rare",
+        "baseline": "hereditary_to_hereditary",
+        "overrides": {}
+      },
+      {
+        "panel": "institutions",
+        "environment": "abundant",
+        "condition_id": "abundant/hereditary_to_resident_vote",
+        "scenario": "hereditary_to_resident_vote",
+        "resident_regime": "hereditary",
+        "challenger_regime": "resident_vote",
+        "arm": "rare",
+        "baseline": "hereditary_to_hereditary",
+        "overrides": {}
+      },
+      {
+        "panel": "institutions",
+        "environment": "abundant",
+        "condition_id": "abundant/hereditary_to_hereditary",
+        "scenario": "hereditary_to_hereditary",
+        "resident_regime": "hereditary",
+        "challenger_regime": "hereditary",
+        "arm": "neutral",
+        "baseline": "hereditary_to_hereditary",
+        "overrides": {}
+      },
+      {
+        "panel": "institutions",
+        "environment": "constrained",
+        "condition_id": "constrained/neo_monarchy_to_neo_monarchy",
+        "scenario": "neo_monarchy_to_neo_monarchy",
+        "resident_regime": "neo_monarchy",
+        "challenger_regime": "neo_monarchy",
+        "arm": "neutral",
+        "baseline": "neo_monarchy_to_neo_monarchy",
+        "overrides": {}
+      },
+      {
+        "panel": "institutions",
+        "environment": "constrained",
+        "condition_id": "constrained/neo_monarchy_to_resident_vote",
+        "scenario": "neo_monarchy_to_resident_vote",
+        "resident_regime": "neo_monarchy",
+        "challenger_regime": "resident_vote",
+        "arm": "rare",
+        "baseline": "neo_monarchy_to_neo_monarchy",
+        "overrides": {}
+      },
+      {
+        "panel": "institutions",
+        "environment": "constrained",
+        "condition_id": "constrained/neo_monarchy_to_hereditary",
+        "scenario": "neo_monarchy_to_hereditary",
+        "resident_regime": "neo_monarchy",
+        "challenger_regime": "hereditary",
+        "arm": "rare",
+        "baseline": "neo_monarchy_to_neo_monarchy",
+        "overrides": {}
+      },
+      {
+        "panel": "institutions",
+        "environment": "constrained",
+        "condition_id": "constrained/resident_vote_to_neo_monarchy",
+        "scenario": "resident_vote_to_neo_monarchy",
+        "resident_regime": "resident_vote",
+        "challenger_regime": "neo_monarchy",
+        "arm": "rare",
+        "baseline": "resident_vote_to_resident_vote",
+        "overrides": {}
+      },
+      {
+        "panel": "institutions",
+        "environment": "constrained",
+        "condition_id": "constrained/resident_vote_to_resident_vote",
+        "scenario": "resident_vote_to_resident_vote",
+        "resident_regime": "resident_vote",
+        "challenger_regime": "resident_vote",
+        "arm": "neutral",
+        "baseline": "resident_vote_to_resident_vote",
+        "overrides": {}
+      },
+      {
+        "panel": "institutions",
+        "environment": "constrained",
+        "condition_id": "constrained/resident_vote_to_hereditary",
+        "scenario": "resident_vote_to_hereditary",
+        "resident_regime": "resident_vote",
+        "challenger_regime": "hereditary",
+        "arm": "rare",
+        "baseline": "resident_vote_to_resident_vote",
+        "overrides": {}
+      },
+      {
+        "panel": "institutions",
+        "environment": "constrained",
+        "condition_id": "constrained/hereditary_to_neo_monarchy",
+        "scenario": "hereditary_to_neo_monarchy",
+        "resident_regime": "hereditary",
+        "challenger_regime": "neo_monarchy",
+        "arm": "rare",
+        "baseline": "hereditary_to_hereditary",
+        "overrides": {}
+      },
+      {
+        "panel": "institutions",
+        "environment": "constrained",
+        "condition_id": "constrained/hereditary_to_resident_vote",
+        "scenario": "hereditary_to_resident_vote",
+        "resident_regime": "hereditary",
+        "challenger_regime": "resident_vote",
+        "arm": "rare",
+        "baseline": "hereditary_to_hereditary",
+        "overrides": {}
+      },
+      {
+        "panel": "institutions",
+        "environment": "constrained",
+        "condition_id": "constrained/hereditary_to_hereditary",
+        "scenario": "hereditary_to_hereditary",
+        "resident_regime": "hereditary",
+        "challenger_regime": "hereditary",
+        "arm": "neutral",
+        "baseline": "hereditary_to_hereditary",
+        "overrides": {}
+      },
+      {
+        "panel": "institutions",
+        "environment": "scarce",
+        "condition_id": "scarce/neo_monarchy_to_neo_monarchy",
+        "scenario": "neo_monarchy_to_neo_monarchy",
+        "resident_regime": "neo_monarchy",
+        "challenger_regime": "neo_monarchy",
+        "arm": "neutral",
+        "baseline": "neo_monarchy_to_neo_monarchy",
+        "overrides": {}
+      },
+      {
+        "panel": "institutions",
+        "environment": "scarce",
+        "condition_id": "scarce/neo_monarchy_to_resident_vote",
+        "scenario": "neo_monarchy_to_resident_vote",
+        "resident_regime": "neo_monarchy",
+        "challenger_regime": "resident_vote",
+        "arm": "rare",
+        "baseline": "neo_monarchy_to_neo_monarchy",
+        "overrides": {}
+      },
+      {
+        "panel": "institutions",
+        "environment": "scarce",
+        "condition_id": "scarce/neo_monarchy_to_hereditary",
+        "scenario": "neo_monarchy_to_hereditary",
+        "resident_regime": "neo_monarchy",
+        "challenger_regime": "hereditary",
+        "arm": "rare",
+        "baseline": "neo_monarchy_to_neo_monarchy",
+        "overrides": {}
+      },
+      {
+        "panel": "institutions",
+        "environment": "scarce",
+        "condition_id": "scarce/resident_vote_to_neo_monarchy",
+        "scenario": "resident_vote_to_neo_monarchy",
+        "resident_regime": "resident_vote",
+        "challenger_regime": "neo_monarchy",
+        "arm": "rare",
+        "baseline": "resident_vote_to_resident_vote",
+        "overrides": {}
+      },
+      {
+        "panel": "institutions",
+        "environment": "scarce",
+        "condition_id": "scarce/resident_vote_to_resident_vote",
+        "scenario": "resident_vote_to_resident_vote",
+        "resident_regime": "resident_vote",
+        "challenger_regime": "resident_vote",
+        "arm": "neutral",
+        "baseline": "resident_vote_to_resident_vote",
+        "overrides": {}
+      },
+      {
+        "panel": "institutions",
+        "environment": "scarce",
+        "condition_id": "scarce/resident_vote_to_hereditary",
+        "scenario": "resident_vote_to_hereditary",
+        "resident_regime": "resident_vote",
+        "challenger_regime": "hereditary",
+        "arm": "rare",
+        "baseline": "resident_vote_to_resident_vote",
+        "overrides": {}
+      },
+      {
+        "panel": "institutions",
+        "environment": "scarce",
+        "condition_id": "scarce/hereditary_to_neo_monarchy",
+        "scenario": "hereditary_to_neo_monarchy",
+        "resident_regime": "hereditary",
+        "challenger_regime": "neo_monarchy",
+        "arm": "rare",
+        "baseline": "hereditary_to_hereditary",
+        "overrides": {}
+      },
+      {
+        "panel": "institutions",
+        "environment": "scarce",
+        "condition_id": "scarce/hereditary_to_resident_vote",
+        "scenario": "hereditary_to_resident_vote",
+        "resident_regime": "hereditary",
+        "challenger_regime": "resident_vote",
+        "arm": "rare",
+        "baseline": "hereditary_to_hereditary",
+        "overrides": {}
+      },
+      {
+        "panel": "institutions",
+        "environment": "scarce",
+        "condition_id": "scarce/hereditary_to_hereditary",
+        "scenario": "hereditary_to_hereditary",
+        "resident_regime": "hereditary",
+        "challenger_regime": "hereditary",
+        "arm": "neutral",
+        "baseline": "hereditary_to_hereditary",
+        "overrides": {}
+      }
+    ],
+    "resources": [
+      {
+        "panel": "resources",
+        "environment": "abundant",
+        "condition_id": "abundant/reference",
+        "scenario": "reference",
+        "arm": "neutral",
+        "baseline": "reference",
+        "overrides": {}
+      },
+      {
+        "panel": "resources",
+        "environment": "abundant",
+        "condition_id": "abundant/slow_regrowth",
+        "scenario": "slow_regrowth",
+        "arm": "stress",
+        "baseline": "reference",
+        "overrides": {
+          "renewable_regrowth_fraction": 0.05
+        }
+      },
+      {
+        "panel": "resources",
+        "environment": "abundant",
+        "condition_id": "abundant/renewable_only",
+        "scenario": "renewable_only",
+        "arm": "stress",
+        "baseline": "reference",
+        "overrides": {
+          "initial_minerals": 0
+        }
+      },
+      {
+        "panel": "resources",
+        "environment": "abundant",
+        "condition_id": "abundant/care_channel_off",
+        "scenario": "care_channel_off",
+        "arm": "stress",
+        "baseline": "reference",
+        "overrides": {
+          "care_budget_low": 0,
+          "care_budget_high": 0,
+          "investment_endowment": 0
+        }
+      },
+      {
+        "panel": "resources",
+        "environment": "abundant",
+        "condition_id": "abundant/strict_upward",
+        "scenario": "strict_upward",
+        "arm": "stress",
+        "baseline": "reference",
+        "overrides": {
+          "status_threshold": -1
+        }
+      },
+      {
+        "panel": "resources",
+        "environment": "abundant",
+        "condition_id": "abundant/permissive_status",
+        "scenario": "permissive_status",
+        "arm": "stress",
+        "baseline": "reference",
+        "overrides": {
+          "status_threshold": 10000
+        }
+      },
+      {
+        "panel": "resources",
+        "environment": "abundant",
+        "condition_id": "abundant/short_planning",
+        "scenario": "short_planning",
+        "arm": "stress",
+        "baseline": "reference",
+        "overrides": {
+          "planning_horizon": 1
+        }
+      },
+      {
+        "panel": "resources",
+        "environment": "abundant",
+        "condition_id": "abundant/free_bonds",
+        "scenario": "free_bonds",
+        "arm": "stress",
+        "baseline": "reference",
+        "overrides": {
+          "bond_maintenance_cost": 0
+        }
+      },
+      {
+        "panel": "resources",
+        "environment": "abundant",
+        "condition_id": "abundant/cheap_exit",
+        "scenario": "cheap_exit",
+        "arm": "stress",
+        "baseline": "reference",
+        "overrides": {
+          "exit_probability": 0.3,
+          "exit_cost": 0
+        }
+      },
+      {
+        "panel": "resources",
+        "environment": "constrained",
+        "condition_id": "constrained/reference",
+        "scenario": "reference",
+        "arm": "neutral",
+        "baseline": "reference",
+        "overrides": {}
+      },
+      {
+        "panel": "resources",
+        "environment": "constrained",
+        "condition_id": "constrained/slow_regrowth",
+        "scenario": "slow_regrowth",
+        "arm": "stress",
+        "baseline": "reference",
+        "overrides": {
+          "renewable_regrowth_fraction": 0.05
+        }
+      },
+      {
+        "panel": "resources",
+        "environment": "constrained",
+        "condition_id": "constrained/renewable_only",
+        "scenario": "renewable_only",
+        "arm": "stress",
+        "baseline": "reference",
+        "overrides": {
+          "initial_minerals": 0
+        }
+      },
+      {
+        "panel": "resources",
+        "environment": "constrained",
+        "condition_id": "constrained/care_channel_off",
+        "scenario": "care_channel_off",
+        "arm": "stress",
+        "baseline": "reference",
+        "overrides": {
+          "care_budget_low": 0,
+          "care_budget_high": 0,
+          "investment_endowment": 0
+        }
+      },
+      {
+        "panel": "resources",
+        "environment": "constrained",
+        "condition_id": "constrained/strict_upward",
+        "scenario": "strict_upward",
+        "arm": "stress",
+        "baseline": "reference",
+        "overrides": {
+          "status_threshold": -1
+        }
+      },
+      {
+        "panel": "resources",
+        "environment": "constrained",
+        "condition_id": "constrained/permissive_status",
+        "scenario": "permissive_status",
+        "arm": "stress",
+        "baseline": "reference",
+        "overrides": {
+          "status_threshold": 10000
+        }
+      },
+      {
+        "panel": "resources",
+        "environment": "constrained",
+        "condition_id": "constrained/short_planning",
+        "scenario": "short_planning",
+        "arm": "stress",
+        "baseline": "reference",
+        "overrides": {
+          "planning_horizon": 1
+        }
+      },
+      {
+        "panel": "resources",
+        "environment": "constrained",
+        "condition_id": "constrained/free_bonds",
+        "scenario": "free_bonds",
+        "arm": "stress",
+        "baseline": "reference",
+        "overrides": {
+          "bond_maintenance_cost": 0
+        }
+      },
+      {
+        "panel": "resources",
+        "environment": "constrained",
+        "condition_id": "constrained/cheap_exit",
+        "scenario": "cheap_exit",
+        "arm": "stress",
+        "baseline": "reference",
+        "overrides": {
+          "exit_probability": 0.3,
+          "exit_cost": 0
+        }
+      },
+      {
+        "panel": "resources",
+        "environment": "scarce",
+        "condition_id": "scarce/reference",
+        "scenario": "reference",
+        "arm": "neutral",
+        "baseline": "reference",
+        "overrides": {}
+      },
+      {
+        "panel": "resources",
+        "environment": "scarce",
+        "condition_id": "scarce/slow_regrowth",
+        "scenario": "slow_regrowth",
+        "arm": "stress",
+        "baseline": "reference",
+        "overrides": {
+          "renewable_regrowth_fraction": 0.05
+        }
+      },
+      {
+        "panel": "resources",
+        "environment": "scarce",
+        "condition_id": "scarce/renewable_only",
+        "scenario": "renewable_only",
+        "arm": "stress",
+        "baseline": "reference",
+        "overrides": {
+          "initial_minerals": 0
+        }
+      },
+      {
+        "panel": "resources",
+        "environment": "scarce",
+        "condition_id": "scarce/care_channel_off",
+        "scenario": "care_channel_off",
+        "arm": "stress",
+        "baseline": "reference",
+        "overrides": {
+          "care_budget_low": 0,
+          "care_budget_high": 0,
+          "investment_endowment": 0
+        }
+      },
+      {
+        "panel": "resources",
+        "environment": "scarce",
+        "condition_id": "scarce/strict_upward",
+        "scenario": "strict_upward",
+        "arm": "stress",
+        "baseline": "reference",
+        "overrides": {
+          "status_threshold": -1
+        }
+      },
+      {
+        "panel": "resources",
+        "environment": "scarce",
+        "condition_id": "scarce/permissive_status",
+        "scenario": "permissive_status",
+        "arm": "stress",
+        "baseline": "reference",
+        "overrides": {
+          "status_threshold": 10000
+        }
+      },
+      {
+        "panel": "resources",
+        "environment": "scarce",
+        "condition_id": "scarce/short_planning",
+        "scenario": "short_planning",
+        "arm": "stress",
+        "baseline": "reference",
+        "overrides": {
+          "planning_horizon": 1
+        }
+      },
+      {
+        "panel": "resources",
+        "environment": "scarce",
+        "condition_id": "scarce/free_bonds",
+        "scenario": "free_bonds",
+        "arm": "stress",
+        "baseline": "reference",
+        "overrides": {
+          "bond_maintenance_cost": 0
+        }
+      },
+      {
+        "panel": "resources",
+        "environment": "scarce",
+        "condition_id": "scarce/cheap_exit",
+        "scenario": "cheap_exit",
+        "arm": "stress",
+        "baseline": "reference",
+        "overrides": {
+          "exit_probability": 0.3,
+          "exit_cost": 0
+        }
+      }
+    ]
+  },
+  "seeds": {
+    "individual": 8,
+    "kin": 4,
+    "roles": 4,
+    "bundles": 4,
+    "institutions": 4,
+    "resources": 4
+  },
+  "burn_in": 12,
+  "follow_up": 36,
+  "total_world_runs": 2952,
+  "primary_metrics": [
+    "population",
+    "births_post",
+    "matured_post",
+    "nutrition_fraction",
+    "origin_final_mass",
+    "origin_adult_final_mass",
+    "origin_mass_time",
+    "origin_founder_matured_offspring",
+    "focal_site_population",
+    "institution_origin_rule_occupied_sites",
+    "mineral_remaining",
+    "biomass_remaining"
+  ],
+  "detailed_audit_subset": "seed0,rotation0,eachcondition",
+  "raw_shard_worlds": 128,
+  "max_raw_shard_bytes": 12000000,
+  "replay_subset": [
+    {
+      "panel": "individual",
+      "condition_id": "abundant/rare_high_fertility",
+      "seed": 7,
+      "rotation": 2
+    },
+    {
+      "panel": "kin",
+      "condition_id": "constrained/rare_high_investment",
+      "seed": 3,
+      "rotation": 2
+    },
+    {
+      "panel": "roles",
+      "condition_id": "abundant/rare_high_pair_capacity",
+      "seed": 3,
+      "rotation": 2
+    },
+    {
+      "panel": "bundles",
+      "condition_id": "abundant/rare_high_fertility_investment",
+      "seed": 3,
+      "rotation": 2
+    },
+    {
+      "panel": "institutions",
+      "condition_id": "abundant/neo_monarchy_to_resident_vote",
+      "seed": 3,
+      "rotation": 2
+    },
+    {
+      "panel": "resources",
+      "condition_id": "scarce/renewable_only",
+      "seed": 3,
+      "rotation": 2
+    }
+  ],
+  "outcome_based_retuning": false
+}

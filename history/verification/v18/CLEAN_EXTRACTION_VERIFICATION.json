@@ -1,0 +1,100 @@
+{
+  "status": "passed",
+  "verification_started_utc": "2026-10-31T00:41:17Z",
+  "archive_count": 6,
+  "extraction": {
+    "files": 5476,
+    "symlinks": 552,
+    "relative_link_text_preserved": true,
+    "all_targets_closed": true
+  },
+  "guards_before": {
+    "institutional_lab_v18/validation/v18_assay/freeze.json": {
+      "source_hashes_verified": 74,
+      "digest": "1ba3e21e14b6cc7c1afe276e92ad60254ce19c317e73598fb7a1207fb4180946"
+    },
+    "v18_recovery/recovery_freeze_portable.json": {
+      "source_hashes_verified": 14,
+      "digest": "119b2bc0835a07dedccace4a83a280700558f9689cef7919ff54bb6b51f4c154"
+    },
+    "v18_recovery2/recovery2_freeze.json": {
+      "source_hashes_verified": 10,
+      "digest": "7152a8af9b853130a1243ec0a52c422a05bbafeb87f1404a12f38977118a0dd5"
+    },
+    "audit_seal_files": 81,
+    "logical_graph": {
+      "institutional_lab_v18/validation/v18_assay/results": {
+        "files": 1214,
+        "links": 0
+      },
+      "institutional_lab_v18/validation/v18_assay/results_recovery": {
+        "files": 2669,
+        "links": 174
+      },
+      "institutional_lab_v18/validation/v18_assay/results_recovery2": {
+        "files": 3069,
+        "links": 378
+      }
+    }
+  },
+  "make_test": {
+    "exit_code": 0,
+    "log": "clean_make_test.log",
+    "sha256": "279c78836df7dd96cbca702d79f3c16daa6b4b30ab1e39746f75ed1fbcc5a27d",
+    "unittest_blocks": [
+      [
+        "905",
+        "126.484"
+      ],
+      [
+        "39",
+        "0.291"
+      ],
+      [
+        "6",
+        "0.002"
+      ],
+      [
+        "5",
+        "0.171"
+      ],
+      [
+        "16",
+        "0.137"
+      ]
+    ],
+    "command": "PATH=/tmp/lean-4.19.0-linux/bin:$PATH PYTHONDONTWRITEBYTECODE=1 make test"
+  },
+  "guards_after": {
+    "institutional_lab_v18/validation/v18_assay/freeze.json": {
+      "source_hashes_verified": 74,
+      "digest": "1ba3e21e14b6cc7c1afe276e92ad60254ce19c317e73598fb7a1207fb4180946"
+    },
+    "v18_recovery/recovery_freeze_portable.json": {
+      "source_hashes_verified": 14,
+      "digest": "119b2bc0835a07dedccace4a83a280700558f9689cef7919ff54bb6b51f4c154"
+    },
+    "v18_recovery2/recovery2_freeze.json": {
+      "source_hashes_verified": 10,
+      "digest": "7152a8af9b853130a1243ec0a52c422a05bbafeb87f1404a12f38977118a0dd5"
+    },
+    "audit_seal_files": 81,
+    "logical_graph": {
+      "institutional_lab_v18/validation/v18_assay/results": {
+        "files": 1214,
+        "links": 0
+      },
+      "institutional_lab_v18/validation/v18_assay/results_recovery": {
+        "files": 2669,
+        "links": 174
+      },
+      "institutional_lab_v18/validation/v18_assay/results_recovery2": {
+        "files": 3069,
+        "links": 378
+      }
+    }
+  },
+  "payload_unchanged_after_tests": true,
+  "main_or_recovery_runs_executed": 0,
+  "study_worlds_constructed_by_verifier": 0
+}

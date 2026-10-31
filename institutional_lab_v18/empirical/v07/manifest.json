@@ -1,0 +1,48 @@
+{
+  "schema": "institutional-lab-v07-observed-source-1",
+  "data_kind": "observed_human_experiment",
+  "source_doi": "10.1371/journal.pone.0165974",
+  "source_title": "Investigating the Evolution of Ingroup Favoritism Using a Minimal Group Interaction Paradigm: The Effects of Inter- and Intragroup Interdependence",
+  "authors": [
+    "Kevin Durrheim",
+    "Michael Quayle",
+    "Colin G. Tredoux",
+    "Kim Titlestad",
+    "Larry Tooke"
+  ],
+  "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0165974.s003&type=supplementary",
+  "source_version": "PLOS supporting information S3 File (Study 2, 2014 experiment), article published 2016-11-16; retrieved 2026-10-29",
+  "source_bytes": 76349,
+  "source_sha256": "45ec8aec8286bc5bc4ae9e4e2b4a72c3678a263c527a47a3271bebcc7633e1b9",
+  "source_license": "Creative Commons Attribution 4.0 International",
+  "source_license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_evidence_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0165974",
+  "normalized_file": "observations.csv",
+  "normalized_sha256": "48e1085e0ab823875d4173ebeb4810c4ef4bf21070697a004f2f4c508012cdc7",
+  "retrieved_utc_date": "2026-10-29",
+  "codebook_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0165974.s001&type=supplementary",
+  "codebook_sha256": "9dea6e86292812409dfedd978229ea8da113f73802610bc2972875c1dae15037",
+  "sample": {
+    "participants": 224,
+    "games": 16,
+    "participants_per_game": 14,
+    "rounds_per_game": 40,
+    "waves_per_participant": 5,
+    "rounds_per_wave": 8,
+    "observed_participant_waves": 1120
+  },
+  "variable_mapping": {
+    "game": "source game; anonymous experimental session ID; independent split unit",
+    "participant": "source id; anonymous participant code, nested within game",
+    "wave": "source roundcat; 1..5; source roundno must equal 8*wave",
+    "group_condition": "source groupness; group = visible arbitrary minimal groups; individual = no displayed group distinction (analyst pseudo-groups remain)",
+    "starting_status": "source equalitycondition; equalstatus/highstatus/lowstatus refer to experimentally assigned starting endowment, not a population trait",
+    "ingroup_count": "round((8-8*selfgiving)*ingroupfav); source ingroupfav is the fraction of non-self tokens going to ingroup, per article Methods/Results",
+    "outgroup_count": "8-self_count-ingroup_count",
+    "self_count": "round(8*selfgiving)"
+  },
+  "transformation": "Keep anonymous IDs, design and reconstructed integer 8-round counts only. Drop export row index, redundant roundno, last-round token flags and ratio fields. Check rounding tolerance 1e-7, each participant has 5 waves, each game 14 participants, all counts sum to 8. For all-self waves set in/out counts to zero; do not interpret the source ratio 0 as outgroup favouritism.",
+  "transformation_caveat": "The spreadsheet codebook briefly describes ingroupfav as proportion in a wave; the article explicitly defines its denominator as ingroup plus outgroup giving. Every source row reconstructs integer counts using the latter. No individual round sequence or recipient network is reconstructed.",
+  "privacy": "No personal names, contact details, demographic categories, ancestry, DNA or linked external profiles retained. Participant-level anonymous behavioral observations remain human data.",
+  "scope": "Standalone categorical allocation baseline. No government or genetic parameter is inferred."
+}

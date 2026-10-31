@@ -1,0 +1,59 @@
+{
+  "claims": "Observed aggregate demographic benchmark only; no human genetic, fertility-preference, causal governance, kin-group or ESS inference.",
+  "cross_source_2024_matching_age_bins": 6,
+  "fertility": {
+    "age_bins": 8,
+    "age_profile_persistence_mse": "4.38625",
+    "evaluation": "retrospective temporal holdout with equal age-bin weighting; not birth-count-weighted likelihood or independent preregistration",
+    "five_year_rate_sum_per_woman": {
+      "2024": "1.5995",
+      "2025": "1.5760"
+    },
+    "flat_profile_mse": "1285.79265625",
+    "flat_training_mean": "39.9875",
+    "peak_age_bin": {
+      "2024": "30-34",
+      "2025": "30-34"
+    },
+    "relative_mse_reduction": "0.9965886801587493512331218838",
+    "test_year": 2025,
+    "training_year": 2024,
+    "units": "births per 1000 females in specified age group per year"
+  },
+  "fitted_abm_parameters": [],
+  "schema": "institutional-lab/observed-demography/v11",
+  "source_sha256": {
+    "cdc_db535_source.html": "5cfd46967bba44b41d3bfb5e05efc137715a254eee56eecdb8a2fe8a56b97e68",
+    "cdc_db571_source.html": "7bc9b47f55ef03616030d04237d024912dc70c55da77cd5b842785da970dca03",
+    "cdc_lifetable_2023_Table01.xlsx": "9626e4b04280b843f20ead87ae8c4d99a385fe368e836ea1ef54d897c1f7a4cf"
+  },
+  "survival": {
+    "accounting_tolerances": {
+      "Tx_next_vs_Tx_minus_Lx": "1",
+      "dx_vs_lx_times_qx": "0.01",
+      "ex_vs_Tx_div_lx": "0.00002",
+      "lx_next_vs_lx_minus_dx": "0.02"
+    },
+    "life_expectancy_at_birth_years": "78.421409606933594",
+    "max_accounting_discrepancy": {
+      "Tx_next_vs_Tx_minus_Lx": "0.4453125",
+      "dx_vs_lx_times_qx": "0.000121530843909552843750",
+      "ex_vs_Tx_div_lx": "0.00000372291737009077987451",
+      "lx_next_vs_lx_minus_dx": "0.0038938522338867"
+    },
+    "population": "United States total population, all sexes",
+    "radix": "100000",
+    "rows": 101,
+    "survival_from_birth": {
+      "1": "0.994412265625",
+      "100": "0.01988630859375",
+      "15": "0.991876640625",
+      "20": "0.989014140625",
+      "40": "0.95980734375",
+      "65": "0.83101734375",
+      "80": "0.5781169921875"
+    },
+    "terminal_interval": "100 and older is open-ended; qx=1 is not an annual death probability",
+    "year": 2023
+  }
+}

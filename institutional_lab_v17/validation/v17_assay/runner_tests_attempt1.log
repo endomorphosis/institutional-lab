@@ -1,0 +1,24 @@
+test_assay_runner_v17 (unittest.loader._FailedTest.test_assay_runner_v17) ... ERROR
+
+======================================================================
+ERROR: test_assay_runner_v17 (unittest.loader._FailedTest.test_assay_runner_v17)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_assay_runner_v17
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/f3c063132eda/institutional_lab_v17/tests/test_assay_runner_v17.py", line 5, in <module>
+    from validation.v17_assay import state,design,branches,execution,ledgers,analysis
+  File "/workspace/scratch/f3c063132eda/institutional_lab_v17/validation/v17_assay/analysis.py", line 62
+    owner_forecast_error=F(chosen['owner_net'])-F(auth['expected'][str(r)]['owner_net'])))
+                                                                                         ^
+SyntaxError: unmatched ')'
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+FAILED (errors=1)

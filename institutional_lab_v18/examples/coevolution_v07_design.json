@@ -1,0 +1,906 @@
+{
+  "schema": "institutional-lab/coevolution-design-freeze/v1",
+  "frozen_utc": "2026-10-29T20:40:54.828172+00:00",
+  "provenance": {
+    "files_sha256": {
+      "institutional_lab/coevolution.py": "d099068da1a90afb4b074bbaf2191fb699e5c7cbe3da1562d5dcba27feb27248",
+      "institutional_lab/strategic.py": "9795d8a178a7729ef23e1f96cd0dea814404eb208259af392071a3f15a4d9309",
+      "institutional_lab/conflict.py": "cc8399cc499b050de8cfa184261156b48507b7dfe7ac05c4c57c24dcb2ad265c",
+      "institutional_lab/multilevel.py": "887eb7c440ac9bdfdceb7d5f35c7a27e72b483b603706c2510be95c2a8a753e7",
+      "institutional_lab/coevolution_experiments.py": "b9f407f735ce158f79faf57071bf9eacac9b1a59bb2e39d349429dd76121b1e1",
+      "institutional_lab/strategic_experiments.py": "3cb80e78abfc955f79f742a544b4aa8dae94a6a59578c444cd666ddb85e9e530",
+      "institutional_lab/conflict_experiments.py": "e41775a93e7b9cc62f018a62de9bf8b2acc5adda755509e1eaa95d9c0991493b",
+      "institutional_lab/stress_experiments.py": "373b8a879b2e41e409f5386d52ddaeb2944d03d755f0363b6c8405fbcb53da5e",
+      "examples/generate_coevolution.py": "1a61cca3c4ea40bffd36442f95a64ba55cdf745e388f4205ffae0db2373908b5",
+      "docs/COEVOLUTION_EXPERIMENTS.md": "154bdb8b50a2f2c38bec369a47f222a4e5ce5d110e22dcd6ad2126156ad09a50"
+    },
+    "combined_sha256": "23cac1a4d114732755c7c1a58903edb1904c833671ef45d306ec8942bfe62a00"
+  },
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "horizon": 90,
+  "panel": "all",
+  "designs": {
+    "competition": [
+      {
+        "condition_id": "abundant/reference",
+        "environment": "abundant",
+        "scenario": "reference",
+        "overrides": {},
+        "introduction": null,
+        "matching_family": "common"
+      },
+      {
+        "condition_id": "abundant/zero_genetic_expression",
+        "environment": "abundant",
+        "scenario": "zero_genetic_expression",
+        "overrides": {
+          "genetic_strength": 0.0,
+          "trait_genetic_weight": 0.0
+        },
+        "introduction": null,
+        "matching_family": "common"
+      },
+      {
+        "condition_id": "abundant/zero_horizontal_cultural_learning",
+        "environment": "abundant",
+        "scenario": "zero_horizontal_cultural_learning",
+        "overrides": {
+          "attitude_learning": 0.0,
+          "cultural_learning": 0.0,
+          "ideology_learning": 0.0,
+          "organization_learning": 0.0,
+          "policy_cultural_learning": 0.0
+        },
+        "introduction": null,
+        "matching_family": "common"
+      },
+      {
+        "condition_id": "abundant/both_zero",
+        "environment": "abundant",
+        "scenario": "both_zero",
+        "overrides": {
+          "genetic_strength": 0.0,
+          "trait_genetic_weight": 0.0,
+          "attitude_learning": 0.0,
+          "cultural_learning": 0.0,
+          "ideology_learning": 0.0,
+          "organization_learning": 0.0,
+          "policy_cultural_learning": 0.0
+        },
+        "introduction": null,
+        "matching_family": "common"
+      },
+      {
+        "condition_id": "abundant/zero_institutional_imitation",
+        "environment": "abundant",
+        "scenario": "zero_institutional_imitation",
+        "overrides": {
+          "institutional_learning": 0.0
+        },
+        "introduction": null,
+        "matching_family": "common"
+      },
+      {
+        "condition_id": "constrained/reference",
+        "environment": "constrained",
+        "scenario": "reference",
+        "overrides": {},
+        "introduction": null,
+        "matching_family": "common"
+      },
+      {
+        "condition_id": "constrained/zero_genetic_expression",
+        "environment": "constrained",
+        "scenario": "zero_genetic_expression",
+        "overrides": {
+          "genetic_strength": 0.0,
+          "trait_genetic_weight": 0.0
+        },
+        "introduction": null,
+        "matching_family": "common"
+      },
+      {
+        "condition_id": "constrained/zero_horizontal_cultural_learning",
+        "environment": "constrained",
+        "scenario": "zero_horizontal_cultural_learning",
+        "overrides": {
+          "attitude_learning": 0.0,
+          "cultural_learning": 0.0,
+          "ideology_learning": 0.0,
+          "organization_learning": 0.0,
+          "policy_cultural_learning": 0.0
+        },
+        "introduction": null,
+        "matching_family": "common"
+      },
+      {
+        "condition_id": "constrained/both_zero",
+        "environment": "constrained",
+        "scenario": "both_zero",
+        "overrides": {
+          "genetic_strength": 0.0,
+          "trait_genetic_weight": 0.0,
+          "attitude_learning": 0.0,
+          "cultural_learning": 0.0,
+          "ideology_learning": 0.0,
+          "organization_learning": 0.0,
+          "policy_cultural_learning": 0.0
+        },
+        "introduction": null,
+        "matching_family": "common"
+      },
+      {
+        "condition_id": "constrained/zero_institutional_imitation",
+        "environment": "constrained",
+        "scenario": "zero_institutional_imitation",
+        "overrides": {
+          "institutional_learning": 0.0
+        },
+        "introduction": null,
+        "matching_family": "common"
+      },
+      {
+        "condition_id": "scarce/reference",
+        "environment": "scarce",
+        "scenario": "reference",
+        "overrides": {},
+        "introduction": null,
+        "matching_family": "common"
+      },
+      {
+        "condition_id": "scarce/zero_genetic_expression",
+        "environment": "scarce",
+        "scenario": "zero_genetic_expression",
+        "overrides": {
+          "genetic_strength": 0.0,
+          "trait_genetic_weight": 0.0
+        },
+        "introduction": null,
+        "matching_family": "common"
+      },
+      {
+        "condition_id": "scarce/zero_horizontal_cultural_learning",
+        "environment": "scarce",
+        "scenario": "zero_horizontal_cultural_learning",
+        "overrides": {
+          "attitude_learning": 0.0,
+          "cultural_learning": 0.0,
+          "ideology_learning": 0.0,
+          "organization_learning": 0.0,
+          "policy_cultural_learning": 0.0
+        },
+        "introduction": null,
+        "matching_family": "common"
+      },
+      {
+        "condition_id": "scarce/both_zero",
+        "environment": "scarce",
+        "scenario": "both_zero",
+        "overrides": {
+          "genetic_strength": 0.0,
+          "trait_genetic_weight": 0.0,
+          "attitude_learning": 0.0,
+          "cultural_learning": 0.0,
+          "ideology_learning": 0.0,
+          "organization_learning": 0.0,
+          "policy_cultural_learning": 0.0
+        },
+        "introduction": null,
+        "matching_family": "common"
+      },
+      {
+        "condition_id": "scarce/zero_institutional_imitation",
+        "environment": "scarce",
+        "scenario": "zero_institutional_imitation",
+        "overrides": {
+          "institutional_learning": 0.0
+        },
+        "introduction": null,
+        "matching_family": "common"
+      }
+    ],
+    "introductions": [
+      {
+        "condition_id": "abundant/neutral_help_marker",
+        "environment": "abundant",
+        "scenario": "neutral_help_marker",
+        "overrides": {},
+        "introduction": {
+          "channel": "genetic",
+          "locus": "ingroup_help",
+          "resident_value": 0,
+          "value": 0
+        },
+        "matching_family": "ingroup_help:0"
+      },
+      {
+        "condition_id": "abundant/rare_help_allele",
+        "environment": "abundant",
+        "scenario": "rare_help_allele",
+        "overrides": {},
+        "introduction": {
+          "channel": "genetic",
+          "locus": "ingroup_help",
+          "resident_value": 0,
+          "value": 1
+        },
+        "matching_family": "ingroup_help:0"
+      },
+      {
+        "condition_id": "abundant/neutral_high_help_marker",
+        "environment": "abundant",
+        "scenario": "neutral_high_help_marker",
+        "overrides": {},
+        "introduction": {
+          "channel": "genetic",
+          "locus": "ingroup_help",
+          "resident_value": 1,
+          "value": 1
+        },
+        "matching_family": "ingroup_help:1"
+      },
+      {
+        "condition_id": "abundant/rare_low_help_allele",
+        "environment": "abundant",
+        "scenario": "rare_low_help_allele",
+        "overrides": {},
+        "introduction": {
+          "channel": "genetic",
+          "locus": "ingroup_help",
+          "resident_value": 1,
+          "value": 0
+        },
+        "matching_family": "ingroup_help:1"
+      },
+      {
+        "condition_id": "abundant/neutral_hostility_marker",
+        "environment": "abundant",
+        "scenario": "neutral_hostility_marker",
+        "overrides": {},
+        "introduction": {
+          "channel": "genetic",
+          "locus": "outgroup_hostility",
+          "resident_value": 0,
+          "value": 0
+        },
+        "matching_family": "outgroup_hostility:0"
+      },
+      {
+        "condition_id": "abundant/rare_hostility_allele",
+        "environment": "abundant",
+        "scenario": "rare_hostility_allele",
+        "overrides": {},
+        "introduction": {
+          "channel": "genetic",
+          "locus": "outgroup_hostility",
+          "resident_value": 0,
+          "value": 1
+        },
+        "matching_family": "outgroup_hostility:0"
+      },
+      {
+        "condition_id": "abundant/neutral_high_hostility_marker",
+        "environment": "abundant",
+        "scenario": "neutral_high_hostility_marker",
+        "overrides": {},
+        "introduction": {
+          "channel": "genetic",
+          "locus": "outgroup_hostility",
+          "resident_value": 1,
+          "value": 1
+        },
+        "matching_family": "outgroup_hostility:1"
+      },
+      {
+        "condition_id": "abundant/rare_low_hostility_allele",
+        "environment": "abundant",
+        "scenario": "rare_low_hostility_allele",
+        "overrides": {},
+        "introduction": {
+          "channel": "genetic",
+          "locus": "outgroup_hostility",
+          "resident_value": 1,
+          "value": 0
+        },
+        "matching_family": "outgroup_hostility:1"
+      },
+      {
+        "condition_id": "abundant/neutral_cultural_marker",
+        "environment": "abundant",
+        "scenario": "neutral_cultural_marker",
+        "overrides": {},
+        "introduction": {
+          "channel": "cultural",
+          "attitudes": [
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        "matching_family": "cultural:.5"
+      },
+      {
+        "condition_id": "abundant/rare_cultural_bias",
+        "environment": "abundant",
+        "scenario": "rare_cultural_bias",
+        "overrides": {},
+        "introduction": {
+          "channel": "cultural",
+          "attitudes": [
+            0.75,
+            0.75,
+            0.5
+          ]
+        },
+        "matching_family": "cultural:.5"
+      },
+      {
+        "condition_id": "abundant/neutral_reverse_cultural_marker",
+        "environment": "abundant",
+        "scenario": "neutral_reverse_cultural_marker",
+        "overrides": {},
+        "introduction": {
+          "channel": "cultural",
+          "attitudes": [
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        "matching_family": "cultural:.5"
+      },
+      {
+        "condition_id": "abundant/rare_low_cultural_bias",
+        "environment": "abundant",
+        "scenario": "rare_low_cultural_bias",
+        "overrides": {},
+        "introduction": {
+          "channel": "cultural",
+          "attitudes": [
+            0.25,
+            0.25,
+            0.5
+          ]
+        },
+        "matching_family": "cultural:.5"
+      },
+      {
+        "condition_id": "constrained/neutral_help_marker",
+        "environment": "constrained",
+        "scenario": "neutral_help_marker",
+        "overrides": {},
+        "introduction": {
+          "channel": "genetic",
+          "locus": "ingroup_help",
+          "resident_value": 0,
+          "value": 0
+        },
+        "matching_family": "ingroup_help:0"
+      },
+      {
+        "condition_id": "constrained/rare_help_allele",
+        "environment": "constrained",
+        "scenario": "rare_help_allele",
+        "overrides": {},
+        "introduction": {
+          "channel": "genetic",
+          "locus": "ingroup_help",
+          "resident_value": 0,
+          "value": 1
+        },
+        "matching_family": "ingroup_help:0"
+      },
+      {
+        "condition_id": "constrained/neutral_high_help_marker",
+        "environment": "constrained",
+        "scenario": "neutral_high_help_marker",
+        "overrides": {},
+        "introduction": {
+          "channel": "genetic",
+          "locus": "ingroup_help",
+          "resident_value": 1,
+          "value": 1
+        },
+        "matching_family": "ingroup_help:1"
+      },
+      {
+        "condition_id": "constrained/rare_low_help_allele",
+        "environment": "constrained",
+        "scenario": "rare_low_help_allele",
+        "overrides": {},
+        "introduction": {
+          "channel": "genetic",
+          "locus": "ingroup_help",
+          "resident_value": 1,
+          "value": 0
+        },
+        "matching_family": "ingroup_help:1"
+      },
+      {
+        "condition_id": "constrained/neutral_hostility_marker",
+        "environment": "constrained",
+        "scenario": "neutral_hostility_marker",
+        "overrides": {},
+        "introduction": {
+          "channel": "genetic",
+          "locus": "outgroup_hostility",
+          "resident_value": 0,
+          "value": 0
+        },
+        "matching_family": "outgroup_hostility:0"
+      },
+      {
+        "condition_id": "constrained/rare_hostility_allele",
+        "environment": "constrained",
+        "scenario": "rare_hostility_allele",
+        "overrides": {},
+        "introduction": {
+          "channel": "genetic",
+          "locus": "outgroup_hostility",
+          "resident_value": 0,
+          "value": 1
+        },
+        "matching_family": "outgroup_hostility:0"
+      },
+      {
+        "condition_id": "constrained/neutral_high_hostility_marker",
+        "environment": "constrained",
+        "scenario": "neutral_high_hostility_marker",
+        "overrides": {},
+        "introduction": {
+          "channel": "genetic",
+          "locus": "outgroup_hostility",
+          "resident_value": 1,
+          "value": 1
+        },
+        "matching_family": "outgroup_hostility:1"
+      },
+      {
+        "condition_id": "constrained/rare_low_hostility_allele",
+        "environment": "constrained",
+        "scenario": "rare_low_hostility_allele",
+        "overrides": {},
+        "introduction": {
+          "channel": "genetic",
+          "locus": "outgroup_hostility",
+          "resident_value": 1,
+          "value": 0
+        },
+        "matching_family": "outgroup_hostility:1"
+      },
+      {
+        "condition_id": "constrained/neutral_cultural_marker",
+        "environment": "constrained",
+        "scenario": "neutral_cultural_marker",
+        "overrides": {},
+        "introduction": {
+          "channel": "cultural",
+          "attitudes": [
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        "matching_family": "cultural:.5"
+      },
+      {
+        "condition_id": "constrained/rare_cultural_bias",
+        "environment": "constrained",
+        "scenario": "rare_cultural_bias",
+        "overrides": {},
+        "introduction": {
+          "channel": "cultural",
+          "attitudes": [
+            0.75,
+            0.75,
+            0.5
+          ]
+        },
+        "matching_family": "cultural:.5"
+      },
+      {
+        "condition_id": "constrained/neutral_reverse_cultural_marker",
+        "environment": "constrained",
+        "scenario": "neutral_reverse_cultural_marker",
+        "overrides": {},
+        "introduction": {
+          "channel": "cultural",
+          "attitudes": [
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        "matching_family": "cultural:.5"
+      },
+      {
+        "condition_id": "constrained/rare_low_cultural_bias",
+        "environment": "constrained",
+        "scenario": "rare_low_cultural_bias",
+        "overrides": {},
+        "introduction": {
+          "channel": "cultural",
+          "attitudes": [
+            0.25,
+            0.25,
+            0.5
+          ]
+        },
+        "matching_family": "cultural:.5"
+      },
+      {
+        "condition_id": "scarce/neutral_help_marker",
+        "environment": "scarce",
+        "scenario": "neutral_help_marker",
+        "overrides": {},
+        "introduction": {
+          "channel": "genetic",
+          "locus": "ingroup_help",
+          "resident_value": 0,
+          "value": 0
+        },
+        "matching_family": "ingroup_help:0"
+      },
+      {
+        "condition_id": "scarce/rare_help_allele",
+        "environment": "scarce",
+        "scenario": "rare_help_allele",
+        "overrides": {},
+        "introduction": {
+          "channel": "genetic",
+          "locus": "ingroup_help",
+          "resident_value": 0,
+          "value": 1
+        },
+        "matching_family": "ingroup_help:0"
+      },
+      {
+        "condition_id": "scarce/neutral_high_help_marker",
+        "environment": "scarce",
+        "scenario": "neutral_high_help_marker",
+        "overrides": {},
+        "introduction": {
+          "channel": "genetic",
+          "locus": "ingroup_help",
+          "resident_value": 1,
+          "value": 1
+        },
+        "matching_family": "ingroup_help:1"
+      },
+      {
+        "condition_id": "scarce/rare_low_help_allele",
+        "environment": "scarce",
+        "scenario": "rare_low_help_allele",
+        "overrides": {},
+        "introduction": {
+          "channel": "genetic",
+          "locus": "ingroup_help",
+          "resident_value": 1,
+          "value": 0
+        },
+        "matching_family": "ingroup_help:1"
+      },
+      {
+        "condition_id": "scarce/neutral_hostility_marker",
+        "environment": "scarce",
+        "scenario": "neutral_hostility_marker",
+        "overrides": {},
+        "introduction": {
+          "channel": "genetic",
+          "locus": "outgroup_hostility",
+          "resident_value": 0,
+          "value": 0
+        },
+        "matching_family": "outgroup_hostility:0"
+      },
+      {
+        "condition_id": "scarce/rare_hostility_allele",
+        "environment": "scarce",
+        "scenario": "rare_hostility_allele",
+        "overrides": {},
+        "introduction": {
+          "channel": "genetic",
+          "locus": "outgroup_hostility",
+          "resident_value": 0,
+          "value": 1
+        },
+        "matching_family": "outgroup_hostility:0"
+      },
+      {
+        "condition_id": "scarce/neutral_high_hostility_marker",
+        "environment": "scarce",
+        "scenario": "neutral_high_hostility_marker",
+        "overrides": {},
+        "introduction": {
+          "channel": "genetic",
+          "locus": "outgroup_hostility",
+          "resident_value": 1,
+          "value": 1
+        },
+        "matching_family": "outgroup_hostility:1"
+      },
+      {
+        "condition_id": "scarce/rare_low_hostility_allele",
+        "environment": "scarce",
+        "scenario": "rare_low_hostility_allele",
+        "overrides": {},
+        "introduction": {
+          "channel": "genetic",
+          "locus": "outgroup_hostility",
+          "resident_value": 1,
+          "value": 0
+        },
+        "matching_family": "outgroup_hostility:1"
+      },
+      {
+        "condition_id": "scarce/neutral_cultural_marker",
+        "environment": "scarce",
+        "scenario": "neutral_cultural_marker",
+        "overrides": {},
+        "introduction": {
+          "channel": "cultural",
+          "attitudes": [
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        "matching_family": "cultural:.5"
+      },
+      {
+        "condition_id": "scarce/rare_cultural_bias",
+        "environment": "scarce",
+        "scenario": "rare_cultural_bias",
+        "overrides": {},
+        "introduction": {
+          "channel": "cultural",
+          "attitudes": [
+            0.75,
+            0.75,
+            0.5
+          ]
+        },
+        "matching_family": "cultural:.5"
+      },
+      {
+        "condition_id": "scarce/neutral_reverse_cultural_marker",
+        "environment": "scarce",
+        "scenario": "neutral_reverse_cultural_marker",
+        "overrides": {},
+        "introduction": {
+          "channel": "cultural",
+          "attitudes": [
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        "matching_family": "cultural:.5"
+      },
+      {
+        "condition_id": "scarce/rare_low_cultural_bias",
+        "environment": "scarce",
+        "scenario": "rare_low_cultural_bias",
+        "overrides": {},
+        "introduction": {
+          "channel": "cultural",
+          "attitudes": [
+            0.25,
+            0.25,
+            0.5
+          ]
+        },
+        "matching_family": "cultural:.5"
+      }
+    ],
+    "institutions": [
+      {
+        "condition_id": "abundant/reference",
+        "environment": "abundant",
+        "scenario": "reference",
+        "overrides": {},
+        "introduction": null,
+        "matching_family": "common"
+      },
+      {
+        "condition_id": "abundant/cheap_exit",
+        "environment": "abundant",
+        "scenario": "cheap_exit",
+        "overrides": {
+          "exit_probability": 0.1,
+          "exit_cost": 0
+        },
+        "introduction": null,
+        "matching_family": "common"
+      },
+      {
+        "condition_id": "abundant/costly_exit",
+        "environment": "abundant",
+        "scenario": "costly_exit",
+        "overrides": {
+          "exit_probability": 0.1,
+          "exit_cost": 4
+        },
+        "introduction": null,
+        "matching_family": "common"
+      },
+      {
+        "condition_id": "abundant/short_owner_horizon",
+        "environment": "abundant",
+        "scenario": "short_owner_horizon",
+        "overrides": {
+          "exit_probability": 0.1,
+          "exit_cost": 0,
+          "ownership_horizon": 0.2
+        },
+        "introduction": null,
+        "matching_family": "common"
+      },
+      {
+        "condition_id": "abundant/weak_accountability",
+        "environment": "abundant",
+        "scenario": "weak_accountability",
+        "overrides": {
+          "exit_probability": 0.1,
+          "exit_cost": 0,
+          "accountability": 0.1
+        },
+        "introduction": null,
+        "matching_family": "common"
+      },
+      {
+        "condition_id": "abundant/strong_accountability",
+        "environment": "abundant",
+        "scenario": "strong_accountability",
+        "overrides": {
+          "exit_probability": 0.1,
+          "exit_cost": 0,
+          "accountability": 0.9
+        },
+        "introduction": null,
+        "matching_family": "common"
+      },
+      {
+        "condition_id": "constrained/reference",
+        "environment": "constrained",
+        "scenario": "reference",
+        "overrides": {},
+        "introduction": null,
+        "matching_family": "common"
+      },
+      {
+        "condition_id": "constrained/cheap_exit",
+        "environment": "constrained",
+        "scenario": "cheap_exit",
+        "overrides": {
+          "exit_probability": 0.1,
+          "exit_cost": 0
+        },
+        "introduction": null,
+        "matching_family": "common"
+      },
+      {
+        "condition_id": "constrained/costly_exit",
+        "environment": "constrained",
+        "scenario": "costly_exit",
+        "overrides": {
+          "exit_probability": 0.1,
+          "exit_cost": 4
+        },
+        "introduction": null,
+        "matching_family": "common"
+      },
+      {
+        "condition_id": "constrained/short_owner_horizon",
+        "environment": "constrained",
+        "scenario": "short_owner_horizon",
+        "overrides": {
+          "exit_probability": 0.1,
+          "exit_cost": 0,
+          "ownership_horizon": 0.2
+        },
+        "introduction": null,
+        "matching_family": "common"
+      },
+      {
+        "condition_id": "constrained/weak_accountability",
+        "environment": "constrained",
+        "scenario": "weak_accountability",
+        "overrides": {
+          "exit_probability": 0.1,
+          "exit_cost": 0,
+          "accountability": 0.1
+        },
+        "introduction": null,
+        "matching_family": "common"
+      },
+      {
+        "condition_id": "constrained/strong_accountability",
+        "environment": "constrained",
+        "scenario": "strong_accountability",
+        "overrides": {
+          "exit_probability": 0.1,
+          "exit_cost": 0,
+          "accountability": 0.9
+        },
+        "introduction": null,
+        "matching_family": "common"
+      },
+      {
+        "condition_id": "scarce/reference",
+        "environment": "scarce",
+        "scenario": "reference",
+        "overrides": {},
+        "introduction": null,
+        "matching_family": "common"
+      },
+      {
+        "condition_id": "scarce/cheap_exit",
+        "environment": "scarce",
+        "scenario": "cheap_exit",
+        "overrides": {
+          "exit_probability": 0.1,
+          "exit_cost": 0
+        },
+        "introduction": null,
+        "matching_family": "common"
+      },
+      {
+        "condition_id": "scarce/costly_exit",
+        "environment": "scarce",
+        "scenario": "costly_exit",
+        "overrides": {
+          "exit_probability": 0.1,
+          "exit_cost": 4
+        },
+        "introduction": null,
+        "matching_family": "common"
+      },
+      {
+        "condition_id": "scarce/short_owner_horizon",
+        "environment": "scarce",
+        "scenario": "short_owner_horizon",
+        "overrides": {
+          "exit_probability": 0.1,
+          "exit_cost": 0,
+          "ownership_horizon": 0.2
+        },
+        "introduction": null,
+        "matching_family": "common"
+      },
+      {
+        "condition_id": "scarce/weak_accountability",
+        "environment": "scarce",
+        "scenario": "weak_accountability",
+        "overrides": {
+          "exit_probability": 0.1,
+          "exit_cost": 0,
+          "accountability": 0.1
+        },
+        "introduction": null,
+        "matching_family": "common"
+      },
+      {
+        "condition_id": "scarce/strong_accountability",
+        "environment": "scarce",
+        "scenario": "strong_accountability",
+        "overrides": {
+          "exit_probability": 0.1,
+          "exit_cost": 0,
+          "accountability": 0.9
+        },
+        "introduction": null,
+        "matching_family": "common"
+      }
+    ]
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "schema": "institutional-lab/reproductive-ecology-experiments/v1",
+  "provenance": {
+    "files_sha256": {
+      "institutional_lab/__init__.py": "09c82591f932516b7c0f386a54d026afc9d6a1a97b985dab0679b8d53fe897ad",
+      "institutional_lab/reproductive_ecology.py": "d34eebee2913d858cf5ab8440dc49dc863cb1c42dd31928e933260a598f20636",
+      "institutional_lab/reproductive_ecology_experiments.py": "f8934d60bc68fbf63ce7f9e947fa8f681e2b98bae183cdb76991f771bfaa8231",
+      "institutional_lab/social_genetics.py": "223deaa90ad96c29b03d8f13ecd06f99a22e2da128c8ac85d3b8d9403ea11124",
+      "institutional_lab/resistance.py": "09561b4414acd78d99647fa74d52c07ce06ede8b36226e6b0cd4a058a1253cfa",
+      "institutional_lab/coevolution.py": "d099068da1a90afb4b074bbaf2191fb699e5c7cbe3da1562d5dcba27feb27248",
+      "institutional_lab/strategic.py": "9795d8a178a7729ef23e1f96cd0dea814404eb208259af392071a3f15a4d9309",
+      "institutional_lab/conflict.py": "cc8399cc499b050de8cfa184261156b48507b7dfe7ac05c4c57c24dcb2ad265c",
+      "institutional_lab/multilevel.py": "887eb7c440ac9bdfdceb7d5f35c7a27e72b483b603706c2510be95c2a8a753e7",
+      "institutional_lab/coevolution_experiments.py": "b9f407f735ce158f79faf57071bf9eacac9b1a59bb2e39d349429dd76121b1e1",
+      "institutional_lab/conflict_experiments.py": "e41775a93e7b9cc62f018a62de9bf8b2acc5adda755509e1eaa95d9c0991493b",
+      "institutional_lab/strategic_experiments.py": "3cb80e78abfc955f79f742a544b4aa8dae94a6a59578c444cd666ddb85e9e530",
+      "institutional_lab/stress_experiments.py": "373b8a879b2e41e409f5386d52ddaeb2944d03d755f0363b6c8405fbcb53da5e",
+      "docs/REPRODUCTIVE_ECOLOGY_EXPERIMENTS.md": "6641e52d6058c9aad717d45ecd4fae8f8ba4f0cb060cb4851b51e3961309a559",
+      "tests/test_reproductive_ecology_experiments.py": "7757d13c06eaeabb2240d3270eb96862434ea394b510604c8ac06891ee038788",
+      "tests/test_reproductive_ecology.py": "cd8410cf33e4b5d2263c534af87548dc8bb2da1cd01fe4047b8b38e9a321be9e",
+      "tests/test_reproductive_ecology_audit.py": "4c1c6d165edc9d80bd81571d2bb86a7051db80edcfb92be5b572732455f230c7"
+    },
+    "combined_sha256": "3a20da35b5494d306a7ab9b94fbf5d497f9906be87f22054a88663691c39e4cf"
+  },
+  "elapsed_seconds": 551.0189565910005,
+  "replays": [
+    {
+      "panel": "individual",
+      "condition_id": "abundant/rare_high_fertility",
+      "seed": 7,
+      "rotation": 2,
+      "full_report_sha256": "ba76d23a92e8e6cc4640971afd171c0fff7932c26e3a94a0e2d5de8311ca8a00",
+      "exact_match": true
+    },
+    {
+      "panel": "kin",
+      "condition_id": "constrained/rare_high_investment",
+      "seed": 3,
+      "rotation": 2,
+      "full_report_sha256": "a0c92f647fd6decc58b94e215f70789bed369d3b6935af50ef8688b2a798fc84",
+      "exact_match": true
+    },
+    {
+      "panel": "roles",
+      "condition_id": "abundant/rare_high_pair_capacity",
+      "seed": 3,
+      "rotation": 2,
+      "full_report_sha256": "5a295ba567cb006f12801a5237a5bea6bfc06992401a20b879abbb0396e58788",
+      "exact_match": true
+    },
+    {
+      "panel": "bundles",
+      "condition_id": "abundant/rare_high_fertility_investment",
+      "seed": 3,
+      "rotation": 2,
+      "full_report_sha256": "34f1858d8595d756f9cc60c983eac5b78178248df59ff82bd5099717ce3076f3",
+      "exact_match": true
+    },
+    {
+      "panel": "institutions",
+      "condition_id": "abundant/neo_monarchy_to_resident_vote",
+      "seed": 3,
+      "rotation": 2,
+      "full_report_sha256": "fa9c30d909b591328f803ceb66fedac752d38758cb035a6255e77847e986df39",
+      "exact_match": true
+    },
+    {
+      "panel": "resources",
+      "condition_id": "scarce/renewable_only",
+      "seed": 3,
+      "rotation": 2,
+      "full_report_sha256": "4a3038c7d3e95e86e1780af78dafc01c00f23b183ee0cba8a6f3b6e294af86f9",
+      "exact_match": true
+    }
+  ],
+  "artifacts": [
+    {
+      "filename": "reproductive_ecology_v010_individual_part001.jsonl.gz",
+      "bytes": 435922,
+      "sha256": "eee0cf62bb960b880ed9dda71e1379b92288d7e4630f148828a41a1fc0334a10"
+    },
+    {
+      "filename": "reproductive_ecology_v010_individual_part002.jsonl.gz",
+      "bytes": 380660,
+      "sha256": "dd3d5426354178137d7eb9850b6c78b92e840ccfffa59636bff5afe8d1d8685d"
+    },
+    {
+      "filename": "reproductive_ecology_v010_individual_part003.jsonl.gz",
+      "bytes": 379259,
+      "sha256": "8db6d01c369713091736a45296359b88cf756710ee7a9f190eb6ffa77c2460f1"
+    },
+    {
+      "filename": "reproductive_ecology_v010_individual_part004.jsonl.gz",
+      "bytes": 319786,
+      "sha256": "ce36397b50d4a875da406ff1f53dc401fa22d7480e44ce0a7679f1caad099fcb"
+    },
+    {
+      "filename": "reproductive_ecology_v010_individual_part005.jsonl.gz",
+      "bytes": 142360,
+      "sha256": "7ad694663531b5020fc155703ee1832d9a2054b704d83be568cff4b458c47689"
+    },
+    {
+      "filename": "reproductive_ecology_v010_individual_part006.jsonl.gz",
+      "bytes": 143303,
+      "sha256": "eba4cbee8c83d0563591ebdb4642c35a2cf0b912bc797fed20e37453f6009439"
+    },
+    {
+      "filename": "reproductive_ecology_v010_individual_part007.jsonl.gz",
+      "bytes": 149097,
+      "sha256": "ca10c471fb5442b34d5c2b21b3e792f86b8c4042e9ea08c173859c9ac5cda5ce"
+    },
+    {
+      "filename": "reproductive_ecology_v010_individual_part008.jsonl.gz",
+      "bytes": 142892,
+      "sha256": "2a0354b4b51532a491b6ac55aeb9e66857f71b2ad269fa927f364cf3023d939c"
+    },
+    {
+      "filename": "reproductive_ecology_v010_individual_part009.jsonl.gz",
+      "bytes": 128168,
+      "sha256": "4db98b826d9c55091eb3977658a26cda235fd411e5623089d6dd55ee75a3088b"
+    },
+    {
+      "filename": "reproductive_ecology_v010_individual_part010.jsonl.gz",
+      "bytes": 132752,
+      "sha256": "591370be166a8ec4985d791189aba6eb547a95e1b651964dfa5840dad9d8f17a"
+    },
+    {
+      "filename": "reproductive_ecology_v010_individual_part011.jsonl.gz",
+      "bytes": 127915,
+      "sha256": "5703e6202d80f532d8b258c37eba7b9427a72b31a52d921adea7493a55c3e22e"
+    },
+    {
+      "filename": "reproductive_ecology_v010_individual_part012.jsonl.gz",
+      "bytes": 31757,
+      "sha256": "8feafdee3432fea441d2ff04844cc5f58f51f1ad106bf23bd6acec14def56b35"
+    },
+    {
+      "filename": "reproductive_ecology_v010_individual_summary.json",
+      "bytes": 5012728,
+      "sha256": "e0ccd2ebe32a51b0c5f6ef36d57be9ef2ec38395d2f15f1d59ae2d574c34ff42"
+    },
+    {
+      "filename": "reproductive_ecology_v010_kin_part001.jsonl.gz",
+      "bytes": 533460,
+      "sha256": "84b8f057132e19072a3cd7bfeac3710e7bd1423e0596c2a1f890bfacaaeda1f1"
+    },
+    {
+      "filename": "reproductive_ecology_v010_kin_part002.jsonl.gz",
+      "bytes": 190606,
+      "sha256": "88382893c4cd42dddfe2182255871b5fcb65eb19a437d46d6a569c080aeb1713"
+    },
+    {
+      "filename": "reproductive_ecology_v010_kin_part003.jsonl.gz",
+      "bytes": 40081,
+      "sha256": "71007360afc0ab7fb51d51cba85555c31af1fc0e7a2ad439ddd9193d463259b1"
+    },
+    {
+      "filename": "reproductive_ecology_v010_kin_summary.json",
+      "bytes": 1380840,
+      "sha256": "d19215842ce3adf2e50fa41868a66fb302d3ca359628afb33c9c78a0ae27aeec"
+    },
+    {
+      "filename": "reproductive_ecology_v010_roles_part001.jsonl.gz",
+      "bytes": 482664,
+      "sha256": "81cb1367d28987642fbb7c4eb58b6b129bb29b354a0e42180d4ad0f881fd0174"
+    },
+    {
+      "filename": "reproductive_ecology_v010_roles_part002.jsonl.gz",
+      "bytes": 183062,
+      "sha256": "571bdf493be2f8db141850fca69ed6c03687027bba3fc3ea1ef7f117a517110a"
+    },
+    {
+      "filename": "reproductive_ecology_v010_roles_part003.jsonl.gz",
+      "bytes": 39797,
+      "sha256": "a6957500f3538edc5fe0d3ac1c7bd9c17c55f4aa5e83bb24c79997d63d7574f3"
+    },
+    {
+      "filename": "reproductive_ecology_v010_roles_summary.json",
+      "bytes": 1496889,
+      "sha256": "673a657b129cfe0004eed5f845b8cf4b77f29595bd29382d3fc52068f5220bb5"
+    },
+    {
+      "filename": "reproductive_ecology_v010_bundles_part001.jsonl.gz",
+      "bytes": 789026,
+      "sha256": "31ba1d942c4b1e289ac22d3c050d132558da404b22674e004135bb8370ae85fb"
+    },
+    {
+      "filename": "reproductive_ecology_v010_bundles_part002.jsonl.gz",
+      "bytes": 184882,
+      "sha256": "75a05be0e0a9ed33dc3033392601f42340ae5033b9f44d3447c850337dd1e40c"
+    },
+    {
+      "filename": "reproductive_ecology_v010_bundles_part003.jsonl.gz",
+      "bytes": 40853,
+      "sha256": "8ee8ea7d73ccf69373c8ee4129554e1b7a84739c81906c5e9c77ef2a6d2fd5a9"
+    },
+    {
+      "filename": "reproductive_ecology_v010_bundles_summary.json",
+      "bytes": 1432284,
+      "sha256": "4efdabe9319ebad3d5175ff0fa76110b43df45b6c00dc7e04397c17681cc23a3"
+    },
+    {
+      "filename": "reproductive_ecology_v010_institutions_part001.jsonl.gz",
+      "bytes": 430385,
+      "sha256": "91bbfa060d5100a7b7609d3bfa00d73081d3e4d5ac1135ee52553b91e9f9dc2b"
+    },
+    {
+      "filename": "reproductive_ecology_v010_institutions_part002.jsonl.gz",
+      "bytes": 147924,
+      "sha256": "03d8e7e50944ca70ac1890fe330cb2b77dcb2a4e1efbad3520dfe4e0c2d87fd3"
+    },
+    {
+      "filename": "reproductive_ecology_v010_institutions_part003.jsonl.gz",
+      "bytes": 65637,
+      "sha256": "1f2037d459aea07d47600fe05608a4c547d2cfb9c026569aa4cf79973a54f7ac"
+    },
+    {
+      "filename": "reproductive_ecology_v010_institutions_summary.json",
+      "bytes": 1573415,
+      "sha256": "c2f21e3eb5d43a9fa51a143562d8104ef80aae2d981aa1b63e8fb2d127a55acf"
+    },
+    {
+      "filename": "reproductive_ecology_v010_resources_part001.jsonl.gz",
+      "bytes": 453548,
+      "sha256": "70eaae4e950c3ec04ce71b52ccc26e6b51efa3d10054a9dc26defc514e389706"
+    },
+    {
+      "filename": "reproductive_ecology_v010_resources_part002.jsonl.gz",
+      "bytes": 190749,
+      "sha256": "a2d30e93a318f4c794aee065527c348e3ebc2d75f14c346dc9c525bdad686344"
+    },
+    {
+      "filename": "reproductive_ecology_v010_resources_part003.jsonl.gz",
+      "bytes": 88012,
+      "sha256": "8090942b378fad8837635182e4dbdcc9f7cdbe8f5e100512bfbac7242930203a"
+    },
+    {
+      "filename": "reproductive_ecology_v010_resources_summary.json",
+      "bytes": 1656085,
+      "sha256": "c23728fc6180ecd685a4ba2cc0cf5820da94a2b77497aa1321e0ea708a19129b"
+    },
+    {
+      "filename": "reproductive_ecology_v010_exact_games.json",
+      "bytes": 5247,
+      "sha256": "ddaa33290a99615f9abe89e3a0d7ff9b0d7b87159cd3466607425623ed8cf342"
+    }
+  ]
+}

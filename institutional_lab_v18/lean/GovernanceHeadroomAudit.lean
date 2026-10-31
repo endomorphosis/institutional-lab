@@ -1,0 +1,19 @@
+import GovernanceHeadroom
+#print axioms GovernanceHeadroom.workerPartition
+#print axioms GovernanceHeadroom.grossNetEffort
+#print axioms GovernanceHeadroom.marginIdentity
+#print axioms GovernanceHeadroom.existingDeficit
+#print axioms GovernanceHeadroom.existingCannotCover
+#print axioms GovernanceHeadroom.prospectiveMargin
+#print axioms GovernanceHeadroom.prospectiveAfterGovFood
+#print axioms GovernanceHeadroom.residualConstraint
+#print axioms GovernanceHeadroom.transferNotProduction
+#print axioms GovernanceHeadroom.serviceAllocation
+#print axioms GovernanceHeadroom.exactEnergyBudget
+#print axioms GovernanceHeadroom.biomassBand
+#print axioms GovernanceHeadroom.biomassReserveFeasible
+#print axioms GovernanceHeadroom.biomassFixedPoint
+#print axioms GovernanceHeadroom.biomassBandAllSteps
+#print axioms GovernanceHeadroom.finiteReplacementPools
+#print axioms GovernanceHeadroom.finiteReplacementOffsets
+#print axioms GovernanceHeadroom.finiteReplacementAllSteps

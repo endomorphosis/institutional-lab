@@ -1,0 +1,36 @@
+{
+  "status": "pass",
+  "python": {
+    "core": 770,
+    "empirical": 39,
+    "native": 5,
+    "total": 814,
+    "optimized_core": 770
+  },
+  "native": {
+    "api_smoke": "pass",
+    "one_tick_differential": 169,
+    "multi_step_differential": 500,
+    "resets": 57,
+    "rejections": 39
+  },
+  "lean": {
+    "version": "4.19.0",
+    "audited_theorems": 336,
+    "regression_examples": 97,
+    "exact_arithmetic_checks": 11027,
+    "build_axiom_audit": "pass"
+  },
+  "initial_attempt": {
+    "status": "PATH-blocked after Python/native success",
+    "reason": "lean not found",
+    "log": "make_test_initial_path_attempt.log"
+  },
+  "successful_logs": [
+    "make_test.log",
+    "optimized_core.log"
+  ],
+  "scientific_source_changes": false,
+  "packaged": false,
+  "uploaded": false
+}

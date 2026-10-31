@@ -1,0 +1,19 @@
+test_actual_single_move_cost_and_public_assets_stay (__main__.HouseholdIndependentAudit.test_actual_single_move_cost_and_public_assets_stay) ... FAIL
+test_family_size_and_custody_no_forced_other_parent (__main__.HouseholdIndependentAudit.test_family_size_and_custody_no_forced_other_parent) ... ok
+test_quote_pure_and_reserves_known_replacement_births (__main__.HouseholdIndependentAudit.test_quote_pure_and_reserves_known_replacement_births) ... ok
+
+======================================================================
+FAIL: test_actual_single_move_cost_and_public_assets_stay (__main__.HouseholdIndependentAudit.test_actual_single_move_cost_and_public_assets_stay)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/f3c063132eda/v17_independent_audit/test_household_admission.py", line 36, in test_actual_single_move_cost_and_public_assets_stay
+    self.assertEqual(w.apply_migration(home,2,False)['reason'],'already_moved_this_tick')
+AssertionError: 'household_membership' != 'already_moved_this_tick'
+- household_membership
++ already_moved_this_tick
+
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.133s
+
+FAILED (failures=1)

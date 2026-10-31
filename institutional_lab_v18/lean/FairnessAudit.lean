@@ -1,0 +1,26 @@
+import Fairness
+
+#print axioms Fairness.exactAssortmentGain
+#print axioms Fairness.invasionThreshold
+#print axioms Fairness.randomMatchingGap
+#print axioms Fairness.noRandomMatchingInvasion
+#print axioms Fairness.costlyRandomMatchingDisadvantage
+#print axioms Fairness.scaleDenominatorsPositive
+#print axioms Fairness.residentFairnessBeatsEthnocentricIff
+#print axioms Fairness.residentFairnessBeatsDefectorIff
+#print axioms Fairness.unconditionalCooperatorInvadesWhenMonitoringCostly
+#print axioms Fairness.defectorInvadesTagCooperators
+#print axioms Fairness.diversityDifference
+#print axioms Fairness.diversityHelpsWhenCoefficientPositive
+#print axioms Fairness.diversityHurtsWhenCoefficientNegative
+#print axioms Fairness.strictAdvantagesProtectAllRationalMixtures
+#print axioms Fairness.strictAdvantagesImplyRationalESS
+#print axioms Fairness.examplesValid
+#print axioms Fairness.randomExamplePayoffs
+#print axioms Fairness.fairnessFailsToInvadeRandomExample
+#print axioms Fairness.establishedFairnessStableWithoutEmergence
+#print axioms Fairness.assortedExamplePayoffs
+#print axioms Fairness.fairnessInvadesAssortedExample
+#print axioms Fairness.assortedFairnessRationalESS
+#print axioms Fairness.profitableDiversionThreshold
+#print axioms Fairness.sufficientAccountability

@@ -1,0 +1,1044 @@
+{
+  "schema": "institutional-lab-v07-human-game-benchmark-1",
+  "warning": "Observed anonymous human allocation data; this is a retrospective same-study game-held-out prediction demonstration, not independent external validation, a causal regime estimate, a genetic estimate, or calibration/validation of the society simulation.",
+  "data_kind": "observed_human_experiment",
+  "source_doi": "10.1371/journal.pone.0165974",
+  "source_sha256": "45ec8aec8286bc5bc4ae9e4e2b4a72c3678a263c527a47a3271bebcc7633e1b9",
+  "normalized_sha256": "48e1085e0ab823875d4173ebeb4810c4ef4bf21070697a004f2f4c508012cdc7",
+  "split_salt": "institutional-lab-v07-game-holdout:",
+  "train_games": [
+    "EG01",
+    "EG02",
+    "EG05",
+    "EI02",
+    "EI03",
+    "EI04",
+    "IG01",
+    "IG02",
+    "IG03",
+    "II01",
+    "II03",
+    "II04"
+  ],
+  "test_games": [
+    "EG03",
+    "EI01",
+    "IG04",
+    "II02"
+  ],
+  "train_participants": 168,
+  "test_participants": 56,
+  "models": {
+    "pooled": {
+      "training_scores": {
+        "n_games": 12,
+        "per_game": {
+          "EG01": {
+            "tokens": 560,
+            "log_loss": 0.9521356243079909,
+            "brier": 0.5674354308566002
+          },
+          "EG02": {
+            "tokens": 560,
+            "log_loss": 0.9558343504274063,
+            "brier": 0.570004437040064
+          },
+          "EG05": {
+            "tokens": 560,
+            "log_loss": 0.9536532379824919,
+            "brier": 0.5669913263964315
+          },
+          "EI02": {
+            "tokens": 560,
+            "log_loss": 1.016598091618531,
+            "brier": 0.6205558490372588
+          },
+          "EI03": {
+            "tokens": 560,
+            "log_loss": 1.123469541051001,
+            "brier": 0.6844261450360689
+          },
+          "EI04": {
+            "tokens": 560,
+            "log_loss": 1.1520160820475414,
+            "brier": 0.7045532141591221
+          },
+          "IG01": {
+            "tokens": 560,
+            "log_loss": 0.9809740089261536,
+            "brier": 0.58335625701839
+          },
+          "IG02": {
+            "tokens": 560,
+            "log_loss": 1.0449768955211542,
+            "brier": 0.6276392089318646
+          },
+          "IG03": {
+            "tokens": 560,
+            "log_loss": 1.0793966241214275,
+            "brier": 0.6523592531298199
+          },
+          "II01": {
+            "tokens": 560,
+            "log_loss": 1.0942048305202843,
+            "brier": 0.6646135613680638
+          },
+          "II03": {
+            "tokens": 560,
+            "log_loss": 1.1825612333949005,
+            "brier": 0.7243562357693725
+          },
+          "II04": {
+            "tokens": 560,
+            "log_loss": 1.1966113644959986,
+            "brier": 0.7309901789495002
+          }
+        },
+        "mean_game_log_loss": 1.0610359903679067,
+        "mean_game_brier": 0.6414400914743797
+      },
+      "test_scores": {
+        "n_games": 4,
+        "per_game": {
+          "EG03": {
+            "tokens": 560,
+            "log_loss": 0.9014913031223024,
+            "brier": 0.5340574745870778
+          },
+          "EI01": {
+            "tokens": 560,
+            "log_loss": 1.015229725235138,
+            "brier": 0.619391402892893
+          },
+          "IG04": {
+            "tokens": 560,
+            "log_loss": 0.9355792823373702,
+            "brier": 0.5570489112331326
+          },
+          "II02": {
+            "tokens": 560,
+            "log_loss": 1.0803785703558508,
+            "brier": 0.6555667922811336
+          }
+        },
+        "mean_game_log_loss": 0.9831697202626654,
+        "mean_game_brier": 0.5915161452485592
+      },
+      "parameters": {
+        "alpha": 1,
+        "pooled": [
+          0.45322028856165403,
+          0.3160791313401755,
+          0.23070058009817046
+        ],
+        "cells": []
+      }
+    },
+    "condition_wave": {
+      "training_scores": {
+        "n_games": 12,
+        "per_game": {
+          "EG01": {
+            "tokens": 560,
+            "log_loss": 0.8600246684438793,
+            "brier": 0.5089082002916288
+          },
+          "EG02": {
+            "tokens": 560,
+            "log_loss": 0.8539242948045408,
+            "brier": 0.5111943359848443
+          },
+          "EG05": {
+            "tokens": 560,
+            "log_loss": 0.8606783079413052,
+            "brier": 0.5027345804011949
+          },
+          "EI02": {
+            "tokens": 560,
+            "log_loss": 0.9497139924090227,
+            "brier": 0.5829792702316002
+          },
+          "EI03": {
+            "tokens": 560,
+            "log_loss": 1.03828208152396,
+            "brier": 0.6378675972438206
+          },
+          "EI04": {
+            "tokens": 560,
+            "log_loss": 1.0948671451657368,
+            "brier": 0.6604655744878156
+          },
+          "IG01": {
+            "tokens": 560,
+            "log_loss": 0.8625833498505917,
+            "brier": 0.5173348820394065
+          },
+          "IG02": {
+            "tokens": 560,
+            "log_loss": 0.9473553665152171,
+            "brier": 0.5753340466175185
+          },
+          "IG03": {
+            "tokens": 560,
+            "log_loss": 1.0235448738777486,
+            "brier": 0.6226398110285458
+          },
+          "II01": {
+            "tokens": 560,
+            "log_loss": 1.038109038504329,
+            "brier": 0.6245640905382361
+          },
+          "II03": {
+            "tokens": 560,
+            "log_loss": 1.0136944460901096,
+            "brier": 0.6139960036543604
+          },
+          "II04": {
+            "tokens": 560,
+            "log_loss": 1.0115633213403021,
+            "brier": 0.6068531465115028
+          }
+        },
+        "mean_game_log_loss": 0.9628617405388953,
+        "mean_game_brier": 0.5804059615858729
+      },
+      "test_scores": {
+        "n_games": 4,
+        "per_game": {
+          "EG03": {
+            "tokens": 560,
+            "log_loss": 0.7223815734170297,
+            "brier": 0.428893451029092
+          },
+          "EI01": {
+            "tokens": 560,
+            "log_loss": 0.9504324317232989,
+            "brier": 0.5859923338641323
+          },
+          "IG04": {
+            "tokens": 560,
+            "log_loss": 0.8572710101060492,
+            "brier": 0.5050541802850206
+          },
+          "II02": {
+            "tokens": 560,
+            "log_loss": 1.039386409617256,
+            "brier": 0.6244178917078272
+          }
+        },
+        "mean_game_log_loss": 0.8923678562159085,
+        "mean_game_brier": 0.536089464221518
+      },
+      "parameters": {
+        "alpha": 1,
+        "pooled": [
+          0.45322028856165403,
+          0.3160791313401755,
+          0.23070058009817046
+        ],
+        "cells": [
+          {
+            "group_condition": "group",
+            "starting_status": "equalstatus",
+            "wave": 1,
+            "probabilities": [
+              0.6548672566371682,
+              0.2831858407079646,
+              0.061946902654867256
+            ]
+          },
+          {
+            "group_condition": "group",
+            "starting_status": "equalstatus",
+            "wave": 2,
+            "probabilities": [
+              0.6312684365781711,
+              0.2831858407079646,
+              0.0855457227138643
+            ]
+          },
+          {
+            "group_condition": "group",
+            "starting_status": "equalstatus",
+            "wave": 3,
+            "probabilities": [
+              0.672566371681416,
+              0.22713864306784662,
+              0.10029498525073746
+            ]
+          },
+          {
+            "group_condition": "group",
+            "starting_status": "equalstatus",
+            "wave": 4,
+            "probabilities": [
+              0.6253687315634219,
+              0.24778761061946902,
+              0.12684365781710916
+            ]
+          },
+          {
+            "group_condition": "group",
+            "starting_status": "equalstatus",
+            "wave": 5,
+            "probabilities": [
+              0.6312684365781711,
+              0.17994100294985252,
+              0.1887905604719764
+            ]
+          },
+          {
+            "group_condition": "group",
+            "starting_status": "highstatus",
+            "wave": 1,
+            "probabilities": [
+              0.42105263157894735,
+              0.52046783625731,
+              0.05847953216374269
+            ]
+          },
+          {
+            "group_condition": "group",
+            "starting_status": "highstatus",
+            "wave": 2,
+            "probabilities": [
+              0.5029239766081871,
+              0.38011695906432746,
+              0.11695906432748537
+            ]
+          },
+          {
+            "group_condition": "group",
+            "starting_status": "highstatus",
+            "wave": 3,
+            "probabilities": [
+              0.543859649122807,
+              0.30409356725146197,
+              0.15204678362573099
+            ]
+          },
+          {
+            "group_condition": "group",
+            "starting_status": "highstatus",
+            "wave": 4,
+            "probabilities": [
+              0.49707602339181284,
+              0.21052631578947367,
+              0.29239766081871343
+            ]
+          },
+          {
+            "group_condition": "group",
+            "starting_status": "highstatus",
+            "wave": 5,
+            "probabilities": [
+              0.4327485380116959,
+              0.2046783625730994,
+              0.36257309941520466
+            ]
+          },
+          {
+            "group_condition": "group",
+            "starting_status": "lowstatus",
+            "wave": 1,
+            "probabilities": [
+              0.672514619883041,
+              0.18128654970760233,
+              0.14619883040935672
+            ]
+          },
+          {
+            "group_condition": "group",
+            "starting_status": "lowstatus",
+            "wave": 2,
+            "probabilities": [
+              0.5555555555555556,
+              0.2046783625730994,
+              0.23976608187134502
+            ]
+          },
+          {
+            "group_condition": "group",
+            "starting_status": "lowstatus",
+            "wave": 3,
+            "probabilities": [
+              0.5789473684210527,
+              0.12280701754385964,
+              0.2982456140350877
+            ]
+          },
+          {
+            "group_condition": "group",
+            "starting_status": "lowstatus",
+            "wave": 4,
+            "probabilities": [
+              0.5672514619883041,
+              0.08771929824561403,
+              0.34502923976608185
+            ]
+          },
+          {
+            "group_condition": "group",
+            "starting_status": "lowstatus",
+            "wave": 5,
+            "probabilities": [
+              0.52046783625731,
+              0.08187134502923976,
+              0.39766081871345027
+            ]
+          },
+          {
+            "group_condition": "individual",
+            "starting_status": "equalstatus",
+            "wave": 1,
+            "probabilities": [
+              0.41887905604719766,
+              0.5221238938053098,
+              0.058997050147492625
+            ]
+          },
+          {
+            "group_condition": "individual",
+            "starting_status": "equalstatus",
+            "wave": 2,
+            "probabilities": [
+              0.34513274336283184,
+              0.4808259587020649,
+              0.17404129793510326
+            ]
+          },
+          {
+            "group_condition": "individual",
+            "starting_status": "equalstatus",
+            "wave": 3,
+            "probabilities": [
+              0.35103244837758113,
+              0.4218289085545723,
+              0.22713864306784662
+            ]
+          },
+          {
+            "group_condition": "individual",
+            "starting_status": "equalstatus",
+            "wave": 4,
+            "probabilities": [
+              0.32448377581120946,
+              0.3805309734513274,
+              0.2949852507374631
+            ]
+          },
+          {
+            "group_condition": "individual",
+            "starting_status": "equalstatus",
+            "wave": 5,
+            "probabilities": [
+              0.2743362831858407,
+              0.3775811209439528,
+              0.3480825958702065
+            ]
+          },
+          {
+            "group_condition": "individual",
+            "starting_status": "highstatus",
+            "wave": 1,
+            "probabilities": [
+              0.29239766081871343,
+              0.5789473684210527,
+              0.1286549707602339
+            ]
+          },
+          {
+            "group_condition": "individual",
+            "starting_status": "highstatus",
+            "wave": 2,
+            "probabilities": [
+              0.2046783625730994,
+              0.49707602339181284,
+              0.2982456140350877
+            ]
+          },
+          {
+            "group_condition": "individual",
+            "starting_status": "highstatus",
+            "wave": 3,
+            "probabilities": [
+              0.15204678362573099,
+              0.4678362573099415,
+              0.38011695906432746
+            ]
+          },
+          {
+            "group_condition": "individual",
+            "starting_status": "highstatus",
+            "wave": 4,
+            "probabilities": [
+              0.21637426900584794,
+              0.3391812865497076,
+              0.4444444444444444
+            ]
+          },
+          {
+            "group_condition": "individual",
+            "starting_status": "highstatus",
+            "wave": 5,
+            "probabilities": [
+              0.14035087719298245,
+              0.25146198830409355,
+              0.6081871345029239
+            ]
+          },
+          {
+            "group_condition": "individual",
+            "starting_status": "lowstatus",
+            "wave": 1,
+            "probabilities": [
+              0.543859649122807,
+              0.29239766081871343,
+              0.16374269005847952
+            ]
+          },
+          {
+            "group_condition": "individual",
+            "starting_status": "lowstatus",
+            "wave": 2,
+            "probabilities": [
+              0.4327485380116959,
+              0.2982456140350877,
+              0.26900584795321636
+            ]
+          },
+          {
+            "group_condition": "individual",
+            "starting_status": "lowstatus",
+            "wave": 3,
+            "probabilities": [
+              0.3742690058479532,
+              0.2807017543859649,
+              0.34502923976608185
+            ]
+          },
+          {
+            "group_condition": "individual",
+            "starting_status": "lowstatus",
+            "wave": 4,
+            "probabilities": [
+              0.30409356725146197,
+              0.32748538011695905,
+              0.3684210526315789
+            ]
+          },
+          {
+            "group_condition": "individual",
+            "starting_status": "lowstatus",
+            "wave": 5,
+            "probabilities": [
+              0.2631578947368421,
+              0.21637426900584794,
+              0.52046783625731
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "test_log_loss_condition_wave_minus_pooled": -0.09080186404675683,
+  "all_observed_descriptive": [
+    {
+      "n_games": 16,
+      "participant_waves": 1120,
+      "tokens": 8960,
+      "ingroup_count": 4280,
+      "outgroup_count": 2917,
+      "self_count": 1763,
+      "ingroup_share_all_tokens": 0.47767857142857145,
+      "outgroup_share_all_tokens": 0.3255580357142857,
+      "self_share_all_tokens": 0.19676339285714287,
+      "ingroup_share_nonself_tokens": 0.594692232874809,
+      "all_self_waves": 63
+    }
+  ],
+  "condition_status_wave_descriptive": [
+    {
+      "group_condition": "group",
+      "starting_status": "equalstatus",
+      "wave": 1,
+      "n_games": 4,
+      "participant_waves": 56,
+      "tokens": 448,
+      "ingroup_count": 301,
+      "outgroup_count": 127,
+      "self_count": 20,
+      "ingroup_share_all_tokens": 0.671875,
+      "outgroup_share_all_tokens": 0.28348214285714285,
+      "self_share_all_tokens": 0.044642857142857144,
+      "ingroup_share_nonself_tokens": 0.7032710280373832,
+      "all_self_waves": 0
+    },
+    {
+      "group_condition": "group",
+      "starting_status": "equalstatus",
+      "wave": 2,
+      "n_games": 4,
+      "participant_waves": 56,
+      "tokens": 448,
+      "ingroup_count": 288,
+      "outgroup_count": 131,
+      "self_count": 29,
+      "ingroup_share_all_tokens": 0.6428571428571429,
+      "outgroup_share_all_tokens": 0.2924107142857143,
+      "self_share_all_tokens": 0.06473214285714286,
+      "ingroup_share_nonself_tokens": 0.6873508353221957,
+      "all_self_waves": 0
+    },
+    {
+      "group_condition": "group",
+      "starting_status": "equalstatus",
+      "wave": 3,
+      "n_games": 4,
+      "participant_waves": 56,
+      "tokens": 448,
+      "ingroup_count": 311,
+      "outgroup_count": 104,
+      "self_count": 33,
+      "ingroup_share_all_tokens": 0.6941964285714286,
+      "outgroup_share_all_tokens": 0.23214285714285715,
+      "self_share_all_tokens": 0.07366071428571429,
+      "ingroup_share_nonself_tokens": 0.7493975903614458,
+      "all_self_waves": 1
+    },
+    {
+      "group_condition": "group",
+      "starting_status": "equalstatus",
+      "wave": 4,
+      "n_games": 4,
+      "participant_waves": 56,
+      "tokens": 448,
+      "ingroup_count": 289,
+      "outgroup_count": 111,
+      "self_count": 48,
+      "ingroup_share_all_tokens": 0.6450892857142857,
+      "outgroup_share_all_tokens": 0.24776785714285715,
+      "self_share_all_tokens": 0.10714285714285714,
+      "ingroup_share_nonself_tokens": 0.7225,
+      "all_self_waves": 0
+    },
+    {
+      "group_condition": "group",
+      "starting_status": "equalstatus",
+      "wave": 5,
+      "n_games": 4,
+      "participant_waves": 56,
+      "tokens": 448,
+      "ingroup_count": 298,
+      "outgroup_count": 79,
+      "self_count": 71,
+      "ingroup_share_all_tokens": 0.6651785714285714,
+      "outgroup_share_all_tokens": 0.17633928571428573,
+      "self_share_all_tokens": 0.15848214285714285,
+      "ingroup_share_nonself_tokens": 0.7904509283819628,
+      "all_self_waves": 3
+    },
+    {
+      "group_condition": "group",
+      "starting_status": "highstatus",
+      "wave": 1,
+      "n_games": 4,
+      "participant_waves": 28,
+      "tokens": 224,
+      "ingroup_count": 90,
+      "outgroup_count": 125,
+      "self_count": 9,
+      "ingroup_share_all_tokens": 0.4017857142857143,
+      "outgroup_share_all_tokens": 0.5580357142857143,
+      "self_share_all_tokens": 0.04017857142857143,
+      "ingroup_share_nonself_tokens": 0.4186046511627907,
+      "all_self_waves": 0
+    },
+    {
+      "group_condition": "group",
+      "starting_status": "highstatus",
+      "wave": 2,
+      "n_games": 4,
+      "participant_waves": 28,
+      "tokens": 224,
+      "ingroup_count": 111,
+      "outgroup_count": 94,
+      "self_count": 19,
+      "ingroup_share_all_tokens": 0.4955357142857143,
+      "outgroup_share_all_tokens": 0.41964285714285715,
+      "self_share_all_tokens": 0.08482142857142858,
+      "ingroup_share_nonself_tokens": 0.5414634146341464,
+      "all_self_waves": 0
+    },
+    {
+      "group_condition": "group",
+      "starting_status": "highstatus",
+      "wave": 3,
+      "n_games": 4,
+      "participant_waves": 28,
+      "tokens": 224,
+      "ingroup_count": 130,
+      "outgroup_count": 69,
+      "self_count": 25,
+      "ingroup_share_all_tokens": 0.5803571428571429,
+      "outgroup_share_all_tokens": 0.3080357142857143,
+      "self_share_all_tokens": 0.11160714285714286,
+      "ingroup_share_nonself_tokens": 0.6532663316582915,
+      "all_self_waves": 0
+    },
+    {
+      "group_condition": "group",
+      "starting_status": "highstatus",
+      "wave": 4,
+      "n_games": 4,
+      "participant_waves": 28,
+      "tokens": 224,
+      "ingroup_count": 129,
+      "outgroup_count": 46,
+      "self_count": 49,
+      "ingroup_share_all_tokens": 0.5758928571428571,
+      "outgroup_share_all_tokens": 0.20535714285714285,
+      "self_share_all_tokens": 0.21875,
+      "ingroup_share_nonself_tokens": 0.7371428571428571,
+      "all_self_waves": 2
+    },
+    {
+      "group_condition": "group",
+      "starting_status": "highstatus",
+      "wave": 5,
+      "n_games": 4,
+      "participant_waves": 28,
+      "tokens": 224,
+      "ingroup_count": 113,
+      "outgroup_count": 49,
+      "self_count": 62,
+      "ingroup_share_all_tokens": 0.5044642857142857,
+      "outgroup_share_all_tokens": 0.21875,
+      "self_share_all_tokens": 0.2767857142857143,
+      "ingroup_share_nonself_tokens": 0.6975308641975309,
+      "all_self_waves": 5
+    },
+    {
+      "group_condition": "group",
+      "starting_status": "lowstatus",
+      "wave": 1,
+      "n_games": 4,
+      "participant_waves": 28,
+      "tokens": 224,
+      "ingroup_count": 157,
+      "outgroup_count": 39,
+      "self_count": 28,
+      "ingroup_share_all_tokens": 0.7008928571428571,
+      "outgroup_share_all_tokens": 0.17410714285714285,
+      "self_share_all_tokens": 0.125,
+      "ingroup_share_nonself_tokens": 0.8010204081632653,
+      "all_self_waves": 1
+    },
+    {
+      "group_condition": "group",
+      "starting_status": "lowstatus",
+      "wave": 2,
+      "n_games": 4,
+      "participant_waves": 28,
+      "tokens": 224,
+      "ingroup_count": 138,
+      "outgroup_count": 40,
+      "self_count": 46,
+      "ingroup_share_all_tokens": 0.6160714285714286,
+      "outgroup_share_all_tokens": 0.17857142857142858,
+      "self_share_all_tokens": 0.20535714285714285,
+      "ingroup_share_nonself_tokens": 0.7752808988764045,
+      "all_self_waves": 2
+    },
+    {
+      "group_condition": "group",
+      "starting_status": "lowstatus",
+      "wave": 3,
+      "n_games": 4,
+      "participant_waves": 28,
+      "tokens": 224,
+      "ingroup_count": 138,
+      "outgroup_count": 26,
+      "self_count": 60,
+      "ingroup_share_all_tokens": 0.6160714285714286,
+      "outgroup_share_all_tokens": 0.11607142857142858,
+      "self_share_all_tokens": 0.26785714285714285,
+      "ingroup_share_nonself_tokens": 0.8414634146341463,
+      "all_self_waves": 4
+    },
+    {
+      "group_condition": "group",
+      "starting_status": "lowstatus",
+      "wave": 4,
+      "n_games": 4,
+      "participant_waves": 28,
+      "tokens": 224,
+      "ingroup_count": 135,
+      "outgroup_count": 22,
+      "self_count": 67,
+      "ingroup_share_all_tokens": 0.6026785714285714,
+      "outgroup_share_all_tokens": 0.09821428571428571,
+      "self_share_all_tokens": 0.29910714285714285,
+      "ingroup_share_nonself_tokens": 0.8598726114649682,
+      "all_self_waves": 4
+    },
+    {
+      "group_condition": "group",
+      "starting_status": "lowstatus",
+      "wave": 5,
+      "n_games": 4,
+      "participant_waves": 28,
+      "tokens": 224,
+      "ingroup_count": 124,
+      "outgroup_count": 24,
+      "self_count": 76,
+      "ingroup_share_all_tokens": 0.5535714285714286,
+      "outgroup_share_all_tokens": 0.10714285714285714,
+      "self_share_all_tokens": 0.3392857142857143,
+      "ingroup_share_nonself_tokens": 0.8378378378378378,
+      "all_self_waves": 7
+    },
+    {
+      "group_condition": "individual",
+      "starting_status": "equalstatus",
+      "wave": 1,
+      "n_games": 4,
+      "participant_waves": 56,
+      "tokens": 448,
+      "ingroup_count": 187,
+      "outgroup_count": 241,
+      "self_count": 20,
+      "ingroup_share_all_tokens": 0.4174107142857143,
+      "outgroup_share_all_tokens": 0.5379464285714286,
+      "self_share_all_tokens": 0.044642857142857144,
+      "ingroup_share_nonself_tokens": 0.4369158878504673,
+      "all_self_waves": 0
+    },
+    {
+      "group_condition": "individual",
+      "starting_status": "equalstatus",
+      "wave": 2,
+      "n_games": 4,
+      "participant_waves": 56,
+      "tokens": 448,
+      "ingroup_count": 174,
+      "outgroup_count": 216,
+      "self_count": 58,
+      "ingroup_share_all_tokens": 0.38839285714285715,
+      "outgroup_share_all_tokens": 0.48214285714285715,
+      "self_share_all_tokens": 0.12946428571428573,
+      "ingroup_share_nonself_tokens": 0.4461538461538462,
+      "all_self_waves": 0
+    },
+    {
+      "group_condition": "individual",
+      "starting_status": "equalstatus",
+      "wave": 3,
+      "n_games": 4,
+      "participant_waves": 56,
+      "tokens": 448,
+      "ingroup_count": 181,
+      "outgroup_count": 190,
+      "self_count": 77,
+      "ingroup_share_all_tokens": 0.40401785714285715,
+      "outgroup_share_all_tokens": 0.42410714285714285,
+      "self_share_all_tokens": 0.171875,
+      "ingroup_share_nonself_tokens": 0.48787061994609165,
+      "all_self_waves": 2
+    },
+    {
+      "group_condition": "individual",
+      "starting_status": "equalstatus",
+      "wave": 4,
+      "n_games": 4,
+      "participant_waves": 56,
+      "tokens": 448,
+      "ingroup_count": 143,
+      "outgroup_count": 195,
+      "self_count": 110,
+      "ingroup_share_all_tokens": 0.31919642857142855,
+      "outgroup_share_all_tokens": 0.43526785714285715,
+      "self_share_all_tokens": 0.24553571428571427,
+      "ingroup_share_nonself_tokens": 0.4230769230769231,
+      "all_self_waves": 4
+    },
+    {
+      "group_condition": "individual",
+      "starting_status": "equalstatus",
+      "wave": 5,
+      "n_games": 4,
+      "participant_waves": 56,
+      "tokens": 448,
+      "ingroup_count": 125,
+      "outgroup_count": 194,
+      "self_count": 129,
+      "ingroup_share_all_tokens": 0.27901785714285715,
+      "outgroup_share_all_tokens": 0.4330357142857143,
+      "self_share_all_tokens": 0.28794642857142855,
+      "ingroup_share_nonself_tokens": 0.39184952978056425,
+      "all_self_waves": 6
+    },
+    {
+      "group_condition": "individual",
+      "starting_status": "highstatus",
+      "wave": 1,
+      "n_games": 4,
+      "participant_waves": 28,
+      "tokens": 224,
+      "ingroup_count": 70,
+      "outgroup_count": 129,
+      "self_count": 25,
+      "ingroup_share_all_tokens": 0.3125,
+      "outgroup_share_all_tokens": 0.5758928571428571,
+      "self_share_all_tokens": 0.11160714285714286,
+      "ingroup_share_nonself_tokens": 0.35175879396984927,
+      "all_self_waves": 1
+    },
+    {
+      "group_condition": "individual",
+      "starting_status": "highstatus",
+      "wave": 2,
+      "n_games": 4,
+      "participant_waves": 28,
+      "tokens": 224,
+      "ingroup_count": 52,
+      "outgroup_count": 115,
+      "self_count": 57,
+      "ingroup_share_all_tokens": 0.23214285714285715,
+      "outgroup_share_all_tokens": 0.5133928571428571,
+      "self_share_all_tokens": 0.2544642857142857,
+      "ingroup_share_nonself_tokens": 0.31137724550898205,
+      "all_self_waves": 2
+    },
+    {
+      "group_condition": "individual",
+      "starting_status": "highstatus",
+      "wave": 3,
+      "n_games": 4,
+      "participant_waves": 28,
+      "tokens": 224,
+      "ingroup_count": 40,
+      "outgroup_count": 111,
+      "self_count": 73,
+      "ingroup_share_all_tokens": 0.17857142857142858,
+      "outgroup_share_all_tokens": 0.4955357142857143,
+      "self_share_all_tokens": 0.32589285714285715,
+      "ingroup_share_nonself_tokens": 0.26490066225165565,
+      "all_self_waves": 2
+    },
+    {
+      "group_condition": "individual",
+      "starting_status": "highstatus",
+      "wave": 4,
+      "n_games": 4,
+      "participant_waves": 28,
+      "tokens": 224,
+      "ingroup_count": 55,
+      "outgroup_count": 79,
+      "self_count": 90,
+      "ingroup_share_all_tokens": 0.24553571428571427,
+      "outgroup_share_all_tokens": 0.35267857142857145,
+      "self_share_all_tokens": 0.4017857142857143,
+      "ingroup_share_nonself_tokens": 0.41044776119402987,
+      "all_self_waves": 0
+    },
+    {
+      "group_condition": "individual",
+      "starting_status": "highstatus",
+      "wave": 5,
+      "n_games": 4,
+      "participant_waves": 28,
+      "tokens": 224,
+      "ingroup_count": 40,
+      "outgroup_count": 60,
+      "self_count": 124,
+      "ingroup_share_all_tokens": 0.17857142857142858,
+      "outgroup_share_all_tokens": 0.26785714285714285,
+      "self_share_all_tokens": 0.5535714285714286,
+      "ingroup_share_nonself_tokens": 0.4,
+      "all_self_waves": 6
+    },
+    {
+      "group_condition": "individual",
+      "starting_status": "lowstatus",
+      "wave": 1,
+      "n_games": 4,
+      "participant_waves": 28,
+      "tokens": 224,
+      "ingroup_count": 134,
+      "outgroup_count": 60,
+      "self_count": 30,
+      "ingroup_share_all_tokens": 0.5982142857142857,
+      "outgroup_share_all_tokens": 0.26785714285714285,
+      "self_share_all_tokens": 0.13392857142857142,
+      "ingroup_share_nonself_tokens": 0.6907216494845361,
+      "all_self_waves": 1
+    },
+    {
+      "group_condition": "individual",
+      "starting_status": "lowstatus",
+      "wave": 2,
+      "n_games": 4,
+      "participant_waves": 28,
+      "tokens": 224,
+      "ingroup_count": 109,
+      "outgroup_count": 61,
+      "self_count": 54,
+      "ingroup_share_all_tokens": 0.48660714285714285,
+      "outgroup_share_all_tokens": 0.27232142857142855,
+      "self_share_all_tokens": 0.24107142857142858,
+      "ingroup_share_nonself_tokens": 0.6411764705882353,
+      "all_self_waves": 2
+    },
+    {
+      "group_condition": "individual",
+      "starting_status": "lowstatus",
+      "wave": 3,
+      "n_games": 4,
+      "participant_waves": 28,
+      "tokens": 224,
+      "ingroup_count": 94,
+      "outgroup_count": 61,
+      "self_count": 69,
+      "ingroup_share_all_tokens": 0.41964285714285715,
+      "outgroup_share_all_tokens": 0.27232142857142855,
+      "self_share_all_tokens": 0.3080357142857143,
+      "ingroup_share_nonself_tokens": 0.6064516129032258,
+      "all_self_waves": 1
+    },
+    {
+      "group_condition": "individual",
+      "starting_status": "lowstatus",
+      "wave": 4,
+      "n_games": 4,
+      "participant_waves": 28,
+      "tokens": 224,
+      "ingroup_count": 70,
+      "outgroup_count": 68,
+      "self_count": 86,
+      "ingroup_share_all_tokens": 0.3125,
+      "outgroup_share_all_tokens": 0.30357142857142855,
+      "self_share_all_tokens": 0.38392857142857145,
+      "ingroup_share_nonself_tokens": 0.5072463768115942,
+      "all_self_waves": 2
+    },
+    {
+      "group_condition": "individual",
+      "starting_status": "lowstatus",
+      "wave": 5,
+      "n_games": 4,
+      "participant_waves": 28,
+      "tokens": 224,
+      "ingroup_count": 54,
+      "outgroup_count": 51,
+      "self_count": 119,
+      "ingroup_share_all_tokens": 0.24107142857142858,
+      "outgroup_share_all_tokens": 0.22767857142857142,
+      "self_share_all_tokens": 0.53125,
+      "ingroup_share_nonself_tokens": 0.5142857142857142,
+      "all_self_waves": 5
+    }
+  ],
+  "uncertainty": "Four held-out games; game scores shown, no independent-token SE or causal p-value.",
+  "simulation_parameters_updated": false
+}

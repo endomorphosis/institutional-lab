@@ -1,0 +1,12 @@
+import RecruitmentAccounting
+#print axioms RecruitmentAccounting.cohortPartition
+#print axioms RecruitmentAccounting.endpointPartitions
+#print axioms RecruitmentAccounting.recruitmentBoundAndMaturityGap
+#print axioms RecruitmentAccounting.maturationDoesNotImplyRecruitment
+#print axioms RecruitmentAccounting.unfedMaturityThreshold
+#print axioms RecruitmentAccounting.juvenileFundingGap
+#print axioms RecruitmentAccounting.transferAndBirthLedger
+#print axioms RecruitmentAccounting.lowerReserveExpandsLocalFeasibleSet
+#print axioms RecruitmentAccounting.freeBondDoesNotFundBirth
+#print axioms RecruitmentAccounting.bondPaymentLeavesBirthThreshold
+#print axioms RecruitmentAccounting.biparentalCreditGuard

@@ -1,0 +1,26 @@
+import Conflict
+
+#print axioms Conflict.theftTransferConservesTotal
+#print axioms Conflict.conflictLedgerIdentity
+#print axioms Conflict.nonnegativeConflictCostsCannotIncreaseTotal
+#print axioms Conflict.positiveConflictCostsStrictlyReduceTotal
+#print axioms Conflict.feasibleConflictPreservesNonnegativeStocks
+#print axioms Conflict.raidProfitableIffExpectedLootExceedsCosts
+#print axioms Conflict.raidDeterredIffExpectedCostsCoverLoot
+#print axioms Conflict.noLootRaidNotProfitable
+#print axioms Conflict.reducingSuccessChangesReturn
+#print axioms Conflict.lowerSuccessCannotHelpRaider
+#print axioms Conflict.defenseWorthCostIffAvoidedLossExceedsCost
+#print axioms Conflict.costlyIneffectiveDefenseHasNegativeReturn
+#print axioms Conflict.mimicPayoffGap
+#print axioms Conflict.mimicAdvantageIffSavedCostsExceedDetection
+#print axioms Conflict.unlinkedUnverifiedMimicHasHigherPayoff
+#print axioms Conflict.verificationBlocksMimicUnderExplicitBound
+#print axioms Conflict.verificationReversesMimicUnderStrictBound
+#print axioms Conflict.nondiscriminatingVerificationCannotBlockCheaperMimic
+#print axioms Conflict.verificationCanReverseUnlinkedMimicAdvantage
+#print axioms Conflict.preyNondeclineIffExtractionWithinRegeneration
+#print axioms Conflict.predationJointResourceBalance
+#print axioms Conflict.sustainableProfitableExtractionRequiresRegenerationAboveCost
+#print axioms Conflict.profitablePredationCanDepletePrey
+#print axioms Conflict.boundedExtractionPreservesNonnegativePrey

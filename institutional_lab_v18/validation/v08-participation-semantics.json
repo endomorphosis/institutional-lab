@@ -1,0 +1,55 @@
+{
+  "status": "passed",
+  "checks": {
+    "contest_grid": 660,
+    "bernoulli_binomial_equalities": 1120,
+    "valid_actor_forecasts": 423,
+    "whole_state_purity_checks": 423,
+    "signed_benefit_forecasts": 3,
+    "affordability_fine_cases": 21,
+    "guard_offer_counterfactuals": 78,
+    "positive_guard_reform_values": 60,
+    "positive_guard_joining_options": 30,
+    "unavailable_guard_joining_options": 30,
+    "guard_offer_refusals": 60,
+    "paid_guard_forecasts": 12,
+    "rejected_input_purity_checks": 11,
+    "mobilization_actor_exclusions": 3
+  },
+  "max_absolute_float_error": 1.7763568394002505e-15,
+  "probability_grid": [
+    "0",
+    "1/8",
+    "1/4",
+    "1/2",
+    "3/4",
+    "7/8",
+    "1"
+  ],
+  "enumerated_other_count_range": [
+    0,
+    7
+  ],
+  "engine_source_sha256": "09561b4414acd78d99647fa74d52c07ce06ede8b36226e6b0cd4a058a1253cfa",
+  "public_forecast_domain_probes": {
+    "child": "rejected",
+    "incumbent": "rejected",
+    "duplicate_peers": "rejected",
+    "self_peer": "rejected",
+    "child_peer": "rejected",
+    "outsider_peer": "rejected",
+    "excess_guards": "rejected",
+    "invalid_society": "rejected",
+    "invalid_person": "rejected",
+    "boolean_guards": "rejected",
+    "negative_guards": "rejected"
+  },
+  "exact_relation": "Finite independent Fraction enumeration matches binomial participation forecasts on valid adult-opposition fixtures; net equals U(join)-U(abstain) with zero abstention sanction/selective increment.",
+  "limits": [
+    "The q in this script is a Bernoulli belief, not the positive probability denominator called scale in Lean.",
+    "Float agreement uses 1e-12 tolerance; this is not source refinement or a whole stochastic-kernel proof.",
+    "Guard response is a declared heuristic: defense is evaluated at mean support, not the expectation of the nonlinear contest over support; the joining option is evaluated separately.",
+    "Participation fixtures pass peer lists explicitly excluding fixed guard identities; paid-guard fixtures separately verify payment. The public forecast receives only a guard count and cannot itself infer/filter guard IDs; no guarantee is claimed for arbitrary callers or inputs.",
+    "No equilibrium learning, objective belief calibration, regime-collapse, fixation, ESS or empirical political inference is established."
+  ]
+}

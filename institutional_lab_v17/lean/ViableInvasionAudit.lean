@@ -1,0 +1,27 @@
+import ViableInvasion
+#print axioms ViableInvasion.populationReplacementIff
+#print axioms ViableInvasion.closedPopulationDeclines
+#print axioms ViableInvasion.migrationCanMaskReplacementFailure
+#print axioms ViableInvasion.positivePopulationDoesNotImplyReplacement
+#print axioms ViableInvasion.twoStageWeightedDrift
+#print axioms ViableInvasion.twoStageReplacementThreshold
+#print axioms ViableInvasion.twoStagePositiveDrift
+#print axioms ViableInvasion.twoStageNegativeDrift
+#print axioms ViableInvasion.twoStageBoundaryDrift
+#print axioms ViableInvasion.positiveFixedPointRequiresBoundary
+#print axioms ViableInvasion.weightedPopulationPositive
+#print axioms ViableInvasion.projectionIsMonotone
+#print axioms ViableInvasion.allCostsFeasibleIff
+#print axioms ViableInvasion.bondCostsCanBreakFeasibility
+#print axioms ViableInvasion.increasedFoodCostCannotImproveBudget
+#print axioms ViableInvasion.renewableBudgetFailure
+#print axioms ViableInvasion.occupiedGroupBudgetNondepletion
+#print axioms ViableInvasion.populationRetentionScreenAllowsDecline
+#print axioms ViableInvasion.trueControlPreservesPhysicalState
+#print axioms ViableInvasion.sameActualRegimeMatchesControl
+#print axioms ViableInvasion.restorationDiffersWhenRegimeChanged
+#print axioms ViableInvasion.interventionKeepsBudgetAndPopulation
+#print axioms ViableInvasion.equalMixtureTiesAgainstResident
+#print axioms ViableInvasion.equalMixtureViolatesESSSecondCondition
+#print axioms ViableInvasion.pureTieChecksCanMissMixedMutant
+#print axioms ViableInvasion.strictPureAdvantagesProtectTwoWayMixture

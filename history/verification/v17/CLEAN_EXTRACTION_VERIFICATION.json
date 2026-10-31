@@ -1,0 +1,43 @@
+{
+  "status": "passed",
+  "archive": {
+    "name": "institutional_lab_v0_17_update.zip",
+    "members": 1881,
+    "bytes": 13216561,
+    "sha256": "3171039922082ea31fc5dca0b5f292379a17d6f82bcad3a4ec8148b988675910"
+  },
+  "extracted_payload_files": 1880,
+  "all_present_manifest_hashes_match": true,
+  "frozen_source_hashes_verified": 157,
+  "initial_worlds_verified": 2,
+  "tick_zero_only": true,
+  "heldout_transitions_executed": 0,
+  "initial_states": [
+    {
+      "seed": 17001,
+      "tick": 0,
+      "state_hash": "905a077ffa0c216c0f11fd796ddfb0804c8ce7feac1fb796cae6cba0152d10ea"
+    },
+    {
+      "seed": 17002,
+      "tick": 0,
+      "state_hash": "ec4fff24ccca1b221959881149ae67faaa3916e137800575b790bc6a92d436d3"
+    }
+  ],
+  "make_test": {
+    "command": "PATH=/tmp/lean-4.19.0-linux/bin:$PATH PYTHONDONTWRITEBYTECODE=1 make test",
+    "exit_code": 0,
+    "log": "clean_make_test.log",
+    "log_sha256": "0f068a5d38d4e64909e8044038805a9dca230c07b3af9cdc93525873eef4c0fb"
+  },
+  "source_payload_unchanged_after_tests": true,
+  "historical_test_support_members": {
+    "institutional_lab_v14/institutional_lab/circular_recruitment.py": {
+      "source_path": "validation/v17_release_documentation/historical_test_fixture/circular_recruitment.py",
+      "sha256": "f42790ae5de5bf911960261375eb9e320f38c6a8882bf98ae488204ae4a5dad7",
+      "bytes": 21463,
+      "purpose": "Frozen disabled-v14 parity test imports this historical sibling; exact module only, not full v14 release."
+    }
+  },
+  "support_payload_unchanged_after_tests": true
+}

@@ -1,0 +1,829 @@
+{
+  "schema": "institutional-lab/viable-invasion/v1",
+  "stage": 1,
+  "attempt_status": "corrected accounting replay of same384conditions; not an independent new sample",
+  "original_bundle_sha256": "a516fda954b8a477588406445bc42ae4e1483e3edc402387bb6f1b6541535968",
+  "correction_note": "Escrow-inclusive food accounting and matching72tick heldoutburn were requested before original outcomes were exposed during terminal-status inspection. Original completed attempt retained separately. No profile, diagnostic physical parameter, seed, or selection-order changes.",
+  "frozen_utc": "2026-10-30T05:02:20.517040+00:00",
+  "provenance": {
+    "files_sha256": {
+      "institutional_lab/__init__.py": "407dab817167db91734ade5302702900346d191833e3ead98f6fed6445b30e81",
+      "institutional_lab/viable_invasion_experiments.py": "b6c273926606858ca3f338aa8c690bcbd0a3a49b3fcc6065facb4765182860b2",
+      "institutional_lab/viability_baselines.py": "530191e4ba84a5cae56599c940aaa83ab73fdfd6b805977e8e25482dafc7dd1d",
+      "institutional_lab/reproductive_ecology.py": "d34eebee2913d858cf5ab8440dc49dc863cb1c42dd31928e933260a598f20636",
+      "institutional_lab/reproductive_ecology_experiments.py": "f8934d60bc68fbf63ce7f9e947fa8f681e2b98bae183cdb76991f771bfaa8231",
+      "institutional_lab/social_genetics.py": "223deaa90ad96c29b03d8f13ecd06f99a22e2da128c8ac85d3b8d9403ea11124",
+      "institutional_lab/resistance.py": "09561b4414acd78d99647fa74d52c07ce06ede8b36226e6b0cd4a058a1253cfa",
+      "institutional_lab/coevolution.py": "d099068da1a90afb4b074bbaf2191fb699e5c7cbe3da1562d5dcba27feb27248",
+      "institutional_lab/strategic.py": "9795d8a178a7729ef23e1f96cd0dea814404eb208259af392071a3f15a4d9309",
+      "institutional_lab/conflict.py": "cc8399cc499b050de8cfa184261156b48507b7dfe7ac05c4c57c24dcb2ad265c",
+      "institutional_lab/multilevel.py": "887eb7c440ac9bdfdceb7d5f35c7a27e72b483b603706c2510be95c2a8a753e7",
+      "institutional_lab/coevolution_experiments.py": "b9f407f735ce158f79faf57071bf9eacac9b1a59bb2e39d349429dd76121b1e1",
+      "institutional_lab/conflict_experiments.py": "e41775a93e7b9cc62f018a62de9bf8b2acc5adda755509e1eaa95d9c0991493b",
+      "institutional_lab/strategic_experiments.py": "3cb80e78abfc955f79f742a544b4aa8dae94a6a59578c444cd666ddb85e9e530",
+      "institutional_lab/stress_experiments.py": "373b8a879b2e41e409f5386d52ddaeb2944d03d755f0363b6c8405fbcb53da5e",
+      "docs/VIABLE_INVASION_EXPERIMENTS.md": "756fb040d82c740b53865f3419134dec103245f6355aab61876f1fb26036d46f",
+      "tests/test_viable_invasion_experiments.py": "9495fd8468d9431eba21e44bd88e8300aa4697f52143f4bffdc63186559719ae",
+      "tests/test_viability_baselines.py": "217f722e91af8a0e03910b8575a466c9558f2267abafce3b7a1df69febb2dd95",
+      "tests/test_viable_invasion_audit.py": "1ea04f36b94fc0e6dade87542e0d7e2dea44328a696b7467394f78f0258edd3b"
+    },
+    "combined_sha256": "d051cd0760ab566db4f7aec3967da7ffd8ddaf8d17d5626a012c2a1a2d19af65"
+  },
+  "python_version": "3.12.14",
+  "profiles": [
+    {
+      "profile_id": "full_bond1_age12",
+      "overrides": {
+        "initial_minerals": 0,
+        "bond_maintenance_cost": 1,
+        "maximum_age": 12
+      }
+    },
+    {
+      "profile_id": "full_bond1_age24",
+      "overrides": {
+        "initial_minerals": 0,
+        "bond_maintenance_cost": 1,
+        "maximum_age": 24
+      }
+    },
+    {
+      "profile_id": "full_bond0_age12",
+      "overrides": {
+        "initial_minerals": 0,
+        "bond_maintenance_cost": 0,
+        "maximum_age": 12
+      }
+    },
+    {
+      "profile_id": "full_bond0_age24",
+      "overrides": {
+        "initial_minerals": 0,
+        "bond_maintenance_cost": 0,
+        "maximum_age": 24
+      }
+    },
+    {
+      "profile_id": "low_friction_bond1_age12",
+      "overrides": {
+        "initial_minerals": 0,
+        "bond_maintenance_cost": 1,
+        "maximum_age": 12,
+        "conflict_enabled": false,
+        "resistance_enabled": false,
+        "social_expression": "off"
+      }
+    },
+    {
+      "profile_id": "low_friction_bond1_age24",
+      "overrides": {
+        "initial_minerals": 0,
+        "bond_maintenance_cost": 1,
+        "maximum_age": 24,
+        "conflict_enabled": false,
+        "resistance_enabled": false,
+        "social_expression": "off"
+      }
+    },
+    {
+      "profile_id": "low_friction_bond0_age12",
+      "overrides": {
+        "initial_minerals": 0,
+        "bond_maintenance_cost": 0,
+        "maximum_age": 12,
+        "conflict_enabled": false,
+        "resistance_enabled": false,
+        "social_expression": "off"
+      }
+    },
+    {
+      "profile_id": "low_friction_bond0_age24",
+      "overrides": {
+        "initial_minerals": 0,
+        "bond_maintenance_cost": 0,
+        "maximum_age": 24,
+        "conflict_enabled": false,
+        "resistance_enabled": false,
+        "social_expression": "off"
+      }
+    }
+  ],
+  "design": [
+    {
+      "panel": "diagnostics",
+      "environment": "abundant",
+      "profile_id": "full_bond1_age12",
+      "resident": "00",
+      "condition_id": "abundant/full_bond1_age12/00"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "abundant",
+      "profile_id": "full_bond1_age12",
+      "resident": "01",
+      "condition_id": "abundant/full_bond1_age12/01"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "abundant",
+      "profile_id": "full_bond1_age12",
+      "resident": "10",
+      "condition_id": "abundant/full_bond1_age12/10"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "abundant",
+      "profile_id": "full_bond1_age12",
+      "resident": "11",
+      "condition_id": "abundant/full_bond1_age12/11"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "abundant",
+      "profile_id": "full_bond1_age24",
+      "resident": "00",
+      "condition_id": "abundant/full_bond1_age24/00"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "abundant",
+      "profile_id": "full_bond1_age24",
+      "resident": "01",
+      "condition_id": "abundant/full_bond1_age24/01"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "abundant",
+      "profile_id": "full_bond1_age24",
+      "resident": "10",
+      "condition_id": "abundant/full_bond1_age24/10"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "abundant",
+      "profile_id": "full_bond1_age24",
+      "resident": "11",
+      "condition_id": "abundant/full_bond1_age24/11"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "abundant",
+      "profile_id": "full_bond0_age12",
+      "resident": "00",
+      "condition_id": "abundant/full_bond0_age12/00"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "abundant",
+      "profile_id": "full_bond0_age12",
+      "resident": "01",
+      "condition_id": "abundant/full_bond0_age12/01"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "abundant",
+      "profile_id": "full_bond0_age12",
+      "resident": "10",
+      "condition_id": "abundant/full_bond0_age12/10"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "abundant",
+      "profile_id": "full_bond0_age12",
+      "resident": "11",
+      "condition_id": "abundant/full_bond0_age12/11"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "abundant",
+      "profile_id": "full_bond0_age24",
+      "resident": "00",
+      "condition_id": "abundant/full_bond0_age24/00"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "abundant",
+      "profile_id": "full_bond0_age24",
+      "resident": "01",
+      "condition_id": "abundant/full_bond0_age24/01"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "abundant",
+      "profile_id": "full_bond0_age24",
+      "resident": "10",
+      "condition_id": "abundant/full_bond0_age24/10"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "abundant",
+      "profile_id": "full_bond0_age24",
+      "resident": "11",
+      "condition_id": "abundant/full_bond0_age24/11"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "abundant",
+      "profile_id": "low_friction_bond1_age12",
+      "resident": "00",
+      "condition_id": "abundant/low_friction_bond1_age12/00"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "abundant",
+      "profile_id": "low_friction_bond1_age12",
+      "resident": "01",
+      "condition_id": "abundant/low_friction_bond1_age12/01"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "abundant",
+      "profile_id": "low_friction_bond1_age12",
+      "resident": "10",
+      "condition_id": "abundant/low_friction_bond1_age12/10"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "abundant",
+      "profile_id": "low_friction_bond1_age12",
+      "resident": "11",
+      "condition_id": "abundant/low_friction_bond1_age12/11"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "abundant",
+      "profile_id": "low_friction_bond1_age24",
+      "resident": "00",
+      "condition_id": "abundant/low_friction_bond1_age24/00"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "abundant",
+      "profile_id": "low_friction_bond1_age24",
+      "resident": "01",
+      "condition_id": "abundant/low_friction_bond1_age24/01"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "abundant",
+      "profile_id": "low_friction_bond1_age24",
+      "resident": "10",
+      "condition_id": "abundant/low_friction_bond1_age24/10"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "abundant",
+      "profile_id": "low_friction_bond1_age24",
+      "resident": "11",
+      "condition_id": "abundant/low_friction_bond1_age24/11"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "abundant",
+      "profile_id": "low_friction_bond0_age12",
+      "resident": "00",
+      "condition_id": "abundant/low_friction_bond0_age12/00"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "abundant",
+      "profile_id": "low_friction_bond0_age12",
+      "resident": "01",
+      "condition_id": "abundant/low_friction_bond0_age12/01"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "abundant",
+      "profile_id": "low_friction_bond0_age12",
+      "resident": "10",
+      "condition_id": "abundant/low_friction_bond0_age12/10"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "abundant",
+      "profile_id": "low_friction_bond0_age12",
+      "resident": "11",
+      "condition_id": "abundant/low_friction_bond0_age12/11"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "abundant",
+      "profile_id": "low_friction_bond0_age24",
+      "resident": "00",
+      "condition_id": "abundant/low_friction_bond0_age24/00"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "abundant",
+      "profile_id": "low_friction_bond0_age24",
+      "resident": "01",
+      "condition_id": "abundant/low_friction_bond0_age24/01"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "abundant",
+      "profile_id": "low_friction_bond0_age24",
+      "resident": "10",
+      "condition_id": "abundant/low_friction_bond0_age24/10"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "abundant",
+      "profile_id": "low_friction_bond0_age24",
+      "resident": "11",
+      "condition_id": "abundant/low_friction_bond0_age24/11"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "constrained",
+      "profile_id": "full_bond1_age12",
+      "resident": "00",
+      "condition_id": "constrained/full_bond1_age12/00"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "constrained",
+      "profile_id": "full_bond1_age12",
+      "resident": "01",
+      "condition_id": "constrained/full_bond1_age12/01"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "constrained",
+      "profile_id": "full_bond1_age12",
+      "resident": "10",
+      "condition_id": "constrained/full_bond1_age12/10"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "constrained",
+      "profile_id": "full_bond1_age12",
+      "resident": "11",
+      "condition_id": "constrained/full_bond1_age12/11"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "constrained",
+      "profile_id": "full_bond1_age24",
+      "resident": "00",
+      "condition_id": "constrained/full_bond1_age24/00"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "constrained",
+      "profile_id": "full_bond1_age24",
+      "resident": "01",
+      "condition_id": "constrained/full_bond1_age24/01"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "constrained",
+      "profile_id": "full_bond1_age24",
+      "resident": "10",
+      "condition_id": "constrained/full_bond1_age24/10"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "constrained",
+      "profile_id": "full_bond1_age24",
+      "resident": "11",
+      "condition_id": "constrained/full_bond1_age24/11"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "constrained",
+      "profile_id": "full_bond0_age12",
+      "resident": "00",
+      "condition_id": "constrained/full_bond0_age12/00"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "constrained",
+      "profile_id": "full_bond0_age12",
+      "resident": "01",
+      "condition_id": "constrained/full_bond0_age12/01"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "constrained",
+      "profile_id": "full_bond0_age12",
+      "resident": "10",
+      "condition_id": "constrained/full_bond0_age12/10"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "constrained",
+      "profile_id": "full_bond0_age12",
+      "resident": "11",
+      "condition_id": "constrained/full_bond0_age12/11"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "constrained",
+      "profile_id": "full_bond0_age24",
+      "resident": "00",
+      "condition_id": "constrained/full_bond0_age24/00"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "constrained",
+      "profile_id": "full_bond0_age24",
+      "resident": "01",
+      "condition_id": "constrained/full_bond0_age24/01"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "constrained",
+      "profile_id": "full_bond0_age24",
+      "resident": "10",
+      "condition_id": "constrained/full_bond0_age24/10"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "constrained",
+      "profile_id": "full_bond0_age24",
+      "resident": "11",
+      "condition_id": "constrained/full_bond0_age24/11"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "constrained",
+      "profile_id": "low_friction_bond1_age12",
+      "resident": "00",
+      "condition_id": "constrained/low_friction_bond1_age12/00"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "constrained",
+      "profile_id": "low_friction_bond1_age12",
+      "resident": "01",
+      "condition_id": "constrained/low_friction_bond1_age12/01"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "constrained",
+      "profile_id": "low_friction_bond1_age12",
+      "resident": "10",
+      "condition_id": "constrained/low_friction_bond1_age12/10"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "constrained",
+      "profile_id": "low_friction_bond1_age12",
+      "resident": "11",
+      "condition_id": "constrained/low_friction_bond1_age12/11"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "constrained",
+      "profile_id": "low_friction_bond1_age24",
+      "resident": "00",
+      "condition_id": "constrained/low_friction_bond1_age24/00"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "constrained",
+      "profile_id": "low_friction_bond1_age24",
+      "resident": "01",
+      "condition_id": "constrained/low_friction_bond1_age24/01"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "constrained",
+      "profile_id": "low_friction_bond1_age24",
+      "resident": "10",
+      "condition_id": "constrained/low_friction_bond1_age24/10"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "constrained",
+      "profile_id": "low_friction_bond1_age24",
+      "resident": "11",
+      "condition_id": "constrained/low_friction_bond1_age24/11"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "constrained",
+      "profile_id": "low_friction_bond0_age12",
+      "resident": "00",
+      "condition_id": "constrained/low_friction_bond0_age12/00"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "constrained",
+      "profile_id": "low_friction_bond0_age12",
+      "resident": "01",
+      "condition_id": "constrained/low_friction_bond0_age12/01"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "constrained",
+      "profile_id": "low_friction_bond0_age12",
+      "resident": "10",
+      "condition_id": "constrained/low_friction_bond0_age12/10"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "constrained",
+      "profile_id": "low_friction_bond0_age12",
+      "resident": "11",
+      "condition_id": "constrained/low_friction_bond0_age12/11"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "constrained",
+      "profile_id": "low_friction_bond0_age24",
+      "resident": "00",
+      "condition_id": "constrained/low_friction_bond0_age24/00"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "constrained",
+      "profile_id": "low_friction_bond0_age24",
+      "resident": "01",
+      "condition_id": "constrained/low_friction_bond0_age24/01"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "constrained",
+      "profile_id": "low_friction_bond0_age24",
+      "resident": "10",
+      "condition_id": "constrained/low_friction_bond0_age24/10"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "constrained",
+      "profile_id": "low_friction_bond0_age24",
+      "resident": "11",
+      "condition_id": "constrained/low_friction_bond0_age24/11"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "scarce",
+      "profile_id": "full_bond1_age12",
+      "resident": "00",
+      "condition_id": "scarce/full_bond1_age12/00"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "scarce",
+      "profile_id": "full_bond1_age12",
+      "resident": "01",
+      "condition_id": "scarce/full_bond1_age12/01"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "scarce",
+      "profile_id": "full_bond1_age12",
+      "resident": "10",
+      "condition_id": "scarce/full_bond1_age12/10"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "scarce",
+      "profile_id": "full_bond1_age12",
+      "resident": "11",
+      "condition_id": "scarce/full_bond1_age12/11"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "scarce",
+      "profile_id": "full_bond1_age24",
+      "resident": "00",
+      "condition_id": "scarce/full_bond1_age24/00"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "scarce",
+      "profile_id": "full_bond1_age24",
+      "resident": "01",
+      "condition_id": "scarce/full_bond1_age24/01"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "scarce",
+      "profile_id": "full_bond1_age24",
+      "resident": "10",
+      "condition_id": "scarce/full_bond1_age24/10"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "scarce",
+      "profile_id": "full_bond1_age24",
+      "resident": "11",
+      "condition_id": "scarce/full_bond1_age24/11"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "scarce",
+      "profile_id": "full_bond0_age12",
+      "resident": "00",
+      "condition_id": "scarce/full_bond0_age12/00"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "scarce",
+      "profile_id": "full_bond0_age12",
+      "resident": "01",
+      "condition_id": "scarce/full_bond0_age12/01"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "scarce",
+      "profile_id": "full_bond0_age12",
+      "resident": "10",
+      "condition_id": "scarce/full_bond0_age12/10"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "scarce",
+      "profile_id": "full_bond0_age12",
+      "resident": "11",
+      "condition_id": "scarce/full_bond0_age12/11"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "scarce",
+      "profile_id": "full_bond0_age24",
+      "resident": "00",
+      "condition_id": "scarce/full_bond0_age24/00"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "scarce",
+      "profile_id": "full_bond0_age24",
+      "resident": "01",
+      "condition_id": "scarce/full_bond0_age24/01"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "scarce",
+      "profile_id": "full_bond0_age24",
+      "resident": "10",
+      "condition_id": "scarce/full_bond0_age24/10"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "scarce",
+      "profile_id": "full_bond0_age24",
+      "resident": "11",
+      "condition_id": "scarce/full_bond0_age24/11"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "scarce",
+      "profile_id": "low_friction_bond1_age12",
+      "resident": "00",
+      "condition_id": "scarce/low_friction_bond1_age12/00"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "scarce",
+      "profile_id": "low_friction_bond1_age12",
+      "resident": "01",
+      "condition_id": "scarce/low_friction_bond1_age12/01"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "scarce",
+      "profile_id": "low_friction_bond1_age12",
+      "resident": "10",
+      "condition_id": "scarce/low_friction_bond1_age12/10"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "scarce",
+      "profile_id": "low_friction_bond1_age12",
+      "resident": "11",
+      "condition_id": "scarce/low_friction_bond1_age12/11"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "scarce",
+      "profile_id": "low_friction_bond1_age24",
+      "resident": "00",
+      "condition_id": "scarce/low_friction_bond1_age24/00"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "scarce",
+      "profile_id": "low_friction_bond1_age24",
+      "resident": "01",
+      "condition_id": "scarce/low_friction_bond1_age24/01"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "scarce",
+      "profile_id": "low_friction_bond1_age24",
+      "resident": "10",
+      "condition_id": "scarce/low_friction_bond1_age24/10"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "scarce",
+      "profile_id": "low_friction_bond1_age24",
+      "resident": "11",
+      "condition_id": "scarce/low_friction_bond1_age24/11"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "scarce",
+      "profile_id": "low_friction_bond0_age12",
+      "resident": "00",
+      "condition_id": "scarce/low_friction_bond0_age12/00"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "scarce",
+      "profile_id": "low_friction_bond0_age12",
+      "resident": "01",
+      "condition_id": "scarce/low_friction_bond0_age12/01"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "scarce",
+      "profile_id": "low_friction_bond0_age12",
+      "resident": "10",
+      "condition_id": "scarce/low_friction_bond0_age12/10"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "scarce",
+      "profile_id": "low_friction_bond0_age12",
+      "resident": "11",
+      "condition_id": "scarce/low_friction_bond0_age12/11"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "scarce",
+      "profile_id": "low_friction_bond0_age24",
+      "resident": "00",
+      "condition_id": "scarce/low_friction_bond0_age24/00"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "scarce",
+      "profile_id": "low_friction_bond0_age24",
+      "resident": "01",
+      "condition_id": "scarce/low_friction_bond0_age24/01"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "scarce",
+      "profile_id": "low_friction_bond0_age24",
+      "resident": "10",
+      "condition_id": "scarce/low_friction_bond0_age24/10"
+    },
+    {
+      "panel": "diagnostics",
+      "environment": "scarce",
+      "profile_id": "low_friction_bond0_age24",
+      "resident": "11",
+      "condition_id": "scarce/low_friction_bond0_age24/11"
+    }
+  ],
+  "discovery_seeds": [
+    100,
+    101,
+    102,
+    103
+  ],
+  "heldout_seeds": [
+    1000,
+    1001,
+    1002,
+    1003,
+    1004,
+    1005,
+    1006,
+    1007
+  ],
+  "diagnostic_horizon": 72,
+  "burn_in": 72,
+  "follow_up": 48,
+  "selection": "first fixed-order profile per ecology with >=3/4 viable discovery seeds for at least one of four resident vectors",
+  "maximum_challenge_worlds": 1440,
+  "no_pass_policy": "retain failure map; no new profiles, seeds or parameter retuning",
+  "audit_subset": "diagnostics seed100 eachcell; heldout seed1000 rotation0 eachcell",
+  "diagnostic_replay_specs": [
+    {
+      "environment": "abundant",
+      "profile_id": "full_bond1_age12",
+      "resident": "11",
+      "seed": 103
+    },
+    {
+      "environment": "constrained",
+      "profile_id": "full_bond1_age12",
+      "resident": "11",
+      "seed": 103
+    },
+    {
+      "environment": "scarce",
+      "profile_id": "full_bond1_age12",
+      "resident": "11",
+      "seed": 103
+    }
+  ],
+  "challenge_replay_rule": "eachselectedprofile: joint10to01, institutionstatusquo, institutioninstallneo_monarchy; seed1007rotation2"
+}

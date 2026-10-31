@@ -1,0 +1,134 @@
+test_exact_evaluation_clone_and_independent_steps (__main__.RunnerStateTests.test_exact_evaluation_clone_and_independent_steps) ... ERROR
+test_fraction_subclass_rejected (__main__.RunnerStateTests.test_fraction_subclass_rejected) ... ok
+test_full_mutable_state_coverage (__main__.RunnerStateTests.test_full_mutable_state_coverage) ... ERROR
+test_hidden_slotted_dataclass_rejected (__main__.RunnerStateTests.test_hidden_slotted_dataclass_rejected) ... ok
+test_nested_extra_rng_rejected (__main__.RunnerStateTests.test_nested_extra_rng_rejected) ... FAIL
+test_planning_independent_of_evaluation_rng (__main__.RunnerStateTests.test_planning_independent_of_evaluation_rng) ... ERROR
+test_planning_never_reads_evaluation_getstate (__main__.RunnerStateTests.test_planning_never_reads_evaluation_getstate) ... ERROR
+test_rng_alias_rejected (__main__.RunnerStateTests.test_rng_alias_rejected) ... FAIL
+test_settlement_and_audit_draw_no_rng (__main__.RunnerStateTests.test_settlement_and_audit_draw_no_rng) ... ok
+test_streams_domain_separated (__main__.RunnerStateTests.test_streams_domain_separated) ... ok
+test_unfunded_settlement_no_rng (__main__.RunnerStateTests.test_unfunded_settlement_no_rng) ... ok
+
+======================================================================
+ERROR: test_exact_evaluation_clone_and_independent_steps (__main__.RunnerStateTests.test_exact_evaluation_clone_and_independent_steps)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/f3c063132eda/v17_independent_audit/runner_state_tests.py", line 13, in test_exact_evaluation_clone_and_independent_steps
+    w=self.world();before=s.state_hash(w);a=s.clone_world(w);b=s.clone_world(w)
+                          ^^^^^^^^^^^^^^^
+  File "/workspace/scratch/f3c063132eda/institutional_lab_v17/validation/v17_assay/state.py", line 67, in state_hash
+    def state_hash(w):return digest([typed(w.__dict__),global_state()])
+                                     ^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/f3c063132eda/institutional_lab_v17/validation/v17_assay/state.py", line 42, in typed
+    rows=[[typed(k),typed(v)] for k,v in x.items()]
+                    ^^^^^^^^
+  File "/workspace/scratch/f3c063132eda/institutional_lab_v17/validation/v17_assay/state.py", line 42, in typed
+    rows=[[typed(k),typed(v)] for k,v in x.items()]
+                    ^^^^^^^^
+  File "/workspace/scratch/f3c063132eda/institutional_lab_v17/validation/v17_assay/state.py", line 36, in typed
+    require(type(x) in APPROVED_DATACLASSES,'unapproved dataclass exact type')
+  File "/workspace/scratch/f3c063132eda/institutional_lab_v17/validation/v17_assay/state.py", line 22, in require
+    if not ok: raise RuntimeError(message)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: unapproved dataclass exact type
+
+======================================================================
+ERROR: test_full_mutable_state_coverage (__main__.RunnerStateTests.test_full_mutable_state_coverage)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/f3c063132eda/v17_independent_audit/runner_state_tests.py", line 39, in test_full_mutable_state_coverage
+    w=self.world();w.extra={'nested':[{'values':set((1,2))}]};a=s.clone_world(w);b=s.clone_world(w)
+                                                                ^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/f3c063132eda/institutional_lab_v17/validation/v17_assay/state.py", line 109, in clone_world
+    paths=discover_rng_paths(w.__dict__)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/f3c063132eda/institutional_lab_v17/validation/v17_assay/state.py", line 87, in discover_rng_paths
+    found.extend(discover_rng_paths(v,path+(str(k),),seen))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/f3c063132eda/institutional_lab_v17/validation/v17_assay/state.py", line 87, in discover_rng_paths
+    found.extend(discover_rng_paths(v,path+(str(k),),seen))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/f3c063132eda/institutional_lab_v17/validation/v17_assay/state.py", line 91, in discover_rng_paths
+    require(type(value) in APPROVED_DATACLASSES,'unapproved dataclass exact type')
+  File "/workspace/scratch/f3c063132eda/institutional_lab_v17/validation/v17_assay/state.py", line 22, in require
+    if not ok: raise RuntimeError(message)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: unapproved dataclass exact type
+
+======================================================================
+ERROR: test_planning_independent_of_evaluation_rng (__main__.RunnerStateTests.test_planning_independent_of_evaluation_rng)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/f3c063132eda/v17_independent_audit/runner_state_tests.py", line 24, in test_planning_independent_of_evaluation_rng
+    w=self.world();a=s.clone_world(w,s.planning_seeds(0,1))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/f3c063132eda/institutional_lab_v17/validation/v17_assay/state.py", line 109, in clone_world
+    paths=discover_rng_paths(w.__dict__)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/f3c063132eda/institutional_lab_v17/validation/v17_assay/state.py", line 87, in discover_rng_paths
+    found.extend(discover_rng_paths(v,path+(str(k),),seen))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/f3c063132eda/institutional_lab_v17/validation/v17_assay/state.py", line 87, in discover_rng_paths
+    found.extend(discover_rng_paths(v,path+(str(k),),seen))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/f3c063132eda/institutional_lab_v17/validation/v17_assay/state.py", line 91, in discover_rng_paths
+    require(type(value) in APPROVED_DATACLASSES,'unapproved dataclass exact type')
+  File "/workspace/scratch/f3c063132eda/institutional_lab_v17/validation/v17_assay/state.py", line 22, in require
+    if not ok: raise RuntimeError(message)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: unapproved dataclass exact type
+
+======================================================================
+ERROR: test_planning_never_reads_evaluation_getstate (__main__.RunnerStateTests.test_planning_never_reads_evaluation_getstate)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/f3c063132eda/v17_independent_audit/runner_state_tests.py", line 21, in test_planning_never_reads_evaluation_getstate
+    clone=s.clone_world(w,seeds)
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/f3c063132eda/institutional_lab_v17/validation/v17_assay/state.py", line 109, in clone_world
+    paths=discover_rng_paths(w.__dict__)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/f3c063132eda/institutional_lab_v17/validation/v17_assay/state.py", line 87, in discover_rng_paths
+    found.extend(discover_rng_paths(v,path+(str(k),),seen))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/f3c063132eda/institutional_lab_v17/validation/v17_assay/state.py", line 87, in discover_rng_paths
+    found.extend(discover_rng_paths(v,path+(str(k),),seen))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/f3c063132eda/institutional_lab_v17/validation/v17_assay/state.py", line 91, in discover_rng_paths
+    require(type(value) in APPROVED_DATACLASSES,'unapproved dataclass exact type')
+  File "/workspace/scratch/f3c063132eda/institutional_lab_v17/validation/v17_assay/state.py", line 22, in require
+    if not ok: raise RuntimeError(message)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: unapproved dataclass exact type
+
+======================================================================
+FAIL: test_nested_extra_rng_rejected (__main__.RunnerStateTests.test_nested_extra_rng_rejected)
+----------------------------------------------------------------------
+RuntimeError: unapproved dataclass exact type
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/workspace/scratch/f3c063132eda/v17_independent_audit/runner_state_tests.py", line 34, in test_nested_extra_rng_rejected
+    with self.assertRaisesRegex(RuntimeError,'stochastic'):s.clone_world(w,s.planning_seeds(0,0))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: "stochastic" does not match "unapproved dataclass exact type"
+
+======================================================================
+FAIL: test_rng_alias_rejected (__main__.RunnerStateTests.test_rng_alias_rejected)
+----------------------------------------------------------------------
+RuntimeError: unapproved dataclass exact type
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/workspace/scratch/f3c063132eda/v17_independent_audit/runner_state_tests.py", line 37, in test_rng_alias_rejected
+    with self.assertRaisesRegex(RuntimeError,'aliased'):s.clone_world(w,s.planning_seeds(0,0))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: "aliased" does not match "unapproved dataclass exact type"
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.285s
+
+FAILED (failures=2, errors=4)

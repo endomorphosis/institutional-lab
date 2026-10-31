@@ -1,0 +1,1062 @@
+{
+  "engine_source_sha256": "3c8a8389443b8c519c9b0de7569c2df3ca71b5c626710450ad82e4ff10e61cb7",
+  "runner_source_sha256": "373b8a879b2e41e409f5386d52ddaeb2944d03d755f0363b6c8405fbcb53da5e",
+  "world_runs": {
+    "factorial": 4320,
+    "alleles": 5184,
+    "institutions": 6480,
+    "viability": 2160,
+    "partial_accountability": 2160
+  },
+  "main_by_environment": [
+    {
+      "environment": "abundant",
+      "regimes": {
+        "neo_monarchy": {
+          "population": 7.13125,
+          "births_per_founder": 1.819212962962963,
+          "nutrition_fraction": 0.8282168409795403,
+          "biomass_limited_actions": 0,
+          "founder_matured_parenthood_events": 1.4478587962962963,
+          "institutional_adoptions": 0.20694444444444443,
+          "extinct_site_runs": 786,
+          "site_runs": 1440
+        },
+        "resident_vote": {
+          "population": 18.57986111111111,
+          "births_per_founder": 3.588020833333333,
+          "nutrition_fraction": 0.9269118080229247,
+          "biomass_limited_actions": 0,
+          "founder_matured_parenthood_events": 1.7170717592592593,
+          "institutional_adoptions": 0.09999999999999999,
+          "extinct_site_runs": 486,
+          "site_runs": 1440
+        },
+        "hereditary": {
+          "population": 14.58125,
+          "births_per_founder": 3.2164930555555555,
+          "nutrition_fraction": 0.8996638977876353,
+          "biomass_limited_actions": 0,
+          "founder_matured_parenthood_events": 1.7618055555555556,
+          "institutional_adoptions": 0.1423611111111111,
+          "extinct_site_runs": 596,
+          "site_runs": 1440
+        }
+      },
+      "paired_marginal_contrasts": [
+        {
+          "metric": "population",
+          "contrast": "resident_vote_minus_neo_monarchy",
+          "seed_blocks": 30,
+          "mean_difference": 11.448611111111111,
+          "sample_sd": 1.6718197396902212,
+          "approximate_t95": [
+            10.824343251525214,
+            12.072878970697008
+          ],
+          "interval_scope": "model seed variation, no multiple-testing correction"
+        },
+        {
+          "metric": "births_per_founder",
+          "contrast": "resident_vote_minus_neo_monarchy",
+          "seed_blocks": 30,
+          "mean_difference": 1.7688078703703702,
+          "sample_sd": 0.25315920227814614,
+          "approximate_t95": [
+            1.674276654122179,
+            1.8633390866185615
+          ],
+          "interval_scope": "model seed variation, no multiple-testing correction"
+        },
+        {
+          "metric": "nutrition_fraction",
+          "contrast": "resident_vote_minus_neo_monarchy",
+          "seed_blocks": 30,
+          "mean_difference": 0.09869496704338447,
+          "sample_sd": 0.017544230939275367,
+          "approximate_t95": [
+            0.09214384239966451,
+            0.10524609168710443
+          ],
+          "interval_scope": "model seed variation, no multiple-testing correction"
+        },
+        {
+          "metric": "biomass_limited_actions",
+          "contrast": "resident_vote_minus_neo_monarchy",
+          "seed_blocks": 30,
+          "mean_difference": 0.0,
+          "sample_sd": 0.0,
+          "approximate_t95": [
+            0.0,
+            0.0
+          ],
+          "interval_scope": "model seed variation, no multiple-testing correction"
+        },
+        {
+          "metric": "founder_matured_parenthood_events",
+          "contrast": "resident_vote_minus_neo_monarchy",
+          "seed_blocks": 30,
+          "mean_difference": 0.269212962962963,
+          "sample_sd": 0.09091783919912996,
+          "approximate_t95": [
+            0.23526367792489283,
+            0.30316224800103314
+          ],
+          "interval_scope": "model seed variation, no multiple-testing correction"
+        },
+        {
+          "metric": "institutional_adoptions",
+          "contrast": "resident_vote_minus_neo_monarchy",
+          "seed_blocks": 30,
+          "mean_difference": -0.10694444444444444,
+          "sample_sd": 0.0843567426205089,
+          "approximate_t95": [
+            -0.1384437753275104,
+            -0.07544511356137848
+          ],
+          "interval_scope": "model seed variation, no multiple-testing correction"
+        },
+        {
+          "metric": "population",
+          "contrast": "hereditary_minus_neo_monarchy",
+          "seed_blocks": 30,
+          "mean_difference": 7.45,
+          "sample_sd": 1.614703601379062,
+          "approximate_t95": [
+            6.847059660699231,
+            8.05294033930077
+          ],
+          "interval_scope": "model seed variation, no multiple-testing correction"
+        },
+        {
+          "metric": "births_per_founder",
+          "contrast": "hereditary_minus_neo_monarchy",
+          "seed_blocks": 30,
+          "mean_difference": 1.3972800925925926,
+          "sample_sd": 0.25506395594440845,
+          "approximate_t95": [
+            1.302037629511955,
+            1.4925225556732302
+          ],
+          "interval_scope": "model seed variation, no multiple-testing correction"
+        },
+        {
+          "metric": "nutrition_fraction",
+          "contrast": "hereditary_minus_neo_monarchy",
+          "seed_blocks": 30,
+          "mean_difference": 0.07144705680809506,
+          "sample_sd": 0.012558250670838118,
+          "approximate_t95": [
+            0.066757728120135,
+            0.07613638549605511
+          ],
+          "interval_scope": "model seed variation, no multiple-testing correction"
+        },
+        {
+          "metric": "biomass_limited_actions",
+          "contrast": "hereditary_minus_neo_monarchy",
+          "seed_blocks": 30,
+          "mean_difference": 0.0,
+          "sample_sd": 0.0,
+          "approximate_t95": [
+            0.0,
+            0.0
+          ],
+          "interval_scope": "model seed variation, no multiple-testing correction"
+        },
+        {
+          "metric": "founder_matured_parenthood_events",
+          "contrast": "hereditary_minus_neo_monarchy",
+          "seed_blocks": 30,
+          "mean_difference": 0.31394675925925924,
+          "sample_sd": 0.08262701966368667,
+          "approximate_t95": [
+            0.28309331765617757,
+            0.3448002008623409
+          ],
+          "interval_scope": "model seed variation, no multiple-testing correction"
+        },
+        {
+          "metric": "institutional_adoptions",
+          "contrast": "hereditary_minus_neo_monarchy",
+          "seed_blocks": 30,
+          "mean_difference": -0.06458333333333333,
+          "sample_sd": 0.06149819718255959,
+          "approximate_t95": [
+            -0.0875471415789888,
+            -0.041619525087677856
+          ],
+          "interval_scope": "model seed variation, no multiple-testing correction"
+        }
+      ],
+      "scope": "Balanced marginalization over16 prespecified pressure cells, then seed-block uncertainty"
+    },
+    {
+      "environment": "constrained",
+      "regimes": {
+        "neo_monarchy": {
+          "population": 3.245833333333333,
+          "births_per_founder": 1.3601273148148147,
+          "nutrition_fraction": 0.810474722688263,
+          "biomass_limited_actions": 18.241666666666667,
+          "founder_matured_parenthood_events": 1.430613425925926,
+          "institutional_adoptions": 0.19583333333333333,
+          "extinct_site_runs": 796,
+          "site_runs": 1440
+        },
+        "resident_vote": {
+          "population": 4.9875,
+          "births_per_founder": 1.8354745370370371,
+          "nutrition_fraction": 0.8862904926341854,
+          "biomass_limited_actions": 40.15208333333333,
+          "founder_matured_parenthood_events": 1.656423611111111,
+          "institutional_adoptions": 0.1284722222222222,
+          "extinct_site_runs": 549,
+          "site_runs": 1440
+        },
+        "hereditary": {
+          "population": 3.9756944444444446,
+          "births_per_founder": 1.7212962962962963,
+          "nutrition_fraction": 0.8655304565014975,
+          "biomass_limited_actions": 35.78680555555555,
+          "founder_matured_parenthood_events": 1.6974537037037036,
+          "institutional_adoptions": 0.17777777777777776,
+          "extinct_site_runs": 671,
+          "site_runs": 1440
+        }
+      },
+      "paired_marginal_contrasts": [
+        {
+          "metric": "population",
+          "contrast": "resident_vote_minus_neo_monarchy",
+          "seed_blocks": 30,
+          "mean_difference": 1.7416666666666667,
+          "sample_sd": 0.7687939004067879,
+          "approximate_t95": [
+            1.4545942561216356,
+            2.0287390772116978
+          ],
+          "interval_scope": "model seed variation, no multiple-testing correction"
+        },
+        {
+          "metric": "births_per_founder",
+          "contrast": "resident_vote_minus_neo_monarchy",
+          "seed_blocks": 30,
+          "mean_difference": 0.4753472222222222,
+          "sample_sd": 0.1179475714727781,
+          "approximate_t95": [
+            0.4313048675121928,
+            0.5193895769322516
+          ],
+          "interval_scope": "model seed variation, no multiple-testing correction"
+        },
+        {
+          "metric": "nutrition_fraction",
+          "contrast": "resident_vote_minus_neo_monarchy",
+          "seed_blocks": 30,
+          "mean_difference": 0.07581576994592228,
+          "sample_sd": 0.016236319021256183,
+          "approximate_t95": [
+            0.06975302772418521,
+            0.08187851216765935
+          ],
+          "interval_scope": "model seed variation, no multiple-testing correction"
+        },
+        {
+          "metric": "biomass_limited_actions",
+          "contrast": "resident_vote_minus_neo_monarchy",
+          "seed_blocks": 30,
+          "mean_difference": 21.910416666666666,
+          "sample_sd": 3.8398914338375514,
+          "approximate_t95": [
+            20.47657738989861,
+            23.344255943434725
+          ],
+          "interval_scope": "model seed variation, no multiple-testing correction"
+        },
+        {
+          "metric": "founder_matured_parenthood_events",
+          "contrast": "resident_vote_minus_neo_monarchy",
+          "seed_blocks": 30,
+          "mean_difference": 0.2258101851851852,
+          "sample_sd": 0.09286326477816939,
+          "approximate_t95": [
+            0.19113446617018662,
+            0.2604859042001838
+          ],
+          "interval_scope": "model seed variation, no multiple-testing correction"
+        },
+        {
+          "metric": "institutional_adoptions",
+          "contrast": "resident_vote_minus_neo_monarchy",
+          "seed_blocks": 30,
+          "mean_difference": -0.06736111111111111,
+          "sample_sd": 0.07672882392021137,
+          "approximate_t95": [
+            -0.09601212984240624,
+            -0.03871009237981597
+          ],
+          "interval_scope": "model seed variation, no multiple-testing correction"
+        },
+        {
+          "metric": "population",
+          "contrast": "hereditary_minus_neo_monarchy",
+          "seed_blocks": 30,
+          "mean_difference": 0.7298611111111111,
+          "sample_sd": 0.57215488365268,
+          "approximate_t95": [
+            0.5162149289960111,
+            0.9435072932262111
+          ],
+          "interval_scope": "model seed variation, no multiple-testing correction"
+        },
+        {
+          "metric": "births_per_founder",
+          "contrast": "hereditary_minus_neo_monarchy",
+          "seed_blocks": 30,
+          "mean_difference": 0.36116898148148147,
+          "sample_sd": 0.11518809129951812,
+          "approximate_t95": [
+            0.3181570337827067,
+            0.4041809291802562
+          ],
+          "interval_scope": "model seed variation, no multiple-testing correction"
+        },
+        {
+          "metric": "nutrition_fraction",
+          "contrast": "hereditary_minus_neo_monarchy",
+          "seed_blocks": 30,
+          "mean_difference": 0.05505573381323447,
+          "sample_sd": 0.011347769644470476,
+          "approximate_t95": [
+            0.05081840624803893,
+            0.059293061378430004
+          ],
+          "interval_scope": "model seed variation, no multiple-testing correction"
+        },
+        {
+          "metric": "biomass_limited_actions",
+          "contrast": "hereditary_minus_neo_monarchy",
+          "seed_blocks": 30,
+          "mean_difference": 17.54513888888889,
+          "sample_sd": 4.489778205805314,
+          "approximate_t95": [
+            15.868627860808292,
+            19.221649916969486
+          ],
+          "interval_scope": "model seed variation, no multiple-testing correction"
+        },
+        {
+          "metric": "founder_matured_parenthood_events",
+          "contrast": "hereditary_minus_neo_monarchy",
+          "seed_blocks": 30,
+          "mean_difference": 0.26684027777777775,
+          "sample_sd": 0.07532036054280268,
+          "approximate_t95": [
+            0.2387151880070313,
+            0.2949653675485242
+          ],
+          "interval_scope": "model seed variation, no multiple-testing correction"
+        },
+        {
+          "metric": "institutional_adoptions",
+          "contrast": "hereditary_minus_neo_monarchy",
+          "seed_blocks": 30,
+          "mean_difference": -0.018055555555555554,
+          "sample_sd": 0.08364405672118312,
+          "approximate_t95": [
+            -0.049288765103667295,
+            0.013177653992556188
+          ],
+          "interval_scope": "model seed variation, no multiple-testing correction"
+        }
+      ],
+      "scope": "Balanced marginalization over16 prespecified pressure cells, then seed-block uncertainty"
+    },
+    {
+      "environment": "scarce",
+      "regimes": {
+        "neo_monarchy": {
+          "population": 0,
+          "births_per_founder": 0.4032986111111111,
+          "nutrition_fraction": 0.5805599738938759,
+          "biomass_limited_actions": 42.455555555555556,
+          "founder_matured_parenthood_events": 0.8057291666666667,
+          "institutional_adoptions": 0.02986111111111111,
+          "extinct_site_runs": 1440,
+          "site_runs": 1440
+        },
+        "resident_vote": {
+          "population": 0,
+          "births_per_founder": 0.41186342592592595,
+          "nutrition_fraction": 0.5734051804169573,
+          "biomass_limited_actions": 43.99930555555556,
+          "founder_matured_parenthood_events": 0.8175925925925926,
+          "institutional_adoptions": 0.034027777777777775,
+          "extinct_site_runs": 1440,
+          "site_runs": 1440
+        },
+        "hereditary": {
+          "population": 0,
+          "births_per_founder": 0.41186342592592595,
+          "nutrition_fraction": 0.5724815217469202,
+          "biomass_limited_actions": 44.050694444444446,
+          "founder_matured_parenthood_events": 0.8177083333333334,
+          "institutional_adoptions": 0.0375,
+          "extinct_site_runs": 1440,
+          "site_runs": 1440
+        }
+      },
+      "paired_marginal_contrasts": [
+        {
+          "metric": "population",
+          "contrast": "resident_vote_minus_neo_monarchy",
+          "seed_blocks": 30,
+          "mean_difference": 0.0,
+          "sample_sd": 0.0,
+          "approximate_t95": [
+            0.0,
+            0.0
+          ],
+          "interval_scope": "model seed variation, no multiple-testing correction"
+        },
+        {
+          "metric": "births_per_founder",
+          "contrast": "resident_vote_minus_neo_monarchy",
+          "seed_blocks": 30,
+          "mean_difference": 0.008564814814814815,
+          "sample_sd": 0.021061240100597033,
+          "approximate_t95": [
+            0.0007004171374308983,
+            0.016429212492198732
+          ],
+          "interval_scope": "model seed variation, no multiple-testing correction"
+        },
+        {
+          "metric": "nutrition_fraction",
+          "contrast": "resident_vote_minus_neo_monarchy",
+          "seed_blocks": 30,
+          "mean_difference": -0.007154793476918559,
+          "sample_sd": 0.007861596015891986,
+          "approximate_t95": [
+            -0.010090362187621351,
+            -0.004219224766215767
+          ],
+          "interval_scope": "model seed variation, no multiple-testing correction"
+        },
+        {
+          "metric": "biomass_limited_actions",
+          "contrast": "resident_vote_minus_neo_monarchy",
+          "seed_blocks": 30,
+          "mean_difference": 1.54375,
+          "sample_sd": 1.121553762613701,
+          "approximate_t95": [
+            1.124954869056578,
+            1.9625451309434219
+          ],
+          "interval_scope": "model seed variation, no multiple-testing correction"
+        },
+        {
+          "metric": "founder_matured_parenthood_events",
+          "contrast": "resident_vote_minus_neo_monarchy",
+          "seed_blocks": 30,
+          "mean_difference": 0.011863425925925928,
+          "sample_sd": 0.04062362698392583,
+          "approximate_t95": [
+            -0.0033056883414832577,
+            0.027032540193335113
+          ],
+          "interval_scope": "model seed variation, no multiple-testing correction"
+        },
+        {
+          "metric": "institutional_adoptions",
+          "contrast": "resident_vote_minus_neo_monarchy",
+          "seed_blocks": 30,
+          "mean_difference": 0.004166666666666667,
+          "sample_sd": 0.030657701088231088,
+          "approximate_t95": [
+            -0.007281109061666644,
+            0.015614442394999976
+          ],
+          "interval_scope": "model seed variation, no multiple-testing correction"
+        },
+        {
+          "metric": "population",
+          "contrast": "hereditary_minus_neo_monarchy",
+          "seed_blocks": 30,
+          "mean_difference": 0.0,
+          "sample_sd": 0.0,
+          "approximate_t95": [
+            0.0,
+            0.0
+          ],
+          "interval_scope": "model seed variation, no multiple-testing correction"
+        },
+        {
+          "metric": "births_per_founder",
+          "contrast": "hereditary_minus_neo_monarchy",
+          "seed_blocks": 30,
+          "mean_difference": 0.008564814814814815,
+          "sample_sd": 0.018764702031286676,
+          "approximate_t95": [
+            0.0015579586958596502,
+            0.01557167093376998
+          ],
+          "interval_scope": "model seed variation, no multiple-testing correction"
+        },
+        {
+          "metric": "nutrition_fraction",
+          "contrast": "hereditary_minus_neo_monarchy",
+          "seed_blocks": 30,
+          "mean_difference": -0.008078452146955597,
+          "sample_sd": 0.007537082994240316,
+          "approximate_t95": [
+            -0.010892845682712926,
+            -0.005264058611198267
+          ],
+          "interval_scope": "model seed variation, no multiple-testing correction"
+        },
+        {
+          "metric": "biomass_limited_actions",
+          "contrast": "hereditary_minus_neo_monarchy",
+          "seed_blocks": 30,
+          "mean_difference": 1.5951388888888889,
+          "sample_sd": 1.0383810731293235,
+          "approximate_t95": [
+            1.207400956043891,
+            1.9828768217338868
+          ],
+          "interval_scope": "model seed variation, no multiple-testing correction"
+        },
+        {
+          "metric": "founder_matured_parenthood_events",
+          "contrast": "hereditary_minus_neo_monarchy",
+          "seed_blocks": 30,
+          "mean_difference": 0.01197916666666667,
+          "sample_sd": 0.037085381497745616,
+          "approximate_t95": [
+            -0.0018687447916666614,
+            0.025827078125
+          ],
+          "interval_scope": "model seed variation, no multiple-testing correction"
+        },
+        {
+          "metric": "institutional_adoptions",
+          "contrast": "hereditary_minus_neo_monarchy",
+          "seed_blocks": 30,
+          "mean_difference": 0.007638888888888889,
+          "sample_sd": 0.03165841039778263,
+          "approximate_t95": [
+            -0.004182557902125604,
+            0.019460335679903382
+          ],
+          "interval_scope": "model seed variation, no multiple-testing correction"
+        }
+      ],
+      "scope": "Balanced marginalization over16 prespecified pressure cells, then seed-block uncertainty"
+    }
+  ],
+  "allele_global_outcomes": {
+    "world_extinction": 3123,
+    "allele_lost": 1391,
+    "mixed_at_horizon": 581,
+    "allele_fixed": 89
+  },
+  "allele_focal_group_outcomes": {
+    "group_extinction": 3544,
+    "allele_lost": 970,
+    "mixed_at_horizon": 446,
+    "allele_fixed": 224
+  },
+  "allele_expression_comparison": [
+    {
+      "environment": "abundant",
+      "mutant_gene": 0,
+      "genetic_strength": 0.0,
+      "world_runs": 432,
+      "focal_group_outcomes": {
+        "group_extinction": 190,
+        "allele_lost": 124,
+        "mixed_at_horizon": 114,
+        "allele_fixed": 4
+      },
+      "mean_focal_group_mutant_carriers": 1.2314814814814814,
+      "mean_focal_matured_offspring": 1.9907407407407407
+    },
+    {
+      "environment": "abundant",
+      "mutant_gene": 0,
+      "genetic_strength": 1.0,
+      "world_runs": 432,
+      "focal_group_outcomes": {
+        "group_extinction": 147,
+        "allele_lost": 117,
+        "allele_fixed": 71,
+        "mixed_at_horizon": 97
+      },
+      "mean_focal_group_mutant_carriers": 3.9675925925925926,
+      "mean_focal_matured_offspring": 2.300925925925926
+    },
+    {
+      "environment": "abundant",
+      "mutant_gene": 1,
+      "genetic_strength": 0.0,
+      "world_runs": 432,
+      "focal_group_outcomes": {
+        "group_extinction": 217,
+        "mixed_at_horizon": 143,
+        "allele_lost": 67,
+        "allele_fixed": 5
+      },
+      "mean_focal_group_mutant_carriers": 2.25,
+      "mean_focal_matured_offspring": 1.474537037037037
+    },
+    {
+      "environment": "abundant",
+      "mutant_gene": 1,
+      "genetic_strength": 1.0,
+      "world_runs": 432,
+      "focal_group_outcomes": {
+        "group_extinction": 219,
+        "allele_lost": 212,
+        "mixed_at_horizon": 1
+      },
+      "mean_focal_group_mutant_carriers": 0.004629629629629629,
+      "mean_focal_matured_offspring": 0.625
+    },
+    {
+      "environment": "constrained",
+      "mutant_gene": 0,
+      "genetic_strength": 0.0,
+      "world_runs": 432,
+      "focal_group_outcomes": {
+        "group_extinction": 344,
+        "allele_lost": 72,
+        "allele_fixed": 10,
+        "mixed_at_horizon": 6
+      },
+      "mean_focal_group_mutant_carriers": 0.09259259259259259,
+      "mean_focal_matured_offspring": 1.8842592592592593
+    },
+    {
+      "environment": "constrained",
+      "mutant_gene": 0,
+      "genetic_strength": 1.0,
+      "world_runs": 432,
+      "focal_group_outcomes": {
+        "group_extinction": 246,
+        "mixed_at_horizon": 20,
+        "allele_fixed": 113,
+        "allele_lost": 53
+      },
+      "mean_focal_group_mutant_carriers": 1.6875,
+      "mean_focal_matured_offspring": 2.162037037037037
+    },
+    {
+      "environment": "constrained",
+      "mutant_gene": 1,
+      "genetic_strength": 0.0,
+      "world_runs": 432,
+      "focal_group_outcomes": {
+        "group_extinction": 226,
+        "mixed_at_horizon": 65,
+        "allele_lost": 120,
+        "allele_fixed": 21
+      },
+      "mean_focal_group_mutant_carriers": 0.7847222222222222,
+      "mean_focal_matured_offspring": 1.5578703703703705
+    },
+    {
+      "environment": "constrained",
+      "mutant_gene": 1,
+      "genetic_strength": 1.0,
+      "world_runs": 432,
+      "focal_group_outcomes": {
+        "group_extinction": 227,
+        "allele_lost": 205
+      },
+      "mean_focal_group_mutant_carriers": 0,
+      "mean_focal_matured_offspring": 0.625
+    },
+    {
+      "environment": "scarce",
+      "mutant_gene": 0,
+      "genetic_strength": 0.0,
+      "world_runs": 432,
+      "focal_group_outcomes": {
+        "group_extinction": 432
+      },
+      "mean_focal_group_mutant_carriers": 0,
+      "mean_focal_matured_offspring": 0.7962962962962963
+    },
+    {
+      "environment": "scarce",
+      "mutant_gene": 0,
+      "genetic_strength": 1.0,
+      "world_runs": 432,
+      "focal_group_outcomes": {
+        "group_extinction": 432
+      },
+      "mean_focal_group_mutant_carriers": 0,
+      "mean_focal_matured_offspring": 0.9814814814814815
+    },
+    {
+      "environment": "scarce",
+      "mutant_gene": 1,
+      "genetic_strength": 0.0,
+      "world_runs": 432,
+      "focal_group_outcomes": {
+        "group_extinction": 432
+      },
+      "mean_focal_group_mutant_carriers": 0,
+      "mean_focal_matured_offspring": 0.8472222222222222
+    },
+    {
+      "environment": "scarce",
+      "mutant_gene": 1,
+      "genetic_strength": 1.0,
+      "world_runs": 432,
+      "focal_group_outcomes": {
+        "group_extinction": 432
+      },
+      "mean_focal_group_mutant_carriers": 0,
+      "mean_focal_matured_offspring": 0.5694444444444444
+    }
+  ],
+  "institution_outcomes": {
+    "mixed_rules_at_horizon": 1885,
+    "challenger_rule_absent": 1643,
+    "challenger_rule_all_live_sites": 791,
+    "world_extinction": 2161
+  },
+  "institution_adoptions_total": 5827,
+  "institution_by_environment_challenger": [
+    {
+      "environment": "abundant",
+      "challenger": "neo_monarchy",
+      "world_runs": 720,
+      "outcomes": {
+        "mixed_rules_at_horizon": 222,
+        "challenger_rule_absent": 468,
+        "challenger_rule_all_live_sites": 30
+      },
+      "mean_adoptions": 1.0027777777777778,
+      "mean_live_rule_sites": 0.5125,
+      "mean_original_site_population": 20.773611111111112
+    },
+    {
+      "environment": "abundant",
+      "challenger": "resident_vote",
+      "world_runs": 720,
+      "outcomes": {
+        "mixed_rules_at_horizon": 401,
+        "challenger_rule_all_live_sites": 194,
+        "challenger_rule_absent": 124,
+        "world_extinction": 1
+      },
+      "mean_adoptions": 1.2791666666666666,
+      "mean_live_rule_sites": 1.6444444444444444,
+      "mean_original_site_population": 35.80972222222222
+    },
+    {
+      "environment": "abundant",
+      "challenger": "hereditary",
+      "world_runs": 720,
+      "outcomes": {
+        "mixed_rules_at_horizon": 364,
+        "challenger_rule_all_live_sites": 161,
+        "challenger_rule_absent": 194,
+        "world_extinction": 1
+      },
+      "mean_adoptions": 1.3069444444444445,
+      "mean_live_rule_sites": 1.35,
+      "mean_original_site_population": 31.108333333333334
+    },
+    {
+      "environment": "constrained",
+      "challenger": "neo_monarchy",
+      "world_runs": 720,
+      "outcomes": {
+        "mixed_rules_at_horizon": 249,
+        "challenger_rule_absent": 407,
+        "challenger_rule_all_live_sites": 63,
+        "world_extinction": 1
+      },
+      "mean_adoptions": 1.1444444444444444,
+      "mean_live_rule_sites": 0.7375,
+      "mean_original_site_population": 7.2875
+    },
+    {
+      "environment": "constrained",
+      "challenger": "resident_vote",
+      "world_runs": 720,
+      "outcomes": {
+        "challenger_rule_absent": 190,
+        "mixed_rules_at_horizon": 333,
+        "challenger_rule_all_live_sites": 197
+      },
+      "mean_adoptions": 1.4680555555555554,
+      "mean_live_rule_sites": 1.4638888888888888,
+      "mean_original_site_population": 8.602777777777778
+    },
+    {
+      "environment": "constrained",
+      "challenger": "hereditary",
+      "world_runs": 720,
+      "outcomes": {
+        "challenger_rule_absent": 258,
+        "mixed_rules_at_horizon": 316,
+        "challenger_rule_all_live_sites": 146
+      },
+      "mean_adoptions": 1.4013888888888888,
+      "mean_live_rule_sites": 1.1694444444444445,
+      "mean_original_site_population": 7.501388888888889
+    },
+    {
+      "environment": "scarce",
+      "challenger": "neo_monarchy",
+      "world_runs": 720,
+      "outcomes": {
+        "world_extinction": 720
+      },
+      "mean_adoptions": 0.1875,
+      "mean_live_rule_sites": 0,
+      "mean_original_site_population": 0
+    },
+    {
+      "environment": "scarce",
+      "challenger": "resident_vote",
+      "world_runs": 720,
+      "outcomes": {
+        "world_extinction": 719,
+        "challenger_rule_absent": 1
+      },
+      "mean_adoptions": 0.15138888888888888,
+      "mean_live_rule_sites": 0,
+      "mean_original_site_population": 0
+    },
+    {
+      "environment": "scarce",
+      "challenger": "hereditary",
+      "world_runs": 720,
+      "outcomes": {
+        "world_extinction": 719,
+        "challenger_rule_absent": 1
+      },
+      "mean_adoptions": 0.15138888888888888,
+      "mean_live_rule_sites": 0,
+      "mean_original_site_population": 0
+    }
+  ],
+  "viability_by_environment_strategy": [
+    {
+      "environment": "abundant",
+      "pure_strategy": "C",
+      "temptation": 1,
+      "world_runs": 180,
+      "world_extinctions": 52,
+      "mean_final_population": 48.166666666666664,
+      "mean_births": 132.45555555555555
+    },
+    {
+      "environment": "abundant",
+      "pure_strategy": "C",
+      "temptation": 5,
+      "world_runs": 180,
+      "world_extinctions": 52,
+      "mean_final_population": 48.166666666666664,
+      "mean_births": 132.45555555555555
+    },
+    {
+      "environment": "abundant",
+      "pure_strategy": "D",
+      "temptation": 1,
+      "world_runs": 180,
+      "world_extinctions": 180,
+      "mean_final_population": 0,
+      "mean_births": 9.833333333333334
+    },
+    {
+      "environment": "abundant",
+      "pure_strategy": "D",
+      "temptation": 5,
+      "world_runs": 180,
+      "world_extinctions": 0,
+      "mean_final_population": 130.26111111111112,
+      "mean_births": 284.5444444444444
+    },
+    {
+      "environment": "constrained",
+      "pure_strategy": "C",
+      "temptation": 1,
+      "world_runs": 180,
+      "world_extinctions": 78,
+      "mean_final_population": 3.4555555555555557,
+      "mean_births": 48.016666666666666
+    },
+    {
+      "environment": "constrained",
+      "pure_strategy": "C",
+      "temptation": 5,
+      "world_runs": 180,
+      "world_extinctions": 78,
+      "mean_final_population": 3.4555555555555557,
+      "mean_births": 48.016666666666666
+    },
+    {
+      "environment": "constrained",
+      "pure_strategy": "D",
+      "temptation": 1,
+      "world_runs": 180,
+      "world_extinctions": 180,
+      "mean_final_population": 0,
+      "mean_births": 9.833333333333334
+    },
+    {
+      "environment": "constrained",
+      "pure_strategy": "D",
+      "temptation": 5,
+      "world_runs": 180,
+      "world_extinctions": 0,
+      "mean_final_population": 35.28888888888889,
+      "mean_births": 123.44444444444444
+    },
+    {
+      "environment": "scarce",
+      "pure_strategy": "C",
+      "temptation": 1,
+      "world_runs": 180,
+      "world_extinctions": 180,
+      "mean_final_population": 0,
+      "mean_births": 14.866666666666667
+    },
+    {
+      "environment": "scarce",
+      "pure_strategy": "C",
+      "temptation": 5,
+      "world_runs": 180,
+      "world_extinctions": 180,
+      "mean_final_population": 0,
+      "mean_births": 14.866666666666667
+    },
+    {
+      "environment": "scarce",
+      "pure_strategy": "D",
+      "temptation": 1,
+      "world_runs": 180,
+      "world_extinctions": 180,
+      "mean_final_population": 0,
+      "mean_births": 9.833333333333334
+    },
+    {
+      "environment": "scarce",
+      "pure_strategy": "D",
+      "temptation": 5,
+      "world_runs": 180,
+      "world_extinctions": 177,
+      "mean_final_population": 0.016666666666666666,
+      "mean_births": 19.711111111111112
+    }
+  ],
+  "posthoc_partial_accountability_coverage": [
+    {
+      "environment": "abundant",
+      "initial_regime": "neo_monarchy",
+      "site_runs": 720,
+      "mean_population": 7.231944444444444,
+      "total_diverted_food": 30288,
+      "total_detected_diversions": 7471,
+      "total_controller_turnovers": 10199,
+      "limits": "Turnovers include death/succession and institutional adoption, not solely accountability removals"
+    },
+    {
+      "environment": "abundant",
+      "initial_regime": "resident_vote",
+      "site_runs": 720,
+      "mean_population": 18.175,
+      "total_diverted_food": 34820,
+      "total_detected_diversions": 8658,
+      "total_controller_turnovers": 13109,
+      "limits": "Turnovers include death/succession and institutional adoption, not solely accountability removals"
+    },
+    {
+      "environment": "abundant",
+      "initial_regime": "hereditary",
+      "site_runs": 720,
+      "mean_population": 14.136111111111111,
+      "total_diverted_food": 34148,
+      "total_detected_diversions": 8500,
+      "total_controller_turnovers": 3153,
+      "limits": "Turnovers include death/succession and institutional adoption, not solely accountability removals"
+    },
+    {
+      "environment": "constrained",
+      "initial_regime": "neo_monarchy",
+      "site_runs": 720,
+      "mean_population": 3.201388888888889,
+      "total_diverted_food": 28892,
+      "total_detected_diversions": 7246,
+      "total_controller_turnovers": 9831,
+      "limits": "Turnovers include death/succession and institutional adoption, not solely accountability removals"
+    },
+    {
+      "environment": "constrained",
+      "initial_regime": "resident_vote",
+      "site_runs": 720,
+      "mean_population": 4.7972222222222225,
+      "total_diverted_food": 32316,
+      "total_detected_diversions": 8083,
+      "total_controller_turnovers": 11568,
+      "limits": "Turnovers include death/succession and institutional adoption, not solely accountability removals"
+    },
+    {
+      "environment": "constrained",
+      "initial_regime": "hereditary",
+      "site_runs": 720,
+      "mean_population": 4.016666666666667,
+      "total_diverted_food": 31964,
+      "total_detected_diversions": 7937,
+      "total_controller_turnovers": 3163,
+      "limits": "Turnovers include death/succession and institutional adoption, not solely accountability removals"
+    },
+    {
+      "environment": "scarce",
+      "initial_regime": "neo_monarchy",
+      "site_runs": 720,
+      "mean_population": 0.001388888888888889,
+      "total_diverted_food": 10404,
+      "total_detected_diversions": 2604,
+      "total_controller_turnovers": 3063,
+      "limits": "Turnovers include death/succession and institutional adoption, not solely accountability removals"
+    },
+    {
+      "environment": "scarce",
+      "initial_regime": "resident_vote",
+      "site_runs": 720,
+      "mean_population": 0,
+      "total_diverted_food": 8960,
+      "total_detected_diversions": 2222,
+      "total_controller_turnovers": 2766,
+      "limits": "Turnovers include death/succession and institutional adoption, not solely accountability removals"
+    },
+    {
+      "environment": "scarce",
+      "initial_regime": "hereditary",
+      "site_runs": 720,
+      "mean_population": 0,
+      "total_diverted_food": 8678,
+      "total_detected_diversions": 2162,
+      "total_controller_turnovers": 610,
+      "limits": "Turnovers include death/succession and institutional adoption, not solely accountability removals"
+    }
+  ],
+  "cautions": [
+    "No historical or human genetic claims",
+    "No certification of individual/group/society ESS",
+    "Allele lineage cannot leave focal group when exit disabled; global fixation may be rival extinction",
+    "Institution challenger frequency1/3 is not infinitesimally rare",
+    "Final rule occupancy can reflect selective extinction rather than copying",
+    "Initial assignment intent-to-treat, not conditioning on final rule",
+    "Intervals describe synthetic seed variation with no multiple-testing correction"
+  ]
+}

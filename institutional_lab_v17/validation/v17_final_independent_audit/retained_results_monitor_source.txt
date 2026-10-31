@@ -1,0 +1,60 @@
+import sys,time,json,traceback,gzip,hashlib
+from pathlib import Path
+BASE=Path('/workspace/scratch/f3c063132eda');sys.path.insert(0,str(BASE/'v17_independent_audit'))
+import runner_panel as panel
+import runner_retained as a
+from assay_receipt_recheck import recheck,physical_rows
+project=BASE/'institutional_lab_v17';freeze=project/'validation/v17_assay/freeze.json';root=project/'validation/v17_assay/results';out=BASE/'v17_independent_audit/retained_results';out.mkdir(exist_ok=True)
+m,freeze_hash,initials=panel.verify_manifest(freeze,project);source_hash=a.digest(m['sources']);expected=panel.registry();snapshots={};done={};decisions=None;commit=None;commit_hash=None;prefixes=set()
+try:
+ while True:
+  # Pure read-only source/matrix verification; no model imports, RNG draws or replay.
+  panel.verify_manifest(freeze,project)
+  if (root/'STOP.json').exists():print('CORRECTNESS_STOP '+(root/'STOP.json').read_text(),flush=True);break
+  for seed,initial in initials.items():
+   path=root/'warmup'/f's{seed}'
+   if seed not in snapshots and (path/'completion.json').exists():
+    snapshots[seed]=panel.audit_warmup(path,initial,physical_rows);done[f'warmup/s{seed}']={'ticks':12,'full_state_and_physical_receipts':True};print('WARMUP_AUDITED '+str(seed),flush=True)
+  if decisions is None and (root/'PLANNING_COMMITMENT.json').exists():
+   decisions,commit_hash,commit=panel.verify_decisions(root,source_hash);panel.verify_authorizations(root,decisions)
+   print('ALL30_PLANNING_COMMITMENTS_AND120_AUTHORIZATION_TABLES_RECONCILED',flush=True)
+   (out/'PLANNING_COMMITMENT_AUDIT.json').write_text(json.dumps(dict(freeze_hash=freeze_hash,commitment_hash=commit_hash,contexts=30,horizon_weight_tables=120,independently_recomputed=True),indent=2)+'\n')
+  changed=False
+  for key,spec in expected.items():
+   if key in done or spec['kind']=='warmup' or not(root/key/'completion.json').exists():continue
+   seed=(spec.get('context') or spec.get('joint'))['seed']
+   if seed not in snapshots:continue
+   path=root/key;completion=a.read(path/'completion.json');meta=completion['metadata']
+   # Supplement exact directory-to-frozen-admission identity, not just self-consistent metadata hashes.
+   if spec['kind']=='joint':
+    if decisions is None:raise RuntimeError('joint completion preceded planning commitment')
+    a.require(meta['joint']==spec['joint'] and meta['planning_commitment_hash']==commit_hash,'joint exact frozen graph identity')
+    cell=spec['joint'];actions=[]
+    for site,objective in enumerate(cell['permutation']):
+     selection=decisions[f"s{seed}_{cell['condition']}_g{site}"]['choices']['12']['primary']['selected'][objective];actions.append(dict(rebate=selection['choice'],divert=selection['divert']))
+   else:
+    a.require(meta['context']==spec['context'] and meta['branch']==spec['branch'],'branch exact frozen graph identity');actions=None
+    if spec['kind']=='evaluation':a.require(decisions is not None,'evaluation completion preceded planning commitment')
+   result=a.audit_branch(path,snapshots[seed],initials[seed]['globals'],source_hash,actions,recheck);result['frozen_key']=key;result['freeze_hash']=freeze_hash
+   (out/(key.replace('/','__')+'.json')).write_text(json.dumps(result,indent=2)+'\n');done[key]=result;changed=True
+   if (len(done)-2)%24==0:print('AUDITED '+str(len(done))+'/962 last='+key,flush=True)
+  for c in panel.contexts():
+   if c['id'] in prefixes:continue
+   required=[f"planning/{c['id']}/{b['id']}" for b in panel.specs() if b['kind']=='planning']
+   if not all(k in done for k in required):continue
+   for stream in (0,1):
+    for rebate in (0,1,2):
+     for divert in (False,True):
+      rows=[]
+      for h in (12,24):
+       with gzip.open(root/'planning'/c['id']/f'plan_h{h}_s{stream}_r{rebate}_d{int(divert)}'/'ticks.jsonl.gz','rt') as f:rows.append([json.loads(line) for line in f])
+      a.require(rows[0]==rows[1][:12],'12/24 paired prefix '+c['id'])
+   prefixes.add(c['id']);print('CONTEXT24_PLANNING_BRANCHES_AUDITED '+c['id']+' contexts='+str(len(prefixes))+'/30',flush=True)
+  if changed:(out/'PROGRESS.json').write_text(json.dumps(dict(audited=len(done),total=962,planning_context_prefixes=len(prefixes),last_update_ns=time.time_ns()),indent=2)+'\n')
+  if len(done)==962 and (root/'EXECUTION_COMPLETE.json').exists():
+   final=panel.final_accounting(root,m,freeze_hash,commit);final['authorizations']=panel.verify_authorizations(root,decisions);final['aggregate']=panel.verify_aggregate(root,decisions)
+   panel.verify_manifest(freeze,project);final.update(freeze_hash=freeze_hash,source_files=len(m['sources']),independent_admission_checks=len(done),all_branch_physical_and_receipt_callbacks=True,all_planning_prefixes=len(prefixes))
+   (out/'FINAL_COMPLETION_VERIFICATION.json').write_text(json.dumps(final,indent=2)+'\n');(out/'ALL962_INDEPENDENT_AUDIT.json').write_text(json.dumps(dict(verification=final,results=done),indent=2)+'\n');print('ALL962_INDEPENDENTLY_RECONCILED '+json.dumps(final),flush=True);break
+  time.sleep(15)
+except BaseException:
+ details=traceback.format_exc();(out/'AUDIT_EXCEPTION.txt').write_text(details);print('AUDIT_EXCEPTION\n'+details,flush=True);raise

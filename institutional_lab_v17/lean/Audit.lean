@@ -1,0 +1,19 @@
+import InstitutionalFalsification
+#print axioms InstitutionalFalsification.Portfolio.bothOwnA
+#print axioms InstitutionalFalsification.Portfolio.aliceValues
+#print axioms InstitutionalFalsification.Portfolio.bobValues
+#print axioms InstitutionalFalsification.Portfolio.oppositePreferences
+#print axioms InstitutionalFalsification.Portfolio.notSameRanking
+#print axioms InstitutionalFalsification.Portfolio.sharedOwnershipInsufficient
+#print axioms InstitutionalFalsification.Portfolio.soleAOwnerPrefersQ
+#print axioms InstitutionalFalsification.Exit.highStayNash
+#print axioms InstitutionalFalsification.Exit.residentWouldPreferLow
+#print axioms InstitutionalFalsification.Exit.stayingIsRational
+#print axioms InstitutionalFalsification.Exit.exitAndEquilibriumDoNotMaximizeResidentWelfare
+#print axioms InstitutionalFalsification.Exit.participationBound
+#print axioms InstitutionalFalsification.Exit.zeroMovingCostParticipation
+#print axioms InstitutionalFalsification.Commitment.honorWeaklyOptimal
+#print axioms InstitutionalFalsification.Commitment.repudiationStrictlyOptimal
+#print axioms InstitutionalFalsification.Commitment.enforcementThresholdExample
+#print axioms InstitutionalFalsification.Invasion.profitableMutantNotNash
+#print axioms InstitutionalFalsification.Invasion.exampleNotNash

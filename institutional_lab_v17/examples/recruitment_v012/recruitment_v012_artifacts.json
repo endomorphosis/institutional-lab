@@ -1,0 +1,189 @@
+{
+  "schema": "institutional-lab/recruitment/v1",
+  "provenance": {
+    "files_sha256": {
+      "institutional_lab/__init__.py": "4501da4b1b65fe4c5756e4c7572fd6a8db8419442ed773dbd1c50638973a826b",
+      "institutional_lab/accountability.py": "1a42391d042827dbbe63bec3f10aec91dfda45c9818ac3dc165bfe074035e6e3",
+      "institutional_lab/cli.py": "bfd7c3c4b6d822f191a8e8faa0dac83af3b2f45603df1661b1ea0372ec91bbb0",
+      "institutional_lab/coevolution.py": "d099068da1a90afb4b074bbaf2191fb699e5c7cbe3da1562d5dcba27feb27248",
+      "institutional_lab/coevolution_experiments.py": "b9f407f735ce158f79faf57071bf9eacac9b1a59bb2e39d349429dd76121b1e1",
+      "institutional_lab/conflict.py": "cc8399cc499b050de8cfa184261156b48507b7dfe7ac05c4c57c24dcb2ad265c",
+      "institutional_lab/conflict_experiments.py": "e41775a93e7b9cc62f018a62de9bf8b2acc5adda755509e1eaa95d9c0991493b",
+      "institutional_lab/coupled.py": "25906490c3f892bb03a44ae2132d456e4f85692246962c110264daf1c7d855fc",
+      "institutional_lab/evolution.py": "6c21c700736ece94e4305fd02af12e869eaadc2ad09a258d06706dcfe12d09b2",
+      "institutional_lab/experiments.py": "e5654f6ae4db22237b169aba5a8eba76fa2de3f90f671e655612e0cc619ceb17",
+      "institutional_lab/fairness.py": "4b8642e20ddcb6aa8be477b30f499ad38df7321b34a387957e28f6899140cd31",
+      "institutional_lab/governance.py": "b4b8d138a811c22cb5e109f77350031f7af6e2af6b3bb573ec4aa48844148af3",
+      "institutional_lab/institutions.py": "cd4210c500ae5aaf87027d6f2fff33d7702dba8fd60933489f6fc9e4466b7c0b",
+      "institutional_lab/kernel.py": "cc7127e82eddee2c9999c97ad0e47e9d282ad47e1b075815f4bdb80331099279",
+      "institutional_lab/mobility.py": "a7345c58bc3e92d4e93234a88854531b82131f77995f56b06f5706d9e2c8db1c",
+      "institutional_lab/multilevel.py": "887eb7c440ac9bdfdceb7d5f35c7a27e72b483b603706c2510be95c2a8a753e7",
+      "institutional_lab/recruitment_ecology.py": "b32f87f2afc4b6aaa2c705ef6695dc6b31768ad91ab2d10eee008c85584d0aab",
+      "institutional_lab/recruitment_experiments.py": "be8b93491e638c21581612b50b90ffe94b89b9552d16922111f5b7daf2c8524d",
+      "institutional_lab/reproductive_ecology.py": "d34eebee2913d858cf5ab8440dc49dc863cb1c42dd31928e933260a598f20636",
+      "institutional_lab/reproductive_ecology_experiments.py": "f8934d60bc68fbf63ce7f9e947fa8f681e2b98bae183cdb76991f771bfaa8231",
+      "institutional_lab/resistance.py": "09561b4414acd78d99647fa74d52c07ce06ede8b36226e6b0cd4a058a1253cfa",
+      "institutional_lab/resistance_experiments.py": "bf7906e99b13577842fa356f3f895deb17efac0774ca8d0daffe519a63333137",
+      "institutional_lab/social_genetics.py": "223deaa90ad96c29b03d8f13ecd06f99a22e2da128c8ac85d3b8d9403ea11124",
+      "institutional_lab/social_genetics_experiments.py": "13fe78247b75ab35b28368a038032f2736099d8d69f631e9bc37e4319cf945c2",
+      "institutional_lab/societies.py": "e7cc27039ea9e138c7f40b745bec786f16e747f294026c1084b3b36e413166d2",
+      "institutional_lab/strategic.py": "9795d8a178a7729ef23e1f96cd0dea814404eb208259af392071a3f15a4d9309",
+      "institutional_lab/strategic_experiments.py": "3cb80e78abfc955f79f742a544b4aa8dae94a6a59578c444cd666ddb85e9e530",
+      "institutional_lab/stress_experiments.py": "373b8a879b2e41e409f5386d52ddaeb2944d03d755f0363b6c8405fbcb53da5e",
+      "institutional_lab/tag_baseline.py": "24dd06b2b1ebe6dd1faf88a19bff81ab68efb28537b61338c8e0384330536828",
+      "institutional_lab/viability_baselines.py": "530191e4ba84a5cae56599c940aaa83ab73fdfd6b805977e8e25482dafc7dd1d",
+      "institutional_lab/viable_invasion_experiments.py": "b6c273926606858ca3f338aa8c690bcbd0a3a49b3fcc6065facb4765182860b2",
+      "tests/test_recruitment_audit.py": "84705e1d556ae89f304a0b7885412213496a6cdef39e4825f543ba2d59b32657",
+      "tests/test_recruitment_ecology.py": "dd81cf52988e6da9a85bfa91075cce3feafa9b24e93cf3946c8b332b40df5e4f",
+      "tests/test_recruitment_experiments.py": "ff7a42ec0228a60245b4bf4368b68b3d6c0691d11adcef0d53e1c8be3a1beb62",
+      "docs/RECRUITMENT_EXPERIMENTS.md": "980b5caa2b7101b244e86e18ee908aeab08b939d54cb88850f70ffae7e501375",
+      "docs/RECRUITMENT_INFERENCE_LIMITS.md": "2ea18a5dd98c18512e1a23e9a754c3c5ef9a0b805e43ef548f15645a27efd6d0",
+      "docs/RECRUITMENT_MODEL.md": "a414b0c31d5f28d166ca9996ae8a7e86980d8625c81d98a002a7eaf65614fbb0",
+      "validation/v12_diagnostics/recruitment_independent_tests.txt": "445c9562cc4509a6e10ead5114bc21f1ff4110ab0ff8764d380af103cb8d26b9",
+      "validation/v12_diagnostics/recruitment_primary_tests.txt": "fd6ddec17a78ecf8c1c2da327abf4f1f5abc6470472b363ab1440a87ccc062c1",
+      "validation/v12_diagnostics/recruitment_independent_review.md": "0c11944ab116be86e505bda9a9ff63fe1d8f380c1c7d972a5e4675fa2776bdb3",
+      "validation/v12_diagnostics/diagnose_demography.py": "acd93d8165fb7891e33ac9c244d1d20556b368db626dd4c4329f717fe85bdad0",
+      "validation/v12_diagnostics/DEMOGRAPHIC_BOTTLENECK_MEMO.md": "8e2dab14bfc0c47170882a4117e2573e83d828f7c44a37f7f893b6e0bd2a27cb",
+      "validation/v12_diagnostics/demography_evidence.json": "52dc724363df728c0be50e1646469839be4e9b23b047e9413920bd7ac25e180f",
+      "docs/RECRUITMENT_FORMALIZATION.md": "65f4f69f234e7621b1c20b1639ef7ebc8cbf77558e977c070924a53f273cb02e",
+      "lean/RecruitmentAccounting.lean": "069dfe55b0e11a76fc50e31dda7cefbb5c91083de5b50c7719575ab17a62e4b7",
+      "lean/RecruitmentAccountingAudit.lean": "8a36d3ec925ffb7f8c84614a28d0baffaed1ea0ba8bb52203953ef8815ddddcf",
+      "lean/RecruitmentAccountingRegression.lean": "e1a4a9568af5606a589902311018f48601ad30ee0b72965aa3fa6d4fd7074959",
+      "validation/v12-recruitment-formalization-manifest.json": "a1793cd3ec3de435909d9180a8812e04039a31ac0605af91a13ec43fb313f878",
+      "validation/v12-lean-recruitment.log": "56173269fe88a6e46eb011011c726d25eed26ff623b1c48648d5f7482a56325b",
+      "validation/v12-recruitment-semantic-tests.log": "6e9ffff608fbce8fb7c80720557b8a485cdb46748585a221647a3788e78d5f6d"
+    },
+    "combined_sha256": "3ce660312edcfc9c4353efabd8d94ae6ec34bb97b3062e8fe3c5c649c5927ca3"
+  },
+  "artifacts": [
+    {
+      "filename": "recruitment_v012_design.json",
+      "bytes": 19252,
+      "sha256": "79cc50fed2c8e71f41cc3b2458564eaa771ff6baa516d430617aa2c3c70a4e1f"
+    },
+    {
+      "filename": "recruitment_v012_full_replay_abundant.json.gz",
+      "bytes": 447918,
+      "sha256": "8ddeb8dfe96fb308f4fd031aedd246a63f40ab16929f85663cf476dbb3aaa8eb"
+    },
+    {
+      "filename": "recruitment_v012_full_replay_constrained.json.gz",
+      "bytes": 135965,
+      "sha256": "5e2f808401f72658763f557d3fef3f2b996dffcad5e619ed1ead68b7a2367dad"
+    },
+    {
+      "filename": "recruitment_v012_full_replay_scarce.json.gz",
+      "bytes": 120014,
+      "sha256": "ebb1eadcb52ac758f424d3c410a4473e7c72938fc97a2fd54bc65557f317a5b2"
+    },
+    {
+      "filename": "recruitment_v012_raw_part001.jsonl.gz",
+      "bytes": 2501565,
+      "sha256": "3f4bd2597081d995f0eb857be377b0d15b0dab9ebebbc71e8024af847c364ccf"
+    },
+    {
+      "filename": "recruitment_v012_raw_part002.jsonl.gz",
+      "bytes": 2611051,
+      "sha256": "4b773009d5fafcca0a83e49b357308c592246a9831bff8b7845ed67955f191c4"
+    },
+    {
+      "filename": "recruitment_v012_raw_part003.jsonl.gz",
+      "bytes": 560603,
+      "sha256": "d231e335bbe20156a06b089e91148927465508cc686c685f61e1da6f0f85739b"
+    },
+    {
+      "filename": "recruitment_v012_raw_part004.jsonl.gz",
+      "bytes": 607052,
+      "sha256": "f7488948b464fbc2ea4e73ee7b02a9fb8f4314400905695c6782b2d7f9e8dcb1"
+    },
+    {
+      "filename": "recruitment_v012_raw_part005.jsonl.gz",
+      "bytes": 465175,
+      "sha256": "13582467488e0beff430188523b6217a16ce851f66ea1bb7cd69c5d6e10b9edf"
+    },
+    {
+      "filename": "recruitment_v012_raw_part006.jsonl.gz",
+      "bytes": 490651,
+      "sha256": "79abc31f4187a73f8f76d0e2eb3adc9101e3fd34dc0841964c45f0552d4d7af2"
+    },
+    {
+      "filename": "recruitment_v012_sources.tar.gz",
+      "bytes": 209042,
+      "sha256": "6b3a9dff0cebd2eb2c2f32e7762598af7194912bf5078cc9a8ef287d85ad0975"
+    },
+    {
+      "filename": "recruitment_v012_summary.json",
+      "bytes": 5269304,
+      "sha256": "abd2b0a1f6b29c8ee04001c2be85db007910cd24fa6750df1b195c8202d50318"
+    }
+  ],
+  "exact_replays": [
+    {
+      "environment": "abundant",
+      "resident": "11",
+      "bond_reserve_food": 0,
+      "maturity": 4,
+      "seed": 12007,
+      "exact_match": true,
+      "full_report_sha256": "262261f10bd10c9f33c0198b4ad9beafc87fc0d353a77cabd60e55e58d55a5a1",
+      "row_sha256": "00d6daaad245f1602bfb1e528b76e0bcde1e8a52203dcf9b1dce089162b4efed"
+    },
+    {
+      "environment": "constrained",
+      "resident": "11",
+      "bond_reserve_food": 0,
+      "maturity": 4,
+      "seed": 12007,
+      "exact_match": true,
+      "full_report_sha256": "39b27e5511060d03435d3962b67b26e09eb6eb5ff7a2b9202128d4aa59842dee",
+      "row_sha256": "827fb654f21f6f1152783f0fb559099297c71836351581ec7e8120cffdcef7ed"
+    },
+    {
+      "environment": "scarce",
+      "resident": "11",
+      "bond_reserve_food": 0,
+      "maturity": 4,
+      "seed": 12007,
+      "exact_match": true,
+      "full_report_sha256": "0cb6611cedd2f9cc6fe5f1ebf4105065e3a4c88c73ebde5534e46fdfe6b56be3",
+      "row_sha256": "e115388afb2f38b888733fe92e59a52907d79e098e6a5caadbe1b9d291c1735b"
+    }
+  ],
+  "legacy_checks": [
+    {
+      "environment": "abundant",
+      "resident": "11",
+      "seed": 12007,
+      "legacy_report_sha256": "b96839c6a0d1e083026cafd8e4cdaa3555fab7f786ea0d9016e6ee015fe32ebc",
+      "compatible_report_sha256": "b96839c6a0d1e083026cafd8e4cdaa3555fab7f786ea0d9016e6ee015fe32ebc",
+      "exact_match": true,
+      "legacy_state_sha256": "cf187a9df1885d5394247de9a19dee4ebbb6babb47015d37abdcfef6d3bda9eb",
+      "compatible_state_sha256": "cf187a9df1885d5394247de9a19dee4ebbb6babb47015d37abdcfef6d3bda9eb",
+      "comparison": "complete report and instance/RNG state excluding explicit new bond_reserve_food config field"
+    },
+    {
+      "environment": "constrained",
+      "resident": "11",
+      "seed": 12007,
+      "legacy_report_sha256": "ae831cd0bfb10bae9645af2cb18be2e637eafeeb11ae3069b9af65def1c413e4",
+      "compatible_report_sha256": "ae831cd0bfb10bae9645af2cb18be2e637eafeeb11ae3069b9af65def1c413e4",
+      "exact_match": true,
+      "legacy_state_sha256": "2015ae63819535c703a21ec2a14a0b1a2f22fbd727d2430796bdb7f611e6bcd7",
+      "compatible_state_sha256": "2015ae63819535c703a21ec2a14a0b1a2f22fbd727d2430796bdb7f611e6bcd7",
+      "comparison": "complete report and instance/RNG state excluding explicit new bond_reserve_food config field"
+    },
+    {
+      "environment": "scarce",
+      "resident": "11",
+      "seed": 12007,
+      "legacy_report_sha256": "f9f1e19b42efff52838e37f56d8ca4c4d10a6791003878b521e2c7b6887472d2",
+      "compatible_report_sha256": "f9f1e19b42efff52838e37f56d8ca4c4d10a6791003878b521e2c7b6887472d2",
+      "exact_match": true,
+      "legacy_state_sha256": "8aa536fe207bf9e9ea34832bc444121421de66525b889573aa2ea762aa085f0f",
+      "compatible_state_sha256": "8aa536fe207bf9e9ea34832bc444121421de66525b889573aa2ea762aa085f0f",
+      "comparison": "complete report and instance/RNG state excluding explicit new bond_reserve_food config field"
+    }
+  ],
+  "worlds": 384,
+  "political_invasion_worlds": 0
+}

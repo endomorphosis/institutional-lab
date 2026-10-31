@@ -1,0 +1,239 @@
+test_bad_hash_rejected (test_analyze.BoundaryTests.test_bad_hash_rejected) ... ok
+test_duplicate_rejected (test_analyze.BoundaryTests.test_duplicate_rejected) ... ok
+test_empty_rejected (test_analyze.BoundaryTests.test_empty_rejected) ... ok
+test_invalid_manifest_types (test_analyze.BoundaryTests.test_invalid_manifest_types) ... ok
+test_mapping_required (test_analyze.BoundaryTests.test_mapping_required) ... ok
+test_missing_identifier_rejected (test_analyze.BoundaryTests.test_missing_identifier_rejected) ... ok
+test_missingness_retained_and_synthetic_label (test_analyze.BoundaryTests.test_missingness_retained_and_synthetic_label) ... ok
+test_numeric_invalid (test_analyze.BoundaryTests.test_numeric_invalid) ... ok
+test_schema_rejected (test_analyze.BoundaryTests.test_schema_rejected) ... ok
+test_holdout_does_not_change_training_baseline (test_demographic_v11.ObservedDemographicTests.test_holdout_does_not_change_training_baseline) ... ERROR
+test_life_accounting_corruption_rejected (test_demographic_v11.ObservedDemographicTests.test_life_accounting_corruption_rejected) ... ERROR
+test_missing_or_duplicate_table_rejected (test_demographic_v11.ObservedDemographicTests.test_missing_or_duplicate_table_rejected) ... ERROR
+test_negative_and_nonfinite_rates_rejected (test_demographic_v11.ObservedDemographicTests.test_negative_and_nonfinite_rates_rejected) ... ERROR
+test_observed_coverage_and_units (test_demographic_v11.ObservedDemographicTests.test_observed_coverage_and_units) ... ERROR
+test_rate_integral_is_not_individual_probability (test_demographic_v11.ObservedDemographicTests.test_rate_integral_is_not_individual_probability) ... ERROR
+test_six_rates_match_prior_official_report (test_demographic_v11.ObservedDemographicTests.test_six_rates_match_prior_official_report) ... ERROR
+test_source_hashes_and_normalized_bytes (test_demographic_v11.ObservedDemographicTests.test_source_hashes_and_normalized_bytes) ... ERROR
+test_source_tampering_rejected (test_demographic_v11.ObservedDemographicTests.test_source_tampering_rejected) ... ERROR
+test_superscript_does_not_corrupt_leading_digit (test_demographic_v11.ObservedDemographicTests.test_superscript_does_not_corrupt_leading_digit) ... ERROR
+test_survivorship_increase_rejected (test_demographic_v11.ObservedDemographicTests.test_survivorship_increase_rejected) ... ERROR
+test_temporal_holdout_arithmetic (test_demographic_v11.ObservedDemographicTests.test_temporal_holdout_arithmetic) ... ERROR
+test_terminal_interval_is_open_ended (test_demographic_v11.ObservedDemographicTests.test_terminal_interval_is_open_ended) ... ERROR
+test_all_self_not_outgroup_favoritism (test_v07_benchmark.ObservedBenchmarkTests.test_all_self_not_outgroup_favoritism) ... ok
+test_checksum_tampering_rejected (test_v07_benchmark.ObservedBenchmarkTests.test_checksum_tampering_rejected) ... ok
+test_condition_mutation_rejected (test_v07_benchmark.ObservedBenchmarkTests.test_condition_mutation_rejected) ... ok
+test_duplicate_or_missing_wave_rejected (test_v07_benchmark.ObservedBenchmarkTests.test_duplicate_or_missing_wave_rejected) ... ok
+test_invalid_values_rejected (test_v07_benchmark.ObservedBenchmarkTests.test_invalid_values_rejected) ... ok
+test_log_loss_and_brier_from_counts (test_v07_benchmark.ObservedBenchmarkTests.test_log_loss_and_brier_from_counts) ... ok
+test_manifest_object_required (test_v07_benchmark.ObservedBenchmarkTests.test_manifest_object_required) ... ok
+test_missing_context_uses_train_pool (test_v07_benchmark.ObservedBenchmarkTests.test_missing_context_uses_train_pool) ... ok
+test_no_game_or_participant_leakage (test_v07_benchmark.ObservedBenchmarkTests.test_no_game_or_participant_leakage) ... ok
+test_probabilities_are_smoothed_and_normalized (test_v07_benchmark.ObservedBenchmarkTests.test_probabilities_are_smoothed_and_normalized) ... ok
+test_source_is_pinned (test_v07_benchmark.ObservedBenchmarkTests.test_source_is_pinned) ... ok
+test_split_is_row_order_invariant (test_v07_benchmark.ObservedBenchmarkTests.test_split_is_row_order_invariant) ... ok
+test_stored_output_recomputes (test_v07_benchmark.ObservedBenchmarkTests.test_stored_output_recomputes) ... ok
+test_synthetic_label_rejected (test_v07_benchmark.ObservedBenchmarkTests.test_synthetic_label_rejected) ... ok
+test_test_outcomes_cannot_change_split_or_parameters (test_v07_benchmark.ObservedBenchmarkTests.test_test_outcomes_cannot_change_split_or_parameters) ... ok
+test_unexpected_field_and_empty_samples_rejected (test_v07_benchmark.ObservedBenchmarkTests.test_unexpected_field_and_empty_samples_rejected) ... ok
+test_verified_sample_dimensions (test_v07_benchmark.ObservedBenchmarkTests.test_verified_sample_dimensions) ... ok
+
+======================================================================
+ERROR: test_holdout_does_not_change_training_baseline (test_demographic_v11.ObservedDemographicTests.test_holdout_does_not_change_training_baseline)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/f3c063132eda/institutional_lab_v18/empirical/tests/test_demographic_v11.py", line 11, in setUp
+    self.f=b.fertility((ROOT/'cdc_db571_source.html').read_bytes())
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1019, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/f3c063132eda/institutional_lab_v18/empirical/v11/cdc_db571_source.html'
+
+======================================================================
+ERROR: test_life_accounting_corruption_rejected (test_demographic_v11.ObservedDemographicTests.test_life_accounting_corruption_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/f3c063132eda/institutional_lab_v18/empirical/tests/test_demographic_v11.py", line 11, in setUp
+    self.f=b.fertility((ROOT/'cdc_db571_source.html').read_bytes())
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1019, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/f3c063132eda/institutional_lab_v18/empirical/v11/cdc_db571_source.html'
+
+======================================================================
+ERROR: test_missing_or_duplicate_table_rejected (test_demographic_v11.ObservedDemographicTests.test_missing_or_duplicate_table_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/f3c063132eda/institutional_lab_v18/empirical/tests/test_demographic_v11.py", line 11, in setUp
+    self.f=b.fertility((ROOT/'cdc_db571_source.html').read_bytes())
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1019, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/f3c063132eda/institutional_lab_v18/empirical/v11/cdc_db571_source.html'
+
+======================================================================
+ERROR: test_negative_and_nonfinite_rates_rejected (test_demographic_v11.ObservedDemographicTests.test_negative_and_nonfinite_rates_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/f3c063132eda/institutional_lab_v18/empirical/tests/test_demographic_v11.py", line 11, in setUp
+    self.f=b.fertility((ROOT/'cdc_db571_source.html').read_bytes())
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1019, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/f3c063132eda/institutional_lab_v18/empirical/v11/cdc_db571_source.html'
+
+======================================================================
+ERROR: test_observed_coverage_and_units (test_demographic_v11.ObservedDemographicTests.test_observed_coverage_and_units)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/f3c063132eda/institutional_lab_v18/empirical/tests/test_demographic_v11.py", line 11, in setUp
+    self.f=b.fertility((ROOT/'cdc_db571_source.html').read_bytes())
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1019, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/f3c063132eda/institutional_lab_v18/empirical/v11/cdc_db571_source.html'
+
+======================================================================
+ERROR: test_rate_integral_is_not_individual_probability (test_demographic_v11.ObservedDemographicTests.test_rate_integral_is_not_individual_probability)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/f3c063132eda/institutional_lab_v18/empirical/tests/test_demographic_v11.py", line 11, in setUp
+    self.f=b.fertility((ROOT/'cdc_db571_source.html').read_bytes())
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1019, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/f3c063132eda/institutional_lab_v18/empirical/v11/cdc_db571_source.html'
+
+======================================================================
+ERROR: test_six_rates_match_prior_official_report (test_demographic_v11.ObservedDemographicTests.test_six_rates_match_prior_official_report)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/f3c063132eda/institutional_lab_v18/empirical/tests/test_demographic_v11.py", line 11, in setUp
+    self.f=b.fertility((ROOT/'cdc_db571_source.html').read_bytes())
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1019, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/f3c063132eda/institutional_lab_v18/empirical/v11/cdc_db571_source.html'
+
+======================================================================
+ERROR: test_source_hashes_and_normalized_bytes (test_demographic_v11.ObservedDemographicTests.test_source_hashes_and_normalized_bytes)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/f3c063132eda/institutional_lab_v18/empirical/tests/test_demographic_v11.py", line 11, in setUp
+    self.f=b.fertility((ROOT/'cdc_db571_source.html').read_bytes())
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1019, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/f3c063132eda/institutional_lab_v18/empirical/v11/cdc_db571_source.html'
+
+======================================================================
+ERROR: test_source_tampering_rejected (test_demographic_v11.ObservedDemographicTests.test_source_tampering_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/f3c063132eda/institutional_lab_v18/empirical/tests/test_demographic_v11.py", line 11, in setUp
+    self.f=b.fertility((ROOT/'cdc_db571_source.html').read_bytes())
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1019, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/f3c063132eda/institutional_lab_v18/empirical/v11/cdc_db571_source.html'
+
+======================================================================
+ERROR: test_superscript_does_not_corrupt_leading_digit (test_demographic_v11.ObservedDemographicTests.test_superscript_does_not_corrupt_leading_digit)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/f3c063132eda/institutional_lab_v18/empirical/tests/test_demographic_v11.py", line 11, in setUp
+    self.f=b.fertility((ROOT/'cdc_db571_source.html').read_bytes())
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1019, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/f3c063132eda/institutional_lab_v18/empirical/v11/cdc_db571_source.html'
+
+======================================================================
+ERROR: test_survivorship_increase_rejected (test_demographic_v11.ObservedDemographicTests.test_survivorship_increase_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/f3c063132eda/institutional_lab_v18/empirical/tests/test_demographic_v11.py", line 11, in setUp
+    self.f=b.fertility((ROOT/'cdc_db571_source.html').read_bytes())
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1019, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/f3c063132eda/institutional_lab_v18/empirical/v11/cdc_db571_source.html'
+
+======================================================================
+ERROR: test_temporal_holdout_arithmetic (test_demographic_v11.ObservedDemographicTests.test_temporal_holdout_arithmetic)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/f3c063132eda/institutional_lab_v18/empirical/tests/test_demographic_v11.py", line 11, in setUp
+    self.f=b.fertility((ROOT/'cdc_db571_source.html').read_bytes())
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1019, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/f3c063132eda/institutional_lab_v18/empirical/v11/cdc_db571_source.html'
+
+======================================================================
+ERROR: test_terminal_interval_is_open_ended (test_demographic_v11.ObservedDemographicTests.test_terminal_interval_is_open_ended)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/f3c063132eda/institutional_lab_v18/empirical/tests/test_demographic_v11.py", line 11, in setUp
+    self.f=b.fertility((ROOT/'cdc_db571_source.html').read_bytes())
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1019, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/f3c063132eda/institutional_lab_v18/empirical/v11/cdc_db571_source.html'
+
+----------------------------------------------------------------------
+Ran 39 tests in 0.111s
+
+FAILED (errors=13)

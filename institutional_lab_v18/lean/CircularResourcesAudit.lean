@@ -1,0 +1,18 @@
+import CircularResources
+#print axioms CircularResources.transferConserves
+#print axioms CircularResources.yieldResidue
+#print axioms CircularResources.storageDispatch
+#print axioms CircularResources.heatDoesNotRequireMaterialLoss
+#print axioms CircularResources.losslessStationaryPools
+#print axioms CircularResources.stationaryForever
+#print axioms CircularResources.cumulativeLeak
+#print axioms CircularResources.finiteStockServiceBound
+#print axioms CircularResources.excessiveLeakBlocksService
+#print axioms CircularResources.foodBudget
+#print axioms CircularResources.sharedLabor
+#print axioms CircularResources.replacementBudget
+#print axioms CircularResources.uniformCohortFixed
+#print axioms CircularResources.positiveLeakFinitePeriods
+#print axioms CircularResources.wholeWorkerReferenceBudget
+#print axioms CircularResources.ecologicalGrowthBound
+#print axioms CircularResources.ecologicalControlPoint

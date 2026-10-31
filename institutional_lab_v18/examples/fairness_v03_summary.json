@@ -1,0 +1,2287 @@
+{
+  "model": "conditional_cooperation_v0.3",
+  "seed": 20261028,
+  "replicates_per_condition": 300,
+  "population": 50,
+  "max_steps": 100000,
+  "selection_intensity": 1.0,
+  "limits": [
+    "Toy cultural strategy-copying process, not biological reproduction or regime evolution",
+    "Not a replication of the spatial/clonal papers; no empirical calibration",
+    "Analytic effective assortment assumes partners at rarity; finite kernel requires actual partners",
+    "Finite common assortment is zero whenever any extant strategy is singleton",
+    "F may be ESS in E/F/D yet invadable by unconditional nonmonitoring H",
+    "Payoffs are expected values; tags averaged, no explicit kinship or resources",
+    "Censored runs retained; by-horizon fixation differs from eventual chain fixation"
+  ],
+  "scenarios": [
+    {
+      "name": "random",
+      "analysis": {
+        "parameters": {
+          "benefit": "3",
+          "cost": "1",
+          "same_tag": "1/2",
+          "monitoring": "1/10",
+          "leakage": "1/10",
+          "assortment": "0"
+        },
+        "base_matrix": [
+          [
+            "1",
+            "23/20",
+            "-1/2"
+          ],
+          [
+            "17/20",
+            "19/10",
+            "-1/5"
+          ],
+          [
+            "3/2",
+            "3/10",
+            "0"
+          ]
+        ],
+        "effective_matrix": [
+          [
+            "1",
+            "23/20",
+            "-1/2"
+          ],
+          [
+            "17/20",
+            "19/10",
+            "-1/5"
+          ],
+          [
+            "3/2",
+            "3/10",
+            "0"
+          ]
+        ],
+        "invasion_advantages": {
+          "E_into_F": "-3/4",
+          "E_into_D": "-1/2",
+          "F_into_E": "-3/20",
+          "F_into_D": "-1/5",
+          "D_into_E": "1/2",
+          "D_into_F": "-8/5"
+        },
+        "pure_ess": {
+          "E": {
+            "ess": false,
+            "strict": false,
+            "margins": {
+              "F": "3/20",
+              "D": "-1/2"
+            },
+            "reason": "profitable rare mutant",
+            "tie_minimum": null
+          },
+          "F": {
+            "ess": true,
+            "strict": true,
+            "margins": {
+              "E": "3/4",
+              "D": "8/5"
+            },
+            "reason": "strict resident advantage",
+            "tie_minimum": null
+          },
+          "D": {
+            "ess": true,
+            "strict": true,
+            "margins": {
+              "E": "1/2",
+              "F": "1/5"
+            },
+            "reason": "strict resident advantage",
+            "tie_minimum": null
+          }
+        },
+        "full_matrix_with_unconditional_H": [
+          [
+            "1",
+            "23/20",
+            "-1/2",
+            "5/2"
+          ],
+          [
+            "17/20",
+            "19/10",
+            "-1/5",
+            "19/10"
+          ],
+          [
+            "3/2",
+            "3/10",
+            "0",
+            "3"
+          ],
+          [
+            "1/2",
+            "2",
+            "-1",
+            "2"
+          ]
+        ],
+        "H_into_F_margin": "1/10",
+        "robustness_warning": "For positive monitoring cost H invades all-F; restricted E/F/D ESS is not full-game ESS",
+        "scope": "effective three-strategy game; positive assortment assumes partners exist"
+      },
+      "pairwise_trials": [
+        {
+          "parameters": {
+            "benefit": "3",
+            "cost": "1",
+            "same_tag": "1/2",
+            "monitoring": "1/10",
+            "leakage": "1/10",
+            "assortment": "0"
+          },
+          "population": 50,
+          "initial_mutants": 1,
+          "mutant": "F",
+          "resident": "E",
+          "selection_intensity": 1.0,
+          "trials": 300,
+          "seed": 838063073980396105,
+          "max_updates": 100000,
+          "counts": {
+            "fixation": 10,
+            "extinction": 290,
+            "censored": 0
+          },
+          "observed_fixation_fraction": 0.03333333333333333,
+          "fixation_by_horizon_wilson_95": [
+            0.01820494733885481,
+            0.06026182580405482
+          ],
+          "eventual_fixation_empirical_bounds": [
+            0.03333333333333333,
+            0.03333333333333333
+          ],
+          "neutral_eventual_fixation": 0.02,
+          "chain_eventual_fixation": 0.02943241513439339,
+          "mean_updates": 231.78,
+          "kernel": "self-excluded expected-payoff Fermi imitation; available-partner assortment",
+          "interpretation": "strategy copying, not biological reproduction, resource accounting, or regime replacement"
+        },
+        {
+          "parameters": {
+            "benefit": "3",
+            "cost": "1",
+            "same_tag": "1/2",
+            "monitoring": "1/10",
+            "leakage": "1/10",
+            "assortment": "0"
+          },
+          "population": 50,
+          "initial_mutants": 5,
+          "mutant": "F",
+          "resident": "E",
+          "selection_intensity": 1.0,
+          "trials": 300,
+          "seed": 693515375287902291,
+          "max_updates": 100000,
+          "counts": {
+            "fixation": 49,
+            "extinction": 251,
+            "censored": 0
+          },
+          "observed_fixation_fraction": 0.16333333333333333,
+          "fixation_by_horizon_wilson_95": [
+            0.1258064331944026,
+            0.20937316743012502
+          ],
+          "eventual_fixation_empirical_bounds": [
+            0.16333333333333333,
+            0.16333333333333333
+          ],
+          "neutral_eventual_fixation": 0.1,
+          "chain_eventual_fixation": 0.1956914985867005,
+          "mean_updates": 671.32,
+          "kernel": "self-excluded expected-payoff Fermi imitation; available-partner assortment",
+          "interpretation": "strategy copying, not biological reproduction, resource accounting, or regime replacement"
+        },
+        {
+          "parameters": {
+            "benefit": "3",
+            "cost": "1",
+            "same_tag": "1/2",
+            "monitoring": "1/10",
+            "leakage": "1/10",
+            "assortment": "0"
+          },
+          "population": 50,
+          "initial_mutants": 1,
+          "mutant": "E",
+          "resident": "F",
+          "selection_intensity": 1.0,
+          "trials": 300,
+          "seed": 133291308978169944,
+          "max_updates": 100000,
+          "counts": {
+            "fixation": 0,
+            "extinction": 300,
+            "censored": 0
+          },
+          "observed_fixation_fraction": 0.0,
+          "fixation_by_horizon_wilson_95": [
+            8.673617379884035e-19,
+            0.012642971224546034
+          ],
+          "eventual_fixation_empirical_bounds": [
+            0.0,
+            0.0
+          ],
+          "neutral_eventual_fixation": 0.02,
+          "chain_eventual_fixation": 2.214489908894929e-08,
+          "mean_updates": 97.05333333333333,
+          "kernel": "self-excluded expected-payoff Fermi imitation; available-partner assortment",
+          "interpretation": "strategy copying, not biological reproduction, resource accounting, or regime replacement"
+        },
+        {
+          "parameters": {
+            "benefit": "3",
+            "cost": "1",
+            "same_tag": "1/2",
+            "monitoring": "1/10",
+            "leakage": "1/10",
+            "assortment": "0"
+          },
+          "population": 50,
+          "initial_mutants": 5,
+          "mutant": "E",
+          "resident": "F",
+          "selection_intensity": 1.0,
+          "trials": 300,
+          "seed": 3992680766753347883,
+          "max_updates": 100000,
+          "counts": {
+            "fixation": 0,
+            "extinction": 300,
+            "censored": 0
+          },
+          "observed_fixation_fraction": 0.0,
+          "fixation_by_horizon_wilson_95": [
+            8.673617379884035e-19,
+            0.012642971224546034
+          ],
+          "eventual_fixation_empirical_bounds": [
+            0.0,
+            0.0
+          ],
+          "neutral_eventual_fixation": 0.1,
+          "chain_eventual_fixation": 7.134992237519726e-07,
+          "mean_updates": 261.92333333333335,
+          "kernel": "self-excluded expected-payoff Fermi imitation; available-partner assortment",
+          "interpretation": "strategy copying, not biological reproduction, resource accounting, or regime replacement"
+        },
+        {
+          "parameters": {
+            "benefit": "3",
+            "cost": "1",
+            "same_tag": "1/2",
+            "monitoring": "1/10",
+            "leakage": "1/10",
+            "assortment": "0"
+          },
+          "population": 50,
+          "initial_mutants": 1,
+          "mutant": "D",
+          "resident": "F",
+          "selection_intensity": 1.0,
+          "trials": 300,
+          "seed": 24306602260401509,
+          "max_updates": 100000,
+          "counts": {
+            "fixation": 0,
+            "extinction": 300,
+            "censored": 0
+          },
+          "observed_fixation_fraction": 0.0,
+          "fixation_by_horizon_wilson_95": [
+            8.673617379884035e-19,
+            0.012642971224546034
+          ],
+          "eventual_fixation_empirical_bounds": [
+            0.0,
+            0.0
+          ],
+          "neutral_eventual_fixation": 0.02,
+          "chain_eventual_fixation": 1.808117049626939e-16,
+          "mean_updates": 65.65,
+          "kernel": "self-excluded expected-payoff Fermi imitation; available-partner assortment",
+          "interpretation": "strategy copying, not biological reproduction, resource accounting, or regime replacement"
+        },
+        {
+          "parameters": {
+            "benefit": "3",
+            "cost": "1",
+            "same_tag": "1/2",
+            "monitoring": "1/10",
+            "leakage": "1/10",
+            "assortment": "0"
+          },
+          "population": 50,
+          "initial_mutants": 5,
+          "mutant": "D",
+          "resident": "F",
+          "selection_intensity": 1.0,
+          "trials": 300,
+          "seed": 8470810135906705968,
+          "max_updates": 100000,
+          "counts": {
+            "fixation": 0,
+            "extinction": 300,
+            "censored": 0
+          },
+          "observed_fixation_fraction": 0.0,
+          "fixation_by_horizon_wilson_95": [
+            8.673617379884035e-19,
+            0.012642971224546034
+          ],
+          "eventual_fixation_empirical_bounds": [
+            0.0,
+            0.0
+          ],
+          "neutral_eventual_fixation": 0.1,
+          "chain_eventual_fixation": 9.580969717485232e-14,
+          "mean_updates": 161.5,
+          "kernel": "self-excluded expected-payoff Fermi imitation; available-partner assortment",
+          "interpretation": "strategy copying, not biological reproduction, resource accounting, or regime replacement"
+        },
+        {
+          "parameters": {
+            "benefit": "3",
+            "cost": "1",
+            "same_tag": "1/2",
+            "monitoring": "1/10",
+            "leakage": "1/10",
+            "assortment": "0"
+          },
+          "population": 50,
+          "initial_mutants": 1,
+          "mutant": "F",
+          "resident": "D",
+          "selection_intensity": 1.0,
+          "trials": 300,
+          "seed": 6508777339722316011,
+          "max_updates": 100000,
+          "counts": {
+            "fixation": 16,
+            "extinction": 284,
+            "censored": 0
+          },
+          "observed_fixation_fraction": 0.05333333333333334,
+          "fixation_by_horizon_wilson_95": [
+            0.03309191251909646,
+            0.08486914177483133
+          ],
+          "eventual_fixation_empirical_bounds": [
+            0.05333333333333334,
+            0.05333333333333334
+          ],
+          "neutral_eventual_fixation": 0.02,
+          "chain_eventual_fixation": 0.042891762483285606,
+          "mean_updates": 222.56,
+          "kernel": "self-excluded expected-payoff Fermi imitation; available-partner assortment",
+          "interpretation": "strategy copying, not biological reproduction, resource accounting, or regime replacement"
+        },
+        {
+          "parameters": {
+            "benefit": "3",
+            "cost": "1",
+            "same_tag": "1/2",
+            "monitoring": "1/10",
+            "leakage": "1/10",
+            "assortment": "0"
+          },
+          "population": 50,
+          "initial_mutants": 5,
+          "mutant": "F",
+          "resident": "D",
+          "selection_intensity": 1.0,
+          "trials": 300,
+          "seed": 3958939801645732701,
+          "max_updates": 100000,
+          "counts": {
+            "fixation": 79,
+            "extinction": 221,
+            "censored": 0
+          },
+          "observed_fixation_fraction": 0.2633333333333333,
+          "fixation_by_horizon_wilson_95": [
+            0.21671150294236005,
+            0.3159395034372583
+          ],
+          "eventual_fixation_empirical_bounds": [
+            0.2633333333333333,
+            0.2633333333333333
+          ],
+          "neutral_eventual_fixation": 0.1,
+          "chain_eventual_fixation": 0.30781033761932985,
+          "mean_updates": 594.5633333333334,
+          "kernel": "self-excluded expected-payoff Fermi imitation; available-partner assortment",
+          "interpretation": "strategy copying, not biological reproduction, resource accounting, or regime replacement"
+        },
+        {
+          "parameters": {
+            "benefit": "3",
+            "cost": "1",
+            "same_tag": "1/2",
+            "monitoring": "1/10",
+            "leakage": "1/10",
+            "assortment": "0"
+          },
+          "population": 50,
+          "initial_mutants": 1,
+          "mutant": "D",
+          "resident": "E",
+          "selection_intensity": 1.0,
+          "trials": 300,
+          "seed": 1590932549301624709,
+          "max_updates": 100000,
+          "counts": {
+            "fixation": 131,
+            "extinction": 169,
+            "censored": 0
+          },
+          "observed_fixation_fraction": 0.43666666666666665,
+          "fixation_by_horizon_wilson_95": [
+            0.3816939930978369,
+            0.49324078325727216
+          ],
+          "eventual_fixation_empirical_bounds": [
+            0.43666666666666665,
+            0.43666666666666665
+          ],
+          "neutral_eventual_fixation": 0.02,
+          "chain_eventual_fixation": 0.4117552904175254,
+          "mean_updates": 685.5666666666667,
+          "kernel": "self-excluded expected-payoff Fermi imitation; available-partner assortment",
+          "interpretation": "strategy copying, not biological reproduction, resource accounting, or regime replacement"
+        },
+        {
+          "parameters": {
+            "benefit": "3",
+            "cost": "1",
+            "same_tag": "1/2",
+            "monitoring": "1/10",
+            "leakage": "1/10",
+            "assortment": "0"
+          },
+          "population": 50,
+          "initial_mutants": 5,
+          "mutant": "D",
+          "resident": "E",
+          "selection_intensity": 1.0,
+          "trials": 300,
+          "seed": 3873736346607801579,
+          "max_updates": 100000,
+          "counts": {
+            "fixation": 280,
+            "extinction": 20,
+            "censored": 0
+          },
+          "observed_fixation_fraction": 0.9333333333333333,
+          "fixation_by_horizon_wilson_95": [
+            0.899276940483885,
+            0.9564324844548417
+          ],
+          "eventual_fixation_empirical_bounds": [
+            0.9333333333333333,
+            0.9333333333333333
+          ],
+          "neutral_eventual_fixation": 0.1,
+          "chain_eventual_fixation": 0.9295647354639276,
+          "mean_updates": 1069.5366666666666,
+          "kernel": "self-excluded expected-payoff Fermi imitation; available-partner assortment",
+          "interpretation": "strategy copying, not biological reproduction, resource accounting, or regime replacement"
+        },
+        {
+          "parameters": {
+            "benefit": "3",
+            "cost": "1",
+            "same_tag": "1/2",
+            "monitoring": "1/10",
+            "leakage": "1/10",
+            "assortment": "0"
+          },
+          "population": 50,
+          "initial_mutants": 1,
+          "mutant": "E",
+          "resident": "D",
+          "selection_intensity": 1.0,
+          "trials": 300,
+          "seed": 697124688047249213,
+          "max_updates": 100000,
+          "counts": {
+            "fixation": 0,
+            "extinction": 300,
+            "censored": 0
+          },
+          "observed_fixation_fraction": 0.0,
+          "fixation_by_horizon_wilson_95": [
+            8.673617379884035e-19,
+            0.012642971224546034
+          ],
+          "eventual_fixation_empirical_bounds": [
+            0.0,
+            0.0
+          ],
+          "neutral_eventual_fixation": 0.02,
+          "chain_eventual_fixation": 2.1036944365191997e-12,
+          "mean_updates": 127.43333333333334,
+          "kernel": "self-excluded expected-payoff Fermi imitation; available-partner assortment",
+          "interpretation": "strategy copying, not biological reproduction, resource accounting, or regime replacement"
+        },
+        {
+          "parameters": {
+            "benefit": "3",
+            "cost": "1",
+            "same_tag": "1/2",
+            "monitoring": "1/10",
+            "leakage": "1/10",
+            "assortment": "0"
+          },
+          "population": 50,
+          "initial_mutants": 5,
+          "mutant": "E",
+          "resident": "D",
+          "selection_intensity": 1.0,
+          "trials": 300,
+          "seed": 1539374697663907585,
+          "max_updates": 100000,
+          "counts": {
+            "fixation": 0,
+            "extinction": 300,
+            "censored": 0
+          },
+          "observed_fixation_fraction": 0.0,
+          "fixation_by_horizon_wilson_95": [
+            8.673617379884035e-19,
+            0.012642971224546034
+          ],
+          "eventual_fixation_empirical_bounds": [
+            0.0,
+            0.0
+          ],
+          "neutral_eventual_fixation": 0.1,
+          "chain_eventual_fixation": 3.9663495931327566e-11,
+          "mean_updates": 319.43333333333334,
+          "kernel": "self-excluded expected-payoff Fermi imitation; available-partner assortment",
+          "interpretation": "strategy copying, not biological reproduction, resource accounting, or regime replacement"
+        },
+        {
+          "parameters": {
+            "benefit": "3",
+            "cost": "1",
+            "same_tag": "1/2",
+            "monitoring": "1/10",
+            "leakage": "1/10",
+            "assortment": "0"
+          },
+          "population": 50,
+          "initial_mutants": 1,
+          "mutant": "H",
+          "resident": "F",
+          "selection_intensity": 1.0,
+          "trials": 300,
+          "seed": 8996224896882576733,
+          "max_updates": 100000,
+          "counts": {
+            "fixation": 31,
+            "extinction": 269,
+            "censored": 0
+          },
+          "observed_fixation_fraction": 0.10333333333333333,
+          "fixation_by_horizon_wilson_95": [
+            0.07375658473854114,
+            0.142940172432932
+          ],
+          "eventual_fixation_empirical_bounds": [
+            0.10333333333333333,
+            0.10333333333333333
+          ],
+          "neutral_eventual_fixation": 0.02,
+          "chain_eventual_fixation": 0.0958081320800774,
+          "mean_updates": 670.7533333333333,
+          "kernel": "self-excluded expected-payoff Fermi imitation; available-partner assortment",
+          "interpretation": "strategy copying, not biological reproduction, resource accounting, or regime replacement"
+        },
+        {
+          "parameters": {
+            "benefit": "3",
+            "cost": "1",
+            "same_tag": "1/2",
+            "monitoring": "1/10",
+            "leakage": "1/10",
+            "assortment": "0"
+          },
+          "population": 50,
+          "initial_mutants": 5,
+          "mutant": "H",
+          "resident": "F",
+          "selection_intensity": 1.0,
+          "trials": 300,
+          "seed": 2873883754500343470,
+          "max_updates": 100000,
+          "counts": {
+            "fixation": 111,
+            "extinction": 189,
+            "censored": 0
+          },
+          "observed_fixation_fraction": 0.37,
+          "fixation_by_horizon_wilson_95": [
+            0.317331727809741,
+            0.42595544470864083
+          ],
+          "eventual_fixation_empirical_bounds": [
+            0.37,
+            0.37
+          ],
+          "neutral_eventual_fixation": 0.1,
+          "chain_eventual_fixation": 0.39613850050808735,
+          "mean_updates": 1816.7766666666666,
+          "kernel": "self-excluded expected-payoff Fermi imitation; available-partner assortment",
+          "interpretation": "strategy copying, not biological reproduction, resource accounting, or regime replacement"
+        },
+        {
+          "parameters": {
+            "benefit": "3",
+            "cost": "1",
+            "same_tag": "1/2",
+            "monitoring": "1/10",
+            "leakage": "1/10",
+            "assortment": "0"
+          },
+          "population": 50,
+          "initial_mutants": 1,
+          "mutant": "F",
+          "resident": "H",
+          "selection_intensity": 1.0,
+          "trials": 300,
+          "seed": 7271827248196840399,
+          "max_updates": 100000,
+          "counts": {
+            "fixation": 0,
+            "extinction": 300,
+            "censored": 0
+          },
+          "observed_fixation_fraction": 0.0,
+          "fixation_by_horizon_wilson_95": [
+            8.673617379884035e-19,
+            0.012642971224546034
+          ],
+          "eventual_fixation_empirical_bounds": [
+            0.0,
+            0.0
+          ],
+          "neutral_eventual_fixation": 0.02,
+          "chain_eventual_fixation": 0.0007134432144043871,
+          "mean_updates": 279.41333333333336,
+          "kernel": "self-excluded expected-payoff Fermi imitation; available-partner assortment",
+          "interpretation": "strategy copying, not biological reproduction, resource accounting, or regime replacement"
+        },
+        {
+          "parameters": {
+            "benefit": "3",
+            "cost": "1",
+            "same_tag": "1/2",
+            "monitoring": "1/10",
+            "leakage": "1/10",
+            "assortment": "0"
+          },
+          "population": 50,
+          "initial_mutants": 5,
+          "mutant": "F",
+          "resident": "H",
+          "selection_intensity": 1.0,
+          "trials": 300,
+          "seed": 3245793048764537228,
+          "max_updates": 100000,
+          "counts": {
+            "fixation": 0,
+            "extinction": 300,
+            "censored": 0
+          },
+          "observed_fixation_fraction": 0.0,
+          "fixation_by_horizon_wilson_95": [
+            8.673617379884035e-19,
+            0.012642971224546034
+          ],
+          "eventual_fixation_empirical_bounds": [
+            0.0,
+            0.0
+          ],
+          "neutral_eventual_fixation": 0.1,
+          "chain_eventual_fixation": 0.004400701230808838,
+          "mean_updates": 974.02,
+          "kernel": "self-excluded expected-payoff Fermi imitation; available-partner assortment",
+          "interpretation": "strategy copying, not biological reproduction, resource accounting, or regime replacement"
+        }
+      ],
+      "multitype_trials": [
+        {
+          "label": "restricted_EFD",
+          "initial_counts": {
+            "E": 16,
+            "F": 16,
+            "D": 18,
+            "H": 0
+          },
+          "counts": {
+            "E": 0,
+            "F": 283,
+            "D": 17,
+            "H": 0,
+            "censored": 0
+          },
+          "neutral_fixation_baselines": {
+            "E": 0.32,
+            "F": 0.32,
+            "D": 0.36,
+            "H": 0.0
+          }
+        },
+        {
+          "label": "expanded_EFDH",
+          "initial_counts": {
+            "E": 12,
+            "F": 12,
+            "D": 12,
+            "H": 14
+          },
+          "counts": {
+            "E": 7,
+            "F": 154,
+            "D": 88,
+            "H": 51,
+            "censored": 0
+          },
+          "neutral_fixation_baselines": {
+            "E": 0.24,
+            "F": 0.24,
+            "D": 0.24,
+            "H": 0.28
+          }
+        }
+      ]
+    },
+    {
+      "name": "assorted",
+      "analysis": {
+        "parameters": {
+          "benefit": "3",
+          "cost": "1",
+          "same_tag": "1/2",
+          "monitoring": "1/10",
+          "leakage": "1/10",
+          "assortment": "1/5"
+        },
+        "base_matrix": [
+          [
+            "1",
+            "23/20",
+            "-1/2"
+          ],
+          [
+            "17/20",
+            "19/10",
+            "-1/5"
+          ],
+          [
+            "3/2",
+            "3/10",
+            "0"
+          ]
+        ],
+        "effective_matrix": [
+          [
+            "1",
+            "28/25",
+            "-1/5"
+          ],
+          [
+            "53/50",
+            "19/10",
+            "11/50"
+          ],
+          [
+            "6/5",
+            "6/25",
+            "0"
+          ]
+        ],
+        "invasion_advantages": {
+          "E_into_F": "-39/50",
+          "E_into_D": "-1/5",
+          "F_into_E": "3/50",
+          "F_into_D": "11/50",
+          "D_into_E": "1/5",
+          "D_into_F": "-83/50"
+        },
+        "pure_ess": {
+          "E": {
+            "ess": false,
+            "strict": false,
+            "margins": {
+              "F": "-3/50",
+              "D": "-1/5"
+            },
+            "reason": "profitable rare mutant",
+            "tie_minimum": null
+          },
+          "F": {
+            "ess": true,
+            "strict": true,
+            "margins": {
+              "E": "39/50",
+              "D": "83/50"
+            },
+            "reason": "strict resident advantage",
+            "tie_minimum": null
+          },
+          "D": {
+            "ess": false,
+            "strict": false,
+            "margins": {
+              "E": "1/5",
+              "F": "-11/50"
+            },
+            "reason": "profitable rare mutant",
+            "tie_minimum": null
+          }
+        },
+        "full_matrix_with_unconditional_H": [
+          [
+            "1",
+            "23/20",
+            "-1/2",
+            "5/2"
+          ],
+          [
+            "17/20",
+            "19/10",
+            "-1/5",
+            "19/10"
+          ],
+          [
+            "3/2",
+            "3/10",
+            "0",
+            "3"
+          ],
+          [
+            "1/2",
+            "2",
+            "-1",
+            "2"
+          ]
+        ],
+        "H_into_F_margin": "1/10",
+        "robustness_warning": "For positive monitoring cost H invades all-F; restricted E/F/D ESS is not full-game ESS",
+        "scope": "effective three-strategy game; positive assortment assumes partners exist"
+      },
+      "pairwise_trials": [
+        {
+          "parameters": {
+            "benefit": "3",
+            "cost": "1",
+            "same_tag": "1/2",
+            "monitoring": "1/10",
+            "leakage": "1/10",
+            "assortment": "1/5"
+          },
+          "population": 50,
+          "initial_mutants": 1,
+          "mutant": "F",
+          "resident": "E",
+          "selection_intensity": 1.0,
+          "trials": 300,
+          "seed": 3432140346043756112,
+          "max_updates": 100000,
+          "counts": {
+            "fixation": 26,
+            "extinction": 274,
+            "censored": 0
+          },
+          "observed_fixation_fraction": 0.08666666666666667,
+          "fixation_by_horizon_wilson_95": [
+            0.05982889751804311,
+            0.12395595869424827
+          ],
+          "eventual_fixation_empirical_bounds": [
+            0.08666666666666667,
+            0.08666666666666667
+          ],
+          "neutral_eventual_fixation": 0.02,
+          "chain_eventual_fixation": 0.10176231862717741,
+          "mean_updates": 292.83,
+          "kernel": "self-excluded expected-payoff Fermi imitation; available-partner assortment",
+          "interpretation": "strategy copying, not biological reproduction, resource accounting, or regime replacement"
+        },
+        {
+          "parameters": {
+            "benefit": "3",
+            "cost": "1",
+            "same_tag": "1/2",
+            "monitoring": "1/10",
+            "leakage": "1/10",
+            "assortment": "1/5"
+          },
+          "population": 50,
+          "initial_mutants": 5,
+          "mutant": "F",
+          "resident": "E",
+          "selection_intensity": 1.0,
+          "trials": 300,
+          "seed": 1780734509740161784,
+          "max_updates": 100000,
+          "counts": {
+            "fixation": 158,
+            "extinction": 142,
+            "censored": 0
+          },
+          "observed_fixation_fraction": 0.5266666666666666,
+          "fixation_by_horizon_wilson_95": [
+            0.4701880395241621,
+            0.5824710020105287
+          ],
+          "eventual_fixation_empirical_bounds": [
+            0.5266666666666666,
+            0.5266666666666666
+          ],
+          "neutral_eventual_fixation": 0.1,
+          "chain_eventual_fixation": 0.5231918072924365,
+          "mean_updates": 1007.7466666666667,
+          "kernel": "self-excluded expected-payoff Fermi imitation; available-partner assortment",
+          "interpretation": "strategy copying, not biological reproduction, resource accounting, or regime replacement"
+        },
+        {
+          "parameters": {
+            "benefit": "3",
+            "cost": "1",
+            "same_tag": "1/2",
+            "monitoring": "1/10",
+            "leakage": "1/10",
+            "assortment": "1/5"
+          },
+          "population": 50,
+          "initial_mutants": 1,
+          "mutant": "E",
+          "resident": "F",
+          "selection_intensity": 1.0,
+          "trials": 300,
+          "seed": 5617290952950938778,
+          "max_updates": 100000,
+          "counts": {
+            "fixation": 0,
+            "extinction": 300,
+            "censored": 0
+          },
+          "observed_fixation_fraction": 0.0,
+          "fixation_by_horizon_wilson_95": [
+            8.673617379884035e-19,
+            0.012642971224546034
+          ],
+          "eventual_fixation_empirical_bounds": [
+            0.0,
+            0.0
+          ],
+          "neutral_eventual_fixation": 0.02,
+          "chain_eventual_fixation": 2.424519825611067e-10,
+          "mean_updates": 97.71666666666667,
+          "kernel": "self-excluded expected-payoff Fermi imitation; available-partner assortment",
+          "interpretation": "strategy copying, not biological reproduction, resource accounting, or regime replacement"
+        },
+        {
+          "parameters": {
+            "benefit": "3",
+            "cost": "1",
+            "same_tag": "1/2",
+            "monitoring": "1/10",
+            "leakage": "1/10",
+            "assortment": "1/5"
+          },
+          "population": 50,
+          "initial_mutants": 5,
+          "mutant": "E",
+          "resident": "F",
+          "selection_intensity": 1.0,
+          "trials": 300,
+          "seed": 7777615787715060539,
+          "max_updates": 100000,
+          "counts": {
+            "fixation": 0,
+            "extinction": 300,
+            "censored": 0
+          },
+          "observed_fixation_fraction": 0.0,
+          "fixation_by_horizon_wilson_95": [
+            8.673617379884035e-19,
+            0.012642971224546034
+          ],
+          "eventual_fixation_empirical_bounds": [
+            0.0,
+            0.0
+          ],
+          "neutral_eventual_fixation": 0.1,
+          "chain_eventual_fixation": 8.552942326461761e-09,
+          "mean_updates": 270.02666666666664,
+          "kernel": "self-excluded expected-payoff Fermi imitation; available-partner assortment",
+          "interpretation": "strategy copying, not biological reproduction, resource accounting, or regime replacement"
+        },
+        {
+          "parameters": {
+            "benefit": "3",
+            "cost": "1",
+            "same_tag": "1/2",
+            "monitoring": "1/10",
+            "leakage": "1/10",
+            "assortment": "1/5"
+          },
+          "population": 50,
+          "initial_mutants": 1,
+          "mutant": "D",
+          "resident": "F",
+          "selection_intensity": 1.0,
+          "trials": 300,
+          "seed": 2777199286306767721,
+          "max_updates": 100000,
+          "counts": {
+            "fixation": 0,
+            "extinction": 300,
+            "censored": 0
+          },
+          "observed_fixation_fraction": 0.0,
+          "fixation_by_horizon_wilson_95": [
+            8.673617379884035e-19,
+            0.012642971224546034
+          ],
+          "eventual_fixation_empirical_bounds": [
+            0.0,
+            0.0
+          ],
+          "neutral_eventual_fixation": 0.02,
+          "chain_eventual_fixation": 7.532797398608925e-21,
+          "mean_updates": 68.11,
+          "kernel": "self-excluded expected-payoff Fermi imitation; available-partner assortment",
+          "interpretation": "strategy copying, not biological reproduction, resource accounting, or regime replacement"
+        },
+        {
+          "parameters": {
+            "benefit": "3",
+            "cost": "1",
+            "same_tag": "1/2",
+            "monitoring": "1/10",
+            "leakage": "1/10",
+            "assortment": "1/5"
+          },
+          "population": 50,
+          "initial_mutants": 5,
+          "mutant": "D",
+          "resident": "F",
+          "selection_intensity": 1.0,
+          "trials": 300,
+          "seed": 9160996477332445295,
+          "max_updates": 100000,
+          "counts": {
+            "fixation": 0,
+            "extinction": 300,
+            "censored": 0
+          },
+          "observed_fixation_fraction": 0.0,
+          "fixation_by_horizon_wilson_95": [
+            8.673617379884035e-19,
+            0.012642971224546034
+          ],
+          "eventual_fixation_empirical_bounds": [
+            0.0,
+            0.0
+          ],
+          "neutral_eventual_fixation": 0.1,
+          "chain_eventual_fixation": 4.998227199219715e-18,
+          "mean_updates": 161.09,
+          "kernel": "self-excluded expected-payoff Fermi imitation; available-partner assortment",
+          "interpretation": "strategy copying, not biological reproduction, resource accounting, or regime replacement"
+        },
+        {
+          "parameters": {
+            "benefit": "3",
+            "cost": "1",
+            "same_tag": "1/2",
+            "monitoring": "1/10",
+            "leakage": "1/10",
+            "assortment": "1/5"
+          },
+          "population": 50,
+          "initial_mutants": 1,
+          "mutant": "F",
+          "resident": "D",
+          "selection_intensity": 1.0,
+          "trials": 300,
+          "seed": 9091576381034261350,
+          "max_updates": 100000,
+          "counts": {
+            "fixation": 49,
+            "extinction": 251,
+            "censored": 0
+          },
+          "observed_fixation_fraction": 0.16333333333333333,
+          "fixation_by_horizon_wilson_95": [
+            0.1258064331944026,
+            0.20937316743012502
+          ],
+          "eventual_fixation_empirical_bounds": [
+            0.16333333333333333,
+            0.16333333333333333
+          ],
+          "neutral_eventual_fixation": 0.02,
+          "chain_eventual_fixation": 0.17820576771542568,
+          "mean_updates": 260.15,
+          "kernel": "self-excluded expected-payoff Fermi imitation; available-partner assortment",
+          "interpretation": "strategy copying, not biological reproduction, resource accounting, or regime replacement"
+        },
+        {
+          "parameters": {
+            "benefit": "3",
+            "cost": "1",
+            "same_tag": "1/2",
+            "monitoring": "1/10",
+            "leakage": "1/10",
+            "assortment": "1/5"
+          },
+          "population": 50,
+          "initial_mutants": 5,
+          "mutant": "F",
+          "resident": "D",
+          "selection_intensity": 1.0,
+          "trials": 300,
+          "seed": 2166954205177194282,
+          "max_updates": 100000,
+          "counts": {
+            "fixation": 233,
+            "extinction": 67,
+            "censored": 0
+          },
+          "observed_fixation_fraction": 0.7766666666666666,
+          "fixation_by_horizon_wilson_95": [
+            0.7262089140024802,
+            0.8201286419199375
+          ],
+          "eventual_fixation_empirical_bounds": [
+            0.7766666666666666,
+            0.7766666666666666
+          ],
+          "neutral_eventual_fixation": 0.1,
+          "chain_eventual_fixation": 0.7954090494231609,
+          "mean_updates": 696.1833333333333,
+          "kernel": "self-excluded expected-payoff Fermi imitation; available-partner assortment",
+          "interpretation": "strategy copying, not biological reproduction, resource accounting, or regime replacement"
+        },
+        {
+          "parameters": {
+            "benefit": "3",
+            "cost": "1",
+            "same_tag": "1/2",
+            "monitoring": "1/10",
+            "leakage": "1/10",
+            "assortment": "1/5"
+          },
+          "population": 50,
+          "initial_mutants": 1,
+          "mutant": "D",
+          "resident": "E",
+          "selection_intensity": 1.0,
+          "trials": 300,
+          "seed": 2127717107731406597,
+          "max_updates": 100000,
+          "counts": {
+            "fixation": 70,
+            "extinction": 230,
+            "censored": 0
+          },
+          "observed_fixation_fraction": 0.23333333333333334,
+          "fixation_by_horizon_wilson_95": [
+            0.18902823823172718,
+            0.28438134642136403
+          ],
+          "eventual_fixation_empirical_bounds": [
+            0.23333333333333334,
+            0.23333333333333334
+          ],
+          "neutral_eventual_fixation": 0.02,
+          "chain_eventual_fixation": 0.25474926542521176,
+          "mean_updates": 734.84,
+          "kernel": "self-excluded expected-payoff Fermi imitation; available-partner assortment",
+          "interpretation": "strategy copying, not biological reproduction, resource accounting, or regime replacement"
+        },
+        {
+          "parameters": {
+            "benefit": "3",
+            "cost": "1",
+            "same_tag": "1/2",
+            "monitoring": "1/10",
+            "leakage": "1/10",
+            "assortment": "1/5"
+          },
+          "population": 50,
+          "initial_mutants": 5,
+          "mutant": "D",
+          "resident": "E",
+          "selection_intensity": 1.0,
+          "trials": 300,
+          "seed": 8604913938500092957,
+          "max_updates": 100000,
+          "counts": {
+            "fixation": 194,
+            "extinction": 106,
+            "censored": 0
+          },
+          "observed_fixation_fraction": 0.6466666666666666,
+          "fixation_by_horizon_wilson_95": [
+            0.5910330291100347,
+            0.698591699330765
+          ],
+          "eventual_fixation_empirical_bounds": [
+            0.6466666666666666,
+            0.6466666666666666
+          ],
+          "neutral_eventual_fixation": 0.1,
+          "chain_eventual_fixation": 0.6963925368923362,
+          "mean_updates": 1642.9066666666668,
+          "kernel": "self-excluded expected-payoff Fermi imitation; available-partner assortment",
+          "interpretation": "strategy copying, not biological reproduction, resource accounting, or regime replacement"
+        },
+        {
+          "parameters": {
+            "benefit": "3",
+            "cost": "1",
+            "same_tag": "1/2",
+            "monitoring": "1/10",
+            "leakage": "1/10",
+            "assortment": "1/5"
+          },
+          "population": 50,
+          "initial_mutants": 1,
+          "mutant": "E",
+          "resident": "D",
+          "selection_intensity": 1.0,
+          "trials": 300,
+          "seed": 5877682640726451750,
+          "max_updates": 100000,
+          "counts": {
+            "fixation": 0,
+            "extinction": 300,
+            "censored": 0
+          },
+          "observed_fixation_fraction": 0.0,
+          "fixation_by_horizon_wilson_95": [
+            8.673617379884035e-19,
+            0.012642971224546034
+          ],
+          "eventual_fixation_empirical_bounds": [
+            0.0,
+            0.0
+          ],
+          "neutral_eventual_fixation": 0.02,
+          "chain_eventual_fixation": 2.306635962018496e-06,
+          "mean_updates": 174.93666666666667,
+          "kernel": "self-excluded expected-payoff Fermi imitation; available-partner assortment",
+          "interpretation": "strategy copying, not biological reproduction, resource accounting, or regime replacement"
+        },
+        {
+          "parameters": {
+            "benefit": "3",
+            "cost": "1",
+            "same_tag": "1/2",
+            "monitoring": "1/10",
+            "leakage": "1/10",
+            "assortment": "1/5"
+          },
+          "population": 50,
+          "initial_mutants": 5,
+          "mutant": "E",
+          "resident": "D",
+          "selection_intensity": 1.0,
+          "trials": 300,
+          "seed": 5094208113977674310,
+          "max_updates": 100000,
+          "counts": {
+            "fixation": 0,
+            "extinction": 300,
+            "censored": 0
+          },
+          "observed_fixation_fraction": 0.0,
+          "fixation_by_horizon_wilson_95": [
+            8.673617379884035e-19,
+            0.012642971224546034
+          ],
+          "eventual_fixation_empirical_bounds": [
+            0.0,
+            0.0
+          ],
+          "neutral_eventual_fixation": 0.1,
+          "chain_eventual_fixation": 2.4969026288908426e-05,
+          "mean_updates": 472.1433333333333,
+          "kernel": "self-excluded expected-payoff Fermi imitation; available-partner assortment",
+          "interpretation": "strategy copying, not biological reproduction, resource accounting, or regime replacement"
+        },
+        {
+          "parameters": {
+            "benefit": "3",
+            "cost": "1",
+            "same_tag": "1/2",
+            "monitoring": "1/10",
+            "leakage": "1/10",
+            "assortment": "1/5"
+          },
+          "population": 50,
+          "initial_mutants": 1,
+          "mutant": "H",
+          "resident": "F",
+          "selection_intensity": 1.0,
+          "trials": 300,
+          "seed": 1439030718277898961,
+          "max_updates": 100000,
+          "counts": {
+            "fixation": 36,
+            "extinction": 264,
+            "censored": 0
+          },
+          "observed_fixation_fraction": 0.12,
+          "fixation_by_horizon_wilson_95": [
+            0.0879508443036389,
+            0.16165781382701605
+          ],
+          "eventual_fixation_empirical_bounds": [
+            0.12,
+            0.12
+          ],
+          "neutral_eventual_fixation": 0.02,
+          "chain_eventual_fixation": 0.0958081320800774,
+          "mean_updates": 644.28,
+          "kernel": "self-excluded expected-payoff Fermi imitation; available-partner assortment",
+          "interpretation": "strategy copying, not biological reproduction, resource accounting, or regime replacement"
+        },
+        {
+          "parameters": {
+            "benefit": "3",
+            "cost": "1",
+            "same_tag": "1/2",
+            "monitoring": "1/10",
+            "leakage": "1/10",
+            "assortment": "1/5"
+          },
+          "population": 50,
+          "initial_mutants": 5,
+          "mutant": "H",
+          "resident": "F",
+          "selection_intensity": 1.0,
+          "trials": 300,
+          "seed": 6353775691521771240,
+          "max_updates": 100000,
+          "counts": {
+            "fixation": 110,
+            "extinction": 190,
+            "censored": 0
+          },
+          "observed_fixation_fraction": 0.36666666666666664,
+          "fixation_by_horizon_wilson_95": [
+            0.3141415065082282,
+            0.4225632858183173
+          ],
+          "eventual_fixation_empirical_bounds": [
+            0.36666666666666664,
+            0.36666666666666664
+          ],
+          "neutral_eventual_fixation": 0.1,
+          "chain_eventual_fixation": 0.39613850050808735,
+          "mean_updates": 1874.7933333333333,
+          "kernel": "self-excluded expected-payoff Fermi imitation; available-partner assortment",
+          "interpretation": "strategy copying, not biological reproduction, resource accounting, or regime replacement"
+        },
+        {
+          "parameters": {
+            "benefit": "3",
+            "cost": "1",
+            "same_tag": "1/2",
+            "monitoring": "1/10",
+            "leakage": "1/10",
+            "assortment": "1/5"
+          },
+          "population": 50,
+          "initial_mutants": 1,
+          "mutant": "F",
+          "resident": "H",
+          "selection_intensity": 1.0,
+          "trials": 300,
+          "seed": 7748178098991687950,
+          "max_updates": 100000,
+          "counts": {
+            "fixation": 0,
+            "extinction": 300,
+            "censored": 0
+          },
+          "observed_fixation_fraction": 0.0,
+          "fixation_by_horizon_wilson_95": [
+            8.673617379884035e-19,
+            0.012642971224546034
+          ],
+          "eventual_fixation_empirical_bounds": [
+            0.0,
+            0.0
+          ],
+          "neutral_eventual_fixation": 0.02,
+          "chain_eventual_fixation": 0.0007134432144043871,
+          "mean_updates": 261.92,
+          "kernel": "self-excluded expected-payoff Fermi imitation; available-partner assortment",
+          "interpretation": "strategy copying, not biological reproduction, resource accounting, or regime replacement"
+        },
+        {
+          "parameters": {
+            "benefit": "3",
+            "cost": "1",
+            "same_tag": "1/2",
+            "monitoring": "1/10",
+            "leakage": "1/10",
+            "assortment": "1/5"
+          },
+          "population": 50,
+          "initial_mutants": 5,
+          "mutant": "F",
+          "resident": "H",
+          "selection_intensity": 1.0,
+          "trials": 300,
+          "seed": 6431441224736786177,
+          "max_updates": 100000,
+          "counts": {
+            "fixation": 0,
+            "extinction": 300,
+            "censored": 0
+          },
+          "observed_fixation_fraction": 0.0,
+          "fixation_by_horizon_wilson_95": [
+            8.673617379884035e-19,
+            0.012642971224546034
+          ],
+          "eventual_fixation_empirical_bounds": [
+            0.0,
+            0.0
+          ],
+          "neutral_eventual_fixation": 0.1,
+          "chain_eventual_fixation": 0.004400701230808838,
+          "mean_updates": 901.8566666666667,
+          "kernel": "self-excluded expected-payoff Fermi imitation; available-partner assortment",
+          "interpretation": "strategy copying, not biological reproduction, resource accounting, or regime replacement"
+        }
+      ],
+      "multitype_trials": [
+        {
+          "label": "restricted_EFD",
+          "initial_counts": {
+            "E": 16,
+            "F": 16,
+            "D": 18,
+            "H": 0
+          },
+          "counts": {
+            "E": 1,
+            "F": 297,
+            "D": 2,
+            "H": 0,
+            "censored": 0
+          },
+          "neutral_fixation_baselines": {
+            "E": 0.32,
+            "F": 0.32,
+            "D": 0.36,
+            "H": 0.0
+          }
+        },
+        {
+          "label": "expanded_EFDH",
+          "initial_counts": {
+            "E": 12,
+            "F": 12,
+            "D": 12,
+            "H": 14
+          },
+          "counts": {
+            "E": 21,
+            "F": 93,
+            "D": 35,
+            "H": 151,
+            "censored": 0
+          },
+          "neutral_fixation_baselines": {
+            "E": 0.24,
+            "F": 0.24,
+            "D": 0.24,
+            "H": 0.28
+          }
+        }
+      ]
+    },
+    {
+      "name": "expensive_monitoring",
+      "analysis": {
+        "parameters": {
+          "benefit": "3",
+          "cost": "1",
+          "same_tag": "1/2",
+          "monitoring": "1",
+          "leakage": "1/10",
+          "assortment": "1/5"
+        },
+        "base_matrix": [
+          [
+            "1",
+            "23/20",
+            "-1/2"
+          ],
+          [
+            "-1/20",
+            "1",
+            "-11/10"
+          ],
+          [
+            "3/2",
+            "3/10",
+            "0"
+          ]
+        ],
+        "effective_matrix": [
+          [
+            "1",
+            "28/25",
+            "-1/5"
+          ],
+          [
+            "4/25",
+            "1",
+            "-17/25"
+          ],
+          [
+            "6/5",
+            "6/25",
+            "0"
+          ]
+        ],
+        "invasion_advantages": {
+          "E_into_F": "3/25",
+          "E_into_D": "-1/5",
+          "F_into_E": "-21/25",
+          "F_into_D": "-17/25",
+          "D_into_E": "1/5",
+          "D_into_F": "-19/25"
+        },
+        "pure_ess": {
+          "E": {
+            "ess": false,
+            "strict": false,
+            "margins": {
+              "F": "21/25",
+              "D": "-1/5"
+            },
+            "reason": "profitable rare mutant",
+            "tie_minimum": null
+          },
+          "F": {
+            "ess": false,
+            "strict": false,
+            "margins": {
+              "E": "-3/25",
+              "D": "19/25"
+            },
+            "reason": "profitable rare mutant",
+            "tie_minimum": null
+          },
+          "D": {
+            "ess": true,
+            "strict": true,
+            "margins": {
+              "E": "1/5",
+              "F": "17/25"
+            },
+            "reason": "strict resident advantage",
+            "tie_minimum": null
+          }
+        },
+        "full_matrix_with_unconditional_H": [
+          [
+            "1",
+            "23/20",
+            "-1/2",
+            "5/2"
+          ],
+          [
+            "-1/20",
+            "1",
+            "-11/10",
+            "1"
+          ],
+          [
+            "3/2",
+            "3/10",
+            "0",
+            "3"
+          ],
+          [
+            "1/2",
+            "2",
+            "-1",
+            "2"
+          ]
+        ],
+        "H_into_F_margin": "1",
+        "robustness_warning": "For positive monitoring cost H invades all-F; restricted E/F/D ESS is not full-game ESS",
+        "scope": "effective three-strategy game; positive assortment assumes partners exist"
+      },
+      "pairwise_trials": [
+        {
+          "parameters": {
+            "benefit": "3",
+            "cost": "1",
+            "same_tag": "1/2",
+            "monitoring": "1",
+            "leakage": "1/10",
+            "assortment": "1/5"
+          },
+          "population": 50,
+          "initial_mutants": 1,
+          "mutant": "F",
+          "resident": "E",
+          "selection_intensity": 1.0,
+          "trials": 300,
+          "seed": 1202050221498702721,
+          "max_updates": 100000,
+          "counts": {
+            "fixation": 0,
+            "extinction": 300,
+            "censored": 0
+          },
+          "observed_fixation_fraction": 0.0,
+          "fixation_by_horizon_wilson_95": [
+            8.673617379884035e-19,
+            0.012642971224546034
+          ],
+          "eventual_fixation_empirical_bounds": [
+            0.0,
+            0.0
+          ],
+          "neutral_eventual_fixation": 0.02,
+          "chain_eventual_fixation": 5.309328399430334e-12,
+          "mean_updates": 89.05,
+          "kernel": "self-excluded expected-payoff Fermi imitation; available-partner assortment",
+          "interpretation": "strategy copying, not biological reproduction, resource accounting, or regime replacement"
+        },
+        {
+          "parameters": {
+            "benefit": "3",
+            "cost": "1",
+            "same_tag": "1/2",
+            "monitoring": "1",
+            "leakage": "1/10",
+            "assortment": "1/5"
+          },
+          "population": 50,
+          "initial_mutants": 5,
+          "mutant": "F",
+          "resident": "E",
+          "selection_intensity": 1.0,
+          "trials": 300,
+          "seed": 879941747685847581,
+          "max_updates": 100000,
+          "counts": {
+            "fixation": 0,
+            "extinction": 300,
+            "censored": 0
+          },
+          "observed_fixation_fraction": 0.0,
+          "fixation_by_horizon_wilson_95": [
+            8.673617379884035e-19,
+            0.012642971224546034
+          ],
+          "eventual_fixation_empirical_bounds": [
+            0.0,
+            0.0
+          ],
+          "neutral_eventual_fixation": 0.1,
+          "chain_eventual_fixation": 3.083329308462644e-10,
+          "mean_updates": 232.27666666666667,
+          "kernel": "self-excluded expected-payoff Fermi imitation; available-partner assortment",
+          "interpretation": "strategy copying, not biological reproduction, resource accounting, or regime replacement"
+        },
+        {
+          "parameters": {
+            "benefit": "3",
+            "cost": "1",
+            "same_tag": "1/2",
+            "monitoring": "1",
+            "leakage": "1/10",
+            "assortment": "1/5"
+          },
+          "population": 50,
+          "initial_mutants": 1,
+          "mutant": "E",
+          "resident": "F",
+          "selection_intensity": 1.0,
+          "trials": 300,
+          "seed": 6133840669181812735,
+          "max_updates": 100000,
+          "counts": {
+            "fixation": 66,
+            "extinction": 234,
+            "censored": 0
+          },
+          "observed_fixation_fraction": 0.22,
+          "fixation_by_horizon_wilson_95": [
+            0.1768274459698328,
+            0.27025261791591293
+          ],
+          "eventual_fixation_empirical_bounds": [
+            0.22,
+            0.22
+          ],
+          "neutral_eventual_fixation": 0.02,
+          "chain_eventual_fixation": 0.17966562259096747,
+          "mean_updates": 459.4166666666667,
+          "kernel": "self-excluded expected-payoff Fermi imitation; available-partner assortment",
+          "interpretation": "strategy copying, not biological reproduction, resource accounting, or regime replacement"
+        },
+        {
+          "parameters": {
+            "benefit": "3",
+            "cost": "1",
+            "same_tag": "1/2",
+            "monitoring": "1",
+            "leakage": "1/10",
+            "assortment": "1/5"
+          },
+          "population": 50,
+          "initial_mutants": 5,
+          "mutant": "E",
+          "resident": "F",
+          "selection_intensity": 1.0,
+          "trials": 300,
+          "seed": 4423249526575310609,
+          "max_updates": 100000,
+          "counts": {
+            "fixation": 197,
+            "extinction": 103,
+            "censored": 0
+          },
+          "observed_fixation_fraction": 0.6566666666666666,
+          "fixation_by_horizon_wilson_95": [
+            0.6012598041861229,
+            0.7081120648301859
+          ],
+          "eventual_fixation_empirical_bounds": [
+            0.6566666666666666,
+            0.6566666666666666
+          ],
+          "neutral_eventual_fixation": 0.1,
+          "chain_eventual_fixation": 0.662998554007139,
+          "mean_updates": 938.84,
+          "kernel": "self-excluded expected-payoff Fermi imitation; available-partner assortment",
+          "interpretation": "strategy copying, not biological reproduction, resource accounting, or regime replacement"
+        },
+        {
+          "parameters": {
+            "benefit": "3",
+            "cost": "1",
+            "same_tag": "1/2",
+            "monitoring": "1",
+            "leakage": "1/10",
+            "assortment": "1/5"
+          },
+          "population": 50,
+          "initial_mutants": 1,
+          "mutant": "D",
+          "resident": "F",
+          "selection_intensity": 1.0,
+          "trials": 300,
+          "seed": 8678091920117671215,
+          "max_updates": 100000,
+          "counts": {
+            "fixation": 0,
+            "extinction": 300,
+            "censored": 0
+          },
+          "observed_fixation_fraction": 0.0,
+          "fixation_by_horizon_wilson_95": [
+            8.673617379884035e-19,
+            0.012642971224546034
+          ],
+          "eventual_fixation_empirical_bounds": [
+            0.0,
+            0.0
+          ],
+          "neutral_eventual_fixation": 0.02,
+          "chain_eventual_fixation": 6.517521893220797e-06,
+          "mean_updates": 114.53333333333333,
+          "kernel": "self-excluded expected-payoff Fermi imitation; available-partner assortment",
+          "interpretation": "strategy copying, not biological reproduction, resource accounting, or regime replacement"
+        },
+        {
+          "parameters": {
+            "benefit": "3",
+            "cost": "1",
+            "same_tag": "1/2",
+            "monitoring": "1",
+            "leakage": "1/10",
+            "assortment": "1/5"
+          },
+          "population": 50,
+          "initial_mutants": 5,
+          "mutant": "D",
+          "resident": "F",
+          "selection_intensity": 1.0,
+          "trials": 300,
+          "seed": 1852747312161499012,
+          "max_updates": 100000,
+          "counts": {
+            "fixation": 0,
+            "extinction": 300,
+            "censored": 0
+          },
+          "observed_fixation_fraction": 0.0,
+          "fixation_by_horizon_wilson_95": [
+            8.673617379884035e-19,
+            0.012642971224546034
+          ],
+          "eventual_fixation_empirical_bounds": [
+            0.0,
+            0.0
+          ],
+          "neutral_eventual_fixation": 0.1,
+          "chain_eventual_fixation": 0.00018645749686021376,
+          "mean_updates": 304.21666666666664,
+          "kernel": "self-excluded expected-payoff Fermi imitation; available-partner assortment",
+          "interpretation": "strategy copying, not biological reproduction, resource accounting, or regime replacement"
+        },
+        {
+          "parameters": {
+            "benefit": "3",
+            "cost": "1",
+            "same_tag": "1/2",
+            "monitoring": "1",
+            "leakage": "1/10",
+            "assortment": "1/5"
+          },
+          "population": 50,
+          "initial_mutants": 1,
+          "mutant": "F",
+          "resident": "D",
+          "selection_intensity": 1.0,
+          "trials": 300,
+          "seed": 8839257091262947044,
+          "max_updates": 100000,
+          "counts": {
+            "fixation": 0,
+            "extinction": 300,
+            "censored": 0
+          },
+          "observed_fixation_fraction": 0.0,
+          "fixation_by_horizon_wilson_95": [
+            8.673617379884035e-19,
+            0.012642971224546034
+          ],
+          "eventual_fixation_empirical_bounds": [
+            0.0,
+            0.0
+          ],
+          "neutral_eventual_fixation": 0.02,
+          "chain_eventual_fixation": 1.0855787062342392e-05,
+          "mean_updates": 75.68666666666667,
+          "kernel": "self-excluded expected-payoff Fermi imitation; available-partner assortment",
+          "interpretation": "strategy copying, not biological reproduction, resource accounting, or regime replacement"
+        },
+        {
+          "parameters": {
+            "benefit": "3",
+            "cost": "1",
+            "same_tag": "1/2",
+            "monitoring": "1",
+            "leakage": "1/10",
+            "assortment": "1/5"
+          },
+          "population": 50,
+          "initial_mutants": 5,
+          "mutant": "F",
+          "resident": "D",
+          "selection_intensity": 1.0,
+          "trials": 300,
+          "seed": 9209599418768394456,
+          "max_updates": 100000,
+          "counts": {
+            "fixation": 0,
+            "extinction": 300,
+            "censored": 0
+          },
+          "observed_fixation_fraction": 0.0,
+          "fixation_by_horizon_wilson_95": [
+            8.673617379884035e-19,
+            0.012642971224546034
+          ],
+          "eventual_fixation_empirical_bounds": [
+            0.0,
+            0.0
+          ],
+          "neutral_eventual_fixation": 0.1,
+          "chain_eventual_fixation": 0.0004397677334408375,
+          "mean_updates": 281.9633333333333,
+          "kernel": "self-excluded expected-payoff Fermi imitation; available-partner assortment",
+          "interpretation": "strategy copying, not biological reproduction, resource accounting, or regime replacement"
+        },
+        {
+          "parameters": {
+            "benefit": "3",
+            "cost": "1",
+            "same_tag": "1/2",
+            "monitoring": "1",
+            "leakage": "1/10",
+            "assortment": "1/5"
+          },
+          "population": 50,
+          "initial_mutants": 1,
+          "mutant": "D",
+          "resident": "E",
+          "selection_intensity": 1.0,
+          "trials": 300,
+          "seed": 1096837825092893262,
+          "max_updates": 100000,
+          "counts": {
+            "fixation": 60,
+            "extinction": 240,
+            "censored": 0
+          },
+          "observed_fixation_fraction": 0.2,
+          "fixation_by_horizon_wilson_95": [
+            0.1586568589669413,
+            0.24892892376778628
+          ],
+          "eventual_fixation_empirical_bounds": [
+            0.2,
+            0.2
+          ],
+          "neutral_eventual_fixation": 0.02,
+          "chain_eventual_fixation": 0.25474926542521176,
+          "mean_updates": 677.4133333333333,
+          "kernel": "self-excluded expected-payoff Fermi imitation; available-partner assortment",
+          "interpretation": "strategy copying, not biological reproduction, resource accounting, or regime replacement"
+        },
+        {
+          "parameters": {
+            "benefit": "3",
+            "cost": "1",
+            "same_tag": "1/2",
+            "monitoring": "1",
+            "leakage": "1/10",
+            "assortment": "1/5"
+          },
+          "population": 50,
+          "initial_mutants": 5,
+          "mutant": "D",
+          "resident": "E",
+          "selection_intensity": 1.0,
+          "trials": 300,
+          "seed": 6925723561606197615,
+          "max_updates": 100000,
+          "counts": {
+            "fixation": 202,
+            "extinction": 98,
+            "censored": 0
+          },
+          "observed_fixation_fraction": 0.6733333333333333,
+          "fixation_by_horizon_wilson_95": [
+            0.6183622089237593,
+            0.7239215610517313
+          ],
+          "eventual_fixation_empirical_bounds": [
+            0.6733333333333333,
+            0.6733333333333333
+          ],
+          "neutral_eventual_fixation": 0.1,
+          "chain_eventual_fixation": 0.6963925368923362,
+          "mean_updates": 1707.2,
+          "kernel": "self-excluded expected-payoff Fermi imitation; available-partner assortment",
+          "interpretation": "strategy copying, not biological reproduction, resource accounting, or regime replacement"
+        },
+        {
+          "parameters": {
+            "benefit": "3",
+            "cost": "1",
+            "same_tag": "1/2",
+            "monitoring": "1",
+            "leakage": "1/10",
+            "assortment": "1/5"
+          },
+          "population": 50,
+          "initial_mutants": 1,
+          "mutant": "E",
+          "resident": "D",
+          "selection_intensity": 1.0,
+          "trials": 300,
+          "seed": 6285793578494570269,
+          "max_updates": 100000,
+          "counts": {
+            "fixation": 0,
+            "extinction": 300,
+            "censored": 0
+          },
+          "observed_fixation_fraction": 0.0,
+          "fixation_by_horizon_wilson_95": [
+            8.673617379884035e-19,
+            0.012642971224546034
+          ],
+          "eventual_fixation_empirical_bounds": [
+            0.0,
+            0.0
+          ],
+          "neutral_eventual_fixation": 0.02,
+          "chain_eventual_fixation": 2.306635962018496e-06,
+          "mean_updates": 134.23,
+          "kernel": "self-excluded expected-payoff Fermi imitation; available-partner assortment",
+          "interpretation": "strategy copying, not biological reproduction, resource accounting, or regime replacement"
+        },
+        {
+          "parameters": {
+            "benefit": "3",
+            "cost": "1",
+            "same_tag": "1/2",
+            "monitoring": "1",
+            "leakage": "1/10",
+            "assortment": "1/5"
+          },
+          "population": 50,
+          "initial_mutants": 5,
+          "mutant": "E",
+          "resident": "D",
+          "selection_intensity": 1.0,
+          "trials": 300,
+          "seed": 5101648668636948680,
+          "max_updates": 100000,
+          "counts": {
+            "fixation": 0,
+            "extinction": 300,
+            "censored": 0
+          },
+          "observed_fixation_fraction": 0.0,
+          "fixation_by_horizon_wilson_95": [
+            8.673617379884035e-19,
+            0.012642971224546034
+          ],
+          "eventual_fixation_empirical_bounds": [
+            0.0,
+            0.0
+          ],
+          "neutral_eventual_fixation": 0.1,
+          "chain_eventual_fixation": 2.4969026288908426e-05,
+          "mean_updates": 489.22333333333336,
+          "kernel": "self-excluded expected-payoff Fermi imitation; available-partner assortment",
+          "interpretation": "strategy copying, not biological reproduction, resource accounting, or regime replacement"
+        },
+        {
+          "parameters": {
+            "benefit": "3",
+            "cost": "1",
+            "same_tag": "1/2",
+            "monitoring": "1",
+            "leakage": "1/10",
+            "assortment": "1/5"
+          },
+          "population": 50,
+          "initial_mutants": 1,
+          "mutant": "H",
+          "resident": "F",
+          "selection_intensity": 1.0,
+          "trials": 300,
+          "seed": 7024577873414252200,
+          "max_updates": 100000,
+          "counts": {
+            "fixation": 173,
+            "extinction": 127,
+            "censored": 0
+          },
+          "observed_fixation_fraction": 0.5766666666666667,
+          "fixation_by_horizon_wilson_95": [
+            0.5201332672229635,
+            0.6312614771892728
+          ],
+          "eventual_fixation_empirical_bounds": [
+            0.5766666666666667,
+            0.5766666666666667
+          ],
+          "neutral_eventual_fixation": 0.02,
+          "chain_eventual_fixation": 0.6321205588285577,
+          "mean_updates": 524.2433333333333,
+          "kernel": "self-excluded expected-payoff Fermi imitation; available-partner assortment",
+          "interpretation": "strategy copying, not biological reproduction, resource accounting, or regime replacement"
+        },
+        {
+          "parameters": {
+            "benefit": "3",
+            "cost": "1",
+            "same_tag": "1/2",
+            "monitoring": "1",
+            "leakage": "1/10",
+            "assortment": "1/5"
+          },
+          "population": 50,
+          "initial_mutants": 5,
+          "mutant": "H",
+          "resident": "F",
+          "selection_intensity": 1.0,
+          "trials": 300,
+          "seed": 8396667265147420411,
+          "max_updates": 100000,
+          "counts": {
+            "fixation": 298,
+            "extinction": 2,
+            "censored": 0
+          },
+          "observed_fixation_fraction": 0.9933333333333333,
+          "fixation_by_horizon_wilson_95": [
+            0.9760224167496929,
+            0.998169851642088
+          ],
+          "eventual_fixation_empirical_bounds": [
+            0.9933333333333333,
+            0.9933333333333333
+          ],
+          "neutral_eventual_fixation": 0.1,
+          "chain_eventual_fixation": 0.9932620530009145,
+          "mean_updates": 682.51,
+          "kernel": "self-excluded expected-payoff Fermi imitation; available-partner assortment",
+          "interpretation": "strategy copying, not biological reproduction, resource accounting, or regime replacement"
+        },
+        {
+          "parameters": {
+            "benefit": "3",
+            "cost": "1",
+            "same_tag": "1/2",
+            "monitoring": "1",
+            "leakage": "1/10",
+            "assortment": "1/5"
+          },
+          "population": 50,
+          "initial_mutants": 1,
+          "mutant": "F",
+          "resident": "H",
+          "selection_intensity": 1.0,
+          "trials": 300,
+          "seed": 7527859469343211821,
+          "max_updates": 100000,
+          "counts": {
+            "fixation": 0,
+            "extinction": 300,
+            "censored": 0
+          },
+          "observed_fixation_fraction": 0.0,
+          "fixation_by_horizon_wilson_95": [
+            8.673617379884035e-19,
+            0.012642971224546034
+          ],
+          "eventual_fixation_empirical_bounds": [
+            0.0,
+            0.0
+          ],
+          "neutral_eventual_fixation": 0.02,
+          "chain_eventual_fixation": 3.314135815399546e-22,
+          "mean_updates": 82.82333333333334,
+          "kernel": "self-excluded expected-payoff Fermi imitation; available-partner assortment",
+          "interpretation": "strategy copying, not biological reproduction, resource accounting, or regime replacement"
+        },
+        {
+          "parameters": {
+            "benefit": "3",
+            "cost": "1",
+            "same_tag": "1/2",
+            "monitoring": "1",
+            "leakage": "1/10",
+            "assortment": "1/5"
+          },
+          "population": 50,
+          "initial_mutants": 5,
+          "mutant": "F",
+          "resident": "H",
+          "selection_intensity": 1.0,
+          "trials": 300,
+          "seed": 488397096854470802,
+          "max_updates": 100000,
+          "counts": {
+            "fixation": 0,
+            "extinction": 300,
+            "censored": 0
+          },
+          "observed_fixation_fraction": 0.0,
+          "fixation_by_horizon_wilson_95": [
+            8.673617379884035e-19,
+            0.012642971224546034
+          ],
+          "eventual_fixation_empirical_bounds": [
+            0.0,
+            0.0
+          ],
+          "neutral_eventual_fixation": 0.1,
+          "chain_eventual_fixation": 2.843231082069754e-20,
+          "mean_updates": 220.20333333333335,
+          "kernel": "self-excluded expected-payoff Fermi imitation; available-partner assortment",
+          "interpretation": "strategy copying, not biological reproduction, resource accounting, or regime replacement"
+        }
+      ],
+      "multitype_trials": [
+        {
+          "label": "restricted_EFD",
+          "initial_counts": {
+            "E": 16,
+            "F": 16,
+            "D": 18,
+            "H": 0
+          },
+          "counts": {
+            "E": 9,
+            "F": 0,
+            "D": 291,
+            "H": 0,
+            "censored": 0
+          },
+          "neutral_fixation_baselines": {
+            "E": 0.32,
+            "F": 0.32,
+            "D": 0.36,
+            "H": 0.0
+          }
+        },
+        {
+          "label": "expanded_EFDH",
+          "initial_counts": {
+            "E": 12,
+            "F": 12,
+            "D": 12,
+            "H": 14
+          },
+          "counts": {
+            "E": 12,
+            "F": 0,
+            "D": 288,
+            "H": 0,
+            "censored": 0
+          },
+          "neutral_fixation_baselines": {
+            "E": 0.24,
+            "F": 0.24,
+            "D": 0.24,
+            "H": 0.28
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "training": {
+    "episodes": 30000,
+    "training_seed": 42,
+    "training_decisions": 264121,
+    "training_truncations": 0
+  },
+  "evaluation": {
+    "learned_greedy": {
+      "episodes": 100,
+      "mean_return": 14.0,
+      "return_stdev": 0.0,
+      "mean_decisions": 9,
+      "mean_rejections": 1,
+      "truncations": 0
+    },
+    "uniform_joint_random": {
+      "episodes": 100,
+      "mean_return": 7.533333350270986,
+      "return_stdev": 1.043928514613288,
+      "mean_decisions": 8.87,
+      "mean_rejections": 0.87,
+      "truncations": 0
+    },
+    "uniform_feasible_random": {
+      "episodes": 100,
+      "mean_return": 7.582500015348196,
+      "return_stdev": 1.0469810503070895,
+      "mean_decisions": 8,
+      "mean_rejections": 0,
+      "truncations": 0
+    },
+    "feasible_output_control": {
+      "episodes": 100,
+      "mean_return": 14.0,
+      "return_stdev": 0.0,
+      "mean_decisions": 8,
+      "mean_rejections": 0,
+      "truncations": 0
+    }
+  }
+}

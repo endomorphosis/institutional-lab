@@ -1,0 +1,59 @@
+--- genesis/audit_replays.py
++++ packaged/audit_replays.py
+@@ -1,7 +1,10 @@
+ """Read-only observer replay; no engine writes, mutations, RNG calls, or padded tails."""
+-import sys,os,json,gzip,glob,statistics,collections,concurrent.futures
++import sys,json,gzip,statistics,collections,concurrent.futures,argparse
++from pathlib import Path
++ANALYSIS_DIR=Path(__file__).resolve().parent
++PROJECT_ROOT=ANALYSIS_DIR.parents[1]
+ sys.dont_write_bytecode=True
+-sys.path.insert(0,os.path.abspath('institutional_lab_v13'))
++sys.path.insert(0,str(PROJECT_ROOT))
+ from institutional_lab import full_stress_experiments as f
+ 
+ def run(old):
+@@ -21,14 +24,18 @@
+ 
+ def dist(xs):return dict(min=min(xs),median=statistics.median(xs),max=max(xs),mean=statistics.mean(xs),total=sum(xs))
+ if __name__=='__main__':
+-    rows=[json.loads(line) for path in sorted(glob.glob('institutional_lab_v13/validation/v13_full_stress/raw_part*.jsonl.gz')) for line in gzip.open(path,'rt')]
++    parser=argparse.ArgumentParser(description=__doc__)
++    parser.add_argument('--output-dir',type=Path,default=ANALYSIS_DIR)
++    args=parser.parse_args()
++    output=args.output_dir.resolve();output.mkdir(parents=True,exist_ok=True)
++    rows=[json.loads(line) for path in sorted((PROJECT_ROOT/'validation'/'v13_full_stress').glob('raw_part*.jsonl.gz')) for line in gzip.open(path,'rt')]
+     base={}
+     for env in ['abundant','constrained','scarce','all']:
+         rr=[r for r in rows if env=='all' or r['cell']['environment']==env]
+         base[env]=dict(worlds=len(rr),extinction_tick=dist([r['actual_ticks'] for r in rr]),final_biomass=dist([sum(r['history'][-1]['biomass']) for r in rr]),final_food=dist([r['history'][-1]['total_food_inventory'] for r in rr]),final_minerals=dist([r['observed']['mineral_ledger']['remaining'] for r in rr]),retired_material=dist([r['observed']['mineral_ledger']['retired'] for r in rr]),active_capital=dist([r['observed']['mineral_ledger']['active_capital'] for r in rr]),worlds_zero_minerals=sum(r['observed']['mineral_ledger']['remaining']==0 for r in rr),worlds_zero_biomass=sum(sum(r['history'][-1]['biomass'])==0 for r in rr),zero_biomass_groups=sum(x==0 for r in rr for x in r['history'][-1]['biomass']),initial_minerals_total=sum(r['observed']['mineral_ledger']['initial'] for r in rr),outflows=dict(sum((collections.Counter(r['ledger']['outflows']) for r in rr),collections.Counter())),births=sum(r['births'] for r in rr),matured=sum(r['cohort_summary']['mature_survivors'] for r in rr))
+-    with open('v14_analysis/retained_stock_summary.json','w') as out:json.dump(base,out,indent=2)
++    with open(output/'retained_stock_summary.json','w') as out:json.dump(base,out,indent=2)
+     print(json.dumps(base),flush=True)
+-    with concurrent.futures.ProcessPoolExecutor(max_workers=4) as pool,gzip.open('v14_analysis/observer_replays.jsonl.gz','wt') as out:
++    with concurrent.futures.ProcessPoolExecutor(max_workers=4) as pool,gzip.open(output/'observer_replays.jsonl.gz','wt') as out:
+         for i,result in enumerate(pool.map(run,rows),1):
+             out.write(json.dumps(result)+'\n')
+             if i%48==0:print('replayed',i,flush=True)
+--- genesis/summarize_observer.py
++++ packaged/summarize_observer.py
+@@ -1,9 +1,16 @@
+-import json,gzip,collections,statistics
+-rows=[json.loads(x) for x in gzip.open('v14_analysis/observer_replays.jsonl.gz','rt')]
++import json,gzip,collections,statistics,argparse
++from pathlib import Path
++ANALYSIS_DIR=Path(__file__).resolve().parent
++parser=argparse.ArgumentParser(description="Summarize retained read-only observer replays.")
++parser.add_argument("--input-dir",type=Path,default=ANALYSIS_DIR)
++parser.add_argument("--output-dir",type=Path,default=ANALYSIS_DIR)
++args=parser.parse_args()
++output=args.output_dir.resolve();output.mkdir(parents=True,exist_ok=True)
++rows=[json.loads(x) for x in gzip.open(args.input_dir/'observer_replays.jsonl.gz','rt')]
+ assert len(rows)==432
+ summary={}
+ for env in ['abundant','constrained','scarce','all']:
+  rr=[r for r in rows if env=='all' or r['environment']==env];ss=[s for r in rr for s in r['observations'] if s['tick']>0];live=[s for s in ss if s['population']]
+  summary[env]=dict(worlds=len(rr),deaths_by_cause=dict(sum((collections.Counter(r['deaths_by_cause']) for r in rr),collections.Counter())),born_worked=sum(r['born_worked'] for r in rr),born_reproduced=sum(r['born_reproduced'] for r in rr),hunger2_person_endpoints=sum(s['hunger2'] for s in ss),hunger2_food_short_person_endpoints=sum(s['hungry_food_short'] for s in ss),hunger2_person_endpoints_with_same_site_other_surplus=sum(s['hunger2_with_others_surplus'] for s in ss),worlds_with_hunger2_and_same_site_surplus=sum(any(s['hunger2_with_others_surplus'] for s in r['observations'][1:]) for r in rr),mean_tick_gini=statistics.mean(s['food_gini'] for s in live if s['food_gini'] is not None),mean_tick_top20_food_share=statistics.mean(s['top20_food_share'] for s in live if s['top20_food_share'] is not None),extinct_worlds_food_remains=sum(r['observations'][-1]['total_food']>0 for r in rr),last_living_food_sum=sum(r['observations'][-2]['total_food'] for r in rr))
+-json.dump(summary,open('v14_analysis/observer_summary.json','w'),indent=2)
++json.dump(summary,open(output/'observer_summary.json','w'),indent=2)
+ print(json.dumps(summary,indent=2))

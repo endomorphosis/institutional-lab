@@ -1,0 +1,3 @@
+# Exact v0.15 restoration
+
+Extract every archive listed in verification.json (new archives plus prior_required_archives) into the same empty destination. Every archive uses the institutional_lab/ root. Identical overlapping files may be overwritten; differing files must never be silently overwritten. SOURCE_MANIFEST.json is the final complete SHA-256 map. Verify all its entries after extraction. All original JSON whitespace, raw gzip bytes, histories, initial states and rejected/abandoned attempts are retained unchanged. member_partition.json maps each newly produced archive to its members. No file in this release is reconstructed by re-encoding data.

@@ -1,0 +1,132 @@
+{
+  "artifact_manifest_files_checked": 6,
+  "complete_study": true,
+  "controlled_checks": {
+    "fixed_dyads": 96,
+    "independently_reconstructed": true,
+    "neutral_expression_worlds": 16,
+    "parental_source_birth_records": 284
+  },
+  "limits": [
+    "No all-world legacy event histories are retained; compact rows are intentionally lossy",
+    "Full new-event inspection is limited to the predeclared seed-0/rotation-0 worlds",
+    "Price census/algebra is reconstructed from retained events; grouping covariances need full replay and are separately unit-tested",
+    "The complete compact serializer replay reuses the frozen worker; ledger/origin/statistical reconstruction and direct full-report replay do not"
+  ],
+  "panels": {
+    "expression": {
+      "all_food_and_five_locus_ledgers_closed": true,
+      "audit_subset": {
+        "behavioral_events": 17622,
+        "births": 1731,
+        "deaths": 1839,
+        "selection_rows": 3600,
+        "worlds": 12
+      },
+      "matched_backgrounds_verified": true,
+      "origin_fates": {},
+      "raw_sha256": "d609c28578ccf1aa128265b87ffd7097d7a4d00cab9e38b4def03d00e0b0b530",
+      "statistical_checks": {
+        "initial_regime_contrasts": 312,
+        "interactions": 723,
+        "paired_contrasts": 3615,
+        "seed_blocks": 96
+      },
+      "summary_sha256": "3bf684594e5c89d017b09d092412a593160de7208c9ac31134189b4be4197fc0",
+      "tampered_food_rejected": true,
+      "worlds": 288
+    },
+    "introductions": {
+      "all_food_and_five_locus_ledgers_closed": true,
+      "audit_subset": {
+        "behavioral_events": 73076,
+        "births": 3425,
+        "deaths": 3601,
+        "selection_rows": 7200,
+        "worlds": 24
+      },
+      "matched_backgrounds_verified": true,
+      "origin_fates": {
+        "fixation": 1,
+        "loss": 526,
+        "right_censored": 39,
+        "world_extinction": 10
+      },
+      "raw_sha256": "b789cb8b72ae726e4a791f6d1c1ea84ac5829b6a1af68b9a73d8b9f73d509ccc",
+      "statistical_checks": {
+        "initial_regime_contrasts": 624,
+        "interactions": 0,
+        "paired_contrasts": 3060,
+        "seed_blocks": 192
+      },
+      "summary_sha256": "434e2303c8c4bcb2d8706a840d52ed35eac436bc45522a80a4ea2f142b2c6312",
+      "tampered_food_rejected": true,
+      "worlds": 576
+    }
+  },
+  "passed": true,
+  "replays": [
+    {
+      "condition_id": "scarce/both",
+      "frozen_compact_serializer_exact_match": true,
+      "full_report_sha256": "338263104e9acd9208513492acba99813e5267f79a1f1d59c436ceb98e3a5faa",
+      "independent_compact_core_match": true,
+      "independent_full_report_hash_match": true,
+      "panel": "expression",
+      "rotation": 2,
+      "seed": 7
+    },
+    {
+      "condition_id": "abundant/both",
+      "frozen_compact_serializer_exact_match": true,
+      "full_report_sha256": "066c1e71ed95a9d8e922662b75334b935fba9a99edc6d12a8b9636b8f833ce77",
+      "independent_compact_core_match": true,
+      "independent_full_report_hash_match": true,
+      "panel": "expression",
+      "rotation": 2,
+      "seed": 7
+    },
+    {
+      "condition_id": "scarce/rare_high_resistance",
+      "frozen_compact_serializer_exact_match": true,
+      "full_report_sha256": "0066ad750421caecb3514895918218cfa724fcf5cc9331c81f856c494f74bcad",
+      "independent_compact_core_match": true,
+      "independent_full_report_hash_match": true,
+      "panel": "introductions",
+      "rotation": 2,
+      "seed": 7
+    },
+    {
+      "condition_id": "constrained/rare_high_resistance",
+      "frozen_compact_serializer_exact_match": true,
+      "full_report_sha256": "892a3de598d54578b4d28fa59c64cc45655af8a3d0c0c92432b9e33322198d0a",
+      "independent_compact_core_match": true,
+      "independent_full_report_hash_match": true,
+      "panel": "introductions",
+      "rotation": 2,
+      "seed": 7
+    }
+  ],
+  "schema": "institutional-lab/v09-independent-results-audit/v1",
+  "source_files_checked": 14,
+  "source_manifest_verified": {
+    "combined_sha256": "e1a5f57fe4e60a56fbf5c415b28349131ba36a69a965ada7fe2cceb6a64ca99e",
+    "files_sha256": {
+      "docs/SOCIAL_GENETICS_EXPERIMENTS.md": "8a851525ac164b2ba4c53ee245115a5b96074a6438c0de05c70a796569a05774",
+      "institutional_lab/__init__.py": "bcac8011442c25657db0e74dcb1808b02e7222def7223a3f33eaffdff0b72085",
+      "institutional_lab/coevolution.py": "d099068da1a90afb4b074bbaf2191fb699e5c7cbe3da1562d5dcba27feb27248",
+      "institutional_lab/coevolution_experiments.py": "b9f407f735ce158f79faf57071bf9eacac9b1a59bb2e39d349429dd76121b1e1",
+      "institutional_lab/conflict.py": "cc8399cc499b050de8cfa184261156b48507b7dfe7ac05c4c57c24dcb2ad265c",
+      "institutional_lab/conflict_experiments.py": "e41775a93e7b9cc62f018a62de9bf8b2acc5adda755509e1eaa95d9c0991493b",
+      "institutional_lab/multilevel.py": "887eb7c440ac9bdfdceb7d5f35c7a27e72b483b603706c2510be95c2a8a753e7",
+      "institutional_lab/resistance.py": "09561b4414acd78d99647fa74d52c07ce06ede8b36226e6b0cd4a058a1253cfa",
+      "institutional_lab/social_genetics.py": "223deaa90ad96c29b03d8f13ecd06f99a22e2da128c8ac85d3b8d9403ea11124",
+      "institutional_lab/social_genetics_experiments.py": "13fe78247b75ab35b28368a038032f2736099d8d69f631e9bc37e4319cf945c2",
+      "institutional_lab/strategic.py": "9795d8a178a7729ef23e1f96cd0dea814404eb208259af392071a3f15a4d9309",
+      "institutional_lab/strategic_experiments.py": "3cb80e78abfc955f79f742a544b4aa8dae94a6a59578c444cd666ddb85e9e530",
+      "institutional_lab/stress_experiments.py": "373b8a879b2e41e409f5386d52ddaeb2944d03d755f0363b6c8405fbcb53da5e",
+      "tests/test_social_genetics_experiments.py": "adeb348829f6ed833c4250fedd1ca260b9aeb5ff8a0056aec216bbe70db42070"
+    }
+  },
+  "validator_sha256": "3f17a9b7ec6505d5210fbd139cf0690e41f26e4db2927a92e7882f13a4546a8f"
+}

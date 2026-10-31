@@ -1,0 +1,78 @@
+{
+  "scope": "Pre-assay-freeze lineage/provenance correction only; not a scientific freeze, build or test result.",
+  "legacy_copy_time_worktree_manifest": {
+    "path": "validation/v17_mechanisms/INHERITED_V16_SOURCE_MANIFEST.json",
+    "sha256": "556c1c1d4184bd7c0ef48d6efb646fc711000391bc74aeeaaca144edb40c4231",
+    "entries": 818,
+    "role": "Preserved stale copy-time legacy worktree manifest; NOT an attestation of final sealed v16 release or a complete account of actual v17 copy contents.",
+    "preserved_unchanged": true,
+    "shared_paths_with_different_final_hashes": {
+      "CHANGELOG.md": {
+        "copy_time_manifest_sha256": "1b59b6d4801286166ff3445b658c032bd33fe813a21b833824bd5c9b8db64a96",
+        "final_v16_manifest_sha256": "896b1c096f42547ee27d03977c96f12750a4381cadf3aff06269a64b10d13a82"
+      },
+      "DELIVERY.md": {
+        "copy_time_manifest_sha256": "f2843264d36620cd9d4135e6910c4c218c0d99bccb421d807afa8d12f1506947",
+        "final_v16_manifest_sha256": "3254ad1e6d9e21f67b9eea52fae7d6f9c1b9c27455de0d4780bc47b96fb47e9f"
+      },
+      "README.md": {
+        "copy_time_manifest_sha256": "1e0661e28ac85c8e2ec44a806cd77828088e9e3574bfa8a69cb66dcd7c1e8a94",
+        "final_v16_manifest_sha256": "c5ce0ab5c33764cddb95160c2db70e7e799ba4442a138ca266156a850341afb2"
+      },
+      "VALIDATION.md": {
+        "copy_time_manifest_sha256": "eeb81710d4dd6661ff08efffd9a8ec8fab752e1cbd527fd21fe51b60a72859f8",
+        "final_v16_manifest_sha256": "424a572e07442383c16b3c64f92ac877d9ff9c787c8de8a119dbff4127e83b53"
+      },
+      "tests/test_headroom_holdout.py": {
+        "copy_time_manifest_sha256": "a711cf32a660bd401d0d4d5ad1997d731fb472b850a290dced73ac81846456ba",
+        "final_v16_manifest_sha256": "dbd64dd808d8ea8f42903fbcbb7783244a696c77502d6d4d0b6e4a5c865c3264"
+      },
+      "validation/v16_headroom/execution.py": {
+        "copy_time_manifest_sha256": "d78a67f596ecd2dc6cf76512952da21cbc9374ce72bddab7ed14e264f938161c",
+        "final_v16_manifest_sha256": "f29799d866c2f27cbf5cd129ff802cfe311da86bbdaa18708ca2aeb14cab7803"
+      },
+      "validation/v16_headroom/runner.py": {
+        "copy_time_manifest_sha256": "9d506cf640759f93c112bf261279eab483c4da7dac2fbd1ab5dd2d78ca1caddc",
+        "final_v16_manifest_sha256": "27c67b5396387ca93d86b1e39d11b737f6ae9bdd95a29e6227b47aeed56b6702"
+      },
+      "validation/v16_headroom/runner_tests_optimized.log": {
+        "copy_time_manifest_sha256": "d0552921c5c900f3f836bb974a5df87a689a48d42c33049fd35fe9975afe752a",
+        "final_v16_manifest_sha256": "bfd3c00d56f783a76106e8b557eb77cc4835c7f81596a8af89917797c3a871f9"
+      }
+    },
+    "final_v16_entries_absent": 1437
+  },
+  "final_sealed_v16_release_reference": {
+    "artifact": "institutional_lab_v0_16_delivery_index.zip / SOURCE_MANIFEST.json",
+    "sha256": "7484e2bf32378967418e15400567d194c36b89d265425cb6a703ee51a785ef39",
+    "entries": 2255,
+    "reference_only": true,
+    "result_payload_copied_by_this_review": false
+  },
+  "verified_engine_baseline": {
+    "path": "validation/v17_mechanisms/V16_SCIENTIFIC_SOURCE_BASELINE.json",
+    "sha256": "12c157b8fe1e534c1672e85540474abf0c01e3a2ed67593cb02de111931cd3b2",
+    "entries": 36,
+    "all_match_final_v16_manifest_and_actual_v16_files": true,
+    "unchanged_v17_engine_files": 35,
+    "v17_changes": {
+      "institutional_lab/__init__.py": {
+        "v16_sha256": "da92cb1e884b11e1bd0ad56be96240d221608c95c173fb794306d614a356c72f",
+        "v17_sha256": "0871a8bbbe0c64e0b6418b2adaa437e8b2f534c6d64c5b4209fec8475081faf7"
+      }
+    },
+    "interpretation": "35 inherited engine files are preserved byte-for-byte; __init__.py only changes package version. Newly added v17 modules/mechanisms are separately validated and frozen."
+  },
+  "operation": {
+    "heldout_simulations": 0,
+    "tests_run": 0,
+    "archives_built": 0,
+    "scientific_source_edits": 0,
+    "old_source_or_result_files_overwritten": 0
+  },
+  "boundary_document": {
+    "path": "validation/v17_mechanisms/INHERITANCE_BOUNDARY.md",
+    "before_sha256": "573f5e084ac2645ce0cd9c94b5a596f13251963cf11ddd00a33654bea44be874",
+    "after_sha256": "38a7cbd02a90bec5c8ddb68185dff87956002d65d9a79e2a8004c96af2a84f40"
+  }
+}
