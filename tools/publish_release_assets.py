@@ -15,6 +15,15 @@ def gh(*args):
 def api(route):
     return json.loads(gh('api',route))
 
+def pages(route):
+    raw=gh('api','--paginate',route)
+    decoder=json.JSONDecoder(); out=[]
+    while raw.strip():
+        raw=raw.lstrip(); value,end=decoder.raw_decode(raw)
+        if not isinstance(value,list): raise RuntimeError('Expected paginated JSON arrays')
+        out.append(value); raw=raw[end:]
+    return out
+
 def check_asset(asset,item):
     if asset.get('size')!=item['bytes'] or asset.get('digest')!='sha256:'+item['sha256']:
         raise RuntimeError('Remote asset size/digest mismatch or missing digest: '+item['filename'])
@@ -48,10 +57,13 @@ def main():
         return
     repo=api(f'repos/{a.repo}')
     if repo.get('private') is not True: raise RuntimeError('Destination is not verified private')
-    release=api(f'repos/{a.repo}/releases/tags/{a.tag}')
+    # Draft releases are not reliably returned by the public tag lookup.
+    matches=[r for page in pages(f'repos/{a.repo}/releases?per_page=100') for r in page if r.get('tag_name')==a.tag]
+    if len(matches)!=1: raise RuntimeError('Expected exactly one release with the requested tag')
+    release=matches[0]
     if release.get('draft') is not True: raise RuntimeError('Destination release must be an existing draft')
     def assets():
-        return json.loads(gh('api','--paginate','--slurp',f"repos/{a.repo}/releases/{release['id']}/assets?per_page=100"))
+        return pages(f"repos/{a.repo}/releases/{release['id']}/assets?per_page=100")
     remote={x['name']:x for page in assets() for x in page}
     for item,path in prepared:
         name=item['filename']
