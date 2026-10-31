@@ -1,0 +1,26 @@
+# Additional deterministic acceptance contracts
+
+These are deliberately constructed engineering fixtures outside the unchanged 15-case matrix, not empirical replicates. Every constructor uses seed 0. Exact executable settings and assertions are in `tests/test_integrated_cross_layer.py`; unspecified settings are the public IntegratedConfig defaults or the explicitly referenced manifest case. All physical actions below use the actual unified `step()`; narrow observation/metamorphic quotes are identified separately.
+
+| Contract | Declared construction/action | Horizon and evidence |
+|---|---|---|
+| Successor cash | abundant, 8 founders/site, initial food 60, maximum age 7, maturity 2, private tax 4, distribution cap 12, both fertility probabilities 1, status threshold 100 | 8 ticks; real parent death and birth ancestry, successor slot, later same-issuer dividend, exactly one matching journal entry; positive dormant-slot deposits and exact per-account escrow reconciliation; conditional release source must be escrow, never another bank charge (no positive release claimed) |
+| Security/repression | abundant, 10 founders/site, initial food 60, maximum age 18, tax 1, extraction cap 20, extraction risk weight 0, grievance learning 1, decay 0 | 4 ticks; endogenous selected security response, real guard count, funding sum equals wages + repression, summed paid repression equals outflow |
+| Raid/labor | original conflict case, plus each doctrine's raid utility +20 | 6 ticks; real raid/theft and industry commits, positive raid/theft costs, every tick combat-displaced and circular-reserved sets disjoint, neither can harvest |
+| Authority/audit | original resistance case; announce divert=True bound to each opening executive | 4 ticks; actual coalition replacement, natural paid diversion then executive migration, next-opening stale audit ignored for old actor, each stipend paid to actual settlement-time authority; no unauthorized old-actor diversion after same-tick replacement |
+| Fiscal timing | original mixed-receipts case; real rebate budget 2/site | 2 ticks; actual opening-finance signals applied before same-round native grievance calculation, closing tax/rebate pending until next round, each signal observed once; formula reconstructed from observer snapshot |
+| Hidden target alleles | identical worlds/public history/resources; audited flips of target help and exploitation only, verification scope all_recipients and probability/accuracy 1 | immediate quote and paid verification branch; same observable marker, affinity, donor verification probability, aid probability, verification result/cost/RNG; no assertion of identical later behavior |
+| Bias-off admission | real first step, then zero ancestry/ideology/organization bias and disabled ideological preferences; bijectively relabel identities | immediate admission quote unchanged, stocks/material unchanged; not a whole-trajectory assertion |
+| Independent coefficients | after real first step, fix two public identities and vary only one affiliation coefficient or one doctrine-vector component | affinity follows only its selected identity term; doctrine raid change exactly +3 while solidarity/promise unaffected; admission/resources unchanged |
+| Need-weighted policy term | actual first step with social public markers/help/recognition initialized; fixed proposed material deltas | immediate score at help weight 0 vs 1 differs exactly by declared public-need term, with no food/authority transfer |
+
+Observation wrappers in authority/fiscal tests call the original method exactly once and only capture state; they do not select outcomes. No counter, victory, birth, death, journal entry, claimant or receipt is injected. Narrow immutable-input/metamorphic tests may deliberately vary public labels or policy coefficients to isolate a decision formula; these do not claim a full-step intervention has no downstream consequences.
+
+Read `contract_test_results.txt` for actual executed names/results and `README.md` for residual scope limits. A green numerical or targeted contract is not permission to relabel a blocked original matrix witness as passed.
+
+## Final additional option contracts
+
+Two additional seed-0 eight-tick worlds use the successor lifecycle's finite initial food 60, maximum age 7, actual levy 4, cash cap 12, and fertility probability 1. Both require real nonzero endowments, cash dividends and committed migration alongside independent invariants.
+
+- **Extreme mutation:** all four mutation probabilities (base gene, coevolution traits, social traits, reproductive traits) are 1; founders' base gene is 0. Actual founder-parent offspring have gene 1, base mutation events total actual births, every inherited trait-locus record flips its inherited bit, every enabled ledger reports one mutation per birth/locus, and birth-ID sets agree across ledgers.
+- **Complementary roles:** independently initialized complementary roles, with founder pair-capacity/fertility/investment alleles 1. Every actual birth has different-role parents; role 0 never has two births in a tick, while at least one real role-1 parent has two funded births from its bonds. Paid reproduction costs reconcile to actual births. These roles are hypothetical model constraints, not human-biological calibration.

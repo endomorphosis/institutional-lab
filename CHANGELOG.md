@@ -1,3 +1,10 @@
+# 0.19.0 — opt-in integrated society research engine
+
+- Compose rich social/genetic/reproductive/resource dynamics with post-politics institutional adapters.
+- Unify office/franchise authority, actor-bound audit, explicit fiscal feedback and conservative funded admission.
+- Add exact adapter-only journals, cross-layer scenarios/contracts, CLI/configuration entry points and conditional Lean ledger bounds.
+- Preserve all legacy engines and frozen scientific evidence; no real-world fidelity or ESS claim.
+
 # 0.18.1 — current monorepo consolidation
 
 - Promote one current package, CLI and verification suite to repository root.

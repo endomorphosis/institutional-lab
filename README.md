@@ -2,7 +2,7 @@
 
 One current development monorepo for auditable institutional, ecological, evolutionary and game-theoretic simulations.
 
-**Software: 0.18.1. Latest completed scientific assay: v0.18.** This consolidation changes packaging, discovery and reproducibility paths. It does not create a new scientific experiment or establish an evolutionary-stability verdict about any real government.
+**Software: 0.19.0. Latest completed historical scientific assay: v0.18.** The new opt-in [integrated society engine](docs/INTEGRATED_SOCIETY.md) combines social conflict, resistance, inherited traits, reproduction, resources and institutional adapters under an explicit shared execution contract. This is synthetic research integration, not empirical human calibration or an ESS verdict.
 
 ## Start here
 
@@ -12,6 +12,7 @@ python3 -m pip install -e .
 institutional-lab capabilities
 institutional-lab capabilities --json
 institutional-lab --help
+institutional-lab integrated --config examples/integrated_config.json --ticks 8 --output run.json
 ```
 
 Without installation, use `python3 -m institutional_lab.cli` in place of `institutional-lab` from this checkout. Editable installation is the supported full-monorepo development workflow. The Python wheel contains the simulation package, not a bundled Lean compiler, native toolchain, empirical workspaces or historical datasets.
@@ -37,7 +38,7 @@ Python, Bash, a C11 compiler and **Lean 4.19.0** are required for the aggregate 
 make check
 ```
 
-The consolidated checkout passed **1,018 Python tests**, native sanitizer/differential checks, and both Lean verification layers in an isolated directory. See [verification evidence](docs/research/VALIDATION.json).
+The integrated 0.19.0 checkout passed **1,074 Python tests**, native sanitizer/differential checks, and both Lean layers, including **20 new conditional ledger theorems and 28 regression examples**. See [release verification](validation/integrated_development/RELEASE_VALIDATION.json) and [the integrated engine guide](docs/INTEGRATED_SOCIETY.md). The 15 development trajectories all pass numerical checks; two original positive-event coverage targets remain explicitly unmet and are covered by separate targeted contracts. Local checks are not empirical model validation.
 
 The check verifies retained historical bytes and runs current Python, native and formal tests. It does **not** rerun consumed scientific trials, recoveries or held-out experiments. Component commands are `make python-test`, `make native-test`, `make lean-test`, `make verify-history`, and `make historical-tools-test`. The last runs bounded v15 development/preflight tests, not its held-out study.
 
@@ -45,7 +46,7 @@ The check verifies retained historical bytes and runs current Python, native and
 
 The package retains resource accounting, renewable/nonrenewable resources, governance, mobility, fairness/tag cooperation, conflict, strategic commitments, gene–culture abstractions, resistance, reproductive ecology, recruitment, circular resources, household exit and institutional incentives.
 
-They are not all interchangeable switches on a single validated world. In particular, the latest institutional-mechanism world intentionally rejects enabled conflict, resistance and social-genetics layers. Those capabilities remain available in their appropriate model families. The catalog identifies these boundaries; this migration does not remove them or silently change scientific assumptions.
+The preserved v17/v18 InstitutionalMechanismWorld still enforces its bounded-assay exclusions. The new IntegratedSocietyWorld composes the rich layers with different, explicit treasury-cash, authority, fiscal-feedback and admission contracts. Do not transplant old assay conclusions into the new engine or assume every historical optimizer/technology has become interchangeable. See the integrated guide and capability catalog for exact boundaries.
 
 Inherited dispositions and signals are hypothetical model variables, not identified human ethnic genes. Formal proofs establish the stated mathematical/software properties under their assumptions, not empirical truth of the full human-society model.
 

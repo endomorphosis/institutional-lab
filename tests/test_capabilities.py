@@ -29,7 +29,7 @@ class CapabilityTests(unittest.TestCase):
     def test_all_historical_releases_are_addressed(self):
         value = catalog()
         versions = {f['introduced_in'] for f in value['features'] + value['source_components']}
-        self.assertEqual(versions, {'0.' + str(v) for v in range(1, 19)})
+        self.assertEqual(versions, {'0.' + str(v) for v in range(1, 20)})
 
     def test_known_exclusions_are_not_sold_as_compatibility(self):
         value = catalog()
@@ -41,6 +41,13 @@ class CapabilityTests(unittest.TestCase):
         self.assertIn('mine-only', rules['native-scope']['reason'])
         self.assertIn('not whole-program', rules['evidence-layers']['reason'])
         self.assertIn('wheel is not', value['distribution_note'])
+
+    def test_integrated_is_distinct_from_preserved_bounded_model(self):
+        value = catalog()
+        self.assertIn('integrated-society', {f['id'] for f in value['features']})
+        rules = {r['id']: r for r in value['compatibility']}
+        self.assertEqual(rules['integrated-scope']['status'], 'conditional_integration')
+        self.assertIn('InstitutionalMechanismWorld', rules['latest-excludes-conflict']['reason'])
 
     def test_catalog_does_not_execute_model_or_touch_files(self):
         with patch('builtins.open', side_effect=AssertionError('unexpected file access')):

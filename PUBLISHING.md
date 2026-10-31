@@ -12,7 +12,7 @@ The current delivery is directly browsable source, not a new collection of relea
 
 Use an already authenticated Git environment or command-scoped GitHub CLI credential helper. Never put tokens in URLs, source, shell history or repository files. No credentials are included in these instructions.
 
-The consolidation preserves Git history and frozen reference workspaces. The software version is 0.18.1; historical scientific claims remain version-specific. Do not rewrite old results or claim that a packaging change reran a scientific assay.
+The consolidation preserves Git history and frozen reference workspaces. The current software version is 0.19.0; historical scientific claims remain version-specific. Do not rewrite old results or claim that a packaging change reran a scientific assay.
 
 ## CI and data
 

@@ -101,6 +101,16 @@ def main():
     reproductive.add_argument("--initial-minerals", type=int, default=12)
     reproductive.add_argument("--trace", action="store_true")
     reproductive.add_argument("--output", type=Path)
+    integrated = sub.add_parser("integrated", help="Run the opt-in interacting society research model")
+    integrated.add_argument("--seed", type=int, default=0)
+    integrated.add_argument("--ticks", type=int, default=12)
+    integrated.add_argument("--environment", choices=("abundant", "constrained", "scarce"))
+    integrated.add_argument("--config", type=Path, help="JSON object of explicit IntegratedConfig fields")
+    integrated.add_argument("--actions", type=Path, help="JSON list of three institution action announcements")
+    from .multilevel import REGIMES
+    integrated.add_argument("--regimes", nargs=3, choices=REGIMES)
+    integrated.add_argument("--trace", action="store_true")
+    integrated.add_argument("--output", type=Path)
     capabilities = sub.add_parser("capabilities", help="List retained features and compatibility boundaries; no experiment is run")
     capabilities.add_argument("--json", action="store_true", help="Emit machine-readable capability metadata")
     capabilities.add_argument("--output", type=Path)
@@ -109,6 +119,29 @@ def main():
         from .capabilities import catalog, format_catalog
         value = catalog()
         text = json.dumps(value, indent=2, sort_keys=True) + "\n" if args.json else format_catalog(value)
+        if args.output:
+            args.output.parent.mkdir(parents=True, exist_ok=True)
+            args.output.write_text(text)
+        else:
+            print(text, end="")
+        return
+    if args.command == "integrated":
+        from .integrated_runner import run_integrated
+        try:
+            overrides = json.loads(args.config.read_text()) if args.config else {}
+            if type(overrides) is not dict:
+                raise ValueError("--config must contain a JSON object")
+            if args.environment is not None:
+                overrides["environment"] = args.environment
+            if args.trace:
+                overrides["trace"] = True
+            from .multilevel import REGIMES
+            actions = json.loads(args.actions.read_text()) if args.actions else None
+            value = run_integrated(args.seed, args.ticks, overrides,
+                                   regimes=args.regimes or REGIMES, actions=actions)
+        except (OSError, ValueError, TypeError) as error:
+            parser.error(str(error))
+        text = json.dumps(value, indent=2, sort_keys=True) + "\n"
         if args.output:
             args.output.parent.mkdir(parents=True, exist_ok=True)
             args.output.write_text(text)

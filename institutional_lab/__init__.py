@@ -1,2 +1,2 @@
 """Reference models, not empirical validation of any political system."""
-__version__ = "0.18.1"
+__version__ = "0.19.0"

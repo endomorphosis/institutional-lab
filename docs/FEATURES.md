@@ -1,3 +1,7 @@
+# Integrated release 0.19 update
+
+The new `integrated-society` capability composes previously separated rich dynamics through an explicit new contract. [Integrated engine documentation](INTEGRATED_SOCIETY.md) describes the implementation, tests and limits. The bounded v17/v18 world keeps its old exclusions. The historical audit below remains a source-retention record, not a claim that integration never occurred.
+
 # Features, supported bundles and compatibility
 
 This is a **single current source monorepo**, not a claim that all historical

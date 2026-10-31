@@ -54,20 +54,24 @@ _FEATURES = [
              ["institutional_lab.institutional_mechanisms", "institutional_lab.claims_finance", "institutional_lab.household_migration"], "bounded-mechanisms", "Restricted three-jurisdiction fixed-cooperation model. See compatibility rules."),
     _feature("original-person-and-exit-restrictions", "0.18", "Original-person actions and funded exit restrictions",
              ["institutional_lab.institutional_mechanisms", "institutional_lab.household_migration", "institutional_lab.claims_finance"], "bounded-mechanisms", "Optional actor authorization and real food/worker-funded restrictions; not a validated unrestricted integrated society."),
+    _feature("integrated-society", "0.19", "Interacting conflict, resistance, inherited traits, ecology and institutions",
+             ["institutional_lab.integrated_society", "institutional_lab.integrated_ledger", "institutional_lab.integrated_runner"], "integrated-world",
+             "Opt-in rich Python world with post-politics cash settlement, unified authority, fiscal feedback, mating/trait transmission and funded migration/resource controls. Synthetic research integration, not human calibration or an ESS proof."),
 ]
 
 _BUNDLES = [
     dict(id="reference", support="separate_models", description="Reference kernels and standalone analytical or behavioral models; not all dynamically coupled."),
     dict(id="evolving-worlds", support="configuration_dependent", description="Earlier layered Python world families; use their own configuration checks and tests."),
     dict(id="circular-worlds", support="configuration_dependent", description="Circular resource/recruitment adapter with optional funded governance."),
-    dict(id="bounded-mechanisms", support="restricted_combination", description="Current v18 mechanism implementation; hard exclusions remain enforced."),
+    dict(id="bounded-mechanisms", support="restricted_combination", description="Preserved v17/v18 bounded mechanism implementation; its historical hard exclusions remain enforced."),
+    dict(id="integrated-world", support="explicit_interaction_contract", description="IntegratedSocietyWorld composes rich inherited layers and new institutional adapters with a published phase/accounting contract."),
     dict(id="research-harnesses", support="guarded_source_workflows", description="Frozen experiment designs and historical study harnesses are not automatically rerun by discovery."),
 ]
 
 _RULES = [
     dict(id="latest-excludes-conflict", status="incompatible", features=["institutional-mechanisms", "conflict", "resistance", "social-genetics"],
          source="institutional_lab/institutional_mechanisms.py:_initialize_mechanisms",
-         reason="The latest mechanism world rejects any enabled conflict, resistance or social-genetic layer."),
+         reason="The preserved v17/v18 InstitutionalMechanismWorld rejects enabled conflict, resistance and social-genetic layers. Use the separate v0.19 IntegratedSocietyWorld for declared interacting contracts; legacy results do not transfer automatically."),
     dict(id="latest-fixed-cooperation", status="incompatible", features=["institutional-mechanisms", "coevolution"],
          source="institutional_lab/institutional_mechanisms.py:_initialize_mechanisms",
          reason="Nonzero genetic strength, cultural learning/mutation and non-C cultures are rejected; private-defection revenue attribution is not implemented."),
@@ -77,6 +81,9 @@ _RULES = [
     dict(id="latest-birth-and-topology", status="restricted", features=["institutional-mechanisms", "reproductive-ecology"],
          source="institutional_lab/institutional_mechanisms.py:_initialize_mechanisms",
          reason="Requires exactly three one-site jurisdictions, funded governance, reproduction cost 4, zero investment endowment/bond maintenance/reserve, and one pair per parent."),
+    dict(id="integrated-scope", status="conditional_integration", features=["integrated-society"],
+         source="docs/INTEGRATED_SOCIETY.md",
+         reason="Three jurisdictions/one physical site each; actual treasury cash is not profit; conservative current-buffer admission; default public planner and explicit private plans; no full native implementation, empirical calibration or whole-program Lean proof."),
     dict(id="native-scope", status="separate_component", features=["native-pufferlib", "resource-reference"],
          source="native/README.md",
          reason="Native PufferLib implements only mine-only two-jurisdiction accounting, not harvesting, construction, demographics or the full Python/v18 world."),
