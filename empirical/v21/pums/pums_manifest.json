@@ -1,0 +1,104 @@
+{
+  "acs_summary_inputs": {
+    "B11002": {
+      "retained_filename": "acsdt1y2024-b11002.national.dat",
+      "sha256": "b1b416be626ece975395e0462e66ea70bf9adeafd166c8a6481510b695ea07f2",
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b11002.dat"
+    },
+    "B11016": {
+      "retained_filename": "acsdt1y2024-b11016.national.dat",
+      "sha256": "a6ba2acdc95aa7f10f5e248535b43ffe7da78897f46a1d21e84e889e81a0f95c",
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b11016.dat"
+    },
+    "B19001": {
+      "retained_filename": "acsdt1y2024-b19001.national.dat",
+      "sha256": "a48ae5def745b177049a49e350d7ced3ffcac23b30d103a59545d1ed098439e6",
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b19001.dat"
+    }
+  },
+  "compatibility": "Streaming SHA256 uses Python 3.10 APIs; syntax checked with 3.10 grammar; runtime validation performed on recorded Python version.",
+  "created_at_utc": "2026-10-31T17:09:30Z",
+  "dataset": "2024 ACS 1-year PUMS national housing-weighted roster and income joint",
+  "external_raw_input": {
+    "bytes": 251500587,
+    "last_modified_http": "Thu, 04 Dec 2025 12:00:06 GMT",
+    "reextraction_requires_external_raw": true,
+    "retained_in_release": false,
+    "sha256": "8281008e53de98f0ef81e7a2ee5a8725991dda1ecfd2713ead73246425e515d0",
+    "staging_only_filename": "csv_hus.zip",
+    "url": "https://www2.census.gov/programs-surveys/acs/data/pums/2024/1-Year/csv_hus.zip"
+  },
+  "integrity_scope": "Pinned local snapshot integrity and arithmetic; not a Census signature or independent audit of confidential source data.",
+  "offline_verification_command": "python verify.py; python -O verify.py",
+  "original_readme_source": {
+    "member": "ACS2024_PUMS_README.pdf",
+    "sha256": "c3d41f807c6b56b58c1c6480160b45edd6706080a6d99363071fb81b68709e93",
+    "source_zip_url": "https://www2.census.gov/programs-surveys/acs/data/pums/2024/1-Year/csv_hus.zip"
+  },
+  "reextraction_command": "python extract_household_size.py --source-zip /path/to/csv_hus.zip --acs-dir ../raw --output-dir /path/to/reextracted --verification-dir .",
+  "retained_artifacts": {
+    "2024ACS_PUMS_User_Guide.pdf": {
+      "bytes": 433635,
+      "sha256": "70d485604dfd89534eef7d491a219ab7d336f98e724732985a0a859eac5d9787"
+    },
+    "2024AccuracyPUMS.pdf": {
+      "bytes": 382948,
+      "sha256": "bbf08e33f99272f1d014b4d0e5cd9ac8c5258bf172aacd2eeb5f1008f377ce26"
+    },
+    "ACS2024_PUMS_README.pdf": {
+      "bytes": 103658,
+      "sha256": "c3d41f807c6b56b58c1c6480160b45edd6706080a6d99363071fb81b68709e93"
+    },
+    "PUMS_Data_Dictionary_2024.txt": {
+      "bytes": 306867,
+      "sha256": "9a98282277aa7f2dafb12b0bdf38b258689d3a1a9c2abbd9b5e2c1ddde6f7b32"
+    },
+    "README.md": {
+      "bytes": 7331,
+      "sha256": "74bea1c7568d5bdb1d1ff1b02f683b05fb5a1f612aec0f93cb3ba67fb76f0a21"
+    },
+    "acs2024_pums_household_size.csv": {
+      "bytes": 1195,
+      "sha256": "a9b496950b5af503175ff21be5da6fb8b140fe6927fa649c3136c92c41392064"
+    },
+    "acs2024_pums_household_size.json": {
+      "bytes": 289129,
+      "sha256": "5ed7fca7cf06e3e6b1b0dfcd03cb20821cb28d0b91d9fd09d03ff800048cd042"
+    },
+    "acs2024_pums_type_size_income.csv": {
+      "bytes": 31380,
+      "sha256": "ba4fb98e828cc6cd543c840b21c102e891086c03e3f825f4130892290ec5c768"
+    },
+    "acs2024_pums_type_sizebin_income.csv": {
+      "bytes": 12230,
+      "sha256": "29979b40a36a9e0040cc99931b240588e6f1362ec52b80b03f4b099a637c255f"
+    },
+    "doc_sources.json": {
+      "bytes": 1561,
+      "sha256": "9644c80f7b0534e55ae5c6ef14e4f65efcb9305b65546ec704202dbbb05defbc"
+    },
+    "extract_household_size.py": {
+      "bytes": 18396,
+      "sha256": "976e8523293ccad011474fb5a10664420330c657712d868cc1e4b6f6538f96fe"
+    },
+    "pums_estimates_24.csv": {
+      "bytes": 85596,
+      "sha256": "cc27cc9a250802b173a4b3d0c53da6504881291779d9ccb1409b37f6a0922ae9"
+    },
+    "pums_record_count_24.csv": {
+      "bytes": 4352,
+      "sha256": "d71fc0e566943e6fa191ae426a33a4ca409aecdcf0098959e068a367b7eb7ecc"
+    },
+    "verify.py": {
+      "bytes": 10386,
+      "sha256": "5f8a7579bf351e910b1b268f03672f25f0cbddb2e18ed41d8177b4bdbd7d59ab"
+    }
+  },
+  "schema_version": 1,
+  "software": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "python": "3.12.14"
+  },
+  "uncertainty": "No new replicate-weight standard errors, confidence intervals, or design-based significance claims."
+}

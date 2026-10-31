@@ -1,0 +1,35 @@
+{
+  "schema": "institutional-lab/empirical-society-component-validation/v1",
+  "component_tests_passed": 170,
+  "optimized_component_tests_passed": 170,
+  "unique_component_tests": 170,
+  "legacy_cli_tests_not_run": 12,
+  "full_monorepo_regression_performed": false,
+  "native_or_lean_changes": false,
+  "native_or_lean_checks_run_for_this_increment": false,
+  "tested_source_tree": "9201f6f42311d243abb809793ffc726ee2fdcea1",
+  "recovery_baseline_commit": "769f92e287c3516432ae2eb37eadb82e08b6db2e",
+  "intended_upstream_base_commit": "62c522886f9f400338233d6140e5a545a16894e7",
+  "source_recovery_limit": "Only exact recovered v20 empirical additions/metadata and verified historical extraction support are available. Missing full v19/v20 integrated repository prevents whole-package integration/regression. No missing code reconstructed by guessing.",
+  "post_test_changes": [
+    "Two documentation wording clarifications: documented NP support, and exceed available migration mass.",
+    "Addition of validation logs and this receipt; no runtime code changed."
+  ],
+  "numerical_acceptance_passed": true,
+  "whole_society_validated": false,
+  "physical_person_weighted_household_reconstruction_supported": false,
+  "negative_findings_retained": [
+    "Population-prior-migration case loses to simple prior population-change persistence.",
+    "Positive-income lognormal severely understates observed below-$10000 mass.",
+    "Household-weighted roster slots differ from person-weighted population controls."
+  ],
+  "python_3_10_grammar_checked": true,
+  "python_3_10_runtime_tested": false,
+  "pums_full_raw_zip_bundled": false,
+  "publication_status": "local source increment only; repository access unavailable",
+  "logs": {
+    "COMPONENT_TESTS.log": "4f7551225accaab0e32ae192902be313b97dec111470ccfe3614ebf132a50c1a",
+    "COMPONENT_TESTS_OPTIMIZED.log": "7f7f4a52fb02ff778d3a82b6fd1fee1aff7e8e746b342e1bc3e94f6a77468869",
+    "ACCEPTANCE_RUN.log": "5ff0393db8615290d33e5d3420da6b4361f49d21b2af54d3f6ff5b8f9177f2ae"
+  }
+}

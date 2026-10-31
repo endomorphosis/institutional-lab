@@ -1,0 +1,603 @@
+{
+  "dataset": "ACS 1-Year Estimates Detailed Tables",
+  "employment": {
+    "estimates": {
+      "B23025_001E": 276249478,
+      "B23025_002E": 176681413,
+      "B23025_003E": 175408841,
+      "B23025_004E": 167292666,
+      "B23025_005E": 8116175,
+      "B23025_006E": 1272572,
+      "B23025_007E": 99568065
+    },
+    "moes90": {
+      "B23025_001M": 52420,
+      "B23025_002M": 152166,
+      "B23025_003M": 149527,
+      "B23025_004M": 159791,
+      "B23025_005M": 66152,
+      "B23025_006M": 21179,
+      "B23025_007M": 140716
+    },
+    "reference_period": "employment status in the reference week, collected across 2024; not annual earnings or calendar-year employment spells",
+    "universe": "population 16 years and over",
+    "year": 2024
+  },
+  "geo_id": "0100000US",
+  "geography": "United States (50 states and District of Columbia)",
+  "income": {
+    "bins": [
+      {
+        "count": 6813158,
+        "lower_usd": null,
+        "moe90": 51364,
+        "upper_usd": 10000,
+        "variable": "B19001_002E"
+      },
+      {
+        "count": 4320468,
+        "lower_usd": 10000,
+        "moe90": 42231,
+        "upper_usd": 15000,
+        "variable": "B19001_003E"
+      },
+      {
+        "count": 3664518,
+        "lower_usd": 15000,
+        "moe90": 34283,
+        "upper_usd": 20000,
+        "variable": "B19001_004E"
+      },
+      {
+        "count": 4282090,
+        "lower_usd": 20000,
+        "moe90": 38790,
+        "upper_usd": 25000,
+        "variable": "B19001_005E"
+      },
+      {
+        "count": 3964652,
+        "lower_usd": 25000,
+        "moe90": 35788,
+        "upper_usd": 30000,
+        "variable": "B19001_006E"
+      },
+      {
+        "count": 4409564,
+        "lower_usd": 30000,
+        "moe90": 43280,
+        "upper_usd": 35000,
+        "variable": "B19001_007E"
+      },
+      {
+        "count": 4255824,
+        "lower_usd": 35000,
+        "moe90": 39157,
+        "upper_usd": 40000,
+        "variable": "B19001_008E"
+      },
+      {
+        "count": 4643921,
+        "lower_usd": 40000,
+        "moe90": 40444,
+        "upper_usd": 45000,
+        "variable": "B19001_009E"
+      },
+      {
+        "count": 4221521,
+        "lower_usd": 45000,
+        "moe90": 40215,
+        "upper_usd": 50000,
+        "variable": "B19001_010E"
+      },
+      {
+        "count": 8528460,
+        "lower_usd": 50000,
+        "moe90": 58140,
+        "upper_usd": 60000,
+        "variable": "B19001_011E"
+      },
+      {
+        "count": 12225495,
+        "lower_usd": 60000,
+        "moe90": 69755,
+        "upper_usd": 75000,
+        "variable": "B19001_012E"
+      },
+      {
+        "count": 16774084,
+        "lower_usd": 75000,
+        "moe90": 73493,
+        "upper_usd": 100000,
+        "variable": "B19001_013E"
+      },
+      {
+        "count": 13776638,
+        "lower_usd": 100000,
+        "moe90": 70005,
+        "upper_usd": 125000,
+        "variable": "B19001_014E"
+      },
+      {
+        "count": 9793620,
+        "lower_usd": 125000,
+        "moe90": 61381,
+        "upper_usd": 150000,
+        "variable": "B19001_015E"
+      },
+      {
+        "count": 12831982,
+        "lower_usd": 150000,
+        "moe90": 72815,
+        "upper_usd": 200000,
+        "variable": "B19001_016E"
+      },
+      {
+        "count": 18231151,
+        "lower_usd": 200000,
+        "moe90": 73173,
+        "upper_usd": null,
+        "variable": "B19001_017E"
+      }
+    ],
+    "currency": "USD",
+    "dollar_year": 2024,
+    "total_households": 132737146,
+    "universe": "households",
+    "validation": {
+      "gini": 0.4809,
+      "gini_moe90": 0.0006,
+      "median_income_moe90": 128,
+      "median_income_usd": 81604,
+      "year": 2024
+    },
+    "warnings": [
+      "Income refers to the 12 months before each interview and is inflation-adjusted to 2024 dollars; not a single shared January-December accounting period.",
+      "Lowest bin includes zero and negative income. A positive-support fit is a modeling restriction, not a source fact.",
+      "Bins do not identify within-bin distribution or top-bin tail; held-out median and Gini are same-survey cross-statistic checks, not independent external validation.",
+      "Households are not BLS consumer units; no unobserved household-person income/labor joint distribution is identified."
+    ],
+    "year": 2024
+  },
+  "period": "calendar-year survey period estimate, not a July 1 stock",
+  "schema_version": 1,
+  "tables": {
+    "B19001": {
+      "cells": {
+        "B19001_001": {
+          "api_estimate_variable": "B19001_001E",
+          "api_moe_variable": "B19001_001M",
+          "estimate": 132737146,
+          "label": "Total:",
+          "label_path": [
+            "Total:"
+          ],
+          "moe90": 140273,
+          "moe_status": "published",
+          "raw_moe": 140273,
+          "source_estimate_field": "B19001_E001",
+          "source_moe_field": "B19001_M001"
+        },
+        "B19001_002": {
+          "api_estimate_variable": "B19001_002E",
+          "api_moe_variable": "B19001_002M",
+          "estimate": 6813158,
+          "label": "Less than $10,000",
+          "label_path": [
+            "Total:",
+            "Less than $10,000"
+          ],
+          "moe90": 51364,
+          "moe_status": "published",
+          "raw_moe": 51364,
+          "source_estimate_field": "B19001_E002",
+          "source_moe_field": "B19001_M002"
+        },
+        "B19001_003": {
+          "api_estimate_variable": "B19001_003E",
+          "api_moe_variable": "B19001_003M",
+          "estimate": 4320468,
+          "label": "$10,000 to $14,999",
+          "label_path": [
+            "Total:",
+            "$10,000 to $14,999"
+          ],
+          "moe90": 42231,
+          "moe_status": "published",
+          "raw_moe": 42231,
+          "source_estimate_field": "B19001_E003",
+          "source_moe_field": "B19001_M003"
+        },
+        "B19001_004": {
+          "api_estimate_variable": "B19001_004E",
+          "api_moe_variable": "B19001_004M",
+          "estimate": 3664518,
+          "label": "$15,000 to $19,999",
+          "label_path": [
+            "Total:",
+            "$15,000 to $19,999"
+          ],
+          "moe90": 34283,
+          "moe_status": "published",
+          "raw_moe": 34283,
+          "source_estimate_field": "B19001_E004",
+          "source_moe_field": "B19001_M004"
+        },
+        "B19001_005": {
+          "api_estimate_variable": "B19001_005E",
+          "api_moe_variable": "B19001_005M",
+          "estimate": 4282090,
+          "label": "$20,000 to $24,999",
+          "label_path": [
+            "Total:",
+            "$20,000 to $24,999"
+          ],
+          "moe90": 38790,
+          "moe_status": "published",
+          "raw_moe": 38790,
+          "source_estimate_field": "B19001_E005",
+          "source_moe_field": "B19001_M005"
+        },
+        "B19001_006": {
+          "api_estimate_variable": "B19001_006E",
+          "api_moe_variable": "B19001_006M",
+          "estimate": 3964652,
+          "label": "$25,000 to $29,999",
+          "label_path": [
+            "Total:",
+            "$25,000 to $29,999"
+          ],
+          "moe90": 35788,
+          "moe_status": "published",
+          "raw_moe": 35788,
+          "source_estimate_field": "B19001_E006",
+          "source_moe_field": "B19001_M006"
+        },
+        "B19001_007": {
+          "api_estimate_variable": "B19001_007E",
+          "api_moe_variable": "B19001_007M",
+          "estimate": 4409564,
+          "label": "$30,000 to $34,999",
+          "label_path": [
+            "Total:",
+            "$30,000 to $34,999"
+          ],
+          "moe90": 43280,
+          "moe_status": "published",
+          "raw_moe": 43280,
+          "source_estimate_field": "B19001_E007",
+          "source_moe_field": "B19001_M007"
+        },
+        "B19001_008": {
+          "api_estimate_variable": "B19001_008E",
+          "api_moe_variable": "B19001_008M",
+          "estimate": 4255824,
+          "label": "$35,000 to $39,999",
+          "label_path": [
+            "Total:",
+            "$35,000 to $39,999"
+          ],
+          "moe90": 39157,
+          "moe_status": "published",
+          "raw_moe": 39157,
+          "source_estimate_field": "B19001_E008",
+          "source_moe_field": "B19001_M008"
+        },
+        "B19001_009": {
+          "api_estimate_variable": "B19001_009E",
+          "api_moe_variable": "B19001_009M",
+          "estimate": 4643921,
+          "label": "$40,000 to $44,999",
+          "label_path": [
+            "Total:",
+            "$40,000 to $44,999"
+          ],
+          "moe90": 40444,
+          "moe_status": "published",
+          "raw_moe": 40444,
+          "source_estimate_field": "B19001_E009",
+          "source_moe_field": "B19001_M009"
+        },
+        "B19001_010": {
+          "api_estimate_variable": "B19001_010E",
+          "api_moe_variable": "B19001_010M",
+          "estimate": 4221521,
+          "label": "$45,000 to $49,999",
+          "label_path": [
+            "Total:",
+            "$45,000 to $49,999"
+          ],
+          "moe90": 40215,
+          "moe_status": "published",
+          "raw_moe": 40215,
+          "source_estimate_field": "B19001_E010",
+          "source_moe_field": "B19001_M010"
+        },
+        "B19001_011": {
+          "api_estimate_variable": "B19001_011E",
+          "api_moe_variable": "B19001_011M",
+          "estimate": 8528460,
+          "label": "$50,000 to $59,999",
+          "label_path": [
+            "Total:",
+            "$50,000 to $59,999"
+          ],
+          "moe90": 58140,
+          "moe_status": "published",
+          "raw_moe": 58140,
+          "source_estimate_field": "B19001_E011",
+          "source_moe_field": "B19001_M011"
+        },
+        "B19001_012": {
+          "api_estimate_variable": "B19001_012E",
+          "api_moe_variable": "B19001_012M",
+          "estimate": 12225495,
+          "label": "$60,000 to $74,999",
+          "label_path": [
+            "Total:",
+            "$60,000 to $74,999"
+          ],
+          "moe90": 69755,
+          "moe_status": "published",
+          "raw_moe": 69755,
+          "source_estimate_field": "B19001_E012",
+          "source_moe_field": "B19001_M012"
+        },
+        "B19001_013": {
+          "api_estimate_variable": "B19001_013E",
+          "api_moe_variable": "B19001_013M",
+          "estimate": 16774084,
+          "label": "$75,000 to $99,999",
+          "label_path": [
+            "Total:",
+            "$75,000 to $99,999"
+          ],
+          "moe90": 73493,
+          "moe_status": "published",
+          "raw_moe": 73493,
+          "source_estimate_field": "B19001_E013",
+          "source_moe_field": "B19001_M013"
+        },
+        "B19001_014": {
+          "api_estimate_variable": "B19001_014E",
+          "api_moe_variable": "B19001_014M",
+          "estimate": 13776638,
+          "label": "$100,000 to $124,999",
+          "label_path": [
+            "Total:",
+            "$100,000 to $124,999"
+          ],
+          "moe90": 70005,
+          "moe_status": "published",
+          "raw_moe": 70005,
+          "source_estimate_field": "B19001_E014",
+          "source_moe_field": "B19001_M014"
+        },
+        "B19001_015": {
+          "api_estimate_variable": "B19001_015E",
+          "api_moe_variable": "B19001_015M",
+          "estimate": 9793620,
+          "label": "$125,000 to $149,999",
+          "label_path": [
+            "Total:",
+            "$125,000 to $149,999"
+          ],
+          "moe90": 61381,
+          "moe_status": "published",
+          "raw_moe": 61381,
+          "source_estimate_field": "B19001_E015",
+          "source_moe_field": "B19001_M015"
+        },
+        "B19001_016": {
+          "api_estimate_variable": "B19001_016E",
+          "api_moe_variable": "B19001_016M",
+          "estimate": 12831982,
+          "label": "$150,000 to $199,999",
+          "label_path": [
+            "Total:",
+            "$150,000 to $199,999"
+          ],
+          "moe90": 72815,
+          "moe_status": "published",
+          "raw_moe": 72815,
+          "source_estimate_field": "B19001_E016",
+          "source_moe_field": "B19001_M016"
+        },
+        "B19001_017": {
+          "api_estimate_variable": "B19001_017E",
+          "api_moe_variable": "B19001_017M",
+          "estimate": 18231151,
+          "label": "$200,000 or more",
+          "label_path": [
+            "Total:",
+            "$200,000 or more"
+          ],
+          "moe90": 73173,
+          "moe_status": "published",
+          "raw_moe": 73173,
+          "source_estimate_field": "B19001_E017",
+          "source_moe_field": "B19001_M017"
+        }
+      },
+      "original_sha256": "c59b8286c562904a16691eb7164bb6dc955477dbc11ff951007c46c983b8f910",
+      "raw_path": "raw/acsdt1y2024-b19001.national.dat",
+      "retained_sha256": "a48ae5def745b177049a49e350d7ced3ffcac23b30d103a59545d1ed098439e6",
+      "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b19001.dat",
+      "title": "Household Income in the Past 12 Months (in 2024 Inflation-Adjusted Dollars)",
+      "unit": "households",
+      "universe": "Households"
+    },
+    "B19013": {
+      "cells": {
+        "B19013_001": {
+          "api_estimate_variable": "B19013_001E",
+          "api_moe_variable": "B19013_001M",
+          "estimate": 81604,
+          "label": "Median household income in the past 12 months (in 2024 inflation-adjusted dollars)",
+          "label_path": [
+            "Median household income in the past 12 months (in 2024 inflation-adjusted dollars)"
+          ],
+          "moe90": 128,
+          "moe_status": "published",
+          "raw_moe": 128,
+          "source_estimate_field": "B19013_E001",
+          "source_moe_field": "B19013_M001"
+        }
+      },
+      "original_sha256": "f78748dc0221551890494e08d8239d7aecbfff9777e96a18d24f5df6a570cd86",
+      "raw_path": "raw/acsdt1y2024-b19013.national.dat",
+      "retained_sha256": "c99796c7e3b345e6d41341e463a46da213575faeda1aa7e14dc9a6e150d3a50a",
+      "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b19013.dat",
+      "title": "Median Household Income in the Past 12 Months (in 2024 Inflation-Adjusted Dollars)",
+      "unit": "2024 USD",
+      "universe": "Households"
+    },
+    "B19083": {
+      "cells": {
+        "B19083_001": {
+          "api_estimate_variable": "B19083_001E",
+          "api_moe_variable": "B19083_001M",
+          "estimate": 0.4809,
+          "label": "Gini Index",
+          "label_path": [
+            "Gini Index"
+          ],
+          "moe90": 0.0006,
+          "moe_status": "published",
+          "raw_moe": 0.0006,
+          "source_estimate_field": "B19083_E001",
+          "source_moe_field": "B19083_M001"
+        }
+      },
+      "original_sha256": "dc8a2b21190b808d732d9271ec2613edbfe101fd47f29c8051de16d439a16dc4",
+      "raw_path": "raw/acsdt1y2024-b19083.national.dat",
+      "retained_sha256": "01e32c6685a38b0ba1ba3e8b0e2ac83fcb0a949e8338b0323156df46b2be6d3c",
+      "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b19083.dat",
+      "title": "Gini Index of Income Inequality",
+      "unit": "unitless Gini index",
+      "universe": "Households"
+    },
+    "B23025": {
+      "cells": {
+        "B23025_001": {
+          "api_estimate_variable": "B23025_001E",
+          "api_moe_variable": "B23025_001M",
+          "estimate": 276249478,
+          "label": "Total:",
+          "label_path": [
+            "Total:"
+          ],
+          "moe90": 52420,
+          "moe_status": "published",
+          "raw_moe": 52420,
+          "source_estimate_field": "B23025_E001",
+          "source_moe_field": "B23025_M001"
+        },
+        "B23025_002": {
+          "api_estimate_variable": "B23025_002E",
+          "api_moe_variable": "B23025_002M",
+          "estimate": 176681413,
+          "label": "In labor force:",
+          "label_path": [
+            "Total:",
+            "In labor force:"
+          ],
+          "moe90": 152166,
+          "moe_status": "published",
+          "raw_moe": 152166,
+          "source_estimate_field": "B23025_E002",
+          "source_moe_field": "B23025_M002"
+        },
+        "B23025_003": {
+          "api_estimate_variable": "B23025_003E",
+          "api_moe_variable": "B23025_003M",
+          "estimate": 175408841,
+          "label": "Civilian labor force:",
+          "label_path": [
+            "Total:",
+            "In labor force:",
+            "Civilian labor force:"
+          ],
+          "moe90": 149527,
+          "moe_status": "published",
+          "raw_moe": 149527,
+          "source_estimate_field": "B23025_E003",
+          "source_moe_field": "B23025_M003"
+        },
+        "B23025_004": {
+          "api_estimate_variable": "B23025_004E",
+          "api_moe_variable": "B23025_004M",
+          "estimate": 167292666,
+          "label": "Employed",
+          "label_path": [
+            "Total:",
+            "In labor force:",
+            "Civilian labor force:",
+            "Employed"
+          ],
+          "moe90": 159791,
+          "moe_status": "published",
+          "raw_moe": 159791,
+          "source_estimate_field": "B23025_E004",
+          "source_moe_field": "B23025_M004"
+        },
+        "B23025_005": {
+          "api_estimate_variable": "B23025_005E",
+          "api_moe_variable": "B23025_005M",
+          "estimate": 8116175,
+          "label": "Unemployed",
+          "label_path": [
+            "Total:",
+            "In labor force:",
+            "Civilian labor force:",
+            "Unemployed"
+          ],
+          "moe90": 66152,
+          "moe_status": "published",
+          "raw_moe": 66152,
+          "source_estimate_field": "B23025_E005",
+          "source_moe_field": "B23025_M005"
+        },
+        "B23025_006": {
+          "api_estimate_variable": "B23025_006E",
+          "api_moe_variable": "B23025_006M",
+          "estimate": 1272572,
+          "label": "Armed Forces",
+          "label_path": [
+            "Total:",
+            "In labor force:",
+            "Armed Forces"
+          ],
+          "moe90": 21179,
+          "moe_status": "published",
+          "raw_moe": 21179,
+          "source_estimate_field": "B23025_E006",
+          "source_moe_field": "B23025_M006"
+        },
+        "B23025_007": {
+          "api_estimate_variable": "B23025_007E",
+          "api_moe_variable": "B23025_007M",
+          "estimate": 99568065,
+          "label": "Not in labor force",
+          "label_path": [
+            "Total:",
+            "Not in labor force"
+          ],
+          "moe90": 140716,
+          "moe_status": "published",
+          "raw_moe": 140716,
+          "source_estimate_field": "B23025_E007",
+          "source_moe_field": "B23025_M007"
+        }
+      },
+      "original_sha256": "c8fca7763bc715421d266731817344cb717d501913462654882fc6551ea4e0b7",
+      "raw_path": "raw/acsdt1y2024-b23025.national.dat",
+      "retained_sha256": "946585fe1d9b0117e4a8ab2394d755370a667c0ccfae0fbf40507daa4583211f",
+      "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b23025.dat",
+      "title": "Employment Status for the Population 16 Years and Over",
+      "unit": "persons",
+      "universe": "Population 16 years and over"
+    }
+  },
+  "year": 2024
+}

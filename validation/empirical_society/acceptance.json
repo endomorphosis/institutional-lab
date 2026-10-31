@@ -1,0 +1,105 @@
+{
+  "effective_occupancy_is_not_measured_physical_occupancy": true,
+  "full_monorepo_regression_performed": false,
+  "income_model_cross_checks": {
+    "assessment": "same-year cross-statistic checks; not independent or future holdout",
+    "decision": "Discrepancies retained; no empirical pass threshold or statistical significance claim supplied.",
+    "fitting_exclusion": "B19013 and B19083 were excluded from the objective; no refitting or model selection here",
+    "gini": {
+      "model_implied": 0.47905518242261624,
+      "observed": 0.4809,
+      "signed_difference": -0.0018448175773837505,
+      "units": "Gini coefficient",
+      "variable": "B19083_001E"
+    },
+    "median": {
+      "model_implied": 77621.23943798672,
+      "observed": 81604.0,
+      "relative_difference": -0.04880594777233083,
+      "signed_difference": -3982.7605620132817,
+      "units": "2024 inflation-adjusted USD per household",
+      "variable": "B19013_001E"
+    },
+    "uncertainty": "No sampling confidence intervals for model parameters or discrepancies from aggregate count estimates.",
+    "year": 2024
+  },
+  "limits": [
+    "Static household/income reweighting is not a calibrated transition mechanism.",
+    "Population weights, housing weights and person weights remain distinct.",
+    "Full integrated repository unavailable; this is focused recovered-component verification."
+  ],
+  "migration_convergence": {
+    "12": {
+      "births": 3636190.4884468224,
+      "deaths": 3187746.4583217944,
+      "final_population": 343345551.030125,
+      "initial_population": 340110988.0,
+      "stock_balance_residual": -5.587935447692871e-09
+    },
+    "24": {
+      "births": 3636190.4569647936,
+      "deaths": 3187745.667804437,
+      "final_population": 343345551.7891603,
+      "initial_population": 340110988.0,
+      "stock_balance_residual": -4.563480615615845e-08
+    },
+    "48": {
+      "births": 3636190.44909429,
+      "deaths": 3187745.470173702,
+      "final_population": 343345551.9789206,
+      "initial_population": 340110988.0,
+      "stock_balance_residual": -7.450580596923828e-09
+    },
+    "96": {
+      "births": 3636190.4471266577,
+      "deaths": 3187745.420765838,
+      "final_population": 343345552.02636063,
+      "initial_population": 340110988.0,
+      "stock_balance_residual": -1.9138678908348083e-07
+    }
+  },
+  "monthly_minus_96_step": {
+    "births": 0.04132016468793154,
+    "deaths": 1.0375559562817216,
+    "final_population": -0.9962356090545654
+  },
+  "numerical_checks_passed": true,
+  "numerical_error_not_empirical_uncertainty": true,
+  "prior_migration_case_beats_prior_population_change_persistence": false,
+  "pums_verification": {
+    "cross_weight_residual_slots_minus_persons": -5768986,
+    "full_joint_cells": 640,
+    "government_signature_verified": false,
+    "household_count": 132737145,
+    "person_weighted_control": 331722429,
+    "raw_reextraction_performed": false,
+    "raw_zip_in_release": false,
+    "resident_slots": 325953443,
+    "status": "verified_local_snapshot",
+    "uncertainty_estimation_performed": false
+  },
+  "retrospective_endpoint_errors": {
+    "prior_period_migration_persistence": {
+      "births": -33628.0860085506,
+      "deaths": -107815.656315553,
+      "final_population": 566007.5703070164
+    },
+    "target_period_migration_forcing": {
+      "births": -36277.46861865837,
+      "deaths": -110132.82159961853,
+      "final_population": 73855.35298097134
+    }
+  },
+  "retrospective_simple_references": {
+    "no_population_change": {
+      "observed_minus_modeled": 3304757,
+      "predicted_end_population": 336806231
+    },
+    "prior_absolute_population_change_persistence": {
+      "observed_minus_modeled": 515847,
+      "predicted_end_population": 339595141
+    }
+  },
+  "schema": "institutional-lab/empirical-society-acceptance/v1",
+  "whole_society_validated": false
+}

@@ -1,0 +1,1511 @@
+{
+  "calibration_targets": {
+    "geography": "United States",
+    "group_quarters_population": 8388561,
+    "household_counts_by_type_and_size": {
+      "family": [
+        0,
+        37464784,
+        19274903,
+        15881762,
+        7504167,
+        2921802,
+        1919121
+      ],
+      "nonfamily": [
+        38315363,
+        7891795,
+        972170,
+        402766,
+        115303,
+        39578,
+        33632
+      ]
+    },
+    "household_population": 331722429,
+    "household_population_by_type": {
+      "family": 271976359,
+      "nonfamily": 59746070
+    },
+    "household_totals_by_type": {
+      "family": 84966539,
+      "nonfamily": 47770607
+    },
+    "population_total": 340110990,
+    "provenance": {
+      "family_counts": "B11016_003E..B11016_008E; singleton 0 is a definitional structural zero",
+      "family_households": "B11001_002E",
+      "family_residents": "B11002_002E",
+      "group_quarters_population": "B26001_001E",
+      "household_population": "B11002_001E",
+      "nonfamily_counts": "B11016_010E..B11016_016E",
+      "nonfamily_households": "B11001_007E",
+      "nonfamily_residents": "B11002_012E",
+      "population_total": "B01001_001E",
+      "total_households": "B11001_001E"
+    },
+    "size_bin_labels": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7+"
+    ],
+    "total_households": 132737146,
+    "year": 2024
+  },
+  "dataset": "ACS 1-Year Estimates Detailed Tables",
+  "geo_id": "0100000US",
+  "geography": "United States (50 states and District of Columbia)",
+  "period": "calendar-year survey period estimate, not a July 1 stock",
+  "schema_version": 1,
+  "tables": {
+    "B01001": {
+      "cells": {
+        "B01001_001": {
+          "api_estimate_variable": "B01001_001E",
+          "api_moe_variable": "B01001_001M",
+          "estimate": 340110990,
+          "label": "Total:",
+          "label_path": [
+            "Total:"
+          ],
+          "moe90": null,
+          "moe_status": "controlled",
+          "raw_moe": -555555555,
+          "source_estimate_field": "B01001_E001",
+          "source_moe_field": "B01001_M001"
+        },
+        "B01001_002": {
+          "api_estimate_variable": "B01001_002E",
+          "api_moe_variable": "B01001_002M",
+          "estimate": 168294343,
+          "label": "Male:",
+          "label_path": [
+            "Total:",
+            "Male:"
+          ],
+          "moe90": 32107,
+          "moe_status": "published",
+          "raw_moe": 32107,
+          "source_estimate_field": "B01001_E002",
+          "source_moe_field": "B01001_M002"
+        },
+        "B01001_003": {
+          "api_estimate_variable": "B01001_003E",
+          "api_moe_variable": "B01001_003M",
+          "estimate": 9370856,
+          "label": "Under 5 years",
+          "label_path": [
+            "Total:",
+            "Male:",
+            "Under 5 years"
+          ],
+          "moe90": 21642,
+          "moe_status": "published",
+          "raw_moe": 21642,
+          "source_estimate_field": "B01001_E003",
+          "source_moe_field": "B01001_M003"
+        },
+        "B01001_004": {
+          "api_estimate_variable": "B01001_004E",
+          "api_moe_variable": "B01001_004M",
+          "estimate": 10123467,
+          "label": "5 to 9 years",
+          "label_path": [
+            "Total:",
+            "Male:",
+            "5 to 9 years"
+          ],
+          "moe90": 42632,
+          "moe_status": "published",
+          "raw_moe": 42632,
+          "source_estimate_field": "B01001_E004",
+          "source_moe_field": "B01001_M004"
+        },
+        "B01001_005": {
+          "api_estimate_variable": "B01001_005E",
+          "api_moe_variable": "B01001_005M",
+          "estimate": 10976815,
+          "label": "10 to 14 years",
+          "label_path": [
+            "Total:",
+            "Male:",
+            "10 to 14 years"
+          ],
+          "moe90": 42333,
+          "moe_status": "published",
+          "raw_moe": 42333,
+          "source_estimate_field": "B01001_E005",
+          "source_moe_field": "B01001_M005"
+        },
+        "B01001_006": {
+          "api_estimate_variable": "B01001_006E",
+          "api_moe_variable": "B01001_006M",
+          "estimate": 6884490,
+          "label": "15 to 17 years",
+          "label_path": [
+            "Total:",
+            "Male:",
+            "15 to 17 years"
+          ],
+          "moe90": 21176,
+          "moe_status": "published",
+          "raw_moe": 21176,
+          "source_estimate_field": "B01001_E006",
+          "source_moe_field": "B01001_M006"
+        },
+        "B01001_007": {
+          "api_estimate_variable": "B01001_007E",
+          "api_moe_variable": "B01001_007M",
+          "estimate": 4619138,
+          "label": "18 and 19 years",
+          "label_path": [
+            "Total:",
+            "Male:",
+            "18 and 19 years"
+          ],
+          "moe90": 23198,
+          "moe_status": "published",
+          "raw_moe": 23198,
+          "source_estimate_field": "B01001_E007",
+          "source_moe_field": "B01001_M007"
+        },
+        "B01001_008": {
+          "api_estimate_variable": "B01001_008E",
+          "api_moe_variable": "B01001_008M",
+          "estimate": 2271037,
+          "label": "20 years",
+          "label_path": [
+            "Total:",
+            "Male:",
+            "20 years"
+          ],
+          "moe90": 28469,
+          "moe_status": "published",
+          "raw_moe": 28469,
+          "source_estimate_field": "B01001_E008",
+          "source_moe_field": "B01001_M008"
+        },
+        "B01001_009": {
+          "api_estimate_variable": "B01001_009E",
+          "api_moe_variable": "B01001_009M",
+          "estimate": 2251912,
+          "label": "21 years",
+          "label_path": [
+            "Total:",
+            "Male:",
+            "21 years"
+          ],
+          "moe90": 29443,
+          "moe_status": "published",
+          "raw_moe": 29443,
+          "source_estimate_field": "B01001_E009",
+          "source_moe_field": "B01001_M009"
+        },
+        "B01001_010": {
+          "api_estimate_variable": "B01001_010E",
+          "api_moe_variable": "B01001_010M",
+          "estimate": 6863355,
+          "label": "22 to 24 years",
+          "label_path": [
+            "Total:",
+            "Male:",
+            "22 to 24 years"
+          ],
+          "moe90": 38546,
+          "moe_status": "published",
+          "raw_moe": 38546,
+          "source_estimate_field": "B01001_E010",
+          "source_moe_field": "B01001_M010"
+        },
+        "B01001_011": {
+          "api_estimate_variable": "B01001_011E",
+          "api_moe_variable": "B01001_011M",
+          "estimate": 11310221,
+          "label": "25 to 29 years",
+          "label_path": [
+            "Total:",
+            "Male:",
+            "25 to 29 years"
+          ],
+          "moe90": 21288,
+          "moe_status": "published",
+          "raw_moe": 21288,
+          "source_estimate_field": "B01001_E011",
+          "source_moe_field": "B01001_M011"
+        },
+        "B01001_012": {
+          "api_estimate_variable": "B01001_012E",
+          "api_moe_variable": "B01001_012M",
+          "estimate": 12049960,
+          "label": "30 to 34 years",
+          "label_path": [
+            "Total:",
+            "Male:",
+            "30 to 34 years"
+          ],
+          "moe90": 18530,
+          "moe_status": "published",
+          "raw_moe": 18530,
+          "source_estimate_field": "B01001_E012",
+          "source_moe_field": "B01001_M012"
+        },
+        "B01001_013": {
+          "api_estimate_variable": "B01001_013E",
+          "api_moe_variable": "B01001_013M",
+          "estimate": 11736345,
+          "label": "35 to 39 years",
+          "label_path": [
+            "Total:",
+            "Male:",
+            "35 to 39 years"
+          ],
+          "moe90": 53647,
+          "moe_status": "published",
+          "raw_moe": 53647,
+          "source_estimate_field": "B01001_E013",
+          "source_moe_field": "B01001_M013"
+        },
+        "B01001_014": {
+          "api_estimate_variable": "B01001_014E",
+          "api_moe_variable": "B01001_014M",
+          "estimate": 11427109,
+          "label": "40 to 44 years",
+          "label_path": [
+            "Total:",
+            "Male:",
+            "40 to 44 years"
+          ],
+          "moe90": 54310,
+          "moe_status": "published",
+          "raw_moe": 54310,
+          "source_estimate_field": "B01001_E014",
+          "source_moe_field": "B01001_M014"
+        },
+        "B01001_015": {
+          "api_estimate_variable": "B01001_015E",
+          "api_moe_variable": "B01001_015M",
+          "estimate": 10142209,
+          "label": "45 to 49 years",
+          "label_path": [
+            "Total:",
+            "Male:",
+            "45 to 49 years"
+          ],
+          "moe90": 18054,
+          "moe_status": "published",
+          "raw_moe": 18054,
+          "source_estimate_field": "B01001_E015",
+          "source_moe_field": "B01001_M015"
+        },
+        "B01001_016": {
+          "api_estimate_variable": "B01001_016E",
+          "api_moe_variable": "B01001_016M",
+          "estimate": 10186138,
+          "label": "50 to 54 years",
+          "label_path": [
+            "Total:",
+            "Male:",
+            "50 to 54 years"
+          ],
+          "moe90": 16961,
+          "moe_status": "published",
+          "raw_moe": 16961,
+          "source_estimate_field": "B01001_E016",
+          "source_moe_field": "B01001_M016"
+        },
+        "B01001_017": {
+          "api_estimate_variable": "B01001_017E",
+          "api_moe_variable": "B01001_017M",
+          "estimate": 9826949,
+          "label": "55 to 59 years",
+          "label_path": [
+            "Total:",
+            "Male:",
+            "55 to 59 years"
+          ],
+          "moe90": 41254,
+          "moe_status": "published",
+          "raw_moe": 41254,
+          "source_estimate_field": "B01001_E017",
+          "source_moe_field": "B01001_M017"
+        },
+        "B01001_018": {
+          "api_estimate_variable": "B01001_018E",
+          "api_moe_variable": "B01001_018M",
+          "estimate": 4255155,
+          "label": "60 and 61 years",
+          "label_path": [
+            "Total:",
+            "Male:",
+            "60 and 61 years"
+          ],
+          "moe90": 32621,
+          "moe_status": "published",
+          "raw_moe": 32621,
+          "source_estimate_field": "B01001_E018",
+          "source_moe_field": "B01001_M018"
+        },
+        "B01001_019": {
+          "api_estimate_variable": "B01001_019E",
+          "api_moe_variable": "B01001_019M",
+          "estimate": 6315876,
+          "label": "62 to 64 years",
+          "label_path": [
+            "Total:",
+            "Male:",
+            "62 to 64 years"
+          ],
+          "moe90": 40727,
+          "moe_status": "published",
+          "raw_moe": 40727,
+          "source_estimate_field": "B01001_E019",
+          "source_moe_field": "B01001_M019"
+        },
+        "B01001_020": {
+          "api_estimate_variable": "B01001_020E",
+          "api_moe_variable": "B01001_020M",
+          "estimate": 3841400,
+          "label": "65 and 66 years",
+          "label_path": [
+            "Total:",
+            "Male:",
+            "65 and 66 years"
+          ],
+          "moe90": 29672,
+          "moe_status": "published",
+          "raw_moe": 29672,
+          "source_estimate_field": "B01001_E020",
+          "source_moe_field": "B01001_M020"
+        },
+        "B01001_021": {
+          "api_estimate_variable": "B01001_021E",
+          "api_moe_variable": "B01001_021M",
+          "estimate": 5347835,
+          "label": "67 to 69 years",
+          "label_path": [
+            "Total:",
+            "Male:",
+            "67 to 69 years"
+          ],
+          "moe90": 30949,
+          "moe_status": "published",
+          "raw_moe": 30949,
+          "source_estimate_field": "B01001_E021",
+          "source_moe_field": "B01001_M021"
+        },
+        "B01001_022": {
+          "api_estimate_variable": "B01001_022E",
+          "api_moe_variable": "B01001_022M",
+          "estimate": 7555183,
+          "label": "70 to 74 years",
+          "label_path": [
+            "Total:",
+            "Male:",
+            "70 to 74 years"
+          ],
+          "moe90": 34962,
+          "moe_status": "published",
+          "raw_moe": 34962,
+          "source_estimate_field": "B01001_E022",
+          "source_moe_field": "B01001_M022"
+        },
+        "B01001_023": {
+          "api_estimate_variable": "B01001_023E",
+          "api_moe_variable": "B01001_023M",
+          "estimate": 5403472,
+          "label": "75 to 79 years",
+          "label_path": [
+            "Total:",
+            "Male:",
+            "75 to 79 years"
+          ],
+          "moe90": 25680,
+          "moe_status": "published",
+          "raw_moe": 25680,
+          "source_estimate_field": "B01001_E023",
+          "source_moe_field": "B01001_M023"
+        },
+        "B01001_024": {
+          "api_estimate_variable": "B01001_024E",
+          "api_moe_variable": "B01001_024M",
+          "estimate": 3166864,
+          "label": "80 to 84 years",
+          "label_path": [
+            "Total:",
+            "Male:",
+            "80 to 84 years"
+          ],
+          "moe90": 23622,
+          "moe_status": "published",
+          "raw_moe": 23622,
+          "source_estimate_field": "B01001_E024",
+          "source_moe_field": "B01001_M024"
+        },
+        "B01001_025": {
+          "api_estimate_variable": "B01001_025E",
+          "api_moe_variable": "B01001_025M",
+          "estimate": 2368557,
+          "label": "85 years and over",
+          "label_path": [
+            "Total:",
+            "Male:",
+            "85 years and over"
+          ],
+          "moe90": 20795,
+          "moe_status": "published",
+          "raw_moe": 20795,
+          "source_estimate_field": "B01001_E025",
+          "source_moe_field": "B01001_M025"
+        },
+        "B01001_026": {
+          "api_estimate_variable": "B01001_026E",
+          "api_moe_variable": "B01001_026M",
+          "estimate": 171816647,
+          "label": "Female:",
+          "label_path": [
+            "Total:",
+            "Female:"
+          ],
+          "moe90": 32107,
+          "moe_status": "published",
+          "raw_moe": 32107,
+          "source_estimate_field": "B01001_E026",
+          "source_moe_field": "B01001_M026"
+        },
+        "B01001_027": {
+          "api_estimate_variable": "B01001_027E",
+          "api_moe_variable": "B01001_027M",
+          "estimate": 8994191,
+          "label": "Under 5 years",
+          "label_path": [
+            "Total:",
+            "Female:",
+            "Under 5 years"
+          ],
+          "moe90": 18211,
+          "moe_status": "published",
+          "raw_moe": 18211,
+          "source_estimate_field": "B01001_E027",
+          "source_moe_field": "B01001_M027"
+        },
+        "B01001_028": {
+          "api_estimate_variable": "B01001_028E",
+          "api_moe_variable": "B01001_028M",
+          "estimate": 9683275,
+          "label": "5 to 9 years",
+          "label_path": [
+            "Total:",
+            "Female:",
+            "5 to 9 years"
+          ],
+          "moe90": 40981,
+          "moe_status": "published",
+          "raw_moe": 40981,
+          "source_estimate_field": "B01001_E028",
+          "source_moe_field": "B01001_M028"
+        },
+        "B01001_029": {
+          "api_estimate_variable": "B01001_029E",
+          "api_moe_variable": "B01001_029M",
+          "estimate": 10369548,
+          "label": "10 to 14 years",
+          "label_path": [
+            "Total:",
+            "Female:",
+            "10 to 14 years"
+          ],
+          "moe90": 43418,
+          "moe_status": "published",
+          "raw_moe": 43418,
+          "source_estimate_field": "B01001_E029",
+          "source_moe_field": "B01001_M029"
+        },
+        "B01001_030": {
+          "api_estimate_variable": "B01001_030E",
+          "api_moe_variable": "B01001_030M",
+          "estimate": 6526670,
+          "label": "15 to 17 years",
+          "label_path": [
+            "Total:",
+            "Female:",
+            "15 to 17 years"
+          ],
+          "moe90": 18517,
+          "moe_status": "published",
+          "raw_moe": 18517,
+          "source_estimate_field": "B01001_E030",
+          "source_moe_field": "B01001_M030"
+        },
+        "B01001_031": {
+          "api_estimate_variable": "B01001_031E",
+          "api_moe_variable": "B01001_031M",
+          "estimate": 4419266,
+          "label": "18 and 19 years",
+          "label_path": [
+            "Total:",
+            "Female:",
+            "18 and 19 years"
+          ],
+          "moe90": 23558,
+          "moe_status": "published",
+          "raw_moe": 23558,
+          "source_estimate_field": "B01001_E031",
+          "source_moe_field": "B01001_M031"
+        },
+        "B01001_032": {
+          "api_estimate_variable": "B01001_032E",
+          "api_moe_variable": "B01001_032M",
+          "estimate": 2155021,
+          "label": "20 years",
+          "label_path": [
+            "Total:",
+            "Female:",
+            "20 years"
+          ],
+          "moe90": 31811,
+          "moe_status": "published",
+          "raw_moe": 31811,
+          "source_estimate_field": "B01001_E032",
+          "source_moe_field": "B01001_M032"
+        },
+        "B01001_033": {
+          "api_estimate_variable": "B01001_033E",
+          "api_moe_variable": "B01001_033M",
+          "estimate": 2105882,
+          "label": "21 years",
+          "label_path": [
+            "Total:",
+            "Female:",
+            "21 years"
+          ],
+          "moe90": 29197,
+          "moe_status": "published",
+          "raw_moe": 29197,
+          "source_estimate_field": "B01001_E033",
+          "source_moe_field": "B01001_M033"
+        },
+        "B01001_034": {
+          "api_estimate_variable": "B01001_034E",
+          "api_moe_variable": "B01001_034M",
+          "estimate": 6585348,
+          "label": "22 to 24 years",
+          "label_path": [
+            "Total:",
+            "Female:",
+            "22 to 24 years"
+          ],
+          "moe90": 42623,
+          "moe_status": "published",
+          "raw_moe": 42623,
+          "source_estimate_field": "B01001_E034",
+          "source_moe_field": "B01001_M034"
+        },
+        "B01001_035": {
+          "api_estimate_variable": "B01001_035E",
+          "api_moe_variable": "B01001_035M",
+          "estimate": 11013730,
+          "label": "25 to 29 years",
+          "label_path": [
+            "Total:",
+            "Female:",
+            "25 to 29 years"
+          ],
+          "moe90": 20511,
+          "moe_status": "published",
+          "raw_moe": 20511,
+          "source_estimate_field": "B01001_E035",
+          "source_moe_field": "B01001_M035"
+        },
+        "B01001_036": {
+          "api_estimate_variable": "B01001_036E",
+          "api_moe_variable": "B01001_036M",
+          "estimate": 11824494,
+          "label": "30 to 34 years",
+          "label_path": [
+            "Total:",
+            "Female:",
+            "30 to 34 years"
+          ],
+          "moe90": 18289,
+          "moe_status": "published",
+          "raw_moe": 18289,
+          "source_estimate_field": "B01001_E036",
+          "source_moe_field": "B01001_M036"
+        },
+        "B01001_037": {
+          "api_estimate_variable": "B01001_037E",
+          "api_moe_variable": "B01001_037M",
+          "estimate": 11519511,
+          "label": "35 to 39 years",
+          "label_path": [
+            "Total:",
+            "Female:",
+            "35 to 39 years"
+          ],
+          "moe90": 48734,
+          "moe_status": "published",
+          "raw_moe": 48734,
+          "source_estimate_field": "B01001_E037",
+          "source_moe_field": "B01001_M037"
+        },
+        "B01001_038": {
+          "api_estimate_variable": "B01001_038E",
+          "api_moe_variable": "B01001_038M",
+          "estimate": 11273920,
+          "label": "40 to 44 years",
+          "label_path": [
+            "Total:",
+            "Female:",
+            "40 to 44 years"
+          ],
+          "moe90": 49310,
+          "moe_status": "published",
+          "raw_moe": 49310,
+          "source_estimate_field": "B01001_E038",
+          "source_moe_field": "B01001_M038"
+        },
+        "B01001_039": {
+          "api_estimate_variable": "B01001_039E",
+          "api_moe_variable": "B01001_039M",
+          "estimate": 10205992,
+          "label": "45 to 49 years",
+          "label_path": [
+            "Total:",
+            "Female:",
+            "45 to 49 years"
+          ],
+          "moe90": 18682,
+          "moe_status": "published",
+          "raw_moe": 18682,
+          "source_estimate_field": "B01001_E039",
+          "source_moe_field": "B01001_M039"
+        },
+        "B01001_040": {
+          "api_estimate_variable": "B01001_040E",
+          "api_moe_variable": "B01001_040M",
+          "estimate": 10288546,
+          "label": "50 to 54 years",
+          "label_path": [
+            "Total:",
+            "Female:",
+            "50 to 54 years"
+          ],
+          "moe90": 19386,
+          "moe_status": "published",
+          "raw_moe": 19386,
+          "source_estimate_field": "B01001_E040",
+          "source_moe_field": "B01001_M040"
+        },
+        "B01001_041": {
+          "api_estimate_variable": "B01001_041E",
+          "api_moe_variable": "B01001_041M",
+          "estimate": 10131847,
+          "label": "55 to 59 years",
+          "label_path": [
+            "Total:",
+            "Female:",
+            "55 to 59 years"
+          ],
+          "moe90": 39853,
+          "moe_status": "published",
+          "raw_moe": 39853,
+          "source_estimate_field": "B01001_E041",
+          "source_moe_field": "B01001_M041"
+        },
+        "B01001_042": {
+          "api_estimate_variable": "B01001_042E",
+          "api_moe_variable": "B01001_042M",
+          "estimate": 4452286,
+          "label": "60 and 61 years",
+          "label_path": [
+            "Total:",
+            "Female:",
+            "60 and 61 years"
+          ],
+          "moe90": 27007,
+          "moe_status": "published",
+          "raw_moe": 27007,
+          "source_estimate_field": "B01001_E042",
+          "source_moe_field": "B01001_M042"
+        },
+        "B01001_043": {
+          "api_estimate_variable": "B01001_043E",
+          "api_moe_variable": "B01001_043M",
+          "estimate": 6705148,
+          "label": "62 to 64 years",
+          "label_path": [
+            "Total:",
+            "Female:",
+            "62 to 64 years"
+          ],
+          "moe90": 34120,
+          "moe_status": "published",
+          "raw_moe": 34120,
+          "source_estimate_field": "B01001_E043",
+          "source_moe_field": "B01001_M043"
+        },
+        "B01001_044": {
+          "api_estimate_variable": "B01001_044E",
+          "api_moe_variable": "B01001_044M",
+          "estimate": 4178404,
+          "label": "65 and 66 years",
+          "label_path": [
+            "Total:",
+            "Female:",
+            "65 and 66 years"
+          ],
+          "moe90": 26287,
+          "moe_status": "published",
+          "raw_moe": 26287,
+          "source_estimate_field": "B01001_E044",
+          "source_moe_field": "B01001_M044"
+        },
+        "B01001_045": {
+          "api_estimate_variable": "B01001_045E",
+          "api_moe_variable": "B01001_045M",
+          "estimate": 5989244,
+          "label": "67 to 69 years",
+          "label_path": [
+            "Total:",
+            "Female:",
+            "67 to 69 years"
+          ],
+          "moe90": 30269,
+          "moe_status": "published",
+          "raw_moe": 30269,
+          "source_estimate_field": "B01001_E045",
+          "source_moe_field": "B01001_M045"
+        },
+        "B01001_046": {
+          "api_estimate_variable": "B01001_046E",
+          "api_moe_variable": "B01001_046M",
+          "estimate": 8673025,
+          "label": "70 to 74 years",
+          "label_path": [
+            "Total:",
+            "Female:",
+            "70 to 74 years"
+          ],
+          "moe90": 35777,
+          "moe_status": "published",
+          "raw_moe": 35777,
+          "source_estimate_field": "B01001_E046",
+          "source_moe_field": "B01001_M046"
+        },
+        "B01001_047": {
+          "api_estimate_variable": "B01001_047E",
+          "api_moe_variable": "B01001_047M",
+          "estimate": 6559069,
+          "label": "75 to 79 years",
+          "label_path": [
+            "Total:",
+            "Female:",
+            "75 to 79 years"
+          ],
+          "moe90": 35130,
+          "moe_status": "published",
+          "raw_moe": 35130,
+          "source_estimate_field": "B01001_E047",
+          "source_moe_field": "B01001_M047"
+        },
+        "B01001_048": {
+          "api_estimate_variable": "B01001_048E",
+          "api_moe_variable": "B01001_048M",
+          "estimate": 4187634,
+          "label": "80 to 84 years",
+          "label_path": [
+            "Total:",
+            "Female:",
+            "80 to 84 years"
+          ],
+          "moe90": 29592,
+          "moe_status": "published",
+          "raw_moe": 29592,
+          "source_estimate_field": "B01001_E048",
+          "source_moe_field": "B01001_M048"
+        },
+        "B01001_049": {
+          "api_estimate_variable": "B01001_049E",
+          "api_moe_variable": "B01001_049M",
+          "estimate": 3974596,
+          "label": "85 years and over",
+          "label_path": [
+            "Total:",
+            "Female:",
+            "85 years and over"
+          ],
+          "moe90": 25125,
+          "moe_status": "published",
+          "raw_moe": 25125,
+          "source_estimate_field": "B01001_E049",
+          "source_moe_field": "B01001_M049"
+        }
+      },
+      "original_sha256": "84db6a3a8eda54d882b9a5e6a5bb48864fcbb573a262127ed026ae5fb6d6953e",
+      "raw_path": "raw/acsdt1y2024-b01001.national.dat",
+      "retained_sha256": "7f8728023391d8484c0adc86f7e8b8747d7e89bb28891beff9e649331ae8fae7",
+      "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b01001.dat",
+      "title": "Sex by Age",
+      "unit": "persons",
+      "universe": "Total population"
+    },
+    "B11001": {
+      "cells": {
+        "B11001_001": {
+          "api_estimate_variable": "B11001_001E",
+          "api_moe_variable": "B11001_001M",
+          "estimate": 132737146,
+          "label": "Total:",
+          "label_path": [
+            "Total:"
+          ],
+          "moe90": 140273,
+          "moe_status": "published",
+          "raw_moe": 140273,
+          "source_estimate_field": "B11001_E001",
+          "source_moe_field": "B11001_M001"
+        },
+        "B11001_002": {
+          "api_estimate_variable": "B11001_002E",
+          "api_moe_variable": "B11001_002M",
+          "estimate": 84966539,
+          "label": "Family households:",
+          "label_path": [
+            "Total:",
+            "Family households:"
+          ],
+          "moe90": 137371,
+          "moe_status": "published",
+          "raw_moe": 137371,
+          "source_estimate_field": "B11001_E002",
+          "source_moe_field": "B11001_M002"
+        },
+        "B11001_003": {
+          "api_estimate_variable": "B11001_003E",
+          "api_moe_variable": "B11001_003M",
+          "estimate": 61980084,
+          "label": "Married-couple family",
+          "label_path": [
+            "Total:",
+            "Family households:",
+            "Married-couple family"
+          ],
+          "moe90": 185731,
+          "moe_status": "published",
+          "raw_moe": 185731,
+          "source_estimate_field": "B11001_E003",
+          "source_moe_field": "B11001_M003"
+        },
+        "B11001_004": {
+          "api_estimate_variable": "B11001_004E",
+          "api_moe_variable": "B11001_004M",
+          "estimate": 22986455,
+          "label": "Other family:",
+          "label_path": [
+            "Total:",
+            "Family households:",
+            "Other family:"
+          ],
+          "moe90": 109794,
+          "moe_status": "published",
+          "raw_moe": 109794,
+          "source_estimate_field": "B11001_E004",
+          "source_moe_field": "B11001_M004"
+        },
+        "B11001_005": {
+          "api_estimate_variable": "B11001_005E",
+          "api_moe_variable": "B11001_005M",
+          "estimate": 6913098,
+          "label": "Male householder, no spouse present",
+          "label_path": [
+            "Total:",
+            "Family households:",
+            "Other family:",
+            "Male householder, no spouse present"
+          ],
+          "moe90": 54460,
+          "moe_status": "published",
+          "raw_moe": 54460,
+          "source_estimate_field": "B11001_E005",
+          "source_moe_field": "B11001_M005"
+        },
+        "B11001_006": {
+          "api_estimate_variable": "B11001_006E",
+          "api_moe_variable": "B11001_006M",
+          "estimate": 16073357,
+          "label": "Female householder, no spouse present",
+          "label_path": [
+            "Total:",
+            "Family households:",
+            "Other family:",
+            "Female householder, no spouse present"
+          ],
+          "moe90": 83742,
+          "moe_status": "published",
+          "raw_moe": 83742,
+          "source_estimate_field": "B11001_E006",
+          "source_moe_field": "B11001_M006"
+        },
+        "B11001_007": {
+          "api_estimate_variable": "B11001_007E",
+          "api_moe_variable": "B11001_007M",
+          "estimate": 47770607,
+          "label": "Nonfamily households:",
+          "label_path": [
+            "Total:",
+            "Nonfamily households:"
+          ],
+          "moe90": 112519,
+          "moe_status": "published",
+          "raw_moe": 112519,
+          "source_estimate_field": "B11001_E007",
+          "source_moe_field": "B11001_M007"
+        },
+        "B11001_008": {
+          "api_estimate_variable": "B11001_008E",
+          "api_moe_variable": "B11001_008M",
+          "estimate": 38315363,
+          "label": "Householder living alone",
+          "label_path": [
+            "Total:",
+            "Nonfamily households:",
+            "Householder living alone"
+          ],
+          "moe90": 114407,
+          "moe_status": "published",
+          "raw_moe": 114407,
+          "source_estimate_field": "B11001_E008",
+          "source_moe_field": "B11001_M008"
+        },
+        "B11001_009": {
+          "api_estimate_variable": "B11001_009E",
+          "api_moe_variable": "B11001_009M",
+          "estimate": 9455244,
+          "label": "Householder not living alone",
+          "label_path": [
+            "Total:",
+            "Nonfamily households:",
+            "Householder not living alone"
+          ],
+          "moe90": 49319,
+          "moe_status": "published",
+          "raw_moe": 49319,
+          "source_estimate_field": "B11001_E009",
+          "source_moe_field": "B11001_M009"
+        }
+      },
+      "original_sha256": "5bd77eb910b50fa49a17c050bed3f7009f738f18cd509cc55b260a12655250c7",
+      "raw_path": "raw/acsdt1y2024-b11001.national.dat",
+      "retained_sha256": "9e82ebbe73a308f4705fcf8b0ecc4dca957e11f2b0837bb973ecb7c8c6bf0bed",
+      "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b11001.dat",
+      "title": "Household Type (Including Living Alone)",
+      "unit": "households",
+      "universe": "Households"
+    },
+    "B11002": {
+      "cells": {
+        "B11002_001": {
+          "api_estimate_variable": "B11002_001E",
+          "api_moe_variable": "B11002_001M",
+          "estimate": 331722429,
+          "label": "Total:",
+          "label_path": [
+            "Total:"
+          ],
+          "moe90": null,
+          "moe_status": "controlled",
+          "raw_moe": -555555555,
+          "source_estimate_field": "B11002_E001",
+          "source_moe_field": "B11002_M001"
+        },
+        "B11002_002": {
+          "api_estimate_variable": "B11002_002E",
+          "api_moe_variable": "B11002_002M",
+          "estimate": 271976359,
+          "label": "In family households:",
+          "label_path": [
+            "Total:",
+            "In family households:"
+          ],
+          "moe90": 139946,
+          "moe_status": "published",
+          "raw_moe": 139946,
+          "source_estimate_field": "B11002_E002",
+          "source_moe_field": "B11002_M002"
+        },
+        "B11002_003": {
+          "api_estimate_variable": "B11002_003E",
+          "api_moe_variable": "B11002_003M",
+          "estimate": 197418432,
+          "label": "In married-couple family:",
+          "label_path": [
+            "Total:",
+            "In family households:",
+            "In married-couple family:"
+          ],
+          "moe90": 429781,
+          "moe_status": "published",
+          "raw_moe": 429781,
+          "source_estimate_field": "B11002_E003",
+          "source_moe_field": "B11002_M003"
+        },
+        "B11002_004": {
+          "api_estimate_variable": "B11002_004E",
+          "api_moe_variable": "B11002_004M",
+          "estimate": 195652296,
+          "label": "Relatives",
+          "label_path": [
+            "Total:",
+            "In family households:",
+            "In married-couple family:",
+            "Relatives"
+          ],
+          "moe90": 437960,
+          "moe_status": "published",
+          "raw_moe": 437960,
+          "source_estimate_field": "B11002_E004",
+          "source_moe_field": "B11002_M004"
+        },
+        "B11002_005": {
+          "api_estimate_variable": "B11002_005E",
+          "api_moe_variable": "B11002_005M",
+          "estimate": 1766136,
+          "label": "Nonrelatives",
+          "label_path": [
+            "Total:",
+            "In family households:",
+            "In married-couple family:",
+            "Nonrelatives"
+          ],
+          "moe90": 34850,
+          "moe_status": "published",
+          "raw_moe": 34850,
+          "source_estimate_field": "B11002_E005",
+          "source_moe_field": "B11002_M005"
+        },
+        "B11002_006": {
+          "api_estimate_variable": "B11002_006E",
+          "api_moe_variable": "B11002_006M",
+          "estimate": 21887748,
+          "label": "In male householder, no spouse present, family:",
+          "label_path": [
+            "Total:",
+            "In family households:",
+            "In male householder, no spouse present, family:"
+          ],
+          "moe90": 193245,
+          "moe_status": "published",
+          "raw_moe": 193245,
+          "source_estimate_field": "B11002_E006",
+          "source_moe_field": "B11002_M006"
+        },
+        "B11002_007": {
+          "api_estimate_variable": "B11002_007E",
+          "api_moe_variable": "B11002_007M",
+          "estimate": 19327933,
+          "label": "Relatives",
+          "label_path": [
+            "Total:",
+            "In family households:",
+            "In male householder, no spouse present, family:",
+            "Relatives"
+          ],
+          "moe90": 174247,
+          "moe_status": "published",
+          "raw_moe": 174247,
+          "source_estimate_field": "B11002_E007",
+          "source_moe_field": "B11002_M007"
+        },
+        "B11002_008": {
+          "api_estimate_variable": "B11002_008E",
+          "api_moe_variable": "B11002_008M",
+          "estimate": 2559815,
+          "label": "Nonrelatives",
+          "label_path": [
+            "Total:",
+            "In family households:",
+            "In male householder, no spouse present, family:",
+            "Nonrelatives"
+          ],
+          "moe90": 39746,
+          "moe_status": "published",
+          "raw_moe": 39746,
+          "source_estimate_field": "B11002_E008",
+          "source_moe_field": "B11002_M008"
+        },
+        "B11002_009": {
+          "api_estimate_variable": "B11002_009E",
+          "api_moe_variable": "B11002_009M",
+          "estimate": 52670179,
+          "label": "In female householder, no spouse present, family:",
+          "label_path": [
+            "Total:",
+            "In family households:",
+            "In female householder, no spouse present, family:"
+          ],
+          "moe90": 310366,
+          "moe_status": "published",
+          "raw_moe": 310366,
+          "source_estimate_field": "B11002_E009",
+          "source_moe_field": "B11002_M009"
+        },
+        "B11002_010": {
+          "api_estimate_variable": "B11002_010E",
+          "api_moe_variable": "B11002_010M",
+          "estimate": 49205456,
+          "label": "Relatives",
+          "label_path": [
+            "Total:",
+            "In family households:",
+            "In female householder, no spouse present, family:",
+            "Relatives"
+          ],
+          "moe90": 290303,
+          "moe_status": "published",
+          "raw_moe": 290303,
+          "source_estimate_field": "B11002_E010",
+          "source_moe_field": "B11002_M010"
+        },
+        "B11002_011": {
+          "api_estimate_variable": "B11002_011E",
+          "api_moe_variable": "B11002_011M",
+          "estimate": 3464723,
+          "label": "Nonrelatives",
+          "label_path": [
+            "Total:",
+            "In family households:",
+            "In female householder, no spouse present, family:",
+            "Nonrelatives"
+          ],
+          "moe90": 44838,
+          "moe_status": "published",
+          "raw_moe": 44838,
+          "source_estimate_field": "B11002_E011",
+          "source_moe_field": "B11002_M011"
+        },
+        "B11002_012": {
+          "api_estimate_variable": "B11002_012E",
+          "api_moe_variable": "B11002_012M",
+          "estimate": 59746070,
+          "label": "In nonfamily households",
+          "label_path": [
+            "Total:",
+            "In nonfamily households"
+          ],
+          "moe90": 139947,
+          "moe_status": "published",
+          "raw_moe": 139947,
+          "source_estimate_field": "B11002_E012",
+          "source_moe_field": "B11002_M012"
+        }
+      },
+      "original_sha256": "4f73356543ffd6a71e0cf87789b78634cc9d0116273064ee36cf2e728d6eac74",
+      "raw_path": "raw/acsdt1y2024-b11002.national.dat",
+      "retained_sha256": "b1b416be626ece975395e0462e66ea70bf9adeafd166c8a6481510b695ea07f2",
+      "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b11002.dat",
+      "title": "Household Type by Relatives and Nonrelatives for Population in Households",
+      "unit": "persons",
+      "universe": "Population in households"
+    },
+    "B11016": {
+      "cells": {
+        "B11016_001": {
+          "api_estimate_variable": "B11016_001E",
+          "api_moe_variable": "B11016_001M",
+          "estimate": 132737146,
+          "label": "Total:",
+          "label_path": [
+            "Total:"
+          ],
+          "moe90": 140273,
+          "moe_status": "published",
+          "raw_moe": 140273,
+          "source_estimate_field": "B11016_E001",
+          "source_moe_field": "B11016_M001"
+        },
+        "B11016_002": {
+          "api_estimate_variable": "B11016_002E",
+          "api_moe_variable": "B11016_002M",
+          "estimate": 84966539,
+          "label": "Family households:",
+          "label_path": [
+            "Total:",
+            "Family households:"
+          ],
+          "moe90": 137371,
+          "moe_status": "published",
+          "raw_moe": 137371,
+          "source_estimate_field": "B11016_E002",
+          "source_moe_field": "B11016_M002"
+        },
+        "B11016_003": {
+          "api_estimate_variable": "B11016_003E",
+          "api_moe_variable": "B11016_003M",
+          "estimate": 37464784,
+          "label": "2-person household",
+          "label_path": [
+            "Total:",
+            "Family households:",
+            "2-person household"
+          ],
+          "moe90": 132910,
+          "moe_status": "published",
+          "raw_moe": 132910,
+          "source_estimate_field": "B11016_E003",
+          "source_moe_field": "B11016_M003"
+        },
+        "B11016_004": {
+          "api_estimate_variable": "B11016_004E",
+          "api_moe_variable": "B11016_004M",
+          "estimate": 19274903,
+          "label": "3-person household",
+          "label_path": [
+            "Total:",
+            "Family households:",
+            "3-person household"
+          ],
+          "moe90": 73106,
+          "moe_status": "published",
+          "raw_moe": 73106,
+          "source_estimate_field": "B11016_E004",
+          "source_moe_field": "B11016_M004"
+        },
+        "B11016_005": {
+          "api_estimate_variable": "B11016_005E",
+          "api_moe_variable": "B11016_005M",
+          "estimate": 15881762,
+          "label": "4-person household",
+          "label_path": [
+            "Total:",
+            "Family households:",
+            "4-person household"
+          ],
+          "moe90": 77139,
+          "moe_status": "published",
+          "raw_moe": 77139,
+          "source_estimate_field": "B11016_E005",
+          "source_moe_field": "B11016_M005"
+        },
+        "B11016_006": {
+          "api_estimate_variable": "B11016_006E",
+          "api_moe_variable": "B11016_006M",
+          "estimate": 7504167,
+          "label": "5-person household",
+          "label_path": [
+            "Total:",
+            "Family households:",
+            "5-person household"
+          ],
+          "moe90": 57436,
+          "moe_status": "published",
+          "raw_moe": 57436,
+          "source_estimate_field": "B11016_E006",
+          "source_moe_field": "B11016_M006"
+        },
+        "B11016_007": {
+          "api_estimate_variable": "B11016_007E",
+          "api_moe_variable": "B11016_007M",
+          "estimate": 2921802,
+          "label": "6-person household",
+          "label_path": [
+            "Total:",
+            "Family households:",
+            "6-person household"
+          ],
+          "moe90": 31591,
+          "moe_status": "published",
+          "raw_moe": 31591,
+          "source_estimate_field": "B11016_E007",
+          "source_moe_field": "B11016_M007"
+        },
+        "B11016_008": {
+          "api_estimate_variable": "B11016_008E",
+          "api_moe_variable": "B11016_008M",
+          "estimate": 1919121,
+          "label": "7-or-more person household",
+          "label_path": [
+            "Total:",
+            "Family households:",
+            "7-or-more person household"
+          ],
+          "moe90": 30126,
+          "moe_status": "published",
+          "raw_moe": 30126,
+          "source_estimate_field": "B11016_E008",
+          "source_moe_field": "B11016_M008"
+        },
+        "B11016_009": {
+          "api_estimate_variable": "B11016_009E",
+          "api_moe_variable": "B11016_009M",
+          "estimate": 47770607,
+          "label": "Nonfamily households:",
+          "label_path": [
+            "Total:",
+            "Nonfamily households:"
+          ],
+          "moe90": 112519,
+          "moe_status": "published",
+          "raw_moe": 112519,
+          "source_estimate_field": "B11016_E009",
+          "source_moe_field": "B11016_M009"
+        },
+        "B11016_010": {
+          "api_estimate_variable": "B11016_010E",
+          "api_moe_variable": "B11016_010M",
+          "estimate": 38315363,
+          "label": "1-person household",
+          "label_path": [
+            "Total:",
+            "Nonfamily households:",
+            "1-person household"
+          ],
+          "moe90": 114407,
+          "moe_status": "published",
+          "raw_moe": 114407,
+          "source_estimate_field": "B11016_E010",
+          "source_moe_field": "B11016_M010"
+        },
+        "B11016_011": {
+          "api_estimate_variable": "B11016_011E",
+          "api_moe_variable": "B11016_011M",
+          "estimate": 7891795,
+          "label": "2-person household",
+          "label_path": [
+            "Total:",
+            "Nonfamily households:",
+            "2-person household"
+          ],
+          "moe90": 46693,
+          "moe_status": "published",
+          "raw_moe": 46693,
+          "source_estimate_field": "B11016_E011",
+          "source_moe_field": "B11016_M011"
+        },
+        "B11016_012": {
+          "api_estimate_variable": "B11016_012E",
+          "api_moe_variable": "B11016_012M",
+          "estimate": 972170,
+          "label": "3-person household",
+          "label_path": [
+            "Total:",
+            "Nonfamily households:",
+            "3-person household"
+          ],
+          "moe90": 20148,
+          "moe_status": "published",
+          "raw_moe": 20148,
+          "source_estimate_field": "B11016_E012",
+          "source_moe_field": "B11016_M012"
+        },
+        "B11016_013": {
+          "api_estimate_variable": "B11016_013E",
+          "api_moe_variable": "B11016_013M",
+          "estimate": 402766,
+          "label": "4-person household",
+          "label_path": [
+            "Total:",
+            "Nonfamily households:",
+            "4-person household"
+          ],
+          "moe90": 13869,
+          "moe_status": "published",
+          "raw_moe": 13869,
+          "source_estimate_field": "B11016_E013",
+          "source_moe_field": "B11016_M013"
+        },
+        "B11016_014": {
+          "api_estimate_variable": "B11016_014E",
+          "api_moe_variable": "B11016_014M",
+          "estimate": 115303,
+          "label": "5-person household",
+          "label_path": [
+            "Total:",
+            "Nonfamily households:",
+            "5-person household"
+          ],
+          "moe90": 7783,
+          "moe_status": "published",
+          "raw_moe": 7783,
+          "source_estimate_field": "B11016_E014",
+          "source_moe_field": "B11016_M014"
+        },
+        "B11016_015": {
+          "api_estimate_variable": "B11016_015E",
+          "api_moe_variable": "B11016_015M",
+          "estimate": 39578,
+          "label": "6-person household",
+          "label_path": [
+            "Total:",
+            "Nonfamily households:",
+            "6-person household"
+          ],
+          "moe90": 4020,
+          "moe_status": "published",
+          "raw_moe": 4020,
+          "source_estimate_field": "B11016_E015",
+          "source_moe_field": "B11016_M015"
+        },
+        "B11016_016": {
+          "api_estimate_variable": "B11016_016E",
+          "api_moe_variable": "B11016_016M",
+          "estimate": 33632,
+          "label": "7-or-more person household",
+          "label_path": [
+            "Total:",
+            "Nonfamily households:",
+            "7-or-more person household"
+          ],
+          "moe90": 3636,
+          "moe_status": "published",
+          "raw_moe": 3636,
+          "source_estimate_field": "B11016_E016",
+          "source_moe_field": "B11016_M016"
+        }
+      },
+      "original_sha256": "faffded524b44007c4105ce59c1d369cd0a998ea0784bd8d9477371d2e6ab26a",
+      "raw_path": "raw/acsdt1y2024-b11016.national.dat",
+      "retained_sha256": "a6ba2acdc95aa7f10f5e248535b43ffe7da78897f46a1d21e84e889e81a0f95c",
+      "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b11016.dat",
+      "title": "Household Type by Household Size",
+      "unit": "households",
+      "universe": "Households"
+    },
+    "B26001": {
+      "cells": {
+        "B26001_001": {
+          "api_estimate_variable": "B26001_001E",
+          "api_moe_variable": "B26001_001M",
+          "estimate": 8388561,
+          "label": "Total:",
+          "label_path": [
+            "Total:"
+          ],
+          "moe90": null,
+          "moe_status": "controlled",
+          "raw_moe": -555555555,
+          "source_estimate_field": "B26001_E001",
+          "source_moe_field": "B26001_M001"
+        }
+      },
+      "original_sha256": "b0026a193baab77d3bbbf028447ef2a26aa50744fa1c3a72726b66f8e3c07caa",
+      "raw_path": "raw/acsdt1y2024-b26001.national.dat",
+      "retained_sha256": "c82cec930b0229f31ad30188ffdb6c9818ddc56a0026a6eaf02eadd465463bc4",
+      "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b26001.dat",
+      "title": "Group Quarters Population",
+      "unit": "persons",
+      "universe": "Population in group quarters"
+    }
+  },
+  "warnings": [
+    "ACS2024 total 340110990 exceeds PEP Vintage2024 total 340110988 by two persons; preserve both.",
+    "B11002 persons and B11016 households use different weights (person versus housing-unit). Matching both yields EFFECTIVE mass-closure 7+ occupancy, not observed physical mean occupancy.",
+    "7+ counts do not identify the tail distribution or household-level relationships.",
+    "B11002 family-household residents include nonrelatives; family-member counts are not substitutes.",
+    "MOE sentinel -555555555 denotes a controlled estimate; neither zero uncertainty nor a valid sampling-variance test."
+  ],
+  "year": 2024
+}
