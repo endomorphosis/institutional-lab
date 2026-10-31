@@ -2,11 +2,12 @@
 """Check compact v18 bytes and frozen source maps. Does not construct study worlds."""
 from pathlib import Path
 import hashlib,json
-root=Path(__file__).resolve().parents[1]
+repository=Path(__file__).resolve().parents[1]
+root=repository/'history/frozen'
 def require(ok,msg):
     if not ok:raise RuntimeError(msg)
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
-idx=json.loads((root/'history/V18_COMPACT_INDEX.json').read_text())
+idx=json.loads((repository/'history/V18_COMPACT_INDEX.json').read_text())
 for e in idx['files']:
     p=root/e['path'];require(p.is_file() and p.stat().st_size==e['bytes'] and sha(p)==e['sha256'],'Payload changed: '+e['path'])
 for name,key,expected,count,base in [

@@ -1,0 +1,8 @@
+import InstitutionalAllowance
+#print axioms InstitutionalAllowance.positiveScalingOrder
+#print axioms InstitutionalAllowance.quarterNetOrdering
+#print axioms InstitutionalAllowance.signedAllowanceTelescopes
+#print axioms InstitutionalAllowance.transferAndAllowanceDistinct
+#print axioms InstitutionalAllowance.escrowReleaseNotIncome
+#print axioms InstitutionalAllowance.lateExpenseDeficit
+#print axioms InstitutionalAllowance.deficitCarryThreshold

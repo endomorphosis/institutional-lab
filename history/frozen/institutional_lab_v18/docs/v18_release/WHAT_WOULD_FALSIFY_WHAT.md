@@ -1,0 +1,27 @@
+# What would falsify what?
+
+Outcome-neutral interpretive guide. This section states possible implications before terminal results are inspected; it neither predicts a winner nor reports assay outcomes.
+
+## Different claims require different counterexamples
+
+**Self-enforcing free exit is not the same claim as corporate-government persistence.** A genuinely profitable, feasible owner choice to restrict exit would challenge the claim that owners' financial incentives alone keep exit open under the tested premises. If associated resident outcomes worsen, it would also challenge the proposed alignment between private returns and resident protection. Yet restriction might be the corporate sovereign's own profit-maximizing policy. That is not an invading alternative institution, and it does not by itself show that corporate government cannot persist. Conversely, costly restriction losing to open exit would support the specified discipline mechanism within the tested menu and circumstances—not establish universal benevolence or welfare maximization.
+
+**Honest executive behavior is not regime survival.** A feasible manager deviation with greater expected personal financial value would refute incentive compatibility of the specified honest policy, holding the relevant owner and rival policies fixed. It need not overthrow the ownership structure or prevent its persistence: the regime might tolerate, price, detect or replace a diverting manager. Conversely, honesty outperforming the permitted diversion schedules would support this restricted incentive arrangement, provided the original person actually faced funded opportunities and receipt exposure. Zero diversion with no opportunity does not identify deterrence. Financial receipts are not complete human utility.
+
+**Common physical failure is not a comparative political verdict.** Resource exhaustion or demographic collapse under shared background rules can undermine the ecological setting required for a long-run institutional claim. It does not rank political regimes unless the comparison identifies a regime-dependent causal difference under a defensible common environment. Survivor-conditioned composition must not be confused with positive unconditional stationary population. A favorable surviving trajectory is likewise not a proof of viability.
+
+## What would be needed to challenge ESS?
+
+Evolutionary stability requires a specified resident institution, admissible mutant, interaction/payoff structure and institutional transmission or reproduction law. The fitness variable must be declared: profits, resident welfare, descendants, territory and copying are not interchangeable. The resident background must be appropriate for invasion analysis; persistent extinction pressure cannot simply be conditioned away without changing the estimand.
+
+Within a stated game, ESS implies Nash. A valid strictly profitable mutant against the resident can therefore defeat an ESS claim for that game. But this assay's limited, paired realized gains are not complete expected best responses. One favorable heldout draw neither establishes the expected sign nor supplies a mutant transmission mechanism. No profitable move in a finite menu establishes only a restricted screen; omitted actions, coalitions or changing rivals may matter. Conversely, failure to find an invader in this assay is not evidence that an identified ESS theorem's premises hold. The owner anticipating a manager's response is also distinct from unilateral Nash deviation.
+
+## Keep the strongest competing explanations live
+
+The strongest ownership argument depends on credible capitalized continuation value, information/reputation, endogenous entry and outside options, enforceable claims and managerial control. Short realized distributions may miss an important asset-value loss from abuse; conversely, insecure claims, capture or profitable exclusion may defeat that discipline. These possibilities must be represented with consistent accounting and independently justified transitions—not arbitrary terminal multiples, automatic reputation penalties, or extra variables whose names stand in for mechanisms. Counting both sale value and the dividends it capitalizes would double count. Expanding the admissible policy space may strengthen or weaken the case; it is not intrinsically a criticism-favoring repair.
+
+## What the formal layer contributes
+
+Lean's finite-regret results identify the completeness premise needed to move from a checked menu to Nash. Its counterexamples separate Nash from ESS. Conditional fixed-width and linear-growth tail bounds can establish that a verified prefix margin defeats every bounded finite continuation. The extended layer also supplies a constructive uniform rational epsilon-tail certificate for linearly bounded finite tails. A real infinite discounted-value conclusion still needs its representation/completeness bridge; neither certificate is an executable-model refinement.
+
+The decisive remaining obligations are to establish the ABM's actual reward envelope, receipt multiplicity, timing and objective correspondence, and to validate an expected prefix gain or account for its uncertainty. Snapshot equality alone is not whole-program equivalence: a typed encoding can preserve values, order and RNG state while omitting mutable alias identity. Formal certificates constrain valid interpretation; they do not automatically prove expected political fitness, empirical calibration or institutional stability.

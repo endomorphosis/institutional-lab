@@ -1,0 +1,55 @@
+{
+  "schema": "institutional-lab/observed-demographic-sources/v11",
+  "retrieved_date_utc": "2026-10-30",
+  "data_kind": "observed aggregate vital-statistics rates and derived period life-table statistics",
+  "sources": [
+    {
+      "filename": "cdc_db535_source.html",
+      "bytes": 113218,
+      "sha256": "5cfd46967bba44b41d3bfb5e05efc137715a254eee56eecdb8a2fe8a56b97e68",
+      "url": "https://www.cdc.gov/nchs/products/databriefs/db535.htm",
+      "published": "2025-07",
+      "meaning": "Final 2024 birth data; independent six-bin rate cross-check"
+    },
+    {
+      "filename": "cdc_db571_source.html",
+      "bytes": 121833,
+      "sha256": "7bc9b47f55ef03616030d04237d024912dc70c55da77cd5b842785da970dca03",
+      "url": "https://www.cdc.gov/nchs/products/databriefs/db571.htm",
+      "published": "2026-10",
+      "meaning": "Final 2025 birth data with 2024 comparison; eight age-specific rate bins"
+    },
+    {
+      "filename": "cdc_lifetable_2023_Table01.xlsx",
+      "bytes": 20577,
+      "sha256": "9626e4b04280b843f20ead87ae8c4d99a385fe368e836ea1ef54d897c1f7a4cf",
+      "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Publications/NVSR/74-06/Table01.xlsx",
+      "published": "2025-07-15",
+      "meaning": "2023 period life table, total United States population, all sexes"
+    }
+  ],
+  "normalized": [
+    {
+      "filename": "fertility_rates.csv",
+      "bytes": 299,
+      "sha256": "f92452e210940f47b9131969ec71564cbf6f58a76f968920bd78822dc4f60fc9"
+    },
+    {
+      "filename": "period_life_table.csv",
+      "bytes": 10868,
+      "sha256": "bef7a09dfc86aa484769fbdadba4224ff8631fa01748ad35735ee7da4b82410c"
+    }
+  ],
+  "rights": {
+    "status": "NCHS reports explicitly public domain; attribution provided; no CDC endorsement",
+    "fertility_statement": "https://www.cdc.gov/nchs/products/databriefs/db571.htm",
+    "life_table_report": "https://www.cdc.gov/nchs/data/nvsr/nvsr74/nvsr74-06.pdf",
+    "agency_policy": "https://www.cdc.gov/other/agencymaterials.html"
+  },
+  "units": {
+    "fertility": "Live births per 1,000 females in specified age group per calendar year; the 45\u201349 rate includes births to women age 45 and older",
+    "life_table": "Total-population period life table from 2023 mortality; hypothetical radix 100,000; last interval age 100 and older is open-ended"
+  },
+  "abm_parameters_fitted": [],
+  "selection": "Sources chosen for small public aggregate age profiles and transparent primary provenance; retrospective two-year benchmark, not prospectively preregistered"
+}

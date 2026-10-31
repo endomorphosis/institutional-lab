@@ -1,0 +1,84 @@
+{
+  "schema": "institutional-lab/current-validation/v1",
+  "version": "0.18.1",
+  "status": "PASS",
+  "command": "env -u PYTHONPATH PYTHONDONTWRITEBYTECODE=1 PATH=<Lean-4.19.0-bin>:$PATH make check",
+  "clean_isolated_checkout": true,
+  "external_sibling_projects_available": false,
+  "python_test_suites": {
+    "current_main": 930,
+    "empirical_previous": 39,
+    "empirical_v18": 6,
+    "native_training": 5,
+    "formal_boundaries": 16,
+    "historical_v15_development": 10,
+    "historical_v15_independent_and_dispatch": 12
+  },
+  "python_tests_total": 1018,
+  "historical_original_current_suite_tests": 971,
+  "additional_current_tests": 25,
+  "historical_reference_tests": 22,
+  "native": {
+    "sanitized_smoke": "PASS",
+    "one_tick_differential_cases": 169,
+    "multi_step_differential_cases": 500,
+    "resets": 57,
+    "rejections": 39
+  },
+  "formal": {
+    "lean_version": "4.19.0",
+    "main_layer": "PASS",
+    "boundary_layer": "PASS",
+    "checks": [
+      "build",
+      "theorem/audit coverage",
+      "axiom whitelist",
+      "regression examples",
+      "exact absorption arithmetic"
+    ]
+  },
+  "history": {
+    "v14_fixture": "PASS",
+    "v15_restored_files": 51,
+    "v15_frozen_sources": 47,
+    "v15_matrix_descriptors": 160,
+    "v17_payload_files": 1880,
+    "v18_compact_files": 1817,
+    "v18_scientific_frozen_sources": 74,
+    "v18_recovery1_frozen_sources": 14,
+    "v18_recovery2_frozen_sources": 10,
+    "v18_audit_sealed_files": 81
+  },
+  "integrity": {
+    "original_snapshot_files": 4412,
+    "changed_original_files": [],
+    "missing_original_files": [],
+    "working_tree_differences_since_snapshot": [
+      "docs/MONOREPO_MIGRATION.md"
+    ],
+    "working_tree_additions_since_snapshot": [
+      "docs/research/FINAL_MAKE_CHECK.log",
+      "docs/research/INDEPENDENT_REVIEW.md",
+      "docs/research/VALIDATION.json"
+    ]
+  },
+  "installed_package_smoke": {
+    "version": "0.18.1",
+    "offline_wheel_build": "PASS",
+    "isolated_install": "PASS",
+    "module_cli_capabilities": "PASS",
+    "console_entry_point_capabilities": "PASS",
+    "scope": "Active Python distribution and read-only capabilities CLI, not installed research-checkout resources"
+  },
+  "evidence": {
+    "log": "FINAL_MAKE_CHECK.log",
+    "log_sha256": "8a85b5738710ea798446b7968feeb8c7aeb81d9bf23dfdb883500926587001c5"
+  },
+  "limits": [
+    "No historical scientific study, new freeze, held-out run, or recovery harness executed.",
+    "Unit/preflight tests include bounded development controls only.",
+    "Raw release graph is not included or reconstructed; source-only historical verifiers do not establish raw completeness.",
+    "New continuation RNG guard screens included JSON evidence only, not compressed/external records.",
+    "Docs-only edits after isolated snapshot are listed; executable code was unchanged."
+  ]
+}

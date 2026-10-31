@@ -1,0 +1,124 @@
+"""Read-only, source-grounded capability registry; never executes experiments.
+
+Availability and compatibility are different: a retained module is not a claim
+that its dynamics can be composed with every other model or with the v18 assay.
+"""
+from copy import deepcopy
+from . import __version__
+
+
+def _feature(identifier, introduced, title, modules, bundle, scope):
+    return dict(id=identifier, introduced_in=introduced, title=title,
+                modules=modules, bundle=bundle, scope=scope,
+                availability="current_source")
+
+
+_FEATURES = [
+    _feature("resource-reference", "0.1", "Integer resource kernel and certificates",
+             ["institutional_lab.kernel", "institutional_lab.coupled", "institutional_lab.evolution", "institutional_lab.institutions", "institutional_lab.experiments"],
+             "reference", "Auditable bounded integer-resource/demographic reference."),
+    _feature("societies", "0.2", "Society, governance and voluntary movement",
+             ["institutional_lab.societies", "institutional_lab.governance", "institutional_lab.mobility"],
+             "reference", "Paired shared-world experiments; distinct from the latest mechanism world."),
+    _feature("tag-cooperation", "0.3", "Tag cooperation reference",
+             ["institutional_lab.tag_baseline"], "reference", "Independent spatial reference model, not coupled into the latest assay."),
+    _feature("behavioral-reciprocity", "0.3", "Behavioral reciprocity and fixation",
+             ["institutional_lab.fairness"], "reference", "Standalone conditional invasion mathematics and simulations."),
+    _feature("accountability", "0.3", "Diversion accountability",
+             ["institutional_lab.accountability"], "reference", "Standalone exact incentive grid, not regime collapse."),
+    _feature("environmental-stress", "0.4", "Environmental and multilevel stress",
+             ["institutional_lab.multilevel", "institutional_lab.stress_experiments"], "evolving-worlds", "Explicit resource/population/institutional accounting."),
+    _feature("conflict", "0.5", "Aid, theft, defense and conflict",
+             ["institutional_lab.conflict", "institutional_lab.conflict_experiments"], "evolving-worlds", "Retained in earlier world family; explicitly excluded by the latest mechanism world."),
+    _feature("strategic", "0.6", "Strategic choices, commitments, treaties and credit",
+             ["institutional_lab.strategic", "institutional_lab.strategic_experiments"], "evolving-worlds", "Layered strategic model; not blanket compatibility with all mechanism configurations."),
+    _feature("coevolution", "0.7", "Gene-cultural competition",
+             ["institutional_lab.coevolution", "institutional_lab.coevolution_experiments"], "evolving-worlds", "Genetic/cultural adaptation is excluded from the latest mechanism allowance accounting."),
+    _feature("resistance", "0.8", "Funded resistance and institutional replacement",
+             ["institutional_lab.resistance", "institutional_lab.resistance_experiments"], "evolving-worlds", "Retained but explicitly excluded by the latest mechanism world."),
+    _feature("social-genetics", "0.9", "Hypothetical inherited social dispositions",
+             ["institutional_lab.social_genetics", "institutional_lab.social_genetics_experiments"], "evolving-worlds", "Hypothetical traits, not empirical human genetics; explicitly excluded by latest mechanisms."),
+    _feature("reproductive-ecology", "0.10", "Reproductive strategies and finite resources",
+             ["institutional_lab.reproductive_ecology", "institutional_lab.reproductive_ecology_experiments"], "evolving-worlds", "Latest mechanism world accepts only its declared restricted birth configuration."),
+    _feature("viability", "0.11", "Viability gates and conditional invasion",
+             ["institutional_lab.viability_baselines", "institutional_lab.viable_invasion_experiments"], "research-harnesses", "Retains screening and conditional challenge machinery; availability is not a positive viability result."),
+    _feature("recruitment", "0.12", "Functional recruitment and liquidity",
+             ["institutional_lab.recruitment_ecology", "institutional_lab.recruitment_experiments"], "evolving-worlds", "Recruitment accounting also underlies the circular adapter."),
+    _feature("full-stress-and-incentives", "0.13", "Full stress and conditional owner/exit mathematics",
+             ["institutional_lab.full_stress_experiments", "institutional_lab.owner_incentives", "institutional_lab.institutional_stationarity"], "research-harnesses", "Full-stress harness and separate analytical incentive/stationarity models, not one validated ESS model."),
+    _feature("circular-resources", "0.14", "Circular material/energy and whole-worker accounting",
+             ["institutional_lab.circular_resources", "institutional_lab.circular_recruitment"], "circular-worlds", "Explicit physical plans coupled to recruitment; optional funded governance extension."),
+    _feature("funded-governance", "0.16", "Funded governance and headroom",
+             ["institutional_lab.circular_recruitment", "institutional_lab.circular_resources"], "circular-worlds", "Governance labor/food commitments are explicit; heldout harness remains a separate research component."),
+    _feature("institutional-mechanisms", "0.17", "Claims, financing, executive control and household exit",
+             ["institutional_lab.institutional_mechanisms", "institutional_lab.claims_finance", "institutional_lab.household_migration"], "bounded-mechanisms", "Restricted three-jurisdiction fixed-cooperation model. See compatibility rules."),
+    _feature("original-person-and-exit-restrictions", "0.18", "Original-person actions and funded exit restrictions",
+             ["institutional_lab.institutional_mechanisms", "institutional_lab.household_migration", "institutional_lab.claims_finance"], "bounded-mechanisms", "Optional actor authorization and real food/worker-funded restrictions; not a validated unrestricted integrated society."),
+]
+
+_BUNDLES = [
+    dict(id="reference", support="separate_models", description="Reference kernels and standalone analytical or behavioral models; not all dynamically coupled."),
+    dict(id="evolving-worlds", support="configuration_dependent", description="Earlier layered Python world families; use their own configuration checks and tests."),
+    dict(id="circular-worlds", support="configuration_dependent", description="Circular resource/recruitment adapter with optional funded governance."),
+    dict(id="bounded-mechanisms", support="restricted_combination", description="Current v18 mechanism implementation; hard exclusions remain enforced."),
+    dict(id="research-harnesses", support="guarded_source_workflows", description="Frozen experiment designs and historical study harnesses are not automatically rerun by discovery."),
+]
+
+_RULES = [
+    dict(id="latest-excludes-conflict", status="incompatible", features=["institutional-mechanisms", "conflict", "resistance", "social-genetics"],
+         source="institutional_lab/institutional_mechanisms.py:_initialize_mechanisms",
+         reason="The latest mechanism world rejects any enabled conflict, resistance or social-genetic layer."),
+    dict(id="latest-fixed-cooperation", status="incompatible", features=["institutional-mechanisms", "coevolution"],
+         source="institutional_lab/institutional_mechanisms.py:_initialize_mechanisms",
+         reason="Nonzero genetic strength, cultural learning/mutation and non-C cultures are rejected; private-defection revenue attribution is not implemented."),
+    dict(id="latest-no-legacy-copying", status="restricted", features=["institutional-mechanisms", "societies"],
+         source="institutional_lab/institutional_mechanisms.py:_initialize_mechanisms",
+         reason="Legacy exit_probability, institutional learning/mutation and monitoring_cost must be zero; the separate new household-exit mechanism is retained."),
+    dict(id="latest-birth-and-topology", status="restricted", features=["institutional-mechanisms", "reproductive-ecology"],
+         source="institutional_lab/institutional_mechanisms.py:_initialize_mechanisms",
+         reason="Requires exactly three one-site jurisdictions, funded governance, reproduction cost 4, zero investment endowment/bond maintenance/reserve, and one pair per parent."),
+    dict(id="native-scope", status="separate_component", features=["native-pufferlib", "resource-reference"],
+         source="native/README.md",
+         reason="Native PufferLib implements only mine-only two-jurisdiction accounting, not harvesting, construction, demographics or the full Python/v18 world."),
+    dict(id="evidence-layers", status="separate_component", features=["empirical", "formal"],
+         source="README.md",
+         reason="Observed benchmarks are not simulator calibration; conditional Lean results are not whole-program refinement or political ESS validation."),
+]
+
+_COMPONENTS = [
+    dict(id="native-pufferlib", introduced_in="0.1", paths=["native/institutional.h", "native/check.sh", "native/check_backend.sh"],
+         scope="Pinned PufferLib API integration for bounded mine-only core; full backend check also needs external raylib."),
+    dict(id="native-learning", introduced_in="0.2", paths=["native/train_tabular.py", "native/train_bridge.c", "native/test_training.py"],
+         scope="Centralized joint-action tabular Q-learning, not PPO, decentralized learning or a learned government."),
+    dict(id="empirical", introduced_in="0.1", paths=["empirical/analyze.py", "empirical/v07/benchmark.py", "empirical/v11/benchmark.py", "empirical/v18_exit_validation/validate.py"],
+         scope="Separate observed-data arithmetic/benchmarks; no implied full-model empirical validation."),
+    dict(id="formal", introduced_in="0.1", paths=["lean/check.sh", "formal_boundaries/check.sh"],
+         scope="Conditional accounting/incentive and limit theorems with separate Lean verification."),
+    dict(id="v15-resource-holdout", introduced_in="0.15", paths=["history/frozen/institutional_lab_v15/validation/v15_resource_holdout/runner.py"],
+         scope="Historical resource-envelope harness reference; not automatically an active port or a new study. Consult history inventory for its restored location/status."),
+]
+
+
+def catalog():
+    """Return independently mutable metadata; performs no filesystem/network work."""
+    return deepcopy(dict(schema="institutional-lab/capabilities/v1", current_version=__version__,
+                         execution="metadata_only", features=_FEATURES, bundles=_BUNDLES,
+                         compatibility=_RULES, source_components=_COMPONENTS,
+                         distribution_note="Python package installation exposes institutional_lab. Standalone native, empirical, formal and research workflows require the source monorepo; a wheel is not the complete research workspace."))
+
+
+def format_catalog(value=None):
+    """Readable summary that keeps availability and composition limitations visible."""
+    value = catalog() if value is None else value
+    lines = [f"Institutional Lab capabilities (current Python {value['current_version']})",
+             "Discovery only: no simulation, training or heldout study is executed.", ""]
+    for row in value["features"]:
+        lines.append(f"{row['id']} [since {row['introduced_in']}; {row['bundle']}]: {row['scope']}")
+    lines.extend(["", "Compatibility boundaries:"])
+    for row in value["compatibility"]:
+        lines.append(f"- {row['id']} ({row['status']}): {row['reason']}")
+    lines.extend(["", "Separate source components:"])
+    for row in value["source_components"]:
+        lines.append(f"- {row['id']}: {row['scope']}")
+    lines.extend(["", value["distribution_note"]])
+    return "\n".join(lines) + "\n"

@@ -1,0 +1,6365 @@
+{
+  "schema": "institutional-lab/resistance-artifacts/v1",
+  "freeze_sha256": "830386a336d3d39d5fcd5b5f53e4b48c106ff3656e3336ceb14700c0793c9dae",
+  "provenance": {
+    "files_sha256": {
+      "institutional_lab/resistance.py": "09561b4414acd78d99647fa74d52c07ce06ede8b36226e6b0cd4a058a1253cfa",
+      "institutional_lab/coevolution.py": "d099068da1a90afb4b074bbaf2191fb699e5c7cbe3da1562d5dcba27feb27248",
+      "institutional_lab/strategic.py": "9795d8a178a7729ef23e1f96cd0dea814404eb208259af392071a3f15a4d9309",
+      "institutional_lab/conflict.py": "cc8399cc499b050de8cfa184261156b48507b7dfe7ac05c4c57c24dcb2ad265c",
+      "institutional_lab/multilevel.py": "887eb7c440ac9bdfdceb7d5f35c7a27e72b483b603706c2510be95c2a8a753e7",
+      "institutional_lab/resistance_experiments.py": "bf7906e99b13577842fa356f3f895deb17efac0774ca8d0daffe519a63333137",
+      "institutional_lab/coevolution_experiments.py": "b9f407f735ce158f79faf57071bf9eacac9b1a59bb2e39d349429dd76121b1e1",
+      "institutional_lab/strategic_experiments.py": "3cb80e78abfc955f79f742a544b4aa8dae94a6a59578c444cd666ddb85e9e530",
+      "institutional_lab/conflict_experiments.py": "e41775a93e7b9cc62f018a62de9bf8b2acc5adda755509e1eaa95d9c0991493b",
+      "institutional_lab/stress_experiments.py": "373b8a879b2e41e409f5386d52ddaeb2944d03d755f0363b6c8405fbcb53da5e",
+      "docs/RESISTANCE_EXPERIMENTS.md": "f6ef967b490c125e6be6add8f02b9595d190f05510ba5af95c6b476a5b56b398"
+    },
+    "combined_sha256": "508804afc3cf5051ed6ecafd3a30ac96d61672b4435e2179a181b4de0d19817b"
+  },
+  "world_runs": 1080,
+  "artifacts_sha256": {
+    "resistance_v08_design.json": "40013ff7b37596d27c75b4f797dd579f527b820857913f0f63d936563482ef91",
+    "resistance_v08_extraction_abundant_seed00_part00.json.gz": "a0d4ff56da7797541dc1541f47a1eee92f88b120ccd325090710e8d073f83344",
+    "resistance_v08_extraction_abundant_seed01_part00.json.gz": "9fd591a0bd747096b8d11bc9c41139495ed279434651cd9569abf24a10fadf27",
+    "resistance_v08_extraction_abundant_seed02_part00.json.gz": "818e0aef4d8e919dbd875ead555c9f709aee56795b5798af16a4c897f1261ce9",
+    "resistance_v08_extraction_abundant_seed03_part00.json.gz": "57ca26329f8c01addd6abc0d02facfbd81d2321874325cab438617b1c80b538d",
+    "resistance_v08_extraction_abundant_seed04_part00.json.gz": "0c7fae97b87ecbbc6b9052e02dea38c23327e2fce0fd795bbbacefb7926a3ad0",
+    "resistance_v08_extraction_abundant_seed05_part00.json.gz": "4c81ab43211d9374ebd5745c00cc0b9da0139fc5546d9863053768a802574ddd",
+    "resistance_v08_extraction_abundant_seed06_part00.json.gz": "38f60ec5b8f6f21a5182d42ecf0cc350dd7498132cd70e1ff2ac7f6c0db23e1f",
+    "resistance_v08_extraction_abundant_seed07_part00.json.gz": "d01e3bb49cb2758fd9bc0ef94474331f9fea13e0a777218d309b2909f520f147",
+    "resistance_v08_extraction_constrained_seed00_part00.json.gz": "9d0970ae178dd6dc714f2a2abc045ded56496fcc856604b9386cd8194837799d",
+    "resistance_v08_extraction_constrained_seed01_part00.json.gz": "db304dbb3fb3871218eb21f4c0494e7435fcd7124562be6df6f3df8a833ab07c",
+    "resistance_v08_extraction_constrained_seed02_part00.json.gz": "8caf0a085eaf49fb00d826c14850f08310ea325a9af5fbbddbfab925f5e7b523",
+    "resistance_v08_extraction_constrained_seed03_part00.json.gz": "06c6072a1b3bb8415a0db104538838f0eaa02184d7a3e8c95f4658e2648698af",
+    "resistance_v08_extraction_constrained_seed04_part00.json.gz": "14f3f0b0e9d18dcc623e9ebf5e80f066bc173fb726a1dd5bf80dd01951ee047f",
+    "resistance_v08_extraction_constrained_seed05_part00.json.gz": "97e1abc2a11b0956e6cf4920d3140846749146fa3a8a8c45af8b03f9a8d8d8c9",
+    "resistance_v08_extraction_constrained_seed06_part00.json.gz": "89d242f69b41316265e35c621beda86886d5b9668736b550bd2aa72853369826",
+    "resistance_v08_extraction_constrained_seed07_part00.json.gz": "cf96564bb7f90fad0e9cd628c8948a63e708baf54fb8df0dca682938d63bdecb",
+    "resistance_v08_extraction_scarce_seed00_part00.json.gz": "66865cd5d98c4426c59dea8cb7c3a097d167bf56a896b6f83b358c9826d871f0",
+    "resistance_v08_extraction_scarce_seed01_part00.json.gz": "1a6b843851c24c00a0076e909c6eef7b767b454acd598c78b3b1a69b97a68601",
+    "resistance_v08_extraction_scarce_seed02_part00.json.gz": "ed46b4414da32fd88750243b5ec36bb6d91425bcbd6a3ab20cbb15d548835756",
+    "resistance_v08_extraction_scarce_seed03_part00.json.gz": "04aeabae9ac58f2f6b4d28d47bc5e40971ec82478b03a696feaaf4e0f0953248",
+    "resistance_v08_extraction_scarce_seed04_part00.json.gz": "f935e0e631709e091560c3435d3ad4409d0f823b6f9b560a43fa53ce15db448c",
+    "resistance_v08_extraction_scarce_seed05_part00.json.gz": "751381d6823a0057fbed132eccad8b84b8688281d4499f0666c2ed5d1b14df82",
+    "resistance_v08_extraction_scarce_seed06_part00.json.gz": "6bb971eea614e0db201a9aa8b1b626b1ecfa3492266fb1a6644b2a9b998247ed",
+    "resistance_v08_extraction_scarce_seed07_part00.json.gz": "a545adf79dbb964769667a1c354d4e4a3759d724ff20228d22e03e641292831b",
+    "resistance_v08_extraction_summary.json": "13e70afecab99feae8e5ba3a7ddd0e45ccdaf03e3cb4572a5b3b2235ff55b112",
+    "resistance_v08_collective_action_abundant_seed00_part00.json.gz": "2c498ad1992cb1eee01598f6f636a3b005defd96f0108ca297bfff5f32dd688f",
+    "resistance_v08_collective_action_abundant_seed01_part00.json.gz": "019833d6251787cd7fc919e4ddc82682d73f6f2cadaf0806c452e713a8afaef8",
+    "resistance_v08_collective_action_abundant_seed02_part00.json.gz": "edd236abe886c16a4dbf999b80ecc1b69f9687bc59581801591d15921a95784b",
+    "resistance_v08_collective_action_abundant_seed03_part00.json.gz": "64690e98762d010cbc98d248343236bc5379734f9a9cb553fcddfe918e3b33ef",
+    "resistance_v08_collective_action_abundant_seed04_part00.json.gz": "2aaa3518894061318b1061b70d2488c74c8e6ee32cdb0f64718199ab06348319",
+    "resistance_v08_collective_action_abundant_seed05_part00.json.gz": "35b1a44a14525808038fce901d97e4d69de35d523c5243c9f29234ac8207d337",
+    "resistance_v08_collective_action_abundant_seed06_part00.json.gz": "0f2c9c219505cb807a52c97c3e41e0ca5f3b0877b585a71fca8c8c434451edab",
+    "resistance_v08_collective_action_abundant_seed07_part00.json.gz": "6c4051877f0db50d2b14cb370f9388fc214080785afe6f332c821f384866ca97",
+    "resistance_v08_collective_action_constrained_seed00_part00.json.gz": "1b9b198b655c3305df09b210f4f27f911cdc4cef84c7e2ffafafb5d1fe2f3cb3",
+    "resistance_v08_collective_action_constrained_seed01_part00.json.gz": "923618e4062c1b89aadc75af5bb02996fe1a0194567b9eceb4a05ec30fdf2ac9",
+    "resistance_v08_collective_action_constrained_seed02_part00.json.gz": "78ace1fa257abdf6be9c4cf419c9e7b24b9f51f3071d8d809d899d2ef620cce4",
+    "resistance_v08_collective_action_constrained_seed03_part00.json.gz": "899df4e60d9fcdc21daee3c46df6957e03a3cca7cedb5973e84937647ecb25b1",
+    "resistance_v08_collective_action_constrained_seed04_part00.json.gz": "c31968aa7ce64a40f0a7af3bb7f26f5c4f406107623b1cc1618c702dc9bd2830",
+    "resistance_v08_collective_action_constrained_seed05_part00.json.gz": "6676970732fd8ac2c63b3cfcb68ab04786350b6812f9f599aeb8aeb01afc05ac",
+    "resistance_v08_collective_action_constrained_seed06_part00.json.gz": "45b842a648fe6334e1f42ca51984feff1815bd03ec39d76dbdc0c39dfe162e74",
+    "resistance_v08_collective_action_constrained_seed07_part00.json.gz": "81244e93e01614a8441340f447268aebc35da50ffe6f12514ef061e832a8e13c",
+    "resistance_v08_collective_action_scarce_seed00_part00.json.gz": "adbbd5e676cf93759fdae05d4097a51e49a633a33df36fbffdccf97867ffef61",
+    "resistance_v08_collective_action_scarce_seed01_part00.json.gz": "0e478476a79c4d033e326d4ff22a7e4b0f60787994ef77b29e42195441afabd4",
+    "resistance_v08_collective_action_scarce_seed02_part00.json.gz": "125723bc85b5d4308d15ecdd020e1e56b7812b6f84ac125f591e79cbb5bd674c",
+    "resistance_v08_collective_action_scarce_seed03_part00.json.gz": "3379d21c3d9713453a76a3dd0ca8c4c3dc22fbc26f9493444ed804cf7e1893d4",
+    "resistance_v08_collective_action_scarce_seed04_part00.json.gz": "9a39b1d888a533da76b9d6e92ee70d828fe438782313b12f834d069f9cb13531",
+    "resistance_v08_collective_action_scarce_seed05_part00.json.gz": "63b0b89881323e720a635d11ab2e4d63cd7fdba5978566859169603fb99c13f1",
+    "resistance_v08_collective_action_scarce_seed06_part00.json.gz": "44824d5af013b290870a2a9886b2efe7786fe5013b2370332cf23fd4b09674e6",
+    "resistance_v08_collective_action_scarce_seed07_part00.json.gz": "57d56f813a96838ab98182393aca23bf2b3568c9c97217586e0f90caedfe30e7",
+    "resistance_v08_collective_action_summary.json": "7419d7f3823e041440216ca001798d3bb6197c1b06e423a0f5016016aaad651e",
+    "resistance_v08_institutions_abundant_seed00_part00.json.gz": "6f539702f6d8051b669bf64ea6af0e006d9813f7dc7b6f829d2579869bdff7cd",
+    "resistance_v08_institutions_abundant_seed01_part00.json.gz": "cde65a494df5b845493ef3125125a6eb0049d7ff485f2513e25808d3e4b2038c",
+    "resistance_v08_institutions_abundant_seed02_part00.json.gz": "2b2c582571d6325d8e7b521e4603cb66f3c2efe3e0eff42a388943c8bc18c3b2",
+    "resistance_v08_institutions_abundant_seed03_part00.json.gz": "0d8fe1da6e844778d98c81527ce900650c66d2fac6b22d711ef77a4d950e1cb3",
+    "resistance_v08_institutions_abundant_seed04_part00.json.gz": "2c3953ce1a96f787bd066b1e7577af64bc00995b80e68711112c8e3fa233e5c1",
+    "resistance_v08_institutions_abundant_seed05_part00.json.gz": "967deda07fb8e7ae02d2de9e0c9062b89c1fbcd42a56ec4827a841634b61a080",
+    "resistance_v08_institutions_abundant_seed06_part00.json.gz": "deaaffcf8e1bdcfbd3721068714548075493c9062da2d54d229cefaab3189fe0",
+    "resistance_v08_institutions_abundant_seed07_part00.json.gz": "770859ac9cd9c8324ec257723afdfb41c4992ee83ffd56ffeacd1f358e905e23",
+    "resistance_v08_institutions_constrained_seed00_part00.json.gz": "2d19bf97f2cf475f77e4629a5866d2057b74742faf6ad90e34f5b95ffd29d2d3",
+    "resistance_v08_institutions_constrained_seed01_part00.json.gz": "c0f7aeab99fb2199226130e49fb040551c8281f168ccb680f37879fd54f6aab1",
+    "resistance_v08_institutions_constrained_seed02_part00.json.gz": "0c30bae586b92f103b4e7dc7cfd80f279d3bcc4f65eada854b3dea60c9b9b70a",
+    "resistance_v08_institutions_constrained_seed03_part00.json.gz": "6c6b41eb9c1571e1ff01ddb17b780ba7f57d070805031288d33f7c9835fb003d",
+    "resistance_v08_institutions_constrained_seed04_part00.json.gz": "306d7f5f32757a5978dd211fc4f547ceaf5f74e68d5e2446e4d2253fb2851499",
+    "resistance_v08_institutions_constrained_seed05_part00.json.gz": "845bba76f816b95408d901fd143432f702d19a09cfa2f2925b7f87093ceda62b",
+    "resistance_v08_institutions_constrained_seed06_part00.json.gz": "ebed3f0c6f8acf6fb24ab38a7cc7f59163805267f64a4e3373b21d33667dcf3f",
+    "resistance_v08_institutions_constrained_seed07_part00.json.gz": "776892f004f246ae46d8621dfcaef70c7f30801984c44f224b3beff176e05ca4",
+    "resistance_v08_institutions_scarce_seed00_part00.json.gz": "ffd495146286327445430f6919457f5d2cb41347994f7847c2e15a92606f54a2",
+    "resistance_v08_institutions_scarce_seed01_part00.json.gz": "87c0522ee9f67c8b2c04f625d936346dc2efa790d43c43a9615f37beee6b89b9",
+    "resistance_v08_institutions_scarce_seed02_part00.json.gz": "104e52ca3313916e53e93b81b84becdc4fee218fae34c6c6441482662ba4da8e",
+    "resistance_v08_institutions_scarce_seed03_part00.json.gz": "554e395a6c40ac32ab431f8458817d2c5534ee63b8f33189b397a16593f47be5",
+    "resistance_v08_institutions_scarce_seed04_part00.json.gz": "bb94204c737647adf386e1fcee82de411a1d6e04edbe6c4b7861879bd69f1825",
+    "resistance_v08_institutions_scarce_seed05_part00.json.gz": "88bf85c39123d309de249019673e960eca37d6e7c0be88a42af64c905522a375",
+    "resistance_v08_institutions_scarce_seed06_part00.json.gz": "963eff4c6bd0837576c87c35fc3e4c38efafb89e1ac39c01e56c87599ed11781",
+    "resistance_v08_institutions_scarce_seed07_part00.json.gz": "701f0e17a58f3886646a0f1b2c27c8c6b761a855064bd8317a13d1e241e66a39",
+    "resistance_v08_institutions_summary.json": "b012c4b27cf371ef46f4afac34951f47f5556d15d382f4c6820fdb6519140798"
+  },
+  "raw_shards": [
+    {
+      "filename": "resistance_v08_extraction_abundant_seed00_part00.json.gz",
+      "panel": "extraction",
+      "environment": "abundant",
+      "seed": 0,
+      "part": 0,
+      "world_runs": 12,
+      "compressed_bytes": 7110852,
+      "runs": [
+        {
+          "condition_id": "abundant/extraction_off_favoritism_off",
+          "seed": 0,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/extraction_off_favoritism_off",
+          "seed": 0,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/extraction_off_favoritism_off",
+          "seed": 0,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/extraction_off_favoritism_on",
+          "seed": 0,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/extraction_off_favoritism_on",
+          "seed": 0,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/extraction_off_favoritism_on",
+          "seed": 0,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/extraction_on_favoritism_off",
+          "seed": 0,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/extraction_on_favoritism_off",
+          "seed": 0,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/extraction_on_favoritism_off",
+          "seed": 0,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/extraction_on_favoritism_on",
+          "seed": 0,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/extraction_on_favoritism_on",
+          "seed": 0,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/extraction_on_favoritism_on",
+          "seed": 0,
+          "rotation": 2
+        }
+      ],
+      "sha256": "a0d4ff56da7797541dc1541f47a1eee92f88b120ccd325090710e8d073f83344"
+    },
+    {
+      "filename": "resistance_v08_extraction_abundant_seed01_part00.json.gz",
+      "panel": "extraction",
+      "environment": "abundant",
+      "seed": 1,
+      "part": 0,
+      "world_runs": 12,
+      "compressed_bytes": 7722229,
+      "runs": [
+        {
+          "condition_id": "abundant/extraction_off_favoritism_off",
+          "seed": 1,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/extraction_off_favoritism_off",
+          "seed": 1,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/extraction_off_favoritism_off",
+          "seed": 1,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/extraction_off_favoritism_on",
+          "seed": 1,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/extraction_off_favoritism_on",
+          "seed": 1,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/extraction_off_favoritism_on",
+          "seed": 1,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/extraction_on_favoritism_off",
+          "seed": 1,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/extraction_on_favoritism_off",
+          "seed": 1,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/extraction_on_favoritism_off",
+          "seed": 1,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/extraction_on_favoritism_on",
+          "seed": 1,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/extraction_on_favoritism_on",
+          "seed": 1,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/extraction_on_favoritism_on",
+          "seed": 1,
+          "rotation": 2
+        }
+      ],
+      "sha256": "9fd591a0bd747096b8d11bc9c41139495ed279434651cd9569abf24a10fadf27"
+    },
+    {
+      "filename": "resistance_v08_extraction_abundant_seed02_part00.json.gz",
+      "panel": "extraction",
+      "environment": "abundant",
+      "seed": 2,
+      "part": 0,
+      "world_runs": 12,
+      "compressed_bytes": 6466473,
+      "runs": [
+        {
+          "condition_id": "abundant/extraction_off_favoritism_off",
+          "seed": 2,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/extraction_off_favoritism_off",
+          "seed": 2,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/extraction_off_favoritism_off",
+          "seed": 2,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/extraction_off_favoritism_on",
+          "seed": 2,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/extraction_off_favoritism_on",
+          "seed": 2,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/extraction_off_favoritism_on",
+          "seed": 2,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/extraction_on_favoritism_off",
+          "seed": 2,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/extraction_on_favoritism_off",
+          "seed": 2,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/extraction_on_favoritism_off",
+          "seed": 2,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/extraction_on_favoritism_on",
+          "seed": 2,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/extraction_on_favoritism_on",
+          "seed": 2,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/extraction_on_favoritism_on",
+          "seed": 2,
+          "rotation": 2
+        }
+      ],
+      "sha256": "818e0aef4d8e919dbd875ead555c9f709aee56795b5798af16a4c897f1261ce9"
+    },
+    {
+      "filename": "resistance_v08_extraction_abundant_seed03_part00.json.gz",
+      "panel": "extraction",
+      "environment": "abundant",
+      "seed": 3,
+      "part": 0,
+      "world_runs": 12,
+      "compressed_bytes": 7843731,
+      "runs": [
+        {
+          "condition_id": "abundant/extraction_off_favoritism_off",
+          "seed": 3,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/extraction_off_favoritism_off",
+          "seed": 3,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/extraction_off_favoritism_off",
+          "seed": 3,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/extraction_off_favoritism_on",
+          "seed": 3,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/extraction_off_favoritism_on",
+          "seed": 3,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/extraction_off_favoritism_on",
+          "seed": 3,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/extraction_on_favoritism_off",
+          "seed": 3,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/extraction_on_favoritism_off",
+          "seed": 3,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/extraction_on_favoritism_off",
+          "seed": 3,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/extraction_on_favoritism_on",
+          "seed": 3,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/extraction_on_favoritism_on",
+          "seed": 3,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/extraction_on_favoritism_on",
+          "seed": 3,
+          "rotation": 2
+        }
+      ],
+      "sha256": "57ca26329f8c01addd6abc0d02facfbd81d2321874325cab438617b1c80b538d"
+    },
+    {
+      "filename": "resistance_v08_extraction_abundant_seed04_part00.json.gz",
+      "panel": "extraction",
+      "environment": "abundant",
+      "seed": 4,
+      "part": 0,
+      "world_runs": 12,
+      "compressed_bytes": 8333783,
+      "runs": [
+        {
+          "condition_id": "abundant/extraction_off_favoritism_off",
+          "seed": 4,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/extraction_off_favoritism_off",
+          "seed": 4,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/extraction_off_favoritism_off",
+          "seed": 4,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/extraction_off_favoritism_on",
+          "seed": 4,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/extraction_off_favoritism_on",
+          "seed": 4,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/extraction_off_favoritism_on",
+          "seed": 4,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/extraction_on_favoritism_off",
+          "seed": 4,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/extraction_on_favoritism_off",
+          "seed": 4,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/extraction_on_favoritism_off",
+          "seed": 4,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/extraction_on_favoritism_on",
+          "seed": 4,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/extraction_on_favoritism_on",
+          "seed": 4,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/extraction_on_favoritism_on",
+          "seed": 4,
+          "rotation": 2
+        }
+      ],
+      "sha256": "0c7fae97b87ecbbc6b9052e02dea38c23327e2fce0fd795bbbacefb7926a3ad0"
+    },
+    {
+      "filename": "resistance_v08_extraction_abundant_seed05_part00.json.gz",
+      "panel": "extraction",
+      "environment": "abundant",
+      "seed": 5,
+      "part": 0,
+      "world_runs": 12,
+      "compressed_bytes": 7818538,
+      "runs": [
+        {
+          "condition_id": "abundant/extraction_off_favoritism_off",
+          "seed": 5,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/extraction_off_favoritism_off",
+          "seed": 5,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/extraction_off_favoritism_off",
+          "seed": 5,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/extraction_off_favoritism_on",
+          "seed": 5,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/extraction_off_favoritism_on",
+          "seed": 5,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/extraction_off_favoritism_on",
+          "seed": 5,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/extraction_on_favoritism_off",
+          "seed": 5,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/extraction_on_favoritism_off",
+          "seed": 5,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/extraction_on_favoritism_off",
+          "seed": 5,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/extraction_on_favoritism_on",
+          "seed": 5,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/extraction_on_favoritism_on",
+          "seed": 5,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/extraction_on_favoritism_on",
+          "seed": 5,
+          "rotation": 2
+        }
+      ],
+      "sha256": "4c81ab43211d9374ebd5745c00cc0b9da0139fc5546d9863053768a802574ddd"
+    },
+    {
+      "filename": "resistance_v08_extraction_abundant_seed06_part00.json.gz",
+      "panel": "extraction",
+      "environment": "abundant",
+      "seed": 6,
+      "part": 0,
+      "world_runs": 12,
+      "compressed_bytes": 7000150,
+      "runs": [
+        {
+          "condition_id": "abundant/extraction_off_favoritism_off",
+          "seed": 6,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/extraction_off_favoritism_off",
+          "seed": 6,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/extraction_off_favoritism_off",
+          "seed": 6,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/extraction_off_favoritism_on",
+          "seed": 6,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/extraction_off_favoritism_on",
+          "seed": 6,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/extraction_off_favoritism_on",
+          "seed": 6,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/extraction_on_favoritism_off",
+          "seed": 6,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/extraction_on_favoritism_off",
+          "seed": 6,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/extraction_on_favoritism_off",
+          "seed": 6,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/extraction_on_favoritism_on",
+          "seed": 6,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/extraction_on_favoritism_on",
+          "seed": 6,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/extraction_on_favoritism_on",
+          "seed": 6,
+          "rotation": 2
+        }
+      ],
+      "sha256": "38f60ec5b8f6f21a5182d42ecf0cc350dd7498132cd70e1ff2ac7f6c0db23e1f"
+    },
+    {
+      "filename": "resistance_v08_extraction_abundant_seed07_part00.json.gz",
+      "panel": "extraction",
+      "environment": "abundant",
+      "seed": 7,
+      "part": 0,
+      "world_runs": 12,
+      "compressed_bytes": 8553823,
+      "runs": [
+        {
+          "condition_id": "abundant/extraction_off_favoritism_off",
+          "seed": 7,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/extraction_off_favoritism_off",
+          "seed": 7,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/extraction_off_favoritism_off",
+          "seed": 7,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/extraction_off_favoritism_on",
+          "seed": 7,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/extraction_off_favoritism_on",
+          "seed": 7,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/extraction_off_favoritism_on",
+          "seed": 7,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/extraction_on_favoritism_off",
+          "seed": 7,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/extraction_on_favoritism_off",
+          "seed": 7,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/extraction_on_favoritism_off",
+          "seed": 7,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/extraction_on_favoritism_on",
+          "seed": 7,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/extraction_on_favoritism_on",
+          "seed": 7,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/extraction_on_favoritism_on",
+          "seed": 7,
+          "rotation": 2
+        }
+      ],
+      "sha256": "d01e3bb49cb2758fd9bc0ef94474331f9fea13e0a777218d309b2909f520f147"
+    },
+    {
+      "filename": "resistance_v08_extraction_constrained_seed00_part00.json.gz",
+      "panel": "extraction",
+      "environment": "constrained",
+      "seed": 0,
+      "part": 0,
+      "world_runs": 12,
+      "compressed_bytes": 2661897,
+      "runs": [
+        {
+          "condition_id": "constrained/extraction_off_favoritism_off",
+          "seed": 0,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/extraction_off_favoritism_off",
+          "seed": 0,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/extraction_off_favoritism_off",
+          "seed": 0,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/extraction_off_favoritism_on",
+          "seed": 0,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/extraction_off_favoritism_on",
+          "seed": 0,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/extraction_off_favoritism_on",
+          "seed": 0,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/extraction_on_favoritism_off",
+          "seed": 0,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/extraction_on_favoritism_off",
+          "seed": 0,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/extraction_on_favoritism_off",
+          "seed": 0,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/extraction_on_favoritism_on",
+          "seed": 0,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/extraction_on_favoritism_on",
+          "seed": 0,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/extraction_on_favoritism_on",
+          "seed": 0,
+          "rotation": 2
+        }
+      ],
+      "sha256": "9d0970ae178dd6dc714f2a2abc045ded56496fcc856604b9386cd8194837799d"
+    },
+    {
+      "filename": "resistance_v08_extraction_constrained_seed01_part00.json.gz",
+      "panel": "extraction",
+      "environment": "constrained",
+      "seed": 1,
+      "part": 0,
+      "world_runs": 12,
+      "compressed_bytes": 2454752,
+      "runs": [
+        {
+          "condition_id": "constrained/extraction_off_favoritism_off",
+          "seed": 1,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/extraction_off_favoritism_off",
+          "seed": 1,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/extraction_off_favoritism_off",
+          "seed": 1,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/extraction_off_favoritism_on",
+          "seed": 1,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/extraction_off_favoritism_on",
+          "seed": 1,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/extraction_off_favoritism_on",
+          "seed": 1,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/extraction_on_favoritism_off",
+          "seed": 1,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/extraction_on_favoritism_off",
+          "seed": 1,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/extraction_on_favoritism_off",
+          "seed": 1,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/extraction_on_favoritism_on",
+          "seed": 1,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/extraction_on_favoritism_on",
+          "seed": 1,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/extraction_on_favoritism_on",
+          "seed": 1,
+          "rotation": 2
+        }
+      ],
+      "sha256": "db304dbb3fb3871218eb21f4c0494e7435fcd7124562be6df6f3df8a833ab07c"
+    },
+    {
+      "filename": "resistance_v08_extraction_constrained_seed02_part00.json.gz",
+      "panel": "extraction",
+      "environment": "constrained",
+      "seed": 2,
+      "part": 0,
+      "world_runs": 12,
+      "compressed_bytes": 2657219,
+      "runs": [
+        {
+          "condition_id": "constrained/extraction_off_favoritism_off",
+          "seed": 2,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/extraction_off_favoritism_off",
+          "seed": 2,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/extraction_off_favoritism_off",
+          "seed": 2,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/extraction_off_favoritism_on",
+          "seed": 2,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/extraction_off_favoritism_on",
+          "seed": 2,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/extraction_off_favoritism_on",
+          "seed": 2,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/extraction_on_favoritism_off",
+          "seed": 2,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/extraction_on_favoritism_off",
+          "seed": 2,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/extraction_on_favoritism_off",
+          "seed": 2,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/extraction_on_favoritism_on",
+          "seed": 2,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/extraction_on_favoritism_on",
+          "seed": 2,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/extraction_on_favoritism_on",
+          "seed": 2,
+          "rotation": 2
+        }
+      ],
+      "sha256": "8caf0a085eaf49fb00d826c14850f08310ea325a9af5fbbddbfab925f5e7b523"
+    },
+    {
+      "filename": "resistance_v08_extraction_constrained_seed03_part00.json.gz",
+      "panel": "extraction",
+      "environment": "constrained",
+      "seed": 3,
+      "part": 0,
+      "world_runs": 12,
+      "compressed_bytes": 2624638,
+      "runs": [
+        {
+          "condition_id": "constrained/extraction_off_favoritism_off",
+          "seed": 3,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/extraction_off_favoritism_off",
+          "seed": 3,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/extraction_off_favoritism_off",
+          "seed": 3,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/extraction_off_favoritism_on",
+          "seed": 3,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/extraction_off_favoritism_on",
+          "seed": 3,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/extraction_off_favoritism_on",
+          "seed": 3,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/extraction_on_favoritism_off",
+          "seed": 3,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/extraction_on_favoritism_off",
+          "seed": 3,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/extraction_on_favoritism_off",
+          "seed": 3,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/extraction_on_favoritism_on",
+          "seed": 3,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/extraction_on_favoritism_on",
+          "seed": 3,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/extraction_on_favoritism_on",
+          "seed": 3,
+          "rotation": 2
+        }
+      ],
+      "sha256": "06c6072a1b3bb8415a0db104538838f0eaa02184d7a3e8c95f4658e2648698af"
+    },
+    {
+      "filename": "resistance_v08_extraction_constrained_seed04_part00.json.gz",
+      "panel": "extraction",
+      "environment": "constrained",
+      "seed": 4,
+      "part": 0,
+      "world_runs": 12,
+      "compressed_bytes": 2816449,
+      "runs": [
+        {
+          "condition_id": "constrained/extraction_off_favoritism_off",
+          "seed": 4,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/extraction_off_favoritism_off",
+          "seed": 4,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/extraction_off_favoritism_off",
+          "seed": 4,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/extraction_off_favoritism_on",
+          "seed": 4,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/extraction_off_favoritism_on",
+          "seed": 4,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/extraction_off_favoritism_on",
+          "seed": 4,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/extraction_on_favoritism_off",
+          "seed": 4,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/extraction_on_favoritism_off",
+          "seed": 4,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/extraction_on_favoritism_off",
+          "seed": 4,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/extraction_on_favoritism_on",
+          "seed": 4,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/extraction_on_favoritism_on",
+          "seed": 4,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/extraction_on_favoritism_on",
+          "seed": 4,
+          "rotation": 2
+        }
+      ],
+      "sha256": "14f3f0b0e9d18dcc623e9ebf5e80f066bc173fb726a1dd5bf80dd01951ee047f"
+    },
+    {
+      "filename": "resistance_v08_extraction_constrained_seed05_part00.json.gz",
+      "panel": "extraction",
+      "environment": "constrained",
+      "seed": 5,
+      "part": 0,
+      "world_runs": 12,
+      "compressed_bytes": 2982145,
+      "runs": [
+        {
+          "condition_id": "constrained/extraction_off_favoritism_off",
+          "seed": 5,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/extraction_off_favoritism_off",
+          "seed": 5,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/extraction_off_favoritism_off",
+          "seed": 5,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/extraction_off_favoritism_on",
+          "seed": 5,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/extraction_off_favoritism_on",
+          "seed": 5,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/extraction_off_favoritism_on",
+          "seed": 5,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/extraction_on_favoritism_off",
+          "seed": 5,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/extraction_on_favoritism_off",
+          "seed": 5,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/extraction_on_favoritism_off",
+          "seed": 5,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/extraction_on_favoritism_on",
+          "seed": 5,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/extraction_on_favoritism_on",
+          "seed": 5,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/extraction_on_favoritism_on",
+          "seed": 5,
+          "rotation": 2
+        }
+      ],
+      "sha256": "97e1abc2a11b0956e6cf4920d3140846749146fa3a8a8c45af8b03f9a8d8d8c9"
+    },
+    {
+      "filename": "resistance_v08_extraction_constrained_seed06_part00.json.gz",
+      "panel": "extraction",
+      "environment": "constrained",
+      "seed": 6,
+      "part": 0,
+      "world_runs": 12,
+      "compressed_bytes": 2146789,
+      "runs": [
+        {
+          "condition_id": "constrained/extraction_off_favoritism_off",
+          "seed": 6,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/extraction_off_favoritism_off",
+          "seed": 6,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/extraction_off_favoritism_off",
+          "seed": 6,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/extraction_off_favoritism_on",
+          "seed": 6,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/extraction_off_favoritism_on",
+          "seed": 6,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/extraction_off_favoritism_on",
+          "seed": 6,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/extraction_on_favoritism_off",
+          "seed": 6,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/extraction_on_favoritism_off",
+          "seed": 6,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/extraction_on_favoritism_off",
+          "seed": 6,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/extraction_on_favoritism_on",
+          "seed": 6,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/extraction_on_favoritism_on",
+          "seed": 6,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/extraction_on_favoritism_on",
+          "seed": 6,
+          "rotation": 2
+        }
+      ],
+      "sha256": "89d242f69b41316265e35c621beda86886d5b9668736b550bd2aa72853369826"
+    },
+    {
+      "filename": "resistance_v08_extraction_constrained_seed07_part00.json.gz",
+      "panel": "extraction",
+      "environment": "constrained",
+      "seed": 7,
+      "part": 0,
+      "world_runs": 12,
+      "compressed_bytes": 3080701,
+      "runs": [
+        {
+          "condition_id": "constrained/extraction_off_favoritism_off",
+          "seed": 7,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/extraction_off_favoritism_off",
+          "seed": 7,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/extraction_off_favoritism_off",
+          "seed": 7,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/extraction_off_favoritism_on",
+          "seed": 7,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/extraction_off_favoritism_on",
+          "seed": 7,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/extraction_off_favoritism_on",
+          "seed": 7,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/extraction_on_favoritism_off",
+          "seed": 7,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/extraction_on_favoritism_off",
+          "seed": 7,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/extraction_on_favoritism_off",
+          "seed": 7,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/extraction_on_favoritism_on",
+          "seed": 7,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/extraction_on_favoritism_on",
+          "seed": 7,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/extraction_on_favoritism_on",
+          "seed": 7,
+          "rotation": 2
+        }
+      ],
+      "sha256": "cf96564bb7f90fad0e9cd628c8948a63e708baf54fb8df0dca682938d63bdecb"
+    },
+    {
+      "filename": "resistance_v08_extraction_scarce_seed00_part00.json.gz",
+      "panel": "extraction",
+      "environment": "scarce",
+      "seed": 0,
+      "part": 0,
+      "world_runs": 12,
+      "compressed_bytes": 493700,
+      "runs": [
+        {
+          "condition_id": "scarce/extraction_off_favoritism_off",
+          "seed": 0,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/extraction_off_favoritism_off",
+          "seed": 0,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/extraction_off_favoritism_off",
+          "seed": 0,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/extraction_off_favoritism_on",
+          "seed": 0,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/extraction_off_favoritism_on",
+          "seed": 0,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/extraction_off_favoritism_on",
+          "seed": 0,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/extraction_on_favoritism_off",
+          "seed": 0,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/extraction_on_favoritism_off",
+          "seed": 0,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/extraction_on_favoritism_off",
+          "seed": 0,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/extraction_on_favoritism_on",
+          "seed": 0,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/extraction_on_favoritism_on",
+          "seed": 0,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/extraction_on_favoritism_on",
+          "seed": 0,
+          "rotation": 2
+        }
+      ],
+      "sha256": "66865cd5d98c4426c59dea8cb7c3a097d167bf56a896b6f83b358c9826d871f0"
+    },
+    {
+      "filename": "resistance_v08_extraction_scarce_seed01_part00.json.gz",
+      "panel": "extraction",
+      "environment": "scarce",
+      "seed": 1,
+      "part": 0,
+      "world_runs": 12,
+      "compressed_bytes": 502150,
+      "runs": [
+        {
+          "condition_id": "scarce/extraction_off_favoritism_off",
+          "seed": 1,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/extraction_off_favoritism_off",
+          "seed": 1,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/extraction_off_favoritism_off",
+          "seed": 1,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/extraction_off_favoritism_on",
+          "seed": 1,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/extraction_off_favoritism_on",
+          "seed": 1,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/extraction_off_favoritism_on",
+          "seed": 1,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/extraction_on_favoritism_off",
+          "seed": 1,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/extraction_on_favoritism_off",
+          "seed": 1,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/extraction_on_favoritism_off",
+          "seed": 1,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/extraction_on_favoritism_on",
+          "seed": 1,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/extraction_on_favoritism_on",
+          "seed": 1,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/extraction_on_favoritism_on",
+          "seed": 1,
+          "rotation": 2
+        }
+      ],
+      "sha256": "1a6b843851c24c00a0076e909c6eef7b767b454acd598c78b3b1a69b97a68601"
+    },
+    {
+      "filename": "resistance_v08_extraction_scarce_seed02_part00.json.gz",
+      "panel": "extraction",
+      "environment": "scarce",
+      "seed": 2,
+      "part": 0,
+      "world_runs": 12,
+      "compressed_bytes": 481580,
+      "runs": [
+        {
+          "condition_id": "scarce/extraction_off_favoritism_off",
+          "seed": 2,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/extraction_off_favoritism_off",
+          "seed": 2,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/extraction_off_favoritism_off",
+          "seed": 2,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/extraction_off_favoritism_on",
+          "seed": 2,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/extraction_off_favoritism_on",
+          "seed": 2,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/extraction_off_favoritism_on",
+          "seed": 2,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/extraction_on_favoritism_off",
+          "seed": 2,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/extraction_on_favoritism_off",
+          "seed": 2,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/extraction_on_favoritism_off",
+          "seed": 2,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/extraction_on_favoritism_on",
+          "seed": 2,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/extraction_on_favoritism_on",
+          "seed": 2,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/extraction_on_favoritism_on",
+          "seed": 2,
+          "rotation": 2
+        }
+      ],
+      "sha256": "ed46b4414da32fd88750243b5ec36bb6d91425bcbd6a3ab20cbb15d548835756"
+    },
+    {
+      "filename": "resistance_v08_extraction_scarce_seed03_part00.json.gz",
+      "panel": "extraction",
+      "environment": "scarce",
+      "seed": 3,
+      "part": 0,
+      "world_runs": 12,
+      "compressed_bytes": 487704,
+      "runs": [
+        {
+          "condition_id": "scarce/extraction_off_favoritism_off",
+          "seed": 3,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/extraction_off_favoritism_off",
+          "seed": 3,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/extraction_off_favoritism_off",
+          "seed": 3,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/extraction_off_favoritism_on",
+          "seed": 3,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/extraction_off_favoritism_on",
+          "seed": 3,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/extraction_off_favoritism_on",
+          "seed": 3,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/extraction_on_favoritism_off",
+          "seed": 3,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/extraction_on_favoritism_off",
+          "seed": 3,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/extraction_on_favoritism_off",
+          "seed": 3,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/extraction_on_favoritism_on",
+          "seed": 3,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/extraction_on_favoritism_on",
+          "seed": 3,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/extraction_on_favoritism_on",
+          "seed": 3,
+          "rotation": 2
+        }
+      ],
+      "sha256": "04aeabae9ac58f2f6b4d28d47bc5e40971ec82478b03a696feaaf4e0f0953248"
+    },
+    {
+      "filename": "resistance_v08_extraction_scarce_seed04_part00.json.gz",
+      "panel": "extraction",
+      "environment": "scarce",
+      "seed": 4,
+      "part": 0,
+      "world_runs": 12,
+      "compressed_bytes": 492928,
+      "runs": [
+        {
+          "condition_id": "scarce/extraction_off_favoritism_off",
+          "seed": 4,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/extraction_off_favoritism_off",
+          "seed": 4,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/extraction_off_favoritism_off",
+          "seed": 4,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/extraction_off_favoritism_on",
+          "seed": 4,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/extraction_off_favoritism_on",
+          "seed": 4,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/extraction_off_favoritism_on",
+          "seed": 4,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/extraction_on_favoritism_off",
+          "seed": 4,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/extraction_on_favoritism_off",
+          "seed": 4,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/extraction_on_favoritism_off",
+          "seed": 4,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/extraction_on_favoritism_on",
+          "seed": 4,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/extraction_on_favoritism_on",
+          "seed": 4,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/extraction_on_favoritism_on",
+          "seed": 4,
+          "rotation": 2
+        }
+      ],
+      "sha256": "f935e0e631709e091560c3435d3ad4409d0f823b6f9b560a43fa53ce15db448c"
+    },
+    {
+      "filename": "resistance_v08_extraction_scarce_seed05_part00.json.gz",
+      "panel": "extraction",
+      "environment": "scarce",
+      "seed": 5,
+      "part": 0,
+      "world_runs": 12,
+      "compressed_bytes": 490522,
+      "runs": [
+        {
+          "condition_id": "scarce/extraction_off_favoritism_off",
+          "seed": 5,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/extraction_off_favoritism_off",
+          "seed": 5,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/extraction_off_favoritism_off",
+          "seed": 5,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/extraction_off_favoritism_on",
+          "seed": 5,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/extraction_off_favoritism_on",
+          "seed": 5,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/extraction_off_favoritism_on",
+          "seed": 5,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/extraction_on_favoritism_off",
+          "seed": 5,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/extraction_on_favoritism_off",
+          "seed": 5,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/extraction_on_favoritism_off",
+          "seed": 5,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/extraction_on_favoritism_on",
+          "seed": 5,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/extraction_on_favoritism_on",
+          "seed": 5,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/extraction_on_favoritism_on",
+          "seed": 5,
+          "rotation": 2
+        }
+      ],
+      "sha256": "751381d6823a0057fbed132eccad8b84b8688281d4499f0666c2ed5d1b14df82"
+    },
+    {
+      "filename": "resistance_v08_extraction_scarce_seed06_part00.json.gz",
+      "panel": "extraction",
+      "environment": "scarce",
+      "seed": 6,
+      "part": 0,
+      "world_runs": 12,
+      "compressed_bytes": 499561,
+      "runs": [
+        {
+          "condition_id": "scarce/extraction_off_favoritism_off",
+          "seed": 6,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/extraction_off_favoritism_off",
+          "seed": 6,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/extraction_off_favoritism_off",
+          "seed": 6,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/extraction_off_favoritism_on",
+          "seed": 6,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/extraction_off_favoritism_on",
+          "seed": 6,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/extraction_off_favoritism_on",
+          "seed": 6,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/extraction_on_favoritism_off",
+          "seed": 6,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/extraction_on_favoritism_off",
+          "seed": 6,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/extraction_on_favoritism_off",
+          "seed": 6,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/extraction_on_favoritism_on",
+          "seed": 6,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/extraction_on_favoritism_on",
+          "seed": 6,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/extraction_on_favoritism_on",
+          "seed": 6,
+          "rotation": 2
+        }
+      ],
+      "sha256": "6bb971eea614e0db201a9aa8b1b626b1ecfa3492266fb1a6644b2a9b998247ed"
+    },
+    {
+      "filename": "resistance_v08_extraction_scarce_seed07_part00.json.gz",
+      "panel": "extraction",
+      "environment": "scarce",
+      "seed": 7,
+      "part": 0,
+      "world_runs": 12,
+      "compressed_bytes": 480026,
+      "runs": [
+        {
+          "condition_id": "scarce/extraction_off_favoritism_off",
+          "seed": 7,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/extraction_off_favoritism_off",
+          "seed": 7,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/extraction_off_favoritism_off",
+          "seed": 7,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/extraction_off_favoritism_on",
+          "seed": 7,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/extraction_off_favoritism_on",
+          "seed": 7,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/extraction_off_favoritism_on",
+          "seed": 7,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/extraction_on_favoritism_off",
+          "seed": 7,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/extraction_on_favoritism_off",
+          "seed": 7,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/extraction_on_favoritism_off",
+          "seed": 7,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/extraction_on_favoritism_on",
+          "seed": 7,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/extraction_on_favoritism_on",
+          "seed": 7,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/extraction_on_favoritism_on",
+          "seed": 7,
+          "rotation": 2
+        }
+      ],
+      "sha256": "a545adf79dbb964769667a1c354d4e4a3759d724ff20228d22e03e641292831b"
+    },
+    {
+      "filename": "resistance_v08_collective_action_abundant_seed00_part00.json.gz",
+      "panel": "collective_action",
+      "environment": "abundant",
+      "seed": 0,
+      "part": 0,
+      "world_runs": 12,
+      "compressed_bytes": 9298705,
+      "runs": [
+        {
+          "condition_id": "abundant/coordination_bridged_security_off",
+          "seed": 0,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/coordination_bridged_security_off",
+          "seed": 0,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/coordination_bridged_security_off",
+          "seed": 0,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/coordination_bridged_security_on",
+          "seed": 0,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/coordination_bridged_security_on",
+          "seed": 0,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/coordination_bridged_security_on",
+          "seed": 0,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/coordination_local_security_off",
+          "seed": 0,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/coordination_local_security_off",
+          "seed": 0,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/coordination_local_security_off",
+          "seed": 0,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/coordination_local_security_on",
+          "seed": 0,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/coordination_local_security_on",
+          "seed": 0,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/coordination_local_security_on",
+          "seed": 0,
+          "rotation": 2
+        }
+      ],
+      "sha256": "2c498ad1992cb1eee01598f6f636a3b005defd96f0108ca297bfff5f32dd688f"
+    },
+    {
+      "filename": "resistance_v08_collective_action_abundant_seed01_part00.json.gz",
+      "panel": "collective_action",
+      "environment": "abundant",
+      "seed": 1,
+      "part": 0,
+      "world_runs": 12,
+      "compressed_bytes": 8539148,
+      "runs": [
+        {
+          "condition_id": "abundant/coordination_bridged_security_off",
+          "seed": 1,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/coordination_bridged_security_off",
+          "seed": 1,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/coordination_bridged_security_off",
+          "seed": 1,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/coordination_bridged_security_on",
+          "seed": 1,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/coordination_bridged_security_on",
+          "seed": 1,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/coordination_bridged_security_on",
+          "seed": 1,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/coordination_local_security_off",
+          "seed": 1,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/coordination_local_security_off",
+          "seed": 1,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/coordination_local_security_off",
+          "seed": 1,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/coordination_local_security_on",
+          "seed": 1,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/coordination_local_security_on",
+          "seed": 1,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/coordination_local_security_on",
+          "seed": 1,
+          "rotation": 2
+        }
+      ],
+      "sha256": "019833d6251787cd7fc919e4ddc82682d73f6f2cadaf0806c452e713a8afaef8"
+    },
+    {
+      "filename": "resistance_v08_collective_action_abundant_seed02_part00.json.gz",
+      "panel": "collective_action",
+      "environment": "abundant",
+      "seed": 2,
+      "part": 0,
+      "world_runs": 12,
+      "compressed_bytes": 8619681,
+      "runs": [
+        {
+          "condition_id": "abundant/coordination_bridged_security_off",
+          "seed": 2,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/coordination_bridged_security_off",
+          "seed": 2,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/coordination_bridged_security_off",
+          "seed": 2,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/coordination_bridged_security_on",
+          "seed": 2,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/coordination_bridged_security_on",
+          "seed": 2,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/coordination_bridged_security_on",
+          "seed": 2,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/coordination_local_security_off",
+          "seed": 2,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/coordination_local_security_off",
+          "seed": 2,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/coordination_local_security_off",
+          "seed": 2,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/coordination_local_security_on",
+          "seed": 2,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/coordination_local_security_on",
+          "seed": 2,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/coordination_local_security_on",
+          "seed": 2,
+          "rotation": 2
+        }
+      ],
+      "sha256": "edd236abe886c16a4dbf999b80ecc1b69f9687bc59581801591d15921a95784b"
+    },
+    {
+      "filename": "resistance_v08_collective_action_abundant_seed03_part00.json.gz",
+      "panel": "collective_action",
+      "environment": "abundant",
+      "seed": 3,
+      "part": 0,
+      "world_runs": 12,
+      "compressed_bytes": 8635819,
+      "runs": [
+        {
+          "condition_id": "abundant/coordination_bridged_security_off",
+          "seed": 3,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/coordination_bridged_security_off",
+          "seed": 3,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/coordination_bridged_security_off",
+          "seed": 3,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/coordination_bridged_security_on",
+          "seed": 3,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/coordination_bridged_security_on",
+          "seed": 3,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/coordination_bridged_security_on",
+          "seed": 3,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/coordination_local_security_off",
+          "seed": 3,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/coordination_local_security_off",
+          "seed": 3,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/coordination_local_security_off",
+          "seed": 3,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/coordination_local_security_on",
+          "seed": 3,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/coordination_local_security_on",
+          "seed": 3,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/coordination_local_security_on",
+          "seed": 3,
+          "rotation": 2
+        }
+      ],
+      "sha256": "64690e98762d010cbc98d248343236bc5379734f9a9cb553fcddfe918e3b33ef"
+    },
+    {
+      "filename": "resistance_v08_collective_action_abundant_seed04_part00.json.gz",
+      "panel": "collective_action",
+      "environment": "abundant",
+      "seed": 4,
+      "part": 0,
+      "world_runs": 12,
+      "compressed_bytes": 8362966,
+      "runs": [
+        {
+          "condition_id": "abundant/coordination_bridged_security_off",
+          "seed": 4,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/coordination_bridged_security_off",
+          "seed": 4,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/coordination_bridged_security_off",
+          "seed": 4,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/coordination_bridged_security_on",
+          "seed": 4,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/coordination_bridged_security_on",
+          "seed": 4,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/coordination_bridged_security_on",
+          "seed": 4,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/coordination_local_security_off",
+          "seed": 4,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/coordination_local_security_off",
+          "seed": 4,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/coordination_local_security_off",
+          "seed": 4,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/coordination_local_security_on",
+          "seed": 4,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/coordination_local_security_on",
+          "seed": 4,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/coordination_local_security_on",
+          "seed": 4,
+          "rotation": 2
+        }
+      ],
+      "sha256": "2aaa3518894061318b1061b70d2488c74c8e6ee32cdb0f64718199ab06348319"
+    },
+    {
+      "filename": "resistance_v08_collective_action_abundant_seed05_part00.json.gz",
+      "panel": "collective_action",
+      "environment": "abundant",
+      "seed": 5,
+      "part": 0,
+      "world_runs": 12,
+      "compressed_bytes": 8903284,
+      "runs": [
+        {
+          "condition_id": "abundant/coordination_bridged_security_off",
+          "seed": 5,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/coordination_bridged_security_off",
+          "seed": 5,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/coordination_bridged_security_off",
+          "seed": 5,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/coordination_bridged_security_on",
+          "seed": 5,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/coordination_bridged_security_on",
+          "seed": 5,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/coordination_bridged_security_on",
+          "seed": 5,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/coordination_local_security_off",
+          "seed": 5,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/coordination_local_security_off",
+          "seed": 5,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/coordination_local_security_off",
+          "seed": 5,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/coordination_local_security_on",
+          "seed": 5,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/coordination_local_security_on",
+          "seed": 5,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/coordination_local_security_on",
+          "seed": 5,
+          "rotation": 2
+        }
+      ],
+      "sha256": "35b1a44a14525808038fce901d97e4d69de35d523c5243c9f29234ac8207d337"
+    },
+    {
+      "filename": "resistance_v08_collective_action_abundant_seed06_part00.json.gz",
+      "panel": "collective_action",
+      "environment": "abundant",
+      "seed": 6,
+      "part": 0,
+      "world_runs": 12,
+      "compressed_bytes": 7252844,
+      "runs": [
+        {
+          "condition_id": "abundant/coordination_bridged_security_off",
+          "seed": 6,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/coordination_bridged_security_off",
+          "seed": 6,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/coordination_bridged_security_off",
+          "seed": 6,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/coordination_bridged_security_on",
+          "seed": 6,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/coordination_bridged_security_on",
+          "seed": 6,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/coordination_bridged_security_on",
+          "seed": 6,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/coordination_local_security_off",
+          "seed": 6,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/coordination_local_security_off",
+          "seed": 6,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/coordination_local_security_off",
+          "seed": 6,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/coordination_local_security_on",
+          "seed": 6,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/coordination_local_security_on",
+          "seed": 6,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/coordination_local_security_on",
+          "seed": 6,
+          "rotation": 2
+        }
+      ],
+      "sha256": "0f2c9c219505cb807a52c97c3e41e0ca5f3b0877b585a71fca8c8c434451edab"
+    },
+    {
+      "filename": "resistance_v08_collective_action_abundant_seed07_part00.json.gz",
+      "panel": "collective_action",
+      "environment": "abundant",
+      "seed": 7,
+      "part": 0,
+      "world_runs": 12,
+      "compressed_bytes": 8257828,
+      "runs": [
+        {
+          "condition_id": "abundant/coordination_bridged_security_off",
+          "seed": 7,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/coordination_bridged_security_off",
+          "seed": 7,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/coordination_bridged_security_off",
+          "seed": 7,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/coordination_bridged_security_on",
+          "seed": 7,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/coordination_bridged_security_on",
+          "seed": 7,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/coordination_bridged_security_on",
+          "seed": 7,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/coordination_local_security_off",
+          "seed": 7,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/coordination_local_security_off",
+          "seed": 7,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/coordination_local_security_off",
+          "seed": 7,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/coordination_local_security_on",
+          "seed": 7,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/coordination_local_security_on",
+          "seed": 7,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/coordination_local_security_on",
+          "seed": 7,
+          "rotation": 2
+        }
+      ],
+      "sha256": "6c4051877f0db50d2b14cb370f9388fc214080785afe6f332c821f384866ca97"
+    },
+    {
+      "filename": "resistance_v08_collective_action_constrained_seed00_part00.json.gz",
+      "panel": "collective_action",
+      "environment": "constrained",
+      "seed": 0,
+      "part": 0,
+      "world_runs": 12,
+      "compressed_bytes": 2531316,
+      "runs": [
+        {
+          "condition_id": "constrained/coordination_bridged_security_off",
+          "seed": 0,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/coordination_bridged_security_off",
+          "seed": 0,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/coordination_bridged_security_off",
+          "seed": 0,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/coordination_bridged_security_on",
+          "seed": 0,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/coordination_bridged_security_on",
+          "seed": 0,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/coordination_bridged_security_on",
+          "seed": 0,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/coordination_local_security_off",
+          "seed": 0,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/coordination_local_security_off",
+          "seed": 0,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/coordination_local_security_off",
+          "seed": 0,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/coordination_local_security_on",
+          "seed": 0,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/coordination_local_security_on",
+          "seed": 0,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/coordination_local_security_on",
+          "seed": 0,
+          "rotation": 2
+        }
+      ],
+      "sha256": "1b9b198b655c3305df09b210f4f27f911cdc4cef84c7e2ffafafb5d1fe2f3cb3"
+    },
+    {
+      "filename": "resistance_v08_collective_action_constrained_seed01_part00.json.gz",
+      "panel": "collective_action",
+      "environment": "constrained",
+      "seed": 1,
+      "part": 0,
+      "world_runs": 12,
+      "compressed_bytes": 3133320,
+      "runs": [
+        {
+          "condition_id": "constrained/coordination_bridged_security_off",
+          "seed": 1,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/coordination_bridged_security_off",
+          "seed": 1,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/coordination_bridged_security_off",
+          "seed": 1,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/coordination_bridged_security_on",
+          "seed": 1,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/coordination_bridged_security_on",
+          "seed": 1,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/coordination_bridged_security_on",
+          "seed": 1,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/coordination_local_security_off",
+          "seed": 1,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/coordination_local_security_off",
+          "seed": 1,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/coordination_local_security_off",
+          "seed": 1,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/coordination_local_security_on",
+          "seed": 1,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/coordination_local_security_on",
+          "seed": 1,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/coordination_local_security_on",
+          "seed": 1,
+          "rotation": 2
+        }
+      ],
+      "sha256": "923618e4062c1b89aadc75af5bb02996fe1a0194567b9eceb4a05ec30fdf2ac9"
+    },
+    {
+      "filename": "resistance_v08_collective_action_constrained_seed02_part00.json.gz",
+      "panel": "collective_action",
+      "environment": "constrained",
+      "seed": 2,
+      "part": 0,
+      "world_runs": 12,
+      "compressed_bytes": 2988437,
+      "runs": [
+        {
+          "condition_id": "constrained/coordination_bridged_security_off",
+          "seed": 2,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/coordination_bridged_security_off",
+          "seed": 2,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/coordination_bridged_security_off",
+          "seed": 2,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/coordination_bridged_security_on",
+          "seed": 2,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/coordination_bridged_security_on",
+          "seed": 2,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/coordination_bridged_security_on",
+          "seed": 2,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/coordination_local_security_off",
+          "seed": 2,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/coordination_local_security_off",
+          "seed": 2,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/coordination_local_security_off",
+          "seed": 2,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/coordination_local_security_on",
+          "seed": 2,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/coordination_local_security_on",
+          "seed": 2,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/coordination_local_security_on",
+          "seed": 2,
+          "rotation": 2
+        }
+      ],
+      "sha256": "78ace1fa257abdf6be9c4cf419c9e7b24b9f51f3071d8d809d899d2ef620cce4"
+    },
+    {
+      "filename": "resistance_v08_collective_action_constrained_seed03_part00.json.gz",
+      "panel": "collective_action",
+      "environment": "constrained",
+      "seed": 3,
+      "part": 0,
+      "world_runs": 12,
+      "compressed_bytes": 2213796,
+      "runs": [
+        {
+          "condition_id": "constrained/coordination_bridged_security_off",
+          "seed": 3,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/coordination_bridged_security_off",
+          "seed": 3,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/coordination_bridged_security_off",
+          "seed": 3,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/coordination_bridged_security_on",
+          "seed": 3,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/coordination_bridged_security_on",
+          "seed": 3,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/coordination_bridged_security_on",
+          "seed": 3,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/coordination_local_security_off",
+          "seed": 3,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/coordination_local_security_off",
+          "seed": 3,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/coordination_local_security_off",
+          "seed": 3,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/coordination_local_security_on",
+          "seed": 3,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/coordination_local_security_on",
+          "seed": 3,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/coordination_local_security_on",
+          "seed": 3,
+          "rotation": 2
+        }
+      ],
+      "sha256": "899df4e60d9fcdc21daee3c46df6957e03a3cca7cedb5973e84937647ecb25b1"
+    },
+    {
+      "filename": "resistance_v08_collective_action_constrained_seed04_part00.json.gz",
+      "panel": "collective_action",
+      "environment": "constrained",
+      "seed": 4,
+      "part": 0,
+      "world_runs": 12,
+      "compressed_bytes": 2774817,
+      "runs": [
+        {
+          "condition_id": "constrained/coordination_bridged_security_off",
+          "seed": 4,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/coordination_bridged_security_off",
+          "seed": 4,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/coordination_bridged_security_off",
+          "seed": 4,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/coordination_bridged_security_on",
+          "seed": 4,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/coordination_bridged_security_on",
+          "seed": 4,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/coordination_bridged_security_on",
+          "seed": 4,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/coordination_local_security_off",
+          "seed": 4,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/coordination_local_security_off",
+          "seed": 4,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/coordination_local_security_off",
+          "seed": 4,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/coordination_local_security_on",
+          "seed": 4,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/coordination_local_security_on",
+          "seed": 4,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/coordination_local_security_on",
+          "seed": 4,
+          "rotation": 2
+        }
+      ],
+      "sha256": "c31968aa7ce64a40f0a7af3bb7f26f5c4f406107623b1cc1618c702dc9bd2830"
+    },
+    {
+      "filename": "resistance_v08_collective_action_constrained_seed05_part00.json.gz",
+      "panel": "collective_action",
+      "environment": "constrained",
+      "seed": 5,
+      "part": 0,
+      "world_runs": 12,
+      "compressed_bytes": 2809988,
+      "runs": [
+        {
+          "condition_id": "constrained/coordination_bridged_security_off",
+          "seed": 5,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/coordination_bridged_security_off",
+          "seed": 5,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/coordination_bridged_security_off",
+          "seed": 5,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/coordination_bridged_security_on",
+          "seed": 5,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/coordination_bridged_security_on",
+          "seed": 5,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/coordination_bridged_security_on",
+          "seed": 5,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/coordination_local_security_off",
+          "seed": 5,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/coordination_local_security_off",
+          "seed": 5,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/coordination_local_security_off",
+          "seed": 5,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/coordination_local_security_on",
+          "seed": 5,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/coordination_local_security_on",
+          "seed": 5,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/coordination_local_security_on",
+          "seed": 5,
+          "rotation": 2
+        }
+      ],
+      "sha256": "6676970732fd8ac2c63b3cfcb68ab04786350b6812f9f599aeb8aeb01afc05ac"
+    },
+    {
+      "filename": "resistance_v08_collective_action_constrained_seed06_part00.json.gz",
+      "panel": "collective_action",
+      "environment": "constrained",
+      "seed": 6,
+      "part": 0,
+      "world_runs": 12,
+      "compressed_bytes": 2699707,
+      "runs": [
+        {
+          "condition_id": "constrained/coordination_bridged_security_off",
+          "seed": 6,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/coordination_bridged_security_off",
+          "seed": 6,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/coordination_bridged_security_off",
+          "seed": 6,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/coordination_bridged_security_on",
+          "seed": 6,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/coordination_bridged_security_on",
+          "seed": 6,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/coordination_bridged_security_on",
+          "seed": 6,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/coordination_local_security_off",
+          "seed": 6,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/coordination_local_security_off",
+          "seed": 6,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/coordination_local_security_off",
+          "seed": 6,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/coordination_local_security_on",
+          "seed": 6,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/coordination_local_security_on",
+          "seed": 6,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/coordination_local_security_on",
+          "seed": 6,
+          "rotation": 2
+        }
+      ],
+      "sha256": "45b842a648fe6334e1f42ca51984feff1815bd03ec39d76dbdc0c39dfe162e74"
+    },
+    {
+      "filename": "resistance_v08_collective_action_constrained_seed07_part00.json.gz",
+      "panel": "collective_action",
+      "environment": "constrained",
+      "seed": 7,
+      "part": 0,
+      "world_runs": 12,
+      "compressed_bytes": 2810178,
+      "runs": [
+        {
+          "condition_id": "constrained/coordination_bridged_security_off",
+          "seed": 7,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/coordination_bridged_security_off",
+          "seed": 7,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/coordination_bridged_security_off",
+          "seed": 7,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/coordination_bridged_security_on",
+          "seed": 7,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/coordination_bridged_security_on",
+          "seed": 7,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/coordination_bridged_security_on",
+          "seed": 7,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/coordination_local_security_off",
+          "seed": 7,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/coordination_local_security_off",
+          "seed": 7,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/coordination_local_security_off",
+          "seed": 7,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/coordination_local_security_on",
+          "seed": 7,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/coordination_local_security_on",
+          "seed": 7,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/coordination_local_security_on",
+          "seed": 7,
+          "rotation": 2
+        }
+      ],
+      "sha256": "81244e93e01614a8441340f447268aebc35da50ffe6f12514ef061e832a8e13c"
+    },
+    {
+      "filename": "resistance_v08_collective_action_scarce_seed00_part00.json.gz",
+      "panel": "collective_action",
+      "environment": "scarce",
+      "seed": 0,
+      "part": 0,
+      "world_runs": 12,
+      "compressed_bytes": 526033,
+      "runs": [
+        {
+          "condition_id": "scarce/coordination_bridged_security_off",
+          "seed": 0,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/coordination_bridged_security_off",
+          "seed": 0,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/coordination_bridged_security_off",
+          "seed": 0,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/coordination_bridged_security_on",
+          "seed": 0,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/coordination_bridged_security_on",
+          "seed": 0,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/coordination_bridged_security_on",
+          "seed": 0,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/coordination_local_security_off",
+          "seed": 0,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/coordination_local_security_off",
+          "seed": 0,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/coordination_local_security_off",
+          "seed": 0,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/coordination_local_security_on",
+          "seed": 0,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/coordination_local_security_on",
+          "seed": 0,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/coordination_local_security_on",
+          "seed": 0,
+          "rotation": 2
+        }
+      ],
+      "sha256": "adbbd5e676cf93759fdae05d4097a51e49a633a33df36fbffdccf97867ffef61"
+    },
+    {
+      "filename": "resistance_v08_collective_action_scarce_seed01_part00.json.gz",
+      "panel": "collective_action",
+      "environment": "scarce",
+      "seed": 1,
+      "part": 0,
+      "world_runs": 12,
+      "compressed_bytes": 518830,
+      "runs": [
+        {
+          "condition_id": "scarce/coordination_bridged_security_off",
+          "seed": 1,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/coordination_bridged_security_off",
+          "seed": 1,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/coordination_bridged_security_off",
+          "seed": 1,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/coordination_bridged_security_on",
+          "seed": 1,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/coordination_bridged_security_on",
+          "seed": 1,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/coordination_bridged_security_on",
+          "seed": 1,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/coordination_local_security_off",
+          "seed": 1,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/coordination_local_security_off",
+          "seed": 1,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/coordination_local_security_off",
+          "seed": 1,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/coordination_local_security_on",
+          "seed": 1,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/coordination_local_security_on",
+          "seed": 1,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/coordination_local_security_on",
+          "seed": 1,
+          "rotation": 2
+        }
+      ],
+      "sha256": "0e478476a79c4d033e326d4ff22a7e4b0f60787994ef77b29e42195441afabd4"
+    },
+    {
+      "filename": "resistance_v08_collective_action_scarce_seed02_part00.json.gz",
+      "panel": "collective_action",
+      "environment": "scarce",
+      "seed": 2,
+      "part": 0,
+      "world_runs": 12,
+      "compressed_bytes": 519456,
+      "runs": [
+        {
+          "condition_id": "scarce/coordination_bridged_security_off",
+          "seed": 2,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/coordination_bridged_security_off",
+          "seed": 2,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/coordination_bridged_security_off",
+          "seed": 2,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/coordination_bridged_security_on",
+          "seed": 2,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/coordination_bridged_security_on",
+          "seed": 2,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/coordination_bridged_security_on",
+          "seed": 2,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/coordination_local_security_off",
+          "seed": 2,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/coordination_local_security_off",
+          "seed": 2,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/coordination_local_security_off",
+          "seed": 2,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/coordination_local_security_on",
+          "seed": 2,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/coordination_local_security_on",
+          "seed": 2,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/coordination_local_security_on",
+          "seed": 2,
+          "rotation": 2
+        }
+      ],
+      "sha256": "125723bc85b5d4308d15ecdd020e1e56b7812b6f84ac125f591e79cbb5bd674c"
+    },
+    {
+      "filename": "resistance_v08_collective_action_scarce_seed03_part00.json.gz",
+      "panel": "collective_action",
+      "environment": "scarce",
+      "seed": 3,
+      "part": 0,
+      "world_runs": 12,
+      "compressed_bytes": 493344,
+      "runs": [
+        {
+          "condition_id": "scarce/coordination_bridged_security_off",
+          "seed": 3,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/coordination_bridged_security_off",
+          "seed": 3,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/coordination_bridged_security_off",
+          "seed": 3,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/coordination_bridged_security_on",
+          "seed": 3,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/coordination_bridged_security_on",
+          "seed": 3,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/coordination_bridged_security_on",
+          "seed": 3,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/coordination_local_security_off",
+          "seed": 3,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/coordination_local_security_off",
+          "seed": 3,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/coordination_local_security_off",
+          "seed": 3,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/coordination_local_security_on",
+          "seed": 3,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/coordination_local_security_on",
+          "seed": 3,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/coordination_local_security_on",
+          "seed": 3,
+          "rotation": 2
+        }
+      ],
+      "sha256": "3379d21c3d9713453a76a3dd0ca8c4c3dc22fbc26f9493444ed804cf7e1893d4"
+    },
+    {
+      "filename": "resistance_v08_collective_action_scarce_seed04_part00.json.gz",
+      "panel": "collective_action",
+      "environment": "scarce",
+      "seed": 4,
+      "part": 0,
+      "world_runs": 12,
+      "compressed_bytes": 509835,
+      "runs": [
+        {
+          "condition_id": "scarce/coordination_bridged_security_off",
+          "seed": 4,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/coordination_bridged_security_off",
+          "seed": 4,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/coordination_bridged_security_off",
+          "seed": 4,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/coordination_bridged_security_on",
+          "seed": 4,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/coordination_bridged_security_on",
+          "seed": 4,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/coordination_bridged_security_on",
+          "seed": 4,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/coordination_local_security_off",
+          "seed": 4,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/coordination_local_security_off",
+          "seed": 4,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/coordination_local_security_off",
+          "seed": 4,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/coordination_local_security_on",
+          "seed": 4,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/coordination_local_security_on",
+          "seed": 4,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/coordination_local_security_on",
+          "seed": 4,
+          "rotation": 2
+        }
+      ],
+      "sha256": "9a39b1d888a533da76b9d6e92ee70d828fe438782313b12f834d069f9cb13531"
+    },
+    {
+      "filename": "resistance_v08_collective_action_scarce_seed05_part00.json.gz",
+      "panel": "collective_action",
+      "environment": "scarce",
+      "seed": 5,
+      "part": 0,
+      "world_runs": 12,
+      "compressed_bytes": 502702,
+      "runs": [
+        {
+          "condition_id": "scarce/coordination_bridged_security_off",
+          "seed": 5,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/coordination_bridged_security_off",
+          "seed": 5,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/coordination_bridged_security_off",
+          "seed": 5,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/coordination_bridged_security_on",
+          "seed": 5,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/coordination_bridged_security_on",
+          "seed": 5,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/coordination_bridged_security_on",
+          "seed": 5,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/coordination_local_security_off",
+          "seed": 5,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/coordination_local_security_off",
+          "seed": 5,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/coordination_local_security_off",
+          "seed": 5,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/coordination_local_security_on",
+          "seed": 5,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/coordination_local_security_on",
+          "seed": 5,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/coordination_local_security_on",
+          "seed": 5,
+          "rotation": 2
+        }
+      ],
+      "sha256": "63b0b89881323e720a635d11ab2e4d63cd7fdba5978566859169603fb99c13f1"
+    },
+    {
+      "filename": "resistance_v08_collective_action_scarce_seed06_part00.json.gz",
+      "panel": "collective_action",
+      "environment": "scarce",
+      "seed": 6,
+      "part": 0,
+      "world_runs": 12,
+      "compressed_bytes": 483178,
+      "runs": [
+        {
+          "condition_id": "scarce/coordination_bridged_security_off",
+          "seed": 6,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/coordination_bridged_security_off",
+          "seed": 6,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/coordination_bridged_security_off",
+          "seed": 6,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/coordination_bridged_security_on",
+          "seed": 6,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/coordination_bridged_security_on",
+          "seed": 6,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/coordination_bridged_security_on",
+          "seed": 6,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/coordination_local_security_off",
+          "seed": 6,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/coordination_local_security_off",
+          "seed": 6,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/coordination_local_security_off",
+          "seed": 6,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/coordination_local_security_on",
+          "seed": 6,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/coordination_local_security_on",
+          "seed": 6,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/coordination_local_security_on",
+          "seed": 6,
+          "rotation": 2
+        }
+      ],
+      "sha256": "44824d5af013b290870a2a9886b2efe7786fe5013b2370332cf23fd4b09674e6"
+    },
+    {
+      "filename": "resistance_v08_collective_action_scarce_seed07_part00.json.gz",
+      "panel": "collective_action",
+      "environment": "scarce",
+      "seed": 7,
+      "part": 0,
+      "world_runs": 12,
+      "compressed_bytes": 505547,
+      "runs": [
+        {
+          "condition_id": "scarce/coordination_bridged_security_off",
+          "seed": 7,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/coordination_bridged_security_off",
+          "seed": 7,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/coordination_bridged_security_off",
+          "seed": 7,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/coordination_bridged_security_on",
+          "seed": 7,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/coordination_bridged_security_on",
+          "seed": 7,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/coordination_bridged_security_on",
+          "seed": 7,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/coordination_local_security_off",
+          "seed": 7,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/coordination_local_security_off",
+          "seed": 7,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/coordination_local_security_off",
+          "seed": 7,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/coordination_local_security_on",
+          "seed": 7,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/coordination_local_security_on",
+          "seed": 7,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/coordination_local_security_on",
+          "seed": 7,
+          "rotation": 2
+        }
+      ],
+      "sha256": "57d56f813a96838ab98182393aca23bf2b3568c9c97217586e0f90caedfe30e7"
+    },
+    {
+      "filename": "resistance_v08_institutions_abundant_seed00_part00.json.gz",
+      "panel": "institutions",
+      "environment": "abundant",
+      "seed": 0,
+      "part": 0,
+      "world_runs": 21,
+      "compressed_bytes": 12144382,
+      "runs": [
+        {
+          "condition_id": "abundant/cheap_exit",
+          "seed": 0,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/cheap_exit",
+          "seed": 0,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/cheap_exit",
+          "seed": 0,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/costly_exit",
+          "seed": 0,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/costly_exit",
+          "seed": 0,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/costly_exit",
+          "seed": 0,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/genetic_expression_off",
+          "seed": 0,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/genetic_expression_off",
+          "seed": 0,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/genetic_expression_off",
+          "seed": 0,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/political_social_learning_off",
+          "seed": 0,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/political_social_learning_off",
+          "seed": 0,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/political_social_learning_off",
+          "seed": 0,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/reference",
+          "seed": 0,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/reference",
+          "seed": 0,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/reference",
+          "seed": 0,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/resistance_disabled",
+          "seed": 0,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/resistance_disabled",
+          "seed": 0,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/resistance_disabled",
+          "seed": 0,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/zero_voice_preference",
+          "seed": 0,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/zero_voice_preference",
+          "seed": 0,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/zero_voice_preference",
+          "seed": 0,
+          "rotation": 2
+        }
+      ],
+      "sha256": "6f539702f6d8051b669bf64ea6af0e006d9813f7dc7b6f829d2579869bdff7cd"
+    },
+    {
+      "filename": "resistance_v08_institutions_abundant_seed01_part00.json.gz",
+      "panel": "institutions",
+      "environment": "abundant",
+      "seed": 1,
+      "part": 0,
+      "world_runs": 21,
+      "compressed_bytes": 13265165,
+      "runs": [
+        {
+          "condition_id": "abundant/cheap_exit",
+          "seed": 1,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/cheap_exit",
+          "seed": 1,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/cheap_exit",
+          "seed": 1,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/costly_exit",
+          "seed": 1,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/costly_exit",
+          "seed": 1,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/costly_exit",
+          "seed": 1,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/genetic_expression_off",
+          "seed": 1,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/genetic_expression_off",
+          "seed": 1,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/genetic_expression_off",
+          "seed": 1,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/political_social_learning_off",
+          "seed": 1,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/political_social_learning_off",
+          "seed": 1,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/political_social_learning_off",
+          "seed": 1,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/reference",
+          "seed": 1,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/reference",
+          "seed": 1,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/reference",
+          "seed": 1,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/resistance_disabled",
+          "seed": 1,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/resistance_disabled",
+          "seed": 1,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/resistance_disabled",
+          "seed": 1,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/zero_voice_preference",
+          "seed": 1,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/zero_voice_preference",
+          "seed": 1,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/zero_voice_preference",
+          "seed": 1,
+          "rotation": 2
+        }
+      ],
+      "sha256": "cde65a494df5b845493ef3125125a6eb0049d7ff485f2513e25808d3e4b2038c"
+    },
+    {
+      "filename": "resistance_v08_institutions_abundant_seed02_part00.json.gz",
+      "panel": "institutions",
+      "environment": "abundant",
+      "seed": 2,
+      "part": 0,
+      "world_runs": 21,
+      "compressed_bytes": 12662768,
+      "runs": [
+        {
+          "condition_id": "abundant/cheap_exit",
+          "seed": 2,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/cheap_exit",
+          "seed": 2,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/cheap_exit",
+          "seed": 2,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/costly_exit",
+          "seed": 2,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/costly_exit",
+          "seed": 2,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/costly_exit",
+          "seed": 2,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/genetic_expression_off",
+          "seed": 2,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/genetic_expression_off",
+          "seed": 2,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/genetic_expression_off",
+          "seed": 2,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/political_social_learning_off",
+          "seed": 2,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/political_social_learning_off",
+          "seed": 2,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/political_social_learning_off",
+          "seed": 2,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/reference",
+          "seed": 2,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/reference",
+          "seed": 2,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/reference",
+          "seed": 2,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/resistance_disabled",
+          "seed": 2,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/resistance_disabled",
+          "seed": 2,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/resistance_disabled",
+          "seed": 2,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/zero_voice_preference",
+          "seed": 2,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/zero_voice_preference",
+          "seed": 2,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/zero_voice_preference",
+          "seed": 2,
+          "rotation": 2
+        }
+      ],
+      "sha256": "2b2c582571d6325d8e7b521e4603cb66f3c2efe3e0eff42a388943c8bc18c3b2"
+    },
+    {
+      "filename": "resistance_v08_institutions_abundant_seed03_part00.json.gz",
+      "panel": "institutions",
+      "environment": "abundant",
+      "seed": 3,
+      "part": 0,
+      "world_runs": 21,
+      "compressed_bytes": 13756752,
+      "runs": [
+        {
+          "condition_id": "abundant/cheap_exit",
+          "seed": 3,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/cheap_exit",
+          "seed": 3,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/cheap_exit",
+          "seed": 3,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/costly_exit",
+          "seed": 3,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/costly_exit",
+          "seed": 3,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/costly_exit",
+          "seed": 3,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/genetic_expression_off",
+          "seed": 3,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/genetic_expression_off",
+          "seed": 3,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/genetic_expression_off",
+          "seed": 3,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/political_social_learning_off",
+          "seed": 3,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/political_social_learning_off",
+          "seed": 3,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/political_social_learning_off",
+          "seed": 3,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/reference",
+          "seed": 3,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/reference",
+          "seed": 3,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/reference",
+          "seed": 3,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/resistance_disabled",
+          "seed": 3,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/resistance_disabled",
+          "seed": 3,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/resistance_disabled",
+          "seed": 3,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/zero_voice_preference",
+          "seed": 3,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/zero_voice_preference",
+          "seed": 3,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/zero_voice_preference",
+          "seed": 3,
+          "rotation": 2
+        }
+      ],
+      "sha256": "0d8fe1da6e844778d98c81527ce900650c66d2fac6b22d711ef77a4d950e1cb3"
+    },
+    {
+      "filename": "resistance_v08_institutions_abundant_seed04_part00.json.gz",
+      "panel": "institutions",
+      "environment": "abundant",
+      "seed": 4,
+      "part": 0,
+      "world_runs": 21,
+      "compressed_bytes": 14260745,
+      "runs": [
+        {
+          "condition_id": "abundant/cheap_exit",
+          "seed": 4,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/cheap_exit",
+          "seed": 4,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/cheap_exit",
+          "seed": 4,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/costly_exit",
+          "seed": 4,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/costly_exit",
+          "seed": 4,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/costly_exit",
+          "seed": 4,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/genetic_expression_off",
+          "seed": 4,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/genetic_expression_off",
+          "seed": 4,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/genetic_expression_off",
+          "seed": 4,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/political_social_learning_off",
+          "seed": 4,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/political_social_learning_off",
+          "seed": 4,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/political_social_learning_off",
+          "seed": 4,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/reference",
+          "seed": 4,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/reference",
+          "seed": 4,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/reference",
+          "seed": 4,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/resistance_disabled",
+          "seed": 4,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/resistance_disabled",
+          "seed": 4,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/resistance_disabled",
+          "seed": 4,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/zero_voice_preference",
+          "seed": 4,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/zero_voice_preference",
+          "seed": 4,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/zero_voice_preference",
+          "seed": 4,
+          "rotation": 2
+        }
+      ],
+      "sha256": "2c3953ce1a96f787bd066b1e7577af64bc00995b80e68711112c8e3fa233e5c1"
+    },
+    {
+      "filename": "resistance_v08_institutions_abundant_seed05_part00.json.gz",
+      "panel": "institutions",
+      "environment": "abundant",
+      "seed": 5,
+      "part": 0,
+      "world_runs": 21,
+      "compressed_bytes": 13925002,
+      "runs": [
+        {
+          "condition_id": "abundant/cheap_exit",
+          "seed": 5,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/cheap_exit",
+          "seed": 5,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/cheap_exit",
+          "seed": 5,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/costly_exit",
+          "seed": 5,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/costly_exit",
+          "seed": 5,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/costly_exit",
+          "seed": 5,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/genetic_expression_off",
+          "seed": 5,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/genetic_expression_off",
+          "seed": 5,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/genetic_expression_off",
+          "seed": 5,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/political_social_learning_off",
+          "seed": 5,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/political_social_learning_off",
+          "seed": 5,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/political_social_learning_off",
+          "seed": 5,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/reference",
+          "seed": 5,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/reference",
+          "seed": 5,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/reference",
+          "seed": 5,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/resistance_disabled",
+          "seed": 5,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/resistance_disabled",
+          "seed": 5,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/resistance_disabled",
+          "seed": 5,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/zero_voice_preference",
+          "seed": 5,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/zero_voice_preference",
+          "seed": 5,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/zero_voice_preference",
+          "seed": 5,
+          "rotation": 2
+        }
+      ],
+      "sha256": "967deda07fb8e7ae02d2de9e0c9062b89c1fbcd42a56ec4827a841634b61a080"
+    },
+    {
+      "filename": "resistance_v08_institutions_abundant_seed06_part00.json.gz",
+      "panel": "institutions",
+      "environment": "abundant",
+      "seed": 6,
+      "part": 0,
+      "world_runs": 21,
+      "compressed_bytes": 12856213,
+      "runs": [
+        {
+          "condition_id": "abundant/cheap_exit",
+          "seed": 6,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/cheap_exit",
+          "seed": 6,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/cheap_exit",
+          "seed": 6,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/costly_exit",
+          "seed": 6,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/costly_exit",
+          "seed": 6,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/costly_exit",
+          "seed": 6,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/genetic_expression_off",
+          "seed": 6,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/genetic_expression_off",
+          "seed": 6,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/genetic_expression_off",
+          "seed": 6,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/political_social_learning_off",
+          "seed": 6,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/political_social_learning_off",
+          "seed": 6,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/political_social_learning_off",
+          "seed": 6,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/reference",
+          "seed": 6,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/reference",
+          "seed": 6,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/reference",
+          "seed": 6,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/resistance_disabled",
+          "seed": 6,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/resistance_disabled",
+          "seed": 6,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/resistance_disabled",
+          "seed": 6,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/zero_voice_preference",
+          "seed": 6,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/zero_voice_preference",
+          "seed": 6,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/zero_voice_preference",
+          "seed": 6,
+          "rotation": 2
+        }
+      ],
+      "sha256": "deaaffcf8e1bdcfbd3721068714548075493c9062da2d54d229cefaab3189fe0"
+    },
+    {
+      "filename": "resistance_v08_institutions_abundant_seed07_part00.json.gz",
+      "panel": "institutions",
+      "environment": "abundant",
+      "seed": 7,
+      "part": 0,
+      "world_runs": 21,
+      "compressed_bytes": 11472320,
+      "runs": [
+        {
+          "condition_id": "abundant/cheap_exit",
+          "seed": 7,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/cheap_exit",
+          "seed": 7,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/cheap_exit",
+          "seed": 7,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/costly_exit",
+          "seed": 7,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/costly_exit",
+          "seed": 7,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/costly_exit",
+          "seed": 7,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/genetic_expression_off",
+          "seed": 7,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/genetic_expression_off",
+          "seed": 7,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/genetic_expression_off",
+          "seed": 7,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/political_social_learning_off",
+          "seed": 7,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/political_social_learning_off",
+          "seed": 7,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/political_social_learning_off",
+          "seed": 7,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/reference",
+          "seed": 7,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/reference",
+          "seed": 7,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/reference",
+          "seed": 7,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/resistance_disabled",
+          "seed": 7,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/resistance_disabled",
+          "seed": 7,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/resistance_disabled",
+          "seed": 7,
+          "rotation": 2
+        },
+        {
+          "condition_id": "abundant/zero_voice_preference",
+          "seed": 7,
+          "rotation": 0
+        },
+        {
+          "condition_id": "abundant/zero_voice_preference",
+          "seed": 7,
+          "rotation": 1
+        },
+        {
+          "condition_id": "abundant/zero_voice_preference",
+          "seed": 7,
+          "rotation": 2
+        }
+      ],
+      "sha256": "770859ac9cd9c8324ec257723afdfb41c4992ee83ffd56ffeacd1f358e905e23"
+    },
+    {
+      "filename": "resistance_v08_institutions_constrained_seed00_part00.json.gz",
+      "panel": "institutions",
+      "environment": "constrained",
+      "seed": 0,
+      "part": 0,
+      "world_runs": 21,
+      "compressed_bytes": 4343118,
+      "runs": [
+        {
+          "condition_id": "constrained/cheap_exit",
+          "seed": 0,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/cheap_exit",
+          "seed": 0,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/cheap_exit",
+          "seed": 0,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/costly_exit",
+          "seed": 0,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/costly_exit",
+          "seed": 0,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/costly_exit",
+          "seed": 0,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/genetic_expression_off",
+          "seed": 0,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/genetic_expression_off",
+          "seed": 0,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/genetic_expression_off",
+          "seed": 0,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/political_social_learning_off",
+          "seed": 0,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/political_social_learning_off",
+          "seed": 0,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/political_social_learning_off",
+          "seed": 0,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/reference",
+          "seed": 0,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/reference",
+          "seed": 0,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/reference",
+          "seed": 0,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/resistance_disabled",
+          "seed": 0,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/resistance_disabled",
+          "seed": 0,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/resistance_disabled",
+          "seed": 0,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/zero_voice_preference",
+          "seed": 0,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/zero_voice_preference",
+          "seed": 0,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/zero_voice_preference",
+          "seed": 0,
+          "rotation": 2
+        }
+      ],
+      "sha256": "2d19bf97f2cf475f77e4629a5866d2057b74742faf6ad90e34f5b95ffd29d2d3"
+    },
+    {
+      "filename": "resistance_v08_institutions_constrained_seed01_part00.json.gz",
+      "panel": "institutions",
+      "environment": "constrained",
+      "seed": 1,
+      "part": 0,
+      "world_runs": 21,
+      "compressed_bytes": 4455037,
+      "runs": [
+        {
+          "condition_id": "constrained/cheap_exit",
+          "seed": 1,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/cheap_exit",
+          "seed": 1,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/cheap_exit",
+          "seed": 1,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/costly_exit",
+          "seed": 1,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/costly_exit",
+          "seed": 1,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/costly_exit",
+          "seed": 1,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/genetic_expression_off",
+          "seed": 1,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/genetic_expression_off",
+          "seed": 1,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/genetic_expression_off",
+          "seed": 1,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/political_social_learning_off",
+          "seed": 1,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/political_social_learning_off",
+          "seed": 1,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/political_social_learning_off",
+          "seed": 1,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/reference",
+          "seed": 1,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/reference",
+          "seed": 1,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/reference",
+          "seed": 1,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/resistance_disabled",
+          "seed": 1,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/resistance_disabled",
+          "seed": 1,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/resistance_disabled",
+          "seed": 1,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/zero_voice_preference",
+          "seed": 1,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/zero_voice_preference",
+          "seed": 1,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/zero_voice_preference",
+          "seed": 1,
+          "rotation": 2
+        }
+      ],
+      "sha256": "c0f7aeab99fb2199226130e49fb040551c8281f168ccb680f37879fd54f6aab1"
+    },
+    {
+      "filename": "resistance_v08_institutions_constrained_seed02_part00.json.gz",
+      "panel": "institutions",
+      "environment": "constrained",
+      "seed": 2,
+      "part": 0,
+      "world_runs": 21,
+      "compressed_bytes": 4139593,
+      "runs": [
+        {
+          "condition_id": "constrained/cheap_exit",
+          "seed": 2,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/cheap_exit",
+          "seed": 2,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/cheap_exit",
+          "seed": 2,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/costly_exit",
+          "seed": 2,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/costly_exit",
+          "seed": 2,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/costly_exit",
+          "seed": 2,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/genetic_expression_off",
+          "seed": 2,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/genetic_expression_off",
+          "seed": 2,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/genetic_expression_off",
+          "seed": 2,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/political_social_learning_off",
+          "seed": 2,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/political_social_learning_off",
+          "seed": 2,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/political_social_learning_off",
+          "seed": 2,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/reference",
+          "seed": 2,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/reference",
+          "seed": 2,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/reference",
+          "seed": 2,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/resistance_disabled",
+          "seed": 2,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/resistance_disabled",
+          "seed": 2,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/resistance_disabled",
+          "seed": 2,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/zero_voice_preference",
+          "seed": 2,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/zero_voice_preference",
+          "seed": 2,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/zero_voice_preference",
+          "seed": 2,
+          "rotation": 2
+        }
+      ],
+      "sha256": "0c30bae586b92f103b4e7dc7cfd80f279d3bcc4f65eada854b3dea60c9b9b70a"
+    },
+    {
+      "filename": "resistance_v08_institutions_constrained_seed03_part00.json.gz",
+      "panel": "institutions",
+      "environment": "constrained",
+      "seed": 3,
+      "part": 0,
+      "world_runs": 21,
+      "compressed_bytes": 4047788,
+      "runs": [
+        {
+          "condition_id": "constrained/cheap_exit",
+          "seed": 3,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/cheap_exit",
+          "seed": 3,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/cheap_exit",
+          "seed": 3,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/costly_exit",
+          "seed": 3,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/costly_exit",
+          "seed": 3,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/costly_exit",
+          "seed": 3,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/genetic_expression_off",
+          "seed": 3,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/genetic_expression_off",
+          "seed": 3,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/genetic_expression_off",
+          "seed": 3,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/political_social_learning_off",
+          "seed": 3,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/political_social_learning_off",
+          "seed": 3,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/political_social_learning_off",
+          "seed": 3,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/reference",
+          "seed": 3,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/reference",
+          "seed": 3,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/reference",
+          "seed": 3,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/resistance_disabled",
+          "seed": 3,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/resistance_disabled",
+          "seed": 3,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/resistance_disabled",
+          "seed": 3,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/zero_voice_preference",
+          "seed": 3,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/zero_voice_preference",
+          "seed": 3,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/zero_voice_preference",
+          "seed": 3,
+          "rotation": 2
+        }
+      ],
+      "sha256": "6c6b41eb9c1571e1ff01ddb17b780ba7f57d070805031288d33f7c9835fb003d"
+    },
+    {
+      "filename": "resistance_v08_institutions_constrained_seed04_part00.json.gz",
+      "panel": "institutions",
+      "environment": "constrained",
+      "seed": 4,
+      "part": 0,
+      "world_runs": 21,
+      "compressed_bytes": 4582937,
+      "runs": [
+        {
+          "condition_id": "constrained/cheap_exit",
+          "seed": 4,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/cheap_exit",
+          "seed": 4,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/cheap_exit",
+          "seed": 4,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/costly_exit",
+          "seed": 4,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/costly_exit",
+          "seed": 4,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/costly_exit",
+          "seed": 4,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/genetic_expression_off",
+          "seed": 4,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/genetic_expression_off",
+          "seed": 4,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/genetic_expression_off",
+          "seed": 4,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/political_social_learning_off",
+          "seed": 4,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/political_social_learning_off",
+          "seed": 4,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/political_social_learning_off",
+          "seed": 4,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/reference",
+          "seed": 4,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/reference",
+          "seed": 4,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/reference",
+          "seed": 4,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/resistance_disabled",
+          "seed": 4,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/resistance_disabled",
+          "seed": 4,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/resistance_disabled",
+          "seed": 4,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/zero_voice_preference",
+          "seed": 4,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/zero_voice_preference",
+          "seed": 4,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/zero_voice_preference",
+          "seed": 4,
+          "rotation": 2
+        }
+      ],
+      "sha256": "306d7f5f32757a5978dd211fc4f547ceaf5f74e68d5e2446e4d2253fb2851499"
+    },
+    {
+      "filename": "resistance_v08_institutions_constrained_seed05_part00.json.gz",
+      "panel": "institutions",
+      "environment": "constrained",
+      "seed": 5,
+      "part": 0,
+      "world_runs": 21,
+      "compressed_bytes": 4307458,
+      "runs": [
+        {
+          "condition_id": "constrained/cheap_exit",
+          "seed": 5,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/cheap_exit",
+          "seed": 5,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/cheap_exit",
+          "seed": 5,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/costly_exit",
+          "seed": 5,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/costly_exit",
+          "seed": 5,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/costly_exit",
+          "seed": 5,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/genetic_expression_off",
+          "seed": 5,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/genetic_expression_off",
+          "seed": 5,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/genetic_expression_off",
+          "seed": 5,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/political_social_learning_off",
+          "seed": 5,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/political_social_learning_off",
+          "seed": 5,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/political_social_learning_off",
+          "seed": 5,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/reference",
+          "seed": 5,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/reference",
+          "seed": 5,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/reference",
+          "seed": 5,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/resistance_disabled",
+          "seed": 5,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/resistance_disabled",
+          "seed": 5,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/resistance_disabled",
+          "seed": 5,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/zero_voice_preference",
+          "seed": 5,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/zero_voice_preference",
+          "seed": 5,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/zero_voice_preference",
+          "seed": 5,
+          "rotation": 2
+        }
+      ],
+      "sha256": "845bba76f816b95408d901fd143432f702d19a09cfa2f2925b7f87093ceda62b"
+    },
+    {
+      "filename": "resistance_v08_institutions_constrained_seed06_part00.json.gz",
+      "panel": "institutions",
+      "environment": "constrained",
+      "seed": 6,
+      "part": 0,
+      "world_runs": 21,
+      "compressed_bytes": 4068109,
+      "runs": [
+        {
+          "condition_id": "constrained/cheap_exit",
+          "seed": 6,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/cheap_exit",
+          "seed": 6,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/cheap_exit",
+          "seed": 6,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/costly_exit",
+          "seed": 6,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/costly_exit",
+          "seed": 6,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/costly_exit",
+          "seed": 6,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/genetic_expression_off",
+          "seed": 6,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/genetic_expression_off",
+          "seed": 6,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/genetic_expression_off",
+          "seed": 6,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/political_social_learning_off",
+          "seed": 6,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/political_social_learning_off",
+          "seed": 6,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/political_social_learning_off",
+          "seed": 6,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/reference",
+          "seed": 6,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/reference",
+          "seed": 6,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/reference",
+          "seed": 6,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/resistance_disabled",
+          "seed": 6,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/resistance_disabled",
+          "seed": 6,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/resistance_disabled",
+          "seed": 6,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/zero_voice_preference",
+          "seed": 6,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/zero_voice_preference",
+          "seed": 6,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/zero_voice_preference",
+          "seed": 6,
+          "rotation": 2
+        }
+      ],
+      "sha256": "ebed3f0c6f8acf6fb24ab38a7cc7f59163805267f64a4e3373b21d33667dcf3f"
+    },
+    {
+      "filename": "resistance_v08_institutions_constrained_seed07_part00.json.gz",
+      "panel": "institutions",
+      "environment": "constrained",
+      "seed": 7,
+      "part": 0,
+      "world_runs": 21,
+      "compressed_bytes": 4144112,
+      "runs": [
+        {
+          "condition_id": "constrained/cheap_exit",
+          "seed": 7,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/cheap_exit",
+          "seed": 7,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/cheap_exit",
+          "seed": 7,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/costly_exit",
+          "seed": 7,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/costly_exit",
+          "seed": 7,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/costly_exit",
+          "seed": 7,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/genetic_expression_off",
+          "seed": 7,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/genetic_expression_off",
+          "seed": 7,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/genetic_expression_off",
+          "seed": 7,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/political_social_learning_off",
+          "seed": 7,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/political_social_learning_off",
+          "seed": 7,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/political_social_learning_off",
+          "seed": 7,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/reference",
+          "seed": 7,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/reference",
+          "seed": 7,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/reference",
+          "seed": 7,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/resistance_disabled",
+          "seed": 7,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/resistance_disabled",
+          "seed": 7,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/resistance_disabled",
+          "seed": 7,
+          "rotation": 2
+        },
+        {
+          "condition_id": "constrained/zero_voice_preference",
+          "seed": 7,
+          "rotation": 0
+        },
+        {
+          "condition_id": "constrained/zero_voice_preference",
+          "seed": 7,
+          "rotation": 1
+        },
+        {
+          "condition_id": "constrained/zero_voice_preference",
+          "seed": 7,
+          "rotation": 2
+        }
+      ],
+      "sha256": "776892f004f246ae46d8621dfcaef70c7f30801984c44f224b3beff176e05ca4"
+    },
+    {
+      "filename": "resistance_v08_institutions_scarce_seed00_part00.json.gz",
+      "panel": "institutions",
+      "environment": "scarce",
+      "seed": 0,
+      "part": 0,
+      "world_runs": 21,
+      "compressed_bytes": 829858,
+      "runs": [
+        {
+          "condition_id": "scarce/cheap_exit",
+          "seed": 0,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/cheap_exit",
+          "seed": 0,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/cheap_exit",
+          "seed": 0,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/costly_exit",
+          "seed": 0,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/costly_exit",
+          "seed": 0,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/costly_exit",
+          "seed": 0,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/genetic_expression_off",
+          "seed": 0,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/genetic_expression_off",
+          "seed": 0,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/genetic_expression_off",
+          "seed": 0,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/political_social_learning_off",
+          "seed": 0,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/political_social_learning_off",
+          "seed": 0,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/political_social_learning_off",
+          "seed": 0,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/reference",
+          "seed": 0,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/reference",
+          "seed": 0,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/reference",
+          "seed": 0,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/resistance_disabled",
+          "seed": 0,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/resistance_disabled",
+          "seed": 0,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/resistance_disabled",
+          "seed": 0,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/zero_voice_preference",
+          "seed": 0,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/zero_voice_preference",
+          "seed": 0,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/zero_voice_preference",
+          "seed": 0,
+          "rotation": 2
+        }
+      ],
+      "sha256": "ffd495146286327445430f6919457f5d2cb41347994f7847c2e15a92606f54a2"
+    },
+    {
+      "filename": "resistance_v08_institutions_scarce_seed01_part00.json.gz",
+      "panel": "institutions",
+      "environment": "scarce",
+      "seed": 1,
+      "part": 0,
+      "world_runs": 21,
+      "compressed_bytes": 816449,
+      "runs": [
+        {
+          "condition_id": "scarce/cheap_exit",
+          "seed": 1,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/cheap_exit",
+          "seed": 1,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/cheap_exit",
+          "seed": 1,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/costly_exit",
+          "seed": 1,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/costly_exit",
+          "seed": 1,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/costly_exit",
+          "seed": 1,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/genetic_expression_off",
+          "seed": 1,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/genetic_expression_off",
+          "seed": 1,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/genetic_expression_off",
+          "seed": 1,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/political_social_learning_off",
+          "seed": 1,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/political_social_learning_off",
+          "seed": 1,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/political_social_learning_off",
+          "seed": 1,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/reference",
+          "seed": 1,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/reference",
+          "seed": 1,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/reference",
+          "seed": 1,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/resistance_disabled",
+          "seed": 1,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/resistance_disabled",
+          "seed": 1,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/resistance_disabled",
+          "seed": 1,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/zero_voice_preference",
+          "seed": 1,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/zero_voice_preference",
+          "seed": 1,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/zero_voice_preference",
+          "seed": 1,
+          "rotation": 2
+        }
+      ],
+      "sha256": "87c0522ee9f67c8b2c04f625d936346dc2efa790d43c43a9615f37beee6b89b9"
+    },
+    {
+      "filename": "resistance_v08_institutions_scarce_seed02_part00.json.gz",
+      "panel": "institutions",
+      "environment": "scarce",
+      "seed": 2,
+      "part": 0,
+      "world_runs": 21,
+      "compressed_bytes": 814239,
+      "runs": [
+        {
+          "condition_id": "scarce/cheap_exit",
+          "seed": 2,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/cheap_exit",
+          "seed": 2,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/cheap_exit",
+          "seed": 2,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/costly_exit",
+          "seed": 2,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/costly_exit",
+          "seed": 2,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/costly_exit",
+          "seed": 2,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/genetic_expression_off",
+          "seed": 2,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/genetic_expression_off",
+          "seed": 2,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/genetic_expression_off",
+          "seed": 2,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/political_social_learning_off",
+          "seed": 2,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/political_social_learning_off",
+          "seed": 2,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/political_social_learning_off",
+          "seed": 2,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/reference",
+          "seed": 2,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/reference",
+          "seed": 2,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/reference",
+          "seed": 2,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/resistance_disabled",
+          "seed": 2,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/resistance_disabled",
+          "seed": 2,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/resistance_disabled",
+          "seed": 2,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/zero_voice_preference",
+          "seed": 2,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/zero_voice_preference",
+          "seed": 2,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/zero_voice_preference",
+          "seed": 2,
+          "rotation": 2
+        }
+      ],
+      "sha256": "104e52ca3313916e53e93b81b84becdc4fee218fae34c6c6441482662ba4da8e"
+    },
+    {
+      "filename": "resistance_v08_institutions_scarce_seed03_part00.json.gz",
+      "panel": "institutions",
+      "environment": "scarce",
+      "seed": 3,
+      "part": 0,
+      "world_runs": 21,
+      "compressed_bytes": 811629,
+      "runs": [
+        {
+          "condition_id": "scarce/cheap_exit",
+          "seed": 3,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/cheap_exit",
+          "seed": 3,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/cheap_exit",
+          "seed": 3,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/costly_exit",
+          "seed": 3,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/costly_exit",
+          "seed": 3,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/costly_exit",
+          "seed": 3,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/genetic_expression_off",
+          "seed": 3,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/genetic_expression_off",
+          "seed": 3,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/genetic_expression_off",
+          "seed": 3,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/political_social_learning_off",
+          "seed": 3,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/political_social_learning_off",
+          "seed": 3,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/political_social_learning_off",
+          "seed": 3,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/reference",
+          "seed": 3,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/reference",
+          "seed": 3,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/reference",
+          "seed": 3,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/resistance_disabled",
+          "seed": 3,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/resistance_disabled",
+          "seed": 3,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/resistance_disabled",
+          "seed": 3,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/zero_voice_preference",
+          "seed": 3,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/zero_voice_preference",
+          "seed": 3,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/zero_voice_preference",
+          "seed": 3,
+          "rotation": 2
+        }
+      ],
+      "sha256": "554e395a6c40ac32ab431f8458817d2c5534ee63b8f33189b397a16593f47be5"
+    },
+    {
+      "filename": "resistance_v08_institutions_scarce_seed04_part00.json.gz",
+      "panel": "institutions",
+      "environment": "scarce",
+      "seed": 4,
+      "part": 0,
+      "world_runs": 21,
+      "compressed_bytes": 816174,
+      "runs": [
+        {
+          "condition_id": "scarce/cheap_exit",
+          "seed": 4,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/cheap_exit",
+          "seed": 4,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/cheap_exit",
+          "seed": 4,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/costly_exit",
+          "seed": 4,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/costly_exit",
+          "seed": 4,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/costly_exit",
+          "seed": 4,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/genetic_expression_off",
+          "seed": 4,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/genetic_expression_off",
+          "seed": 4,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/genetic_expression_off",
+          "seed": 4,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/political_social_learning_off",
+          "seed": 4,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/political_social_learning_off",
+          "seed": 4,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/political_social_learning_off",
+          "seed": 4,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/reference",
+          "seed": 4,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/reference",
+          "seed": 4,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/reference",
+          "seed": 4,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/resistance_disabled",
+          "seed": 4,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/resistance_disabled",
+          "seed": 4,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/resistance_disabled",
+          "seed": 4,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/zero_voice_preference",
+          "seed": 4,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/zero_voice_preference",
+          "seed": 4,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/zero_voice_preference",
+          "seed": 4,
+          "rotation": 2
+        }
+      ],
+      "sha256": "bb94204c737647adf386e1fcee82de411a1d6e04edbe6c4b7861879bd69f1825"
+    },
+    {
+      "filename": "resistance_v08_institutions_scarce_seed05_part00.json.gz",
+      "panel": "institutions",
+      "environment": "scarce",
+      "seed": 5,
+      "part": 0,
+      "world_runs": 21,
+      "compressed_bytes": 791435,
+      "runs": [
+        {
+          "condition_id": "scarce/cheap_exit",
+          "seed": 5,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/cheap_exit",
+          "seed": 5,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/cheap_exit",
+          "seed": 5,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/costly_exit",
+          "seed": 5,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/costly_exit",
+          "seed": 5,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/costly_exit",
+          "seed": 5,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/genetic_expression_off",
+          "seed": 5,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/genetic_expression_off",
+          "seed": 5,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/genetic_expression_off",
+          "seed": 5,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/political_social_learning_off",
+          "seed": 5,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/political_social_learning_off",
+          "seed": 5,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/political_social_learning_off",
+          "seed": 5,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/reference",
+          "seed": 5,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/reference",
+          "seed": 5,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/reference",
+          "seed": 5,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/resistance_disabled",
+          "seed": 5,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/resistance_disabled",
+          "seed": 5,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/resistance_disabled",
+          "seed": 5,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/zero_voice_preference",
+          "seed": 5,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/zero_voice_preference",
+          "seed": 5,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/zero_voice_preference",
+          "seed": 5,
+          "rotation": 2
+        }
+      ],
+      "sha256": "88bf85c39123d309de249019673e960eca37d6e7c0be88a42af64c905522a375"
+    },
+    {
+      "filename": "resistance_v08_institutions_scarce_seed06_part00.json.gz",
+      "panel": "institutions",
+      "environment": "scarce",
+      "seed": 6,
+      "part": 0,
+      "world_runs": 21,
+      "compressed_bytes": 779132,
+      "runs": [
+        {
+          "condition_id": "scarce/cheap_exit",
+          "seed": 6,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/cheap_exit",
+          "seed": 6,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/cheap_exit",
+          "seed": 6,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/costly_exit",
+          "seed": 6,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/costly_exit",
+          "seed": 6,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/costly_exit",
+          "seed": 6,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/genetic_expression_off",
+          "seed": 6,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/genetic_expression_off",
+          "seed": 6,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/genetic_expression_off",
+          "seed": 6,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/political_social_learning_off",
+          "seed": 6,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/political_social_learning_off",
+          "seed": 6,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/political_social_learning_off",
+          "seed": 6,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/reference",
+          "seed": 6,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/reference",
+          "seed": 6,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/reference",
+          "seed": 6,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/resistance_disabled",
+          "seed": 6,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/resistance_disabled",
+          "seed": 6,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/resistance_disabled",
+          "seed": 6,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/zero_voice_preference",
+          "seed": 6,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/zero_voice_preference",
+          "seed": 6,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/zero_voice_preference",
+          "seed": 6,
+          "rotation": 2
+        }
+      ],
+      "sha256": "963eff4c6bd0837576c87c35fc3e4c38efafb89e1ac39c01e56c87599ed11781"
+    },
+    {
+      "filename": "resistance_v08_institutions_scarce_seed07_part00.json.gz",
+      "panel": "institutions",
+      "environment": "scarce",
+      "seed": 7,
+      "part": 0,
+      "world_runs": 21,
+      "compressed_bytes": 789760,
+      "runs": [
+        {
+          "condition_id": "scarce/cheap_exit",
+          "seed": 7,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/cheap_exit",
+          "seed": 7,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/cheap_exit",
+          "seed": 7,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/costly_exit",
+          "seed": 7,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/costly_exit",
+          "seed": 7,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/costly_exit",
+          "seed": 7,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/genetic_expression_off",
+          "seed": 7,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/genetic_expression_off",
+          "seed": 7,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/genetic_expression_off",
+          "seed": 7,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/political_social_learning_off",
+          "seed": 7,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/political_social_learning_off",
+          "seed": 7,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/political_social_learning_off",
+          "seed": 7,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/reference",
+          "seed": 7,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/reference",
+          "seed": 7,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/reference",
+          "seed": 7,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/resistance_disabled",
+          "seed": 7,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/resistance_disabled",
+          "seed": 7,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/resistance_disabled",
+          "seed": 7,
+          "rotation": 2
+        },
+        {
+          "condition_id": "scarce/zero_voice_preference",
+          "seed": 7,
+          "rotation": 0
+        },
+        {
+          "condition_id": "scarce/zero_voice_preference",
+          "seed": 7,
+          "rotation": 1
+        },
+        {
+          "condition_id": "scarce/zero_voice_preference",
+          "seed": 7,
+          "rotation": 2
+        }
+      ],
+      "sha256": "701f0e17a58f3886646a0f1b2c27c8c6b761a855064bd8317a13d1e241e66a39"
+    }
+  ]
+}

@@ -1,0 +1,495 @@
+{
+  "schema": "institutional-lab/social-genetics-freeze/v1",
+  "frozen_utc": "2026-10-30T02:47:48.814008+00:00",
+  "provenance": {
+    "files_sha256": {
+      "institutional_lab/__init__.py": "bcac8011442c25657db0e74dcb1808b02e7222def7223a3f33eaffdff0b72085",
+      "institutional_lab/social_genetics.py": "223deaa90ad96c29b03d8f13ecd06f99a22e2da128c8ac85d3b8d9403ea11124",
+      "institutional_lab/social_genetics_experiments.py": "13fe78247b75ab35b28368a038032f2736099d8d69f631e9bc37e4319cf945c2",
+      "institutional_lab/resistance.py": "09561b4414acd78d99647fa74d52c07ce06ede8b36226e6b0cd4a058a1253cfa",
+      "institutional_lab/coevolution.py": "d099068da1a90afb4b074bbaf2191fb699e5c7cbe3da1562d5dcba27feb27248",
+      "institutional_lab/strategic.py": "9795d8a178a7729ef23e1f96cd0dea814404eb208259af392071a3f15a4d9309",
+      "institutional_lab/conflict.py": "cc8399cc499b050de8cfa184261156b48507b7dfe7ac05c4c57c24dcb2ad265c",
+      "institutional_lab/multilevel.py": "887eb7c440ac9bdfdceb7d5f35c7a27e72b483b603706c2510be95c2a8a753e7",
+      "institutional_lab/coevolution_experiments.py": "b9f407f735ce158f79faf57071bf9eacac9b1a59bb2e39d349429dd76121b1e1",
+      "institutional_lab/strategic_experiments.py": "3cb80e78abfc955f79f742a544b4aa8dae94a6a59578c444cd666ddb85e9e530",
+      "institutional_lab/conflict_experiments.py": "e41775a93e7b9cc62f018a62de9bf8b2acc5adda755509e1eaa95d9c0991493b",
+      "institutional_lab/stress_experiments.py": "373b8a879b2e41e409f5386d52ddaeb2944d03d755f0363b6c8405fbcb53da5e",
+      "docs/SOCIAL_GENETICS_EXPERIMENTS.md": "8a851525ac164b2ba4c53ee245115a5b96074a6438c0de05c70a796569a05774",
+      "tests/test_social_genetics_experiments.py": "adeb348829f6ed833c4250fedd1ca260b9aeb5ff8a0056aec216bbe70db42070"
+    },
+    "combined_sha256": "e1a5f57fe4e60a56fbf5c415b28349131ba36a69a965ada7fe2cceb6a64ca99e"
+  },
+  "python_version": "3.12.14",
+  "python_implementation": "CPython",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "horizon": 60,
+  "designs": {
+    "expression": [
+      {
+        "condition_id": "abundant/no_expression",
+        "environment": "abundant",
+        "scenario": "no_expression",
+        "overrides": {
+          "social_expression": "off"
+        },
+        "introduction": null,
+        "matching_family": "common"
+      },
+      {
+        "condition_id": "abundant/individual_only",
+        "environment": "abundant",
+        "scenario": "individual_only",
+        "overrides": {
+          "social_expression": "individual"
+        },
+        "introduction": null,
+        "matching_family": "common"
+      },
+      {
+        "condition_id": "abundant/state_only",
+        "environment": "abundant",
+        "scenario": "state_only",
+        "overrides": {
+          "social_expression": "state"
+        },
+        "introduction": null,
+        "matching_family": "common"
+      },
+      {
+        "condition_id": "abundant/both",
+        "environment": "abundant",
+        "scenario": "both",
+        "overrides": {
+          "social_expression": "both"
+        },
+        "introduction": null,
+        "matching_family": "common"
+      },
+      {
+        "condition_id": "constrained/no_expression",
+        "environment": "constrained",
+        "scenario": "no_expression",
+        "overrides": {
+          "social_expression": "off"
+        },
+        "introduction": null,
+        "matching_family": "common"
+      },
+      {
+        "condition_id": "constrained/individual_only",
+        "environment": "constrained",
+        "scenario": "individual_only",
+        "overrides": {
+          "social_expression": "individual"
+        },
+        "introduction": null,
+        "matching_family": "common"
+      },
+      {
+        "condition_id": "constrained/state_only",
+        "environment": "constrained",
+        "scenario": "state_only",
+        "overrides": {
+          "social_expression": "state"
+        },
+        "introduction": null,
+        "matching_family": "common"
+      },
+      {
+        "condition_id": "constrained/both",
+        "environment": "constrained",
+        "scenario": "both",
+        "overrides": {
+          "social_expression": "both"
+        },
+        "introduction": null,
+        "matching_family": "common"
+      },
+      {
+        "condition_id": "scarce/no_expression",
+        "environment": "scarce",
+        "scenario": "no_expression",
+        "overrides": {
+          "social_expression": "off"
+        },
+        "introduction": null,
+        "matching_family": "common"
+      },
+      {
+        "condition_id": "scarce/individual_only",
+        "environment": "scarce",
+        "scenario": "individual_only",
+        "overrides": {
+          "social_expression": "individual"
+        },
+        "introduction": null,
+        "matching_family": "common"
+      },
+      {
+        "condition_id": "scarce/state_only",
+        "environment": "scarce",
+        "scenario": "state_only",
+        "overrides": {
+          "social_expression": "state"
+        },
+        "introduction": null,
+        "matching_family": "common"
+      },
+      {
+        "condition_id": "scarce/both",
+        "environment": "scarce",
+        "scenario": "both",
+        "overrides": {
+          "social_expression": "both"
+        },
+        "introduction": null,
+        "matching_family": "common"
+      }
+    ],
+    "introductions": [
+      {
+        "condition_id": "abundant/neutral_high_exploitation",
+        "environment": "abundant",
+        "scenario": "neutral_high_exploitation",
+        "overrides": {},
+        "introduction": {
+          "locus": "exploitation",
+          "resident_value": 0,
+          "value": 0
+        },
+        "matching_family": "exploitation:0"
+      },
+      {
+        "condition_id": "abundant/rare_high_exploitation",
+        "environment": "abundant",
+        "scenario": "rare_high_exploitation",
+        "overrides": {},
+        "introduction": {
+          "locus": "exploitation",
+          "resident_value": 0,
+          "value": 1
+        },
+        "matching_family": "exploitation:0"
+      },
+      {
+        "condition_id": "abundant/neutral_low_exploitation",
+        "environment": "abundant",
+        "scenario": "neutral_low_exploitation",
+        "overrides": {},
+        "introduction": {
+          "locus": "exploitation",
+          "resident_value": 1,
+          "value": 1
+        },
+        "matching_family": "exploitation:1"
+      },
+      {
+        "condition_id": "abundant/rare_low_exploitation",
+        "environment": "abundant",
+        "scenario": "rare_low_exploitation",
+        "overrides": {},
+        "introduction": {
+          "locus": "exploitation",
+          "resident_value": 1,
+          "value": 0
+        },
+        "matching_family": "exploitation:1"
+      },
+      {
+        "condition_id": "abundant/neutral_high_resistance",
+        "environment": "abundant",
+        "scenario": "neutral_high_resistance",
+        "overrides": {},
+        "introduction": {
+          "locus": "resistance",
+          "resident_value": 0,
+          "value": 0
+        },
+        "matching_family": "resistance:0"
+      },
+      {
+        "condition_id": "abundant/rare_high_resistance",
+        "environment": "abundant",
+        "scenario": "rare_high_resistance",
+        "overrides": {},
+        "introduction": {
+          "locus": "resistance",
+          "resident_value": 0,
+          "value": 1
+        },
+        "matching_family": "resistance:0"
+      },
+      {
+        "condition_id": "abundant/neutral_low_resistance",
+        "environment": "abundant",
+        "scenario": "neutral_low_resistance",
+        "overrides": {},
+        "introduction": {
+          "locus": "resistance",
+          "resident_value": 1,
+          "value": 1
+        },
+        "matching_family": "resistance:1"
+      },
+      {
+        "condition_id": "abundant/rare_low_resistance",
+        "environment": "abundant",
+        "scenario": "rare_low_resistance",
+        "overrides": {},
+        "introduction": {
+          "locus": "resistance",
+          "resident_value": 1,
+          "value": 0
+        },
+        "matching_family": "resistance:1"
+      },
+      {
+        "condition_id": "constrained/neutral_high_exploitation",
+        "environment": "constrained",
+        "scenario": "neutral_high_exploitation",
+        "overrides": {},
+        "introduction": {
+          "locus": "exploitation",
+          "resident_value": 0,
+          "value": 0
+        },
+        "matching_family": "exploitation:0"
+      },
+      {
+        "condition_id": "constrained/rare_high_exploitation",
+        "environment": "constrained",
+        "scenario": "rare_high_exploitation",
+        "overrides": {},
+        "introduction": {
+          "locus": "exploitation",
+          "resident_value": 0,
+          "value": 1
+        },
+        "matching_family": "exploitation:0"
+      },
+      {
+        "condition_id": "constrained/neutral_low_exploitation",
+        "environment": "constrained",
+        "scenario": "neutral_low_exploitation",
+        "overrides": {},
+        "introduction": {
+          "locus": "exploitation",
+          "resident_value": 1,
+          "value": 1
+        },
+        "matching_family": "exploitation:1"
+      },
+      {
+        "condition_id": "constrained/rare_low_exploitation",
+        "environment": "constrained",
+        "scenario": "rare_low_exploitation",
+        "overrides": {},
+        "introduction": {
+          "locus": "exploitation",
+          "resident_value": 1,
+          "value": 0
+        },
+        "matching_family": "exploitation:1"
+      },
+      {
+        "condition_id": "constrained/neutral_high_resistance",
+        "environment": "constrained",
+        "scenario": "neutral_high_resistance",
+        "overrides": {},
+        "introduction": {
+          "locus": "resistance",
+          "resident_value": 0,
+          "value": 0
+        },
+        "matching_family": "resistance:0"
+      },
+      {
+        "condition_id": "constrained/rare_high_resistance",
+        "environment": "constrained",
+        "scenario": "rare_high_resistance",
+        "overrides": {},
+        "introduction": {
+          "locus": "resistance",
+          "resident_value": 0,
+          "value": 1
+        },
+        "matching_family": "resistance:0"
+      },
+      {
+        "condition_id": "constrained/neutral_low_resistance",
+        "environment": "constrained",
+        "scenario": "neutral_low_resistance",
+        "overrides": {},
+        "introduction": {
+          "locus": "resistance",
+          "resident_value": 1,
+          "value": 1
+        },
+        "matching_family": "resistance:1"
+      },
+      {
+        "condition_id": "constrained/rare_low_resistance",
+        "environment": "constrained",
+        "scenario": "rare_low_resistance",
+        "overrides": {},
+        "introduction": {
+          "locus": "resistance",
+          "resident_value": 1,
+          "value": 0
+        },
+        "matching_family": "resistance:1"
+      },
+      {
+        "condition_id": "scarce/neutral_high_exploitation",
+        "environment": "scarce",
+        "scenario": "neutral_high_exploitation",
+        "overrides": {},
+        "introduction": {
+          "locus": "exploitation",
+          "resident_value": 0,
+          "value": 0
+        },
+        "matching_family": "exploitation:0"
+      },
+      {
+        "condition_id": "scarce/rare_high_exploitation",
+        "environment": "scarce",
+        "scenario": "rare_high_exploitation",
+        "overrides": {},
+        "introduction": {
+          "locus": "exploitation",
+          "resident_value": 0,
+          "value": 1
+        },
+        "matching_family": "exploitation:0"
+      },
+      {
+        "condition_id": "scarce/neutral_low_exploitation",
+        "environment": "scarce",
+        "scenario": "neutral_low_exploitation",
+        "overrides": {},
+        "introduction": {
+          "locus": "exploitation",
+          "resident_value": 1,
+          "value": 1
+        },
+        "matching_family": "exploitation:1"
+      },
+      {
+        "condition_id": "scarce/rare_low_exploitation",
+        "environment": "scarce",
+        "scenario": "rare_low_exploitation",
+        "overrides": {},
+        "introduction": {
+          "locus": "exploitation",
+          "resident_value": 1,
+          "value": 0
+        },
+        "matching_family": "exploitation:1"
+      },
+      {
+        "condition_id": "scarce/neutral_high_resistance",
+        "environment": "scarce",
+        "scenario": "neutral_high_resistance",
+        "overrides": {},
+        "introduction": {
+          "locus": "resistance",
+          "resident_value": 0,
+          "value": 0
+        },
+        "matching_family": "resistance:0"
+      },
+      {
+        "condition_id": "scarce/rare_high_resistance",
+        "environment": "scarce",
+        "scenario": "rare_high_resistance",
+        "overrides": {},
+        "introduction": {
+          "locus": "resistance",
+          "resident_value": 0,
+          "value": 1
+        },
+        "matching_family": "resistance:0"
+      },
+      {
+        "condition_id": "scarce/neutral_low_resistance",
+        "environment": "scarce",
+        "scenario": "neutral_low_resistance",
+        "overrides": {},
+        "introduction": {
+          "locus": "resistance",
+          "resident_value": 1,
+          "value": 1
+        },
+        "matching_family": "resistance:1"
+      },
+      {
+        "condition_id": "scarce/rare_low_resistance",
+        "environment": "scarce",
+        "scenario": "rare_low_resistance",
+        "overrides": {},
+        "introduction": {
+          "locus": "resistance",
+          "resident_value": 1,
+          "value": 0
+        },
+        "matching_family": "resistance:1"
+      }
+    ]
+  },
+  "main_world_runs": 864,
+  "retention_protocol": {
+    "format": "gzip JSONL, deterministic gzip mtime=0, one row per world",
+    "all_worlds": [
+      "seed/config/intervention/rotation",
+      "pre-intervention matching hashes",
+      "final full-report SHA256",
+      "resource and social trait ledgers",
+      "new social event count/numeric aggregates and event-stream SHA256",
+      "biological, cultural and institutional metrics",
+      "same-locus origin path for introduction worlds",
+      "founder outcomes by initial social genotype"
+    ],
+    "audit_selection": "seed == 0 and rotation == 0 in every condition, fixed before outcomes",
+    "audit_retains": [
+      "complete new social trait events",
+      "complete new social behavioral events and new fields on political participation",
+      "complete new social selection decomposition"
+    ],
+    "deliberately_not_retained": "all-world legacy political/conflict history; reproducible from frozen source and seed",
+    "replay_selection": "final seed, rotation 2, scarce/both and scarce/rare_high_resistance",
+    "max_compressed_part_bytes": 30000000,
+    "intended_total_bytes_below": 50000000
+  },
+  "primary_metrics": [
+    "population",
+    "births",
+    "offspring_matured",
+    "deaths",
+    "nutrition_fraction",
+    "founder_direct_matured_offspring"
+  ],
+  "introduction_primary_metrics": [
+    "introduction_final_mass",
+    "introduction_mass_time",
+    "introduction_origin_offspring",
+    "introduction_origin_matured_offspring",
+    "introduction_origin_alive",
+    "introduction_fate_loss",
+    "introduction_fate_world_extinction",
+    "introduction_fate_fixation",
+    "introduction_fate_right_censored"
+  ],
+  "protocol": "docs/SOCIAL_GENETICS_EXPERIMENTS.md",
+  "outcome_based_retuning": false
+}

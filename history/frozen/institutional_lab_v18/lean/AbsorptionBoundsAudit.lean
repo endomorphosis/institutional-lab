@@ -1,0 +1,5 @@
+import AbsorptionBounds
+#print axioms AbsorptionBounds.geometricHarmonic
+#print axioms AbsorptionBounds.rationalTailCutoff
+#print axioms AbsorptionBounds.recurrenceEnvelope
+#print axioms AbsorptionBounds.recurrenceRationalTail

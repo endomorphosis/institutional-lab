@@ -1,0 +1,59 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'LimitGeometric.geometricHarmonic' depends on axioms: [propext, Quot.sound]
+'LimitGeometric.rationalTailCutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RationalTailDecay.pow_mono_base' depends on axioms: [propext]
+'RationalTailDecay.general_geometric_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RationalTailDecay.linear_factor_bound' depends on axioms: [propext, Quot.sound]
+'RationalTailDecay.split_linear_envelope' depends on axioms: [propext, Quot.sound]
+'RationalTailDecay.linear_envelope_rational_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RationalTailDecay.uniform_finite_linear_tail_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RationalTailDecay.survival_rational_tends_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StabilityLimits.regret_nonnegative' depends on axioms: [propext, Quot.sound]
+'StabilityLimits.regret_bound_iff' depends on axioms: [propext, Quot.sound]
+'StabilityLimits.zero_regret_iff' depends on axioms: [propext, Quot.sound]
+'StabilityLimits.complete_zero_regret_is_nash' depends on axioms: [propext, Quot.sound]
+'StabilityLimits.incomplete_screen_counterexample' does not depend on any axioms
+'StabilityLimits.nash_not_ess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StabilityLimits.geom_identity' depends on axioms: [propext, Quot.sound]
+'StabilityLimits.weighted_bound' depends on axioms: [propext, Quot.sound]
+'StabilityLimits.weighted_tail_bound' depends on axioms: [propext, Quot.sound]
+'StabilityLimits.discounted_profitable_all_finite_tails' depends on axioms: [propext, Quot.sound]
+'StabilityLimits.profitable_extension' depends on axioms: [propext, Quot.sound]
+'StabilityLimits.transition_viable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StabilityLimits.viability_invariant' does not depend on any axioms
+'StabilityLimits.resource_sufficiency_not_demographic_viability' does not depend on any axioms
+'StabilityLimits.barrier_incentive_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StabilityLimits.credible_exit_can_incentivize_blocking' does not depend on any axioms
+'StabilityLimits.enforceable_barrier_cost_deterrence' depends on axioms: [propext, Quot.sound]
+'StabilityLimits.killed_kernel_mass_balance' depends on axioms: [propext, Quot.sound]
+'StabilityLimits.stationary_live_mass_zero' depends on axioms: [propext, Quot.sound]
+'StabilityLimits.quasi_stationary_not_stationary' does not depend on any axioms
+'StabilityLimits.weighted_linear_envelope' depends on axioms: [propext, Quot.sound]
+'StabilityLimits.linear_coefficient_identity' depends on axioms: [propext, Quot.sound]
+'StabilityLimits.linear_weighted_bound' depends on axioms: [propext, Quot.sound]
+'StabilityLimits.arbitrary_linear_tail_bound' depends on axioms: [propext, Quot.sound]
+'StabilityLimits.linear_discounted_profitable_all_finite_tails' depends on axioms: [propext, Quot.sound]
+'StabilityLimits.inventory_linear_bound' depends on axioms: [propext, Quot.sound]
+'StabilityLimits.gross_flows_bound_signed_net' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StabilityLimits.two_arm_adverse_width' depends on axioms: [propext, Quot.sound]
+test_discounted_certificates_exhaustive_short_continuations (test_certificate_bridge.ExactBridgeTests.test_discounted_certificates_exhaustive_short_continuations) ... ok
+test_equal_bound_not_strict_certificate (test_certificate_bridge.ExactBridgeTests.test_equal_bound_not_strict_certificate) ... ok
+test_finite_trace_is_not_universal_contract (test_certificate_bridge.ExactBridgeTests.test_finite_trace_is_not_universal_contract) ... ok
+test_float_rejected (test_certificate_bridge.ExactBridgeTests.test_float_rejected) ... ok
+test_invalid_inputs (test_certificate_bridge.ExactBridgeTests.test_invalid_inputs) ... ok
+test_missing_bound_rejected (test_certificate_bridge.ExactBridgeTests.test_missing_bound_rejected) ... ok
+test_regret_and_incomplete_screen (test_certificate_bridge.ExactBridgeTests.test_regret_and_incomplete_screen) ... ok
+test_coefficient_split_grid (test_decay.RationalDecayTests.test_coefficient_split_grid) ... ok
+test_constructive_linear_cutoff_grid (test_decay.RationalDecayTests.test_constructive_linear_cutoff_grid) ... ok
+test_large_coefficients (test_decay.RationalDecayTests.test_large_coefficients) ... ok
+test_survival_modulus (test_decay.RationalDecayTests.test_survival_modulus) ... ok
+test_boundary_strictness (test_linear_tail.LinearTailTests.test_boundary_strictness) ... ok
+test_exhaustive_short_tails (test_linear_tail.LinearTailTests.test_exhaustive_short_tails) ... ok
+test_h12_large_inventory_honestly_uncertified (test_linear_tail.LinearTailTests.test_h12_large_inventory_honestly_uncertified) ... ok
+test_missing_or_invalid_contract (test_linear_tail.LinearTailTests.test_missing_or_invalid_contract) ... ok
+test_zero_slope_matches_fixed_width (test_linear_tail.LinearTailTests.test_zero_slope_matches_fixed_width) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.196s
+
+OK

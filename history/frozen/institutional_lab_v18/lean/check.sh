@@ -1,0 +1,36 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+# Use the pinned toolchain selected by elan, or put its lean/lake bin on PATH.
+lean --version | grep -F 'version 4.19.0,'
+sources=(InstitutionalFalsification.lean Governance.lean Fairness.lean ResourceSelection.lean Conflict.lean Strategic.lean Coevolution.lean Resistance.lean SocialGenetics.lean ReproductiveEcology.lean ViableInvasion.lean RecruitmentAccounting.lean AbsorptionBounds.lean CircularResources.lean GovernanceHeadroom.lean InstitutionalAllowance.lean)
+audits=(Audit.lean GovernanceAudit.lean FairnessAudit.lean ResourceSelectionAudit.lean ConflictAudit.lean StrategicAudit.lean CoevolutionAudit.lean ResistanceAudit.lean SocialGeneticsAudit.lean ReproductiveEcologyAudit.lean ViableInvasionAudit.lean RecruitmentAccountingAudit.lean AbsorptionBoundsAudit.lean CircularResourcesAudit.lean GovernanceHeadroomAudit.lean InstitutionalAllowanceAudit.lean)
+regressions=(Regression.lean CoevolutionRegression.lean ResistanceRegression.lean SocialGeneticsRegression.lean ReproductiveEcologyRegression.lean ViableInvasionRegression.lean RecruitmentAccountingRegression.lean AbsorptionBoundsRegression.lean CircularResourcesRegression.lean GovernanceHeadroomRegression.lean InstitutionalAllowanceRegression.lean)
+if grep -En '\b(sorry|admit|axiom|unsafe|native_decide)\b' "${sources[@]}" "${regressions[@]}"; then
+  echo 'Unexpected proof escape hatch or axiom declaration in theorem source.' >&2
+  exit 1
+fi
+# Every named theorem must have an audit entry, with no extras or omissions.
+diff -u <(awk '
+  /^namespace / { depth++; ns[depth]=$2 }
+  /^end([ ]|$)/ { depth-- }
+  /^theorem / { name=$2; for (i=depth; i>0; i--) name=ns[i] "." name; print name }
+' "${sources[@]}" | sort) \
+  <(awk '/^#print axioms / { print $3 }' "${audits[@]}" | sort)
+lake build
+{ for audit in "${audits[@]}"; do lake env lean "$audit"; done; } | tee audit.log
+if grep -Eq 'sorryAx|Lean.ofReduceBool|Lean.trustCompiler' audit.log; then
+  echo 'Untrusted proof dependency in audit.' >&2
+  exit 1
+fi
+# Reject all nonstandard dependencies, not only known proof escape hatches.
+awk '/depends on axioms:/ {
+  while (index($0, "]") == 0 && (getline nextline) > 0) $0=$0 " " nextline
+  sub(/^.*\[/, ""); sub(/\].*$/, ""); n=split($0,a,/,[[:space:]]*/)
+  for (i=1; i<=n; i++) if (a[i] != "propext" && a[i] != "Classical.choice" && a[i] != "Quot.sound") {
+    print "Unexpected axiom dependency: " a[i] > "/dev/stderr"; bad=1
+  }
+} END { exit bad }' audit.log
+for regression in "${regressions[@]}"; do lake env lean "$regression"; done
+
+python3 ../validation/check_absorption_exact.py

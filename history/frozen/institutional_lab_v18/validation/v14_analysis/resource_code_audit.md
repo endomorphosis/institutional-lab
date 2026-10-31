@@ -1,0 +1,55 @@
+# Independent resource/production design audit of sealed v13
+
+Scope: read-only code inspection of `institutional_lab_v13`; no source changes and no astronomical assumptions. File references below are relative to its `institutional_lab/`. Raw-world endpoint quantification is a separate audit. Read-only imports used `PYTHONDONTWRITEBYTECODE=1`.
+
+## Main conclusion
+
+Resource accounting can balance perfectly while the causal model has no suitable mechanism for the question being asked. The full stress experiment runs `RecruitmentWorld` (`full_stress_experiments.py:38–40`), not `kernel.World`. The independent physical kernel **does** have solar power, mining, scrap recycling and a shared energy budget (`kernel.py:135,150–155,179–198`). The full stress reproductive ecology does **not** connect to these mechanisms. Therefore “the code contains no recycling” is incorrect; “the 432-world stress ecology has no usable recycling or explicit energy budget” is correct. Holding renewable energy constant requires either declaring it nonbinding or introducing a constant power-flow ledger; there is no full-stress energy setting to hold fixed today.
+
+## Accounting: present checks and their limits
+
+- Biomass + food in personal stores and treasuries + treaty escrow + cumulative biological outflows equals initial inventory + accumulated growth (`multilevel.py:153–161`, `strategic.py:102–103`). Harvest transfers biomass to food and explicitly expends one unit of food per successful work action (`reproductive_ecology.py:95–104`). These are meaningful conservation checks.
+- Every person needs two food units each tick, including children; an incomplete meal increments a consecutive-underfeeding counter, full meals reset it, and the third incomplete meal kills (`reproductive_ecology.py:115–125`). Two incomplete meals already prevent next-tick work (`multilevel.py:287–289`). Conflict adds displacement/exclusion (`conflict.py:505–511`). This creates a sharp hunger-incapacity trap but is not a ledger error.
+- Minerals are conserved as unused stock + active capital + permanently retired capital (`reproductive_ecology.py:519–521`). Retirement is not physical destruction, but the retired stock has no recovery recipe. One mineral and two food units build a capital unit; it expires after four ticks (`:40–44,256–269`). Food costs are recorded as biological outflows, not stored energy/material intermediates.
+- The independent kernel's recycle recipe is lossless scrap-to-material at one work and one energy per unit; plants decay to scrap, solar does not decay, and waste has no recovery recipe (`kernel.py:128–155`). Even connecting this kernel would require consciously choosing those technological assumptions rather than treating it as a calibrated circular economy.
+
+## Causal-model findings
+
+### 1. Renewable stock floor is a structural absorbing trap
+
+`renewable_growth` is `min(growth_cap, capacity-stock, floor(0.2*stock))` by default (`reproductive_ecology.py:214–217`). Stocks **0,1,2,3,4 never regrow** without inflow. This includes positive stocks, not just true biological extinction. Probe verified growth at stocks 0…6 is 0,0,0,0,0,1,1. Fractional carryover, continuous stocks or unbiased stochastic rounding would distinguish discretization from biological minimum viable stock; if an ecological threshold is intended it needs its own explicit parameter. Regrowth is population-stock limited, not energy limited.
+
+### 2. Gross production, net food and demographics need separate feasibility envelopes
+
+At default no-capital production, a cooperating capable adult extracts 4 and returns **3 net food**; a defector extracts 2 and keeps **1 net food** (`reproductive_ecology.py:93–104`). Maintenance is 2. Consequently even with unlimited accessible biomass a standalone default defector cannot feed itself indefinitely without transfers/capital/initial savings. A cooperator's 1-unit individual-equivalent surplus is before monitoring, bonds, offspring, conflict and other overhead. This is a production-assumption asymmetry, not evidence about institutions.
+
+Six founders/group imply 12 food maintenance and, if all six work, six units of effort. A group with all six cooperating needs 24 biomass to sustain their gross production. Scarce ecology replenishment is capped at 5/group/tick, and begins at 4; it cannot indefinitely support six founders' maintenance even with zero effort/overhead. Constrained caps regrowth at 20, leaving at most 2 above 12 maintenance + 6 effort before overhead. Abundant starts regrowth 60 with cap 120 and can in principle provide more. These are necessary arithmetic conditions, not predictions of realized survival. Ecology constants are `multilevel.py:15`; actual growth is stock-dependent, so reported potential regrowth is not realized supply.
+
+Bond food costs are paid per funded pair per tick, not only per successful birth (`recruitment_ecology.py:70–101`). v13 explicitly sets bond reserve to zero (`full_stress_experiments.py:27–29`). A degree-one parent's bond costs its entire no-capital cooperative surplus before birth/care/monitoring; two bonds cost twice that. It is essential to compare resource requirements over full lifetimes, including dependent years, rather than only a birth affordability test.
+
+### 3. Capital improves extraction, not ecological replenishment
+
+Each public capital unit adds one requested harvest **to each capable adult in its group**; private capital adds one for its owner (`reproductive_ecology.py:219–220,93`). No capital raises biomass growth, carrying capacity, processing yield or food production independent of harvest. Thus recycling could preserve extraction capacity but cannot by itself restore renewable stocks or fix food distribution, hunger, reproduction or labor losses. Model an explicitly chosen technology menu rather than assuming recycled metal must solve every scarcity.
+
+### 4. Planning is deliberately approximate, and one mismatch is directly reproducible
+
+The forecast extrapolates fixed adults, previous cooperation and observed restraint, assumes perfect public reserve enforcement within the forecast, ignores births/deaths, and uses equal-resident shadow claims rather than realized distributions (`reproductive_ecology.py:225–254,279–294`). **It also forecasts harvest by all adults, including people unable to work from hunger/displacement.** A read-only controlled in-memory probe set all adults' hunger to 2: group 0 had zero actually capable workers, while `resource_forecast(0,1)` still predicted 18 net public food. This can authorize mineral/food expenditure for unavailable labor. Treat as forecast-model mismatch, not conservation violation. At minimum exclude currently incapable labor; uncertainty about future recovery should be explicit and tested.
+
+Forecast horizons are 1 or 3, capital life 4. Conservation returns may emerge outside the horizon. State reserves are evaluated by comparing deterministic reserved vs unreserved trajectories then multiplying benefit by enforcement probability (`:283`); this is generally not the expectation of stochastic enforcement because biomass growth is nonlinear. This deserves a matched stochastic or bounded-expectation control rather than a claim of optimal resource management.
+
+### 5. Allocation matters independently of aggregate supply
+
+Treasury spending allocates proportional/equal shares of the available budget, not a guaranteed two-food ration to the hungry (`multilevel.py:199–219`). Reserved policy retains one third. Public projects draw treasury first, then adult stores above two (`strategic.py:150–183`); the treasury reserve does not earmark dependent meals. Care happens only afterward (`reproductive_ecology.py:113,317–329`). Food can be present but not directed to persons about to lose capacity or die. Aggregate inventory must therefore be disaggregated into accessible biomass, allocated edible stores, treasury/escrow, and who holds food during starvation. Endpoint inventories alone cannot prove this mechanism caused deaths.
+
+## Minimal corrected-model requirements and controls
+
+1. **Versioned dimensional contract:** tick duration, population age scale, food/metabolic units, biomass growth, work capacity, energy flows, mineral stocks; mark all coefficients synthetic unless calibrated. Renewable energy held constant/nonbinding explicitly. Never infer food from minerals merely because both are resources.
+2. **Separate conservation ledgers:** biological mass/food, mineral mass by virgin/active/scrap/recovered/loss stocks, and energy input/use/curtailment. Every retirement releases specified recoverable scrap; recycling has explicit yield, labor and energy requirements. No energy-to-mass creation and no invented replenishment of virgin stock.
+3. **Production viability controls:** isolated homogeneous group, conflict and institution friction disabled; compare net lifetime food surplus, worker/dependent ratios and replacement. Positive control where parameters admit persistence; negative controls with maintenance above maximum output, no reproduction, or no accessible food. Viability must be demonstrated in controls, not forced in experimental worlds.
+4. **Growth controls:** stock 1…4 recovers under fractional accumulation when growth should be positive; exact zero remains absorbing if intentionally closed; a declared minimum viable biomass threshold has a separate test. Match coarse and fine unit scales to expose integer artifacts.
+5. **Recycling controls:** repeated build-retire-recycle cycles conserve material; perfect yield/nonbinding energy does not exhaust material; imperfect yield accumulates specified loss; zero energy/labor blocks recycling; recycling alone never creates food or biomass.
+6. **Forecast controls:** zero capable workers predicts zero current harvest; realized single-step outcomes match deterministic forecasts; explicitly compare horizon-1/3 vs full-lifetime returns; capital evaluated under stock-depletion and abundance controls; enforce material and energy opportunity costs.
+7. **Allocation/hunger controls:** sufficient accessible food + guaranteed meal rule prevents starvation; deliberately blocked access can produce starvation despite aggregate stock; recovery from two incomplete meals occurs if aid arrives; no-food deaths and age deaths separately classified. Keep rules matched across institutional comparisons.
+8. **Observational instrumentation:** reason-specific mortality (including simultaneous age/hunger flags), pre-meal edible holdings/treasury/escrow, capable workers, gross harvest/effort/net food, realized growth, food costs by mechanism, births/endowments/care, remaining/active/retired minerals, and energy slack. Instrumentation must not consume randomness or change event ordering, and must preserve complete retained-row report/state/RNG hashes before causal interventions.
+
+These findings justify a resource/population redesign and targeted controls. They do not rank governments, prove recycling sufficient, or establish that all extinction was physical resource exhaustion.

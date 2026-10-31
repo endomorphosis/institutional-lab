@@ -1,0 +1,68 @@
+{
+  "schema": "institutional-lab/social-genetics-experiments/v1",
+  "provenance": {
+    "files_sha256": {
+      "institutional_lab/__init__.py": "bcac8011442c25657db0e74dcb1808b02e7222def7223a3f33eaffdff0b72085",
+      "institutional_lab/social_genetics.py": "223deaa90ad96c29b03d8f13ecd06f99a22e2da128c8ac85d3b8d9403ea11124",
+      "institutional_lab/social_genetics_experiments.py": "13fe78247b75ab35b28368a038032f2736099d8d69f631e9bc37e4319cf945c2",
+      "institutional_lab/resistance.py": "09561b4414acd78d99647fa74d52c07ce06ede8b36226e6b0cd4a058a1253cfa",
+      "institutional_lab/coevolution.py": "d099068da1a90afb4b074bbaf2191fb699e5c7cbe3da1562d5dcba27feb27248",
+      "institutional_lab/strategic.py": "9795d8a178a7729ef23e1f96cd0dea814404eb208259af392071a3f15a4d9309",
+      "institutional_lab/conflict.py": "cc8399cc499b050de8cfa184261156b48507b7dfe7ac05c4c57c24dcb2ad265c",
+      "institutional_lab/multilevel.py": "887eb7c440ac9bdfdceb7d5f35c7a27e72b483b603706c2510be95c2a8a753e7",
+      "institutional_lab/coevolution_experiments.py": "b9f407f735ce158f79faf57071bf9eacac9b1a59bb2e39d349429dd76121b1e1",
+      "institutional_lab/strategic_experiments.py": "3cb80e78abfc955f79f742a544b4aa8dae94a6a59578c444cd666ddb85e9e530",
+      "institutional_lab/conflict_experiments.py": "e41775a93e7b9cc62f018a62de9bf8b2acc5adda755509e1eaa95d9c0991493b",
+      "institutional_lab/stress_experiments.py": "373b8a879b2e41e409f5386d52ddaeb2944d03d755f0363b6c8405fbcb53da5e",
+      "docs/SOCIAL_GENETICS_EXPERIMENTS.md": "8a851525ac164b2ba4c53ee245115a5b96074a6438c0de05c70a796569a05774",
+      "tests/test_social_genetics_experiments.py": "adeb348829f6ed833c4250fedd1ca260b9aeb5ff8a0056aec216bbe70db42070"
+    },
+    "combined_sha256": "e1a5f57fe4e60a56fbf5c415b28349131ba36a69a965ada7fe2cceb6a64ca99e"
+  },
+  "artifacts": {
+    "social_genetics_v09_design.json": {
+      "bytes": 15532,
+      "sha256": "5082b617dbaf37670ffa550a4da8c1b5af1a1f811e95a85b4b12a3480fabbac8"
+    },
+    "social_genetics_v09_controlled.json": {
+      "bytes": 204970,
+      "sha256": "8e0273f86445f300d7ddfe0bf47747d2e844197c8cca14240484ddf4d64d2cc9"
+    },
+    "social_genetics_v09_expression.jsonl.gz": {
+      "filename": "social_genetics_v09_expression.jsonl.gz",
+      "bytes": 3054735,
+      "sha256": "d609c28578ccf1aa128265b87ffd7097d7a4d00cab9e38b4def03d00e0b0b530"
+    },
+    "social_genetics_v09_expression_summary.json": {
+      "bytes": 4303923,
+      "sha256": "3bf684594e5c89d017b09d092412a593160de7208c9ac31134189b4be4197fc0"
+    },
+    "social_genetics_v09_introductions.jsonl.gz": {
+      "filename": "social_genetics_v09_introductions.jsonl.gz",
+      "bytes": 10268052,
+      "sha256": "b789cb8b72ae726e4a791f6d1c1ea84ac5829b6a1af68b9a73d8b9f73d509ccc"
+    },
+    "social_genetics_v09_introductions_summary.json": {
+      "bytes": 5895743,
+      "sha256": "434e2303c8c4bcb2d8706a840d52ed35eac436bc45522a80a4ea2f142b2c6312"
+    }
+  },
+  "exact_replays": [
+    {
+      "panel": "expression",
+      "condition_id": "scarce/both",
+      "seed": 7,
+      "rotation": 2,
+      "full_report_sha256": "338263104e9acd9208513492acba99813e5267f79a1f1d59c436ceb98e3a5faa",
+      "exact_match": true
+    },
+    {
+      "panel": "introductions",
+      "condition_id": "scarce/rare_high_resistance",
+      "seed": 7,
+      "rotation": 2,
+      "full_report_sha256": "0066ad750421caecb3514895918218cfa724fcf5cc9331c81f856c494f74bcad",
+      "exact_match": true
+    }
+  ]
+}

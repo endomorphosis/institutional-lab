@@ -1,0 +1,247 @@
+{
+  "schema": "institutional-lab/reproductive-exact-game/v1",
+  "named_games": {
+    "coordination": {
+      "payoffs": [
+        [
+          "4",
+          "0"
+        ],
+        [
+          "0",
+          "3"
+        ]
+      ],
+      "pure_ess": [
+        true,
+        true
+      ],
+      "strict_first_order_invasion": [
+        false,
+        false
+      ],
+      "interior_frequency_strategy_zero": "3/7",
+      "interior_ess": false,
+      "neutral_everywhere": false,
+      "classification": "bistability",
+      "interpretation": "exact symmetric frequency-dependent game, not the agent-based model"
+    },
+    "anti_coordination": {
+      "payoffs": [
+        [
+          "1",
+          "4"
+        ],
+        [
+          "3",
+          "2"
+        ]
+      ],
+      "pure_ess": [
+        false,
+        false
+      ],
+      "strict_first_order_invasion": [
+        true,
+        true
+      ],
+      "interior_frequency_strategy_zero": "1/2",
+      "interior_ess": true,
+      "neutral_everywhere": false,
+      "classification": "mutual_invasion",
+      "interpretation": "exact symmetric frequency-dependent game, not the agent-based model"
+    },
+    "dominance": {
+      "payoffs": [
+        [
+          "4",
+          "3"
+        ],
+        [
+          "2",
+          "1"
+        ]
+      ],
+      "pure_ess": [
+        true,
+        false
+      ],
+      "strict_first_order_invasion": [
+        false,
+        true
+      ],
+      "interior_frequency_strategy_zero": null,
+      "interior_ess": false,
+      "neutral_everywhere": false,
+      "classification": "pure_zero_ess",
+      "interpretation": "exact symmetric frequency-dependent game, not the agent-based model"
+    },
+    "neutral": {
+      "payoffs": [
+        [
+          "2",
+          "2"
+        ],
+        [
+          "2",
+          "2"
+        ]
+      ],
+      "pure_ess": [
+        false,
+        false
+      ],
+      "strict_first_order_invasion": [
+        false,
+        false
+      ],
+      "interior_frequency_strategy_zero": null,
+      "interior_ess": false,
+      "neutral_everywhere": true,
+      "classification": "neutral",
+      "interpretation": "exact symmetric frequency-dependent game, not the agent-based model"
+    },
+    "second_order_ess": {
+      "payoffs": [
+        [
+          "2",
+          "3"
+        ],
+        [
+          "2",
+          "1"
+        ]
+      ],
+      "pure_ess": [
+        true,
+        false
+      ],
+      "strict_first_order_invasion": [
+        false,
+        true
+      ],
+      "interior_frequency_strategy_zero": null,
+      "interior_ess": false,
+      "neutral_everywhere": false,
+      "classification": "pure_zero_ess",
+      "interpretation": "exact symmetric frequency-dependent game, not the agent-based model"
+    }
+  },
+  "resource_games": {
+    "enforced_bistability": {
+      "parameters": {
+        "u": 0,
+        "b": 3,
+        "c": 2,
+        "g": 2,
+        "p": 2,
+        "k": 1
+      },
+      "restraint_threshold": "b+p > c+g",
+      "payoffs": [
+        [
+          "4",
+          "0"
+        ],
+        [
+          "3",
+          "2"
+        ]
+      ],
+      "pure_ess": [
+        true,
+        true
+      ],
+      "strict_first_order_invasion": [
+        false,
+        false
+      ],
+      "interior_frequency_strategy_zero": "2/3",
+      "interior_ess": false,
+      "neutral_everywhere": false,
+      "classification": "bistability",
+      "interpretation": "exact symmetric frequency-dependent game, not the agent-based model"
+    },
+    "weak_enforcement_overharvest": {
+      "parameters": {
+        "u": 0,
+        "b": 3,
+        "c": 2,
+        "g": 2,
+        "p": 0,
+        "k": 0
+      },
+      "restraint_threshold": "b+p > c+g",
+      "payoffs": [
+        [
+          "4",
+          "1"
+        ],
+        [
+          "5",
+          "2"
+        ]
+      ],
+      "pure_ess": [
+        false,
+        true
+      ],
+      "strict_first_order_invasion": [
+        true,
+        false
+      ],
+      "interior_frequency_strategy_zero": null,
+      "interior_ess": false,
+      "neutral_everywhere": false,
+      "classification": "pure_one_ess",
+      "interpretation": "exact symmetric frequency-dependent game, not the agent-based model"
+    },
+    "strong_ecological_return_restraint": {
+      "parameters": {
+        "u": 0,
+        "b": 6,
+        "c": 2,
+        "g": 2,
+        "p": 0,
+        "k": 0
+      },
+      "restraint_threshold": "b+p > c+g",
+      "payoffs": [
+        [
+          "10",
+          "4"
+        ],
+        [
+          "8",
+          "2"
+        ]
+      ],
+      "pure_ess": [
+        true,
+        false
+      ],
+      "strict_first_order_invasion": [
+        false,
+        true
+      ],
+      "interior_frequency_strategy_zero": null,
+      "interior_ess": false,
+      "neutral_everywhere": false,
+      "classification": "pure_zero_ess",
+      "interpretation": "exact symmetric frequency-dependent game, not the agent-based model"
+    }
+  },
+  "exhaustive_matrices": 625,
+  "ordered_resident_checks": 1250,
+  "matrix_entry_domain": [
+    -2,
+    -1,
+    0,
+    1,
+    2
+  ],
+  "limits": [
+    "Payoffs are analytic examples, not calibrated fertility or resource payoffs",
+    "No mapping from these games to the full ABM has been proved"
+  ]
+}

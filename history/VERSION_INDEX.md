@@ -3,9 +3,10 @@
 ## Why the earlier versions are not folders in the code browser
 
 **Earlier versions are historical research releases, not generally deprecated work.**
-The Git source view intentionally contains compact v0.17/v0.18 working trees and
-small historical test fixtures. The older generated releases and bulky evidence
-are stored as separate versioned archive assets, rather than duplicated into Git.
+The repository root now contains one current development package and test suite.
+Immutable v0.17/v0.18 reference graphs and historical fixtures are under
+`history/frozen/`; they are not active development versions. Older generated
+release archives and bulky evidence remain separately inventoried.
 A newer experiment does not erase an older experiment or validate all of its claims.
 
 This index covers **100 inventoried artifacts (99 ZIPs and one PNG),

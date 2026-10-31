@@ -12,15 +12,13 @@ This inventory is reconstructed from available project release files, not a clai
 
 Release-asset ZIP integrity and current local bytes are checked during staging. Historical scientific results are not rerun or newly validated by inventorying their archives. The 11 v0.8 raw parts have been reconciled with Library. Further Library/Space reconciliation is still required to certify that no historical delivery exists only remotely. No remote file IDs or download locations are invented here.
 
-## Pending
+## Current delivery status and remaining evidence limits
 
-1. Verify access to the user-approved new private GitHub repository.
-2. Push the compact source and manifests without fabricating prior Git history.
-3. Upload all canonical listed generated project release archives as clearly versioned release assets; verify remote asset sizes/checksums or downloaded bytes.
-4. Reconcile remote Library/Space-only historical deliveries, including any missing v0.8 source freeze.
-5. Upload and verify all eight v18 release artifacts along with prior release assets.
+The current requested delivery is a consolidated development monorepo, not continued ZIP publication. Current source, tests, native/formal workspaces and required fixtures are directly browsable at the repository root; immutable reference graphs are under `history/frozen/`.
 
-Until those steps are complete, this is a locally prepared archive, **not a completed GitHub upload**.
+Before consolidation, the private repository's source commit `5122abfdf31affdb8b6dc0580b8d66ed9887f1d5` was remotely verified. The latest completed remote archive reconciliation found **45 of 100** inventoried assets with matching size and SHA-256. Remaining outcomes are unconfirmed; execution-policy interruptions stopped further archive work. Existing assets are preserved, and their presence must not be inferred from filenames alone. This paragraph records that historical checkpoint, not a live remote inventory or a claim that the consolidated branch is already uploaded.
+
+Original-chat artifact recovery and any missing v0.8 source freeze remain unresolved. Local source consolidation does not fill those evidence gaps or rerun historical studies.
 
 ## Original-chat artifact limitation
 

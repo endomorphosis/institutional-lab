@@ -1,40 +1,62 @@
-# Institutional Lab — research archive
+# Institutional Lab
 
-The latest completed study is **v0.18**. Start with its [results, limits and verification instructions](institutional_lab_v18/README.md). This is a finite synthetic institutional-incentive assay, not empirical proof for or against a political philosophy.
+One current development monorepo for auditable institutional, ecological, evolutionary and game-theoretic simulations.
 
-v18 reports 432 logical branches and 5,280 physical ticks, including 72 verified replay ticks, from two starting states. Its separate formal layer has 35 new results plus two reused results. Published empirical aggregates are not simulator calibration. No ESS verdict is established.
+**Software: 0.18.1. Latest completed scientific assay: v0.18.** This consolidation changes packaging, discovery and reproducibility paths. It does not create a new scientific experiment or establish an evolutionary-stability verdict about any real government.
 
-## Repository layout
-
-- `institutional_lab_v18/`: exact compact v0.18 completed release, with recovery, audit and postrun sibling roots retained. Base/update release ZIPs are deliberate byte-identical aliases.
-- `institutional_lab_v17/`: exact compact v0.17 release, including Python/C code, tests, Lean proofs, protocols, empirical source attribution and selected evidence.
-- `institutional_lab_v14/`: the single frozen historical fixture required by v17 parity tests; **not** the full v14 release.
-- `history/`: archive checksums, archive member inventories, full v17 evidence inventory and original release verification records.
-- `tools/`: integrity verification for this prepared source snapshot.
-
-The source layout is intentionally unchanged: flattening it would break historical fixture paths and invalidate provenance. Original historical versions are archived snapshots, not reconstructed Git commits. No historical commit dates or author identities have been fabricated.
-
-## Run verification
-
-Requires Python 3.10+, a C11 compiler, Bash and the pinned Lean **4.19.0** toolchain. See [requirements](institutional_lab_v17/REQUIREMENTS.md).
+## Start here
 
 ```sh
-python3 tools/verify_snapshot.py
-python3 tools/verify_v18_snapshot.py
-cd institutional_lab_v18
-make test
+# Python 3.10 or later; the simulation package has no third-party Python dependencies.
+python3 -m pip install -e .
+institutional-lab capabilities
+institutional-lab capabilities --json
+institutional-lab --help
 ```
 
-Do **not** rerun held-out scientific cells merely to verify delivered bytes. `make test` exercises software/proof checks; full scientific reproducibility requires the separately listed raw evidence and documented protocols.
+Without installation, use `python3 -m institutional_lab.cli` in place of `institutional-lab` from this checkout. Editable installation is the supported full-monorepo development workflow. The Python wheel contains the simulation package, not a bundled Lean compiler, native toolchain, empirical workspaces or historical datasets.
 
-## Complete history and large evidence
+## Current code, directly browsable
 
-**Earlier versions are preserved, not generally deprecated.** Use the [version-by-version index](history/VERSION_INDEX.md) for v0.1–v0.18 filenames, purposes, dependencies and genuine recovery gaps. The code view contains compact current snapshots; historical full releases and large evidence are separate release assets.
+- [`institutional_lab/`](institutional_lab/): the single supported Python package and CLI, including the retained historical model capabilities.
+- [`tests/`](tests/): current regression, invariant, integration and parity tests.
+- [`native/`](native/): bounded native kernel and training checks. Native coverage is not equivalent to every Python model feature.
+- [`lean/`](lean/) and [`formal_boundaries/`](formal_boundaries/): pinned Lean proofs, exact arithmetic checks and explicit limits on interpretation.
+- [`empirical/`](empirical/): separate observed-data and published-aggregate checks. These do not calibrate every simulation parameter.
+- [`validation/`](validation/): current experiment/audit tooling and required input fixtures; executing a new study requires a new protocol and output location.
+- [`examples/`](examples/) and [`docs/`](docs/): examples, model documentation and usage.
+- [`history/frozen/`](history/frozen/): immutable reference code and evidence needed to reproduce historical comparisons. These are not competing active package versions.
 
-[Release asset inventory](history/RELEASE_ASSETS.json) records the locally available generated project release archives and their SHA-256 hashes. [Coverage](history/COVERAGE.md) distinguishes available files from unverified historical completeness. Large raw evidence and generated release ZIPs are deliberately not committed to Git and no LFS billing is enabled. They must be uploaded separately as release assets before this repository can be described as containing **all** available work. Inventory entries marked `not_uploaded` are not download links or claims of publication.
+See the [capability catalog](docs/FEATURES.md), [migration guide](docs/MONOREPO_MIGRATION.md), and [historical version index](history/VERSION_INDEX.md).
 
-V18 is now completed; v17 remains separately preserved. See [release status](history/DEVELOPMENT_STATUS.json).
+## Verify the checkout
 
-## Attribution and licensing
+Python, Bash, a C11 compiler and **Lean 4.19.0** are required for the aggregate check. Put the pinned Lean tools on PATH, then run:
 
-Original empirical references, source manifests, third-party vendor notices and methodological limitations are preserved. No new software/data license has been selected; inclusion does not grant rights beyond those provided by the original rights holders. Review those terms before redistribution beyond the intended private repository.
+```sh
+make check
+```
+
+The consolidated checkout passed **1,018 Python tests**, native sanitizer/differential checks, and both Lean verification layers in an isolated directory. See [verification evidence](docs/research/VALIDATION.json).
+
+The check verifies retained historical bytes and runs current Python, native and formal tests. It does **not** rerun consumed scientific trials, recoveries or held-out experiments. Component commands are `make python-test`, `make native-test`, `make lean-test`, `make verify-history`, and `make historical-tools-test`. The last runs bounded v15 development/preflight tests, not its held-out study.
+
+## Features versus supported combinations
+
+The package retains resource accounting, renewable/nonrenewable resources, governance, mobility, fairness/tag cooperation, conflict, strategic commitments, gene–culture abstractions, resistance, reproductive ecology, recruitment, circular resources, household exit and institutional incentives.
+
+They are not all interchangeable switches on a single validated world. In particular, the latest institutional-mechanism world intentionally rejects enabled conflict, resistance and social-genetics layers. Those capabilities remain available in their appropriate model families. The catalog identifies these boundaries; this migration does not remove them or silently change scientific assumptions.
+
+Inherited dispositions and signals are hypothetical model variables, not identified human ethnic genes. Formal proofs establish the stated mathematical/software properties under their assumptions, not empirical truth of the full human-society model.
+
+## Historical evidence and large data
+
+You do not need to extract release ZIPs to browse or develop the current software. Current source and required regression fixtures are ordinary files in this repository. Legacy fixed-seed experiment launchers are replay/exploration tools, not fresh-study attestations; see the migration guide. Frozen historical source maps and audit seals remain separately verified under `history/frozen/`.
+
+Large generated trajectories and raw research datasets are not duplicated into Git. The [artifact inventory](history/RELEASE_ASSETS.json) and [coverage record](history/COVERAGE.md) describe available evidence and genuine recovery limits. Prior archive uploads are incomplete; do not infer remote availability from an inventory filename. Historical failed/superseded attempts remain documented and are not pooled as independent observations.
+
+The latest v0.18 assay and its limits are preserved in the [frozen release documentation](history/frozen/institutional_lab_v18/docs/v18_release/). The standalone Self-Enforcing Exit project is a separate repository, not an implicit dependency of this simulator.
+
+## Licensing and publication
+
+No new open-source license has been selected. Preserve third-party notices and empirical source attribution. The intended repository remains private. There is no automatically executing CI workflow in this consolidation; `make check` is the local verification entry point.
