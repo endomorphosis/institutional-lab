@@ -29,6 +29,8 @@ Do **not** rerun held-out scientific cells merely to verify delivered bytes. `ma
 
 ## Complete history and large evidence
 
+**Earlier versions are preserved, not generally deprecated.** Use the [version-by-version index](history/VERSION_INDEX.md) for v0.1–v0.18 filenames, purposes, dependencies and genuine recovery gaps. The code view contains compact current snapshots; historical full releases and large evidence are separate release assets.
+
 [Release asset inventory](history/RELEASE_ASSETS.json) records the locally available generated project release archives and their SHA-256 hashes. [Coverage](history/COVERAGE.md) distinguishes available files from unverified historical completeness. Large raw evidence and generated release ZIPs are deliberately not committed to Git and no LFS billing is enabled. They must be uploaded separately as release assets before this repository can be described as containing **all** available work. Inventory entries marked `not_uploaded` are not download links or claims of publication.
 
 V18 is now completed; v17 remains separately preserved. See [release status](history/DEVELOPMENT_STATUS.json).
