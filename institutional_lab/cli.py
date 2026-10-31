@@ -111,10 +111,61 @@ def main():
     integrated.add_argument("--regimes", nargs=3, choices=REGIMES)
     integrated.add_argument("--trace", action="store_true")
     integrated.add_argument("--output", type=Path)
+    demography = sub.add_parser("empirical-demography", help="Separate sourced expected-cohort projection; not a calibrated society ABM")
+    demography.add_argument("--profile", type=Path, default=Path("empirical/v20"),
+                            help="Source data directory (table forcing) or serialized profile JSON; default: empirical/v20 in the working directory. Fitted JSON is opt-in.")
+    demography.add_argument("--year", type=int,
+                            help="Source-directory year (default: 2024); with JSON, must match its stored year")
+    demography.add_argument("--months", type=int, default=12, help="Fixed-period no-migration scenario duration, 0..1200 (default: 12)")
+    demography.add_argument("--steps-per-year", type=int, choices=(12, 24, 48, 96), default=12,
+                            help="Numerical resolution, not empirical uncertainty (default: 12)")
+    demography.add_argument("--profile-output", type=Path, help="Export the applied inputs/provenance as checksummed profile JSON")
+    demography.add_argument("--output", type=Path, help="Write projection report JSON instead of stdout")
     capabilities = sub.add_parser("capabilities", help="List retained features and compatibility boundaries; no experiment is run")
     capabilities.add_argument("--json", action="store_true", help="Emit machine-readable capability metadata")
     capabilities.add_argument("--output", type=Path)
     args = parser.parse_args()
+    if args.command == "empirical-demography":
+        from . import __version__
+        from .empirical_demography import DemographyConfig, load_profile, project_months
+        try:
+            if not 0 <= args.months <= 1200:
+                raise ValueError("--months must be in [0,1200]")
+            if args.year is not None and not 1900 <= args.year <= 2200:
+                raise ValueError("--year must be in [1900,2200]")
+            source = args.profile.resolve()
+            if not source.exists():
+                raise ValueError("profile input does not exist: " + str(args.profile)
+                                 + "; supply --profile with a source directory or serialized JSON (data are not bundled in the wheel)")
+            outputs = [path.resolve() for path in (args.output, args.profile_output) if path is not None]
+            if len(outputs) == 2 and (outputs[0] == outputs[1] or
+                    (outputs[0].exists() and outputs[1].exists() and outputs[0].samefile(outputs[1]))):
+                raise ValueError("--output and --profile-output must be different files")
+            for target in outputs:
+                if target == source or (target.exists() and target.samefile(source)):
+                    raise ValueError("output must not overwrite the input profile")
+                if source.is_dir() and target.is_relative_to(source):
+                    raise ValueError("output must be outside the source-data directory")
+            profile = load_profile(source, year=2024 if args.year is None else args.year)
+            if args.year is not None and profile.year != args.year:
+                raise ValueError("--year must match the serialized profile year")
+            config = DemographyConfig(start_date=f"{profile.year}-07-01", steps_per_year=args.steps_per_year)
+            value = project_months(profile, months=args.months, config=config)
+            exported = profile.to_dict()
+            value["profile_payload_sha256"] = exported["payload_sha256"]
+            value["software_version"] = __version__
+            text = json.dumps(value, indent=2, sort_keys=True, allow_nan=False) + "\n"
+            if args.profile_output:
+                args.profile_output.parent.mkdir(parents=True, exist_ok=True)
+                args.profile_output.write_text(json.dumps(exported, indent=2, sort_keys=True, allow_nan=False) + "\n")
+            if args.output:
+                args.output.parent.mkdir(parents=True, exist_ok=True)
+                args.output.write_text(text)
+            else:
+                print(text, end="")
+        except (OSError, ValueError, TypeError, KeyError, OverflowError) as error:
+            parser.error(str(error))
+        return
     if args.command == "capabilities":
         from .capabilities import catalog, format_catalog
         value = catalog()

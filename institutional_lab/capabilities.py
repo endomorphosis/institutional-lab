@@ -57,6 +57,9 @@ _FEATURES = [
     _feature("integrated-society", "0.19", "Interacting conflict, resistance, inherited traits, ecology and institutions",
              ["institutional_lab.integrated_society", "institutional_lab.integrated_ledger", "institutional_lab.integrated_runner"], "integrated-world",
              "Opt-in rich Python world with post-politics cash settlement, unified authority, fiscal feedback, mating/trait transmission and funded migration/resource controls. Synthetic research integration, not human calibration or an ESS proof."),
+    _feature("empirical-demography", "0.20", "Sourced expected-cohort demography and optional descriptive fertility fit",
+             ["institutional_lab.empirical_demography", "institutional_lab.demographic_calibration"], "empirical-components",
+             "Separate fixed-period no-migration expected-cohort projection; provisional U.S. national scope. Default table forcing, optional three-coefficient 2024 age-rate curve. The retained curve loses to persistence in already-inspected 2025 retrospective assessment; no integrated society calibration."),
 ]
 
 _BUNDLES = [
@@ -65,6 +68,7 @@ _BUNDLES = [
     dict(id="circular-worlds", support="configuration_dependent", description="Circular resource/recruitment adapter with optional funded governance."),
     dict(id="bounded-mechanisms", support="restricted_combination", description="Preserved v17/v18 bounded mechanism implementation; its historical hard exclusions remain enforced."),
     dict(id="integrated-world", support="explicit_interaction_contract", description="IntegratedSocietyWorld composes rich inherited layers and new institutional adapters with a published phase/accounting contract."),
+    dict(id="empirical-components", support="separate_sourced_component", description="Expected-cohort demographic runtime with explicit sourced inputs; not coupled to the historical or integrated society engines."),
     dict(id="research-harnesses", support="guarded_source_workflows", description="Frozen experiment designs and historical study harnesses are not automatically rerun by discovery."),
 ]
 
@@ -84,12 +88,15 @@ _RULES = [
     dict(id="integrated-scope", status="conditional_integration", features=["integrated-society"],
          source="docs/INTEGRATED_SOCIETY.md",
          reason="Three jurisdictions/one physical site each; actual treasury cash is not profit; conservative current-buffer admission; default public planner and explicit private plans; no full native implementation, empirical calibration or whole-program Lean proof."),
+    dict(id="empirical-demography-not-society-coupling", status="unsupported_coupling", features=["empirical-demography", "integrated-society", "institutional-mechanisms", "reproductive-ecology"],
+         source="docs/EMPIRICAL_DEMOGRAPHY.md",
+         reason="Sourced marginal birth/death schedules operate only in a separate expected-cohort component. No pairing, food/cash, starvation, genome, ethnicity or institutional causal calibration; attaching legacy demographic gates would change the observation contract and can double-count mortality. Historical defaults and exclusions remain unchanged."),
     dict(id="native-scope", status="separate_component", features=["native-pufferlib", "resource-reference"],
          source="native/README.md",
          reason="Native PufferLib implements only mine-only two-jurisdiction accounting, not harvesting, construction, demographics or the full Python/v18 world."),
     dict(id="evidence-layers", status="separate_component", features=["empirical", "formal"],
          source="README.md",
-         reason="Observed benchmarks are not simulator calibration; conditional Lean results are not whole-program refinement or political ESS validation."),
+         reason="Observed benchmarks and the bounded demographic rate fit are not whole-society calibration; conditional Lean results are not whole-program refinement or political ESS validation."),
 ]
 
 _COMPONENTS = [
@@ -99,6 +106,8 @@ _COMPONENTS = [
          scope="Centralized joint-action tabular Q-learning, not PPO, decentralized learning or a learned government."),
     dict(id="empirical", introduced_in="0.1", paths=["empirical/analyze.py", "empirical/v07/benchmark.py", "empirical/v11/benchmark.py", "empirical/v18_exit_validation/validate.py"],
          scope="Separate observed-data arithmetic/benchmarks; no implied full-model empirical validation."),
+    dict(id="demographic-source-workspace", introduced_in="0.20", paths=["empirical/v20/source_data.py", "empirical/v20/source_manifest.json", "empirical/v20/calibrate.py", "empirical/v20/CALIBRATION_SCOPE.md", "empirical/v20/PARAMETER_REGISTRY.json"],
+         scope="Retained source snapshots, extraction, restricted fit and retrospective assessment. Source files are not wheel data; installed CLI accepts an explicitly supplied source directory or serialized profile. Profile checksums establish integrity, not source authentication."),
     dict(id="formal", introduced_in="0.1", paths=["lean/check.sh", "formal_boundaries/check.sh"],
          scope="Conditional accounting/incentive and limit theorems with separate Lean verification."),
     dict(id="v15-resource-holdout", introduced_in="0.15", paths=["history/frozen/institutional_lab_v15/validation/v15_resource_holdout/runner.py"],
@@ -111,7 +120,7 @@ def catalog():
     return deepcopy(dict(schema="institutional-lab/capabilities/v1", current_version=__version__,
                          execution="metadata_only", features=_FEATURES, bundles=_BUNDLES,
                          compatibility=_RULES, source_components=_COMPONENTS,
-                         distribution_note="Python package installation exposes institutional_lab. Standalone native, empirical, formal and research workflows require the source monorepo; a wheel is not the complete research workspace."))
+                         distribution_note="Python package installation exposes institutional_lab, including the empirical-demography CLI with user-supplied profile inputs. Empirical source data are not bundled. Standalone native, empirical-source, formal and research workflows require the source monorepo; a wheel is not the complete research workspace."))
 
 
 def format_catalog(value=None):

@@ -2,7 +2,7 @@
 
 One current development monorepo for auditable institutional, ecological, evolutionary and game-theoretic simulations.
 
-**Software: 0.19.0. Latest completed historical scientific assay: v0.18.** The new opt-in [integrated society engine](docs/INTEGRATED_SOCIETY.md) combines social conflict, resistance, inherited traits, reproduction, resources and institutional adapters under an explicit shared execution contract. This is synthetic research integration, not empirical human calibration or an ESS verdict.
+**Software: 0.20.0. Latest completed historical scientific assay: v0.18.** The [integrated society engine](docs/INTEGRATED_SOCIETY.md) remains synthetic research integration, not empirical human calibration or an ESS verdict. The new, **separate** [empirically anchored demographic component](docs/EMPIRICAL_DEMOGRAPHY.md) projects expected cohorts using sourced population, mortality and birth-rate inputs. It does not calibrate or replace the society engine's mechanisms.
 
 ## Start here
 
@@ -13,6 +13,8 @@ institutional-lab capabilities
 institutional-lab capabilities --json
 institutional-lab --help
 institutional-lab integrated --config examples/integrated_config.json --ticks 8 --output run.json
+# Separate demographic component; source directory required (not bundled in wheel).
+institutional-lab empirical-demography --profile empirical/v20 --months 12 --output runs/demography.json
 ```
 
 Without installation, use `python3 -m institutional_lab.cli` in place of `institutional-lab` from this checkout. Editable installation is the supported full-monorepo development workflow. The Python wheel contains the simulation package, not a bundled Lean compiler, native toolchain, empirical workspaces or historical datasets.
@@ -30,6 +32,12 @@ Without installation, use `python3 -m institutional_lab.cli` in place of `instit
 
 See the [capability catalog](docs/FEATURES.md), [migration guide](docs/MONOREPO_MIGRATION.md), and [historical version index](history/VERSION_INDEX.md).
 
+## Empirical demographic scope
+
+The v0.20 starter target is **provisional U.S. national**, not a universal human model. Default empirical table forcing initializes July 2024 population estimates and holds 2024 period rates fixed, with no migration. Projection counts are calculated expected masses, **not observed calendar-year totals or official forecasts**. A three-coefficient fertility curve is available only through an explicitly selected fitted profile. In already-inspected 2025 retrospective assessment, it **fails to beat 2024 age-profile persistence** (weighted RMSE 4.055 versus 2.414 births per 1,000 female-years). Table forcing remains default.
+
+See the [CLI/profile guide](docs/EMPIRICAL_DEMOGRAPHY.md), [source manifest](empirical/v20/source_manifest.json), [calibration scope](empirical/v20/CALIBRATION_SCOPE.md), [parameter registry](empirical/v20/PARAMETER_REGISTRY.json), and [bounded numerical acceptance report](validation/empirical_demography/acceptance.json). Economic, political, mating, cultural and inherited behavioral mechanisms remain empirically unidentified. Numerical convergence is not empirical uncertainty or whole-society validation.
+
 ## Verify the checkout
 
 Python, Bash, a C11 compiler and **Lean 4.19.0** are required for the aggregate check. Put the pinned Lean tools on PATH, then run:
@@ -38,7 +46,7 @@ Python, Bash, a C11 compiler and **Lean 4.19.0** are required for the aggregate 
 make check
 ```
 
-The integrated 0.19.0 checkout passed **1,074 Python tests**, native sanitizer/differential checks, and both Lean layers, including **20 new conditional ledger theorems and 28 regression examples**. See [release verification](validation/integrated_development/RELEASE_VALIDATION.json) and [the integrated engine guide](docs/INTEGRATED_SOCIETY.md). The 15 development trajectories all pass numerical checks; two original positive-event coverage targets remain explicitly unmet and are covered by separate targeted contracts. Local checks are not empirical model validation.
+The earlier integrated 0.19.0 checkout passed **1,074 Python tests**, native sanitizer/differential checks, and both Lean layers, including **20 new conditional ledger theorems and 28 regression examples**. See its [release verification](validation/integrated_development/RELEASE_VALIDATION.json) and [integrated engine guide](docs/INTEGRATED_SOCIETY.md); this is a historical verification record, not a claim about the current checkout. Its 15 development trajectories all pass numerical checks; two original positive-event coverage targets remain explicitly unmet and are covered by separate targeted contracts. Local checks are not empirical model validation.
 
 The check verifies retained historical bytes and runs current Python, native and formal tests. It does **not** rerun consumed scientific trials, recoveries or held-out experiments. Component commands are `make python-test`, `make native-test`, `make lean-test`, `make verify-history`, and `make historical-tools-test`. The last runs bounded v15 development/preflight tests, not its held-out study.
 

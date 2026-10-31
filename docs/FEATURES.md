@@ -1,3 +1,7 @@
+# Empirical component 0.20 update
+
+The new `empirical-demography` capability is a **separate expected-cohort demographic component**, not an empirical calibration switch for the integrated world. It consumes sourced tables or an explicitly supplied serialized profile; table forcing is default. The optional fitted age curve loses to persistence in already-inspected 2025 retrospective assessment. The [profile and CLI guide](EMPIRICAL_DEMOGRAPHY.md) and [calibration scope](../empirical/v20/CALIBRATION_SCOPE.md) define its provisional U.S. target and unsupported causal/coupling claims.
+
 # Integrated release 0.19 update
 
 The new `integrated-society` capability composes previously separated rich dynamics through an explicit new contract. [Integrated engine documentation](INTEGRATED_SOCIETY.md) describes the implementation, tests and limits. The bounded v17/v18 world keeps its old exclusions. The historical audit below remains a source-retention record, not a claim that integration never occurred.
@@ -49,6 +53,8 @@ It is a curated registry, not automatic proof of behavioral equivalence.
 | v0.16 | Resource-funded governance and headroom | Circular adapter plus `validation/v16_headroom/` |
 | v0.17 | Claims/finance, executable managers, household admission and exit | `institutional_lab/{claims_finance,institutional_mechanisms,household_migration}.py` |
 | v0.18 | Original-person action identity, funded exit restriction, actual financial receipts | Current mechanism/finance/migration modules; `validation/v18_assay/` |
+| v0.19 | Opt-in rich integrated world with explicit authority and fiscal contracts | `institutional_lab/integrated_*.py` |
+| v0.20 | Separate sourced expected-cohort demography and optional descriptive fertility fit | `institutional_lab/{empirical_demography,demographic_calibration}.py`; `empirical/v20/` |
 
 The pre-existing CLI experiment commands remain available. Later models also
 have Python/module and guarded source-workflow entry points; the new discovery
@@ -68,6 +74,9 @@ command is **not** an unrestricted generic study launcher.
   for every earlier family.
 - **Research harnesses:** individually designed, frozen or guarded studies. A
   later assay does not erase or answer the earlier study's scientific question.
+- **Empirical components:** separate expected-cohort demography with explicit
+  population/rate inputs; no coupling to legacy mating, resources, starvation,
+  inherited traits or institutional mechanisms. Those parameters remain unidentified.
 
 ### Hard boundaries in the latest mechanism world
 
@@ -96,6 +105,7 @@ tests. Merely removing guards would not implement those semantics.
 | `native/` PufferLib API | Pinned native **mine-only two-jurisdiction** core with differential/smoke checks | Native harvesting/construction/demographics or the full Python/v18 simulator |
 | `native/train_tabular.py` | Centralized joint-action tabular Q-learning through native callbacks | PPO/PuffeRL, decentralized learning, or a learned government |
 | `empirical/analyze.py`, `empirical/v07/`, `empirical/v11/`, `empirical/v18_exit_validation/` | Separate observed-data arithmetic and benchmarks | Calibration or empirical validation of the entire simulator |
+| `empirical/v20/`, `institutional_lab/empirical_demography.py` | Sourced demographic schedules, deterministic cohort projection and optional three-coefficient age-rate fit | Whole-society calibration, causal demographic mechanisms, independent 2025 holdout, or official forecasts |
 | `lean/`, `formal_boundaries/` | Conditional accounting/incentive and boundary theorems; separate proof checks | Whole-program refinement, expected institutional fitness or a political ESS verdict |
 
 Native smoke/differential/training tests and the optional complete upstream CPU

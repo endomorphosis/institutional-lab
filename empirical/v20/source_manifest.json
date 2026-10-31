@@ -1,0 +1,105 @@
+{
+  "schema": "institutional-lab/public-demographic-sources/v20",
+  "retrieved_date_utc": "2026-10-31",
+  "target": "United States national provisional default pending user confirmation",
+  "sources": [
+    {
+      "filename": "sources/cdc_2023_Table02.xlsx",
+      "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Publications/NVSR/74-06/Table02.xlsx",
+      "bytes": 20557,
+      "sha256": "80dda2d2a8109e7c1221c6dd5f6adcda75b819f383088e6aca05eec5a9e31015",
+      "meaning": "2023 U.S. period life table; male"
+    },
+    {
+      "filename": "sources/cdc_2023_Table03.xlsx",
+      "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Publications/NVSR/74-06/Table03.xlsx",
+      "bytes": 20588,
+      "sha256": "15b2dfe31dbefdeba17ca2d26d8684c821d18ca4a74252b57623299ecc15e8d6",
+      "meaning": "2023 U.S. period life table; female"
+    },
+    {
+      "filename": "sources/cdc_2024_Table02.xlsx",
+      "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Publications/NVSR/75-05/Table02.xlsx",
+      "bytes": 20518,
+      "sha256": "f7908e92f47f6250308d671abb0a30b74f86aa5d3e6d402a5d092054ed8a5ea0",
+      "meaning": "2024 U.S. period life table; male"
+    },
+    {
+      "filename": "sources/cdc_2024_Table03.xlsx",
+      "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Publications/NVSR/75-05/Table03.xlsx",
+      "bytes": 20519,
+      "sha256": "3024d85dc0566dfad80a4ea76dc988694f7a276a6f15e6b2316ad5e9cf5477ef",
+      "meaning": "2024 U.S. period life table; female"
+    },
+    {
+      "filename": "sources/cdc_births_2024.pdf",
+      "url": "https://stacks.cdc.gov/view/cdc/252440/cdc_252440_DS1.pdf",
+      "bytes": 1696050,
+      "sha256": "f43f8d957dec2b972d2cd2e235ff88cc8cfe03d2e09f38458867aaf077991696",
+      "meaning": "Births final 2024, NVSR75(2), Table A p3 national sex ratio only; other stratified content is not extracted"
+    },
+    {
+      "filename": "sources/cdc_db571_source.html",
+      "url": "https://www.cdc.gov/nchs/products/databriefs/db571.htm",
+      "bytes": 121833,
+      "sha256": "7bc9b47f55ef03616030d04237d024912dc70c55da77cd5b842785da970dca03",
+      "meaning": "2024 and 2025 national ASFR; byte-identical copy of retained v11 snapshot retrieved 2026-10-30"
+    },
+    {
+      "filename": "sources/census_v2024_age_sex.csv",
+      "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2024/national/asrh/nc-est2024-agesex-res.csv",
+      "bytes": 16171,
+      "sha256": "fbb151e8ae8554283dcbf192e6b420658ea444ee7d8849988aa1d5615183edf1",
+      "meaning": "Vintage 2024 national resident population single-age/sex estimates; selected July 1 2023 and 2024 counts"
+    }
+  ],
+  "definitions": {
+    "population": "Resident population counts at July 1, not births or January 1 counts. SEX1 male/2 female; AGE100=100+; AGE999 aggregate excluded. 2023 column is revised Vintage2024, not Vintage2023.",
+    "mortality": "Sex-specific period life-table qx is conditional probability of death in [x,x+1) for ages0..99; final100+ interval open, qx=1 NOT an annual hazard. lx/dx radix100000; Lx/Tx person-years; ex remaining years. Derived period statistics, not observed cohort histories.",
+    "fertility": "Live births per1000 females in five-year age group, calendar year. 45\u201349 numerator includes births to women45+. Vintage2024 denominators for2024 and Vintage2025 for2025. Rounded rates; not conception probabilities or Bernoulli birth-event probabilities. The retained DB571 labels its first bin 10\u201314 but does not state a special under-10 numerator convention; no under-10 exclusion or zero-birth observation is inferred.",
+    "newborn_sex_split": "Published rounded national sex ratio1045 male births per1000 female births: female fraction approximation1000/(1000+1045). Not exact sex-specific birth counts; not inferred from age0 population."
+  },
+  "birth_sex_ratio": {
+    "year": 2024,
+    "male_births_per_1000_female_births": 1045,
+    "source": "sources/cdc_births_2024.pdf",
+    "location": "Table A, printed page3, All races and origins column, Sex ratio row; footnote5",
+    "transcription": "Manual national scalar transcription checked against retained PDF text extraction; only national scalar is used",
+    "female_fraction_expression": "1000/2045",
+    "rounded_source": true,
+    "reproducibility": "The PDF bytes are hash-verified; scalar1045 is manually transcribed, not programmatically re-extracted from the PDF by source_data.py. CSV/XLSX/HTML normalized tables are programmatically re-extracted."
+  },
+  "evaluation": "Retrospective2023-to2024 mortality persistence; retrospective2024-to2025 fertility persistence. Sources already seen, not prospective holdout. 2024 initial population may not weight2023 training without declaring use of future information.",
+  "rights": {
+    "cdc": "Reports explicitly public domain; attribution provided, no endorsement",
+    "cdc_report": "https://www.cdc.gov/nchs/data/nvsr/nvsr75/nvsr75-05.pdf",
+    "census": "Federal employee-created data generally not copyright-protected in U.S.; source attribution; no endorsement",
+    "census_policy": "https://www2.census.gov/foia/ds_policies/ds027.pdf"
+  },
+  "limitations": [
+    "No person-level records extracted",
+    "No racial, ethnic, genetic or behavioral calibration variables extracted",
+    "Source birth report includes stratified tables but only national sex-ratio scalar is transcribed",
+    "No migration calibration",
+    "100+ needs explicit tail treatment before annual simulation",
+    "ASFR age_end is inclusive; population and mortality age_end are exclusive",
+    "Population2023 uses Vintage2024 and does not claim to reproduce original2023 mortality denominators"
+  ],
+  "normalized": [
+    {
+      "filename": "population_age_sex.csv",
+      "bytes": 12382,
+      "sha256": "32805fd8b9e9f9998352e9cfa0d9584b560930f968c65ac75c88b3ad3bf60670"
+    },
+    {
+      "filename": "mortality_age_sex.csv",
+      "bytes": 47831,
+      "sha256": "afa57bc2f09c38041cc47d6eed5e31c8686f82a3ff5f30418c9a6bbd26dc2d92"
+    },
+    {
+      "filename": "fertility_rates.csv",
+      "bytes": 299,
+      "sha256": "f92452e210940f47b9131969ec71564cbf6f58a76f968920bd78822dc4f60fc9"
+    }
+  ]
+}

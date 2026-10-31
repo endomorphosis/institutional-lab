@@ -1,0 +1,68 @@
+{
+  "year": 2025,
+  "assessment": "retrospective temporal assessment, not pristine unseen validation",
+  "units": "births per 1000 female-years",
+  "weights": "fixed 2024 female population shares",
+  "age_starts": [
+    15,
+    20,
+    25,
+    30,
+    35,
+    40
+  ],
+  "observed": [
+    11.7,
+    52.3,
+    85.7,
+    96.3,
+    55.2,
+    12.8
+  ],
+  "predictions": {
+    "fitted_curve": [
+      15.876173838082194,
+      51.45659926346286,
+      92.70881186334515,
+      92.93000507215851,
+      52.28779246574511,
+      16.27569594503043
+    ],
+    "2024_profile_persistence": [
+      12.6,
+      55.8,
+      89.5,
+      93.7,
+      54.3,
+      12.7
+    ],
+    "flat_2024_mean": [
+      53.648730709759434,
+      53.648730709759434,
+      53.648730709759434,
+      53.648730709759434,
+      53.648730709759434,
+      53.648730709759434
+    ]
+  },
+  "metrics": {
+    "fitted_curve": {
+      "rmse": 4.054813048500885,
+      "mae": 3.6264422051885927,
+      "bias": 1.1743721897902375
+    },
+    "2024_profile_persistence": {
+      "rmse": 2.413679418408079,
+      "mae": 1.9667669695232244,
+      "bias": 0.7120747847725044
+    },
+    "flat_2024_mean": {
+      "rmse": 32.40022559873727,
+      "mae": 26.784596081934946,
+      "bias": 0.7120747847725049
+    }
+  },
+  "candidate_failure": true,
+  "selection": "No post-assessment model selection; default remains empirical table forcing",
+  "frozen_artifact_sha256": "0a9025f12608d433d64c765773fcf13829f31c32819c968d4b7311c4d8a3debc"
+}

@@ -1,3 +1,11 @@
+# 0.20.0 — separate empirically anchored demographic component
+
+- Add sourced age/sex population, period mortality and live-birth schedules with retained source bytes, normalized extraction checks and explicit units.
+- Add deterministic expected-cohort projection, birthday/newborn exposure accounting, an explicit 100+ tail assumption, and CLI profile/report input-output.
+- Add an optional bounded three-coefficient 2024 fertility-age fit. Preserve its unfavorable already-inspected 2025 retrospective comparison against age-profile persistence; table forcing remains default.
+- Record anchored, estimated, assumed and unidentified quantities, source-integrity limits, numerical convergence and declared tail-assumption sensitivity.
+- Preserve historical defaults, evidence and guards. Provisional U.S. national scope; no demographic coupling to the integrated society engine, no whole-society calibration, and no new historical assay.
+
 # 0.19.0 — opt-in integrated society research engine
 
 - Compose rich social/genetic/reproductive/resource dynamics with post-politics institutional adapters.

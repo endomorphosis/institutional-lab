@@ -1,0 +1,309 @@
+{
+  "schema": "institutional-lab/empirical-parameter-registry/v20",
+  "reviewed_date_utc": "2026-10-31",
+  "scope": "Separate U.S. expected-cohort component, provisional target pending user confirmation",
+  "statuses": {
+    "anchored": "Observed/official estimated schedule directly mapped with stated conventions; not mechanistic causal estimation",
+    "estimated": "Train-fitted descriptive coefficient conditional on assumed model and operator",
+    "assumed": "Modeling/numerical/scenario choice, not empirical estimation",
+    "unidentified": "No evidence identifies corresponding human mechanism"
+  },
+  "evidence_registry": "source_manifest.json",
+  "parameters": [
+    {
+      "parameter_id": "population_age_sex",
+      "status": "anchored",
+      "units": "resident persons at July 1",
+      "value_source": "population_age_sex.csv, selected profile year",
+      "interpretation": "Census population estimates, not exact census counts or life-table radix",
+      "conditional_assumptions": [
+        "Vintage 2024; 2023 values retrospectively revised",
+        "uniform unobserved within-year ages"
+      ],
+      "sensitivity": "Not quantified in this release; no empirical confidence interval claimed"
+    },
+    {
+      "parameter_id": "annual_qx_age_sex",
+      "status": "anchored",
+      "units": "conditional death probability per closed one-year age interval",
+      "value_source": "mortality_age_sex.csv ages 0..99, selected profile year",
+      "interpretation": "Sex-specific derived period-life-table schedule; not a sampled cohort or identified causal mortality model",
+      "conditional_assumptions": [
+        "fixed period schedule",
+        "constant force within each age interval, including infancy"
+      ],
+      "sensitivity": "Not quantified in this release; no empirical confidence interval claimed"
+    },
+    {
+      "parameter_id": "terminal_e100_age_sex",
+      "status": "anchored",
+      "units": "remaining years at age 100",
+      "value_source": "mortality_age_sex.csv age100 ex",
+      "interpretation": "Published period remaining life expectancy; does not identify the full tail distribution",
+      "conditional_assumptions": [],
+      "sensitivity": "Not quantified in this release; no empirical confidence interval claimed"
+    },
+    {
+      "parameter_id": "fertility_reporting_rates",
+      "status": "anchored",
+      "units": "live births per female-year",
+      "value_source": "fertility_rates.csv divided by1000, selected profile year",
+      "interpretation": "Aggregate birth count intensity; not conception, per-pair probability or individual gestational capacity",
+      "conditional_assumptions": [
+        "45+ numerator assigned to45..49 denominator as reporting proxy",
+        "rounded source rates",
+        "reported age-group denominator approximation"
+      ],
+      "sensitivity": "Not quantified in this release; no empirical confidence interval claimed"
+    },
+    {
+      "parameter_id": "newborn_female_fraction",
+      "status": "anchored",
+      "units": "fraction of live births",
+      "value_source": "DemographyConfig.newborn_female_fraction=1000/2045; source_manifest.json birth_sex_ratio",
+      "interpretation": "Approximation derived from rounded national ratio1045 males per1000 females; not exact birth counts",
+      "conditional_assumptions": [
+        "fixed2024 fraction for projection",
+        "2024 national source only"
+      ],
+      "sensitivity": "Rounding scenario if nearest-integer ratio assumed:1000/2045.5 through1000/2044.5; not a95%CI; optional custom fraction must provide basis"
+    },
+    {
+      "parameter_id": "fertility_parameters.log_scale",
+      "status": "estimated",
+      "units": "log-rate coefficient; x=(age-30)/10, rate per1000 female-years",
+      "value_source": "fertility_calibration.json parameters.log_scale",
+      "interpretation": "Descriptive three-parameter age-curve estimate fitted on six2024 bins15..44; not behavioral or causal identification",
+      "conditional_assumptions": [
+        "log-quadratic form",
+        "support [-10, 7]",
+        "fixed2024 population proxy weights",
+        "12 midpoint ages per single-year bin",
+        "weighted squared rate-error loss",
+        "bounded deterministic numerical fit"
+      ],
+      "sensitivity": "Inspect fit diagnostics and alternative forms; local rank/conditioning is not global identification or an uncertainty interval",
+      "value": 4.629542479455976
+    },
+    {
+      "parameter_id": "fertility_parameters.linear",
+      "status": "estimated",
+      "units": "log-rate coefficient; x=(age-30)/10, rate per1000 female-years",
+      "value_source": "fertility_calibration.json parameters.linear",
+      "interpretation": "Descriptive three-parameter age-curve estimate fitted on six2024 bins15..44; not behavioral or causal identification",
+      "conditional_assumptions": [
+        "log-quadratic form",
+        "support [-5, 5]",
+        "fixed2024 population proxy weights",
+        "12 midpoint ages per single-year bin",
+        "weighted squared rate-error loss",
+        "bounded deterministic numerical fit"
+      ],
+      "sensitivity": "Inspect fit diagnostics and alternative forms; local rank/conditioning is not global identification or an uncertainty interval",
+      "value": 0.010126264618033605
+    },
+    {
+      "parameter_id": "fertility_parameters.quadratic",
+      "status": "estimated",
+      "units": "log-rate coefficient; x=(age-30)/10, rate per1000 female-years",
+      "value_source": "fertility_calibration.json parameters.quadratic",
+      "interpretation": "Descriptive three-parameter age-curve estimate fitted on six2024 bins15..44; not behavioral or causal identification",
+      "conditional_assumptions": [
+        "log-quadratic form",
+        "support [-10, 0]",
+        "fixed2024 population proxy weights",
+        "12 midpoint ages per single-year bin",
+        "weighted squared rate-error loss",
+        "bounded deterministic numerical fit"
+      ],
+      "sensitivity": "Inspect fit diagnostics and alternative forms; local rank/conditioning is not global identification or an uncertainty interval",
+      "value": -1.2309562839494745
+    },
+    {
+      "parameter_id": "start_date",
+      "status": "assumed",
+      "units": "calendar date",
+      "value_source": "DemographyConfig.start_date",
+      "interpretation": "Must match profile July1 counts; not January1 calendar-year initialization",
+      "conditional_assumptions": [],
+      "sensitivity": "Not quantified in this release; no empirical confidence interval claimed"
+    },
+    {
+      "parameter_id": "steps_per_year",
+      "status": "assumed",
+      "units": "steps/year",
+      "value_source": "DemographyConfig.steps_per_year=12; allowed12,24,48,96",
+      "interpretation": "Numerical resolution; convergence error is not sampling uncertainty",
+      "conditional_assumptions": [],
+      "sensitivity": "Not quantified in this release; no empirical confidence interval claimed"
+    },
+    {
+      "parameter_id": "migration",
+      "status": "assumed",
+      "units": "persons/year",
+      "value_source": "project_months closed population",
+      "interpretation": "Net migration fixed zero; not fitted and not a U.S. population forecast",
+      "conditional_assumptions": [],
+      "sensitivity": "Not quantified in this release; no empirical confidence interval claimed"
+    },
+    {
+      "parameter_id": "rate_stationarity",
+      "status": "assumed",
+      "units": "schedule convention",
+      "value_source": "project_months fixed profile",
+      "interpretation": "Selected period rates held fixed over scenario horizon; not predicted future rates",
+      "conditional_assumptions": [],
+      "sensitivity": "Not quantified in this release; no empirical confidence interval claimed"
+    },
+    {
+      "parameter_id": "within_year_age_distribution",
+      "status": "assumed",
+      "units": "distribution",
+      "value_source": "equal mass at subannual age midpoints",
+      "interpretation": "Uniform latent ages is an initialization approximation",
+      "conditional_assumptions": [],
+      "sensitivity": "Not quantified in this release; no empirical confidence interval claimed"
+    },
+    {
+      "parameter_id": "within_age_mortality",
+      "status": "assumed",
+      "units": "hazard/year",
+      "value_source": "-log(1-qx)",
+      "interpretation": "Constant-force interpolation; infant mortality timing not separately identified",
+      "conditional_assumptions": [],
+      "sensitivity": "Not quantified in this release; no empirical confidence interval claimed"
+    },
+    {
+      "parameter_id": "tail_policy",
+      "status": "assumed",
+      "units": "tail distribution",
+      "value_source": "DemographyConfig.tail_policy=exponential_e100",
+      "interpretation": "Memoryless100+ tail hazard1/e100 is an explicit assumption; q100=1 is not annual mortality",
+      "conditional_assumptions": [],
+      "sensitivity": "Not quantified in this release; no empirical confidence interval claimed"
+    },
+    {
+      "parameter_id": "birth_timing",
+      "status": "assumed",
+      "units": "fraction of substep",
+      "value_source": "midpoint",
+      "interpretation": "Midpoint timing of births and subsequent survival is a numerical approximation",
+      "conditional_assumptions": [],
+      "sensitivity": "Not quantified in this release; no empirical confidence interval claimed"
+    },
+    {
+      "parameter_id": "fertility_edge_proxy",
+      "status": "assumed",
+      "units": "age reporting convention",
+      "value_source": "10..14 and45..49 empirical bins",
+      "interpretation": "Edge bins stay empirical forcing when interior curve fitted;45+ source numerator not individual maternal-age attribution",
+      "conditional_assumptions": [],
+      "sensitivity": "Not quantified in this release; no empirical confidence interval claimed"
+    },
+    {
+      "parameter_id": "fertility_curve_form",
+      "status": "assumed",
+      "units": "functional form",
+      "value_source": "exp(log_scale+linear*x+quadratic*x*x)/1000",
+      "interpretation": "Assumed smooth shape on15<=age<45, not an observed biological law",
+      "conditional_assumptions": [],
+      "sensitivity": "Not quantified in this release; no empirical confidence interval claimed"
+    },
+    {
+      "parameter_id": "fit_population_weights",
+      "status": "assumed",
+      "units": "relative objective weights",
+      "value_source": "2024 female July1 population at ages15..44",
+      "interpretation": "Fixed proxy exposure weighting, not exact NCHS denominators or2025 sample weighting",
+      "conditional_assumptions": [],
+      "sensitivity": "Not quantified in this release; no empirical confidence interval claimed"
+    },
+    {
+      "parameter_id": "fit_loss",
+      "status": "assumed",
+      "units": "squared births per1000 female-years",
+      "value_source": "2024 exposure-weighted MSE",
+      "interpretation": "Objective choice, not likelihood justified by independent event observations",
+      "conditional_assumptions": [],
+      "sensitivity": "Not quantified in this release; no empirical confidence interval claimed"
+    },
+    {
+      "parameter_id": "society_behavior",
+      "status": "unidentified",
+      "units": "not applicable",
+      "value_source": "No fitted mapping to the historical ABM",
+      "interpretation": "Food aid, reciprocity and choice strengths are not identified or calibrated by these national demographic sources",
+      "conditional_assumptions": [
+        "Historical mechanisms remain unchanged"
+      ],
+      "sensitivity": "Only separately declared synthetic scenarios; no human or group-specific inference"
+    },
+    {
+      "parameter_id": "reproductive_mechanisms",
+      "status": "unidentified",
+      "units": "not applicable",
+      "value_source": "No fitted mapping to the historical ABM",
+      "interpretation": "Pairing, care effects, affordability, cooldown and fertility alleles are not identified or calibrated by these national demographic sources",
+      "conditional_assumptions": [
+        "Historical mechanisms remain unchanged"
+      ],
+      "sensitivity": "Only separately declared synthetic scenarios; no human or group-specific inference"
+    },
+    {
+      "parameter_id": "genetic_transmission",
+      "status": "unidentified",
+      "units": "not applicable",
+      "value_source": "No fitted mapping to the historical ABM",
+      "interpretation": "Human gene effects, heritability and ancestry-linked behavior are not identified or calibrated by these national demographic sources",
+      "conditional_assumptions": [
+        "Historical mechanisms remain unchanged"
+      ],
+      "sensitivity": "Only separately declared synthetic scenarios; no human or group-specific inference"
+    },
+    {
+      "parameter_id": "economic_mechanisms",
+      "status": "unidentified",
+      "units": "not applicable",
+      "value_source": "No fitted mapping to the historical ABM",
+      "interpretation": "Food/cash conversion, GDP, production, wages and household welfare are not identified or calibrated by these national demographic sources",
+      "conditional_assumptions": [
+        "Historical mechanisms remain unchanged"
+      ],
+      "sensitivity": "Only separately declared synthetic scenarios; no human or group-specific inference"
+    },
+    {
+      "parameter_id": "institutional_effects",
+      "status": "unidentified",
+      "units": "not applicable",
+      "value_source": "No fitted mapping to the historical ABM",
+      "interpretation": "Regime causal effects, repression, owner incentives and evolutionary stability are not identified or calibrated by these national demographic sources",
+      "conditional_assumptions": [
+        "Historical mechanisms remain unchanged"
+      ],
+      "sensitivity": "Only separately declared synthetic scenarios; no human or group-specific inference"
+    }
+  ],
+  "claim_gates": {
+    "whole_society_validated": false,
+    "behavioral_genetic_ethnic_calibration": false,
+    "causal_institutional_identification": false,
+    "prospective_unseen_2025_validation": false,
+    "empirical_confidence_intervals_available": false
+  },
+  "evaluation": {
+    "training": "2024 fertility bins15..44; population weights Vintage2024",
+    "evaluation": "2025 fertility already inspected; retrospective temporal comparison",
+    "comparators": [
+      "fitted curve",
+      "2024 age-profile persistence",
+      "2024 weighted flat mean"
+    ],
+    "selection": "No winner-dependent publication; empirical forcing remains default",
+    "uncertainty": "No fabricated95%CI from deterministic curves, life-table radix or six dependent age summaries"
+  },
+  "artifacts": {
+    "fitted_parameters": "fertility_calibration.json",
+    "retrospective_assessment": "fertility_assessment.json",
+    "optional_runtime_profile": "fitted_profile.json"
+  }
+}

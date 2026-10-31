@@ -1,0 +1,93 @@
+{
+  "schema": "institutional-lab/fertility-calibration/v1",
+  "parameters": {
+    "log_scale": 4.629542479455976,
+    "linear": 0.010126264618033605,
+    "quadratic": -1.2309562839494745
+  },
+  "train_year": 2024,
+  "domain": "15 <= age < 45; edge bins remain empirical table forcing",
+  "bounds": {
+    "log_scale": [
+      -10.0,
+      7.0
+    ],
+    "linear": [
+      -5.0,
+      5.0
+    ],
+    "quadratic": [
+      -10.0,
+      0.0
+    ]
+  },
+  "observation_operator": "2024 female single-age population weighted 12 month-midpoint quadrature",
+  "objective": "2024 exposure-weighted mean squared error, (births per 1000 female-years)^2",
+  "diagnostics": {
+    "initial_objective": 47.796785537980384,
+    "final_objective": 9.401020156075331,
+    "iterations": 7,
+    "converged": true,
+    "stopping_reason": "relative objective tolerance",
+    "normal_matrix_rank": 3,
+    "normal_matrix_condition_inf": 21.86660573983824,
+    "active_bounds": []
+  },
+  "age_starts": [
+    15,
+    20,
+    25,
+    30,
+    35,
+    40
+  ],
+  "observed_2024": [
+    12.6,
+    55.8,
+    89.5,
+    93.7,
+    54.3,
+    12.7
+  ],
+  "predicted_2024": [
+    15.876173838082194,
+    51.45659926346286,
+    92.70881186334515,
+    92.93000507215851,
+    52.28779246574511,
+    16.27569594503043
+  ],
+  "exposure_weights": [
+    0.16192272892372261,
+    0.16275451847997086,
+    0.16422358064121487,
+    0.17604997686596888,
+    0.17013904126866058,
+    0.16491015382046217
+  ],
+  "exposures_2024": [
+    10914056.0,
+    10970121.0,
+    11069140.0,
+    11866273.0,
+    11467859.0,
+    11115417.0
+  ],
+  "flat_2024_mean": 53.648730709759434,
+  "excluded_bins": {
+    "10-14": "sparse rounded edge rate outside predefined smooth interior domain",
+    "45-49": "sparse edge rate; reporting numerator includes births at 50+, outside smooth interior domain"
+  },
+  "predeclared_comparisons": [
+    "fitted_curve",
+    "2024_profile_persistence",
+    "flat_2024_mean"
+  ],
+  "limitations": [
+    "Not a whole-model calibration",
+    "No causal social, institutional, genetic or behavioral parameters identified",
+    "No empirical confidence intervals: rounded aggregate rates are not microdata or independent life-table trials",
+    "2024 Census July population is a fixed comparison weight, not exact NCHS exposure denominator",
+    "Retrospective temporal assessment: 2025 was already inspected; not pristine unseen validation"
+  ]
+}

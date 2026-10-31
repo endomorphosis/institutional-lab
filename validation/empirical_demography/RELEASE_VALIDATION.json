@@ -1,0 +1,36 @@
+{
+  "schema": "institutional-lab/v20-release-validation/v1",
+  "validated_source_tree": "c0ea971197e0765a89c43fda5b23cc90248fc9e5",
+  "base_commit": "3279246a7b159375b6aad446f6c49990fb532a65",
+  "python_tests_passed": 1134,
+  "python_suite_counts": [
+    1046,
+    39,
+    6,
+    5,
+    16,
+    10,
+    12
+  ],
+  "clean_make_check_exit_code": 0,
+  "native_checks": {
+    "api_smoke": "passed",
+    "one_tick_differential": 169,
+    "multi_step_differential": 500
+  },
+  "lean_toolchain": "4.19.0",
+  "lean_layers": "both passed",
+  "new_lean_theorems": 0,
+  "execution_note": "Clean-tree make check completed successfully, confirmed by process exit zero. Formal/history targets were additionally rerun during an environment transition; duplicate runs are not counted as extra tests.",
+  "demography_acceptance": "passed; acceptance.json",
+  "retrospective_fitted_curve_beats_persistence": false,
+  "whole_society_validated": false,
+  "coupled_to_society": false,
+  "publication_status": "local only; GitHub connection returns 404 and no CLI authentication is active",
+  "log_sha256": {
+    "FINAL_MAKE_CHECK.log": "966379b628aa6ec7d116d5301472935e6ca0067b2a3d9ea9dba87b0141fc8d0e",
+    "FINAL_FORMAL_HISTORY.log": "7e9526d88e11eb264a87e102e1f10e50e76f93fab6e3586ea7e4dc90e22c12e8",
+    "SOURCE_VERIFICATION.log": "6d30a6be7cc31bc4bde0198c17b7c9427aacd5147cecdae174467ad0762c4318"
+  },
+  "source_whitespace": "Original agency HTML/CSV whitespace retained byte-for-byte; authored source diff check passes excluding raw source snapshots."
+}

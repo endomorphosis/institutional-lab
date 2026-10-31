@@ -29,7 +29,7 @@ class CapabilityTests(unittest.TestCase):
     def test_all_historical_releases_are_addressed(self):
         value = catalog()
         versions = {f['introduced_in'] for f in value['features'] + value['source_components']}
-        self.assertEqual(versions, {'0.' + str(v) for v in range(1, 20)})
+        self.assertEqual(versions, {'0.' + str(v) for v in range(1, 21)})
 
     def test_known_exclusions_are_not_sold_as_compatibility(self):
         value = catalog()
@@ -55,6 +55,18 @@ class CapabilityTests(unittest.TestCase):
             rendered = format_catalog(value)
         self.assertIn('no simulation', rendered)
         self.assertIn('Compatibility boundaries', rendered)
+
+    def test_empirical_demography_is_not_integrated_calibration(self):
+        value = catalog()
+        feature = next(row for row in value['features'] if row['id'] == 'empirical-demography')
+        self.assertEqual(feature['introduced_in'], '0.20')
+        self.assertEqual(feature['bundle'], 'empirical-components')
+        self.assertIn('loses to persistence', feature['scope'])
+        rule = next(row for row in value['compatibility'] if row['id'] == 'empirical-demography-not-society-coupling')
+        self.assertEqual(rule['status'], 'unsupported_coupling')
+        self.assertIn('integrated-society', rule['features'])
+        self.assertIn('Historical defaults and exclusions remain unchanged', rule['reason'])
+        self.assertIn('source data are not bundled', value['distribution_note'])
 
     def test_independent_catalog_results(self):
         value = catalog()
