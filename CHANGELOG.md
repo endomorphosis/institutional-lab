@@ -1,3 +1,17 @@
+# 0.22.0 — independent calibrated CPS labor component in the full monorepo
+
+- Restore the full synthetic integrated engine alongside separate v20–v22 empirical components; update package and capability discovery without replacing legacy CLI behavior or historical evidence.
+- Add a source-verified monthly E/U/N labor operator with explicit external survey-scope accounting and a training-only 2022–2023 constant-matrix fit.
+- Retain all unfavorable 2024 aggregate comparisons, per-cell errors, biases and recursive diagnostics. Conditional reconstruction is not forecasting; revised survey masses are not individual trials.
+- CPS is not joined to ACS households or demographic age states. No empirically calibrated whole-society coupling, causal regime verdict or new historical assay is claimed. See source commands in README; run `make check` for full-checkout validation.
+
+# 0.21.0 — sourced migration, household and income baseline
+
+- Add signed migration accounting to separate demographic projection, verified ACS targets and the household-weighted PUMS size/type/income joint.
+- Preserve person/household weighting discrepancies; optional aggregate closure is static reweighting, not physical household reconstruction or observed transitions.
+- Keep empirical income shares default and the restricted lognormal fit optional. Retain its poor lower-tail fit and the population projection's unfavorable retrospective baseline comparison.
+- Separate accounting/calibration from independent prediction and from the synthetic integrated society engine. No causal whole-society validation.
+
 # 0.20.0 — separate empirically anchored demographic component
 
 - Add sourced age/sex population, period mortality and live-birth schedules with retained source bytes, normalized extraction checks and explicit units.

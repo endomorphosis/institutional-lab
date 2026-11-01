@@ -1,6 +1,26 @@
+# Empirical components 0.21–0.22 update
+
+The current release is **0.22.0**. The restored synthetic integrated world and
+legacy CLI coexist with separately sourced empirical components; restoration
+is not empirical coupling or a full-check pass. The [v21 baseline guide](EMPIRICAL_SOCIETY.md)
+describes signed migration in demographic projection, ACS household/income
+marginals, the measured PUMS household-weighted joint, and optional static closure.
+The [v22 CPS guide](../empirical/v22/README.md) describes independent monthly E/U/N
+transitions. CPS is not joined to ACS households or demographic age states.
+Causal whole-society validity remains false. All unfavorable income, population
+and labor comparisons are retained.
+
+Source commands (not new legacy-CLI subcommands):
+
+```sh
+python -m institutional_lab.empirical_society --output runs/empirical-baseline.json
+python -m institutional_lab.empirical_society --retrospective --output runs/society-retrospective.json
+python -m empirical.v22.evaluate --output runs/labor-retrospective.json
+```
+
 # Empirical component 0.20 update
 
-The new `empirical-demography` capability is a **separate expected-cohort demographic component**, not an empirical calibration switch for the integrated world. It consumes sourced tables or an explicitly supplied serialized profile; table forcing is default. The optional fitted age curve loses to persistence in already-inspected 2025 retrospective assessment. The [profile and CLI guide](EMPIRICAL_DEMOGRAPHY.md) and [calibration scope](../empirical/v20/CALIBRATION_SCOPE.md) define its provisional U.S. target and unsupported causal/coupling claims.
+The `empirical-demography` capability is a **separate expected-cohort demographic component**, not an empirical calibration switch for the integrated world. It consumes sourced tables or an explicitly supplied serialized profile; table forcing is default. The optional fitted age curve loses to persistence in already-inspected 2025 retrospective assessment. The [profile and CLI guide](EMPIRICAL_DEMOGRAPHY.md) and [calibration scope](../empirical/v20/CALIBRATION_SCOPE.md) define its provisional U.S. target and unsupported causal/coupling claims.
 
 # Integrated release 0.19 update
 
@@ -55,6 +75,8 @@ It is a curated registry, not automatic proof of behavioral equivalence.
 | v0.18 | Original-person action identity, funded exit restriction, actual financial receipts | Current mechanism/finance/migration modules; `validation/v18_assay/` |
 | v0.19 | Opt-in rich integrated world with explicit authority and fiscal contracts | `institutional_lab/integrated_*.py` |
 | v0.20 | Separate sourced expected-cohort demography and optional descriptive fertility fit | `institutional_lab/{empirical_demography,demographic_calibration}.py`; `empirical/v20/` |
+| v0.21 | Separate migration, household/income marginals and measured household-weighted joint | `institutional_lab/{empirical_society,empirical_households,empirical_household_joint,empirical_economics}.py`; `empirical/v21/` |
+| v0.22 | Independent sourced CPS E/U/N monthly transition operator and retrospective comparisons | `institutional_lab/empirical_labor.py`; `empirical/v22/` |
 
 The pre-existing CLI experiment commands remain available. Later models also
 have Python/module and guarded source-workflow entry points; the new discovery
@@ -75,7 +97,9 @@ command is **not** an unrestricted generic study launcher.
 - **Research harnesses:** individually designed, frozen or guarded studies. A
   later assay does not erase or answer the earlier study's scientific question.
 - **Empirical components:** separate expected-cohort demography with explicit
-  population/rate inputs; no coupling to legacy mating, resources, starvation,
+  population/rate inputs, signed migration, household/income baseline and independent
+  CPS labor transitions; CPS is not joined to ACS/demographic age states. No coupling
+  to legacy mating, resources, starvation,
   inherited traits or institutional mechanisms. Those parameters remain unidentified.
 
 ### Hard boundaries in the latest mechanism world

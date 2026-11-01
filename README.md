@@ -2,7 +2,7 @@
 
 One current development monorepo for auditable institutional, ecological, evolutionary and game-theoretic simulations.
 
-**Software: 0.20.0. Latest completed historical scientific assay: v0.18.** The [integrated society engine](docs/INTEGRATED_SOCIETY.md) remains synthetic research integration, not empirical human calibration or an ESS verdict. The new, **separate** [empirically anchored demographic component](docs/EMPIRICAL_DEMOGRAPHY.md) projects expected cohorts using sourced population, mortality and birth-rate inputs. It does not calibrate or replace the society engine's mechanisms.
+**Software: 0.22.0. Latest completed historical scientific assay: v0.18.** The restored [integrated society engine](docs/INTEGRATED_SOCIETY.md) remains synthetic research integration, not empirical human calibration or an ESS verdict. Separate empirically anchored components now cover [demography](docs/EMPIRICAL_DEMOGRAPHY.md), [migration/household/income baselines](docs/EMPIRICAL_SOCIETY.md), and [CPS labor transitions](empirical/v22/README.md). These components do not calibrate or replace the integrated society engine's mechanisms. CPS labor states are not joined to ACS households or demographic age states. **Causal whole-society validity remains false.**
 
 ## Start here
 
@@ -15,6 +15,10 @@ institutional-lab --help
 institutional-lab integrated --config examples/integrated_config.json --ticks 8 --output run.json
 # Separate demographic component; source directory required (not bundled in wheel).
 institutional-lab empirical-demography --profile empirical/v20 --months 12 --output runs/demography.json
+# Standalone source workflows, not new legacy-CLI subcommands.
+python3 -m institutional_lab.empirical_society --output runs/empirical-baseline.json
+python3 -m institutional_lab.empirical_society --retrospective --output runs/society-retrospective.json
+python3 -m empirical.v22.evaluate --output runs/labor-retrospective.json
 ```
 
 Without installation, use `python3 -m institutional_lab.cli` in place of `institutional-lab` from this checkout. Editable installation is the supported full-monorepo development workflow. The Python wheel contains the simulation package, not a bundled Lean compiler, native toolchain, empirical workspaces or historical datasets.
@@ -32,11 +36,27 @@ Without installation, use `python3 -m institutional_lab.cli` in place of `instit
 
 See the [capability catalog](docs/FEATURES.md), [migration guide](docs/MONOREPO_MIGRATION.md), and [historical version index](history/VERSION_INDEX.md).
 
-## Empirical demographic scope
+## Empirical component scope
 
 The v0.20 starter target is **provisional U.S. national**, not a universal human model. Default empirical table forcing initializes July 2024 population estimates and holds 2024 period rates fixed, with no migration. Projection counts are calculated expected masses, **not observed calendar-year totals or official forecasts**. A three-coefficient fertility curve is available only through an explicitly selected fitted profile. In already-inspected 2025 retrospective assessment, it **fails to beat 2024 age-profile persistence** (weighted RMSE 4.055 versus 2.414 births per 1,000 female-years). Table forcing remains default.
 
 See the [CLI/profile guide](docs/EMPIRICAL_DEMOGRAPHY.md), [source manifest](empirical/v20/source_manifest.json), [calibration scope](empirical/v20/CALIBRATION_SCOPE.md), [parameter registry](empirical/v20/PARAMETER_REGISTRY.json), and [bounded numerical acceptance report](validation/empirical_demography/acceptance.json). Economic, political, mating, cultural and inherited behavioral mechanisms remain empirically unidentified. Numerical convergence is not empirical uncertainty or whole-society validation.
+
+### Household, income and labor boundaries
+
+The v0.21 baseline connects explicit migration mass to demographic projection, while retaining ACS household/income marginals and a measured 640-cell PUMS household-weighted size/type/income joint. Optional household closure is static reweighting, not household formation or income mobility. PUMS household-weighted roster slots differ from person-weighted household residents by **−5,768,986**; the discrepancy is not forced into household sizes. The restricted income curve predicts only **1.199% below $10,000 versus 5.133% observed**. Prior-migration population projection misses its retrospective endpoint by about **566,008**, worse than the simple prior-change reference (**515,847**). Observed income shares remain default; target-period migration reconstruction uses outcome information.
+
+The v0.22 constant monthly E/U/N matrix is fitted to **2022–2023** BLS CPS estimates. It loses **all five reported aggregate 2024 comparisons**, including recursive closed-stock MAE **554.370 versus 376.361 thousand persons/state-month**. Scope-conditioned reconstruction is not forecasting. Revised current-vintage seasonally adjusted survey estimates are not independent individual histories, and the external scope account is not a fourth social state. See the [retained assessment](validation/empirical_labor/retrospective.json) and [labor source/measurement guide](empirical/v22/README.md). Unfavorable benchmarks are retained, not tuned away.
+
+The component guides and evidence include historical recovery limitations from their original component-only preparation. The full legacy source and CLI are restored in this checkout; that restoration neither changes the evidence nor establishes a full-check pass. `make check` below is the aggregate validation command. The older component-only checker excludes legacy CLI tests and is not a substitute.
+
+Offline source checks (no source refresh or new scientific trial):
+
+```sh
+python3 -c 'from empirical.v21.ingest import build_targets; build_targets()'
+python3 empirical/v21/pums/verify.py
+python3 empirical/v22/fetch_sources.py --verify
+```
 
 ## Verify the checkout
 

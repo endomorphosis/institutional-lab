@@ -29,7 +29,7 @@ class CapabilityTests(unittest.TestCase):
     def test_all_historical_releases_are_addressed(self):
         value = catalog()
         versions = {f['introduced_in'] for f in value['features'] + value['source_components']}
-        self.assertEqual(versions, {'0.' + str(v) for v in range(1, 21)})
+        self.assertEqual(versions, {'0.' + str(v) for v in range(1, 23)})
 
     def test_known_exclusions_are_not_sold_as_compatibility(self):
         value = catalog()
@@ -67,6 +67,20 @@ class CapabilityTests(unittest.TestCase):
         self.assertIn('integrated-society', rule['features'])
         self.assertIn('Historical defaults and exclusions remain unchanged', rule['reason'])
         self.assertIn('source data are not bundled', value['distribution_note'])
+
+    def test_empirical_households_and_labor_keep_causal_boundaries(self):
+        value = catalog()
+        features = {row['id']: row for row in value['features']}
+        self.assertEqual(features['empirical-household-income']['introduced_in'], '0.21')
+        self.assertEqual(features['empirical-labor']['introduced_in'], '0.22')
+        self.assertIn('static reweighting', features['empirical-household-income']['scope'])
+        self.assertIn('Loses all five', features['empirical-labor']['scope'])
+        rule = next(row for row in value['compatibility']
+                    if row['id'] == 'empirical-components-not-causal-society')
+        self.assertEqual(rule['status'], 'unsupported_coupling')
+        self.assertIn('Causal whole-society validity remains false', rule['reason'])
+        self.assertIn('CPS is not joined to ACS households or demographic age states', rule['reason'])
+        self.assertIn('not new legacy-CLI subcommands', value['distribution_note'])
 
     def test_independent_catalog_results(self):
         value = catalog()

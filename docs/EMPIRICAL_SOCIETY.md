@@ -20,7 +20,7 @@ preserves the v0.20 no-migration projection. `--no-pums` explicitly omits the
 separately measured joint household profile. Data directories can be supplied
 using `--demography-root` and `--data-root`; they are source-tree inputs, not
 implicitly downloaded resources. Output must be outside input data directories.
-The standalone module deliberately avoids editing the unavailable legacy CLI.
+The standalone module is the supported source entry point; no empirical-society subcommand is added to the restored legacy CLI.
 
 ## What is actually connected
 
@@ -109,14 +109,17 @@ fabricated. Numerical convergence is not empirical predictive uncertainty.
 
 ## Integration boundary and next gates
 
-The working environment lost its latest complete checkout. Exact v0.20 empirical
-files were recovered and hash-verified, with verified historical extraction
-support. The private v0.19 integrated source remains inaccessible through the
-current GitHub connection. This increment changes only recovered demographic
-code and adds new modules/data/tests. It does not overwrite or reconstruct the
-unknown integrated source, and focused checks are not a full-monorepo regression.
+The full v0.19 integrated source and legacy CLI have now been restored alongside
+these v0.20–v0.22 components. Historical component-only evidence and recovery
+notes remain unchanged; those checks are not full-monorepo verification. Run
+`make check` in the current source root for the aggregate validation workflow.
+The independent [CPS labor component](../empirical/v22/README.md) adds monthly
+E/U/N transitions but is not joined to ACS households or demographic age states.
+It loses all reported aggregate 2024 benchmark comparisons. No empirical
+component is coupled to the synthetic integrated society engine, and causal
+whole-society validity remains false.
 
-Next: restore the full repository, reconcile physical/person-weighted household
+Next: reconcile physical/person-weighted household
 state using appropriate person records and longitudinal evidence, calibrate
 household/labor/income transitions, and connect dated cause-specific hazards and
 resource units without double-counting. Institutional and conflict responses

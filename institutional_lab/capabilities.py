@@ -60,6 +60,12 @@ _FEATURES = [
     _feature("empirical-demography", "0.20", "Sourced expected-cohort demography and optional descriptive fertility fit",
              ["institutional_lab.empirical_demography", "institutional_lab.demographic_calibration"], "empirical-components",
              "Separate fixed-period no-migration expected-cohort projection; provisional U.S. national scope. Default table forcing, optional three-coefficient 2024 age-rate curve. The retained curve loses to persistence in already-inspected 2025 retrospective assessment; no integrated society calibration."),
+    _feature("empirical-household-income", "0.21", "Separate migration, household and income baseline",
+             ["institutional_lab.empirical_society", "institutional_lab.empirical_households", "institutional_lab.empirical_household_joint", "institutional_lab.empirical_economics"], "empirical-components",
+             "Signed migration in demographic projection; ACS household/income marginals and measured household-weighted PUMS joint. Optional closure is static reweighting, not physical household reconstruction. Weighting discrepancies and unfavorable income/population checks retained; no integrated society coupling."),
+    _feature("empirical-labor", "0.22", "Independent CPS monthly E/U/N transitions",
+             ["institutional_lab.empirical_labor"], "empirical-components",
+             "Training-only 2022–2023 constant transition matrix and explicit external scope accounting. Loses all five reported aggregate 2024 comparisons; conditional reconstruction is not forecasting. CPS is not joined to ACS households or demographic age states."),
 ]
 
 _BUNDLES = [
@@ -68,7 +74,7 @@ _BUNDLES = [
     dict(id="circular-worlds", support="configuration_dependent", description="Circular resource/recruitment adapter with optional funded governance."),
     dict(id="bounded-mechanisms", support="restricted_combination", description="Preserved v17/v18 bounded mechanism implementation; its historical hard exclusions remain enforced."),
     dict(id="integrated-world", support="explicit_interaction_contract", description="IntegratedSocietyWorld composes rich inherited layers and new institutional adapters with a published phase/accounting contract."),
-    dict(id="empirical-components", support="separate_sourced_component", description="Expected-cohort demographic runtime with explicit sourced inputs; not coupled to the historical or integrated society engines."),
+    dict(id="empirical-components", support="separate_sourced_component", description="Separate demographic/migration and household/income baseline plus independent CPS labor runtime with explicit sourced inputs; CPS is not joined to ACS/demographic age states. Not coupled to historical or integrated society engines."),
     dict(id="research-harnesses", support="guarded_source_workflows", description="Frozen experiment designs and historical study harnesses are not automatically rerun by discovery."),
 ]
 
@@ -91,6 +97,9 @@ _RULES = [
     dict(id="empirical-demography-not-society-coupling", status="unsupported_coupling", features=["empirical-demography", "integrated-society", "institutional-mechanisms", "reproductive-ecology"],
          source="docs/EMPIRICAL_DEMOGRAPHY.md",
          reason="Sourced marginal birth/death schedules operate only in a separate expected-cohort component. No pairing, food/cash, starvation, genome, ethnicity or institutional causal calibration; attaching legacy demographic gates would change the observation contract and can double-count mortality. Historical defaults and exclusions remain unchanged."),
+    dict(id="empirical-components-not-causal-society", status="unsupported_coupling", features=["empirical-household-income", "empirical-labor", "empirical-demography", "integrated-society"],
+         source="docs/EMPIRICAL_SOCIETY.md",
+         reason="Causal whole-society validity remains false. CPS is not joined to ACS households or demographic age states; household-weighted joints do not establish person-weighted microstates. No empirical component calibrates the synthetic integrated engine's causal mechanisms."),
     dict(id="native-scope", status="separate_component", features=["native-pufferlib", "resource-reference"],
          source="native/README.md",
          reason="Native PufferLib implements only mine-only two-jurisdiction accounting, not harvesting, construction, demographics or the full Python/v18 world."),
@@ -108,6 +117,10 @@ _COMPONENTS = [
          scope="Separate observed-data arithmetic/benchmarks; no implied full-model empirical validation."),
     dict(id="demographic-source-workspace", introduced_in="0.20", paths=["empirical/v20/source_data.py", "empirical/v20/source_manifest.json", "empirical/v20/calibrate.py", "empirical/v20/CALIBRATION_SCOPE.md", "empirical/v20/PARAMETER_REGISTRY.json"],
          scope="Retained source snapshots, extraction, restricted fit and retrospective assessment. Source files are not wheel data; installed CLI accepts an explicitly supplied source directory or serialized profile. Profile checksums establish integrity, not source authentication."),
+    dict(id="household-income-source-workspace", introduced_in="0.21", paths=["empirical/v21/ingest.py", "empirical/v21/manifest.json", "empirical/v21/pums/verify.py", "docs/EMPIRICAL_SOCIETY.md"],
+         scope="Retained official marginals and household-weighted joint with offline verification. Large raw PUMS ZIP is external; derivative checks do not re-extract it. Standalone source command: python -m institutional_lab.empirical_society."),
+    dict(id="labor-source-workspace", introduced_in="0.22", paths=["empirical/v22/evaluate.py", "empirical/v22/fetch_sources.py", "empirical/v22/manifest.json", "empirical/v22/README.md"],
+         scope="Retained revised-vintage CPS observations, training fit and unfavorable retrospective comparisons. Standalone source command: python -m empirical.v22.evaluate; not a new legacy-CLI subcommand."),
     dict(id="formal", introduced_in="0.1", paths=["lean/check.sh", "formal_boundaries/check.sh"],
          scope="Conditional accounting/incentive and limit theorems with separate Lean verification."),
     dict(id="v15-resource-holdout", introduced_in="0.15", paths=["history/frozen/institutional_lab_v15/validation/v15_resource_holdout/runner.py"],
@@ -120,7 +133,7 @@ def catalog():
     return deepcopy(dict(schema="institutional-lab/capabilities/v1", current_version=__version__,
                          execution="metadata_only", features=_FEATURES, bundles=_BUNDLES,
                          compatibility=_RULES, source_components=_COMPONENTS,
-                         distribution_note="Python package installation exposes institutional_lab, including the empirical-demography CLI with user-supplied profile inputs. Empirical source data are not bundled. Standalone native, empirical-source, formal and research workflows require the source monorepo; a wheel is not the complete research workspace."))
+                         distribution_note="Python package installation exposes institutional_lab, including the empirical-demography CLI with user-supplied profile inputs. Empirical source data are not bundled. Household/income and CPS assessment workflows use standalone source commands, not new legacy-CLI subcommands. Standalone native, empirical-source, formal and research workflows require the source monorepo; a wheel is not the complete research workspace."))
 
 
 def format_catalog(value=None):
