@@ -1,0 +1,144 @@
+{
+  "schema": "institutional-lab/cps-labor-flows-sources/v1",
+  "retrieved_at_utc": "2026-11-01T19:24:22.363848+00:00",
+  "agency": "U.S. Bureau of Labor Statistics",
+  "product": "Research series on labor force status flows from the Current Population Survey",
+  "universe": "United States civilian noninstitutional population age 16 and over, both sexes",
+  "adjustment": "seasonally adjusted",
+  "units": "thousands of persons",
+  "temporal_convention": "Month labels describe destination month; first flow letter is origin status in previous month.",
+  "series": {
+    "E": {
+      "series_id": "LNS12000000",
+      "source_label": "Total employment"
+    },
+    "U": {
+      "series_id": "LNS13000000",
+      "source_label": "Total unemployment"
+    },
+    "N": {
+      "series_id": "LNS15000000",
+      "source_label": "Total not in labor force"
+    },
+    "EE": {
+      "series_id": "LNS17000000",
+      "source_label": "Employed to employed"
+    },
+    "EU": {
+      "series_id": "LNS17400000",
+      "source_label": "Employed to unemployed"
+    },
+    "EN": {
+      "series_id": "LNS17800000",
+      "source_label": "Employed to not in labor force"
+    },
+    "UE": {
+      "series_id": "LNS17100000",
+      "source_label": "Unemployed to employed"
+    },
+    "UU": {
+      "series_id": "LNS17500000",
+      "source_label": "Unemployed to unemployed"
+    },
+    "UN": {
+      "series_id": "LNS17900000",
+      "source_label": "Unemployed to not in labor force"
+    },
+    "NE": {
+      "series_id": "LNS17200000",
+      "source_label": "Not in labor force to employed"
+    },
+    "NU": {
+      "series_id": "LNS17600000",
+      "source_label": "Not in labor force to unemployed"
+    },
+    "NN": {
+      "series_id": "LNS18000000",
+      "source_label": "Not in labor force to not in labor force"
+    },
+    "OE": {
+      "series_id": "LNS17300000",
+      "source_label": "Other inflows to employed(1)"
+    },
+    "OU": {
+      "series_id": "LNS17700000",
+      "source_label": "Other inflows to unemployed(1)"
+    },
+    "ON": {
+      "series_id": "LNS18100000",
+      "source_label": "Other inflows to not in labor force(1)"
+    },
+    "EO": {
+      "series_id": "LNS18200000",
+      "source_label": "Employed to other outflows"
+    },
+    "UO": {
+      "series_id": "LNS18300000",
+      "source_label": "Unemployed to other outflows"
+    },
+    "NO": {
+      "series_id": "LNS18400000",
+      "source_label": "Not in labor force to other outflows"
+    }
+  },
+  "observation_count": 666,
+  "missing_observations": [],
+  "windows": {
+    "specified_at_utc": "2026-11-01T19:23:35Z",
+    "training_months": [
+      "2022-01",
+      "2023-12"
+    ],
+    "evaluation_months": [
+      "2024-01",
+      "2024-12"
+    ],
+    "starting_stock_month": "2021-12",
+    "selection": "Fixed before retrieving numerical historical source values; current-vintage retrospective assessment, not real-time forecast validation.",
+    "universe": "United States civilian noninstitutional population age 16 and over, both sexes",
+    "adjustment": "seasonally adjusted",
+    "units": "thousands of persons"
+  },
+  "limitations": [
+    "Current retrieved revised vintage, not data available at forecast origin. Seasonal factors may use later information.",
+    "BLS research flow estimates reconcile sample overlap, nonresponse and stock estimates; not raw independently sampled individual trajectories.",
+    "O inflows include persons turning 16 and population-control adjustments; O outflows include estimated deaths and population-control adjustments.",
+    "Other flows are survey-universe accounting terms, not separately identified migration, mortality or causal labor behavior.",
+    "Separately seasonally adjusted series and rounding may leave stock-flow discrepancies. Retain and report them.",
+    "No survey covariance or uncertainty intervals supplied by these point estimates."
+  ],
+  "files": {
+    "sources/series_catalog.html": {
+      "url": "https://www.bls.gov/webapps/legacy/cpsflowstab.htm",
+      "sha256": "34760cd42cc6493869736a27a90aa91d1788093c861cd6e9d3f26a56cdb746e1",
+      "bytes": 69637
+    },
+    "sources/methodology.html": {
+      "url": "https://www.bls.gov/cps/cps_flows.htm",
+      "sha256": "94fccbf5e8722f9ff049ec94f319a12009e8ccccd0e76972c48cfa963ee86dc8",
+      "bytes": 65783
+    },
+    "sources/bls_response.json": {
+      "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+      "sha256": "d547184d227f98365a166c2a54c90645e49ff13442887216bbe091dc5960a6f9",
+      "bytes": 74395
+    },
+    "sources/monthly.csv": {
+      "sha256": "eaa65d04c0b38ee4d5203009d93b3661852e53ec229adaf1eda448d940a65dab",
+      "bytes": 3515
+    },
+    "sources/request.json": {
+      "sha256": "080332412b0c2c04414c30140f6e7d9e2b3c32d53c52bab70eadb76e53e01309",
+      "bytes": 409
+    },
+    "sources/window_specification.json": {
+      "sha256": "f3d3fe943965d6a60b5d3437549da84201cb8724daf4a6d22eacd23553c9713a",
+      "bytes": 503
+    },
+    "sources/gross_flows_methodology.pdf": {
+      "url": "https://www.bls.gov/opub/mlr/2005/09/art1full.pdf",
+      "sha256": "a318546d5ea356a5f96e132da1085a0bab66b9a40c46f6c9f683303ef7568495",
+      "bytes": 67599
+    }
+  }
+}
