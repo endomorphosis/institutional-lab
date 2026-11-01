@@ -75,6 +75,9 @@ _FEATURES = [
     _feature("credible-executive-enforcement", "0.25", "Conditional enforcement subgame and opt-in executive authority bridge",
              ["institutional_lab.enforcement_game", "institutional_lab.enforcement_bridge"], "integrated-world",
              "Exact three-action executor Nash/SPE and opt-in funded refusal, lawful transfer or capture using existing actors. Both legacy executive sanction paths gated; remaining taxes, borders and force technology are conditional. No whole-world equilibrium or evolutionary stability claim."),
+    _feature("security-coalition-enforcement", "0.26", "Independent funded security participation and coordination multiplicity",
+             ["institutional_lab.coalition_enforcement_game", "institutional_lab.coalition_enforcement_bridge"], "integrated-world",
+             "Two to three existing actors choose refusal, lawful support or capture support; own costs, no pooled funding or seizures. All pure continuation equilibria and restricted SPE exposed, including no-pure gaps and strict coordination multiplicity. Selection is a scenario assumption, not solved bargaining or ESS."),
 ]
 
 _BUNDLES = [
@@ -140,6 +143,8 @@ _COMPONENTS = [
          scope="Conditional exact utility comparisons and audited Lean lemmas; an application of established incentive/agency logic, not a newly identified universal biological impossibility result."),
     dict(id="credible-enforcement-formal-workspace", introduced_in="0.25", paths=["lean/CredibleEnforcement.lean", "docs/CREDIBLE_ENFORCEMENT_FORMAL_SCOPE.md", "docs/ENDOGENOUS_ENFORCEMENT_EVIDENCE.md", "validation/enforcement_game/README.md"],
          scope="Exact finite two-stage pure-strategy Nash/SPE with refusal, lawful execution and capture. Existing-society bridge solves conditional executor response only, not ruler/coalition equilibrium, mixed equilibrium or ESS."),
+    dict(id="coalition-enforcement-formal-workspace", introduced_in="0.26", paths=["lean/CoalitionEnforcement.lean", "docs/COALITION_ENFORCEMENT.md", "validation/coalition_enforcement/frozen_inputs.json"],
+         scope="Finite simultaneous participation and two-history pure SPE; strict cooperation/refusal equilibria can support opposite ruler behavior in the same game. Joint-deviation diagnostics have explicit no-transfer/all-members-strict limits, not general coalition-proofness or evolutionary stability."),
 ]
 
 

@@ -1,0 +1,298 @@
+{
+  "schema": "coalition-enforcement-v1",
+  "evidence_status": "Synthetic constructed scenarios; preferences unmeasured, not historical estimates",
+  "cases": {
+    "strict_coordination_selection": {
+      "ruler_force": 1,
+      "capture_candidate": 1,
+      "harm_gain": 1,
+      "office_value": 2,
+      "actors": [
+        {
+          "actor_id": 0,
+          "budget": 1,
+          "force": 1,
+          "operation_cost": 1,
+          "lawful_value_after_comply": 0,
+          "lawful_value_after_harm": 3,
+          "capture_value_after_comply": -3,
+          "capture_value_after_harm": -3
+        },
+        {
+          "actor_id": 1,
+          "budget": 1,
+          "force": 1,
+          "operation_cost": 1,
+          "lawful_value_after_comply": 0,
+          "lawful_value_after_harm": 3,
+          "capture_value_after_comply": -3,
+          "capture_value_after_harm": -3
+        }
+      ]
+    },
+    "three_actor_free_riding": {
+      "ruler_force": 1,
+      "capture_candidate": 1,
+      "harm_gain": 1,
+      "office_value": 2,
+      "actors": [
+        {
+          "actor_id": 0,
+          "budget": 1,
+          "force": 1,
+          "operation_cost": 1,
+          "lawful_value_after_comply": 0,
+          "lawful_value_after_harm": 3,
+          "capture_value_after_comply": -3,
+          "capture_value_after_harm": -3
+        },
+        {
+          "actor_id": 1,
+          "budget": 1,
+          "force": 1,
+          "operation_cost": 1,
+          "lawful_value_after_comply": 0,
+          "lawful_value_after_harm": 3,
+          "capture_value_after_comply": -3,
+          "capture_value_after_harm": -3
+        },
+        {
+          "actor_id": 2,
+          "budget": 1,
+          "force": 1,
+          "operation_cost": 1,
+          "lawful_value_after_comply": 0,
+          "lawful_value_after_harm": 3,
+          "capture_value_after_comply": -3,
+          "capture_value_after_harm": -3
+        }
+      ]
+    },
+    "costly_rival_stalemate": {
+      "ruler_force": 0,
+      "capture_candidate": 1,
+      "harm_gain": 1,
+      "office_value": 2,
+      "actors": [
+        {
+          "actor_id": 0,
+          "budget": 1,
+          "force": 1,
+          "operation_cost": 1,
+          "lawful_value_after_comply": 2,
+          "lawful_value_after_harm": 2,
+          "capture_value_after_comply": -3,
+          "capture_value_after_harm": -3
+        },
+        {
+          "actor_id": 1,
+          "budget": 1,
+          "force": 1,
+          "operation_cost": 1,
+          "lawful_value_after_comply": -3,
+          "lawful_value_after_harm": -3,
+          "capture_value_after_comply": 2,
+          "capture_value_after_harm": 2
+        }
+      ]
+    },
+    "no_pure_continuation": {
+      "ruler_force": 2,
+      "capture_candidate": 1,
+      "harm_gain": 1,
+      "office_value": 2,
+      "actors": [
+        {
+          "actor_id": 0,
+          "budget": 3,
+          "force": 3,
+          "operation_cost": 3,
+          "lawful_value_after_comply": -4,
+          "lawful_value_after_harm": -4,
+          "capture_value_after_comply": 2,
+          "capture_value_after_harm": 2
+        },
+        {
+          "actor_id": 1,
+          "budget": 3,
+          "force": 3,
+          "operation_cost": 3,
+          "lawful_value_after_comply": 5,
+          "lawful_value_after_harm": 5,
+          "capture_value_after_comply": 3,
+          "capture_value_after_harm": 3
+        }
+      ]
+    },
+    "upfront_budget_failure": {
+      "ruler_force": 1,
+      "capture_candidate": 1,
+      "harm_gain": 1,
+      "office_value": 2,
+      "actors": [
+        {
+          "actor_id": 0,
+          "budget": 0,
+          "force": 1,
+          "operation_cost": 1,
+          "lawful_value_after_comply": 0,
+          "lawful_value_after_harm": 3,
+          "capture_value_after_comply": -3,
+          "capture_value_after_harm": -3
+        },
+        {
+          "actor_id": 1,
+          "budget": 0,
+          "force": 1,
+          "operation_cost": 1,
+          "lawful_value_after_comply": 0,
+          "lawful_value_after_harm": 3,
+          "capture_value_after_comply": -3,
+          "capture_value_after_harm": -3
+        }
+      ]
+    },
+    "strict_force_tie_failure": {
+      "ruler_force": 2,
+      "capture_candidate": 1,
+      "harm_gain": 1,
+      "office_value": 2,
+      "actors": [
+        {
+          "actor_id": 0,
+          "budget": 1,
+          "force": 1,
+          "operation_cost": 1,
+          "lawful_value_after_comply": 0,
+          "lawful_value_after_harm": 3,
+          "capture_value_after_comply": -3,
+          "capture_value_after_harm": -3
+        },
+        {
+          "actor_id": 1,
+          "budget": 1,
+          "force": 1,
+          "operation_cost": 1,
+          "lawful_value_after_comply": 0,
+          "lawful_value_after_harm": 3,
+          "capture_value_after_comply": -3,
+          "capture_value_after_harm": -3
+        }
+      ]
+    },
+    "unavailable_zero_cost": {
+      "ruler_force": 1,
+      "capture_candidate": 1,
+      "harm_gain": 1,
+      "office_value": 2,
+      "actors": [
+        {
+          "actor_id": 0,
+          "budget": 1,
+          "force": 1,
+          "operation_cost": 0,
+          "lawful_value_after_comply": 0,
+          "lawful_value_after_harm": 3,
+          "capture_value_after_comply": -3,
+          "capture_value_after_harm": -3,
+          "available": false
+        },
+        {
+          "actor_id": 1,
+          "budget": 1,
+          "force": 1,
+          "operation_cost": 0,
+          "lawful_value_after_comply": 0,
+          "lawful_value_after_harm": 3,
+          "capture_value_after_comply": -3,
+          "capture_value_after_harm": -3,
+          "available": false
+        }
+      ]
+    },
+    "capture_after_compliance": {
+      "ruler_force": 1,
+      "capture_candidate": 1,
+      "harm_gain": 1,
+      "office_value": 2,
+      "actors": [
+        {
+          "actor_id": 0,
+          "budget": 1,
+          "force": 1,
+          "operation_cost": 1,
+          "lawful_value_after_comply": -3,
+          "lawful_value_after_harm": -3,
+          "capture_value_after_comply": 3,
+          "capture_value_after_harm": 3
+        },
+        {
+          "actor_id": 1,
+          "budget": 1,
+          "force": 1,
+          "operation_cost": 1,
+          "lawful_value_after_comply": -3,
+          "lawful_value_after_harm": -3,
+          "capture_value_after_comply": 3,
+          "capture_value_after_harm": 3
+        }
+      ]
+    },
+    "all_indifferent": {
+      "ruler_force": 0,
+      "capture_candidate": 1,
+      "harm_gain": 0,
+      "office_value": 0,
+      "actors": [
+        {
+          "actor_id": 0,
+          "budget": 1,
+          "force": 0,
+          "operation_cost": 0,
+          "lawful_value_after_comply": 0,
+          "lawful_value_after_harm": 0,
+          "capture_value_after_comply": 0,
+          "capture_value_after_harm": 0
+        },
+        {
+          "actor_id": 1,
+          "budget": 1,
+          "force": 0,
+          "operation_cost": 0,
+          "lawful_value_after_comply": 0,
+          "lawful_value_after_harm": 0,
+          "capture_value_after_comply": 0,
+          "capture_value_after_harm": 0
+        }
+      ]
+    },
+    "fractional_costs": {
+      "ruler_force": "1/2",
+      "capture_candidate": 1,
+      "harm_gain": 1,
+      "office_value": 2,
+      "actors": [
+        {
+          "actor_id": 0,
+          "budget": "7/5",
+          "force": "1/2",
+          "operation_cost": "2/7",
+          "lawful_value_after_comply": 0,
+          "lawful_value_after_harm": 3,
+          "capture_value_after_comply": -3,
+          "capture_value_after_harm": -3
+        },
+        {
+          "actor_id": 1,
+          "budget": "7/5",
+          "force": "1/2",
+          "operation_cost": "2/7",
+          "lawful_value_after_comply": 0,
+          "lawful_value_after_harm": 3,
+          "capture_value_after_comply": -3,
+          "capture_value_after_harm": -3
+        }
+      ]
+    }
+  }
+}

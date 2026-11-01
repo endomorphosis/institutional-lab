@@ -1,0 +1,512 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+✔ [42/43] Built CoalitionEnforcement
+Build completed successfully.
+'InstitutionalFalsification.Portfolio.bothOwnA' does not depend on any axioms
+'InstitutionalFalsification.Portfolio.aliceValues' does not depend on any axioms
+'InstitutionalFalsification.Portfolio.bobValues' does not depend on any axioms
+'InstitutionalFalsification.Portfolio.oppositePreferences' does not depend on any axioms
+'InstitutionalFalsification.Portfolio.notSameRanking' does not depend on any axioms
+'InstitutionalFalsification.Portfolio.sharedOwnershipInsufficient' does not depend on any axioms
+'InstitutionalFalsification.Portfolio.soleAOwnerPrefersQ' depends on axioms: [propext, Quot.sound]
+'InstitutionalFalsification.Exit.highStayNash' does not depend on any axioms
+'InstitutionalFalsification.Exit.residentWouldPreferLow' does not depend on any axioms
+'InstitutionalFalsification.Exit.stayingIsRational' does not depend on any axioms
+'InstitutionalFalsification.Exit.exitAndEquilibriumDoNotMaximizeResidentWelfare' does not depend on any axioms
+'InstitutionalFalsification.Exit.participationBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InstitutionalFalsification.Exit.zeroMovingCostParticipation' does not depend on any axioms
+'InstitutionalFalsification.Commitment.honorWeaklyOptimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InstitutionalFalsification.Commitment.repudiationStrictlyOptimal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'InstitutionalFalsification.Commitment.enforcementThresholdExample' does not depend on any axioms
+'InstitutionalFalsification.Invasion.profitableMutantNotNash' depends on axioms: [propext, Quot.sound]
+'InstitutionalFalsification.Invasion.exampleNotNash' depends on axioms: [propext, Quot.sound]
+'Governance.exactlyTwoPositiveOwners' does not depend on any axioms
+'Governance.weightedScores' does not depend on any axioms
+'Governance.residentScores' does not depend on any axioms
+'Governance.shareholderSelectsP' does not depend on any axioms
+'Governance.residentsSelectQ' does not depend on any axioms
+'Governance.distinctRulesCanDisagree' does not depend on any axioms
+'Governance.exampleHasNoTies' does not depend on any axioms
+'Governance.successorAuthorized' does not depend on any axioms
+'Governance.replacedControllerNotAuthorized' does not depend on any axioms
+'Governance.authorizationIsExclusive' does not depend on any axioms
+'Governance.replacementPreservesStockLedger' does not depend on any axioms
+'Governance.replacementPreservesMineralTotal' does not depend on any axioms
+'Governance.dissentPrecludesUnanimity' does not depend on any axioms
+'Governance.disputedPNotUnanimous' depends on axioms: [propext]
+'Governance.disputedQNotUnanimous' depends on axioms: [propext]
+'Fairness.exactAssortmentGain' depends on axioms: [propext, Quot.sound]
+'Fairness.invasionThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fairness.randomMatchingGap' depends on axioms: [propext, Quot.sound]
+'Fairness.noRandomMatchingInvasion' depends on axioms: [propext, Quot.sound]
+'Fairness.costlyRandomMatchingDisadvantage' depends on axioms: [propext, Quot.sound]
+'Fairness.scaleDenominatorsPositive' depends on axioms: [propext]
+'Fairness.residentFairnessBeatsEthnocentricIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fairness.residentFairnessBeatsDefectorIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fairness.unconditionalCooperatorInvadesWhenMonitoringCostly' depends on axioms: [propext, Quot.sound]
+'Fairness.defectorInvadesTagCooperators' depends on axioms: [propext, Quot.sound]
+'Fairness.diversityDifference' depends on axioms: [propext, Quot.sound]
+'Fairness.diversityHelpsWhenCoefficientPositive' depends on axioms: [propext, Quot.sound]
+'Fairness.diversityHurtsWhenCoefficientNegative' depends on axioms: [propext, Quot.sound]
+'Fairness.strictAdvantagesProtectAllRationalMixtures' depends on axioms: [propext, Quot.sound]
+'Fairness.strictAdvantagesImplyRationalESS' depends on axioms: [propext, Quot.sound]
+'Fairness.examplesValid' does not depend on any axioms
+'Fairness.randomExamplePayoffs' does not depend on any axioms
+'Fairness.fairnessFailsToInvadeRandomExample' does not depend on any axioms
+'Fairness.establishedFairnessStableWithoutEmergence' depends on axioms: [propext, Quot.sound]
+'Fairness.assortedExamplePayoffs' does not depend on any axioms
+'Fairness.fairnessInvadesAssortedExample' does not depend on any axioms
+'Fairness.assortedFairnessRationalESS' depends on axioms: [propext, Quot.sound]
+'Fairness.profitableDiversionThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fairness.sufficientAccountability' depends on axioms: [propext, Quot.sound]
+'ResourceSelection.feasibleResidualNonnegative' depends on axioms: [propext, Quot.sound]
+'ResourceSelection.positiveBirthRequiresSurplus' depends on axioms: [propext, Quot.sound]
+'ResourceSelection.noBirthAtExhaustedBudget' depends on axioms: [propext, Quot.sound]
+'ResourceSelection.additionalFoodPreservesFeasibility' depends on axioms: [propext, Quot.sound]
+'ResourceSelection.transferConservesFood' depends on axioms: [propext, Quot.sound]
+'ResourceSelection.consumedFoodLeavesLedger' depends on axioms: [propext, Quot.sound]
+'ResourceSelection.selectionFrequencyIdentity' depends on axioms: [propext, Quot.sound]
+'ResourceSelection.selectiveAdvantageRaisesFrequency' depends on axioms: [propext, Quot.sound]
+'ResourceSelection.equalOffspringRatesNeutral' depends on axioms: [propext, Quot.sound]
+'ResourceSelection.positiveFrequencyDenominators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResourceSelection.mutationConservesOffspring' depends on axioms: [propext, Quot.sound]
+'ResourceSelection.validMutationCountsNonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResourceSelection.selectionMutationIdentity' depends on axioms: [propext, Quot.sound]
+'ResourceSelection.excessBackMutationCanReverseSelection' does not depend on any axioms
+'ResourceSelection.twoGroupSelectionDecomposition' depends on axioms: [propext, Quot.sound]
+'ResourceSelection.withinGroupDeclineCanAccompanyGlobalIncrease' does not depend on any axioms
+'ResourceSelection.higherGroupWelfareDoesNotPreventIndividualDefection' does not depend on any axioms
+'ResourceSelection.institutionalFitnessObjectivesCanDisagree' does not depend on any axioms
+'ResourceSelection.commonPositiveScalingPreservesInvasion' depends on axioms: [propext, Quot.sound]
+'Conflict.theftTransferConservesTotal' depends on axioms: [propext, Quot.sound]
+'Conflict.conflictLedgerIdentity' depends on axioms: [propext, Quot.sound]
+'Conflict.nonnegativeConflictCostsCannotIncreaseTotal' depends on axioms: [propext, Quot.sound]
+'Conflict.positiveConflictCostsStrictlyReduceTotal' depends on axioms: [propext, Quot.sound]
+'Conflict.feasibleConflictPreservesNonnegativeStocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Conflict.raidProfitableIffExpectedLootExceedsCosts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Conflict.raidDeterredIffExpectedCostsCoverLoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Conflict.noLootRaidNotProfitable' depends on axioms: [propext, Quot.sound]
+'Conflict.reducingSuccessChangesReturn' depends on axioms: [propext, Quot.sound]
+'Conflict.lowerSuccessCannotHelpRaider' depends on axioms: [propext, Quot.sound]
+'Conflict.defenseWorthCostIffAvoidedLossExceedsCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Conflict.costlyIneffectiveDefenseHasNegativeReturn' depends on axioms: [propext, Quot.sound]
+'Conflict.mimicPayoffGap' depends on axioms: [propext, Quot.sound]
+'Conflict.mimicAdvantageIffSavedCostsExceedDetection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Conflict.unlinkedUnverifiedMimicHasHigherPayoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Conflict.verificationBlocksMimicUnderExplicitBound' depends on axioms: [propext, Quot.sound]
+'Conflict.verificationReversesMimicUnderStrictBound' depends on axioms: [propext, Quot.sound]
+'Conflict.nondiscriminatingVerificationCannotBlockCheaperMimic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Conflict.verificationCanReverseUnlinkedMimicAdvantage' does not depend on any axioms
+'Conflict.preyNondeclineIffExtractionWithinRegeneration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Conflict.predationJointResourceBalance' depends on axioms: [propext, Quot.sound]
+'Conflict.sustainableProfitableExtractionRequiresRegenerationAboveCost' depends on axioms: [propext, Quot.sound]
+'Conflict.profitablePredationCanDepletePrey' does not depend on any axioms
+'Conflict.boundedExtractionPreservesNonnegativePrey' depends on axioms: [propext, Quot.sound]
+'Strategic.depositConservesEscrowInclusiveResources' depends on axioms: [propext, Quot.sound]
+'Strategic.affordableDepositPreservesNonnegativeStocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Strategic.positiveDepositReducesLiquidButNotTotalResources' depends on axioms: [propext, Quot.sound]
+'Strategic.refundConservesEscrowInclusiveResources' depends on axioms: [propext, Quot.sound]
+'Strategic.refundAfterDepositRestoresLiquidStocks' depends on axioms: [propext]
+'Strategic.breachTransfersRatherThanDestroysCollateral' depends on axioms: [propext, Quot.sound]
+'Strategic.breachCostRelativeToHonorIsOffendersCollateral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Strategic.settlementsPreserveNonnegativeStocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Strategic.settledCollateralCannotBePaidTwice' depends on axioms: [propext]
+'Strategic.raidBeatsProductionIffExpectedLootCoversAllCosts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Strategic.betterPeacefulReturnWeaklyReducesRaidAdvantage' depends on axioms: [propext, Quot.sound]
+'Strategic.profitableRaidCanLoseToPeacefulProduction' does not depend on any axioms
+'Strategic.materialHonorIffBondAndContinuationCoverRaidAdvantage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Strategic.materialBreachIffRaidAdvantageExceedsBondAndContinuation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Strategic.increasingBondCannotIncreaseMaterialBreachAdvantage' depends on axioms: [propext, Quot.sound]
+'Strategic.bondCannotDeterArbitrarilyLargeRaidAdvantage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Strategic.subjectiveBreachIffPreferenceAndBeliefOffsetMaterialLoss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Strategic.materiallyDeterredBreachCanBeSubjectivelyPreferred' does not depend on any axioms
+'Strategic.subjectiveRestraintCanRejectMateriallyProfitableBreach' does not depend on any axioms
+'Strategic.bilateralAgreementIffBothParticipationConstraints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Strategic.jointAgreementSurplusDoesNotEnsureBilateralAcceptance' does not depend on any axioms
+'Strategic.subjectiveAgreementNeedNotBeMateriallyAcceptable' does not depend on any axioms
+'Strategic.initialParticipationDoesNotEnsureLaterCompliance' does not depend on any axioms
+'Strategic.estimateAboveErrorBoundHasPositiveTrueAdvantage' depends on axioms: [propext, Quot.sound]
+'Strategic.estimateBelowNegativeErrorBoundHasNonpositiveTrueAdvantage' depends on axioms: [propext, Quot.sound]
+'Strategic.falsePositiveDecisionMustLieInsideErrorMargin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Strategic.falseNegativeDecisionMustLieInsideErrorMargin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Strategic.twoPayoffErrorBoundsAddForTheirDifference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Strategic.boundedErrorCanReverseDecisionNearZero' does not depend on any axioms
+'Strategic.immediateChoiceCanLoseAfterContinuation' does not depend on any axioms
+'Strategic.continuationBoundPreservesStrictAdvantage' depends on axioms: [propext, Quot.sound]
+'Strategic.unanimousConsentAuthorizesMajority' does not depend on any axioms
+'Strategic.authorizedMajorityNeedNotBeUnanimous' does not depend on any axioms
+'Strategic.oneSupporterCannotAuthorizeThreePersonMajority' does not depend on any axioms
+'Coevolution.exactAlleleBalance' depends on axioms: [propext, Quot.sound]
+'Coevolution.exactPopulationBalance' depends on axioms: [propext, Quot.sound]
+'Coevolution.eventLedgerComposes' depends on axioms: [propext, Quot.sound]
+'Coevolution.admissibleEventsGiveNonnegativeCensus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Coevolution.interventionsMustAppearInAlleleBalance' depends on axioms: [propext, Quot.sound]
+'Coevolution.finitePopulationDriftIdentity' depends on axioms: [propext]
+'Coevolution.validTransitionMasses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Coevolution.unchangedMassCompletesBirthDeathKernel' depends on axioms: [propext, Quot.sound]
+'Coevolution.transitionMassesDoNotExceedDenominator' depends on axioms: [propext, Quot.sound]
+'Coevolution.positiveDriftIffFocalFitnessExceedsResident' depends on axioms: [propext, Quot.sound]
+'Coevolution.neutralFitnessHasZeroDrift' does not depend on any axioms
+'Coevolution.singleMutantPositiveDriftIffFinitePopulationThreshold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Coevolution.singleMutantExpectedCountAboveNeutralIffFiniteThreshold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Coevolution.rarePayoffAdvantageAgainstPureResidentsNeedNotGiveFinitePositiveDrift' does not depend on any axioms
+'Coevolution.uniformFitnessScalingPreservesTransitionRatios' depends on axioms: [propext]
+'Coevolution.positiveScalingKeepsTransitionDenominatorPositive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Coevolution.exactTwoGroupPriceDecomposition' depends on axioms: [propext, Quot.sound]
+'Coevolution.parentCreditBalanceConnectsPriceGapToObservedFrequency' depends on axioms: [propext]
+'Coevolution.positivePriceComparisonDenominator' depends on axioms: [propext, Quot.sound]
+'Coevolution.extinctionDoesNotHavePositivePriceDenominator' depends on axioms: [propext]
+'Coevolution.exactTransmissionEliminatesResidual' depends on axioms: [propext, Quot.sound]
+'Coevolution.betweenGroupAdvantageIffExpansionMatchesFocalComposition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Coevolution.positiveBetweenGroupSelectionNeedNotOvercomeWithinGroupLoss' does not depend on any axioms
+'Coevolution.betweenGroupSelectionCanOvercomeWithinGroupLoss' does not depend on any axioms
+'Coevolution.transmissionCanReversePositiveSelectionComponent' does not depend on any axioms
+'Coevolution.reciprocalExchangePreservesPopulationAndAlleleMargins' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Coevolution.boundedExchangePreservesNonnegativeCounts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Coevolution.reciprocalExchangeLinkageIdentity' depends on axioms: [propext, Quot.sound]
+'Coevolution.positiveExchangeStrictlyReducesLinkageNumerator' depends on axioms: [propext, Quot.sound]
+'Coevolution.linkageNumeratorIsAssociationCrossProduct' depends on axioms: [propext, Quot.sound]
+'Coevolution.reciprocalExchangeCanErasePerfectInitialAssociation' does not depend on any axioms
+'Coevolution.sameSourceAndMatchedMutationPreserveLinkage' depends on axioms: [propext]
+'Coevolution.recombinationCanBreakLinkedParents' does not depend on any axioms
+'Coevolution.independentMutationCanBreakLinkageWithoutRecombination' does not depend on any axioms
+'Resistance.exactMarginalParticipationPayoff' depends on axioms: [propext, Quot.sound]
+'Resistance.profitableParticipationIffBenefitsExceedIncrementalCosts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Resistance.noProfitableParticipationIffIncrementalCostsCoverBenefits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Resistance.abstentionWeaklyOptimalIffMarginalNonpositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resistance.commonSanctionsCancelFromParticipationIncentive' depends on axioms: [propext]
+'Resistance.increasedJoinSanctionChangesMarginalPayoff' depends on axioms: [propext, Quot.sound]
+'Resistance.increasedJoinSanctionWeaklyDeters' depends on axioms: [propext, Quot.sound]
+'Resistance.increasedSelectiveBenefitChangesMarginalPayoff' depends on axioms: [propext, Quot.sound]
+'Resistance.increasedSelectiveBenefitWeaklyEncourages' depends on axioms: [propext, Quot.sound]
+'Resistance.noPivotalityAndCoveredPrivateBenefitsDeterParticipation' depends on axioms: [propext, Quot.sound]
+'Resistance.certainSharedSuccessNeedNotMotivateParticipation' does not depend on any axioms
+'Resistance.selectiveBenefitCanSupportNonpivotalParticipation' does not depend on any axioms
+'Resistance.expressiveBenefitCanSupportNonpivotalParticipation' does not depend on any axioms
+'Resistance.avoidingAbstentionSanctionCanMotivateParticipation' does not depend on any axioms
+'Resistance.positivePivotalityAloneNeedNotCoverCosts' does not depend on any axioms
+'Resistance.abstainingAtNoParticipationDoesNotChangeProfile' depends on axioms: [propext, Quot.sound]
+'Resistance.noParticipationNashIffNoProfitableUnilateralJoin' depends on axioms: [propext, Quot.sound]
+'Resistance.conditionalNoParticipationNashIffEveryMarginalNonpositive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Resistance.profitableUnilateralDeviationRefutesNash' depends on axioms: [propext, Quot.sound]
+'Resistance.positiveMarginalParticipationRefutesNoParticipationNash' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Resistance.noParticipationNashCanHaveProfitableCoordinatedThreshold' depends on axioms: [propext]
+'Resistance.minimumWinningCoalitionCanBeNash' depends on axioms: [propext]
+'Resistance.redundantParticipationCanInviteFreeRiding' depends on axioms: [propext]
+'Resistance.nonpivotalParticipantWithPositiveCostPrefersWithdrawal' depends on axioms: [propext, Quot.sound]
+'Resistance.positiveAggregateSurplusNeedNotMakeCoalitionIndividuallyProfitable' depends on axioms: [propext]
+'Resistance.utilityPreferenceNeedNotRankExpectedOffspring' does not depend on any axioms
+'Resistance.strictlyIncreasingUtilityFitnessMapPreservesPreference' does not depend on any axioms
+'Resistance.internalExtractionFinesAndWagesAreTransfers' depends on axioms: [propext, Quot.sound]
+'Resistance.paidResistanceResourceLedger' depends on axioms: [propext, Quot.sound]
+'Resistance.feasibleSettlementPreservesNonnegativeStocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resistance.nonnegativeConsumptionCannotIncreaseTotalResources' depends on axioms: [propext, Quot.sound]
+'Resistance.noTreasuryOrReceiptsCannotFundPositivePayroll' depends on axioms: [propext, Quot.sound]
+'SocialGenetics.productProbabilityBounds' depends on axioms: [propext, Quot.sound]
+'SocialGenetics.fiveFactorGateIsProbability' depends on axioms: [propext, Quot.sound]
+'SocialGenetics.helpDenominatorPositive' depends on axioms: [propext]
+'SocialGenetics.boostedHelpBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SocialGenetics.conditionalHelpBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SocialGenetics.helpBoostIsNonnegative' depends on axioms: [propext, Quot.sound]
+'SocialGenetics.strongerGateCannotLowerHelp' depends on axioms: [propext, Quot.sound]
+'SocialGenetics.zeroExpressionRemovesHelpBoost' depends on axioms: [propext]
+'SocialGenetics.absenceOfHelpOrRecognitionRemovesBoost' depends on axioms: [propext]
+'SocialGenetics.saturatedBaselineCannotBeBoosted' depends on axioms: [propext]
+'SocialGenetics.equalCuesMakeFalsebeardIndistinguishable' depends on axioms: [propext]
+'SocialGenetics.recognitionErrorHelpGap' depends on axioms: [propext, Quot.sound]
+'SocialGenetics.informativeRecognitionIffMatchingCueGetsMoreHelp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SocialGenetics.helperBeatsFalsebeardIffConditionalReturnCoversCosts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SocialGenetics.falsebeardBeatsHelperIffConditionalCostsExceedReturn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SocialGenetics.noAssociationWithPositiveCostsFavorsFalsebeard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SocialGenetics.reciprocalExchangeChangesConditionalReturn' depends on axioms: [propext, Quot.sound]
+'SocialGenetics.exchangeWeaklyReducesConditionalHelperAdvantage' depends on axioms: [propext, Quot.sound]
+'SocialGenetics.costlyHelperCanBeatFalsebeardButNotAtEveryAssociation' does not depend on any axioms
+'SocialGenetics.zeroExpressionOrRecognitionRemovesExploitationIncrement' depends on axioms: [propext]
+'SocialGenetics.informativeCueErrorTargetsExploitationAtNonmatchingCues' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SocialGenetics.resistanceBenefitIncrementIsMultipliedByPivotality' depends on axioms: [propext, Quot.sound]
+'SocialGenetics.nonpivotalResistanceGetsNoPrivateParticipationIncrement' depends on axioms: [propext, Quot.sound]
+'SocialGenetics.increasedBurdenBenefitWeaklyEncouragesPivotalResistance' depends on axioms: [propext, Quot.sound]
+'SocialGenetics.paidDefenseProfitableIffAvoidedLossCoversActualCost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SocialGenetics.defenseWithoutSuccessReductionCannotCoverPositiveCost' depends on axioms: [propext, Quot.sound]
+'SocialGenetics.zeroWeightConstituentCannotChangeAuthorization' depends on axioms: [propext]
+'SocialGenetics.sameVotesAndWeightsGiveSameAuthorization' depends on axioms: [propext]
+'SocialGenetics.equalScoresDifferentFranchiseCanReverseAuthorization' does not depend on any axioms
+'SocialGenetics.aTieOrEmptyFranchiseDoesNotAuthorize' depends on axioms: [propext, Quot.sound]
+'SocialGenetics.samePhenotypeNeedNotGiveSameIndividualVote' does not depend on any axioms
+'SocialGenetics.zeroExpressionIsNeutralUnderGenotypeBlindFitness' depends on axioms: [propext]
+'SocialGenetics.inheritedResistanceUtilityGainCanCoincideWithNegativeAlleleDrift' does not depend on any axioms
+'ReproductiveEcology.mixtureGapDecomposition' depends on axioms: [propext, Quot.sound]
+'ReproductiveEcology.strictResidentAdvantageSuffices' does not depend on any axioms
+'ReproductiveEcology.tiedResidentRequiresSecondCondition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReproductiveEcology.invadingMutantExcludesPairESS' depends on axioms: [propext, Quot.sound]
+'ReproductiveEcology.doubleTieIsNotStrictESS' depends on axioms: [propext, Quot.sound]
+'ReproductiveEcology.secondConditionGivesPositiveMixtureGap' depends on axioms: [propext, Quot.sound]
+'ReproductiveEcology.strictGapSurvivesBoundedMutantMass' depends on axioms: [propext, Quot.sound]
+'ReproductiveEcology.favorableBothGapsProtectEveryMixture' depends on axioms: [propext, Quot.sound]
+'ReproductiveEcology.mutualInvasionHasInteriorComposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReproductiveEcology.interiorCompositionEqualizesPayoffs' depends on axioms: [propext, Quot.sound]
+'ReproductiveEcology.strictNashImpliesRestrictedESS' does not depend on any axioms
+'ReproductiveEcology.restraintFirstGap' depends on axioms: [propext, Quot.sound]
+'ReproductiveEcology.restraintSecondGap' depends on axioms: [propext, Quot.sound]
+'ReproductiveEcology.restraintESSPreciselyWhenBenefitPlusPenaltyExceedsCosts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReproductiveEcology.insufficientEnforcementPermitsOverharvesterInvasion' depends on axioms: [propext, Quot.sound]
+'ReproductiveEcology.enforcementThresholdEqualityIsNotESS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReproductiveEcology.enforcementCanCreateBistability' does not depend on any axioms
+'ReproductiveEcology.sameRestraintFailsWithoutEnforcement' does not depend on any axioms
+'ReproductiveEcology.strongEcologicalReturnCanSupportUnenforcedRestraint' does not depend on any axioms
+'ReproductiveEcology.assortmentThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReproductiveEcology.unrelatedCostlyHelpingDisfavored' depends on axioms: [propext, Quot.sound]
+'ReproductiveEcology.moreBirthsNeedNotGiveMoreMatureOffspring' does not depend on any axioms
+'ReproductiveEcology.fertilityInvestmentThreshold' does not depend on any axioms
+'ReproductiveEcology.improvedSurvivalCannotReduceExpectedMaturity' depends on axioms: [propext]
+'ReproductiveEcology.extraBondThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReproductiveEcology.extraBondFailsWhenCostsExceedBenefit' depends on axioms: [propext, Quot.sound]
+'ReproductiveEcology.higherMateValueCanLoseThroughRejection' does not depend on any axioms
+'ReproductiveEcology.regrowthAtZeroIsZero' depends on axioms: [propext]
+'ReproductiveEcology.regrowthAtCapacityIsZero' depends on axioms: [propext]
+'ReproductiveEcology.regrowthBoundedByRate' depends on axioms: [propext]
+'ReproductiveEcology.regrowthPreservesCapacity' depends on axioms: [propext, Quot.sound]
+'ReproductiveEcology.protectedHarvestCannotOverdraw' depends on axioms: [propext, Quot.sound]
+'ReproductiveEcology.protectedHarvestPreservesAvailableReserve' depends on axioms: [propext, Quot.sound]
+'ReproductiveEcology.protectedHarvestCannotMeetRequestAboveAvailable' depends on axioms: [propext, Quot.sound]
+'ReproductiveEcology.renewableLedger' depends on axioms: [propext, Quot.sound]
+'ReproductiveEcology.renewableNondepletionIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReproductiveEcology.renewableFeasibleIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReproductiveEcology.overharvestDepletesStock' depends on axioms: [propext, Quot.sound]
+'ReproductiveEcology.finiteStockLedger' depends on axioms: [propext, Quot.sound]
+'ReproductiveEcology.finiteStockCannotRegenerate' depends on axioms: [propext, Quot.sound]
+'ReproductiveEcology.cumulativeExtractionBound' depends on axioms: [propext, Quot.sound]
+'ReproductiveEcology.positiveExtractionCannotPersistPastBudget' depends on axioms: [propext, Quot.sound]
+'ReproductiveEcology.belowReplacementIsNotViable' depends on axioms: [propext, Quot.sound]
+'ReproductiveEcology.commonExtinctionDoesNotEstablishViability' does not depend on any axioms
+'ReproductiveEcology.multilevelObjectivesCanConflict' does not depend on any axioms
+'ViableInvasion.populationReplacementIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ViableInvasion.closedPopulationDeclines' depends on axioms: [propext, Quot.sound]
+'ViableInvasion.migrationCanMaskReplacementFailure' does not depend on any axioms
+'ViableInvasion.positivePopulationDoesNotImplyReplacement' does not depend on any axioms
+'ViableInvasion.twoStageWeightedDrift' depends on axioms: [propext, Quot.sound]
+'ViableInvasion.twoStageReplacementThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ViableInvasion.twoStagePositiveDrift' depends on axioms: [propext, Quot.sound]
+'ViableInvasion.twoStageNegativeDrift' depends on axioms: [propext, Quot.sound]
+'ViableInvasion.twoStageBoundaryDrift' depends on axioms: [propext, Quot.sound]
+'ViableInvasion.positiveFixedPointRequiresBoundary' depends on axioms: [propext, Quot.sound]
+'ViableInvasion.weightedPopulationPositive' depends on axioms: [propext, Quot.sound]
+'ViableInvasion.projectionIsMonotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ViableInvasion.allCostsFeasibleIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ViableInvasion.bondCostsCanBreakFeasibility' does not depend on any axioms
+'ViableInvasion.increasedFoodCostCannotImproveBudget' depends on axioms: [propext, Quot.sound]
+'ViableInvasion.renewableBudgetFailure' depends on axioms: [propext, Quot.sound]
+'ViableInvasion.occupiedGroupBudgetNondepletion' depends on axioms: [propext, Quot.sound]
+'ViableInvasion.populationRetentionScreenAllowsDecline' does not depend on any axioms
+'ViableInvasion.trueControlPreservesPhysicalState' does not depend on any axioms
+'ViableInvasion.sameActualRegimeMatchesControl' does not depend on any axioms
+'ViableInvasion.restorationDiffersWhenRegimeChanged' does not depend on any axioms
+'ViableInvasion.interventionKeepsBudgetAndPopulation' does not depend on any axioms
+'ViableInvasion.equalMixtureTiesAgainstResident' does not depend on any axioms
+'ViableInvasion.equalMixtureViolatesESSSecondCondition' does not depend on any axioms
+'ViableInvasion.pureTieChecksCanMissMixedMutant' does not depend on any axioms
+'ViableInvasion.strictPureAdvantagesProtectTwoWayMixture' depends on axioms: [propext, Quot.sound]
+'RecruitmentAccounting.cohortPartition' depends on axioms: [propext, Quot.sound]
+'RecruitmentAccounting.endpointPartitions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecruitmentAccounting.recruitmentBoundAndMaturityGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecruitmentAccounting.maturationDoesNotImplyRecruitment' does not depend on any axioms
+'RecruitmentAccounting.unfedMaturityThreshold' depends on axioms: [propext]
+'RecruitmentAccounting.juvenileFundingGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecruitmentAccounting.transferAndBirthLedger' depends on axioms: [propext, Quot.sound]
+'RecruitmentAccounting.lowerReserveExpandsLocalFeasibleSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecruitmentAccounting.freeBondDoesNotFundBirth' depends on axioms: [propext]
+'RecruitmentAccounting.bondPaymentLeavesBirthThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecruitmentAccounting.biparentalCreditGuard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbsorptionBounds.geometricHarmonic' depends on axioms: [propext, Quot.sound]
+'AbsorptionBounds.rationalTailCutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbsorptionBounds.recurrenceEnvelope' does not depend on any axioms
+'AbsorptionBounds.recurrenceRationalTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularResources.transferConserves' depends on axioms: [propext, Quot.sound]
+'CircularResources.yieldResidue' depends on axioms: [propext, Quot.sound]
+'CircularResources.storageDispatch' depends on axioms: [propext, Quot.sound]
+'CircularResources.heatDoesNotRequireMaterialLoss' does not depend on any axioms
+'CircularResources.losslessStationaryPools' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularResources.stationaryForever' depends on axioms: [propext]
+'CircularResources.cumulativeLeak' depends on axioms: [propext]
+'CircularResources.finiteStockServiceBound' depends on axioms: [propext, Quot.sound]
+'CircularResources.excessiveLeakBlocksService' depends on axioms: [propext, Quot.sound]
+'CircularResources.foodBudget' depends on axioms: [propext, Quot.sound]
+'CircularResources.sharedLabor' depends on axioms: [propext, Quot.sound]
+'CircularResources.replacementBudget' depends on axioms: [propext, Quot.sound]
+'CircularResources.uniformCohortFixed' depends on axioms: [propext]
+'CircularResources.positiveLeakFinitePeriods' depends on axioms: [propext, Quot.sound]
+'CircularResources.wholeWorkerReferenceBudget' does not depend on any axioms
+'CircularResources.ecologicalGrowthBound' depends on axioms: [propext, Quot.sound]
+'CircularResources.ecologicalControlPoint' does not depend on any axioms
+'GovernanceHeadroom.workerPartition' depends on axioms: [propext, Quot.sound]
+'GovernanceHeadroom.grossNetEffort' depends on axioms: [propext, Quot.sound]
+'GovernanceHeadroom.marginIdentity' depends on axioms: [propext, Quot.sound]
+'GovernanceHeadroom.existingDeficit' does not depend on any axioms
+'GovernanceHeadroom.existingCannotCover' does not depend on any axioms
+'GovernanceHeadroom.prospectiveMargin' does not depend on any axioms
+'GovernanceHeadroom.prospectiveAfterGovFood' does not depend on any axioms
+'GovernanceHeadroom.residualConstraint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernanceHeadroom.transferNotProduction' depends on axioms: [propext, Quot.sound]
+'GovernanceHeadroom.serviceAllocation' does not depend on any axioms
+'GovernanceHeadroom.exactEnergyBudget' does not depend on any axioms
+'GovernanceHeadroom.biomassBand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernanceHeadroom.biomassReserveFeasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernanceHeadroom.biomassFixedPoint' does not depend on any axioms
+'GovernanceHeadroom.biomassBandAllSteps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernanceHeadroom.finiteReplacementPools' does not depend on any axioms
+'GovernanceHeadroom.finiteReplacementOffsets' does not depend on any axioms
+'GovernanceHeadroom.finiteReplacementAllSteps' depends on axioms: [propext]
+'InstitutionalAllowance.positiveScalingOrder' depends on axioms: [propext, Quot.sound]
+'InstitutionalAllowance.quarterNetOrdering' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InstitutionalAllowance.signedAllowanceTelescopes' depends on axioms: [propext, Quot.sound]
+'InstitutionalAllowance.transferAndAllowanceDistinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InstitutionalAllowance.escrowReleaseNotIncome' depends on axioms: [propext, Quot.sound]
+'InstitutionalAllowance.lateExpenseDeficit' depends on axioms: [propext, Quot.sound]
+'InstitutionalAllowance.deficitCarryThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntegratedLedger.transferConserves' depends on axioms: [propext, Quot.sound]
+'IntegratedLedger.consumeOnce' depends on axioms: [propext, Quot.sound]
+'IntegratedLedger.feasibleTransfer' depends on axioms: [propext, Quot.sound]
+'IntegratedLedger.harvestTaxConserves' depends on axioms: [propext, Quot.sound]
+'IntegratedLedger.taxBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntegratedLedger.payoutNonnegativeBalance' depends on axioms: [propext, Quot.sound]
+'IntegratedLedger.fundedReserveRetained' depends on axioms: [propext, Quot.sound]
+'IntegratedLedger.underfundedNoPayout' depends on axioms: [propext, Quot.sound]
+'IntegratedLedger.escrowAllocation' depends on axioms: [propext, Quot.sound]
+'IntegratedLedger.escrowRelease' depends on axioms: [propext, Quot.sound]
+'IntegratedLedger.escrowRoundTrip' depends on axioms: [propext, Quot.sound]
+'IntegratedLedger.composePhases' depends on axioms: [propext, Quot.sound]
+'IntegratedLedger.phasePrefix' depends on axioms: [propext, Quot.sound]
+'IntegratedLedger.targetedRemoval' depends on axioms: [propext]
+'IntegratedLedger.successorProtected' depends on axioms: [propext]
+'IntegratedLedger.vacantOfficeUnchanged' depends on axioms: [propext]
+'IntegratedLedger.removalIdempotent' depends on axioms: [propext]
+'IntegratedLedger.populationBookkeeping' depends on axioms: [propext, Quot.sound]
+'IntegratedLedger.alleleCopyBookkeeping' depends on axioms: [propext, Quot.sound]
+'IntegratedLedger.mutationConservesCopies' depends on axioms: [propext, Quot.sound]
+'ExitDiscipline.massLossLowerBound' depends on axioms: [propext, Quot.sound]
+'ExitDiscipline.massLossUpperBound' depends on axioms: [propext, Quot.sound]
+'ExitDiscipline.restrictedSetLoss' depends on axioms: [propext, Quot.sound]
+'ExitDiscipline.increasedCostRestricts' depends on axioms: [propext, Quot.sound]
+'ExitDiscipline.raisedCostsWeaklyReduceLoss' depends on axioms: [propext, Quot.sound]
+'ExitDiscipline.restraintOptimalIffLossCoversGain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExitDiscipline.feasibleMassSufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExitDiscipline.scenarioMassBoundSufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExitDiscipline.scenarioLowerBoundStrictRestraint' depends on axioms: [propext, Quot.sound]
+'ExitDiscipline.scenarioUpperBoundStrictExtraction' depends on axioms: [propext, Quot.sound]
+'ExitDiscipline.externalPayoffBridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExitDiscipline.worksWithSufficientExposure' does not depend on any axioms
+'ExitDiscipline.permissionWithoutLiquidityFails' does not depend on any axioms
+'ExitDiscipline.actualExitWithInsufficientExposureFails' does not depend on any axioms
+'ExitDiscipline.equalityIsNotStrictDiscipline' does not depend on any axioms
+'ExitDiscipline.unavailableSlotBlocksExit' does not depend on any axioms
+'BiasedRuler.deviation_eq_benefit_sub_deterrent' depends on axioms: [propext, Quot.sound]
+'BiasedRuler.restraint_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BiasedRuler.strict_harm_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BiasedRuler.tie_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BiasedRuler.strict_restraint_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BiasedRuler.robust_restraint_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BiasedRuler.bounded_deterrence_no_uniform_guarantee' depends on axioms: [propext, Quot.sound]
+'BiasedRuler.actor_family_no_uniform_guarantee' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BiasedRuler.exit_change_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BiasedRuler.exit_feedback_bridge' depends on axioms: [propext, Quot.sound]
+'BiasedRuler.exit_feedback_strict_reversal' depends on axioms: [propext, Quot.sound]
+'BiasedRuler.no_exit_mass_can_deter' depends on axioms: [propext, Quot.sound]
+'BiasedRuler.bounded_continuation_cannot_deter' depends on axioms: [propext, Quot.sound]
+'BiasedRuler.sequential_restraint_necessary' depends on axioms: [propext, Quot.sound]
+'BiasedRuler.profitable_deviation_not_best_response' depends on axioms: [propext, Quot.sound]
+'BiasedRuler.principal_agent_disagreement' does not depend on any axioms
+'BiasedRuler.unwanted_exit_counterexample' does not depend on any axioms
+'BiasedRuler.zero_exposure_exit_irrelevant' depends on axioms: [propext]
+'BiasedRuler.financial_only_bridge' depends on axioms: [propext, Quot.sound]
+'CredibleEnforcement.spe_implies_nash' does not depend on any axioms
+'CredibleEnforcement.realized_deviation' depends on axioms: [propext, Quot.sound]
+'CredibleEnforcement.no_force_no_sanction' depends on axioms: [propext, Quot.sound]
+'CredibleEnforcement.no_funding_no_attempt' depends on axioms: [propext, Quot.sound]
+'CredibleEnforcement.unfunded_spe_harms' depends on axioms: [propext, Quot.sound]
+'CredibleEnforcement.insufficient_force_spe_harms' depends on axioms: [propext, Quot.sound]
+'CredibleEnforcement.refusal_utility' depends on axioms: [propext]
+'CredibleEnforcement.strict_refusal_forces_refusal' depends on axioms: [propext, Quot.sound]
+'CredibleEnforcement.unprofitable_enforcement_spe_harms' depends on axioms: [propext, Quot.sound]
+'CredibleEnforcement.backward_induction' does not depend on any axioms
+'CredibleEnforcement.resource_ledger' depends on axioms: [propext, Quot.sound]
+'CredibleEnforcement.feasible_stocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CredibleEnforcement.conditional_plan_spe_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CredibleEnforcement.same_coercion_no_discipline' depends on axioms: [propext, Quot.sound]
+'CredibleEnforcement.noncredible_threat_nash_not_spe' does not depend on any axioms
+'CredibleEnforcement.functioning_spe' does not depend on any axioms
+'CredibleEnforcement.functioning_strict' does not depend on any axioms
+'CredibleEnforcement.functioning_unique_spe' depends on axioms: [propext, Quot.sound]
+'CredibleEnforcement.abuse_after_compliance' does not depend on any axioms
+'CredibleEnforcement.commitment_failure_harmful_spe' does not depend on any axioms
+'CredibleEnforcement.ties_allow_both_outcomes' does not depend on any axioms
+'CredibleEnforcement.Expanded.local_nash_iff_full_plan_nash' does not depend on any axioms
+'CredibleEnforcement.Expanded.spe_implies_nash' does not depend on any axioms
+'CredibleEnforcement.Expanded.forall_action' does not depend on any axioms
+'CredibleEnforcement.Expanded.lawful_plan_spe_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CredibleEnforcement.Expanded.profitable_capture_refutes_lawful_spe' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CredibleEnforcement.Expanded.capture_same_physical_capability' does not depend on any axioms
+'CredibleEnforcement.Expanded.binary_success_not_extended_success' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CredibleEnforcement.Expanded.extended_functioning_spe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CredibleEnforcement.Expanded.extended_functioning_strict' does not depend on any axioms
+'CoalitionEnforcement.strict_continuation_implies_nash' depends on axioms: [propext, Quot.sound]
+'CoalitionEnforcement.realized_deviation' depends on axioms: [propext, Quot.sound]
+'CoalitionEnforcement.compliant_spe_iff' depends on axioms: [propext, Quot.sound]
+'CoalitionEnforcement.backward_induction' depends on axioms: [propext]
+'CoalitionEnforcement.coordination_idle_strict' depends on axioms: [propext, Quot.sound]
+'CoalitionEnforcement.coordination_lawful_strict' depends on axioms: [propext, Quot.sound]
+'CoalitionEnforcement.coordination_compliant_spe' depends on axioms: [propext, Quot.sound]
+'CoalitionEnforcement.coordination_harmful_spe' depends on axioms: [propext, Quot.sound]
+'CoalitionEnforcement.coordination_root_choices_strict' depends on axioms: [propext]
+'CoalitionEnforcement.strict_equilibria_opposite_ruler_choices' depends on axioms: [propext, Quot.sound]
+'CoalitionEnforcement.favorable_spe_not_robust_compliance' depends on axioms: [propext, Quot.sound]
+'CoalitionEnforcement.strict_nash_can_admit_joint_improvement' depends on axioms: [propext, Quot.sound]
+'CoalitionEnforcement.rival_stalemate_strict' depends on axioms: [propext, Quot.sound]
+'CoalitionEnforcement.rival_stalemate_costly_without_removal' depends on axioms: [propext]
+'CoalitionEnforcement.rival_stalemate_harmful_spe' depends on axioms: [propext, Quot.sound]
+'CoalitionEnforcement.rival_stalemate_jointly_wasteful' depends on axioms: [propext]
+{"exact_checks": 11027, "status": "pass", "scope": "arithmetic envelope and cutoff; no simulator refinement"}

@@ -1,0 +1,17 @@
+import CoalitionEnforcement
+#print axioms CoalitionEnforcement.strict_continuation_implies_nash
+#print axioms CoalitionEnforcement.realized_deviation
+#print axioms CoalitionEnforcement.compliant_spe_iff
+#print axioms CoalitionEnforcement.backward_induction
+#print axioms CoalitionEnforcement.coordination_idle_strict
+#print axioms CoalitionEnforcement.coordination_lawful_strict
+#print axioms CoalitionEnforcement.coordination_compliant_spe
+#print axioms CoalitionEnforcement.coordination_harmful_spe
+#print axioms CoalitionEnforcement.coordination_root_choices_strict
+#print axioms CoalitionEnforcement.strict_equilibria_opposite_ruler_choices
+#print axioms CoalitionEnforcement.favorable_spe_not_robust_compliance
+#print axioms CoalitionEnforcement.strict_nash_can_admit_joint_improvement
+#print axioms CoalitionEnforcement.rival_stalemate_strict
+#print axioms CoalitionEnforcement.rival_stalemate_costly_without_removal
+#print axioms CoalitionEnforcement.rival_stalemate_harmful_spe
+#print axioms CoalitionEnforcement.rival_stalemate_jointly_wasteful

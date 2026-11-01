@@ -600,7 +600,8 @@ class IntegratedSocietyWorld(EnforcementBridgeMixin, FinanceMixin, MigrationMixi
                 raise RuntimeError('executive enforcement operation ledger mismatch')
             used=[]
             for event in events:
-                if event['attempted']:used.append((event['tick'],event['executor']))
+                if event['attempted']:
+                    used.extend((event['tick'],pid) for pid in event.get('participants',[event['executor']]))
             if len(used)!=len(set(used)):
                 raise RuntimeError('executive enforcement capacity committed twice')
         if tuple(book.slots for book in self.claim_books)!=self._claim_records:

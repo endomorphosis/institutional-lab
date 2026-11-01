@@ -8,9 +8,10 @@ fine or an opponent-controlled treasury. No automatic legal obedience.
 from copy import deepcopy
 from fractions import Fraction
 from .enforcement_game import EnforcementGame, executor_best_responses, terminal_outcome
+from .coalition_enforcement_bridge import CoalitionEnforcementBridgeMixin
 
 
-class EnforcementBridgeMixin:
+class EnforcementBridgeMixin(CoalitionEnforcementBridgeMixin):
     def configure_enforcement(self, group, *, executor=None, successor=None,
             executor_force=1, ruler_force=1, operation_cost=1, seized_amount=1,
             enforce_value_after_comply=0, enforce_value_after_harm=0,
@@ -68,6 +69,8 @@ class EnforcementBridgeMixin:
         return super()._mobilize(society,guards)
 
     def _enforcement_round(self, group):
+        if group in getattr(self,'coalition_enforcement_scenarios',{}):
+            return self._coalition_enforcement_round(group)
         state=self.enforcement_states[group]
         if state['last_tick']==self.tick:return
         state['last_tick']=self.tick
@@ -161,7 +164,7 @@ class EnforcementBridgeMixin:
         for gi,state in enumerate(states):
             state['actual_controller']=self.societies[gi]['controller']
             state['treasury_custodian']=self.societies[gi]['controller']
-        return dict(states=states,scenarios=deepcopy(self.enforcement_scenarios),
+        result=dict(states=states,scenarios=deepcopy(self.enforcement_scenarios),
             commitments=sorted(self._enforcement_commitments),
             included='both old executive-sanction paths replaced; personal-funded executor best response and actual office/custody transfer',
             excluded=['counteroffer bargaining','voluntary incumbent resignation','coalition coordination',
@@ -175,3 +178,11 @@ class EnforcementBridgeMixin:
                 'ordinary treasury distribution and property custody remain conditional technologies',
                 'harm history means due detected audit; comply means no due signal, not guaranteed actual innocence',
                 'execute_order after no due signal is coercive installation, not legal authorization'])
+
+        if getattr(self,'coalition_enforcement_scenarios',{}):
+            result['security_coalition']=self._coalition_report()
+            result['included']='single-executor path only: '+result['included']
+            result['excluded']=[('single-executor path only: '+item if item=='coalition coordination' else item) for item in result['excluded']]
+            result['assumptions']=[('single-executor path only: '+item if item.startswith('pivotal executor') or item.startswith('executor chooses') else item) for item in result['assumptions']]
+            result['mode_scope']='top-level pivotal-executor scope applies only to groups without security_coalition scenarios; nested scope applies to configured coalition groups'
+        return result

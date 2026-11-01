@@ -2,7 +2,7 @@
 
 One current development monorepo for auditable institutional, ecological, evolutionary and game-theoretic simulations.
 
-**Software: 0.25.0. Latest completed historical scientific assay: v0.18.** The restored [integrated society engine](docs/INTEGRATED_SOCIETY.md) remains synthetic research integration, not empirical human calibration or an ESS verdict. Separate empirically anchored components now cover [demography](docs/EMPIRICAL_DEMOGRAPHY.md), [migration/household/income baselines](docs/EMPIRICAL_SOCIETY.md), and [CPS labor transitions](empirical/v22/README.md). These components do not calibrate or replace the integrated society engine's mechanisms. CPS labor states are not joined to ACS households or demographic age states. **Causal whole-society validity remains false.**
+**Software: 0.26.0. Latest completed historical scientific assay: v0.18.** The restored [integrated society engine](docs/INTEGRATED_SOCIETY.md) remains synthetic research integration, not empirical human calibration or an ESS verdict. Separate empirically anchored components now cover [demography](docs/EMPIRICAL_DEMOGRAPHY.md), [migration/household/income baselines](docs/EMPIRICAL_SOCIETY.md), and [CPS labor transitions](empirical/v22/README.md). These components do not calibrate or replace the integrated society engine's mechanisms. CPS labor states are not joined to ACS households or demographic age states. **Causal whole-society validity remains false.**
 
 ## Start here
 
@@ -88,6 +88,12 @@ The [exact subgame](validation/enforcement_game/README.md) separately enumerates
 ```sh
 python3 -m validation.enforcement_game.run_validation
 ```
+
+## Security coalition participation (0.26)
+
+The [coalition extension](docs/COALITION_ENFORCEMENT.md) removes the single-pivotal-enforcer assumption for configured sites. Two or three existing actors independently choose whether to spend their own available resources supporting lawful replacement, supporting a declared capture claimant, or standing down. The optional `world.configure_security_coalition(...)` interface requires the existing executive-enforcement mode; it does not change the historical defaults or the v25 single-executor path.
+
+The exact model retains all pure continuation equilibria, tests restricted ruler SPE and reports strictly improving joint deviations. Some identical material conditions support both strict cooperation and strict refusal equilibria. Choosing one in an integrated trajectory is a disclosed scenario convention, not evidence that coordination or bargaining is solved. No-pure-equilibrium cases remain explicitly unresolved. This coalition slice has no asset seizures; the prior single-executor feature remains available separately.
 
 ## Verify the checkout
 

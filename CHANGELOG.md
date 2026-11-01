@@ -1,3 +1,11 @@
+# 0.26.0 — security coalition participation and coordination
+
+- Add a bounded two-to-three-actor simultaneous enforcement game with individually affordable support, refusal, competing lawful/capture coalitions, actual sunk costs and a declared strict force resolver. No shared funding or asset seizures in this new slice.
+- Enumerate pure continuation equilibria and restricted subgame-perfect outcomes without hiding multiplicity; diagnose strictly improving joint deviations under an explicit no-side-payment convention.
+- Add opt-in existing-world coalition integration, disclose equilibrium selection, and leave no-pure-equilibrium rounds unresolved rather than fabricate an equilibrium. Preserve the prior single-executor mode and historical defaults.
+- Add conditional Lean results connecting strict coordination equilibria to opposite ruler outcomes under the same inputs. Aggregate force availability alone does not establish credible discipline.
+- No empirical calibration of security preferences, endogenous bargaining, full-world equilibrium, coalition-proofness or ESS claim.
+
 # 0.25.0 — credible executive enforcement and contested authority
 
 - Add an exact ruler/executor subgame with refusal, order execution and office capture, all contingent pure profiles, separate Nash and subgame-perfect conditions, upfront resource costs and actual seizure limits.
