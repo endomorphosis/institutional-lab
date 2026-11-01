@@ -1,0 +1,44 @@
+{
+  "bins": [
+    {
+      "lower_usd": 0,
+      "published_percent": 18,
+      "upper_exclusive_usd": 100
+    },
+    {
+      "lower_usd": 100,
+      "published_percent": 13,
+      "upper_exclusive_usd": 500
+    },
+    {
+      "lower_usd": 500,
+      "published_percent": 10,
+      "upper_exclusive_usd": 1000
+    },
+    {
+      "lower_usd": 1000,
+      "published_percent": 10,
+      "upper_exclusive_usd": 2000
+    },
+    {
+      "lower_usd": 2000,
+      "published_percent": 48,
+      "upper_exclusive_usd": null
+    }
+  ],
+  "estimand": "Largest emergency expense respondent reports being able to handle immediately from savings alone",
+  "provenance_kind": "Numerical table manually transcribed from successful web-tool extraction of official page; not raw downloaded HTML",
+  "rounding_half_width_percentage_points": "1/2",
+  "same_page_aggregate_comparison": {
+    "interpretation": "Separate rounded narrative aggregate; compare with table-only feasible interval, do not force exact equality",
+    "published_percent": 69,
+    "threshold_usd": 500,
+    "used_to_fit_or_tighten_bounds": false
+  },
+  "schema": "institutional-lab/empirical-exit-capacity/v1",
+  "source_excerpt_sha256": "2e4e3689f995ce7d7059ade9990d9bb5b5a1994427fe726e7420ae000c653d31",
+  "source_url": "https://www.federalreserve.gov/publications/2025-economic-well-being-of-us-households-in-2024-savings-and-investments.htm",
+  "units": "2024 nominal US dollars",
+  "universe": "US adults age 18+; weighted civilian noninstitutionalized adult population",
+  "year": 2024
+}

@@ -1,0 +1,17 @@
+import ExitDiscipline
+#print axioms ExitDiscipline.massLossLowerBound
+#print axioms ExitDiscipline.massLossUpperBound
+#print axioms ExitDiscipline.restrictedSetLoss
+#print axioms ExitDiscipline.increasedCostRestricts
+#print axioms ExitDiscipline.raisedCostsWeaklyReduceLoss
+#print axioms ExitDiscipline.restraintOptimalIffLossCoversGain
+#print axioms ExitDiscipline.feasibleMassSufficient
+#print axioms ExitDiscipline.scenarioMassBoundSufficient
+#print axioms ExitDiscipline.scenarioLowerBoundStrictRestraint
+#print axioms ExitDiscipline.scenarioUpperBoundStrictExtraction
+#print axioms ExitDiscipline.externalPayoffBridge
+#print axioms ExitDiscipline.worksWithSufficientExposure
+#print axioms ExitDiscipline.permissionWithoutLiquidityFails
+#print axioms ExitDiscipline.actualExitWithInsufficientExposureFails
+#print axioms ExitDiscipline.equalityIsNotStrictDiscipline
+#print axioms ExitDiscipline.unavailableSlotBlocksExit

@@ -1,0 +1,11 @@
+{
+  "schema": "institutional-lab/exit-capacity-protocol/v1",
+  "frozen_at_utc": "2026-11-01T20:21:47Z",
+  "frozen_before_runtime_results": true,
+  "thresholds_usd_2024": [0, 100, 400, 500, 1000, 2000, 5000],
+  "selection": "Zero-cost control; published bin boundaries; familiar 400-dollar survey comparison; 5000-dollar open-tail stress. Costs are scenario inputs, not measured relocation prices.",
+  "primary_estimand": "Rounding-and-grouping bounds on adult self-reported emergency savings capacity at each threshold",
+  "rounding_assumption": "Closed conservative half-percentage-point envelopes around reported integer percentages, jointly constrained to sum to one",
+  "transfer_to_relocation": "Not enabled by default. Reinterpreting emergency capacity as a necessary savings-only relocation constraint is an explicit structural scenario, not an empirical identification result.",
+  "exclusions": ["No ACS/CPS join", "No migration propensity", "No income-to-wealth conversion", "No dollar-to-food conversion", "No causal regime ranking", "No estimated survey confidence interval"]
+}

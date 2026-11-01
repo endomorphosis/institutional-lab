@@ -1,6 +1,10 @@
+# Empirical exit-discipline component 0.23
+
+Current release: **0.23.0**. The `empirical-exit-discipline` capability combines measured adult emergency-savings bounds with explicitly hypothetical relocation/response assumptions, an exact three-jurisdiction incentive assay and conditional Lean bounds. It is not measured household mobility, whole-society calibration, a political PufferLib agent or proof of Yarvin's overall thesis. See the [protocol](v23/EXIT_DISCIPLINE_PROTOCOL.md) and [formal scope](EXIT_DISCIPLINE_FORMAL_SCOPE.md).
+
 # Empirical components 0.21–0.22 update
 
-The current release is **0.22.0**. The restored synthetic integrated world and
+That release was **0.22.0**. The restored synthetic integrated world and
 legacy CLI coexist with separately sourced empirical components; restoration
 is not empirical coupling or a full-check pass. The [v21 baseline guide](EMPIRICAL_SOCIETY.md)
 describes signed migration in demographic projection, ACS household/income

@@ -259,3 +259,13 @@ refinement boundary are explicitly separate: no almost-sure absorption theorem
 about the executable PRNG or political ESS is claimed as Lean-verified.
 The aggregate run is in `validation/v13-lean-absorption.log`; exact arithmetic
 regressions also run via `validation/check_absorption_exact.py`.
+
+## Heterogeneous feasible exit (2026-11-01)
+
+`ExitDiscipline.lean` adds 16 audited conditional theorems connecting a finite,
+jointly feasible incremental-exit set to lower/upper lost-owner-value bounds,
+strict/weak incentive comparisons, and moving-cost/set monotonicity. Ten
+regressions cover favorable and failure cases. The required behavioral,
+allocation, payoff and empirical-transfer assumptions are explicit in
+[`EXIT_DISCIPLINE_FORMAL_SCOPE.md`](../docs/EXIT_DISCIPLINE_FORMAL_SCOPE.md).
+No savings statistic is treated as an observed exit response or owner loss.

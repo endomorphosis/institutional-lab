@@ -1,0 +1,226 @@
+{
+  "aggregate_comparison": {
+    "aggregate_rounding_interval_fraction": [
+      "137/200",
+      "139/200"
+    ],
+    "category_sum_minus_published_aggregate_percentage_points": -1,
+    "compatible_under_rounding": true,
+    "independent_validation": false,
+    "published_category_tail_sum_percent": 68,
+    "published_percent": 69,
+    "table_only_bounds_fraction": [
+      "17/25",
+      "139/200"
+    ],
+    "threshold_usd": 500,
+    "used_to_fit_or_tighten_bounds": false
+  },
+  "causal_whole_society_validated": false,
+  "protocol": {
+    "exclusions": [
+      "No ACS/CPS join",
+      "No migration propensity",
+      "No income-to-wealth conversion",
+      "No dollar-to-food conversion",
+      "No causal regime ranking",
+      "No estimated survey confidence interval"
+    ],
+    "frozen_at_utc": "2026-11-01T20:21:47Z",
+    "frozen_before_runtime_results": true,
+    "primary_estimand": "Rounding-and-grouping bounds on adult self-reported emergency savings capacity at each threshold",
+    "rounding_assumption": "Closed conservative half-percentage-point envelopes around reported integer percentages, jointly constrained to sum to one",
+    "schema": "institutional-lab/exit-capacity-protocol/v1",
+    "selection": "Zero-cost control; published bin boundaries; familiar 400-dollar survey comparison; 5000-dollar open-tail stress. Costs are scenario inputs, not measured relocation prices.",
+    "thresholds_usd_2024": [
+      0,
+      100,
+      400,
+      500,
+      1000,
+      2000,
+      5000
+    ],
+    "transfer_to_relocation": "Not enabled by default. Reinterpreting emergency capacity as a necessary savings-only relocation constraint is an explicit structural scenario, not an empirical identification result."
+  },
+  "results": [
+    {
+      "cost_usd": 0.0,
+      "cost_usd_fraction": "0",
+      "definite_bin_indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "estimand": "Largest emergency expense respondent reports being able to handle immediately from savings alone",
+      "lower_share": 1.0,
+      "lower_share_fraction": "1",
+      "observed_migration_probability": false,
+      "possible_bin_indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "published_percentage_sum": 99,
+      "relocation_transfer_assumed": false,
+      "rounding_and_grouping_only": true,
+      "schema": "institutional-lab/exit-capacity-bound/v1",
+      "survey_confidence_interval": false,
+      "universe": "US adults age 18+; weighted civilian noninstitutionalized adult population",
+      "upper_share": 1.0,
+      "upper_share_fraction": "1"
+    },
+    {
+      "cost_usd": 100.0,
+      "cost_usd_fraction": "100",
+      "definite_bin_indices": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "estimand": "Largest emergency expense respondent reports being able to handle immediately from savings alone",
+      "lower_share": 0.815,
+      "lower_share_fraction": "163/200",
+      "observed_migration_probability": false,
+      "possible_bin_indices": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "published_percentage_sum": 99,
+      "relocation_transfer_assumed": false,
+      "rounding_and_grouping_only": true,
+      "schema": "institutional-lab/exit-capacity-bound/v1",
+      "survey_confidence_interval": false,
+      "universe": "US adults age 18+; weighted civilian noninstitutionalized adult population",
+      "upper_share": 0.825,
+      "upper_share_fraction": "33/40"
+    },
+    {
+      "cost_usd": 400.0,
+      "cost_usd_fraction": "400",
+      "definite_bin_indices": [
+        2,
+        3,
+        4
+      ],
+      "estimand": "Largest emergency expense respondent reports being able to handle immediately from savings alone",
+      "lower_share": 0.68,
+      "lower_share_fraction": "17/25",
+      "observed_migration_probability": false,
+      "possible_bin_indices": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "published_percentage_sum": 99,
+      "relocation_transfer_assumed": false,
+      "rounding_and_grouping_only": true,
+      "schema": "institutional-lab/exit-capacity-bound/v1",
+      "survey_confidence_interval": false,
+      "universe": "US adults age 18+; weighted civilian noninstitutionalized adult population",
+      "upper_share": 0.825,
+      "upper_share_fraction": "33/40"
+    },
+    {
+      "cost_usd": 500.0,
+      "cost_usd_fraction": "500",
+      "definite_bin_indices": [
+        2,
+        3,
+        4
+      ],
+      "estimand": "Largest emergency expense respondent reports being able to handle immediately from savings alone",
+      "lower_share": 0.68,
+      "lower_share_fraction": "17/25",
+      "observed_migration_probability": false,
+      "possible_bin_indices": [
+        2,
+        3,
+        4
+      ],
+      "published_percentage_sum": 99,
+      "relocation_transfer_assumed": false,
+      "rounding_and_grouping_only": true,
+      "schema": "institutional-lab/exit-capacity-bound/v1",
+      "survey_confidence_interval": false,
+      "universe": "US adults age 18+; weighted civilian noninstitutionalized adult population",
+      "upper_share": 0.695,
+      "upper_share_fraction": "139/200"
+    },
+    {
+      "cost_usd": 1000.0,
+      "cost_usd_fraction": "1000",
+      "definite_bin_indices": [
+        3,
+        4
+      ],
+      "estimand": "Largest emergency expense respondent reports being able to handle immediately from savings alone",
+      "lower_share": 0.575,
+      "lower_share_fraction": "23/40",
+      "observed_migration_probability": false,
+      "possible_bin_indices": [
+        3,
+        4
+      ],
+      "published_percentage_sum": 99,
+      "relocation_transfer_assumed": false,
+      "rounding_and_grouping_only": true,
+      "schema": "institutional-lab/exit-capacity-bound/v1",
+      "survey_confidence_interval": false,
+      "universe": "US adults age 18+; weighted civilian noninstitutionalized adult population",
+      "upper_share": 0.59,
+      "upper_share_fraction": "59/100"
+    },
+    {
+      "cost_usd": 2000.0,
+      "cost_usd_fraction": "2000",
+      "definite_bin_indices": [
+        4
+      ],
+      "estimand": "Largest emergency expense respondent reports being able to handle immediately from savings alone",
+      "lower_share": 0.475,
+      "lower_share_fraction": "19/40",
+      "observed_migration_probability": false,
+      "possible_bin_indices": [
+        4
+      ],
+      "published_percentage_sum": 99,
+      "relocation_transfer_assumed": false,
+      "rounding_and_grouping_only": true,
+      "schema": "institutional-lab/exit-capacity-bound/v1",
+      "survey_confidence_interval": false,
+      "universe": "US adults age 18+; weighted civilian noninstitutionalized adult population",
+      "upper_share": 0.485,
+      "upper_share_fraction": "97/200"
+    },
+    {
+      "cost_usd": 5000.0,
+      "cost_usd_fraction": "5000",
+      "definite_bin_indices": [],
+      "estimand": "Largest emergency expense respondent reports being able to handle immediately from savings alone",
+      "lower_share": 0.0,
+      "lower_share_fraction": "0",
+      "observed_migration_probability": false,
+      "possible_bin_indices": [
+        4
+      ],
+      "published_percentage_sum": 99,
+      "relocation_transfer_assumed": false,
+      "rounding_and_grouping_only": true,
+      "schema": "institutional-lab/exit-capacity-bound/v1",
+      "survey_confidence_interval": false,
+      "universe": "US adults age 18+; weighted civilian noninstitutionalized adult population",
+      "upper_share": 0.485,
+      "upper_share_fraction": "97/200"
+    }
+  ],
+  "schema": "institutional-lab/exit-capacity-assay/v1"
+}

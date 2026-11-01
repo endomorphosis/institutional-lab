@@ -66,6 +66,9 @@ _FEATURES = [
     _feature("empirical-labor", "0.22", "Independent CPS monthly E/U/N transitions",
              ["institutional_lab.empirical_labor"], "empirical-components",
              "Training-only 2022–2023 constant transition matrix and explicit external scope accounting. Loses all five reported aggregate 2024 comparisons; conditional reconstruction is not forecasting. CPS is not joined to ACS households or demographic age states."),
+    _feature("empirical-exit-discipline", "0.23", "Savings-capacity bounds and conditional three-jurisdiction exit discipline",
+             ["institutional_lab.empirical_exit_capacity", "institutional_lab.empirical_exit_game"], "empirical-components",
+             "SHED adult emergency-savings capacity bounds plus explicit relocation/response scenarios. Not measured migration, household liquidity, or a fitted causal regime effect. Unknown response permits zero exit; Lean proves conditional finite-resident incentive bounds, not refinement of the expected-mass runtime."),
 ]
 
 _BUNDLES = [
@@ -125,6 +128,8 @@ _COMPONENTS = [
          scope="Conditional accounting/incentive and limit theorems with separate Lean verification."),
     dict(id="v15-resource-holdout", introduced_in="0.15", paths=["history/frozen/institutional_lab_v15/validation/v15_resource_holdout/runner.py"],
          scope="Historical resource-envelope harness reference; not automatically an active port or a new study. Consult history inventory for its restored location/status."),
+    dict(id="exit-discipline-source-workspace", introduced_in="0.23", paths=["empirical/v23/manifest.json", "empirical/v23/README.md", "docs/v23/EXIT_DISCIPLINE_PROTOCOL.md", "lean/ExitDiscipline.lean"],
+         scope="Transparent official-table transcription, rounding bounds, frozen scenario witnesses and sensitivity grid. Source hash integrity is not transcription verification. No political PufferLib training or whole-society validation."),
 ]
 
 

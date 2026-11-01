@@ -29,7 +29,7 @@ class CapabilityTests(unittest.TestCase):
     def test_all_historical_releases_are_addressed(self):
         value = catalog()
         versions = {f['introduced_in'] for f in value['features'] + value['source_components']}
-        self.assertEqual(versions, {'0.' + str(v) for v in range(1, 23)})
+        self.assertEqual(versions, {'0.' + str(v) for v in range(1, 24)})
 
     def test_known_exclusions_are_not_sold_as_compatibility(self):
         value = catalog()

@@ -2,7 +2,7 @@
 
 One current development monorepo for auditable institutional, ecological, evolutionary and game-theoretic simulations.
 
-**Software: 0.22.0. Latest completed historical scientific assay: v0.18.** The restored [integrated society engine](docs/INTEGRATED_SOCIETY.md) remains synthetic research integration, not empirical human calibration or an ESS verdict. Separate empirically anchored components now cover [demography](docs/EMPIRICAL_DEMOGRAPHY.md), [migration/household/income baselines](docs/EMPIRICAL_SOCIETY.md), and [CPS labor transitions](empirical/v22/README.md). These components do not calibrate or replace the integrated society engine's mechanisms. CPS labor states are not joined to ACS households or demographic age states. **Causal whole-society validity remains false.**
+**Software: 0.23.0. Latest completed historical scientific assay: v0.18.** The restored [integrated society engine](docs/INTEGRATED_SOCIETY.md) remains synthetic research integration, not empirical human calibration or an ESS verdict. Separate empirically anchored components now cover [demography](docs/EMPIRICAL_DEMOGRAPHY.md), [migration/household/income baselines](docs/EMPIRICAL_SOCIETY.md), and [CPS labor transitions](empirical/v22/README.md). These components do not calibrate or replace the integrated society engine's mechanisms. CPS labor states are not joined to ACS households or demographic age states. **Causal whole-society validity remains false.**
 
 ## Start here
 
@@ -56,6 +56,17 @@ Offline source checks (no source refresh or new scientific trial):
 python3 -c 'from empirical.v21.ingest import build_targets; build_targets()'
 python3 empirical/v21/pums/verify.py
 python3 empirical/v22/fetch_sources.py --verify
+```
+
+## Exit-discipline test (0.23)
+
+The [v23 protocol](docs/v23/EXIT_DISCIPLINE_PROTOCOL.md) tests a narrow condition in Yarvin's exit-competition argument. [Official-table savings-capacity bounds](empirical/v23/README.md) constrain explicitly assumed relocation scenarios; they do not identify actual willingness, admission or migration. A three-jurisdiction assay includes favorable and adverse owner-incentive cases and a frozen sensitivity grid. The unknown-response comparator retains a zero lower bound on actual exits.
+
+[Lean results](docs/EXIT_DISCIPLINE_FORMAL_SCOPE.md) prove conditional finite-resident bounds and counterexamples. They do not prove real-world causality, regime superiority, or refinement of the separate Python expected-mass assay. This increment uses Lean and exact Python scenarios, not new PufferLib political training. The existing native PufferLib callbacks remain a separate mine-only engineering component.
+
+```sh
+python3 -m empirical.v23.ingest --verify
+python3 validation/empirical_exit/run_checks.py --help
 ```
 
 ## Verify the checkout

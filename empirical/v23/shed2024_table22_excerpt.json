@@ -1,0 +1,65 @@
+{
+  "schema": "institutional-lab/shed-table-excerpt/v1",
+  "table_number": 22,
+  "year": 2024,
+  "source_url": "https://www.federalreserve.gov/publications/2025-economic-well-being-of-us-households-in-2024-savings-and-investments.htm",
+  "retrieved_at_utc": "2026-11-01T20:20:59Z",
+  "capture_method": "Numerical table manually transcribed from successful web-tool extraction of official page; not raw downloaded HTML",
+  "direct_download_status": "urllib HTTPError HTTP Error 403: Forbidden; no bypass attempted",
+  "estimand": "Largest emergency expense respondent reports being able to handle immediately from savings alone",
+  "universe": "US adults age 18+; weighted civilian noninstitutionalized adult population",
+  "bins": [
+    {
+      "lower_usd": 0,
+      "upper_exclusive_usd": 100,
+      "published_percent": 18
+    },
+    {
+      "lower_usd": 100,
+      "upper_exclusive_usd": 500,
+      "published_percent": 13
+    },
+    {
+      "lower_usd": 500,
+      "upper_exclusive_usd": 1000,
+      "published_percent": 10
+    },
+    {
+      "lower_usd": 1000,
+      "upper_exclusive_usd": 2000,
+      "published_percent": 10
+    },
+    {
+      "lower_usd": 2000,
+      "upper_exclusive_usd": null,
+      "published_percent": 48
+    }
+  ],
+  "published_percent_sum": 99,
+  "methods_source_url": "https://www.federalreserve.gov/publications/2025-economic-well-being-of-us-households-in-2024-description-survey.htm",
+  "methods_retrieved_at_utc": "2026-11-01T20:21:35Z",
+  "field_dates": [
+    "2024-10-18",
+    "2024-10-31"
+  ],
+  "final_sample_respondents": 12295,
+  "cumulative_response_rate_percent": 4.0,
+  "survey_limitations": [
+    "Self-report and question framing",
+    "Weighted online probability-panel survey",
+    "Military and institutional populations excluded",
+    "Address sampling can miss homelessness; English-language participation can underrepresent non-English speakers",
+    "Published percentages are rounded; sampling uncertainty is not modeled here"
+  ],
+  "interpretation_assumptions": [
+    "Savings capacity is nonnegative",
+    "Dollar response ranges are represented as half-open intervals with boundaries 100,500,1000,2000",
+    "Continuous nonnegative thresholds allowed; no within-bin distribution assumed"
+  ],
+  "same_page_aggregate_comparison": {
+    "threshold_usd": 500,
+    "published_percent": 69,
+    "used_to_fit_or_tighten_bounds": false,
+    "interpretation": "Separate rounded narrative aggregate; compare with table-only feasible interval, do not force exact equality"
+  }
+}

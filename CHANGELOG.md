@@ -1,3 +1,10 @@
+# 0.23.0 — measured savings constraints and conditional exit discipline
+
+- Add official SHED 2024 adult emergency-savings categories with exact bounds respecting published rounding and an open upper tail; no normalization or invented microdata.
+- Add a frozen three-jurisdiction owner-incentive scenario assay, four constructed witnesses and an 80-case sensitivity grid. Relocation, response, admission, capacity and owner-value assumptions remain explicit; an unknown-response comparator allows zero exit.
+- Add Lean finite-resident heterogeneous loss bounds, exit-cost monotonicity and strict/weak incentive conditions. These are conditional mathematical results, not a refinement of the expected-mass Python assay or a verdict on real political regimes.
+- Preserve prior failed empirical benchmarks. No new PufferLib training and no empirical coupling into the synthetic whole-society engine.
+
 # 0.22.0 — independent calibrated CPS labor component in the full monorepo
 
 - Restore the full synthetic integrated engine alongside separate v20–v22 empirical components; update package and capability discovery without replacing legacy CLI behavior or historical evidence.
