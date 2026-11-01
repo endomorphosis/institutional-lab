@@ -1,3 +1,10 @@
+# 0.25.0 — credible executive enforcement and contested authority
+
+- Add an exact ruler/executor subgame with refusal, order execution and office capture, all contingent pure profiles, separate Nash and subgame-perfect conditions, upfront resource costs and actual seizure limits.
+- Add opt-in executive enforcement to the integrated world: legal decisions do not automatically remove incumbents; existing actors can refuse, install a successor or capture control. Both legacy executive-sanction paths use the new gateway. Historical defaults remain unchanged.
+- Add conditional Lean proofs of enforcement credibility, no abuse after compliance, anti-capture constraints and noncredible-threat failures. These do not establish whole-world equilibrium or evolutionary stability.
+- Explicitly retain remaining conditional taxation, border, regulation and force-technology assumptions. No empirically estimated coercion or loyalty parameters are introduced.
+
 # 0.24.0 — conditional ruler-preference thresholds and limits
 
 - Add exact fractional owner/executive exposure, signed exit losses, disjoint private/social/competitive utility increments, sanctions, interval envelopes and tie-aware incentive thresholds.

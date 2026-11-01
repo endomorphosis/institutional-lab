@@ -1,6 +1,10 @@
+# Credible executive enforcement 0.25
+
+Current release: **0.25.0**. `credible-executive-enforcement` separates formal authorization from physical control and executor incentives. The optional integrated bridge uses existing actors and paid operations; the exact standalone game separately computes pure Nash/SPE. Refusal, lawful successor installation and self-capture are distinct choices. No full-society equilibrium, ESS or empirical coercion calibration is claimed. Remaining automatic technologies are disclosed in the enforcement report.
+
 # Ruler preference component 0.24
 
-Current release: **0.24.0**. `ruler-preference-frontier` adds conditional exact utility comparisons and Lean incentive limits. Private, kin, favored-group and competitive terms are hypothetical behavioral parameters, not empirically estimated biological traits. Owner/executive exposure and removal costs are separate. Exit can reverse the expected incentive under explicitly exit-dependent preferences. See the [model](RULER_PREFERENCE_FRONTIER.md), [formal scope](BIASED_RULER_FORMAL_SCOPE.md), and [primary evidence](RULER_BIAS_EVIDENCE.md).
+That release: **0.24.0**. `ruler-preference-frontier` adds conditional exact utility comparisons and Lean incentive limits. Private, kin, favored-group and competitive terms are hypothetical behavioral parameters, not empirically estimated biological traits. Owner/executive exposure and removal costs are separate. Exit can reverse the expected incentive under explicitly exit-dependent preferences. See the [model](RULER_PREFERENCE_FRONTIER.md), [formal scope](BIASED_RULER_FORMAL_SCOPE.md), and [primary evidence](RULER_BIAS_EVIDENCE.md).
 
 # Empirical exit-discipline component 0.23
 

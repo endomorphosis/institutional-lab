@@ -72,6 +72,9 @@ _FEATURES = [
     _feature("ruler-preference-frontier", "0.24", "Conditional private and social preference incentive limits",
              ["institutional_lab.ruler_preferences"], "empirical-components",
              "Exact owner/executive exposure thresholds, bounded-preference guarantees and finite-deterrence limits; preferences are structural, not fitted biological or ethnic traits. Exit-dependent utility may reverse discipline. No whole-society validity or equilibrium-refinement claim."),
+    _feature("credible-executive-enforcement", "0.25", "Conditional enforcement subgame and opt-in executive authority bridge",
+             ["institutional_lab.enforcement_game", "institutional_lab.enforcement_bridge"], "integrated-world",
+             "Exact three-action executor Nash/SPE and opt-in funded refusal, lawful transfer or capture using existing actors. Both legacy executive sanction paths gated; remaining taxes, borders and force technology are conditional. No whole-world equilibrium or evolutionary stability claim."),
 ]
 
 _BUNDLES = [
@@ -135,6 +138,8 @@ _COMPONENTS = [
          scope="Transparent official-table transcription, rounding bounds, frozen scenario witnesses and sensitivity grid. Source hash integrity is not transcription verification. No political PufferLib training or whole-society validation."),
     dict(id="ruler-preference-formal-workspace", introduced_in="0.24", paths=["lean/BiasedRuler.lean", "docs/BIASED_RULER_FORMAL_SCOPE.md", "docs/RULER_PREFERENCE_FRONTIER.md", "docs/RULER_BIAS_EVIDENCE.md"],
          scope="Conditional exact utility comparisons and audited Lean lemmas; an application of established incentive/agency logic, not a newly identified universal biological impossibility result."),
+    dict(id="credible-enforcement-formal-workspace", introduced_in="0.25", paths=["lean/CredibleEnforcement.lean", "docs/CREDIBLE_ENFORCEMENT_FORMAL_SCOPE.md", "docs/ENDOGENOUS_ENFORCEMENT_EVIDENCE.md", "validation/enforcement_game/README.md"],
+         scope="Exact finite two-stage pure-strategy Nash/SPE with refusal, lawful execution and capture. Existing-society bridge solves conditional executor response only, not ruler/coalition equilibrium, mixed equilibrium or ESS."),
 ]
 
 

@@ -219,10 +219,8 @@ class StressWorld:
                 for p in eligible[:remainder]:allocation[p.pid]+=1
         return allocation,reserve
 
-    def _govern(self,si,detected):
-        s=self.societies[si];self._choose_controller(si)
-        controller=s['controller']
-        if controller is None or not self.people[controller].alive:return
+    def _executive_accountability(self,si):
+        s=self.societies[si];controller=s['controller']
         # Same executive temptation opportunity; removal power differs explicitly.
         ruler=self.people[controller]
         removable=s['regime']!='hereditary'
@@ -237,6 +235,12 @@ class StressWorld:
                 penalty=min(ruler.food,potential+1);ruler.food-=penalty;s['bank']+=penalty
                 s['detected_diversion']+=1
                 if removable:self._choose_controller(si,force=True)
+
+    def _govern(self,si,detected):
+        s=self.societies[si];self._choose_controller(si)
+        controller=s['controller']
+        if controller is None or not self.people[controller].alive:return
+        self._executive_accountability(si)
 
         policies=('spend_universal','spend_contributors','spend_owners','reserve_universal','reserve_contributors','reserve_owners')
         plans={name:self._allocations(si,name,detected) for name in policies}

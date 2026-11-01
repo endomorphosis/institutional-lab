@@ -1,0 +1,4049 @@
+{
+  "schema": "endogenous-enforcement-v2-three-actions",
+  "input_sha256": "0ae1c1ef6ec9c9250d44d64a309cf61b59dfc3b3c68bcde4dfcf7fc57670a4c7",
+  "solution_scope": "all feasible PURE strategy profiles; mixed equilibria not enumerated",
+  "evidence_status": "constructed synthetic structural examples, not calibrated empirical evidence",
+  "stability_labels": {
+    "normal_form": "pure Nash for full listed action set",
+    "sequential": "pure SPE for full listed action set",
+    "mixed_strategies": "not enumerated",
+    "full_society_equilibrium": "not established",
+    "evolutionary_stability": "ESS not assessed: fitness, transmission and mutation absent",
+    "preferences": "unmeasured primitives; norms evolution or stability not established"
+  },
+  "cases": {
+    "favorable_strict_spe": {
+      "parameters": {
+        "ruler_assets": "5",
+        "executor_budget": "3",
+        "harm_gain": "2",
+        "office_value": "4",
+        "seized_amount": "3",
+        "operation_cost": "2",
+        "executor_force": "2",
+        "ruler_force": "1",
+        "enforce_value_after_comply": "-2",
+        "enforce_value_after_harm": "0",
+        "executor_office_value": "1",
+        "capture_value_after_comply": "-5",
+        "capture_value_after_harm": "-5"
+      },
+      "feasible_profile_count": 18,
+      "executor_best_responses": {
+        "comply": [
+          "stand_down"
+        ],
+        "harm": [
+          "execute_order"
+        ]
+      },
+      "nash": [
+        {
+          "ruler": "comply",
+          "executor_plan": {
+            "after_comply": "stand_down",
+            "after_harm": "execute_order"
+          }
+        },
+        {
+          "ruler": "comply",
+          "executor_plan": {
+            "after_comply": "stand_down",
+            "after_harm": "capture_office"
+          }
+        },
+        {
+          "ruler": "harm",
+          "executor_plan": {
+            "after_comply": "execute_order",
+            "after_harm": "execute_order"
+          }
+        },
+        {
+          "ruler": "harm",
+          "executor_plan": {
+            "after_comply": "capture_office",
+            "after_harm": "execute_order"
+          }
+        }
+      ],
+      "spe": [
+        {
+          "ruler": "comply",
+          "executor_plan": {
+            "after_comply": "stand_down",
+            "after_harm": "execute_order"
+          }
+        }
+      ],
+      "spe_outcomes": [
+        {
+          "ruler_payoff": "4",
+          "executor_payoff": "0",
+          "attempted": false,
+          "affordable": true,
+          "force_sufficient": true,
+          "successful": false,
+          "actual_collected_sanction": "0",
+          "executed_removal": false,
+          "operation_spent": "0",
+          "ruler_assets_after": "5",
+          "executor_budget_after": "3",
+          "office_controller": "incumbent"
+        }
+      ],
+      "all_profile_outcomes": [
+        {
+          "profile": {
+            "ruler": "comply",
+            "executor_plan": {
+              "after_comply": "stand_down",
+              "after_harm": "stand_down"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "4",
+            "executor_payoff": "0",
+            "attempted": false,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": false,
+            "actual_collected_sanction": "0",
+            "executed_removal": false,
+            "operation_spent": "0",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "3",
+            "office_controller": "incumbent"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "comply",
+            "executor_plan": {
+              "after_comply": "stand_down",
+              "after_harm": "execute_order"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "4",
+            "executor_payoff": "0",
+            "attempted": false,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": false,
+            "actual_collected_sanction": "0",
+            "executed_removal": false,
+            "operation_spent": "0",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "3",
+            "office_controller": "incumbent"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "comply",
+            "executor_plan": {
+              "after_comply": "stand_down",
+              "after_harm": "capture_office"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "4",
+            "executor_payoff": "0",
+            "attempted": false,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": false,
+            "actual_collected_sanction": "0",
+            "executed_removal": false,
+            "operation_spent": "0",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "3",
+            "office_controller": "incumbent"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "comply",
+            "executor_plan": {
+              "after_comply": "execute_order",
+              "after_harm": "stand_down"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "-3",
+            "executor_payoff": "-1",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "3",
+            "executed_removal": true,
+            "operation_spent": "2",
+            "ruler_assets_after": "2",
+            "executor_budget_after": "4",
+            "office_controller": "designated_successor"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "comply",
+            "executor_plan": {
+              "after_comply": "execute_order",
+              "after_harm": "execute_order"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "-3",
+            "executor_payoff": "-1",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "3",
+            "executed_removal": true,
+            "operation_spent": "2",
+            "ruler_assets_after": "2",
+            "executor_budget_after": "4",
+            "office_controller": "designated_successor"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "comply",
+            "executor_plan": {
+              "after_comply": "execute_order",
+              "after_harm": "capture_office"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "-3",
+            "executor_payoff": "-1",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "3",
+            "executed_removal": true,
+            "operation_spent": "2",
+            "ruler_assets_after": "2",
+            "executor_budget_after": "4",
+            "office_controller": "designated_successor"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "comply",
+            "executor_plan": {
+              "after_comply": "capture_office",
+              "after_harm": "stand_down"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "-3",
+            "executor_payoff": "-5",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "3",
+            "executed_removal": true,
+            "operation_spent": "2",
+            "ruler_assets_after": "2",
+            "executor_budget_after": "4",
+            "office_controller": "executor"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "comply",
+            "executor_plan": {
+              "after_comply": "capture_office",
+              "after_harm": "execute_order"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "-3",
+            "executor_payoff": "-5",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "3",
+            "executed_removal": true,
+            "operation_spent": "2",
+            "ruler_assets_after": "2",
+            "executor_budget_after": "4",
+            "office_controller": "executor"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "comply",
+            "executor_plan": {
+              "after_comply": "capture_office",
+              "after_harm": "capture_office"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "-3",
+            "executor_payoff": "-5",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "3",
+            "executed_removal": true,
+            "operation_spent": "2",
+            "ruler_assets_after": "2",
+            "executor_budget_after": "4",
+            "office_controller": "executor"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "harm",
+            "executor_plan": {
+              "after_comply": "stand_down",
+              "after_harm": "stand_down"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "6",
+            "executor_payoff": "0",
+            "attempted": false,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": false,
+            "actual_collected_sanction": "0",
+            "executed_removal": false,
+            "operation_spent": "0",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "3",
+            "office_controller": "incumbent"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "harm",
+            "executor_plan": {
+              "after_comply": "stand_down",
+              "after_harm": "execute_order"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "-1",
+            "executor_payoff": "1",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "3",
+            "executed_removal": true,
+            "operation_spent": "2",
+            "ruler_assets_after": "2",
+            "executor_budget_after": "4",
+            "office_controller": "designated_successor"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "harm",
+            "executor_plan": {
+              "after_comply": "stand_down",
+              "after_harm": "capture_office"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "-1",
+            "executor_payoff": "-3",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "3",
+            "executed_removal": true,
+            "operation_spent": "2",
+            "ruler_assets_after": "2",
+            "executor_budget_after": "4",
+            "office_controller": "executor"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "harm",
+            "executor_plan": {
+              "after_comply": "execute_order",
+              "after_harm": "stand_down"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "6",
+            "executor_payoff": "0",
+            "attempted": false,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": false,
+            "actual_collected_sanction": "0",
+            "executed_removal": false,
+            "operation_spent": "0",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "3",
+            "office_controller": "incumbent"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "harm",
+            "executor_plan": {
+              "after_comply": "execute_order",
+              "after_harm": "execute_order"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "-1",
+            "executor_payoff": "1",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "3",
+            "executed_removal": true,
+            "operation_spent": "2",
+            "ruler_assets_after": "2",
+            "executor_budget_after": "4",
+            "office_controller": "designated_successor"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "harm",
+            "executor_plan": {
+              "after_comply": "execute_order",
+              "after_harm": "capture_office"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "-1",
+            "executor_payoff": "-3",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "3",
+            "executed_removal": true,
+            "operation_spent": "2",
+            "ruler_assets_after": "2",
+            "executor_budget_after": "4",
+            "office_controller": "executor"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "harm",
+            "executor_plan": {
+              "after_comply": "capture_office",
+              "after_harm": "stand_down"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "6",
+            "executor_payoff": "0",
+            "attempted": false,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": false,
+            "actual_collected_sanction": "0",
+            "executed_removal": false,
+            "operation_spent": "0",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "3",
+            "office_controller": "incumbent"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "harm",
+            "executor_plan": {
+              "after_comply": "capture_office",
+              "after_harm": "execute_order"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "-1",
+            "executor_payoff": "1",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "3",
+            "executed_removal": true,
+            "operation_spent": "2",
+            "ruler_assets_after": "2",
+            "executor_budget_after": "4",
+            "office_controller": "designated_successor"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "harm",
+            "executor_plan": {
+              "after_comply": "capture_office",
+              "after_harm": "capture_office"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "-1",
+            "executor_payoff": "-3",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "3",
+            "executed_removal": true,
+            "operation_spent": "2",
+            "ruler_assets_after": "2",
+            "executor_budget_after": "4",
+            "office_controller": "executor"
+          }
+        }
+      ],
+      "spe_subset_nash": true
+    },
+    "noncredible_threat": {
+      "parameters": {
+        "ruler_assets": "5",
+        "executor_budget": "3",
+        "harm_gain": "2",
+        "office_value": "4",
+        "seized_amount": "3",
+        "operation_cost": "2",
+        "executor_force": "2",
+        "ruler_force": "1",
+        "enforce_value_after_comply": "-2",
+        "enforce_value_after_harm": "-2",
+        "executor_office_value": "1",
+        "capture_value_after_comply": "-5",
+        "capture_value_after_harm": "-5"
+      },
+      "feasible_profile_count": 18,
+      "executor_best_responses": {
+        "comply": [
+          "stand_down"
+        ],
+        "harm": [
+          "stand_down"
+        ]
+      },
+      "nash": [
+        {
+          "ruler": "comply",
+          "executor_plan": {
+            "after_comply": "stand_down",
+            "after_harm": "execute_order"
+          }
+        },
+        {
+          "ruler": "comply",
+          "executor_plan": {
+            "after_comply": "stand_down",
+            "after_harm": "capture_office"
+          }
+        },
+        {
+          "ruler": "harm",
+          "executor_plan": {
+            "after_comply": "stand_down",
+            "after_harm": "stand_down"
+          }
+        },
+        {
+          "ruler": "harm",
+          "executor_plan": {
+            "after_comply": "execute_order",
+            "after_harm": "stand_down"
+          }
+        },
+        {
+          "ruler": "harm",
+          "executor_plan": {
+            "after_comply": "capture_office",
+            "after_harm": "stand_down"
+          }
+        }
+      ],
+      "spe": [
+        {
+          "ruler": "harm",
+          "executor_plan": {
+            "after_comply": "stand_down",
+            "after_harm": "stand_down"
+          }
+        }
+      ],
+      "spe_outcomes": [
+        {
+          "ruler_payoff": "6",
+          "executor_payoff": "0",
+          "attempted": false,
+          "affordable": true,
+          "force_sufficient": true,
+          "successful": false,
+          "actual_collected_sanction": "0",
+          "executed_removal": false,
+          "operation_spent": "0",
+          "ruler_assets_after": "5",
+          "executor_budget_after": "3",
+          "office_controller": "incumbent"
+        }
+      ],
+      "all_profile_outcomes": [
+        {
+          "profile": {
+            "ruler": "comply",
+            "executor_plan": {
+              "after_comply": "stand_down",
+              "after_harm": "stand_down"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "4",
+            "executor_payoff": "0",
+            "attempted": false,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": false,
+            "actual_collected_sanction": "0",
+            "executed_removal": false,
+            "operation_spent": "0",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "3",
+            "office_controller": "incumbent"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "comply",
+            "executor_plan": {
+              "after_comply": "stand_down",
+              "after_harm": "execute_order"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "4",
+            "executor_payoff": "0",
+            "attempted": false,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": false,
+            "actual_collected_sanction": "0",
+            "executed_removal": false,
+            "operation_spent": "0",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "3",
+            "office_controller": "incumbent"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "comply",
+            "executor_plan": {
+              "after_comply": "stand_down",
+              "after_harm": "capture_office"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "4",
+            "executor_payoff": "0",
+            "attempted": false,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": false,
+            "actual_collected_sanction": "0",
+            "executed_removal": false,
+            "operation_spent": "0",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "3",
+            "office_controller": "incumbent"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "comply",
+            "executor_plan": {
+              "after_comply": "execute_order",
+              "after_harm": "stand_down"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "-3",
+            "executor_payoff": "-1",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "3",
+            "executed_removal": true,
+            "operation_spent": "2",
+            "ruler_assets_after": "2",
+            "executor_budget_after": "4",
+            "office_controller": "designated_successor"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "comply",
+            "executor_plan": {
+              "after_comply": "execute_order",
+              "after_harm": "execute_order"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "-3",
+            "executor_payoff": "-1",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "3",
+            "executed_removal": true,
+            "operation_spent": "2",
+            "ruler_assets_after": "2",
+            "executor_budget_after": "4",
+            "office_controller": "designated_successor"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "comply",
+            "executor_plan": {
+              "after_comply": "execute_order",
+              "after_harm": "capture_office"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "-3",
+            "executor_payoff": "-1",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "3",
+            "executed_removal": true,
+            "operation_spent": "2",
+            "ruler_assets_after": "2",
+            "executor_budget_after": "4",
+            "office_controller": "designated_successor"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "comply",
+            "executor_plan": {
+              "after_comply": "capture_office",
+              "after_harm": "stand_down"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "-3",
+            "executor_payoff": "-5",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "3",
+            "executed_removal": true,
+            "operation_spent": "2",
+            "ruler_assets_after": "2",
+            "executor_budget_after": "4",
+            "office_controller": "executor"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "comply",
+            "executor_plan": {
+              "after_comply": "capture_office",
+              "after_harm": "execute_order"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "-3",
+            "executor_payoff": "-5",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "3",
+            "executed_removal": true,
+            "operation_spent": "2",
+            "ruler_assets_after": "2",
+            "executor_budget_after": "4",
+            "office_controller": "executor"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "comply",
+            "executor_plan": {
+              "after_comply": "capture_office",
+              "after_harm": "capture_office"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "-3",
+            "executor_payoff": "-5",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "3",
+            "executed_removal": true,
+            "operation_spent": "2",
+            "ruler_assets_after": "2",
+            "executor_budget_after": "4",
+            "office_controller": "executor"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "harm",
+            "executor_plan": {
+              "after_comply": "stand_down",
+              "after_harm": "stand_down"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "6",
+            "executor_payoff": "0",
+            "attempted": false,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": false,
+            "actual_collected_sanction": "0",
+            "executed_removal": false,
+            "operation_spent": "0",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "3",
+            "office_controller": "incumbent"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "harm",
+            "executor_plan": {
+              "after_comply": "stand_down",
+              "after_harm": "execute_order"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "-1",
+            "executor_payoff": "-1",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "3",
+            "executed_removal": true,
+            "operation_spent": "2",
+            "ruler_assets_after": "2",
+            "executor_budget_after": "4",
+            "office_controller": "designated_successor"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "harm",
+            "executor_plan": {
+              "after_comply": "stand_down",
+              "after_harm": "capture_office"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "-1",
+            "executor_payoff": "-5",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "3",
+            "executed_removal": true,
+            "operation_spent": "2",
+            "ruler_assets_after": "2",
+            "executor_budget_after": "4",
+            "office_controller": "executor"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "harm",
+            "executor_plan": {
+              "after_comply": "execute_order",
+              "after_harm": "stand_down"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "6",
+            "executor_payoff": "0",
+            "attempted": false,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": false,
+            "actual_collected_sanction": "0",
+            "executed_removal": false,
+            "operation_spent": "0",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "3",
+            "office_controller": "incumbent"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "harm",
+            "executor_plan": {
+              "after_comply": "execute_order",
+              "after_harm": "execute_order"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "-1",
+            "executor_payoff": "-1",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "3",
+            "executed_removal": true,
+            "operation_spent": "2",
+            "ruler_assets_after": "2",
+            "executor_budget_after": "4",
+            "office_controller": "designated_successor"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "harm",
+            "executor_plan": {
+              "after_comply": "execute_order",
+              "after_harm": "capture_office"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "-1",
+            "executor_payoff": "-5",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "3",
+            "executed_removal": true,
+            "operation_spent": "2",
+            "ruler_assets_after": "2",
+            "executor_budget_after": "4",
+            "office_controller": "executor"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "harm",
+            "executor_plan": {
+              "after_comply": "capture_office",
+              "after_harm": "stand_down"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "6",
+            "executor_payoff": "0",
+            "attempted": false,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": false,
+            "actual_collected_sanction": "0",
+            "executed_removal": false,
+            "operation_spent": "0",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "3",
+            "office_controller": "incumbent"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "harm",
+            "executor_plan": {
+              "after_comply": "capture_office",
+              "after_harm": "execute_order"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "-1",
+            "executor_payoff": "-1",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "3",
+            "executed_removal": true,
+            "operation_spent": "2",
+            "ruler_assets_after": "2",
+            "executor_budget_after": "4",
+            "office_controller": "designated_successor"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "harm",
+            "executor_plan": {
+              "after_comply": "capture_office",
+              "after_harm": "capture_office"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "-1",
+            "executor_payoff": "-5",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "3",
+            "executed_removal": true,
+            "operation_spent": "2",
+            "ruler_assets_after": "2",
+            "executor_budget_after": "4",
+            "office_controller": "executor"
+          }
+        }
+      ],
+      "spe_subset_nash": true
+    },
+    "force_failure": {
+      "parameters": {
+        "ruler_assets": "5",
+        "executor_budget": "3",
+        "harm_gain": "2",
+        "office_value": "4",
+        "seized_amount": "3",
+        "operation_cost": "2",
+        "executor_force": "1",
+        "ruler_force": "1",
+        "enforce_value_after_comply": "-2",
+        "enforce_value_after_harm": "0",
+        "executor_office_value": "1",
+        "capture_value_after_comply": "-5",
+        "capture_value_after_harm": "-5"
+      },
+      "feasible_profile_count": 18,
+      "executor_best_responses": {
+        "comply": [
+          "stand_down"
+        ],
+        "harm": [
+          "stand_down"
+        ]
+      },
+      "nash": [
+        {
+          "ruler": "harm",
+          "executor_plan": {
+            "after_comply": "stand_down",
+            "after_harm": "stand_down"
+          }
+        },
+        {
+          "ruler": "harm",
+          "executor_plan": {
+            "after_comply": "execute_order",
+            "after_harm": "stand_down"
+          }
+        },
+        {
+          "ruler": "harm",
+          "executor_plan": {
+            "after_comply": "capture_office",
+            "after_harm": "stand_down"
+          }
+        }
+      ],
+      "spe": [
+        {
+          "ruler": "harm",
+          "executor_plan": {
+            "after_comply": "stand_down",
+            "after_harm": "stand_down"
+          }
+        }
+      ],
+      "spe_outcomes": [
+        {
+          "ruler_payoff": "6",
+          "executor_payoff": "0",
+          "attempted": false,
+          "affordable": true,
+          "force_sufficient": false,
+          "successful": false,
+          "actual_collected_sanction": "0",
+          "executed_removal": false,
+          "operation_spent": "0",
+          "ruler_assets_after": "5",
+          "executor_budget_after": "3",
+          "office_controller": "incumbent"
+        }
+      ],
+      "all_profile_outcomes": [
+        {
+          "profile": {
+            "ruler": "comply",
+            "executor_plan": {
+              "after_comply": "stand_down",
+              "after_harm": "stand_down"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "4",
+            "executor_payoff": "0",
+            "attempted": false,
+            "affordable": true,
+            "force_sufficient": false,
+            "successful": false,
+            "actual_collected_sanction": "0",
+            "executed_removal": false,
+            "operation_spent": "0",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "3",
+            "office_controller": "incumbent"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "comply",
+            "executor_plan": {
+              "after_comply": "stand_down",
+              "after_harm": "execute_order"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "4",
+            "executor_payoff": "0",
+            "attempted": false,
+            "affordable": true,
+            "force_sufficient": false,
+            "successful": false,
+            "actual_collected_sanction": "0",
+            "executed_removal": false,
+            "operation_spent": "0",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "3",
+            "office_controller": "incumbent"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "comply",
+            "executor_plan": {
+              "after_comply": "stand_down",
+              "after_harm": "capture_office"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "4",
+            "executor_payoff": "0",
+            "attempted": false,
+            "affordable": true,
+            "force_sufficient": false,
+            "successful": false,
+            "actual_collected_sanction": "0",
+            "executed_removal": false,
+            "operation_spent": "0",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "3",
+            "office_controller": "incumbent"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "comply",
+            "executor_plan": {
+              "after_comply": "execute_order",
+              "after_harm": "stand_down"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "4",
+            "executor_payoff": "-2",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": false,
+            "successful": false,
+            "actual_collected_sanction": "0",
+            "executed_removal": false,
+            "operation_spent": "2",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "1",
+            "office_controller": "incumbent"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "comply",
+            "executor_plan": {
+              "after_comply": "execute_order",
+              "after_harm": "execute_order"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "4",
+            "executor_payoff": "-2",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": false,
+            "successful": false,
+            "actual_collected_sanction": "0",
+            "executed_removal": false,
+            "operation_spent": "2",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "1",
+            "office_controller": "incumbent"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "comply",
+            "executor_plan": {
+              "after_comply": "execute_order",
+              "after_harm": "capture_office"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "4",
+            "executor_payoff": "-2",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": false,
+            "successful": false,
+            "actual_collected_sanction": "0",
+            "executed_removal": false,
+            "operation_spent": "2",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "1",
+            "office_controller": "incumbent"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "comply",
+            "executor_plan": {
+              "after_comply": "capture_office",
+              "after_harm": "stand_down"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "4",
+            "executor_payoff": "-2",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": false,
+            "successful": false,
+            "actual_collected_sanction": "0",
+            "executed_removal": false,
+            "operation_spent": "2",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "1",
+            "office_controller": "incumbent"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "comply",
+            "executor_plan": {
+              "after_comply": "capture_office",
+              "after_harm": "execute_order"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "4",
+            "executor_payoff": "-2",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": false,
+            "successful": false,
+            "actual_collected_sanction": "0",
+            "executed_removal": false,
+            "operation_spent": "2",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "1",
+            "office_controller": "incumbent"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "comply",
+            "executor_plan": {
+              "after_comply": "capture_office",
+              "after_harm": "capture_office"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "4",
+            "executor_payoff": "-2",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": false,
+            "successful": false,
+            "actual_collected_sanction": "0",
+            "executed_removal": false,
+            "operation_spent": "2",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "1",
+            "office_controller": "incumbent"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "harm",
+            "executor_plan": {
+              "after_comply": "stand_down",
+              "after_harm": "stand_down"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "6",
+            "executor_payoff": "0",
+            "attempted": false,
+            "affordable": true,
+            "force_sufficient": false,
+            "successful": false,
+            "actual_collected_sanction": "0",
+            "executed_removal": false,
+            "operation_spent": "0",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "3",
+            "office_controller": "incumbent"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "harm",
+            "executor_plan": {
+              "after_comply": "stand_down",
+              "after_harm": "execute_order"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "6",
+            "executor_payoff": "-2",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": false,
+            "successful": false,
+            "actual_collected_sanction": "0",
+            "executed_removal": false,
+            "operation_spent": "2",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "1",
+            "office_controller": "incumbent"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "harm",
+            "executor_plan": {
+              "after_comply": "stand_down",
+              "after_harm": "capture_office"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "6",
+            "executor_payoff": "-2",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": false,
+            "successful": false,
+            "actual_collected_sanction": "0",
+            "executed_removal": false,
+            "operation_spent": "2",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "1",
+            "office_controller": "incumbent"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "harm",
+            "executor_plan": {
+              "after_comply": "execute_order",
+              "after_harm": "stand_down"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "6",
+            "executor_payoff": "0",
+            "attempted": false,
+            "affordable": true,
+            "force_sufficient": false,
+            "successful": false,
+            "actual_collected_sanction": "0",
+            "executed_removal": false,
+            "operation_spent": "0",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "3",
+            "office_controller": "incumbent"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "harm",
+            "executor_plan": {
+              "after_comply": "execute_order",
+              "after_harm": "execute_order"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "6",
+            "executor_payoff": "-2",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": false,
+            "successful": false,
+            "actual_collected_sanction": "0",
+            "executed_removal": false,
+            "operation_spent": "2",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "1",
+            "office_controller": "incumbent"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "harm",
+            "executor_plan": {
+              "after_comply": "execute_order",
+              "after_harm": "capture_office"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "6",
+            "executor_payoff": "-2",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": false,
+            "successful": false,
+            "actual_collected_sanction": "0",
+            "executed_removal": false,
+            "operation_spent": "2",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "1",
+            "office_controller": "incumbent"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "harm",
+            "executor_plan": {
+              "after_comply": "capture_office",
+              "after_harm": "stand_down"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "6",
+            "executor_payoff": "0",
+            "attempted": false,
+            "affordable": true,
+            "force_sufficient": false,
+            "successful": false,
+            "actual_collected_sanction": "0",
+            "executed_removal": false,
+            "operation_spent": "0",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "3",
+            "office_controller": "incumbent"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "harm",
+            "executor_plan": {
+              "after_comply": "capture_office",
+              "after_harm": "execute_order"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "6",
+            "executor_payoff": "-2",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": false,
+            "successful": false,
+            "actual_collected_sanction": "0",
+            "executed_removal": false,
+            "operation_spent": "2",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "1",
+            "office_controller": "incumbent"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "harm",
+            "executor_plan": {
+              "after_comply": "capture_office",
+              "after_harm": "capture_office"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "6",
+            "executor_payoff": "-2",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": false,
+            "successful": false,
+            "actual_collected_sanction": "0",
+            "executed_removal": false,
+            "operation_spent": "2",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "1",
+            "office_controller": "incumbent"
+          }
+        }
+      ],
+      "spe_subset_nash": true
+    },
+    "budget_failure": {
+      "parameters": {
+        "ruler_assets": "5",
+        "executor_budget": "1",
+        "harm_gain": "2",
+        "office_value": "4",
+        "seized_amount": "3",
+        "operation_cost": "2",
+        "executor_force": "2",
+        "ruler_force": "1",
+        "enforce_value_after_comply": "-2",
+        "enforce_value_after_harm": "0",
+        "executor_office_value": "1",
+        "capture_value_after_comply": "-5",
+        "capture_value_after_harm": "-5"
+      },
+      "feasible_profile_count": 2,
+      "executor_best_responses": {
+        "comply": [
+          "stand_down"
+        ],
+        "harm": [
+          "stand_down"
+        ]
+      },
+      "nash": [
+        {
+          "ruler": "harm",
+          "executor_plan": {
+            "after_comply": "stand_down",
+            "after_harm": "stand_down"
+          }
+        }
+      ],
+      "spe": [
+        {
+          "ruler": "harm",
+          "executor_plan": {
+            "after_comply": "stand_down",
+            "after_harm": "stand_down"
+          }
+        }
+      ],
+      "spe_outcomes": [
+        {
+          "ruler_payoff": "6",
+          "executor_payoff": "0",
+          "attempted": false,
+          "affordable": false,
+          "force_sufficient": true,
+          "successful": false,
+          "actual_collected_sanction": "0",
+          "executed_removal": false,
+          "operation_spent": "0",
+          "ruler_assets_after": "5",
+          "executor_budget_after": "1",
+          "office_controller": "incumbent"
+        }
+      ],
+      "all_profile_outcomes": [
+        {
+          "profile": {
+            "ruler": "comply",
+            "executor_plan": {
+              "after_comply": "stand_down",
+              "after_harm": "stand_down"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "4",
+            "executor_payoff": "0",
+            "attempted": false,
+            "affordable": false,
+            "force_sufficient": true,
+            "successful": false,
+            "actual_collected_sanction": "0",
+            "executed_removal": false,
+            "operation_spent": "0",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "1",
+            "office_controller": "incumbent"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "harm",
+            "executor_plan": {
+              "after_comply": "stand_down",
+              "after_harm": "stand_down"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "6",
+            "executor_payoff": "0",
+            "attempted": false,
+            "affordable": false,
+            "force_sufficient": true,
+            "successful": false,
+            "actual_collected_sanction": "0",
+            "executed_removal": false,
+            "operation_spent": "0",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "1",
+            "office_controller": "incumbent"
+          }
+        }
+      ],
+      "spe_subset_nash": true
+    },
+    "abuse_after_compliance": {
+      "parameters": {
+        "ruler_assets": "5",
+        "executor_budget": "3",
+        "harm_gain": "2",
+        "office_value": "4",
+        "seized_amount": "3",
+        "operation_cost": "2",
+        "executor_force": "2",
+        "ruler_force": "1",
+        "enforce_value_after_comply": "0",
+        "enforce_value_after_harm": "0",
+        "executor_office_value": "1",
+        "capture_value_after_comply": "-5",
+        "capture_value_after_harm": "-5"
+      },
+      "feasible_profile_count": 18,
+      "executor_best_responses": {
+        "comply": [
+          "execute_order"
+        ],
+        "harm": [
+          "execute_order"
+        ]
+      },
+      "nash": [
+        {
+          "ruler": "harm",
+          "executor_plan": {
+            "after_comply": "execute_order",
+            "after_harm": "execute_order"
+          }
+        },
+        {
+          "ruler": "harm",
+          "executor_plan": {
+            "after_comply": "capture_office",
+            "after_harm": "execute_order"
+          }
+        }
+      ],
+      "spe": [
+        {
+          "ruler": "harm",
+          "executor_plan": {
+            "after_comply": "execute_order",
+            "after_harm": "execute_order"
+          }
+        }
+      ],
+      "spe_outcomes": [
+        {
+          "ruler_payoff": "-1",
+          "executor_payoff": "1",
+          "attempted": true,
+          "affordable": true,
+          "force_sufficient": true,
+          "successful": true,
+          "actual_collected_sanction": "3",
+          "executed_removal": true,
+          "operation_spent": "2",
+          "ruler_assets_after": "2",
+          "executor_budget_after": "4",
+          "office_controller": "designated_successor"
+        }
+      ],
+      "all_profile_outcomes": [
+        {
+          "profile": {
+            "ruler": "comply",
+            "executor_plan": {
+              "after_comply": "stand_down",
+              "after_harm": "stand_down"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "4",
+            "executor_payoff": "0",
+            "attempted": false,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": false,
+            "actual_collected_sanction": "0",
+            "executed_removal": false,
+            "operation_spent": "0",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "3",
+            "office_controller": "incumbent"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "comply",
+            "executor_plan": {
+              "after_comply": "stand_down",
+              "after_harm": "execute_order"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "4",
+            "executor_payoff": "0",
+            "attempted": false,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": false,
+            "actual_collected_sanction": "0",
+            "executed_removal": false,
+            "operation_spent": "0",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "3",
+            "office_controller": "incumbent"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "comply",
+            "executor_plan": {
+              "after_comply": "stand_down",
+              "after_harm": "capture_office"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "4",
+            "executor_payoff": "0",
+            "attempted": false,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": false,
+            "actual_collected_sanction": "0",
+            "executed_removal": false,
+            "operation_spent": "0",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "3",
+            "office_controller": "incumbent"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "comply",
+            "executor_plan": {
+              "after_comply": "execute_order",
+              "after_harm": "stand_down"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "-3",
+            "executor_payoff": "1",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "3",
+            "executed_removal": true,
+            "operation_spent": "2",
+            "ruler_assets_after": "2",
+            "executor_budget_after": "4",
+            "office_controller": "designated_successor"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "comply",
+            "executor_plan": {
+              "after_comply": "execute_order",
+              "after_harm": "execute_order"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "-3",
+            "executor_payoff": "1",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "3",
+            "executed_removal": true,
+            "operation_spent": "2",
+            "ruler_assets_after": "2",
+            "executor_budget_after": "4",
+            "office_controller": "designated_successor"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "comply",
+            "executor_plan": {
+              "after_comply": "execute_order",
+              "after_harm": "capture_office"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "-3",
+            "executor_payoff": "1",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "3",
+            "executed_removal": true,
+            "operation_spent": "2",
+            "ruler_assets_after": "2",
+            "executor_budget_after": "4",
+            "office_controller": "designated_successor"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "comply",
+            "executor_plan": {
+              "after_comply": "capture_office",
+              "after_harm": "stand_down"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "-3",
+            "executor_payoff": "-3",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "3",
+            "executed_removal": true,
+            "operation_spent": "2",
+            "ruler_assets_after": "2",
+            "executor_budget_after": "4",
+            "office_controller": "executor"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "comply",
+            "executor_plan": {
+              "after_comply": "capture_office",
+              "after_harm": "execute_order"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "-3",
+            "executor_payoff": "-3",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "3",
+            "executed_removal": true,
+            "operation_spent": "2",
+            "ruler_assets_after": "2",
+            "executor_budget_after": "4",
+            "office_controller": "executor"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "comply",
+            "executor_plan": {
+              "after_comply": "capture_office",
+              "after_harm": "capture_office"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "-3",
+            "executor_payoff": "-3",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "3",
+            "executed_removal": true,
+            "operation_spent": "2",
+            "ruler_assets_after": "2",
+            "executor_budget_after": "4",
+            "office_controller": "executor"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "harm",
+            "executor_plan": {
+              "after_comply": "stand_down",
+              "after_harm": "stand_down"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "6",
+            "executor_payoff": "0",
+            "attempted": false,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": false,
+            "actual_collected_sanction": "0",
+            "executed_removal": false,
+            "operation_spent": "0",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "3",
+            "office_controller": "incumbent"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "harm",
+            "executor_plan": {
+              "after_comply": "stand_down",
+              "after_harm": "execute_order"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "-1",
+            "executor_payoff": "1",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "3",
+            "executed_removal": true,
+            "operation_spent": "2",
+            "ruler_assets_after": "2",
+            "executor_budget_after": "4",
+            "office_controller": "designated_successor"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "harm",
+            "executor_plan": {
+              "after_comply": "stand_down",
+              "after_harm": "capture_office"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "-1",
+            "executor_payoff": "-3",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "3",
+            "executed_removal": true,
+            "operation_spent": "2",
+            "ruler_assets_after": "2",
+            "executor_budget_after": "4",
+            "office_controller": "executor"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "harm",
+            "executor_plan": {
+              "after_comply": "execute_order",
+              "after_harm": "stand_down"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "6",
+            "executor_payoff": "0",
+            "attempted": false,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": false,
+            "actual_collected_sanction": "0",
+            "executed_removal": false,
+            "operation_spent": "0",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "3",
+            "office_controller": "incumbent"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "harm",
+            "executor_plan": {
+              "after_comply": "execute_order",
+              "after_harm": "execute_order"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "-1",
+            "executor_payoff": "1",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "3",
+            "executed_removal": true,
+            "operation_spent": "2",
+            "ruler_assets_after": "2",
+            "executor_budget_after": "4",
+            "office_controller": "designated_successor"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "harm",
+            "executor_plan": {
+              "after_comply": "execute_order",
+              "after_harm": "capture_office"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "-1",
+            "executor_payoff": "-3",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "3",
+            "executed_removal": true,
+            "operation_spent": "2",
+            "ruler_assets_after": "2",
+            "executor_budget_after": "4",
+            "office_controller": "executor"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "harm",
+            "executor_plan": {
+              "after_comply": "capture_office",
+              "after_harm": "stand_down"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "6",
+            "executor_payoff": "0",
+            "attempted": false,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": false,
+            "actual_collected_sanction": "0",
+            "executed_removal": false,
+            "operation_spent": "0",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "3",
+            "office_controller": "incumbent"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "harm",
+            "executor_plan": {
+              "after_comply": "capture_office",
+              "after_harm": "execute_order"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "-1",
+            "executor_payoff": "1",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "3",
+            "executed_removal": true,
+            "operation_spent": "2",
+            "ruler_assets_after": "2",
+            "executor_budget_after": "4",
+            "office_controller": "designated_successor"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "harm",
+            "executor_plan": {
+              "after_comply": "capture_office",
+              "after_harm": "capture_office"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "-1",
+            "executor_payoff": "-3",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "3",
+            "executed_removal": true,
+            "operation_spent": "2",
+            "ruler_assets_after": "2",
+            "executor_budget_after": "4",
+            "office_controller": "executor"
+          }
+        }
+      ],
+      "spe_subset_nash": true
+    },
+    "supported_entrenchment": {
+      "parameters": {
+        "ruler_assets": "5",
+        "executor_budget": "3",
+        "harm_gain": "2",
+        "office_value": "4",
+        "seized_amount": "3",
+        "operation_cost": "2",
+        "executor_force": "2",
+        "ruler_force": "1",
+        "enforce_value_after_comply": "-2",
+        "enforce_value_after_harm": "-5",
+        "executor_office_value": "1",
+        "capture_value_after_comply": "-5",
+        "capture_value_after_harm": "-5"
+      },
+      "feasible_profile_count": 18,
+      "executor_best_responses": {
+        "comply": [
+          "stand_down"
+        ],
+        "harm": [
+          "stand_down"
+        ]
+      },
+      "nash": [
+        {
+          "ruler": "comply",
+          "executor_plan": {
+            "after_comply": "stand_down",
+            "after_harm": "execute_order"
+          }
+        },
+        {
+          "ruler": "comply",
+          "executor_plan": {
+            "after_comply": "stand_down",
+            "after_harm": "capture_office"
+          }
+        },
+        {
+          "ruler": "harm",
+          "executor_plan": {
+            "after_comply": "stand_down",
+            "after_harm": "stand_down"
+          }
+        },
+        {
+          "ruler": "harm",
+          "executor_plan": {
+            "after_comply": "execute_order",
+            "after_harm": "stand_down"
+          }
+        },
+        {
+          "ruler": "harm",
+          "executor_plan": {
+            "after_comply": "capture_office",
+            "after_harm": "stand_down"
+          }
+        }
+      ],
+      "spe": [
+        {
+          "ruler": "harm",
+          "executor_plan": {
+            "after_comply": "stand_down",
+            "after_harm": "stand_down"
+          }
+        }
+      ],
+      "spe_outcomes": [
+        {
+          "ruler_payoff": "6",
+          "executor_payoff": "0",
+          "attempted": false,
+          "affordable": true,
+          "force_sufficient": true,
+          "successful": false,
+          "actual_collected_sanction": "0",
+          "executed_removal": false,
+          "operation_spent": "0",
+          "ruler_assets_after": "5",
+          "executor_budget_after": "3",
+          "office_controller": "incumbent"
+        }
+      ],
+      "all_profile_outcomes": [
+        {
+          "profile": {
+            "ruler": "comply",
+            "executor_plan": {
+              "after_comply": "stand_down",
+              "after_harm": "stand_down"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "4",
+            "executor_payoff": "0",
+            "attempted": false,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": false,
+            "actual_collected_sanction": "0",
+            "executed_removal": false,
+            "operation_spent": "0",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "3",
+            "office_controller": "incumbent"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "comply",
+            "executor_plan": {
+              "after_comply": "stand_down",
+              "after_harm": "execute_order"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "4",
+            "executor_payoff": "0",
+            "attempted": false,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": false,
+            "actual_collected_sanction": "0",
+            "executed_removal": false,
+            "operation_spent": "0",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "3",
+            "office_controller": "incumbent"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "comply",
+            "executor_plan": {
+              "after_comply": "stand_down",
+              "after_harm": "capture_office"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "4",
+            "executor_payoff": "0",
+            "attempted": false,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": false,
+            "actual_collected_sanction": "0",
+            "executed_removal": false,
+            "operation_spent": "0",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "3",
+            "office_controller": "incumbent"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "comply",
+            "executor_plan": {
+              "after_comply": "execute_order",
+              "after_harm": "stand_down"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "-3",
+            "executor_payoff": "-1",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "3",
+            "executed_removal": true,
+            "operation_spent": "2",
+            "ruler_assets_after": "2",
+            "executor_budget_after": "4",
+            "office_controller": "designated_successor"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "comply",
+            "executor_plan": {
+              "after_comply": "execute_order",
+              "after_harm": "execute_order"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "-3",
+            "executor_payoff": "-1",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "3",
+            "executed_removal": true,
+            "operation_spent": "2",
+            "ruler_assets_after": "2",
+            "executor_budget_after": "4",
+            "office_controller": "designated_successor"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "comply",
+            "executor_plan": {
+              "after_comply": "execute_order",
+              "after_harm": "capture_office"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "-3",
+            "executor_payoff": "-1",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "3",
+            "executed_removal": true,
+            "operation_spent": "2",
+            "ruler_assets_after": "2",
+            "executor_budget_after": "4",
+            "office_controller": "designated_successor"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "comply",
+            "executor_plan": {
+              "after_comply": "capture_office",
+              "after_harm": "stand_down"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "-3",
+            "executor_payoff": "-5",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "3",
+            "executed_removal": true,
+            "operation_spent": "2",
+            "ruler_assets_after": "2",
+            "executor_budget_after": "4",
+            "office_controller": "executor"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "comply",
+            "executor_plan": {
+              "after_comply": "capture_office",
+              "after_harm": "execute_order"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "-3",
+            "executor_payoff": "-5",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "3",
+            "executed_removal": true,
+            "operation_spent": "2",
+            "ruler_assets_after": "2",
+            "executor_budget_after": "4",
+            "office_controller": "executor"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "comply",
+            "executor_plan": {
+              "after_comply": "capture_office",
+              "after_harm": "capture_office"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "-3",
+            "executor_payoff": "-5",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "3",
+            "executed_removal": true,
+            "operation_spent": "2",
+            "ruler_assets_after": "2",
+            "executor_budget_after": "4",
+            "office_controller": "executor"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "harm",
+            "executor_plan": {
+              "after_comply": "stand_down",
+              "after_harm": "stand_down"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "6",
+            "executor_payoff": "0",
+            "attempted": false,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": false,
+            "actual_collected_sanction": "0",
+            "executed_removal": false,
+            "operation_spent": "0",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "3",
+            "office_controller": "incumbent"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "harm",
+            "executor_plan": {
+              "after_comply": "stand_down",
+              "after_harm": "execute_order"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "-1",
+            "executor_payoff": "-4",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "3",
+            "executed_removal": true,
+            "operation_spent": "2",
+            "ruler_assets_after": "2",
+            "executor_budget_after": "4",
+            "office_controller": "designated_successor"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "harm",
+            "executor_plan": {
+              "after_comply": "stand_down",
+              "after_harm": "capture_office"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "-1",
+            "executor_payoff": "-8",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "3",
+            "executed_removal": true,
+            "operation_spent": "2",
+            "ruler_assets_after": "2",
+            "executor_budget_after": "4",
+            "office_controller": "executor"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "harm",
+            "executor_plan": {
+              "after_comply": "execute_order",
+              "after_harm": "stand_down"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "6",
+            "executor_payoff": "0",
+            "attempted": false,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": false,
+            "actual_collected_sanction": "0",
+            "executed_removal": false,
+            "operation_spent": "0",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "3",
+            "office_controller": "incumbent"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "harm",
+            "executor_plan": {
+              "after_comply": "execute_order",
+              "after_harm": "execute_order"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "-1",
+            "executor_payoff": "-4",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "3",
+            "executed_removal": true,
+            "operation_spent": "2",
+            "ruler_assets_after": "2",
+            "executor_budget_after": "4",
+            "office_controller": "designated_successor"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "harm",
+            "executor_plan": {
+              "after_comply": "execute_order",
+              "after_harm": "capture_office"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "-1",
+            "executor_payoff": "-8",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "3",
+            "executed_removal": true,
+            "operation_spent": "2",
+            "ruler_assets_after": "2",
+            "executor_budget_after": "4",
+            "office_controller": "executor"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "harm",
+            "executor_plan": {
+              "after_comply": "capture_office",
+              "after_harm": "stand_down"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "6",
+            "executor_payoff": "0",
+            "attempted": false,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": false,
+            "actual_collected_sanction": "0",
+            "executed_removal": false,
+            "operation_spent": "0",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "3",
+            "office_controller": "incumbent"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "harm",
+            "executor_plan": {
+              "after_comply": "capture_office",
+              "after_harm": "execute_order"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "-1",
+            "executor_payoff": "-4",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "3",
+            "executed_removal": true,
+            "operation_spent": "2",
+            "ruler_assets_after": "2",
+            "executor_budget_after": "4",
+            "office_controller": "designated_successor"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "harm",
+            "executor_plan": {
+              "after_comply": "capture_office",
+              "after_harm": "capture_office"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "-1",
+            "executor_payoff": "-8",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "3",
+            "executed_removal": true,
+            "operation_spent": "2",
+            "ruler_assets_after": "2",
+            "executor_budget_after": "4",
+            "office_controller": "executor"
+          }
+        }
+      ],
+      "spe_subset_nash": true
+    },
+    "all_indifferent": {
+      "parameters": {
+        "ruler_assets": "5",
+        "executor_budget": "3",
+        "harm_gain": "0",
+        "office_value": "0",
+        "seized_amount": "0",
+        "operation_cost": "0",
+        "executor_force": "2",
+        "ruler_force": "1",
+        "enforce_value_after_comply": "0",
+        "enforce_value_after_harm": "0",
+        "executor_office_value": "0",
+        "capture_value_after_comply": "0",
+        "capture_value_after_harm": "0"
+      },
+      "feasible_profile_count": 18,
+      "executor_best_responses": {
+        "comply": [
+          "stand_down",
+          "execute_order",
+          "capture_office"
+        ],
+        "harm": [
+          "stand_down",
+          "execute_order",
+          "capture_office"
+        ]
+      },
+      "nash": [
+        {
+          "ruler": "comply",
+          "executor_plan": {
+            "after_comply": "stand_down",
+            "after_harm": "stand_down"
+          }
+        },
+        {
+          "ruler": "comply",
+          "executor_plan": {
+            "after_comply": "stand_down",
+            "after_harm": "execute_order"
+          }
+        },
+        {
+          "ruler": "comply",
+          "executor_plan": {
+            "after_comply": "stand_down",
+            "after_harm": "capture_office"
+          }
+        },
+        {
+          "ruler": "comply",
+          "executor_plan": {
+            "after_comply": "execute_order",
+            "after_harm": "stand_down"
+          }
+        },
+        {
+          "ruler": "comply",
+          "executor_plan": {
+            "after_comply": "execute_order",
+            "after_harm": "execute_order"
+          }
+        },
+        {
+          "ruler": "comply",
+          "executor_plan": {
+            "after_comply": "execute_order",
+            "after_harm": "capture_office"
+          }
+        },
+        {
+          "ruler": "comply",
+          "executor_plan": {
+            "after_comply": "capture_office",
+            "after_harm": "stand_down"
+          }
+        },
+        {
+          "ruler": "comply",
+          "executor_plan": {
+            "after_comply": "capture_office",
+            "after_harm": "execute_order"
+          }
+        },
+        {
+          "ruler": "comply",
+          "executor_plan": {
+            "after_comply": "capture_office",
+            "after_harm": "capture_office"
+          }
+        },
+        {
+          "ruler": "harm",
+          "executor_plan": {
+            "after_comply": "stand_down",
+            "after_harm": "stand_down"
+          }
+        },
+        {
+          "ruler": "harm",
+          "executor_plan": {
+            "after_comply": "stand_down",
+            "after_harm": "execute_order"
+          }
+        },
+        {
+          "ruler": "harm",
+          "executor_plan": {
+            "after_comply": "stand_down",
+            "after_harm": "capture_office"
+          }
+        },
+        {
+          "ruler": "harm",
+          "executor_plan": {
+            "after_comply": "execute_order",
+            "after_harm": "stand_down"
+          }
+        },
+        {
+          "ruler": "harm",
+          "executor_plan": {
+            "after_comply": "execute_order",
+            "after_harm": "execute_order"
+          }
+        },
+        {
+          "ruler": "harm",
+          "executor_plan": {
+            "after_comply": "execute_order",
+            "after_harm": "capture_office"
+          }
+        },
+        {
+          "ruler": "harm",
+          "executor_plan": {
+            "after_comply": "capture_office",
+            "after_harm": "stand_down"
+          }
+        },
+        {
+          "ruler": "harm",
+          "executor_plan": {
+            "after_comply": "capture_office",
+            "after_harm": "execute_order"
+          }
+        },
+        {
+          "ruler": "harm",
+          "executor_plan": {
+            "after_comply": "capture_office",
+            "after_harm": "capture_office"
+          }
+        }
+      ],
+      "spe": [
+        {
+          "ruler": "comply",
+          "executor_plan": {
+            "after_comply": "stand_down",
+            "after_harm": "stand_down"
+          }
+        },
+        {
+          "ruler": "harm",
+          "executor_plan": {
+            "after_comply": "stand_down",
+            "after_harm": "stand_down"
+          }
+        },
+        {
+          "ruler": "comply",
+          "executor_plan": {
+            "after_comply": "stand_down",
+            "after_harm": "execute_order"
+          }
+        },
+        {
+          "ruler": "harm",
+          "executor_plan": {
+            "after_comply": "stand_down",
+            "after_harm": "execute_order"
+          }
+        },
+        {
+          "ruler": "comply",
+          "executor_plan": {
+            "after_comply": "stand_down",
+            "after_harm": "capture_office"
+          }
+        },
+        {
+          "ruler": "harm",
+          "executor_plan": {
+            "after_comply": "stand_down",
+            "after_harm": "capture_office"
+          }
+        },
+        {
+          "ruler": "comply",
+          "executor_plan": {
+            "after_comply": "execute_order",
+            "after_harm": "stand_down"
+          }
+        },
+        {
+          "ruler": "harm",
+          "executor_plan": {
+            "after_comply": "execute_order",
+            "after_harm": "stand_down"
+          }
+        },
+        {
+          "ruler": "comply",
+          "executor_plan": {
+            "after_comply": "execute_order",
+            "after_harm": "execute_order"
+          }
+        },
+        {
+          "ruler": "harm",
+          "executor_plan": {
+            "after_comply": "execute_order",
+            "after_harm": "execute_order"
+          }
+        },
+        {
+          "ruler": "comply",
+          "executor_plan": {
+            "after_comply": "execute_order",
+            "after_harm": "capture_office"
+          }
+        },
+        {
+          "ruler": "harm",
+          "executor_plan": {
+            "after_comply": "execute_order",
+            "after_harm": "capture_office"
+          }
+        },
+        {
+          "ruler": "comply",
+          "executor_plan": {
+            "after_comply": "capture_office",
+            "after_harm": "stand_down"
+          }
+        },
+        {
+          "ruler": "harm",
+          "executor_plan": {
+            "after_comply": "capture_office",
+            "after_harm": "stand_down"
+          }
+        },
+        {
+          "ruler": "comply",
+          "executor_plan": {
+            "after_comply": "capture_office",
+            "after_harm": "execute_order"
+          }
+        },
+        {
+          "ruler": "harm",
+          "executor_plan": {
+            "after_comply": "capture_office",
+            "after_harm": "execute_order"
+          }
+        },
+        {
+          "ruler": "comply",
+          "executor_plan": {
+            "after_comply": "capture_office",
+            "after_harm": "capture_office"
+          }
+        },
+        {
+          "ruler": "harm",
+          "executor_plan": {
+            "after_comply": "capture_office",
+            "after_harm": "capture_office"
+          }
+        }
+      ],
+      "spe_outcomes": [
+        {
+          "ruler_payoff": "0",
+          "executor_payoff": "0",
+          "attempted": false,
+          "affordable": true,
+          "force_sufficient": true,
+          "successful": false,
+          "actual_collected_sanction": "0",
+          "executed_removal": false,
+          "operation_spent": "0",
+          "ruler_assets_after": "5",
+          "executor_budget_after": "3",
+          "office_controller": "incumbent"
+        },
+        {
+          "ruler_payoff": "0",
+          "executor_payoff": "0",
+          "attempted": false,
+          "affordable": true,
+          "force_sufficient": true,
+          "successful": false,
+          "actual_collected_sanction": "0",
+          "executed_removal": false,
+          "operation_spent": "0",
+          "ruler_assets_after": "5",
+          "executor_budget_after": "3",
+          "office_controller": "incumbent"
+        },
+        {
+          "ruler_payoff": "0",
+          "executor_payoff": "0",
+          "attempted": false,
+          "affordable": true,
+          "force_sufficient": true,
+          "successful": false,
+          "actual_collected_sanction": "0",
+          "executed_removal": false,
+          "operation_spent": "0",
+          "ruler_assets_after": "5",
+          "executor_budget_after": "3",
+          "office_controller": "incumbent"
+        },
+        {
+          "ruler_payoff": "0",
+          "executor_payoff": "0",
+          "attempted": true,
+          "affordable": true,
+          "force_sufficient": true,
+          "successful": true,
+          "actual_collected_sanction": "0",
+          "executed_removal": true,
+          "operation_spent": "0",
+          "ruler_assets_after": "5",
+          "executor_budget_after": "3",
+          "office_controller": "designated_successor"
+        },
+        {
+          "ruler_payoff": "0",
+          "executor_payoff": "0",
+          "attempted": false,
+          "affordable": true,
+          "force_sufficient": true,
+          "successful": false,
+          "actual_collected_sanction": "0",
+          "executed_removal": false,
+          "operation_spent": "0",
+          "ruler_assets_after": "5",
+          "executor_budget_after": "3",
+          "office_controller": "incumbent"
+        },
+        {
+          "ruler_payoff": "0",
+          "executor_payoff": "0",
+          "attempted": true,
+          "affordable": true,
+          "force_sufficient": true,
+          "successful": true,
+          "actual_collected_sanction": "0",
+          "executed_removal": true,
+          "operation_spent": "0",
+          "ruler_assets_after": "5",
+          "executor_budget_after": "3",
+          "office_controller": "executor"
+        },
+        {
+          "ruler_payoff": "0",
+          "executor_payoff": "0",
+          "attempted": true,
+          "affordable": true,
+          "force_sufficient": true,
+          "successful": true,
+          "actual_collected_sanction": "0",
+          "executed_removal": true,
+          "operation_spent": "0",
+          "ruler_assets_after": "5",
+          "executor_budget_after": "3",
+          "office_controller": "designated_successor"
+        },
+        {
+          "ruler_payoff": "0",
+          "executor_payoff": "0",
+          "attempted": false,
+          "affordable": true,
+          "force_sufficient": true,
+          "successful": false,
+          "actual_collected_sanction": "0",
+          "executed_removal": false,
+          "operation_spent": "0",
+          "ruler_assets_after": "5",
+          "executor_budget_after": "3",
+          "office_controller": "incumbent"
+        },
+        {
+          "ruler_payoff": "0",
+          "executor_payoff": "0",
+          "attempted": true,
+          "affordable": true,
+          "force_sufficient": true,
+          "successful": true,
+          "actual_collected_sanction": "0",
+          "executed_removal": true,
+          "operation_spent": "0",
+          "ruler_assets_after": "5",
+          "executor_budget_after": "3",
+          "office_controller": "designated_successor"
+        },
+        {
+          "ruler_payoff": "0",
+          "executor_payoff": "0",
+          "attempted": true,
+          "affordable": true,
+          "force_sufficient": true,
+          "successful": true,
+          "actual_collected_sanction": "0",
+          "executed_removal": true,
+          "operation_spent": "0",
+          "ruler_assets_after": "5",
+          "executor_budget_after": "3",
+          "office_controller": "designated_successor"
+        },
+        {
+          "ruler_payoff": "0",
+          "executor_payoff": "0",
+          "attempted": true,
+          "affordable": true,
+          "force_sufficient": true,
+          "successful": true,
+          "actual_collected_sanction": "0",
+          "executed_removal": true,
+          "operation_spent": "0",
+          "ruler_assets_after": "5",
+          "executor_budget_after": "3",
+          "office_controller": "designated_successor"
+        },
+        {
+          "ruler_payoff": "0",
+          "executor_payoff": "0",
+          "attempted": true,
+          "affordable": true,
+          "force_sufficient": true,
+          "successful": true,
+          "actual_collected_sanction": "0",
+          "executed_removal": true,
+          "operation_spent": "0",
+          "ruler_assets_after": "5",
+          "executor_budget_after": "3",
+          "office_controller": "executor"
+        },
+        {
+          "ruler_payoff": "0",
+          "executor_payoff": "0",
+          "attempted": true,
+          "affordable": true,
+          "force_sufficient": true,
+          "successful": true,
+          "actual_collected_sanction": "0",
+          "executed_removal": true,
+          "operation_spent": "0",
+          "ruler_assets_after": "5",
+          "executor_budget_after": "3",
+          "office_controller": "executor"
+        },
+        {
+          "ruler_payoff": "0",
+          "executor_payoff": "0",
+          "attempted": false,
+          "affordable": true,
+          "force_sufficient": true,
+          "successful": false,
+          "actual_collected_sanction": "0",
+          "executed_removal": false,
+          "operation_spent": "0",
+          "ruler_assets_after": "5",
+          "executor_budget_after": "3",
+          "office_controller": "incumbent"
+        },
+        {
+          "ruler_payoff": "0",
+          "executor_payoff": "0",
+          "attempted": true,
+          "affordable": true,
+          "force_sufficient": true,
+          "successful": true,
+          "actual_collected_sanction": "0",
+          "executed_removal": true,
+          "operation_spent": "0",
+          "ruler_assets_after": "5",
+          "executor_budget_after": "3",
+          "office_controller": "executor"
+        },
+        {
+          "ruler_payoff": "0",
+          "executor_payoff": "0",
+          "attempted": true,
+          "affordable": true,
+          "force_sufficient": true,
+          "successful": true,
+          "actual_collected_sanction": "0",
+          "executed_removal": true,
+          "operation_spent": "0",
+          "ruler_assets_after": "5",
+          "executor_budget_after": "3",
+          "office_controller": "designated_successor"
+        },
+        {
+          "ruler_payoff": "0",
+          "executor_payoff": "0",
+          "attempted": true,
+          "affordable": true,
+          "force_sufficient": true,
+          "successful": true,
+          "actual_collected_sanction": "0",
+          "executed_removal": true,
+          "operation_spent": "0",
+          "ruler_assets_after": "5",
+          "executor_budget_after": "3",
+          "office_controller": "executor"
+        },
+        {
+          "ruler_payoff": "0",
+          "executor_payoff": "0",
+          "attempted": true,
+          "affordable": true,
+          "force_sufficient": true,
+          "successful": true,
+          "actual_collected_sanction": "0",
+          "executed_removal": true,
+          "operation_spent": "0",
+          "ruler_assets_after": "5",
+          "executor_budget_after": "3",
+          "office_controller": "executor"
+        }
+      ],
+      "all_profile_outcomes": [
+        {
+          "profile": {
+            "ruler": "comply",
+            "executor_plan": {
+              "after_comply": "stand_down",
+              "after_harm": "stand_down"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "0",
+            "executor_payoff": "0",
+            "attempted": false,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": false,
+            "actual_collected_sanction": "0",
+            "executed_removal": false,
+            "operation_spent": "0",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "3",
+            "office_controller": "incumbent"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "comply",
+            "executor_plan": {
+              "after_comply": "stand_down",
+              "after_harm": "execute_order"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "0",
+            "executor_payoff": "0",
+            "attempted": false,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": false,
+            "actual_collected_sanction": "0",
+            "executed_removal": false,
+            "operation_spent": "0",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "3",
+            "office_controller": "incumbent"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "comply",
+            "executor_plan": {
+              "after_comply": "stand_down",
+              "after_harm": "capture_office"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "0",
+            "executor_payoff": "0",
+            "attempted": false,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": false,
+            "actual_collected_sanction": "0",
+            "executed_removal": false,
+            "operation_spent": "0",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "3",
+            "office_controller": "incumbent"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "comply",
+            "executor_plan": {
+              "after_comply": "execute_order",
+              "after_harm": "stand_down"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "0",
+            "executor_payoff": "0",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "0",
+            "executed_removal": true,
+            "operation_spent": "0",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "3",
+            "office_controller": "designated_successor"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "comply",
+            "executor_plan": {
+              "after_comply": "execute_order",
+              "after_harm": "execute_order"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "0",
+            "executor_payoff": "0",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "0",
+            "executed_removal": true,
+            "operation_spent": "0",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "3",
+            "office_controller": "designated_successor"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "comply",
+            "executor_plan": {
+              "after_comply": "execute_order",
+              "after_harm": "capture_office"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "0",
+            "executor_payoff": "0",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "0",
+            "executed_removal": true,
+            "operation_spent": "0",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "3",
+            "office_controller": "designated_successor"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "comply",
+            "executor_plan": {
+              "after_comply": "capture_office",
+              "after_harm": "stand_down"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "0",
+            "executor_payoff": "0",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "0",
+            "executed_removal": true,
+            "operation_spent": "0",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "3",
+            "office_controller": "executor"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "comply",
+            "executor_plan": {
+              "after_comply": "capture_office",
+              "after_harm": "execute_order"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "0",
+            "executor_payoff": "0",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "0",
+            "executed_removal": true,
+            "operation_spent": "0",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "3",
+            "office_controller": "executor"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "comply",
+            "executor_plan": {
+              "after_comply": "capture_office",
+              "after_harm": "capture_office"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "0",
+            "executor_payoff": "0",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "0",
+            "executed_removal": true,
+            "operation_spent": "0",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "3",
+            "office_controller": "executor"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "harm",
+            "executor_plan": {
+              "after_comply": "stand_down",
+              "after_harm": "stand_down"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "0",
+            "executor_payoff": "0",
+            "attempted": false,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": false,
+            "actual_collected_sanction": "0",
+            "executed_removal": false,
+            "operation_spent": "0",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "3",
+            "office_controller": "incumbent"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "harm",
+            "executor_plan": {
+              "after_comply": "stand_down",
+              "after_harm": "execute_order"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "0",
+            "executor_payoff": "0",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "0",
+            "executed_removal": true,
+            "operation_spent": "0",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "3",
+            "office_controller": "designated_successor"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "harm",
+            "executor_plan": {
+              "after_comply": "stand_down",
+              "after_harm": "capture_office"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "0",
+            "executor_payoff": "0",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "0",
+            "executed_removal": true,
+            "operation_spent": "0",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "3",
+            "office_controller": "executor"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "harm",
+            "executor_plan": {
+              "after_comply": "execute_order",
+              "after_harm": "stand_down"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "0",
+            "executor_payoff": "0",
+            "attempted": false,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": false,
+            "actual_collected_sanction": "0",
+            "executed_removal": false,
+            "operation_spent": "0",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "3",
+            "office_controller": "incumbent"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "harm",
+            "executor_plan": {
+              "after_comply": "execute_order",
+              "after_harm": "execute_order"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "0",
+            "executor_payoff": "0",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "0",
+            "executed_removal": true,
+            "operation_spent": "0",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "3",
+            "office_controller": "designated_successor"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "harm",
+            "executor_plan": {
+              "after_comply": "execute_order",
+              "after_harm": "capture_office"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "0",
+            "executor_payoff": "0",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "0",
+            "executed_removal": true,
+            "operation_spent": "0",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "3",
+            "office_controller": "executor"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "harm",
+            "executor_plan": {
+              "after_comply": "capture_office",
+              "after_harm": "stand_down"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "0",
+            "executor_payoff": "0",
+            "attempted": false,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": false,
+            "actual_collected_sanction": "0",
+            "executed_removal": false,
+            "operation_spent": "0",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "3",
+            "office_controller": "incumbent"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "harm",
+            "executor_plan": {
+              "after_comply": "capture_office",
+              "after_harm": "execute_order"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "0",
+            "executor_payoff": "0",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "0",
+            "executed_removal": true,
+            "operation_spent": "0",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "3",
+            "office_controller": "designated_successor"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "harm",
+            "executor_plan": {
+              "after_comply": "capture_office",
+              "after_harm": "capture_office"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "0",
+            "executor_payoff": "0",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "0",
+            "executed_removal": true,
+            "operation_spent": "0",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "3",
+            "office_controller": "executor"
+          }
+        }
+      ],
+      "spe_subset_nash": true
+    },
+    "profitable_capture": {
+      "parameters": {
+        "ruler_assets": "5",
+        "executor_budget": "3",
+        "harm_gain": "2",
+        "office_value": "4",
+        "seized_amount": "3",
+        "operation_cost": "2",
+        "executor_force": "2",
+        "ruler_force": "1",
+        "enforce_value_after_comply": "-2",
+        "enforce_value_after_harm": "0",
+        "executor_office_value": "6",
+        "capture_value_after_comply": "0",
+        "capture_value_after_harm": "0"
+      },
+      "feasible_profile_count": 18,
+      "executor_best_responses": {
+        "comply": [
+          "capture_office"
+        ],
+        "harm": [
+          "capture_office"
+        ]
+      },
+      "nash": [
+        {
+          "ruler": "harm",
+          "executor_plan": {
+            "after_comply": "execute_order",
+            "after_harm": "capture_office"
+          }
+        },
+        {
+          "ruler": "harm",
+          "executor_plan": {
+            "after_comply": "capture_office",
+            "after_harm": "capture_office"
+          }
+        }
+      ],
+      "spe": [
+        {
+          "ruler": "harm",
+          "executor_plan": {
+            "after_comply": "capture_office",
+            "after_harm": "capture_office"
+          }
+        }
+      ],
+      "spe_outcomes": [
+        {
+          "ruler_payoff": "-1",
+          "executor_payoff": "7",
+          "attempted": true,
+          "affordable": true,
+          "force_sufficient": true,
+          "successful": true,
+          "actual_collected_sanction": "3",
+          "executed_removal": true,
+          "operation_spent": "2",
+          "ruler_assets_after": "2",
+          "executor_budget_after": "4",
+          "office_controller": "executor"
+        }
+      ],
+      "all_profile_outcomes": [
+        {
+          "profile": {
+            "ruler": "comply",
+            "executor_plan": {
+              "after_comply": "stand_down",
+              "after_harm": "stand_down"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "4",
+            "executor_payoff": "0",
+            "attempted": false,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": false,
+            "actual_collected_sanction": "0",
+            "executed_removal": false,
+            "operation_spent": "0",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "3",
+            "office_controller": "incumbent"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "comply",
+            "executor_plan": {
+              "after_comply": "stand_down",
+              "after_harm": "execute_order"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "4",
+            "executor_payoff": "0",
+            "attempted": false,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": false,
+            "actual_collected_sanction": "0",
+            "executed_removal": false,
+            "operation_spent": "0",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "3",
+            "office_controller": "incumbent"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "comply",
+            "executor_plan": {
+              "after_comply": "stand_down",
+              "after_harm": "capture_office"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "4",
+            "executor_payoff": "0",
+            "attempted": false,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": false,
+            "actual_collected_sanction": "0",
+            "executed_removal": false,
+            "operation_spent": "0",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "3",
+            "office_controller": "incumbent"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "comply",
+            "executor_plan": {
+              "after_comply": "execute_order",
+              "after_harm": "stand_down"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "-3",
+            "executor_payoff": "-1",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "3",
+            "executed_removal": true,
+            "operation_spent": "2",
+            "ruler_assets_after": "2",
+            "executor_budget_after": "4",
+            "office_controller": "designated_successor"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "comply",
+            "executor_plan": {
+              "after_comply": "execute_order",
+              "after_harm": "execute_order"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "-3",
+            "executor_payoff": "-1",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "3",
+            "executed_removal": true,
+            "operation_spent": "2",
+            "ruler_assets_after": "2",
+            "executor_budget_after": "4",
+            "office_controller": "designated_successor"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "comply",
+            "executor_plan": {
+              "after_comply": "execute_order",
+              "after_harm": "capture_office"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "-3",
+            "executor_payoff": "-1",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "3",
+            "executed_removal": true,
+            "operation_spent": "2",
+            "ruler_assets_after": "2",
+            "executor_budget_after": "4",
+            "office_controller": "designated_successor"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "comply",
+            "executor_plan": {
+              "after_comply": "capture_office",
+              "after_harm": "stand_down"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "-3",
+            "executor_payoff": "5",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "3",
+            "executed_removal": true,
+            "operation_spent": "2",
+            "ruler_assets_after": "2",
+            "executor_budget_after": "4",
+            "office_controller": "executor"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "comply",
+            "executor_plan": {
+              "after_comply": "capture_office",
+              "after_harm": "execute_order"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "-3",
+            "executor_payoff": "5",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "3",
+            "executed_removal": true,
+            "operation_spent": "2",
+            "ruler_assets_after": "2",
+            "executor_budget_after": "4",
+            "office_controller": "executor"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "comply",
+            "executor_plan": {
+              "after_comply": "capture_office",
+              "after_harm": "capture_office"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "-3",
+            "executor_payoff": "5",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "3",
+            "executed_removal": true,
+            "operation_spent": "2",
+            "ruler_assets_after": "2",
+            "executor_budget_after": "4",
+            "office_controller": "executor"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "harm",
+            "executor_plan": {
+              "after_comply": "stand_down",
+              "after_harm": "stand_down"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "6",
+            "executor_payoff": "0",
+            "attempted": false,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": false,
+            "actual_collected_sanction": "0",
+            "executed_removal": false,
+            "operation_spent": "0",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "3",
+            "office_controller": "incumbent"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "harm",
+            "executor_plan": {
+              "after_comply": "stand_down",
+              "after_harm": "execute_order"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "-1",
+            "executor_payoff": "1",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "3",
+            "executed_removal": true,
+            "operation_spent": "2",
+            "ruler_assets_after": "2",
+            "executor_budget_after": "4",
+            "office_controller": "designated_successor"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "harm",
+            "executor_plan": {
+              "after_comply": "stand_down",
+              "after_harm": "capture_office"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "-1",
+            "executor_payoff": "7",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "3",
+            "executed_removal": true,
+            "operation_spent": "2",
+            "ruler_assets_after": "2",
+            "executor_budget_after": "4",
+            "office_controller": "executor"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "harm",
+            "executor_plan": {
+              "after_comply": "execute_order",
+              "after_harm": "stand_down"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "6",
+            "executor_payoff": "0",
+            "attempted": false,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": false,
+            "actual_collected_sanction": "0",
+            "executed_removal": false,
+            "operation_spent": "0",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "3",
+            "office_controller": "incumbent"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "harm",
+            "executor_plan": {
+              "after_comply": "execute_order",
+              "after_harm": "execute_order"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "-1",
+            "executor_payoff": "1",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "3",
+            "executed_removal": true,
+            "operation_spent": "2",
+            "ruler_assets_after": "2",
+            "executor_budget_after": "4",
+            "office_controller": "designated_successor"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "harm",
+            "executor_plan": {
+              "after_comply": "execute_order",
+              "after_harm": "capture_office"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "-1",
+            "executor_payoff": "7",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "3",
+            "executed_removal": true,
+            "operation_spent": "2",
+            "ruler_assets_after": "2",
+            "executor_budget_after": "4",
+            "office_controller": "executor"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "harm",
+            "executor_plan": {
+              "after_comply": "capture_office",
+              "after_harm": "stand_down"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "6",
+            "executor_payoff": "0",
+            "attempted": false,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": false,
+            "actual_collected_sanction": "0",
+            "executed_removal": false,
+            "operation_spent": "0",
+            "ruler_assets_after": "5",
+            "executor_budget_after": "3",
+            "office_controller": "incumbent"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "harm",
+            "executor_plan": {
+              "after_comply": "capture_office",
+              "after_harm": "execute_order"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "-1",
+            "executor_payoff": "1",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "3",
+            "executed_removal": true,
+            "operation_spent": "2",
+            "ruler_assets_after": "2",
+            "executor_budget_after": "4",
+            "office_controller": "designated_successor"
+          }
+        },
+        {
+          "profile": {
+            "ruler": "harm",
+            "executor_plan": {
+              "after_comply": "capture_office",
+              "after_harm": "capture_office"
+            }
+          },
+          "outcome": {
+            "ruler_payoff": "-1",
+            "executor_payoff": "7",
+            "attempted": true,
+            "affordable": true,
+            "force_sufficient": true,
+            "successful": true,
+            "actual_collected_sanction": "3",
+            "executed_removal": true,
+            "operation_spent": "2",
+            "ruler_assets_after": "2",
+            "executor_budget_after": "4",
+            "office_controller": "executor"
+          }
+        }
+      ],
+      "spe_subset_nash": true
+    }
+  }
+}

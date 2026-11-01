@@ -2,7 +2,7 @@
 
 One current development monorepo for auditable institutional, ecological, evolutionary and game-theoretic simulations.
 
-**Software: 0.24.0. Latest completed historical scientific assay: v0.18.** The restored [integrated society engine](docs/INTEGRATED_SOCIETY.md) remains synthetic research integration, not empirical human calibration or an ESS verdict. Separate empirically anchored components now cover [demography](docs/EMPIRICAL_DEMOGRAPHY.md), [migration/household/income baselines](docs/EMPIRICAL_SOCIETY.md), and [CPS labor transitions](empirical/v22/README.md). These components do not calibrate or replace the integrated society engine's mechanisms. CPS labor states are not joined to ACS households or demographic age states. **Causal whole-society validity remains false.**
+**Software: 0.25.0. Latest completed historical scientific assay: v0.18.** The restored [integrated society engine](docs/INTEGRATED_SOCIETY.md) remains synthetic research integration, not empirical human calibration or an ESS verdict. Separate empirically anchored components now cover [demography](docs/EMPIRICAL_DEMOGRAPHY.md), [migration/household/income baselines](docs/EMPIRICAL_SOCIETY.md), and [CPS labor transitions](empirical/v22/README.md). These components do not calibrate or replace the integrated society engine's mechanisms. CPS labor states are not joined to ACS households or demographic age states. **Causal whole-society validity remains false.**
 
 ## Start here
 
@@ -77,6 +77,16 @@ The [evidence guide](docs/RULER_BIAS_EVIDENCE.md) distinguishes biological kin s
 
 ```sh
 python3 validation/ruler_preferences/run_checks.py --output runs/ruler-preferences.json
+```
+
+## Credible executive enforcement (0.25)
+
+Legal authorization is distinct from actual control. The new [opt-in executive bridge](docs/ENDOGENOUS_EXECUTIVE_ENFORCEMENT.md), enabled with `IntegratedConfig(endogenous_enforcement=True)`, routes both inherited executive-sanction paths through funded executor decisions, while historical defaults remain unchanged. Configure actual existing actors with `world.configure_enforcement(...)`; a flag alone does not supply willing enforcers. Executors may refuse, install a distinct nominee, or seize office themselves. Recorded choices are conditional best responses, not whole-world equilibria.
+
+The [exact subgame](validation/enforcement_game/README.md) separately enumerates pure Nash and subgame-perfect equilibria, including off-path abuse and capture. [Lean scope](docs/CREDIBLE_ENFORCEMENT_FORMAL_SCOPE.md) and [primary evidence](docs/ENDOGENOUS_ENFORCEMENT_EVIDENCE.md) distinguish credible enforcement from assumed lawfulness, societal persistence and evolutionary stability. Taxes, borders, force effectiveness, coalition formation and other listed mechanisms are not all endogenous or empirically calibrated.
+
+```sh
+python3 -m validation.enforcement_game.run_validation
 ```
 
 ## Verify the checkout

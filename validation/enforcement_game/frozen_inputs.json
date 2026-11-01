@@ -1,0 +1,55 @@
+{
+  "schema": "endogenous-enforcement-v2-three-actions",
+  "status": "inputs fixed before solver execution; synthetic structural examples, not calibration",
+  "force_rule": "strict executor_force > ruler_force; ties favor incumbent",
+  "base": {
+    "ruler_assets": "5",
+    "executor_budget": "3",
+    "harm_gain": "2",
+    "office_value": "4",
+    "seized_amount": "3",
+    "operation_cost": "2",
+    "executor_force": "2",
+    "ruler_force": "1",
+    "enforce_value_after_comply": "-2",
+    "enforce_value_after_harm": "0",
+    "executor_office_value": "1",
+    "capture_value_after_comply": "-5",
+    "capture_value_after_harm": "-5"
+  },
+  "cases": {
+    "favorable_strict_spe": {},
+    "noncredible_threat": {
+      "enforce_value_after_harm": "-2"
+    },
+    "force_failure": {
+      "executor_force": "1"
+    },
+    "budget_failure": {
+      "executor_budget": "1"
+    },
+    "abuse_after_compliance": {
+      "enforce_value_after_comply": "0"
+    },
+    "supported_entrenchment": {
+      "enforce_value_after_harm": "-5"
+    },
+    "all_indifferent": {
+      "harm_gain": "0",
+      "office_value": "0",
+      "seized_amount": "0",
+      "operation_cost": "0",
+      "enforce_value_after_comply": "0",
+      "enforce_value_after_harm": "0",
+      "executor_office_value": "0",
+      "capture_value_after_comply": "0",
+      "capture_value_after_harm": "0"
+    },
+    "profitable_capture": {
+      "executor_office_value": "6",
+      "capture_value_after_comply": "0",
+      "capture_value_after_harm": "0"
+    }
+  },
+  "protocol_revision": "Binary prototype was tested first. Three-action inputs fixed before three-action solver execution. Constructed regression examples, not independent empirical holdout."
+}

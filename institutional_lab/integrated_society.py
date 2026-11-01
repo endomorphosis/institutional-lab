@@ -35,12 +35,13 @@ from .recruitment_ecology import RecruitmentConfig
 from .multilevel import REGIMES
 from .conflict import CONFLICT_OUTFLOWS
 from .integrated_ledger import AdapterLedger
+from .enforcement_bridge import EnforcementBridgeMixin
 
 KNOWN_OUTFLOWS = frozenset(CONFLICT_OUTFLOWS) | frozenset((
     'maintenance','effort','monitoring','reproduction','migration','institutional_adoption',
     'diplomacy','political_organization','political_repression','political_transition',
     'social_defense','social_administration','reproductive_capital','reproductive_bonds',
-    'reproductive_reserve','circular_process','governance_activity'))
+    'reproductive_reserve','circular_process','governance_activity','executive_enforcement'))
 
 PHASE_ORDER = ('opening_authority_claims', 'inherited_conflict',
     'circular_production_care_demography', 'learning_and_late_politics',
@@ -70,6 +71,7 @@ class IntegratedConfig(RecruitmentConfig):
     admission_meal_reserve: int = 2
     governance_food: int = 2
     private_opening_finance: bool = True
+    endogenous_enforcement: bool = False
 
     def __post_init__(self):
         super().__post_init__()
@@ -92,12 +94,12 @@ class IntegratedConfig(RecruitmentConfig):
             raise ValueError('only current-funded one-tick admission is supported')
         if type(self.admission_meal_reserve) is not int or self.admission_meal_reserve < 2:
             raise ValueError('admission requires at least a two-food per-person buffer')
-        for name in ('exit_enabled','owner_exit_restriction_enabled','audit_effective','private_opening_finance','individual_stewardship_enabled','public_resource_reserve_enabled'):
+        for name in ('endogenous_enforcement','exit_enabled','owner_exit_restriction_enabled','audit_effective','private_opening_finance','individual_stewardship_enabled','public_resource_reserve_enabled'):
             if type(getattr(self,name)) is not bool:
                 raise ValueError(name+' must be bool')
 
 
-class IntegratedSocietyWorld(FinanceMixin, MigrationMixin, CircularRecruitmentWorld):
+class IntegratedSocietyWorld(EnforcementBridgeMixin, FinanceMixin, MigrationMixin, CircularRecruitmentWorld):
     def __init__(self, seed=0, config=None, regimes=REGIMES, initial_override=None,
                  trait_override=None, social_trait_override=None,
                  reproductive_trait_override=None, technology=None,
@@ -113,6 +115,10 @@ class IntegratedSocietyWorld(FinanceMixin, MigrationMixin, CircularRecruitmentWo
         self.observations = []
         self.pending_removals = {}
         self._office_bans = {}
+        self.enforcement_scenarios = {}
+        self.enforcement_states = [dict(last_tick=-1,actual_controller=None,treasury_custodian=None,
+            legal_removal_target=None,legal_successor=None,dispute="none",capture_count=0,last_allegiance=None) for _ in range(3)]
+        self._enforcement_commitments = set()
         self._authority_tick = 0
         self.harvest_attribution = []
         self._attributed_harvests = set()
@@ -129,13 +135,14 @@ class IntegratedSocietyWorld(FinanceMixin, MigrationMixin, CircularRecruitmentWo
             technology=technology, resource_states=resource_states,
             resource_controller=resource_controller or integrated_controller,
             governance_enabled=True)
+        if config.endogenous_enforcement:self.outflows['executive_enforcement']=0
         self.initialize_claims()
         self._claim_records=tuple(book.slots for book in self.claim_books)
         self.initial_share_totals = [book.denominator_block for book in self.claim_books]
         self._sync_claim_holdings()
         self._integrated_ready = True
         self.initial_integrated_state_hash=hashlib.sha256(json.dumps(exact_json(dict(
-            config=asdict(config),people=[asdict(p) for p in self.people.values()],
+            config={k:v for k,v in asdict(config).items() if k!='endogenous_enforcement' or v},people=[asdict(p) for p in self.people.values()],
             groups=self.groups,societies=self.societies,claims=self.claim_report(),
             resources=[state.report() for state in self.resource_states],
             trait_hashes=[self.initial_trait_hash,self.initial_social_trait_hash,self.initial_reproductive_trait_hash]
@@ -258,6 +265,7 @@ class IntegratedSocietyWorld(FinanceMixin, MigrationMixin, CircularRecruitmentWo
                     society=society,origin_group=row['origin_group'],burden=row['burden'],relief=row['relief'])
 
     def _replacement(self, society, coalition):
+        if self.config.endogenous_enforcement:return False
         if coalition:
             c=self.config
             future={pid:self.people[pid].food for pid in coalition}
@@ -277,12 +285,20 @@ class IntegratedSocietyWorld(FinanceMixin, MigrationMixin, CircularRecruitmentWo
         return super()._replacement(society,coalition)
 
     def _respond(self, society):
+        if self.config.endogenous_enforcement:return []
         if self.societies[society]['controller'] is None:
             self._mevent('political_response_unseated',group=society)
             return []
         return super()._respond(society)
 
     def _choose_controller(self, si, force=False):
+        if self.config.endogenous_enforcement and getattr(self,'_integrated_ready',False):
+            old=self.societies[si]['controller']
+            if old is not None and (not self.people[old].alive or self.people[old].society!=si):
+                self.societies[si]['controller']=None
+            self.enforcement_states[si]['actual_controller']=self.societies[si]['controller']
+            self.enforcement_states[si]['treasury_custodian']=self.societies[si]['controller']
+            return
         super()._choose_controller(si,force)
         if not getattr(self,'_integrated_ready',False):return
         s=self.societies[si]
@@ -294,6 +310,9 @@ class IntegratedSocietyWorld(FinanceMixin, MigrationMixin, CircularRecruitmentWo
 
     def _apply_authority_transitions(self, upcoming_tick):
         self._authority_tick=upcoming_tick
+        if self.config.endogenous_enforcement:
+            for gi in range(len(self.societies)):self._choose_controller(gi)
+            return
         for gi,s in enumerate(self.societies):
             pending=self.pending_removals.get(gi)
             if pending and pending['effective_tick']<=upcoming_tick:
@@ -442,6 +461,8 @@ class IntegratedSocietyWorld(FinanceMixin, MigrationMixin, CircularRecruitmentWo
     def _tax_and_settle(self):
         self._update_claim_succession()
         self._apply_authority_transitions(self.tick)
+        if self.config.endogenous_enforcement:
+            for gi in range(len(self.societies)):self._enforcement_round(gi)
         for gi,book in enumerate(self.claim_books):
             if self._last_settlement_tick.get(gi)==self.tick:raise RuntimeError('duplicate integrated settlement')
             self._last_settlement_tick[gi]=self.tick
@@ -449,6 +470,10 @@ class IntegratedSocietyWorld(FinanceMixin, MigrationMixin, CircularRecruitmentWo
                 self._mevent('cash_settlement_skipped',group=gi,reason='unfunded_governance');continue
             for p in self.living(group=gi,adult=True):
                 amount=min(self.config.private_tax_per_adult,max(0,p.food-2))
+                if self.config.endogenous_enforcement:
+                    self._mevent('tax_collectability_assumption',group=gi,pid=p.pid,
+                        assessed=self.config.private_tax_per_adult,collectible_surplus=amount,collected=amount,
+                        endogenous_enforcement=False,scope='conditional automatic tax technology; not solved coercive collection')
                 if amount:
                     p.food-=amount;self.societies[gi]['bank']+=amount
                     self.adapter_ledger.record(self.event_tick,f'person:{p.pid}',f'bank:{gi}',amount,'explicit_private_tax')
@@ -569,6 +594,15 @@ class IntegratedSocietyWorld(FinanceMixin, MigrationMixin, CircularRecruitmentWo
         if set(self.outflows)-KNOWN_OUTFLOWS or any(type(x) is not int or x<0 for x in self.outflows.values()):
             raise RuntimeError('unclassified or invalid real food outflow')
         self.check_claims()
+        if self.config.endogenous_enforcement:
+            events=[e for e in self.mechanism_events if e['event']=='executive_enforcement']
+            if sum(e['operation_spent'] for e in events)!=self.outflows['executive_enforcement']:
+                raise RuntimeError('executive enforcement operation ledger mismatch')
+            used=[]
+            for event in events:
+                if event['attempted']:used.append((event['tick'],event['executor']))
+            if len(used)!=len(set(used)):
+                raise RuntimeError('executive enforcement capacity committed twice')
         if tuple(book.slots for book in self.claim_books)!=self._claim_records:
             raise RuntimeError('unaudited claim ownership change')
         for book in self.claim_books:
@@ -596,6 +630,11 @@ class IntegratedSocietyWorld(FinanceMixin, MigrationMixin, CircularRecruitmentWo
                 labor='disjoint production shifts; one separate bounded abstract political round per society per tick',
                 ledger='native inherited physical/trait ledgers plus exact adapter-only journal scopes; no synthesized legacy receipts',
                 fidelity='conditional synthetic mechanism coverage, not empirical human validation'))
+        if not self.config.endogenous_enforcement:
+            result.get('config',{}).pop('endogenous_enforcement',None)
+        if self.config.endogenous_enforcement:
+            result['executive_enforcement']=self.enforcement_report()
+            result['integrated_contract']['authority']='legal removal claim distinct from actual control; executive transfer only from chosen funded coercion; unresolved vacancies persist'
         return exact_json(result)
 
 

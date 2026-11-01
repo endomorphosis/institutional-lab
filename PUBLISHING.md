@@ -12,7 +12,7 @@ The current delivery is directly browsable source, not a new collection of relea
 
 Use an already authenticated Git environment or command-scoped GitHub CLI credential helper. Never put tokens in URLs, source, shell history or repository files. No credentials are included in these instructions.
 
-The consolidation preserves Git history and frozen reference workspaces. The current software version is 0.24.0; historical scientific claims remain version-specific. The separate demographic/migration/household/income and CPS labor components are not integrated society calibration. CPS is not joined to ACS households or demographic age states; causal whole-society validity remains false. Keep all unfavorable benchmarks and source-integrity limitations visible. Do not rewrite old results or claim that a packaging change reran a scientific assay.
+The consolidation preserves Git history and frozen reference workspaces. The current software version is 0.25.0; historical scientific claims remain version-specific. The separate demographic/migration/household/income and CPS labor components are not integrated society calibration. CPS is not joined to ACS households or demographic age states; causal whole-society validity remains false. Keep all unfavorable benchmarks and source-integrity limitations visible. Do not rewrite old results or claim that a packaging change reran a scientific assay.
 
 ## CI and data
 
