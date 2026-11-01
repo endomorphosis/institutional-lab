@@ -1,0 +1,223 @@
+{
+  "artifact_sha256": {
+    "capacity_reproduced.json": "fa2671f343f04eed51282bc7bd67db8dda17d7f80b318d607c435c0e310bfced",
+    "institutional_lab-0.23.0-py3-none-any.whl": "a090d5b9f88eebfc267f27a13cd2a71c1f9f44cd3d4e8f2b1eabcb9071deaaf4",
+    "scenario_results_reproduced.json": "a2c8395c22f69662180b6cda3d1caae1997959066a50a4d34b91675e61bf517c"
+  },
+  "blockers": [],
+  "commands": [
+    {
+      "command": "make check",
+      "elapsed_seconds": 207.046,
+      "exit_code": 0,
+      "name": "make_check"
+    },
+    {
+      "command": "python3 -m unittest discover -s tools -p test_publish_release_assets.py -v",
+      "elapsed_seconds": 0.133,
+      "exit_code": 0,
+      "name": "publish_tools"
+    },
+    {
+      "command": "python3 empirical/v20/source_data.py",
+      "elapsed_seconds": 0.092,
+      "exit_code": 0,
+      "name": "v20_provenance"
+    },
+    {
+      "command": "python3 -c 'from empirical.v21.ingest import build_targets, _load_target; import json; print(json.dumps({n: _load_target(n) == v for n,v in build_targets().items()}))' ",
+      "elapsed_seconds": 0.065,
+      "exit_code": 0,
+      "name": "v21_provenance"
+    },
+    {
+      "command": "python3 empirical/v21/pums/verify.py",
+      "elapsed_seconds": 0.048,
+      "exit_code": 0,
+      "name": "v21_pums"
+    },
+    {
+      "command": "python3 empirical/v22/fetch_sources.py --verify",
+      "elapsed_seconds": 0.052,
+      "exit_code": 0,
+      "name": "v22_provenance"
+    },
+    {
+      "command": "python3 empirical/v23/ingest.py --verify",
+      "elapsed_seconds": 0.03,
+      "exit_code": 0,
+      "name": "v23_provenance"
+    },
+    {
+      "command": "python3 -m institutional_lab.empirical_exit_capacity --output /workspace/scratch/f3c063132eda/full_validation_v23/capacity_reproduced.json",
+      "elapsed_seconds": 0.038,
+      "exit_code": 0,
+      "name": "v23_capacity"
+    },
+    {
+      "command": "python3 validation/empirical_exit/run_checks.py --output /workspace/scratch/f3c063132eda/full_validation_v23/scenario_results_reproduced.json",
+      "elapsed_seconds": 0.084,
+      "exit_code": 0,
+      "name": "v23_assay"
+    },
+    {
+      "command": "python3 -c 'import json,pathlib; a=json.loads(pathlib.Path(\"validation/empirical_exit/scenario_results.json\").read_text()); b=json.loads(pathlib.Path(\"/workspace/scratch/f3c063132eda/full_validation_v23/scenario_results_reproduced.json\").read_text()); assert a==b; print(\"Retained assay exactly reproduced\")' ",
+      "elapsed_seconds": 0.035,
+      "exit_code": 0,
+      "name": "v23_assay_compare"
+    },
+    {
+      "command": "python3 -c 'import pathlib,json; import validation.empirical_demography.run_acceptance as m; m.OUT=pathlib.Path(\"/workspace/scratch/f3c063132eda/full_validation_v23/acceptance_demography\"); m.OUT.mkdir(); r=m.run(); print(json.dumps(r,indent=2))' ",
+      "elapsed_seconds": 7.284,
+      "exit_code": 0,
+      "name": "v20_v22_acceptance_demography"
+    },
+    {
+      "command": "python3 -c 'import pathlib,json; import validation.empirical_society.run_checks as m; m.OUT=pathlib.Path(\"/workspace/scratch/f3c063132eda/full_validation_v23/acceptance_society\"); m.OUT.mkdir(); r=m.run(); print(json.dumps(r,indent=2))' ",
+      "elapsed_seconds": 3.908,
+      "exit_code": 0,
+      "name": "v20_v22_acceptance_society"
+    },
+    {
+      "command": "python3 -c 'import pathlib,json; import validation.empirical_labor.run_checks as m; m.OUT=pathlib.Path(\"/workspace/scratch/f3c063132eda/full_validation_v23/acceptance_labor\"); m.OUT.mkdir(); r=m.run(); print(json.dumps(r,indent=2))' ",
+      "elapsed_seconds": 0.08,
+      "exit_code": 0,
+      "name": "v20_v22_acceptance_labor"
+    },
+    {
+      "command": "python3 -m pip wheel --no-build-isolation --no-deps --no-index --wheel-dir /workspace/scratch/f3c063132eda/full_validation_v23/wheels .",
+      "elapsed_seconds": 0.786,
+      "exit_code": 0,
+      "name": "wheel_build"
+    },
+    {
+      "command": "python3 -c 'import pathlib,zipfile; p=next(pathlib.Path(\"/workspace/scratch/f3c063132eda/full_validation_v23/wheels\").glob(\"*.whl\")); zipfile.ZipFile(p).extractall(\"/workspace/scratch/f3c063132eda/full_validation_v23/wheel_unpacked\")' && cd /workspace/scratch/f3c063132eda/full_validation_v23 && PYTHONPATH=/workspace/scratch/f3c063132eda/full_validation_v23/wheel_unpacked python3 -c 'import pathlib; import institutional_lab, institutional_lab.empirical_exit_capacity, institutional_lab.empirical_exit_game; print(institutional_lab.__version__); from institutional_lab.empirical_exit_capacity import load_capacity_profile, capacity_bounds; profile=load_capacity_profile(pathlib.Path(\"/workspace/scratch/f3c063132eda/full_validation_v23/checkout/empirical/v23/capacity_profile.json\")); print(capacity_bounds(profile,500)); from institutional_lab.cli import main; import sys; sys.argv=[\"institutional-lab\",\"capabilities\"]; main()' ",
+      "elapsed_seconds": 0.12,
+      "exit_code": 0,
+      "name": "wheel_smoke"
+    }
+  ],
+  "completed_utc": "2026-11-01T20:35:33.128946+00:00",
+  "credentials_or_github_used": false,
+  "empirical": {
+    "unfavorable_comparisons_retained": true,
+    "v20_v22_numerical_acceptance": "PASS",
+    "v23_assay_receipt_exact_semantic_reproduction": true,
+    "v23_capacity_receipt_exact_semantic_reproduction": true,
+    "v23_fixed_classifications": {
+      "ample_feasible_exit": "strict_restraint",
+      "capacity_limited": "strict_extraction",
+      "departure_blocked": "strict_extraction",
+      "positive_exit_low_foregone_value": "strict_extraction"
+    },
+    "v23_fixed_scenarios": 4,
+    "v23_sensitivity_cases": 80,
+    "whole_society_validated": false
+  },
+  "exclusions_and_scientific_limits": [
+    "No political Puffer training, RL experiments, or political simulator coupling.",
+    "No historical scientific assays/recovery experiments rerun beyond published make-check unit tests.",
+    "No upstream downloads or omitted raw PUMS archive re-extraction; local hashes establish snapshot consistency, not government authentication.",
+    "SHED data is a manual table transcription, not downloaded HTML or survey microdata; grouped rounding bounds are not survey confidence intervals.",
+    "No measured migration costs, willingness, lawful admission, destination joint allocation, baseline staying, behavioral response, or net owner contributions calibrated by this release.",
+    "Conditional Lean claims and scenario reproduction do not prove empirical transfer, Python/Lean refinement, whole-program correctness, ESS, real-regime rankings, or whole-society validity.",
+    "Wheel smoke does not claim self-contained empirical CLI execution or bundled empirical datasets."
+  ],
+  "execution": "Byte-identical tracked-file snapshot outside original repository; source checkout not mutated. Generated builds/logs only in disposable snapshot and validation directory.",
+  "lean": {
+    "all_regressions_pass": true,
+    "allowed_standard_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axiom_escape_guards_pass": true,
+    "exact_arithmetic_checks": 11027,
+    "formal_boundary_audited_theorems": 37,
+    "installation_performed": false,
+    "main_audited_theorems": 397,
+    "toolchain_provenance": "../full_validation_20261101/toolchain_provenance.json",
+    "total_audited_theorems": 434,
+    "v23_new_audited_theorems": 16,
+    "v23_regressions": 10,
+    "version": "4.19.0"
+  },
+  "log_sha256": {
+    "make_check.log": "758478ba3e3a917051ed4a925a49174c1b43ca4d9f2eb085ff950d515c632a39",
+    "optimized_v23.log": "f638b8a912aaaf0a22f0d693f77587caf02b40096258e102d03e136a23a339c7",
+    "publish_tools.log": "8edfd0dbe8d8a8219d21c3db46b93f701a6def7b87ec5950e33a39d970a44a2d",
+    "v20_provenance.log": "6d30a6be7cc31bc4bde0198c17b7c9427aacd5147cecdae174467ad0762c4318",
+    "v20_v22_acceptance_demography.log": "654f270f1195bf0a683020800aeb68572696ec0e64d30242072eb1947ce70c32",
+    "v20_v22_acceptance_labor.log": "3457306bc7fa71d8c9395e23d0c5fe079ce2f4e201dec4e4351c3589db62c94f",
+    "v20_v22_acceptance_society.log": "aacebd5e4192e76da11a6abf1507d77ca3ce610dba07753b6d98e6c35469f0f0",
+    "v21_provenance.log": "aff40d3a253798d52a8b441cffb0baef02b2bc31a6e51b8d08b18129ebe8617d",
+    "v21_pums.log": "d9fb4f3e02021a1faa29a6330bfd175ab1964772c8084be319ee82bd55a40742",
+    "v22_provenance.log": "101c73d24277c91f6bb68dd6e9a9fa644b38858c0551dc6d5e95e8e39a3e4e5a",
+    "v23_assay.log": "1ecf9d1a085196d91f97be5d270e8b9cc7831f5bffe0cbd788023d1326a8f9ff",
+    "v23_assay_compare.log": "f0808955b46dd9977d5bf8b4bf085d6e4dc05cbf173135ec19bfdaa9fda504dc",
+    "v23_capacity.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "v23_provenance.log": "80020cd81fe74672e8179a3e950e5105cad01327de557bf5f979979776e903f6",
+    "wheel_build.log": "4402be0c4d2db09d3daf2687b8da948319c277acde571feff508bbdf3cdf173a",
+    "wheel_smoke.log": "b10e5ac8fbaec141f9e2f6d705a88ecf1efbff32923635eea141e88be8a1f825"
+  },
+  "native": {
+    "multistep_differential_cases": 500,
+    "one_tick_differential_cases": 169,
+    "rejections": 39,
+    "resets": 57,
+    "sanitized_smoke": "PASS"
+  },
+  "packaging": {
+    "build": "pip wheel --no-build-isolation --no-deps --no-index",
+    "empirical_cli_scope": "Source-checkout only: wheel does not include empirical input trees or verifier modules",
+    "smoke": "Isolated extracted-wheel imports, capabilities CLI, capacity calculation using explicitly supplied profile",
+    "software_installed": false,
+    "wheel": "wheels/institutional_lab-0.23.0-py3-none-any.whl"
+  },
+  "permission_denials": [],
+  "provenance": {
+    "upstream_downloads_performed": false,
+    "v20_source_and_normalized_extraction": "PASS",
+    "v21_retained_pums": "PASS",
+    "v21_source_and_four_derived_targets": "PASS",
+    "v22_source_and_derived_csv": "PASS",
+    "v23_manual_transcript_hashes_and_deterministic_profile": "PASS"
+  },
+  "python": {
+    "delta_from_v022": 38,
+    "errors": 0,
+    "failures": 0,
+    "identity_basis": "Defining source filepath + unittest ID; full inventories retained, no overlap across suites",
+    "make_check_suite_counts": [
+      1263,
+      39,
+      6,
+      5,
+      16,
+      10,
+      12
+    ],
+    "make_check_unique": 1351,
+    "native_and_arithmetic_checks_counted_as_python_tests": false,
+    "optimized_counted_again": false,
+    "optimized_v23_reruns": 38,
+    "publishing_tools_unique": 9,
+    "skipped": 0,
+    "total_unique": 1360
+  },
+  "schema": "institutional-lab/release-validation/v1",
+  "source": {
+    "commit": "54f1a04b0045271919ba19cb33c4bb3a463dd6c8",
+    "file_count": 4588,
+    "git_tree": "1fdf80ff21624cf8d4a9564de86de34bebc45194",
+    "source_manifest_sha256": "294ee02f5488426d74353cde7232b18df3672190396ed6e00bf4102b068a2c43",
+    "status": ""
+  },
+  "source_after": {
+    "commit_after": "54f1a04b0045271919ba19cb33c4bb3a463dd6c8",
+    "status_after": "",
+    "tracked_bytes_unchanged": true
+  },
+  "status": "PASS",
+  "version": "0.23.0"
+}
