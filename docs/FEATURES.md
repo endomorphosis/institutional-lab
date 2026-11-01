@@ -1,6 +1,10 @@
+# Ruler preference component 0.24
+
+Current release: **0.24.0**. `ruler-preference-frontier` adds conditional exact utility comparisons and Lean incentive limits. Private, kin, favored-group and competitive terms are hypothetical behavioral parameters, not empirically estimated biological traits. Owner/executive exposure and removal costs are separate. Exit can reverse the expected incentive under explicitly exit-dependent preferences. See the [model](RULER_PREFERENCE_FRONTIER.md), [formal scope](BIASED_RULER_FORMAL_SCOPE.md), and [primary evidence](RULER_BIAS_EVIDENCE.md).
+
 # Empirical exit-discipline component 0.23
 
-Current release: **0.23.0**. The `empirical-exit-discipline` capability combines measured adult emergency-savings bounds with explicitly hypothetical relocation/response assumptions, an exact three-jurisdiction incentive assay and conditional Lean bounds. It is not measured household mobility, whole-society calibration, a political PufferLib agent or proof of Yarvin's overall thesis. See the [protocol](v23/EXIT_DISCIPLINE_PROTOCOL.md) and [formal scope](EXIT_DISCIPLINE_FORMAL_SCOPE.md).
+That release: **0.23.0**. The `empirical-exit-discipline` capability combines measured adult emergency-savings bounds with explicitly hypothetical relocation/response assumptions, an exact three-jurisdiction incentive assay and conditional Lean bounds. It is not measured household mobility, whole-society calibration, a political PufferLib agent or proof of Yarvin's overall thesis. See the [protocol](v23/EXIT_DISCIPLINE_PROTOCOL.md) and [formal scope](EXIT_DISCIPLINE_FORMAL_SCOPE.md).
 
 # Empirical components 0.21–0.22 update
 

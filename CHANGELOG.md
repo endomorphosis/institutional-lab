@@ -1,3 +1,11 @@
+# 0.24.0 — conditional ruler-preference thresholds and limits
+
+- Add exact fractional owner/executive exposure, signed exit losses, disjoint private/social/competitive utility increments, sanctions, interval envelopes and tie-aware incentive thresholds.
+- Add a bounded-preference sufficient guarantee and a finite-deterrence no-uniform-guarantee result with explicit utility normalization and feasible-action assumptions.
+- Add affine exit-feedback cases: when a controller's benefit from departure exceeds internalized lost value, additional exit can strengthen the harmful-action incentive. This is a stipulated preference mechanism, not measured group behavior.
+- Add audited Lean statements and regression witnesses; distinguish kin-selection fitness, tag assortment, social preferences and fiscal payoffs. Preserve all v23 source data and earlier adverse benchmarks.
+- No new empirical preference estimates, causal regime ranking, full-game equilibrium proof, or political PufferLib training.
+
 # 0.23.0 — measured savings constraints and conditional exit discipline
 
 - Add official SHED 2024 adult emergency-savings categories with exact bounds respecting published rounding and an open upper tail; no normalization or invented microdata.

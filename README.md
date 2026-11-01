@@ -2,7 +2,7 @@
 
 One current development monorepo for auditable institutional, ecological, evolutionary and game-theoretic simulations.
 
-**Software: 0.23.0. Latest completed historical scientific assay: v0.18.** The restored [integrated society engine](docs/INTEGRATED_SOCIETY.md) remains synthetic research integration, not empirical human calibration or an ESS verdict. Separate empirically anchored components now cover [demography](docs/EMPIRICAL_DEMOGRAPHY.md), [migration/household/income baselines](docs/EMPIRICAL_SOCIETY.md), and [CPS labor transitions](empirical/v22/README.md). These components do not calibrate or replace the integrated society engine's mechanisms. CPS labor states are not joined to ACS households or demographic age states. **Causal whole-society validity remains false.**
+**Software: 0.24.0. Latest completed historical scientific assay: v0.18.** The restored [integrated society engine](docs/INTEGRATED_SOCIETY.md) remains synthetic research integration, not empirical human calibration or an ESS verdict. Separate empirically anchored components now cover [demography](docs/EMPIRICAL_DEMOGRAPHY.md), [migration/household/income baselines](docs/EMPIRICAL_SOCIETY.md), and [CPS labor transitions](empirical/v22/README.md). These components do not calibrate or replace the integrated society engine's mechanisms. CPS labor states are not joined to ACS households or demographic age states. **Causal whole-society validity remains false.**
 
 ## Start here
 
@@ -67,6 +67,16 @@ The [v23 protocol](docs/v23/EXIT_DISCIPLINE_PROTOCOL.md) tests a narrow conditio
 ```sh
 python3 -m empirical.v23.ingest --verify
 python3 validation/empirical_exit/run_checks.py --help
+```
+
+## Ruler-preference frontier (0.24)
+
+The [exact preference model](docs/RULER_PREFERENCE_FRONTIER.md) extends exit discipline with the decision-maker's financial exposure, separate private/social/competitive benefits and governance penalties. A [Lean module](docs/BIASED_RULER_FORMAL_SCOPE.md) proves conditional thresholds, bounded-preference guarantees, finite-deterrence limits and exit-feedback reversal. These are two-action incentive results, not a proof that every monarchy fails or a full repeated-game equilibrium analysis.
+
+The [evidence guide](docs/RULER_BIAS_EVIDENCE.md) distinguishes biological kin selection and greenbeards from hypothesized social preferences, and shareholder control from hired executives. No preference coefficients are estimated from SHED or ethnic labels. Existing empirical records remain unchanged.
+
+```sh
+python3 validation/ruler_preferences/run_checks.py --output runs/ruler-preferences.json
 ```
 
 ## Verify the checkout

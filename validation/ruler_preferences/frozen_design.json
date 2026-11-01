@@ -1,0 +1,69 @@
+{
+  "schema": "institutional-lab/ruler-preference-design/v1",
+  "protocol": "Fixed before execution; illustrative exact scenarios, not measured preferences, prevalence, training, or fitted weights.",
+  "alphas": [
+    "0",
+    "1/10",
+    "1"
+  ],
+  "additional_private_benefits": [
+    "-100",
+    "0",
+    "36",
+    "39",
+    "100",
+    "360",
+    "390",
+    "400",
+    "1000"
+  ],
+  "exit_scenarios": [
+    "ample_feasible_exit",
+    "departure_blocked",
+    "capacity_limited",
+    "positive_exit_low_foregone_value"
+  ],
+  "other_increment_components": "zero",
+  "sanction": "0",
+  "interval_domain": "Cartesian product assumed for this constructed scenario, not empirically identified",
+  "frozen_before_grid_execution_utc": "2026-11-01T21:08:02Z",
+  "exit_feedback_extension_frozen_utc": "2026-11-01T21:09:14Z",
+  "exit_feedback_cases": [
+    {
+      "alpha": "1",
+      "gain": "1000",
+      "private": "0",
+      "sanction": "0",
+      "net_value_per_exit": "2",
+      "benefit_per_exit": "1",
+      "mass": [
+        "0",
+        "1000"
+      ]
+    },
+    {
+      "alpha": "1",
+      "gain": "1000",
+      "private": "0",
+      "sanction": "0",
+      "net_value_per_exit": "2",
+      "benefit_per_exit": "2",
+      "mass": [
+        "0",
+        "1000"
+      ]
+    },
+    {
+      "alpha": "1",
+      "gain": "1000",
+      "private": "0",
+      "sanction": "0",
+      "net_value_per_exit": "2",
+      "benefit_per_exit": "3",
+      "mass": [
+        "0",
+        "1000"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+import BiasedRuler
+#print axioms BiasedRuler.deviation_eq_benefit_sub_deterrent
+#print axioms BiasedRuler.restraint_iff
+#print axioms BiasedRuler.strict_harm_iff
+#print axioms BiasedRuler.tie_iff
+#print axioms BiasedRuler.strict_restraint_iff
+#print axioms BiasedRuler.robust_restraint_iff
+#print axioms BiasedRuler.bounded_deterrence_no_uniform_guarantee
+#print axioms BiasedRuler.actor_family_no_uniform_guarantee
+#print axioms BiasedRuler.exit_change_iff
+#print axioms BiasedRuler.exit_feedback_bridge
+#print axioms BiasedRuler.exit_feedback_strict_reversal
+#print axioms BiasedRuler.no_exit_mass_can_deter
+#print axioms BiasedRuler.bounded_continuation_cannot_deter
+#print axioms BiasedRuler.sequential_restraint_necessary
+#print axioms BiasedRuler.profitable_deviation_not_best_response
+#print axioms BiasedRuler.principal_agent_disagreement
+#print axioms BiasedRuler.unwanted_exit_counterexample
+#print axioms BiasedRuler.zero_exposure_exit_irrelevant
+#print axioms BiasedRuler.financial_only_bridge

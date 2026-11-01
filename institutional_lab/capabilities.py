@@ -69,6 +69,9 @@ _FEATURES = [
     _feature("empirical-exit-discipline", "0.23", "Savings-capacity bounds and conditional three-jurisdiction exit discipline",
              ["institutional_lab.empirical_exit_capacity", "institutional_lab.empirical_exit_game"], "empirical-components",
              "SHED adult emergency-savings capacity bounds plus explicit relocation/response scenarios. Not measured migration, household liquidity, or a fitted causal regime effect. Unknown response permits zero exit; Lean proves conditional finite-resident incentive bounds, not refinement of the expected-mass runtime."),
+    _feature("ruler-preference-frontier", "0.24", "Conditional private and social preference incentive limits",
+             ["institutional_lab.ruler_preferences"], "empirical-components",
+             "Exact owner/executive exposure thresholds, bounded-preference guarantees and finite-deterrence limits; preferences are structural, not fitted biological or ethnic traits. Exit-dependent utility may reverse discipline. No whole-society validity or equilibrium-refinement claim."),
 ]
 
 _BUNDLES = [
@@ -130,6 +133,8 @@ _COMPONENTS = [
          scope="Historical resource-envelope harness reference; not automatically an active port or a new study. Consult history inventory for its restored location/status."),
     dict(id="exit-discipline-source-workspace", introduced_in="0.23", paths=["empirical/v23/manifest.json", "empirical/v23/README.md", "docs/v23/EXIT_DISCIPLINE_PROTOCOL.md", "lean/ExitDiscipline.lean"],
          scope="Transparent official-table transcription, rounding bounds, frozen scenario witnesses and sensitivity grid. Source hash integrity is not transcription verification. No political PufferLib training or whole-society validation."),
+    dict(id="ruler-preference-formal-workspace", introduced_in="0.24", paths=["lean/BiasedRuler.lean", "docs/BIASED_RULER_FORMAL_SCOPE.md", "docs/RULER_PREFERENCE_FRONTIER.md", "docs/RULER_BIAS_EVIDENCE.md"],
+         scope="Conditional exact utility comparisons and audited Lean lemmas; an application of established incentive/agency logic, not a newly identified universal biological impossibility result."),
 ]
 
 
