@@ -1,0 +1,53 @@
+{
+  "authoritative_aggregate_log": "make_check_with_lean.log",
+  "aggregate_status": "PASS",
+  "collection_unique_current_tests": 1225,
+  "extra_independent_publish_tools_tests": 9,
+  "expected_make_check_unique_python_tests": 1313,
+  "expected_total_unique_python_tests": 1322,
+  "cli_tests_subset": 51,
+  "recovered_empirical_demography_cli_subset": 12,
+  "source_verification": "v20 source+normalized extraction, v21 targets, v21 PUMS retained artifacts, v22 source+derived CSV all pass offline",
+  "acceptance": "v20/v21/v22 numerical provenance and reproducibility pass; unfavorable comparisons retained; whole_society_validated=false",
+  "native": "sanitized smoke,169 one-tick differential,500 multistep differential(57 resets39 rejections) pass",
+  "lean": "4.19.0;381 main+37 formal-boundary audited theorem entries, all regressions/guards pass;11027 exact arithmetic checks pass",
+  "inventory": "4566 tracked files,0 missing; capabilities0.22.0",
+  "exclusions": [
+    "No historical scientific assays or recovery experiments rerun beyond published make-check unit tests.",
+    "No fresh empirical upstream re-download; retained source bytes verified offline.",
+    "No omitted large raw PUMS archive re-extraction.",
+    "No empirical predictive success, whole-society calibration, or whole-program formal proof claimed.",
+    "Superseded make_check.log and make_check_final.log runs interrupted; make_check_before_byte_repair.log contains pre-restoration transport errors, not final validation."
+  ],
+  "resolved_issue": "Seven retained empirical text snapshot files transported with CRLF loss; parent restored original hash-matching bytes. No source manifests weakened.",
+  "notes": "Count repeated CLI/formal/rerun tests once; native differential cases and11027 arithmetic checks not Python unittest counts.",
+  "source_commit": "9bd687f78f10bb6253bf285340766d42276af8db",
+  "source_tree": "cd36e9ee7fbe8b17532cc52cf6c56e8940952c05",
+  "aggregate_exit": 0,
+  "make_check_suite_test_counts": [
+    1225,
+    39,
+    6,
+    5,
+    16,
+    10,
+    12
+  ],
+  "make_check_unique_python_tests": 1313,
+  "total_unique_python_tests": 1322,
+  "source_checkout_clean": true,
+  "log_sha256": "e3d5f1a3b9f7e0060e8f16726b5babc2cb28d92b224219d7542ad56848ce7f21",
+  "historical_hash_verification": {
+    "v15_source_hashes": 47,
+    "v15_descriptors": 160,
+    "v15_restored_archive_members": 51,
+    "v17_payload_files": 1880,
+    "v18_source_graphs": [
+      74,
+      14,
+      10
+    ],
+    "v18_independent_audit_seal_files": 81
+  },
+  "validation_receipt_only_commit": "This receipt and its log are added after validating source_commit; no executable source changed."
+}
