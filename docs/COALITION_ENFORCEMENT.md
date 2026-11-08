@@ -95,3 +95,97 @@ Two force-3, cost-3 actors face incumbent force 2. Harm-state lawful/capture val
 ## Remaining boundaries
 
 This extension solves a bounded participation problem, not formation of arbitrary organizations. It excludes actor recruitment, weapons production, force investment, side payments, binding future promises, mixed-equilibrium selection, bargaining over nominees, endogenous information and endogenous tax collection. It retains scenario-selected combat technology and preferences. A selected pure equilibrium is not necessarily unique, coalition-proof, efficient, democratically legitimate, empirically likely or evolutionarily stable. These controls establish executable conditional possibilities and resource-accounted transitions—not a universal verdict on real institutional arrangements.
+
+## Finite-horizon all-pure path exploration
+
+The opt-in `institutional_lab.coalition_paths` API removes the least/most
+coordination selection from the explored decisions without changing ordinary
+`w.step()` behavior:
+
+```python
+from institutional_lab.coalition_paths import (
+    enumerate_equilibrium_paths, replay_equilibrium_path,
+)
+
+# w is an initialized world at a completed tick boundary, with one or more
+# configure_security_coalition calls. The supplied world is not advanced.
+result = enumerate_equilibrium_paths(w, ticks=4, max_replays=1000, max_paths=100)
+for path in result['paths']:
+    assert path == replay_equilibrium_path(w, 4, path['choices'])
+```
+
+The supported input is an unmodified `IntegratedSocietyWorld` using the built-in
+`integrated_controller`. Custom resource controllers, top-level world instance callbacks and
+world subclasses are rejected before execution: Python deepcopy shares function
+closures and cannot guarantee their external-state isolation. Monkeypatched
+module/class implementations and modified or callback-bearing nested components
+are outside the supported reproducibility contract.
+
+The explorer copies the complete supplied world and RNG state and replays full
+world ticks from that boundary. It branches at the actual coalition decision,
+after preceding production and other tick phases, over **every feasible pure
+continuation Nash profile**, including weak ties. Multiple configured groups
+branch in the world's normal within-tick order. Branches use actual evolving
+personal budgets, availability, incumbent, nominees and pending audits. A later
+history is recomputed from its own path; equilibrium options from one path are
+never reused as options for another. Only the immutable resource technology is
+shared between copies. The original world, its RNG and ordinary selection
+configuration are not changed.
+
+Each choice contains an explicit action profile and a SHA-256 fingerprint of its
+decision context. Replay checks that fingerprint and membership in the freshly
+computed pure-equilibrium set. Missing, extra, stale and nonequilibrium choices
+raise `ReplayMismatchError`. This digest identifies the local decision context,
+not a cryptographic attestation of an entire world or proof of world equivalence;
+reproduction requires the same initial world and implementation. Each witness
+retains the exact rational game, all available equilibria, selected profile,
+individual operation costs, payoffs and outcome. Paths retain completed-tick
+resource/account snapshots, conservation checks, mechanism events, adapter
+journals and the final world report. Distinct supporter profiles and histories
+remain separate even if their final controllers coincide. There are no weights
+or probabilities on these paths. The same initial RNG state does not assert
+identical exogenous shocks across paths that consume random draws differently.
+
+An empty pure set **halts that branch** with
+`unresolved_no_pure_equilibrium`, an empty equilibrium witness and no final world
+report. Such records appear in `result['unresolved']`, never `result['paths']`.
+`completed_ticks` and `rows` refer only to full completed ticks. Events and journals
+may include the executed prefix of an interrupted tick (`partial_tick=True`);
+they are diagnostic evidence, not a valid completed world snapshot. No action,
+zero-cost equilibrium, mixed strategy or subsequent transition is fabricated.
+This intentionally differs from ordinary v26 simulation, whose explicitly
+unplayed no-pure round permits the rest of the world tick to continue.
+
+`horizon_complete` is false whenever any unresolved frontier exists. A status of
+`exhaustive_with_unresolved_frontiers` means every reachable pure branch was
+followed either to the requested horizon or its first no-pure frontier. It does
+**not** mean exhaustive full-horizon outcomes or bounds through the unresolved
+histories. Caps fail closed: exceeding `max_replays` or `max_paths` raises
+`ExplorationLimitError` and returns no partial result. Defaults are 1,000 replay
+runs and 100 terminal/unresolved paths; hard ceilings are 10,000 replays, 1,000
+paths and 32 ticks (zero ticks is allowed). These are engineering bounds, not a
+claim that every allowed horizon is computationally tractable.
+
+This is a finite-horizon collection of **myopic conditional Nash paths**, not a
+finite-horizon or whole-world SPE: actors do not optimize future food, office or
+continuation payoffs. Actor rosters, nominees, capabilities and utilities stay
+configured; deaths, migration, displacement, becoming incumbent and depletion
+can change availability but do not trigger recruitment or replacement. Other
+world mechanisms and unconfigured groups retain their existing rules. These
+paths are conditional synthetic possibilities, not empirical forecasts,
+calibrated probabilities, coalition-proofness or ESS.
+
+Focused regression command:
+
+```sh
+python -m unittest tests.test_coalition_paths tests.test_coalition_enforcement_bridge -v
+```
+
+## Optional strategic incumbent defense
+
+The default fixed-defense mode remains available. To make incumbent defense a
+costly simultaneous decision and include it in both pure Nash checks and full
+world branches, use `configure_strategic_defense` after coalition configuration.
+Capabilities are person-specific; budgets and availability come from the actual
+current controller. See [STRATEGIC_DEFENSE_INTEGRATION.md](STRATEGIC_DEFENSE_INTEGRATION.md)
+for configuration, accounting, selection, replay and unresolved-frontier limits.

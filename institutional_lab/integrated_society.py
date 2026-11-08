@@ -109,6 +109,7 @@ class IntegratedSocietyWorld(EnforcementBridgeMixin, FinanceMixin, MigrationMixi
             raise ValueError('IntegratedConfig required')
         self._integrated_ready = False
         self._integrated_in_step = False
+        self._observation_step_complete = True
         self.adapter_ledger = AdapterLedger()
         self.mechanism_events = []
         self.phase_events = []
@@ -561,6 +562,7 @@ class IntegratedSocietyWorld(EnforcementBridgeMixin, FinanceMixin, MigrationMixi
 
     def step(self):
         if self._integrated_in_step:raise RuntimeError('reentrant integrated step')
+        self._observation_step_complete = False
         self.check();self._integrated_in_step=True
         try:
             next_tick=self.tick+1
@@ -586,6 +588,7 @@ class IntegratedSocietyWorld(EnforcementBridgeMixin, FinanceMixin, MigrationMixi
             self._update_claim_succession()
             self.check()
             self.phase_events.append(dict(tick=self.tick,phase='final_audit'))
+            self._observation_step_complete = True
         finally:self._integrated_in_step=False
 
     def check(self):
@@ -600,6 +603,8 @@ class IntegratedSocietyWorld(EnforcementBridgeMixin, FinanceMixin, MigrationMixi
                 raise RuntimeError('executive enforcement operation ledger mismatch')
             used=[]
             for event in events:
+                if event.get('mode') == 'strategic_defense' and event.get('incumbent_action') == 'mobilize':
+                    used.append((event['tick'], event['target']))
                 if event['attempted']:
                     used.extend((event['tick'],pid) for pid in event.get('participants',[event['executor']]))
             if len(used)!=len(set(used)):
