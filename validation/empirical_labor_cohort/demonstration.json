@@ -1,0 +1,1571 @@
+{
+  "schema": "institutional-lab/finite-labor-cohort-demo/v1",
+  "training_months": [
+    "2022-01",
+    "2022-02",
+    "2022-03",
+    "2022-04",
+    "2022-05",
+    "2022-06",
+    "2022-07",
+    "2022-08",
+    "2022-09",
+    "2022-10",
+    "2022-11",
+    "2022-12",
+    "2023-01",
+    "2023-02",
+    "2023-03",
+    "2023-04",
+    "2023-05",
+    "2023-06",
+    "2023-07",
+    "2023-08",
+    "2023-09",
+    "2023-10",
+    "2023-11",
+    "2023-12"
+  ],
+  "initial_synthetic_counts": [
+    600,
+    50,
+    350
+  ],
+  "horizon_months": 12,
+  "fit": {
+    "matrix": [
+      [
+        0.9605070451251341,
+        0.009565582201403928,
+        0.029927372673461947
+      ],
+      [
+        0.28761675952198495,
+        0.4686121409191641,
+        0.24377109955885093
+      ],
+      [
+        0.047089292085950106,
+        0.016798279925823056,
+        0.9361124279882268
+      ]
+    ],
+    "origin_exposure_thousands": [
+      3825695.0,
+      144849.0,
+      2387804.0
+    ],
+    "months": 24,
+    "denominator": "pooled core origin flows; conditional on remaining in universe"
+  },
+  "analytic_endpoint": {
+    "initial": [
+      600,
+      50,
+      350
+    ],
+    "horizon_months": 12,
+    "supplied_matrix": [
+      [
+        0.9605070451251341,
+        0.009565582201403928,
+        0.029927372673461947
+      ],
+      [
+        0.28761675952198495,
+        0.4686121409191641,
+        0.24377109955885093
+      ],
+      [
+        0.047089292085950106,
+        0.016798279925823056,
+        0.9361124279882268
+      ]
+    ],
+    "effective_matrix": [
+      [
+        0.9605070451251341,
+        0.00956558220140391,
+        0.029927372673462016
+      ],
+      [
+        0.28761675952198495,
+        0.46861214091916414,
+        0.2437710995588509
+      ],
+      [
+        0.047089292085950106,
+        0.016798279925823063,
+        0.9361124279882268
+      ]
+    ],
+    "origin_endpoint_probabilities": [
+      [
+        0.7301387202820768,
+        0.02068732839665193,
+        0.2491739513212712
+      ],
+      [
+        0.5765433769023569,
+        0.023192681747386413,
+        0.4002639413502568
+      ],
+      [
+        0.4066001516045437,
+        0.025797547167066663,
+        0.5676023012283896
+      ]
+    ],
+    "mean": [
+      609.2204540759543,
+      22.601172633833812,
+      368.17837329021194
+    ],
+    "covariance": [
+      [
+        214.87552114067302,
+        -13.402601347859033,
+        -201.47291979281397
+      ],
+      [
+        -13.402601347859033,
+        22.08456857184452,
+        -8.681967223985488
+      ],
+      [
+        -201.47291979281397,
+        -8.681967223985488,
+        210.15488701679945
+      ]
+    ],
+    "numerical_diagnostics": {
+      "max_power_row_drift_before_normalization": 2.220446049250313e-16,
+      "mean_total_residual": 0.0,
+      "covariance_row_sum_residual": [
+        1.4210854715202004e-14,
+        0.0,
+        -7.105427357601002e-15
+      ],
+      "policy": "normalize each probability-power row within1e-12; covariance is nonnegative pair-weight graph Laplacian, not clipped"
+    },
+    "formula": "sum_i n_i * (diag(q_i) - q_i q_i^T), q_i=e_i P^h; fixed initial counts",
+    "interpretation": "conditional independent-person Markov simulator moments, not empirical confidence intervals"
+  },
+  "runs": [
+    {
+      "seed": 0,
+      "final": [
+        653,
+        21,
+        326
+      ]
+    },
+    {
+      "seed": 1,
+      "final": [
+        591,
+        31,
+        378
+      ]
+    },
+    {
+      "seed": 2,
+      "final": [
+        615,
+        19,
+        366
+      ]
+    },
+    {
+      "seed": 3,
+      "final": [
+        600,
+        25,
+        375
+      ]
+    },
+    {
+      "seed": 4,
+      "final": [
+        600,
+        22,
+        378
+      ]
+    },
+    {
+      "seed": 5,
+      "final": [
+        579,
+        25,
+        396
+      ]
+    },
+    {
+      "seed": 6,
+      "final": [
+        596,
+        24,
+        380
+      ]
+    },
+    {
+      "seed": 7,
+      "final": [
+        616,
+        24,
+        360
+      ]
+    },
+    {
+      "seed": 8,
+      "final": [
+        609,
+        11,
+        380
+      ]
+    },
+    {
+      "seed": 9,
+      "final": [
+        612,
+        27,
+        361
+      ]
+    },
+    {
+      "seed": 10,
+      "final": [
+        625,
+        24,
+        351
+      ]
+    },
+    {
+      "seed": 11,
+      "final": [
+        613,
+        19,
+        368
+      ]
+    },
+    {
+      "seed": 12,
+      "final": [
+        589,
+        21,
+        390
+      ]
+    },
+    {
+      "seed": 13,
+      "final": [
+        582,
+        31,
+        387
+      ]
+    },
+    {
+      "seed": 14,
+      "final": [
+        611,
+        29,
+        360
+      ]
+    },
+    {
+      "seed": 15,
+      "final": [
+        622,
+        21,
+        357
+      ]
+    },
+    {
+      "seed": 16,
+      "final": [
+        589,
+        22,
+        389
+      ]
+    },
+    {
+      "seed": 17,
+      "final": [
+        594,
+        25,
+        381
+      ]
+    },
+    {
+      "seed": 18,
+      "final": [
+        584,
+        25,
+        391
+      ]
+    },
+    {
+      "seed": 19,
+      "final": [
+        608,
+        23,
+        369
+      ]
+    },
+    {
+      "seed": 20,
+      "final": [
+        604,
+        13,
+        383
+      ]
+    },
+    {
+      "seed": 21,
+      "final": [
+        588,
+        28,
+        384
+      ]
+    },
+    {
+      "seed": 22,
+      "final": [
+        607,
+        20,
+        373
+      ]
+    },
+    {
+      "seed": 23,
+      "final": [
+        616,
+        22,
+        362
+      ]
+    },
+    {
+      "seed": 24,
+      "final": [
+        639,
+        26,
+        335
+      ]
+    },
+    {
+      "seed": 25,
+      "final": [
+        614,
+        20,
+        366
+      ]
+    },
+    {
+      "seed": 26,
+      "final": [
+        617,
+        23,
+        360
+      ]
+    },
+    {
+      "seed": 27,
+      "final": [
+        592,
+        13,
+        395
+      ]
+    },
+    {
+      "seed": 28,
+      "final": [
+        616,
+        20,
+        364
+      ]
+    },
+    {
+      "seed": 29,
+      "final": [
+        617,
+        19,
+        364
+      ]
+    },
+    {
+      "seed": 30,
+      "final": [
+        625,
+        23,
+        352
+      ]
+    },
+    {
+      "seed": 31,
+      "final": [
+        594,
+        30,
+        376
+      ]
+    },
+    {
+      "seed": 32,
+      "final": [
+        620,
+        16,
+        364
+      ]
+    },
+    {
+      "seed": 33,
+      "final": [
+        610,
+        29,
+        361
+      ]
+    },
+    {
+      "seed": 34,
+      "final": [
+        624,
+        31,
+        345
+      ]
+    },
+    {
+      "seed": 35,
+      "final": [
+        602,
+        25,
+        373
+      ]
+    },
+    {
+      "seed": 36,
+      "final": [
+        614,
+        18,
+        368
+      ]
+    },
+    {
+      "seed": 37,
+      "final": [
+        593,
+        19,
+        388
+      ]
+    },
+    {
+      "seed": 38,
+      "final": [
+        586,
+        26,
+        388
+      ]
+    },
+    {
+      "seed": 39,
+      "final": [
+        631,
+        15,
+        354
+      ]
+    },
+    {
+      "seed": 40,
+      "final": [
+        612,
+        17,
+        371
+      ]
+    },
+    {
+      "seed": 41,
+      "final": [
+        624,
+        22,
+        354
+      ]
+    },
+    {
+      "seed": 42,
+      "final": [
+        600,
+        19,
+        381
+      ]
+    },
+    {
+      "seed": 43,
+      "final": [
+        600,
+        25,
+        375
+      ]
+    },
+    {
+      "seed": 44,
+      "final": [
+        595,
+        23,
+        382
+      ]
+    },
+    {
+      "seed": 45,
+      "final": [
+        594,
+        23,
+        383
+      ]
+    },
+    {
+      "seed": 46,
+      "final": [
+        605,
+        17,
+        378
+      ]
+    },
+    {
+      "seed": 47,
+      "final": [
+        610,
+        14,
+        376
+      ]
+    },
+    {
+      "seed": 48,
+      "final": [
+        611,
+        23,
+        366
+      ]
+    },
+    {
+      "seed": 49,
+      "final": [
+        613,
+        26,
+        361
+      ]
+    },
+    {
+      "seed": 50,
+      "final": [
+        587,
+        28,
+        385
+      ]
+    },
+    {
+      "seed": 51,
+      "final": [
+        634,
+        18,
+        348
+      ]
+    },
+    {
+      "seed": 52,
+      "final": [
+        614,
+        26,
+        360
+      ]
+    },
+    {
+      "seed": 53,
+      "final": [
+        625,
+        19,
+        356
+      ]
+    },
+    {
+      "seed": 54,
+      "final": [
+        616,
+        20,
+        364
+      ]
+    },
+    {
+      "seed": 55,
+      "final": [
+        611,
+        21,
+        368
+      ]
+    },
+    {
+      "seed": 56,
+      "final": [
+        613,
+        26,
+        361
+      ]
+    },
+    {
+      "seed": 57,
+      "final": [
+        605,
+        20,
+        375
+      ]
+    },
+    {
+      "seed": 58,
+      "final": [
+        593,
+        29,
+        378
+      ]
+    },
+    {
+      "seed": 59,
+      "final": [
+        604,
+        30,
+        366
+      ]
+    },
+    {
+      "seed": 60,
+      "final": [
+        610,
+        23,
+        367
+      ]
+    },
+    {
+      "seed": 61,
+      "final": [
+        601,
+        17,
+        382
+      ]
+    },
+    {
+      "seed": 62,
+      "final": [
+        588,
+        30,
+        382
+      ]
+    },
+    {
+      "seed": 63,
+      "final": [
+        629,
+        17,
+        354
+      ]
+    },
+    {
+      "seed": 64,
+      "final": [
+        609,
+        36,
+        355
+      ]
+    },
+    {
+      "seed": 65,
+      "final": [
+        622,
+        24,
+        354
+      ]
+    },
+    {
+      "seed": 66,
+      "final": [
+        612,
+        27,
+        361
+      ]
+    },
+    {
+      "seed": 67,
+      "final": [
+        600,
+        22,
+        378
+      ]
+    },
+    {
+      "seed": 68,
+      "final": [
+        604,
+        18,
+        378
+      ]
+    },
+    {
+      "seed": 69,
+      "final": [
+        584,
+        19,
+        397
+      ]
+    },
+    {
+      "seed": 70,
+      "final": [
+        612,
+        23,
+        365
+      ]
+    },
+    {
+      "seed": 71,
+      "final": [
+        589,
+        29,
+        382
+      ]
+    },
+    {
+      "seed": 72,
+      "final": [
+        618,
+        31,
+        351
+      ]
+    },
+    {
+      "seed": 73,
+      "final": [
+        601,
+        24,
+        375
+      ]
+    },
+    {
+      "seed": 74,
+      "final": [
+        584,
+        23,
+        393
+      ]
+    },
+    {
+      "seed": 75,
+      "final": [
+        630,
+        20,
+        350
+      ]
+    },
+    {
+      "seed": 76,
+      "final": [
+        603,
+        24,
+        373
+      ]
+    },
+    {
+      "seed": 77,
+      "final": [
+        595,
+        28,
+        377
+      ]
+    },
+    {
+      "seed": 78,
+      "final": [
+        582,
+        23,
+        395
+      ]
+    },
+    {
+      "seed": 79,
+      "final": [
+        611,
+        22,
+        367
+      ]
+    },
+    {
+      "seed": 80,
+      "final": [
+        603,
+        29,
+        368
+      ]
+    },
+    {
+      "seed": 81,
+      "final": [
+        603,
+        15,
+        382
+      ]
+    },
+    {
+      "seed": 82,
+      "final": [
+        631,
+        20,
+        349
+      ]
+    },
+    {
+      "seed": 83,
+      "final": [
+        625,
+        25,
+        350
+      ]
+    },
+    {
+      "seed": 84,
+      "final": [
+        583,
+        24,
+        393
+      ]
+    },
+    {
+      "seed": 85,
+      "final": [
+        623,
+        13,
+        364
+      ]
+    },
+    {
+      "seed": 86,
+      "final": [
+        593,
+        22,
+        385
+      ]
+    },
+    {
+      "seed": 87,
+      "final": [
+        600,
+        27,
+        373
+      ]
+    },
+    {
+      "seed": 88,
+      "final": [
+        603,
+        27,
+        370
+      ]
+    },
+    {
+      "seed": 89,
+      "final": [
+        607,
+        18,
+        375
+      ]
+    },
+    {
+      "seed": 90,
+      "final": [
+        597,
+        42,
+        361
+      ]
+    },
+    {
+      "seed": 91,
+      "final": [
+        587,
+        21,
+        392
+      ]
+    },
+    {
+      "seed": 92,
+      "final": [
+        634,
+        12,
+        354
+      ]
+    },
+    {
+      "seed": 93,
+      "final": [
+        602,
+        19,
+        379
+      ]
+    },
+    {
+      "seed": 94,
+      "final": [
+        605,
+        32,
+        363
+      ]
+    },
+    {
+      "seed": 95,
+      "final": [
+        631,
+        20,
+        349
+      ]
+    },
+    {
+      "seed": 96,
+      "final": [
+        602,
+        25,
+        373
+      ]
+    },
+    {
+      "seed": 97,
+      "final": [
+        614,
+        24,
+        362
+      ]
+    },
+    {
+      "seed": 98,
+      "final": [
+        580,
+        18,
+        402
+      ]
+    },
+    {
+      "seed": 99,
+      "final": [
+        589,
+        18,
+        393
+      ]
+    }
+  ],
+  "first_seed_trace": {
+    "schema": "institutional-lab/finite-labor-cohort/v1",
+    "states": [
+      "E",
+      "U",
+      "N"
+    ],
+    "initial": [
+      600,
+      50,
+      350
+    ],
+    "final": [
+      653,
+      21,
+      326
+    ],
+    "seed": 0,
+    "horizon_months": 12,
+    "supplied_matrix": [
+      [
+        0.9605070451251341,
+        0.009565582201403928,
+        0.029927372673461947
+      ],
+      [
+        0.28761675952198495,
+        0.4686121409191641,
+        0.24377109955885093
+      ],
+      [
+        0.047089292085950106,
+        0.016798279925823056,
+        0.9361124279882268
+      ]
+    ],
+    "effective_matrix": [
+      [
+        0.9605070451251341,
+        0.00956558220140391,
+        0.029927372673462016
+      ],
+      [
+        0.28761675952198495,
+        0.46861214091916414,
+        0.2437710995588509
+      ],
+      [
+        0.047089292085950106,
+        0.016798279925823063,
+        0.9361124279882268
+      ]
+    ],
+    "months": [
+      {
+        "month": 1,
+        "initial": [
+          600,
+          50,
+          350
+        ],
+        "core_flows": [
+          [
+            573,
+            9,
+            18
+          ],
+          [
+            12,
+            32,
+            6
+          ],
+          [
+            26,
+            6,
+            318
+          ]
+        ],
+        "final": [
+          611,
+          47,
+          342
+        ],
+        "conservation_residual": 0
+      },
+      {
+        "month": 2,
+        "initial": [
+          611,
+          47,
+          342
+        ],
+        "core_flows": [
+          [
+            590,
+            5,
+            16
+          ],
+          [
+            11,
+            22,
+            14
+          ],
+          [
+            18,
+            5,
+            319
+          ]
+        ],
+        "final": [
+          619,
+          32,
+          349
+        ],
+        "conservation_residual": 0
+      },
+      {
+        "month": 3,
+        "initial": [
+          619,
+          32,
+          349
+        ],
+        "core_flows": [
+          [
+            596,
+            2,
+            21
+          ],
+          [
+            11,
+            17,
+            4
+          ],
+          [
+            26,
+            3,
+            320
+          ]
+        ],
+        "final": [
+          633,
+          22,
+          345
+        ],
+        "conservation_residual": 0
+      },
+      {
+        "month": 4,
+        "initial": [
+          633,
+          22,
+          345
+        ],
+        "core_flows": [
+          [
+            613,
+            5,
+            15
+          ],
+          [
+            7,
+            9,
+            6
+          ],
+          [
+            18,
+            6,
+            321
+          ]
+        ],
+        "final": [
+          638,
+          20,
+          342
+        ],
+        "conservation_residual": 0
+      },
+      {
+        "month": 5,
+        "initial": [
+          638,
+          20,
+          342
+        ],
+        "core_flows": [
+          [
+            618,
+            2,
+            18
+          ],
+          [
+            11,
+            5,
+            4
+          ],
+          [
+            13,
+            8,
+            321
+          ]
+        ],
+        "final": [
+          642,
+          15,
+          343
+        ],
+        "conservation_residual": 0
+      },
+      {
+        "month": 6,
+        "initial": [
+          642,
+          15,
+          343
+        ],
+        "core_flows": [
+          [
+            619,
+            4,
+            19
+          ],
+          [
+            3,
+            4,
+            8
+          ],
+          [
+            18,
+            4,
+            321
+          ]
+        ],
+        "final": [
+          640,
+          12,
+          348
+        ],
+        "conservation_residual": 0
+      },
+      {
+        "month": 7,
+        "initial": [
+          640,
+          12,
+          348
+        ],
+        "core_flows": [
+          [
+            618,
+            7,
+            15
+          ],
+          [
+            2,
+            7,
+            3
+          ],
+          [
+            20,
+            6,
+            322
+          ]
+        ],
+        "final": [
+          640,
+          20,
+          340
+        ],
+        "conservation_residual": 0
+      },
+      {
+        "month": 8,
+        "initial": [
+          640,
+          20,
+          340
+        ],
+        "core_flows": [
+          [
+            620,
+            6,
+            14
+          ],
+          [
+            7,
+            9,
+            4
+          ],
+          [
+            15,
+            5,
+            320
+          ]
+        ],
+        "final": [
+          642,
+          20,
+          338
+        ],
+        "conservation_residual": 0
+      },
+      {
+        "month": 9,
+        "initial": [
+          642,
+          20,
+          338
+        ],
+        "core_flows": [
+          [
+            621,
+            9,
+            12
+          ],
+          [
+            5,
+            10,
+            5
+          ],
+          [
+            17,
+            5,
+            316
+          ]
+        ],
+        "final": [
+          643,
+          24,
+          333
+        ],
+        "conservation_residual": 0
+      },
+      {
+        "month": 10,
+        "initial": [
+          643,
+          24,
+          333
+        ],
+        "core_flows": [
+          [
+            619,
+            5,
+            19
+          ],
+          [
+            6,
+            6,
+            12
+          ],
+          [
+            27,
+            3,
+            303
+          ]
+        ],
+        "final": [
+          652,
+          14,
+          334
+        ],
+        "conservation_residual": 0
+      },
+      {
+        "month": 11,
+        "initial": [
+          652,
+          14,
+          334
+        ],
+        "core_flows": [
+          [
+            630,
+            4,
+            18
+          ],
+          [
+            4,
+            8,
+            2
+          ],
+          [
+            17,
+            6,
+            311
+          ]
+        ],
+        "final": [
+          651,
+          18,
+          331
+        ],
+        "conservation_residual": 0
+      },
+      {
+        "month": 12,
+        "initial": [
+          651,
+          18,
+          331
+        ],
+        "core_flows": [
+          [
+            625,
+            5,
+            21
+          ],
+          [
+            5,
+            8,
+            5
+          ],
+          [
+            23,
+            8,
+            300
+          ]
+        ],
+        "final": [
+          653,
+          21,
+          326
+        ],
+        "conservation_residual": 0
+      }
+    ],
+    "row_roundoff_policy": "accepted row-sum normalization, then canonical cumulative-threshold interval widths (p0, cut1-p0, 1-cut1); sampler and moments share these applied probabilities",
+    "rng": "Python random.Random(seed), one categorical draw per resident per month; replay tied to this algorithm/runtime",
+    "scope": "synthetic closed cohort conditional on fixed core probabilities, not population or survey sampling uncertainty"
+  },
+  "monte_carlo_mean": [
+    606.59,
+    22.82,
+    370.59
+  ],
+  "monte_carlo_sample_covariance": [
+    [
+      223.2140404040404,
+      -19.5189898989899,
+      -203.69505050505052
+    ],
+    [
+      -19.5189898989899,
+      27.866262626262625,
+      -8.347272727272728
+    ],
+    [
+      -203.69505050505052,
+      -8.347272727272728,
+      212.0423232323232
+    ]
+  ],
+  "mean_minus_analytic": [
+    -2.630454075954276,
+    0.21882736616618814,
+    2.411626709788038
+  ],
+  "conditional_mean_standard_error": [
+    1.4658632990175893,
+    0.46994221529720565,
+    1.4496719870950099
+  ],
+  "limitations": [
+    "Counts are explicit synthetic E/U/N adults, not sampled CPS respondents or matched ACS/age cohorts.",
+    "Fixed fitted probabilities omit parameter, survey, vintage, structural and scope uncertainty.",
+    "Independent local RNG runs are a conditional simulation design, not independent empirical evidence or a holdout.",
+    "Monte Carlo standard errors describe simulator averages, not population confidence intervals or predictive validity.",
+    "No automatic integration with society demographics, household weights or employment universes."
+  ],
+  "source_manifest": {
+    "schema": "institutional-lab/cps-labor-flows-sources/v1",
+    "retrieved_at_utc": "2026-11-01T19:24:22.363848+00:00",
+    "agency": "U.S. Bureau of Labor Statistics",
+    "product": "Research series on labor force status flows from the Current Population Survey",
+    "universe": "United States civilian noninstitutional population age 16 and over, both sexes",
+    "adjustment": "seasonally adjusted",
+    "units": "thousands of persons",
+    "temporal_convention": "Month labels describe destination month; first flow letter is origin status in previous month.",
+    "series": {
+      "E": {
+        "series_id": "LNS12000000",
+        "source_label": "Total employment"
+      },
+      "U": {
+        "series_id": "LNS13000000",
+        "source_label": "Total unemployment"
+      },
+      "N": {
+        "series_id": "LNS15000000",
+        "source_label": "Total not in labor force"
+      },
+      "EE": {
+        "series_id": "LNS17000000",
+        "source_label": "Employed to employed"
+      },
+      "EU": {
+        "series_id": "LNS17400000",
+        "source_label": "Employed to unemployed"
+      },
+      "EN": {
+        "series_id": "LNS17800000",
+        "source_label": "Employed to not in labor force"
+      },
+      "UE": {
+        "series_id": "LNS17100000",
+        "source_label": "Unemployed to employed"
+      },
+      "UU": {
+        "series_id": "LNS17500000",
+        "source_label": "Unemployed to unemployed"
+      },
+      "UN": {
+        "series_id": "LNS17900000",
+        "source_label": "Unemployed to not in labor force"
+      },
+      "NE": {
+        "series_id": "LNS17200000",
+        "source_label": "Not in labor force to employed"
+      },
+      "NU": {
+        "series_id": "LNS17600000",
+        "source_label": "Not in labor force to unemployed"
+      },
+      "NN": {
+        "series_id": "LNS18000000",
+        "source_label": "Not in labor force to not in labor force"
+      },
+      "OE": {
+        "series_id": "LNS17300000",
+        "source_label": "Other inflows to employed(1)"
+      },
+      "OU": {
+        "series_id": "LNS17700000",
+        "source_label": "Other inflows to unemployed(1)"
+      },
+      "ON": {
+        "series_id": "LNS18100000",
+        "source_label": "Other inflows to not in labor force(1)"
+      },
+      "EO": {
+        "series_id": "LNS18200000",
+        "source_label": "Employed to other outflows"
+      },
+      "UO": {
+        "series_id": "LNS18300000",
+        "source_label": "Unemployed to other outflows"
+      },
+      "NO": {
+        "series_id": "LNS18400000",
+        "source_label": "Not in labor force to other outflows"
+      }
+    },
+    "observation_count": 666,
+    "missing_observations": [],
+    "windows": {
+      "specified_at_utc": "2026-11-01T19:23:35Z",
+      "training_months": [
+        "2022-01",
+        "2023-12"
+      ],
+      "evaluation_months": [
+        "2024-01",
+        "2024-12"
+      ],
+      "starting_stock_month": "2021-12",
+      "selection": "Fixed before retrieving numerical historical source values; current-vintage retrospective assessment, not real-time forecast validation.",
+      "universe": "United States civilian noninstitutional population age 16 and over, both sexes",
+      "adjustment": "seasonally adjusted",
+      "units": "thousands of persons"
+    },
+    "limitations": [
+      "Current retrieved revised vintage, not data available at forecast origin. Seasonal factors may use later information.",
+      "BLS research flow estimates reconcile sample overlap, nonresponse and stock estimates; not raw independently sampled individual trajectories.",
+      "O inflows include persons turning 16 and population-control adjustments; O outflows include estimated deaths and population-control adjustments.",
+      "Other flows are survey-universe accounting terms, not separately identified migration, mortality or causal labor behavior.",
+      "Separately seasonally adjusted series and rounding may leave stock-flow discrepancies. Retain and report them.",
+      "No survey covariance or uncertainty intervals supplied by these point estimates."
+    ],
+    "files": {
+      "sources/series_catalog.html": {
+        "url": "https://www.bls.gov/webapps/legacy/cpsflowstab.htm",
+        "sha256": "34760cd42cc6493869736a27a90aa91d1788093c861cd6e9d3f26a56cdb746e1",
+        "bytes": 69637
+      },
+      "sources/methodology.html": {
+        "url": "https://www.bls.gov/cps/cps_flows.htm",
+        "sha256": "94fccbf5e8722f9ff049ec94f319a12009e8ccccd0e76972c48cfa963ee86dc8",
+        "bytes": 65783
+      },
+      "sources/bls_response.json": {
+        "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "sha256": "d547184d227f98365a166c2a54c90645e49ff13442887216bbe091dc5960a6f9",
+        "bytes": 74395
+      },
+      "sources/monthly.csv": {
+        "sha256": "eaa65d04c0b38ee4d5203009d93b3661852e53ec229adaf1eda448d940a65dab",
+        "bytes": 3515
+      },
+      "sources/request.json": {
+        "sha256": "080332412b0c2c04414c30140f6e7d9e2b3c32d53c52bab70eadb76e53e01309",
+        "bytes": 409
+      },
+      "sources/window_specification.json": {
+        "sha256": "f3d3fe943965d6a60b5d3437549da84201cb8724daf4a6d22eacd23553c9713a",
+        "bytes": 503
+      },
+      "sources/gross_flows_methodology.pdf": {
+        "url": "https://www.bls.gov/opub/mlr/2005/09/art1full.pdf",
+        "sha256": "a318546d5ea356a5f96e132da1085a0bab66b9a40c46f6c9f683303ef7568495",
+        "bytes": 67599
+      }
+    }
+  },
+  "source_csv_sha256": "eaa65d04c0b38ee4d5203009d93b3661852e53ec229adaf1eda448d940a65dab"
+}
