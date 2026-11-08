@@ -254,6 +254,53 @@ class GrossInternationalMigration:
         return result
 
 
+@dataclass(frozen=True)
+class GrossMigrationSchedule:
+    """Explicit monthly sequence of annualized gross migration scenarios."""
+    start_date: str
+    flows: tuple
+    _validated_payload_sha256: str = field(default='', init=False, repr=False, compare=False)
+
+    def __post_init__(self):
+        from datetime import date
+        try:
+            parsed = date.fromisoformat(self.start_date)
+        except (TypeError, ValueError):
+            raise ValueError('schedule start_date requires YYYY-MM-DD') from None
+        if self.start_date != parsed.isoformat():
+            raise ValueError('schedule start_date requires YYYY-MM-DD')
+        if not isinstance(self.flows, (list, tuple)) or len(self.flows) > 1200:
+            raise ValueError('schedule requires at most 1200 ordered monthly flows')
+        for flow in self.flows:
+            if not isinstance(flow, GrossInternationalMigration):
+                raise ValueError('schedule entries must be GrossInternationalMigration')
+            flow._validate_unchanged()
+        object.__setattr__(self, 'flows', tuple(deepcopy(self.flows)))
+        # Reject cumulative overflow before any model state is advanced.
+        for name in ('annual_incoming', 'annual_outgoing'):
+            _gross_sum(v/12 for flow in self.flows for sex in SEXES for v in getattr(flow, name)[sex])
+        object.__setattr__(self, '_validated_payload_sha256', _payload_hash(self._payload()))
+
+    def _payload(self):
+        return dict(schema='institutional-lab/gross-migration-schedule/v1',
+                    start_date=self.start_date, flows=[flow.to_dict() for flow in self.flows],
+                    units='annualized persons/year; each flow applies for one equal 1/12-year month')
+
+    def _validate_unchanged(self):
+        try:
+            unchanged = _payload_hash(self._payload()) == self._validated_payload_sha256
+        except (TypeError, ValueError):
+            unchanged = False
+        if not unchanged:
+            raise ValueError('gross migration schedule modified after validation')
+
+    def to_dict(self):
+        self._validate_unchanged()
+        result = self._payload()
+        result['payload_sha256'] = self._validated_payload_sha256
+        return result
+
+
 def _gross_sum(values):
     try:
         value = math.fsum(values)
@@ -403,7 +450,7 @@ def survival_and_exposure(n, hazard, years):
     return n*(1-loss_fraction), n*years if hazard == 0 else n*loss_fraction/hazard
 
 
-def project_months(profile, months=12, config=None, *, migration=None, gross_migration=None):
+def project_months(profile, months=12, config=None, *, migration=None, gross_migration=None, gross_migration_schedule=None):
     """Project expected counts, with no stochastic or sampling-uncertainty claim.
 
     Uniform subannual initial age masses; births at each substep midpoint.
@@ -422,8 +469,17 @@ def project_months(profile, months=12, config=None, *, migration=None, gross_mig
     if config.start_date != f'{profile.year}-07-01':
         raise ValueError('initial counts require July 1 reference date in profile year')
     if type(months) is not int or not 0 <= months <= 1200: raise ValueError('months must be integer in [0,1200]')
-    if migration is not None and gross_migration is not None:
-        raise ValueError('net and gross migration inputs are mutually exclusive')
+    if sum(value is not None for value in (migration, gross_migration, gross_migration_schedule)) > 1:
+        raise ValueError('net, fixed gross and scheduled gross migration inputs are mutually exclusive')
+    if gross_migration_schedule is not None:
+        if not isinstance(gross_migration_schedule, GrossMigrationSchedule):
+            raise ValueError('GrossMigrationSchedule required')
+        gross_migration_schedule._validate_unchanged()
+        if gross_migration_schedule.start_date != config.start_date:
+            raise ValueError('schedule start_date must match projection start')
+        if len(gross_migration_schedule.flows) != months:
+            raise ValueError('schedule must contain exactly one flow for every projection month')
+    has_gross = gross_migration is not None or gross_migration_schedule is not None
     if gross_migration is not None:
         if not isinstance(gross_migration, GrossInternationalMigration):
             raise ValueError('GrossInternationalMigration required')
@@ -453,10 +509,12 @@ def project_months(profile, months=12, config=None, *, migration=None, gross_mig
     total_incoming = total_outgoing = 0.
     history = []
     for step in range(months*k//12):
+        active_gross = (gross_migration_schedule.flows[step//(k//12)]
+                        if gross_migration_schedule is not None else gross_migration)
         if migration is not None and migration.annual_persons != 0.:
             total_migration += _apply_migration_half_step(masses, migration, k, migration_age_sex, step, 'start')
-        if gross_migration is not None:
-            inc, out = _apply_gross_migration_half_step(masses, gross_migration, k, incoming_age_sex, outgoing_age_sex, step, 'start')
+        if active_gross is not None:
+            inc, out = _apply_gross_migration_half_step(masses, active_gross, k, incoming_age_sex, outgoing_age_sex, step, 'start')
             total_incoming = _gross_sum(v for sex in SEXES for v in incoming_age_sex[sex])
             total_outgoing = _gross_sum(v for sex in SEXES for v in outgoing_age_sex[sex])
         next_mass = {s:[0.]*(100*k+1) for s in SEXES}
@@ -502,21 +560,21 @@ def project_months(profile, months=12, config=None, *, migration=None, gross_mig
         masses = next_mass
         if migration is not None and migration.annual_persons != 0.:
             total_migration += _apply_migration_half_step(masses, migration, k, migration_age_sex, step, 'end')
-        if gross_migration is not None:
-            inc, out = _apply_gross_migration_half_step(masses, gross_migration, k, incoming_age_sex, outgoing_age_sex, step, 'end')
+        if active_gross is not None:
+            inc, out = _apply_gross_migration_half_step(masses, active_gross, k, incoming_age_sex, outgoing_age_sex, step, 'end')
             total_incoming = _gross_sum(v for sex in SEXES for v in incoming_age_sex[sex])
             total_outgoing = _gross_sum(v for sex in SEXES for v in outgoing_age_sex[sex])
         total_births += step_births
         total_deaths += step_deaths
         if (step+1) % (k//12) == 0:
             population = sum(sum(v) for v in masses.values())
-            if migration is not None or gross_migration is not None: _finite(population, 'post-migration total population')
+            if migration is not None or has_gross: _finite(population, 'post-migration total population')
             history.append(dict(month=(step+1)*12//k,population=population,births_cumulative=total_births,
                                 deaths_cumulative=total_deaths,stock_balance_residual=population-initial-total_births+total_deaths))
             if migration is not None:
                 history[-1]['net_migration_cumulative'] = total_migration
                 history[-1]['stock_balance_residual'] -= total_migration
-            if gross_migration is not None:
+            if has_gross:
                 history[-1].update(incoming_migration_cumulative=total_incoming,
                     outgoing_migration_cumulative=total_outgoing,
                     net_migration_cumulative=total_incoming-total_outgoing,
@@ -524,6 +582,9 @@ def project_months(profile, months=12, config=None, *, migration=None, gross_mig
                     outgoing_migration_age_sex=deepcopy(outgoing_age_sex),
                     net_migration_age_sex={s:[a-b for a,b in zip(incoming_age_sex[s], outgoing_age_sex[s])] for s in SEXES})
                 history[-1]['stock_balance_residual'] -= total_incoming-total_outgoing
+                if gross_migration_schedule is not None:
+                    history[-1]['gross_migration_schedule_month'] = (step+1)*12//k
+                    history[-1]['gross_migration_inputs'] = active_gross.to_dict()
     final = {s:[sum(masses[s][a*k:(a+1)*k]) for a in range(100)]+[masses[s][-1]] for s in SEXES}
     final_total = sum(sum(v) for v in final.values())
     fit_metadata = profile.provenance.get('fertility_calibration')
@@ -604,7 +665,13 @@ def project_months(profile, months=12, config=None, *, migration=None, gross_mig
             'A single signed total and nonnegative allocation cannot represent mixed-sign age/source-sex net flows',
             'Census residual component is separate and is not added to net migration or used to force population agreement',
             'Migration allocation is supplied scenario forcing, not a claim of matched-period projection or empirical age-profile identification']
-    if gross_migration is not None:
+    if has_gross:
+        if gross_migration_schedule is not None:
+            requested_incoming = _gross_sum(v/12 for flow in gross_migration_schedule.flows for sex in SEXES for v in flow.annual_incoming[sex])
+            requested_outgoing = _gross_sum(v/12 for flow in gross_migration_schedule.flows for sex in SEXES for v in flow.annual_outgoing[sex])
+        else:
+            requested_incoming = _gross_sum(v for sex in SEXES for v in gross_migration.annual_incoming[sex])*(months/12)
+            requested_outgoing = _gross_sum(v for sex in SEXES for v in gross_migration.annual_outgoing[sex])*(months/12)
         report.update(incoming_migration=total_incoming, outgoing_migration=total_outgoing,
             net_migration=total_incoming-total_outgoing,
             incoming_migration_age_sex=incoming_age_sex, outgoing_migration_age_sex=outgoing_age_sex,
@@ -613,13 +680,13 @@ def project_months(profile, months=12, config=None, *, migration=None, gross_mig
             stock_balance=dict(identity='initial + births - deaths + incoming - outgoing = final',
                 initial=initial, births=total_births, deaths=total_deaths, incoming=total_incoming,
                 outgoing=total_outgoing, final=final_total),
-            gross_migration=dict(inputs=gross_migration.to_dict(),
+            gross_migration=dict(inputs=(gross_migration_schedule.to_dict() if gross_migration_schedule is not None else gross_migration.to_dict()),
                 source_status='supplied_scenario_assertion_not_independently_verified',
                 timing='annual persons / (2 * steps_per_year) at each start/end boundary; departures before arrivals',
-                requested_incoming=_gross_sum(v for sex in SEXES for v in gross_migration.annual_incoming[sex])*(months/12),
-                requested_outgoing=_gross_sum(v for sex in SEXES for v in gross_migration.annual_outgoing[sex])*(months/12),
-                incoming_applied_minus_requested=total_incoming-_gross_sum(v for sex in SEXES for v in gross_migration.annual_incoming[sex])*(months/12),
-                outgoing_applied_minus_requested=total_outgoing-_gross_sum(v for sex in SEXES for v in gross_migration.annual_outgoing[sex])*(months/12),
+                requested_incoming=requested_incoming,
+                requested_outgoing=requested_outgoing,
+                incoming_applied_minus_requested=total_incoming-requested_incoming,
+                outgoing_applied_minus_requested=total_outgoing-requested_outgoing,
                 incoming_allocation='uniform within single-year age; 100+ memoryless tail',
                 outgoing_allocation='proportional to actual within-age stock; all-cell feasibility preflight',
                 exposure='start-half resident mass receives exposure; end-half arrivals receive none in that substep'))
@@ -628,4 +695,11 @@ def project_months(profile, months=12, config=None, *, migration=None, gross_mig
         report['limits'] += ['Gross flows and their allocation are explicit scenario assumptions, not inferred from Census net migration or ACS',
             'No observed gross migration calibration, migration propensity, political motive or causal mechanism is identified',
             'Fixed gross annual flows may be applied outside their source reference period; no matched-period reconstruction claimed']
+    if gross_migration_schedule is not None:
+        report['limits'] = [
+            'Per-month supplied annualized gross flows may be applied outside their source reference periods; no matched-period reconstruction claimed'
+            if item.startswith('Fixed gross annual flows may') else item for item in report['limits']]
+        report['gross_migration']['schedule_status'] = 'explicit annualized monthly scenario sequence; no repeat, truncation or interpolation'
+        report['evidence']['assumed'] += ['scheduled migration months are equal 1/12-year intervals, not Gregorian day lengths']
+        report['limits'] += ['Monthly gross migration schedules are explicit assumptions, not an observed time-varying calibration']
     return report

@@ -63,3 +63,46 @@ or a whole-society model. No existing baseline/default is changed automatically.
 ```sh
 python -m unittest tests.test_empirical_gross_migration tests.test_empirical_migration -v
 ```
+
+## Month-specific annualized schedules
+
+`GrossMigrationSchedule(start_date, flows)` supplies a detached, sealed sequence
+of `GrossInternationalMigration` inputs. Pass it through the separate
+`gross_migration_schedule=` keyword. It is mutually exclusive with both net and
+fixed-gross forcing. No CLI surface or baseline/default changes are introduced.
+
+```python
+from institutional_lab.empirical_demography import GrossMigrationSchedule
+from dataclasses import replace
+# Reuse the illustrative scenario above for the first month only.
+no_flows = {s: [0.] * 101 for s in ('male', 'female')}
+quiet = GrossInternationalMigration(no_flows, no_flows,
+    'Synthetic no-flow month', {'source': 'assumption', 'reference_period': 'second scenario month'})
+schedule = GrossMigrationSchedule('2024-07-01', [scenario, quiet])
+result = project_months(profile, months=2, gross_migration_schedule=schedule)
+```
+
+The explicit ISO `YYYY-MM-DD` start must match the projection start. The sequence
+must contain exactly one flow for each requested month, up to 1200, with no
+repetition, truncation or interpolation. A zero-month projection requires an
+empty sequence. All flow types, payload seals and cumulative requested totals
+are validated before the projection advances. Later mutations to a schedule's
+nested flow arrays are detected; caller-owned original arrays/flows are detached.
+
+Each entry remains **annualized persons/year**, not persons/month: 120 annualized
+persons applied for one month requests 10 persons, not 120. During that month,
+each of its k/12 demographic substeps applies annual persons/(2*k) at both
+boundaries, retaining departures-before-arrivals and atomic boundary feasibility
+checks. A month-boundary end-half belongs to the ending month's input; the next
+start-half belongs to the next input. Months are equal 1/12-year intervals, **not
+unequal Gregorian day lengths**. The start date anchors the scenario, not a daily
+calendar integration scheme.
+
+The gross report retains the full sealed schedule, requested totals summed as
+each month's annualized flow divided by 12, and applied-minus-requested totals.
+Monthly history includes that month's exact flow input and provenance plus
+cumulative incoming/outgoing/net age-sex ledgers. Missing months are never filled
+with inferred rates. Different pulses change resident exposure and therefore
+can change modeled births/deaths, even with equal total requested migration.
+Schedules remain explicit scenario assumptions, not measured time-varying gross
+migration calibration, Census net-flow decomposition, or political mechanisms.
