@@ -10,7 +10,7 @@ import hashlib
 import json
 import math
 
-from .empirical_demography import DemographyConfig, NetInternationalMigration, load_profile, project_months
+from .empirical_demography import DemographyConfig, NetInternationalMigration, GrossInternationalMigration, GrossMigrationSchedule, load_profile, project_months
 from .empirical_households import fit_household_marginals, synthesize_households
 from .empirical_economics import calibrated_economic_snapshot, expected_income_bin_counts
 
@@ -69,8 +69,39 @@ def _source_context(targets):
         for name,value in targets.items()}
 
 
+def load_gross_migration_scenario(path):
+    """Strict versioned scenario JSON, not data-derived migration estimates."""
+    return _gross_scenario_from_json(Path(path).read_text())
+
+
+def _gross_scenario_from_json(text):
+    def unique_fields(pairs):
+        result={}
+        for key,value in pairs:
+            if key in result:raise ValueError('duplicate JSON field: '+key)
+            result[key]=value
+        return result
+    def nonfinite(value):raise ValueError('nonfinite JSON value: '+value)
+    data=json.loads(text,object_pairs_hook=unique_fields,parse_constant=nonfinite)
+    if not isinstance(data,dict) or data.get('schema')!='institutional-lab/society-gross-migration-input/v1':
+        raise ValueError('unsupported gross migration scenario schema')
+    kind=data.get('kind')
+    expected={'schema','kind','flow'} if kind=='fixed' else {'schema','kind','start_date','flows'}
+    if kind not in ('fixed','schedule') or set(data)!=expected:
+        raise ValueError('exact fixed or schedule scenario fields required')
+    def flow(value):
+        if not isinstance(value,dict) or set(value)!={'annual_incoming','annual_outgoing','allocation_basis','provenance'}:
+            raise ValueError('exact annual incoming/outgoing arrays, allocation_basis and provenance required')
+        return GrossInternationalMigration(**value)
+    if kind=='fixed':return flow(data['flow'])
+    if not isinstance(data['flows'],list) or len(data['flows'])>1200:
+        raise ValueError('ordered schedule flow list of at most1200 months required')
+    return GrossMigrationSchedule(data['start_date'],[flow(value) for value in data['flows']])
+
+
 def run_baseline(demography_root, data_root, *, months=12, steps_per_year=12,
-                 migration_mode='persistence', household_closure=False, include_pums=True):
+                 migration_mode='persistence', household_closure=False, include_pums=True,
+                 gross_migration=None, gross_migration_schedule=None):
     """Couple demographic mass to explicit optional household marginal closure.
 
     Income shares may follow household count but no wages/formation/behavior
@@ -78,6 +109,11 @@ def run_baseline(demography_root, data_root, *, months=12, steps_per_year=12,
     """
     if migration_mode not in ('none', 'persistence'):
         raise ValueError('migration_mode must be none or persistence')
+    if gross_migration is not None and gross_migration_schedule is not None:
+        raise ValueError('fixed gross and scheduled gross migration are mutually exclusive')
+    supplied_gross = gross_migration if gross_migration is not None else gross_migration_schedule
+    if supplied_gross is not None and migration_mode != 'none':
+        raise ValueError('explicit gross scenarios require migration_mode=none; net persistence cannot be silently replaced')
     if type(include_pums) is not bool:
         raise ValueError('include_pums must be boolean')
     if type(household_closure) is not bool:
@@ -89,7 +125,8 @@ def run_baseline(demography_root, data_root, *, months=12, steps_per_year=12,
     source = migration_data['source_url']
     flow = migration_for_period(profile, latest, source) if migration_mode == 'persistence' else None
     projection = project_months(profile, months, DemographyConfig(
-        start_date=f'{profile.year}-07-01', steps_per_year=steps_per_year), migration=flow)
+        start_date=f'{profile.year}-07-01', steps_per_year=steps_per_year), migration=flow,
+        gross_migration=gross_migration, gross_migration_schedule=gross_migration_schedule)
     household_fit = fit_household_marginals(targets['household_targets.json']['calibration_targets'])
     observed_households = synthesize_households(household_fit)
     economic_data = targets['economic_targets.json']
@@ -114,6 +151,17 @@ def run_baseline(demography_root, data_root, *, months=12, steps_per_year=12,
                                'ACS and Census population scopes/weighting/reference periods differ; matching rounded totals does not establish joint compatibility.',
                                'Effective 7+ occupancy is an algebraic cross-table closure parameter, not observed physical household occupancy.',
                                'No household formation, income mobility, wages, taxes, conflict or institutional effects are calibrated.'])
+    if supplied_gross is not None:
+        result['migration_scenario_integration'] = dict(
+            kind='fixed' if gross_migration is not None else 'schedule',
+            payload_sha256=supplied_gross.to_dict()['payload_sha256'],
+            source_status='explicit supplied scenario, not gross flows inferred from Census net totals',
+            propagation='age/source-sex mass changes alter resident mortality/fertility exposure, then population totals feed optional household/income closure')
+        result['links']['migration_to_population'] = 'explicit gross scenario with separate arrival/departure ledgers and departure-before-arrival boundaries'
+        result['limitations'] += [
+            'Gross input and allocation are user-supplied scenarios, not observed gross migration or political motives.',
+            'Household/income closure responds only to final population mass, not migrant age-specific household formation or income selection.',
+            'Composition can affect closure indirectly via births/deaths; closure does not identify physical households or causal economic effects.']
     joint_profile = None
     if include_pums:
         from empirical.v21.pums.verify import verify_source_artifacts
@@ -194,12 +242,23 @@ def main(argv=None):
     parser.add_argument('--months',type=int,default=12)
     parser.add_argument('--steps-per-year',type=int,choices=(12,24,48,96),default=12)
     parser.add_argument('--migration',choices=('none','persistence'),default='persistence')
+    parser.add_argument('--gross-migration-scenario',type=Path,help='Versioned explicit gross scenario JSON; requires --migration none, not retrospective')
     parser.add_argument('--household-closure',action='store_true',help='Opt in to algebraic household mass closure; NOT physical household reconstruction')
     parser.add_argument('--no-pums',action='store_true',help='Explicitly omit the separately measured household-weighted joint profile')
     parser.add_argument('--retrospective',action='store_true')
     parser.add_argument('--output',type=Path)
     args=parser.parse_args(argv)
     try:
+        scenario=None
+        if args.gross_migration_scenario:
+            if args.retrospective or args.migration!='none':
+                raise ValueError('gross scenario requires --migration none and cannot be retrospective')
+            if args.output and args.output.resolve()==args.gross_migration_scenario.resolve():
+                raise ValueError('output must not overwrite scenario input')
+            if args.output and args.output.exists():
+                raise ValueError('gross scenario output must be a new file')
+            scenario_bytes=args.gross_migration_scenario.read_bytes()
+            scenario=_gross_scenario_from_json(scenario_bytes.decode('utf-8'))
         if args.output:
             output=args.output.resolve()
             if any(output.is_relative_to(root.resolve()) for root in (args.data_root,args.demography_root)):
@@ -210,11 +269,18 @@ def main(argv=None):
             result=retrospective_assessment(args.demography_root,args.data_root,steps_per_year=args.steps_per_year)
         else:
             result=run_baseline(args.demography_root,args.data_root,months=args.months,
-                                steps_per_year=args.steps_per_year,migration_mode=args.migration,household_closure=args.household_closure,include_pums=not args.no_pums)
+                                steps_per_year=args.steps_per_year,migration_mode=args.migration,household_closure=args.household_closure,include_pums=not args.no_pums,
+                                gross_migration=scenario if isinstance(scenario,GrossInternationalMigration) else None,
+                                gross_migration_schedule=scenario if isinstance(scenario,GrossMigrationSchedule) else None)
+            if scenario is not None:
+                result['migration_scenario_integration']['input_file_sha256']=hashlib.sha256(scenario_bytes).hexdigest()
         text=json.dumps(result,indent=2,sort_keys=True,allow_nan=False)+'\n'
         if args.output:
             args.output.parent.mkdir(parents=True,exist_ok=True)
-            args.output.write_text(text)
+            if scenario is not None:
+                with args.output.open('x') as stream:stream.write(text)
+            else:
+                args.output.write_text(text)
         else:
             print(text,end='')
     except (OSError,ValueError,TypeError,KeyError,OverflowError) as error:

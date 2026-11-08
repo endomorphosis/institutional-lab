@@ -125,3 +125,84 @@ household/labor/income transitions, and connect dated cause-specific hazards and
 resource units without double-counting. Institutional and conflict responses
 require independent evidence and identification; these accounting links do not
 justify causal regime rankings or inherited behavioral claims.
+
+## Opt-in gross migration integration
+
+The baseline now accepts `gross_migration=GrossInternationalMigration(...)` or
+`gross_migration_schedule=GrossMigrationSchedule(...)`. Both require explicit
+`migration_mode='none'`: default sourced net persistence is never silently
+replaced. The two gross inputs are mutually exclusive. With neither supplied,
+existing default/net behavior and report content remain unchanged.
+
+The demographic operator retains its validated age/source-sex mass arrays,
+mutation seals, fixed or month-specific annualized units, exact schedule length,
+matching July 1 projection start, and departures-before-arrivals at each half-step.
+The baseline propagates resulting births, deaths and final population into its
+existing **optional** household and income closures. With closure disabled those
+outputs remain absent. No extra household formation or income behavior is added.
+
+The projection contains full input provenance and separate incoming/outgoing/net
+ledgers. The baseline adds the canonical scenario payload hash and integration
+status. Employment, observed household calibration and measured PUMS evidence are
+unchanged. If enabled, the scaled PUMS joint uses the same final household-count
+scaling as before; it is not a migrant-specific or person-weighted joint model.
+
+### Strict JSON scenario input and CLI
+
+Use `--gross-migration-scenario PATH` with **`--migration none`**. A gross scenario
+cannot be combined with `--retrospective`; historical assessments stay unchanged.
+Gross-scenario output must be a new file, cannot overwrite its input, and cannot
+be inside demographic or v21 input directories. Existing non-scenario CLI behavior
+is unchanged. The CLI hashes the exact same input bytes it parsed.
+
+The versioned constructor-input schema is
+`institutional-lab/society-gross-migration-input/v1`. A fixed scenario contains
+exactly `schema`, `kind: "fixed"`, and `flow`. A schedule contains exactly `schema`,
+`kind: "schedule"`, `start_date`, and ordered `flows`. Each flow contains exactly
+`annual_incoming`, `annual_outgoing`, `allocation_basis`, and `provenance`.
+Incoming/outgoing each require male/female arrays of 101 nonnegative finite annual
+persons (ages 0–99 and 100+). Provenance requires source and reference_period strings;
+optional observation dates follow the demographic metadata contract. Schedule
+entries remain annualized persons/year, not persons per month, with exactly one
+entry for each requested equal 1/12-year month. No repeat/truncation is allowed.
+
+Duplicate JSON keys, unknown structural fields, nonfinite numbers and invalid
+flow types are rejected. This input schema is deliberately distinct from the
+sealed output `to_dict()` schemas: checksum/report fields are not accepted as
+constructor inputs. Source provenance is an assertion, not authentication or
+observed gross migration calibration. No gross flows are inferred from Census
+net totals or ACS marginals.
+
+```sh
+python -m institutional_lab.empirical_society \
+  --gross-migration-scenario examples/empirical_society/zero_net_gross_pulse.json \
+  --migration none --household-closure \
+  --output runs/society-gross-pulse.json
+```
+
+The example supplies synthetic annualized 12,000 female-age-25 arrivals and 12,000
+male-age-80 departures in each of the first six months, followed by six zero-flow
+months. Thus total arrivals and departures are each 6,000 and net migration is zero.
+Against a no-migration projection with the same retained demographic inputs,
+12-month configuration and optional closure:
+
+| Modeled difference | Gross pulse minus no migration |
+|---|---:|
+| Births | +402.669 |
+| Deaths | −250.330 |
+| Final population | +652.999 |
+| Algebraically scaled households | +254.850 |
+
+The compact retained contrast is
+`validation/empirical_society_gross/synthetic_contrast.json`. These fractional
+expected-mass effects demonstrate composition changing resident fertility and
+mortality exposure despite zero net migration. Household/income closure responds
+**only to resulting population mass**, not directly to migrant age-specific
+household size, household formation, employment or income selection. Fixed income
+shares are rescaled, not shifted through income mobility. This is not observed
+migrant composition, physical-household reconstruction, causal economics,
+political motive calibration or whole-society validation.
+
+```sh
+python -m unittest tests.test_empirical_society_gross -v
+```
