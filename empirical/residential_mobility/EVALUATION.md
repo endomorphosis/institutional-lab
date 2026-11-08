@@ -104,3 +104,61 @@ See [README.md](README.md) and retained `manifest.json` for original Census URLs
 coverage, definitions, count margins of error and retrieval integrity. No new
 external data were fetched for this evaluation layer. No political motive,
 institutional exposure, moving cost or causal counterfactual is observed here.
+
+## Independent-replicate summary
+
+`ensemble.py` summarizes **already-compatible aggregate observations** from at
+least two identically configured simulation replicates. It does not generate
+runs, fit parameters, loosen the national coverage gate, or make the current
+household-only integrated engine compatible with ACS. Synthetic test fixtures
+are software tests, not calibrated society-model output.
+
+```sh
+python -m empirical.residential_mobility.ensemble replicate-observations.json > ensemble-summary.json
+python -m unittest empirical.tests.test_residential_mobility_ensemble -v
+```
+
+The input must contain exactly `manifest` and `replicates`. `manifest` contains
+exactly these four fields:
+
+- `model_artifact_sha256`: lowercase 64-hex SHA256 of a retained, frozen model
+  source artifact. This is **not** a Git SHA1 commit identifier. Record how the
+  artifact was produced and retain its bytes outside this aggregate input.
+- `configuration_sha256`: lowercase SHA256 of the shared run configuration
+  artifact, excluding the per-run random seed.
+- `observation_design_sha256`: lowercase SHA256 of the shared calendar,
+  geography and observation-design artifact.
+- `replicate_design`: exactly `independent_identically_configured_declared`.
+
+`replicates` is a JSON list of at least two objects, each with exactly `seed`
+(a unique nonnegative integer, not a boolean) and `observation` (the exact input
+object accepted by `evaluate.py`, described above). All runs must declare the
+same `benchmark_use`. Do not mix parameter settings, time mappings, observation
+designs, or tuning roles into one ensemble. No free-form metadata, person records,
+or per-run overriding configuration fields are accepted. Repeated identical
+aggregate outcomes are allowed: a deterministic model can produce them.
+
+For every category share (pooled and within each age bin), each age-bin TV,
+pooled TV and ACS-age-weighted TV, output reports the equal-replicate mean,
+sample standard deviation using denominator R-1, minimum, maximum, and
+`conditional_monte_carlo_se = sample_sd / sqrt(R)`. Here **R is the number of
+runs**, never the number of people, monthly waves, migration events or recurring
+person-observations. Runs receive equal weight even if their observed population
+sizes differ. Mean run TV is not TV of pooled counts or of the mean distribution;
+these nonlinear quantities answer different questions.
+
+The Monte Carlo SE estimates simulation-average variability **only conditional
+on genuinely independent, identically configured runs**. Distinct seeds do not
+prove independent random streams, and submitted hashes are declarations, not
+verification that files existed or were frozen before benchmark inspection.
+The report keeps those statuses explicit, retains each observation payload hash
+and the verified ACS evidence hashes, and rejects reference changes across runs.
+A run's person-observation count is retained as a diagnostic, not an effective
+independent sample size. No bootstrap of persons/months is performed.
+
+No ACS survey uncertainty, design effects, model structural uncertainty, causal
+identification, confidence intervals, p-values, pass/fail decision or empirical
+holdout is supplied. More runs reduce conditional simulation noise, not bias or
+missing mechanisms. Zero between-run variation does not establish certainty or
+accuracy. Repeatedly selecting configurations against this benchmark remains
+tuning. Both scientific-validity and held-out-validation flags remain false.

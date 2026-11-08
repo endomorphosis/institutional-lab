@@ -38,6 +38,12 @@ See the [capability catalog](docs/FEATURES.md), [migration guide](docs/MONOREPO_
 
 ## Empirical component scope
 
+The separate [residential mobility observation layer](empirical/residential_mobility/OBSERVATION.md)
+records explicit calendar/residence endpoints. Its [replicate evaluator](empirical/residential_mobility/EVALUATION.md#independent-replicate-summary)
+reports equally weighted run discrepancies and conditional Monte Carlo variability,
+not independence of recurring person-observations. The integrated engine remains
+household-only and cannot pass the national ACS observation-coverage gate.
+
 The v0.20 starter target is **provisional U.S. national**, not a universal human model. Default empirical table forcing initializes July 2024 population estimates and holds 2024 period rates fixed, with no migration. Projection counts are calculated expected masses, **not observed calendar-year totals or official forecasts**. A three-coefficient fertility curve is available only through an explicitly selected fitted profile. In already-inspected 2025 retrospective assessment, it **fails to beat 2024 age-profile persistence** (weighted RMSE 4.055 versus 2.414 births per 1,000 female-years). Table forcing remains default.
 
 See the [CLI/profile guide](docs/EMPIRICAL_DEMOGRAPHY.md), [source manifest](empirical/v20/source_manifest.json), [calibration scope](empirical/v20/CALIBRATION_SCOPE.md), [parameter registry](empirical/v20/PARAMETER_REGISTRY.json), and [bounded numerical acceptance report](validation/empirical_demography/acceptance.json). Economic, political, mating, cultural and inherited behavioral mechanisms remain empirically unidentified. Numerical convergence is not empirical uncertainty or whole-society validation.
