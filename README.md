@@ -38,6 +38,8 @@ See the [capability catalog](docs/FEATURES.md), [migration guide](docs/MONOREPO_
 
 ## Empirical component scope
 
+The demographic component also supports [separate gross immigration and emigration scenarios](docs/gross_international_migration.md), retaining arrival/departure accounting even when net migration is zero. These are explicit assumed inputs, not gross flows inferred from Census net totals or a calibrated migration mechanism.
+
 The separate [residential mobility observation layer](empirical/residential_mobility/OBSERVATION.md)
 records explicit calendar/residence endpoints. Its [replicate evaluator](empirical/residential_mobility/EVALUATION.md#independent-replicate-summary)
 reports equally weighted run discrepancies and conditional Monte Carlo variability,

@@ -130,6 +130,26 @@ class DemographyConfig:
         except (ValueError, TypeError): raise ValueError('invalid start_date') from None
 
 
+
+def _validate_migration_metadata(allocation_basis, provenance):
+    if not isinstance(allocation_basis, str) or not allocation_basis.strip():
+        raise ValueError('explicit migration allocation basis required')
+    if not isinstance(provenance, dict) or any(
+        not isinstance(provenance.get(key), str) or not provenance[key].strip()
+        for key in ('source', 'reference_period')):
+        raise ValueError('migration provenance requires source and reference_period strings')
+    window_keys = ('observation_start_date', 'observation_end_date')
+    if any(key in provenance for key in window_keys):
+        from datetime import date
+        try:
+            start, end = (date.fromisoformat(provenance[key]) for key in window_keys)
+        except (KeyError, TypeError, ValueError):
+            raise ValueError('migration observation window requires both valid ISO dates') from None
+        if any(provenance[key] != value.isoformat() for key, value in zip(window_keys, (start, end))):
+            raise ValueError('migration observation dates must use YYYY-MM-DD format')
+        if end <= start: raise ValueError('migration observation window must be increasing')
+
+
 @dataclass(frozen=True)
 class NetInternationalMigration:
     """Explicit signed net flow, not gross arrivals or a behavioral propensity.
@@ -160,22 +180,7 @@ class NetInternationalMigration:
         weight_sum = math.fsum(w for sex in SEXES for w in self.age_sex_weights[sex])
         if not math.isclose(weight_sum, 1., rel_tol=0., abs_tol=1e-12):
             raise ValueError('migration allocation weights must sum to one; no automatic normalization')
-        if not isinstance(self.allocation_basis, str) or not self.allocation_basis.strip():
-            raise ValueError('explicit migration allocation basis required')
-        if not isinstance(self.provenance, dict) or any(
-                not isinstance(self.provenance.get(key), str) or not self.provenance[key].strip()
-                for key in ('source', 'reference_period')):
-            raise ValueError('migration provenance requires source and reference_period strings')
-        window_keys = ('observation_start_date', 'observation_end_date')
-        if any(key in self.provenance for key in window_keys):
-            from datetime import date
-            try:
-                start, end = (date.fromisoformat(self.provenance[key]) for key in window_keys)
-            except (KeyError, TypeError, ValueError):
-                raise ValueError('migration observation window requires both valid ISO dates') from None
-            if any(self.provenance[key] != value.isoformat() for key, value in zip(window_keys, (start, end))):
-                raise ValueError('migration observation dates must use YYYY-MM-DD format')
-            if end <= start: raise ValueError('migration observation window must be increasing')
+        _validate_migration_metadata(self.allocation_basis, self.provenance)
         try:
             seal = _payload_hash(self._payload())
         except (TypeError, ValueError) as exc:
@@ -201,6 +206,99 @@ class NetInternationalMigration:
         result = self._payload()
         result['payload_sha256'] = self._validated_payload_sha256
         return result
+
+
+@dataclass(frozen=True)
+class GrossInternationalMigration:
+    """Explicit annual incoming/outgoing persons by age/source sex, not rates."""
+    annual_incoming: dict
+    annual_outgoing: dict
+    allocation_basis: str
+    provenance: dict
+    _validated_payload_sha256: str = field(default='', init=False, repr=False, compare=False)
+
+    def __post_init__(self):
+        for name in ('annual_incoming', 'annual_outgoing', 'provenance'):
+            object.__setattr__(self, name, deepcopy(getattr(self, name)))
+        for values in (self.annual_incoming, self.annual_outgoing):
+            if not isinstance(values, dict) or set(values) != set(SEXES):
+                raise ValueError('gross migration requires male/female arrays')
+            for sex in SEXES:
+                if not isinstance(values[sex], (list, tuple)) or len(values[sex]) != 101:
+                    raise ValueError('gross migration requires ages 0..99 and 100+')
+                for amount in values[sex]: _finite(amount, 'gross annual persons')
+            _gross_sum(v for sex in SEXES for v in values[sex])
+        _validate_migration_metadata(self.allocation_basis, self.provenance)
+        try:
+            seal = _payload_hash(self._payload())
+        except (TypeError, ValueError) as exc:
+            raise ValueError('gross migration payload must be finite JSON-compatible values') from exc
+        object.__setattr__(self, '_validated_payload_sha256', seal)
+
+    def _payload(self):
+        return deepcopy(dict(schema='institutional-lab/gross-international-migration/v1',
+            annual_incoming=self.annual_incoming, annual_outgoing=self.annual_outgoing,
+            units='persons/year', allocation_basis=self.allocation_basis, provenance=self.provenance))
+
+    def _validate_unchanged(self):
+        try:
+            unchanged = _payload_hash(self._payload()) == self._validated_payload_sha256
+        except (TypeError, ValueError):
+            unchanged = False
+        if not unchanged: raise ValueError('gross migration modified after validation')
+
+    def to_dict(self):
+        self._validate_unchanged()
+        result = self._payload()
+        result['payload_sha256'] = self._validated_payload_sha256
+        return result
+
+
+def _gross_sum(values):
+    try:
+        value = math.fsum(values)
+    except OverflowError as exc:
+        raise ValueError('gross migration mass overflow') from exc
+    _finite(value, 'gross migration mass')
+    return value
+
+
+def _apply_gross_migration_half_step(masses, migration, k, incoming_ledger, outgoing_ledger, step, phase):
+    """Preflight every cell and ledger before committing a boundary update.
+
+    Departures use the pre-boundary resident stock; incoming mass at the same
+    boundary cannot finance them. Removal preserves actual within-age shares.
+    """
+    migration._validate_unchanged()
+    proposed = deepcopy(masses)
+    ins, outs = deepcopy(incoming_ledger), deepcopy(outgoing_ledger)
+    incoming, outgoing = [], []
+    for sex in SEXES:
+        for age in range(101):
+            inc = migration.annual_incoming[sex][age]/(2*k)
+            out = migration.annual_outgoing[sex][age]/(2*k)
+            if inc == 0. and out == 0.: continue
+            lo, hi = (age*k, (age+1)*k) if age < 100 else (100*k, 100*k+1)
+            available = _gross_sum(masses[sex][lo:hi])
+            if out > available:
+                raise ValueError(f'infeasible gross departure at substep {step+1} {phase}: {sex} age {age}')
+            fraction = (available-out)/available if out else 1.
+            for i in range(lo, hi):
+                proposed[sex][i] = masses[sex][i]*fraction + inc/(hi-lo)
+                _finite(proposed[sex][i], 'post-gross-migration cell')
+            ins[sex][age] = _gross_sum((ins[sex][age], inc))
+            outs[sex][age] = _gross_sum((outs[sex][age], out))
+            incoming.append(inc)
+            outgoing.append(out)
+    # Also guard cross-cell overflow and cumulative ledger overflow atomically.
+    for values in (proposed, ins, outs):
+        _gross_sum(v for sex in SEXES for v in values[sex])
+    totals = _gross_sum(incoming), _gross_sum(outgoing)
+    for sex in SEXES:
+        masses[sex][:] = proposed[sex]
+        incoming_ledger[sex][:] = ins[sex]
+        outgoing_ledger[sex][:] = outs[sex]
+    return totals
 
 
 def _apply_migration_half_step(masses, migration, k, applied_age_sex, step, phase):
@@ -305,7 +403,7 @@ def survival_and_exposure(n, hazard, years):
     return n*(1-loss_fraction), n*years if hazard == 0 else n*loss_fraction/hazard
 
 
-def project_months(profile, months=12, config=None, *, migration=None):
+def project_months(profile, months=12, config=None, *, migration=None, gross_migration=None):
     """Project expected counts, with no stochastic or sampling-uncertainty claim.
 
     Uniform subannual initial age masses; births at each substep midpoint.
@@ -324,6 +422,14 @@ def project_months(profile, months=12, config=None, *, migration=None):
     if config.start_date != f'{profile.year}-07-01':
         raise ValueError('initial counts require July 1 reference date in profile year')
     if type(months) is not int or not 0 <= months <= 1200: raise ValueError('months must be integer in [0,1200]')
+    if migration is not None and gross_migration is not None:
+        raise ValueError('net and gross migration inputs are mutually exclusive')
+    if gross_migration is not None:
+        if not isinstance(gross_migration, GrossInternationalMigration):
+            raise ValueError('GrossInternationalMigration required')
+        gross_migration._validate_unchanged()
+        for values in (gross_migration.annual_incoming, gross_migration.annual_outgoing):
+            _finite(_gross_sum(v for sex in SEXES for v in values[sex])*(months/12), 'scenario gross migration')
     if migration is not None:
         if not isinstance(migration, NetInternationalMigration):
             raise ValueError('NetInternationalMigration required')
@@ -342,10 +448,17 @@ def project_months(profile, months=12, config=None, *, migration=None):
     total_births = total_deaths = 0.
     total_migration = 0.
     migration_age_sex = {s:[0.]*101 for s in SEXES}
+    incoming_age_sex = {s:[0.]*101 for s in SEXES}
+    outgoing_age_sex = {s:[0.]*101 for s in SEXES}
+    total_incoming = total_outgoing = 0.
     history = []
     for step in range(months*k//12):
         if migration is not None and migration.annual_persons != 0.:
             total_migration += _apply_migration_half_step(masses, migration, k, migration_age_sex, step, 'start')
+        if gross_migration is not None:
+            inc, out = _apply_gross_migration_half_step(masses, gross_migration, k, incoming_age_sex, outgoing_age_sex, step, 'start')
+            total_incoming = _gross_sum(v for sex in SEXES for v in incoming_age_sex[sex])
+            total_outgoing = _gross_sum(v for sex in SEXES for v in outgoing_age_sex[sex])
         next_mass = {s:[0.]*(100*k+1) for s in SEXES}
         step_births = step_deaths = 0.
         for sex in SEXES:
@@ -389,16 +502,28 @@ def project_months(profile, months=12, config=None, *, migration=None):
         masses = next_mass
         if migration is not None and migration.annual_persons != 0.:
             total_migration += _apply_migration_half_step(masses, migration, k, migration_age_sex, step, 'end')
+        if gross_migration is not None:
+            inc, out = _apply_gross_migration_half_step(masses, gross_migration, k, incoming_age_sex, outgoing_age_sex, step, 'end')
+            total_incoming = _gross_sum(v for sex in SEXES for v in incoming_age_sex[sex])
+            total_outgoing = _gross_sum(v for sex in SEXES for v in outgoing_age_sex[sex])
         total_births += step_births
         total_deaths += step_deaths
         if (step+1) % (k//12) == 0:
             population = sum(sum(v) for v in masses.values())
-            if migration is not None: _finite(population, 'post-migration total population')
+            if migration is not None or gross_migration is not None: _finite(population, 'post-migration total population')
             history.append(dict(month=(step+1)*12//k,population=population,births_cumulative=total_births,
                                 deaths_cumulative=total_deaths,stock_balance_residual=population-initial-total_births+total_deaths))
             if migration is not None:
                 history[-1]['net_migration_cumulative'] = total_migration
                 history[-1]['stock_balance_residual'] -= total_migration
+            if gross_migration is not None:
+                history[-1].update(incoming_migration_cumulative=total_incoming,
+                    outgoing_migration_cumulative=total_outgoing,
+                    net_migration_cumulative=total_incoming-total_outgoing,
+                    incoming_migration_age_sex=deepcopy(incoming_age_sex),
+                    outgoing_migration_age_sex=deepcopy(outgoing_age_sex),
+                    net_migration_age_sex={s:[a-b for a,b in zip(incoming_age_sex[s], outgoing_age_sex[s])] for s in SEXES})
+                history[-1]['stock_balance_residual'] -= total_incoming-total_outgoing
     final = {s:[sum(masses[s][a*k:(a+1)*k]) for a in range(100)]+[masses[s][-1]] for s in SEXES}
     final_total = sum(sum(v) for v in final.values())
     fit_metadata = profile.provenance.get('fertility_calibration')
@@ -479,4 +604,28 @@ def project_months(profile, months=12, config=None, *, migration=None):
             'A single signed total and nonnegative allocation cannot represent mixed-sign age/source-sex net flows',
             'Census residual component is separate and is not added to net migration or used to force population agreement',
             'Migration allocation is supplied scenario forcing, not a claim of matched-period projection or empirical age-profile identification']
+    if gross_migration is not None:
+        report.update(incoming_migration=total_incoming, outgoing_migration=total_outgoing,
+            net_migration=total_incoming-total_outgoing,
+            incoming_migration_age_sex=incoming_age_sex, outgoing_migration_age_sex=outgoing_age_sex,
+            net_migration_age_sex={s:[a-b for a,b in zip(incoming_age_sex[s], outgoing_age_sex[s])] for s in SEXES},
+            stock_balance_residual=report['stock_balance_residual']-total_incoming+total_outgoing,
+            stock_balance=dict(identity='initial + births - deaths + incoming - outgoing = final',
+                initial=initial, births=total_births, deaths=total_deaths, incoming=total_incoming,
+                outgoing=total_outgoing, final=final_total),
+            gross_migration=dict(inputs=gross_migration.to_dict(),
+                source_status='supplied_scenario_assertion_not_independently_verified',
+                timing='annual persons / (2 * steps_per_year) at each start/end boundary; departures before arrivals',
+                requested_incoming=_gross_sum(v for sex in SEXES for v in gross_migration.annual_incoming[sex])*(months/12),
+                requested_outgoing=_gross_sum(v for sex in SEXES for v in gross_migration.annual_outgoing[sex])*(months/12),
+                incoming_applied_minus_requested=total_incoming-_gross_sum(v for sex in SEXES for v in gross_migration.annual_incoming[sex])*(months/12),
+                outgoing_applied_minus_requested=total_outgoing-_gross_sum(v for sex in SEXES for v in gross_migration.annual_outgoing[sex])*(months/12),
+                incoming_allocation='uniform within single-year age; 100+ memoryless tail',
+                outgoing_allocation='proportional to actual within-age stock; all-cell feasibility preflight',
+                exposure='start-half resident mass receives exposure; end-half arrivals receive none in that substep'))
+        report['evidence']['assumed'][0] = 'open population with explicit gross international migration scenario forcing'
+        report['evidence']['supplied'] += ['separate nonnegative annual incoming/outgoing persons by age/source sex and provenance assertions']
+        report['limits'] += ['Gross flows and their allocation are explicit scenario assumptions, not inferred from Census net migration or ACS',
+            'No observed gross migration calibration, migration propensity, political motive or causal mechanism is identified',
+            'Fixed gross annual flows may be applied outside their source reference period; no matched-period reconstruction claimed']
     return report

@@ -152,7 +152,8 @@ attribution does not imply endorsement; see the manifest's rights notes.
 
 1. Select the target geography and time period before expanding calibration.
 2. Obtain compatible migration and household/age-relationship evidence; the current
-   closed population has neither a calibrated migration process nor households.
+   default closed population and opt-in net/gross scenario forcing do not supply
+   a calibrated migration process or household model. See [gross scenario API](gross_international_migration.md).
 3. Anchor labor, income and resource units before claiming calibrated economic links.
 4. Reconcile demographic events and disjoint cause-specific mortality before coupling
    to resource/conflict mechanisms, avoiding double-counted deaths or births.
