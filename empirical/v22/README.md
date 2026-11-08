@@ -221,3 +221,66 @@ seasonal factors may incorporate later information, so chronological matrix
 freezing does not reproduce an authentic historical real-time forecast. Closed
 stock errors include omitted external scope changes. No uncertainty interval,
 behavioral identification or whole-society validity is established.
+
+## Exploratory rolling-origin endpoint evaluation
+
+`empirical.v22.rolling_origin_evaluate` extends the single December-2023 origin
+without adding a new model, tuning parameters or changing defaults. Training
+always starts January 2022 and requires at least 12 complete months. At each
+eligible origin from December 2022 onward, it refits the 12-month-half-life
+adaptive and **expanding pooled** estimators, uses that origin's monthly matrix
+for the lagged reference, and identity for persistence. It then freezes every
+matrix and the observed origin stocks for that entire path. No later observation
+resets stocks or refits a matrix *within* a path.
+
+Endpoints are scored separately at horizons 1, 3, 6 and 12 months when an observed
+target exists. Eligible origin counts are respectively 24, 22, 19 and 13; the last
+origin is November 2024 for h1, September 2024 for h3, June 2024 for h6,
+and December 2023 for h12. Each first origin is December 2022 and each final target is December 2024.
+Every origin, target, training window, fit, prediction and signed error is retained.
+
+Per-horizon MAE averages the absolute E/U/N endpoint errors equally across states
+and origins, with state-specific MAE and signed bias also reported. **There is no
+pooled heterogeneous-horizon headline score.** A second set of scores uses only
+the 13 common origins December 2022–December 2023 at every horizon, separating
+horizon differences from changing origin composition.
+
+All eligible origins, thousand persons/state-endpoint:
+
+| Horizon | Origins | Adaptive | Expanding pooled | Lagged | Persistence |
+|---|---:|---:|---:|---:|---:|
+| 1 month | 24 | 244.183 | 255.532 | 299.222 | 221.972 |
+| 3 months | 22 | 404.495 | 420.060 | 619.291 | 313.106 |
+| 6 months | 19 | 602.357 | 617.672 | 966.189 | 392.860 |
+| 12 months | 13 | 934.163 | 916.706 | 1742.429 | 621.026 |
+
+Common 13-origin subset, same units:
+
+| Horizon | Adaptive | Expanding pooled | Lagged | Persistence |
+|---|---:|---:|---:|---:|
+| 1 month | 242.956 | 242.648 | 338.179 | 249.795 |
+| 3 months | 352.618 | 349.901 | 620.593 | 328.795 |
+| 6 months | 563.314 | 559.173 | 1055.014 | 391.487 |
+| 12 months | 934.163 | 916.706 | 1742.429 | 621.026 |
+
+Adaptive loses to persistence at every full-sample horizon. On common origins it
+loses to expanding pooled at every horizon and beats persistence only at h1.
+Those differences show why changing origin composition cannot be ignored. All
+unfavorable results are retained, with no selection of a favorable headline.
+
+```sh
+python -m empirical.v22.rolling_origin_evaluate --output runs/labor-rolling-origin-development.json
+python -m unittest tests.test_empirical_labor_rolling_origin -v
+```
+
+The CLI verifies the retained source hashes/regenerated CSV, refuses overwrite
+and input-tree writes, and preserves source provenance. The retained report is
+`validation/empirical_labor_rolling_origin/development.json`.
+
+This is **exploratory already-inspected development evaluation**, not a new
+holdout. Overlapping windows and reused observations are dependent; no IID
+confidence interval or p-value is supplied. Revised-vintage seasonal factors can
+use later information, so chronological fitting is not historical real-time
+forecasting. Closed paths omit external scope changes. More origins in this short
+period do not establish prospective accuracy, regime robustness, causal effects,
+or whole-society validity. Half life remains 12 months without optimization.
