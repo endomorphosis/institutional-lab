@@ -174,3 +174,50 @@ superiority is claimed. Recency weighting does not identify labor mechanisms,
 duration dependence, wages, institutional causes, demographic coupling or a
 validated whole-society model. No uncertainty interval is inferred from CPS
 aggregate masses, and no held-out or causal validity is established.
+
+## Fixed-origin multi-month forecasts
+
+`forecast_closed(stocks, matrix, horizon_months)` in
+`institutional_lab.empirical_labor` propagates one initial E/U/N stock vector
+through a **single frozen matrix**, without future observations or stock resets.
+It validates finite nonnegative stocks and a stochastic matrix, requires a
+nonboolean integer horizon from 0 through 1200, and returns each horizon's stocks,
+core flows, per-step and initial-to-current conservation residuals. Zero horizon
+returns the validated initial state and an empty history. Inputs are detached
+and not mutated. All masses use consistent caller units; CPS evaluation uses
+thousands of people. No external scope flows are included.
+
+`empirical.v22.fixed_origin_evaluate` freezes four matrices at December 2023:
+12-month-half-life adaptive and pooled fixed matrices both use January 2022
+through December 2023; lagged uses December 2023 alone; persistence uses identity.
+Starting from December 2023 stocks, each predicts all 12 months of 2024 without
+refitting, resetting to observed stocks or using outcome-month core exposures.
+The report retains all stocks, flows, horizon-specific signed errors and aggregate
+state/horizon MAE. Unlike the separate adaptive walk-forward path, even its later
+forecasts do not consume newly observed prior-month flows.
+
+```sh
+python -m empirical.v22.fixed_origin_evaluate --output runs/labor-fixed-origin-development.json
+python -m unittest tests.test_empirical_labor_fixed_origin -v
+```
+
+Source hashes and regenerated CSV are verified before evaluation. The CLI refuses
+existing outputs and writes outside the empirical input tree. The retained result
+is `validation/empirical_labor_fixed_origin/development.json`; existing reports
+and model defaults are unchanged.
+
+| Frozen strategy | Stock MAE, thousand persons/state-month |
+|---|---:|
+| Adaptive, 12-month half life | 487.264 |
+| Pooled 2022–23 | 554.370 |
+| December 2023 matrix | 2713.246 |
+| Persistence | 376.361 |
+
+Adaptive improves on the other fitted matrices but **still loses to persistence**.
+The poor frozen last-month path is retained, not replaced by its more favorable
+walk-forward result. This is already-inspected 2024 **development evaluation**,
+not an optimizer, independent holdout or causal assessment. Source revisions and
+seasonal factors may incorporate later information, so chronological matrix
+freezing does not reproduce an authentic historical real-time forecast. Closed
+stock errors include omitted external scope changes. No uncertainty interval,
+behavioral identification or whole-society validity is established.

@@ -109,3 +109,32 @@ def source_accounting(previous, current):
     return {
         'origin_residual_thousands': tuple(_sum((*matrix[i], outgoing[i], -prior[i])) for i in range(3)),
         'destination_residual_thousands': tuple(_sum(tuple(matrix[i][j] for i in range(3)) + (incoming[j], -final[j])) for j in range(3))}
+
+
+def forecast_closed(stocks, matrix, horizon_months):
+    """Fixed-origin closed-stock path with a frozen matrix and no future inputs.
+
+    E/U/N stocks and flows are masses in the caller's consistent units. Scope
+    inflows/outflows are zero, and months are discrete transition intervals.
+    """
+    if type(horizon_months) is not int or not 0 <= horizon_months <= 1200:
+        raise ValueError('horizon_months must be an integer in [0,1200]')
+    initial = _vector(stocks)
+    frozen = validate_matrix(matrix)
+    initial_total = _sum(initial)
+    current = initial
+    months = []
+    for horizon in range(1, horizon_months + 1):
+        ledger = step(current, frozen)
+        current = ledger['final']
+        residual = _sum((*current, -initial_total))
+        if not math.isclose(residual, 0., rel_tol=0., abs_tol=1e-10 * max(1., initial_total)):
+            raise ValueError('fixed-origin path does not conserve mass')
+        months.append(dict(horizon_months=horizon, stocks=current,
+                           core_flows=ledger['core_flows'],
+                           accounting_residual=ledger['accounting_residual'],
+                           cumulative_accounting_residual=residual))
+    return dict(states=STATES, initial=initial, matrix=frozen,
+                horizon_months=horizon_months, final=current, months=months,
+                scope='closed; no external inflows/outflows',
+                information_set='initial stocks and fixed matrix only; no future observations')
