@@ -1,0 +1,2385 @@
+{
+  "schema": "institutional-lab/open-finite-labor-cohort-demo/v1",
+  "training_months": [
+    "2022-01",
+    "2022-02",
+    "2022-03",
+    "2022-04",
+    "2022-05",
+    "2022-06",
+    "2022-07",
+    "2022-08",
+    "2022-09",
+    "2022-10",
+    "2022-11",
+    "2022-12",
+    "2023-01",
+    "2023-02",
+    "2023-03",
+    "2023-04",
+    "2023-05",
+    "2023-06",
+    "2023-07",
+    "2023-08",
+    "2023-09",
+    "2023-10",
+    "2023-11",
+    "2023-12"
+  ],
+  "fit": {
+    "matrix": [
+      [
+        0.9605070451251341,
+        0.009565582201403928,
+        0.029927372673461947
+      ],
+      [
+        0.28761675952198495,
+        0.4686121409191641,
+        0.24377109955885093
+      ],
+      [
+        0.047089292085950106,
+        0.016798279925823056,
+        0.9361124279882268
+      ]
+    ],
+    "origin_exposure_thousands": [
+      3825695.0,
+      144849.0,
+      2387804.0
+    ],
+    "months": 24,
+    "denominator": "pooled core origin flows; conditional on remaining in universe"
+  },
+  "initial_synthetic_counts": [
+    600,
+    50,
+    350
+  ],
+  "assumed_exit_probabilities": [
+    0.01,
+    0.02,
+    0.01
+  ],
+  "assumed_end_month_arrivals": [
+    [
+      5,
+      1,
+      2
+    ],
+    [
+      5,
+      1,
+      2
+    ],
+    [
+      5,
+      1,
+      2
+    ],
+    [
+      5,
+      1,
+      2
+    ],
+    [
+      5,
+      1,
+      2
+    ],
+    [
+      5,
+      1,
+      2
+    ],
+    [
+      5,
+      1,
+      2
+    ],
+    [
+      5,
+      1,
+      2
+    ],
+    [
+      5,
+      1,
+      2
+    ],
+    [
+      5,
+      1,
+      2
+    ],
+    [
+      5,
+      1,
+      2
+    ],
+    [
+      5,
+      1,
+      2
+    ]
+  ],
+  "analytic_endpoint": {
+    "initial": [
+      600,
+      50,
+      350
+    ],
+    "horizon_months": 12,
+    "augmented_states": [
+      "E",
+      "U",
+      "N",
+      "outside"
+    ],
+    "supplied_core_matrix": [
+      [
+        0.9605070451251341,
+        0.009565582201403928,
+        0.029927372673461947
+      ],
+      [
+        0.28761675952198495,
+        0.4686121409191641,
+        0.24377109955885093
+      ],
+      [
+        0.047089292085950106,
+        0.016798279925823056,
+        0.9361124279882268
+      ]
+    ],
+    "effective_core_matrix": [
+      [
+        0.9605070451251341,
+        0.00956558220140391,
+        0.029927372673462016
+      ],
+      [
+        0.28761675952198495,
+        0.46861214091916414,
+        0.2437710995588509
+      ],
+      [
+        0.047089292085950106,
+        0.016798279925823063,
+        0.9361124279882268
+      ]
+    ],
+    "supplied_exit_probabilities": [
+      0.01,
+      0.02,
+      0.01
+    ],
+    "arrivals": [
+      [
+        5,
+        1,
+        2
+      ],
+      [
+        5,
+        1,
+        2
+      ],
+      [
+        5,
+        1,
+        2
+      ],
+      [
+        5,
+        1,
+        2
+      ],
+      [
+        5,
+        1,
+        2
+      ],
+      [
+        5,
+        1,
+        2
+      ],
+      [
+        5,
+        1,
+        2
+      ],
+      [
+        5,
+        1,
+        2
+      ],
+      [
+        5,
+        1,
+        2
+      ],
+      [
+        5,
+        1,
+        2
+      ],
+      [
+        5,
+        1,
+        2
+      ],
+      [
+        5,
+        1,
+        2
+      ]
+    ],
+    "probability_policy": "canonical cumulative thresholds at retention*p0, retention*(p0+p1), retention; interval widths reported as augmented probabilities",
+    "augmented_transition": [
+      [
+        0.9509019746738827,
+        0.009469926379389926,
+        0.029628098946727355,
+        0.010000000000000009
+      ],
+      [
+        0.28186442433154524,
+        0.4592398981007809,
+        0.23889567756767383,
+        0.020000000000000018
+      ],
+      [
+        0.046618399165090606,
+        0.016630297126564837,
+        0.9267513037083446,
+        0.010000000000000009
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "augmented_mean": [
+      596.9152262825442,
+      23.27121324298472,
+      353.9869463420542,
+      121.82661413241699
+    ],
+    "augmented_covariance": [
+      [
+        245.2207701424221,
+        -11.595633185052206,
+        -167.83274207573203,
+        -65.79239488163789
+      ],
+      [
+        -11.595633185052206,
+        21.56742549361114,
+        -7.534146819805263,
+        -2.437645488753671
+      ],
+      [
+        -167.83274207573203,
+        -7.534146819805263,
+        214.97433815685082,
+        -39.60744926131354
+      ],
+      [
+        -65.79239488163789,
+        -2.437645488753671,
+        -39.60744926131354,
+        107.8374896317051
+      ]
+    ],
+    "active_mean": [
+      596.9152262825442,
+      23.27121324298472,
+      353.9869463420542
+    ],
+    "active_covariance": [
+      [
+        245.2207701424221,
+        -11.595633185052206,
+        -167.83274207573203
+      ],
+      [
+        -11.595633185052206,
+        21.56742549361114,
+        -7.534146819805263
+      ],
+      [
+        -167.83274207573203,
+        -7.534146819805263,
+        214.97433815685082
+      ]
+    ],
+    "expected_cumulative_exits": 121.82661413241699,
+    "cumulative_arrivals": 96,
+    "months": [
+      {
+        "month": 1,
+        "active_mean": [
+          605.9508457286885,
+          35.46455472697069,
+          356.0845995443407
+        ],
+        "outside_mean": 10.500000000000007,
+        "active_covariance": [
+          [
+            53.68908248103673,
+            -12.1464997323077,
+            -35.39214207927637
+          ],
+          [
+            -12.1464997323077,
+            23.76888444933003,
+            -11.048119220702233
+          ],
+          [
+            -35.39214207927637,
+            -11.048119220702233,
+            50.10055513420585
+          ]
+        ],
+        "expected_ledger_residual": -1.0658141036401503e-13
+      },
+      {
+        "month": 2,
+        "active_mean": [
+          607.7961460591109,
+          28.946841090199577,
+          358.4273673034198
+        ],
+        "outside_mean": 20.829645547269728,
+        "active_covariance": [
+          [
+            91.8995140967999,
+            -12.924579795665736,
+            -66.67419659676266
+          ],
+          [
+            -12.924579795665736,
+            25.060504982936422,
+            -11.420744786304606
+          ],
+          [
+            -66.67419659676266,
+            -11.420744786304606,
+            85.4676243901991
+          ]
+        ],
+        "expected_ledger_residual": 2.1316282072803006e-14
+      },
+      {
+        "month": 3,
+        "active_mean": [
+          607.8229502675333,
+          26.010082726007717,
+          359.0961495037599
+        ],
+        "outside_mean": 31.070817502699033,
+        "active_covariance": [
+          [
+            122.30008251495654,
+            -12.420723448694835,
+            -91.59228957105852
+          ],
+          [
+            -12.420723448694835,
+            23.76082738326719,
+            -10.50717124902505
+          ],
+          [
+            -91.59228957105852,
+            -10.50717124902505,
+            113.0836429358805
+          ]
+        ],
+        "expected_ledger_residual": -9.592326932761353e-14
+      },
+      {
+        "month": 4,
+        "active_mean": [
+          607.051848292098,
+          24.672781994674665,
+          359.0151595582951
+        ],
+        "outside_mean": 41.260210154932125,
+        "active_covariance": [
+          [
+            147.26689324752698,
+            -12.074241545022579,
+            -111.0880971128242
+          ],
+          [
+            -12.074241545022579,
+            22.789454089283705,
+            -9.734251936835024
+          ],
+          [
+            -111.0880971128242,
+            -9.734251936835024,
+            135.3101256063291
+          ]
+        ],
+        "expected_ledger_residual": 1.4210854715202004e-14
+      },
+      {
+        "month": 5,
+        "active_mean": [
+          605.9378927785802,
+          24.049990977291458,
+          358.59778037079866
+        ],
+        "outside_mean": 51.41433587332956,
+        "active_covariance": [
+          [
+            167.98065007110108,
+            -11.9223190558776,
+            -126.29005773103184
+          ],
+          [
+            -11.9223190558776,
+            22.260994312656933,
+            -9.18626046779535
+          ],
+          [
+            -126.29005773103184,
+            -9.18626046779535,
+            153.37191920372402
+          ]
+        ],
+        "expected_ledger_residual": -4.263256414560601e-14
+      },
+      {
+        "month": 6,
+        "active_mean": [
+          604.6836300999179,
+          23.746490277324874,
+          358.029187198388
+        ],
+        "outside_mean": 61.5406924243692,
+        "active_covariance": [
+          [
+            185.2590255325348,
+            -11.865286283901925,
+            -138.1030674854839
+          ],
+          [
+            -11.865286283901925,
+            21.989359931152233,
+            -8.78807632578062
+          ],
+          [
+            -138.1030674854839,
+            -8.78807632578062,
+            168.10901092600784
+          ]
+        ],
+        "expected_ledger_residual": -4.263256414560601e-14
+      },
+      {
+        "month": 7,
+        "active_mean": [
+          603.3788962884638,
+          23.58577699817003,
+          357.3925763104674
+        ],
+        "outside_mean": 71.64275040289876,
+        "active_covariance": [
+          [
+            199.74127474069454,
+            -11.83898363168796,
+            -147.22217956287102
+          ],
+          [
+            -11.83898363168796,
+            21.844119701786084,
+            -8.481026995381255
+          ],
+          [
+            -147.22217956287102,
+            -8.481026995381255,
+            180.16445015611134
+          ]
+        ],
+        "expected_ledger_residual": 1.4210854715202004e-14
+      },
+      {
+        "month": 8,
+        "active_mean": [
+          602.063245194331,
+          23.48902828686822,
+          356.72554584994936
+        ],
+        "outside_mean": 81.72218066885148,
+        "active_covariance": [
+          [
+            211.94293324314847,
+            -11.81364375379606,
+            -154.18700987812917
+          ],
+          [
+            -11.81364375379606,
+            21.757606781074337,
+            -8.231495360528635
+          ],
+          [
+            -154.18700987812917,
+            -8.231495360528635,
+            190.04850530162838
+          ]
+        ],
+        "expected_ledger_residual": 0.0
+      },
+      {
+        "month": 9,
+        "active_mean": [
+          600.7538240588585,
+          23.421045384795306,
+          356.0452814113144
+        ],
+        "outside_mean": 91.77984914503166,
+        "active_covariance": [
+          [
+            222.28244986170503,
+            -11.77798560936665,
+            -159.4230912439986
+          ],
+          [
+            -11.77798560936665,
+            21.69775107428216,
+            -8.020927360083732
+          ],
+          [
+            -159.4230912439986,
+            -8.020927360083732,
+            198.17105124640696
+          ]
+        ],
+        "expected_ledger_residual": -1.2789769243681803e-13
+      },
+      {
+        "month": 10,
+        "active_mean": [
+          599.457818114763,
+          23.366111802283072,
+          355.3598089755247
+        ],
+        "outside_mean": 101.8162611074293,
+        "active_covariance": [
+          [
+            231.09978202760107,
+            -11.729162555469442,
+            -163.26981955129585
+          ],
+          [
+            -11.729162555469442,
+            21.649888019438766,
+            -7.838609865534767
+          ],
+          [
+            -163.26981955129585,
+            -7.838609865534767,
+            204.86291991665053
+          ]
+        ],
+        "expected_ledger_residual": 7.105427357601002e-14
+      },
+      {
+        "month": 11,
+        "active_mean": [
+          598.1780040530938,
+          23.317211418290753,
+          354.6730249142377
+        ],
+        "outside_mean": 111.83175961437784,
+        "active_covariance": [
+          [
+            238.67110598872472,
+            -11.66777824504671,
+            -165.9997753148039
+          ],
+          [
+            -11.66777824504671,
+            21.607423965888387,
+            -7.677857570501977
+          ],
+          [
+            -165.9997753148039,
+            -7.677857570501977,
+            210.391753344874
+          ]
+        ],
+        "expected_ledger_residual": 1.5631940186722204e-13
+      },
+      {
+        "month": 12,
+        "active_mean": [
+          596.9152262825442,
+          23.27121324298472,
+          353.9869463420542
+        ],
+        "outside_mean": 121.82661413241699,
+        "active_covariance": [
+          [
+            245.2207701424221,
+            -11.595633185052206,
+            -167.83274207573203
+          ],
+          [
+            -11.595633185052206,
+            21.56742549361114,
+            -7.534146819805263
+          ],
+          [
+            -167.83274207573203,
+            -7.534146819805263,
+            214.97433815685082
+          ]
+        ],
+        "expected_ledger_residual": 7.105427357601002e-14
+      }
+    ],
+    "maximum_person_month_work": 12528,
+    "max_gram_total_drift_before_normalization": 2.2737367544323206e-13,
+    "numerical_policy": "nonnegative symmetric Gram propagation; total renormalized within1e-12 relative tolerance; graph-Laplacian covariance, no negative-variance clipping",
+    "interpretation": "analytic conditional fixed-input independent-cohort moments, floating-point evaluation; not empirical uncertainty"
+  },
+  "runs": [
+    {
+      "seed": 0,
+      "final": [
+        644,
+        27,
+        310
+      ],
+      "cumulative_exits": 115
+    },
+    {
+      "seed": 1,
+      "final": [
+        582,
+        29,
+        358
+      ],
+      "cumulative_exits": 127
+    },
+    {
+      "seed": 2,
+      "final": [
+        592,
+        27,
+        357
+      ],
+      "cumulative_exits": 120
+    },
+    {
+      "seed": 3,
+      "final": [
+        577,
+        26,
+        367
+      ],
+      "cumulative_exits": 126
+    },
+    {
+      "seed": 4,
+      "final": [
+        586,
+        26,
+        365
+      ],
+      "cumulative_exits": 119
+    },
+    {
+      "seed": 5,
+      "final": [
+        589,
+        21,
+        361
+      ],
+      "cumulative_exits": 125
+    },
+    {
+      "seed": 6,
+      "final": [
+        608,
+        21,
+        342
+      ],
+      "cumulative_exits": 125
+    },
+    {
+      "seed": 7,
+      "final": [
+        602,
+        17,
+        358
+      ],
+      "cumulative_exits": 119
+    },
+    {
+      "seed": 8,
+      "final": [
+        609,
+        17,
+        347
+      ],
+      "cumulative_exits": 123
+    },
+    {
+      "seed": 9,
+      "final": [
+        602,
+        21,
+        354
+      ],
+      "cumulative_exits": 119
+    },
+    {
+      "seed": 10,
+      "final": [
+        608,
+        28,
+        330
+      ],
+      "cumulative_exits": 130
+    },
+    {
+      "seed": 11,
+      "final": [
+        587,
+        21,
+        360
+      ],
+      "cumulative_exits": 128
+    },
+    {
+      "seed": 12,
+      "final": [
+        583,
+        25,
+        372
+      ],
+      "cumulative_exits": 116
+    },
+    {
+      "seed": 13,
+      "final": [
+        578,
+        26,
+        362
+      ],
+      "cumulative_exits": 130
+    },
+    {
+      "seed": 14,
+      "final": [
+        615,
+        17,
+        335
+      ],
+      "cumulative_exits": 129
+    },
+    {
+      "seed": 15,
+      "final": [
+        582,
+        25,
+        353
+      ],
+      "cumulative_exits": 136
+    },
+    {
+      "seed": 16,
+      "final": [
+        561,
+        22,
+        378
+      ],
+      "cumulative_exits": 135
+    },
+    {
+      "seed": 17,
+      "final": [
+        582,
+        19,
+        359
+      ],
+      "cumulative_exits": 136
+    },
+    {
+      "seed": 18,
+      "final": [
+        595,
+        20,
+        370
+      ],
+      "cumulative_exits": 111
+    },
+    {
+      "seed": 19,
+      "final": [
+        587,
+        30,
+        350
+      ],
+      "cumulative_exits": 129
+    },
+    {
+      "seed": 20,
+      "final": [
+        610,
+        15,
+        346
+      ],
+      "cumulative_exits": 125
+    },
+    {
+      "seed": 21,
+      "final": [
+        582,
+        31,
+        365
+      ],
+      "cumulative_exits": 118
+    },
+    {
+      "seed": 22,
+      "final": [
+        600,
+        24,
+        354
+      ],
+      "cumulative_exits": 118
+    },
+    {
+      "seed": 23,
+      "final": [
+        610,
+        22,
+        338
+      ],
+      "cumulative_exits": 126
+    },
+    {
+      "seed": 24,
+      "final": [
+        623,
+        24,
+        335
+      ],
+      "cumulative_exits": 114
+    },
+    {
+      "seed": 25,
+      "final": [
+        611,
+        23,
+        354
+      ],
+      "cumulative_exits": 108
+    },
+    {
+      "seed": 26,
+      "final": [
+        607,
+        25,
+        346
+      ],
+      "cumulative_exits": 118
+    },
+    {
+      "seed": 27,
+      "final": [
+        596,
+        21,
+        350
+      ],
+      "cumulative_exits": 129
+    },
+    {
+      "seed": 28,
+      "final": [
+        596,
+        21,
+        352
+      ],
+      "cumulative_exits": 127
+    },
+    {
+      "seed": 29,
+      "final": [
+        590,
+        24,
+        345
+      ],
+      "cumulative_exits": 137
+    },
+    {
+      "seed": 30,
+      "final": [
+        593,
+        19,
+        341
+      ],
+      "cumulative_exits": 143
+    },
+    {
+      "seed": 31,
+      "final": [
+        549,
+        24,
+        382
+      ],
+      "cumulative_exits": 141
+    },
+    {
+      "seed": 32,
+      "final": [
+        611,
+        25,
+        369
+      ],
+      "cumulative_exits": 91
+    },
+    {
+      "seed": 33,
+      "final": [
+        610,
+        22,
+        344
+      ],
+      "cumulative_exits": 120
+    },
+    {
+      "seed": 34,
+      "final": [
+        612,
+        19,
+        358
+      ],
+      "cumulative_exits": 107
+    },
+    {
+      "seed": 35,
+      "final": [
+        586,
+        28,
+        345
+      ],
+      "cumulative_exits": 137
+    },
+    {
+      "seed": 36,
+      "final": [
+        606,
+        28,
+        335
+      ],
+      "cumulative_exits": 127
+    },
+    {
+      "seed": 37,
+      "final": [
+        580,
+        15,
+        376
+      ],
+      "cumulative_exits": 125
+    },
+    {
+      "seed": 38,
+      "final": [
+        575,
+        21,
+        377
+      ],
+      "cumulative_exits": 123
+    },
+    {
+      "seed": 39,
+      "final": [
+        617,
+        26,
+        332
+      ],
+      "cumulative_exits": 121
+    },
+    {
+      "seed": 40,
+      "final": [
+        602,
+        17,
+        354
+      ],
+      "cumulative_exits": 123
+    },
+    {
+      "seed": 41,
+      "final": [
+        619,
+        21,
+        339
+      ],
+      "cumulative_exits": 117
+    },
+    {
+      "seed": 42,
+      "final": [
+        585,
+        19,
+        368
+      ],
+      "cumulative_exits": 124
+    },
+    {
+      "seed": 43,
+      "final": [
+        579,
+        26,
+        379
+      ],
+      "cumulative_exits": 112
+    },
+    {
+      "seed": 44,
+      "final": [
+        576,
+        18,
+        367
+      ],
+      "cumulative_exits": 135
+    },
+    {
+      "seed": 45,
+      "final": [
+        589,
+        19,
+        358
+      ],
+      "cumulative_exits": 130
+    },
+    {
+      "seed": 46,
+      "final": [
+        598,
+        23,
+        361
+      ],
+      "cumulative_exits": 114
+    },
+    {
+      "seed": 47,
+      "final": [
+        580,
+        28,
+        347
+      ],
+      "cumulative_exits": 141
+    },
+    {
+      "seed": 48,
+      "final": [
+        592,
+        19,
+        367
+      ],
+      "cumulative_exits": 118
+    },
+    {
+      "seed": 49,
+      "final": [
+        577,
+        30,
+        353
+      ],
+      "cumulative_exits": 136
+    },
+    {
+      "seed": 50,
+      "final": [
+        595,
+        18,
+        357
+      ],
+      "cumulative_exits": 126
+    },
+    {
+      "seed": 51,
+      "final": [
+        610,
+        22,
+        345
+      ],
+      "cumulative_exits": 119
+    },
+    {
+      "seed": 52,
+      "final": [
+        591,
+        21,
+        363
+      ],
+      "cumulative_exits": 121
+    },
+    {
+      "seed": 53,
+      "final": [
+        626,
+        21,
+        335
+      ],
+      "cumulative_exits": 114
+    },
+    {
+      "seed": 54,
+      "final": [
+        587,
+        24,
+        365
+      ],
+      "cumulative_exits": 120
+    },
+    {
+      "seed": 55,
+      "final": [
+        595,
+        26,
+        349
+      ],
+      "cumulative_exits": 126
+    },
+    {
+      "seed": 56,
+      "final": [
+        601,
+        22,
+        341
+      ],
+      "cumulative_exits": 132
+    },
+    {
+      "seed": 57,
+      "final": [
+        593,
+        23,
+        360
+      ],
+      "cumulative_exits": 120
+    },
+    {
+      "seed": 58,
+      "final": [
+        574,
+        25,
+        379
+      ],
+      "cumulative_exits": 118
+    },
+    {
+      "seed": 59,
+      "final": [
+        591,
+        23,
+        370
+      ],
+      "cumulative_exits": 112
+    },
+    {
+      "seed": 60,
+      "final": [
+        589,
+        28,
+        342
+      ],
+      "cumulative_exits": 137
+    },
+    {
+      "seed": 61,
+      "final": [
+        588,
+        20,
+        365
+      ],
+      "cumulative_exits": 123
+    },
+    {
+      "seed": 62,
+      "final": [
+        589,
+        16,
+        350
+      ],
+      "cumulative_exits": 141
+    },
+    {
+      "seed": 63,
+      "final": [
+        611,
+        23,
+        331
+      ],
+      "cumulative_exits": 131
+    },
+    {
+      "seed": 64,
+      "final": [
+        591,
+        18,
+        362
+      ],
+      "cumulative_exits": 125
+    },
+    {
+      "seed": 65,
+      "final": [
+        618,
+        17,
+        349
+      ],
+      "cumulative_exits": 112
+    },
+    {
+      "seed": 66,
+      "final": [
+        604,
+        32,
+        365
+      ],
+      "cumulative_exits": 95
+    },
+    {
+      "seed": 67,
+      "final": [
+        589,
+        21,
+        361
+      ],
+      "cumulative_exits": 125
+    },
+    {
+      "seed": 68,
+      "final": [
+        584,
+        28,
+        375
+      ],
+      "cumulative_exits": 109
+    },
+    {
+      "seed": 69,
+      "final": [
+        583,
+        18,
+        367
+      ],
+      "cumulative_exits": 128
+    },
+    {
+      "seed": 70,
+      "final": [
+        588,
+        21,
+        367
+      ],
+      "cumulative_exits": 120
+    },
+    {
+      "seed": 71,
+      "final": [
+        580,
+        25,
+        361
+      ],
+      "cumulative_exits": 130
+    },
+    {
+      "seed": 72,
+      "final": [
+        611,
+        26,
+        364
+      ],
+      "cumulative_exits": 95
+    },
+    {
+      "seed": 73,
+      "final": [
+        591,
+        22,
+        352
+      ],
+      "cumulative_exits": 131
+    },
+    {
+      "seed": 74,
+      "final": [
+        582,
+        23,
+        366
+      ],
+      "cumulative_exits": 125
+    },
+    {
+      "seed": 75,
+      "final": [
+        627,
+        23,
+        330
+      ],
+      "cumulative_exits": 116
+    },
+    {
+      "seed": 76,
+      "final": [
+        594,
+        19,
+        362
+      ],
+      "cumulative_exits": 121
+    },
+    {
+      "seed": 77,
+      "final": [
+        595,
+        18,
+        372
+      ],
+      "cumulative_exits": 111
+    },
+    {
+      "seed": 78,
+      "final": [
+        559,
+        22,
+        369
+      ],
+      "cumulative_exits": 146
+    },
+    {
+      "seed": 79,
+      "final": [
+        610,
+        20,
+        354
+      ],
+      "cumulative_exits": 112
+    },
+    {
+      "seed": 80,
+      "final": [
+        584,
+        28,
+        344
+      ],
+      "cumulative_exits": 140
+    },
+    {
+      "seed": 81,
+      "final": [
+        591,
+        28,
+        348
+      ],
+      "cumulative_exits": 129
+    },
+    {
+      "seed": 82,
+      "final": [
+        607,
+        26,
+        349
+      ],
+      "cumulative_exits": 114
+    },
+    {
+      "seed": 83,
+      "final": [
+        608,
+        19,
+        344
+      ],
+      "cumulative_exits": 125
+    },
+    {
+      "seed": 84,
+      "final": [
+        572,
+        23,
+        372
+      ],
+      "cumulative_exits": 129
+    },
+    {
+      "seed": 85,
+      "final": [
+        612,
+        21,
+        340
+      ],
+      "cumulative_exits": 123
+    },
+    {
+      "seed": 86,
+      "final": [
+        597,
+        20,
+        352
+      ],
+      "cumulative_exits": 127
+    },
+    {
+      "seed": 87,
+      "final": [
+        575,
+        15,
+        377
+      ],
+      "cumulative_exits": 129
+    },
+    {
+      "seed": 88,
+      "final": [
+        582,
+        28,
+        353
+      ],
+      "cumulative_exits": 133
+    },
+    {
+      "seed": 89,
+      "final": [
+        595,
+        28,
+        334
+      ],
+      "cumulative_exits": 139
+    },
+    {
+      "seed": 90,
+      "final": [
+        604,
+        15,
+        341
+      ],
+      "cumulative_exits": 136
+    },
+    {
+      "seed": 91,
+      "final": [
+        586,
+        19,
+        371
+      ],
+      "cumulative_exits": 120
+    },
+    {
+      "seed": 92,
+      "final": [
+        638,
+        14,
+        330
+      ],
+      "cumulative_exits": 114
+    },
+    {
+      "seed": 93,
+      "final": [
+        568,
+        18,
+        369
+      ],
+      "cumulative_exits": 141
+    },
+    {
+      "seed": 94,
+      "final": [
+        602,
+        21,
+        361
+      ],
+      "cumulative_exits": 112
+    },
+    {
+      "seed": 95,
+      "final": [
+        611,
+        21,
+        324
+      ],
+      "cumulative_exits": 140
+    },
+    {
+      "seed": 96,
+      "final": [
+        600,
+        23,
+        348
+      ],
+      "cumulative_exits": 125
+    },
+    {
+      "seed": 97,
+      "final": [
+        595,
+        24,
+        342
+      ],
+      "cumulative_exits": 135
+    },
+    {
+      "seed": 98,
+      "final": [
+        555,
+        26,
+        393
+      ],
+      "cumulative_exits": 122
+    },
+    {
+      "seed": 99,
+      "final": [
+        602,
+        22,
+        351
+      ],
+      "cumulative_exits": 121
+    }
+  ],
+  "first_seed_trace": {
+    "schema": "institutional-lab/open-finite-labor-cohort/v1",
+    "states": [
+      "E",
+      "U",
+      "N"
+    ],
+    "initial": [
+      600,
+      50,
+      350
+    ],
+    "final": [
+      644,
+      27,
+      310
+    ],
+    "seed": 0,
+    "horizon_months": 12,
+    "supplied_core_matrix": [
+      [
+        0.9605070451251341,
+        0.009565582201403928,
+        0.029927372673461947
+      ],
+      [
+        0.28761675952198495,
+        0.4686121409191641,
+        0.24377109955885093
+      ],
+      [
+        0.047089292085950106,
+        0.016798279925823056,
+        0.9361124279882268
+      ]
+    ],
+    "effective_core_matrix": [
+      [
+        0.9605070451251341,
+        0.00956558220140391,
+        0.029927372673462016
+      ],
+      [
+        0.28761675952198495,
+        0.46861214091916414,
+        0.2437710995588509
+      ],
+      [
+        0.047089292085950106,
+        0.016798279925823063,
+        0.9361124279882268
+      ]
+    ],
+    "augmented_transition": [
+      [
+        0.9509019746738827,
+        0.009469926379389926,
+        0.029628098946727355,
+        0.010000000000000009
+      ],
+      [
+        0.28186442433154524,
+        0.4592398981007809,
+        0.23889567756767383,
+        0.020000000000000018
+      ],
+      [
+        0.046618399165090606,
+        0.016630297126564837,
+        0.9267513037083446,
+        0.010000000000000009
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "supplied_exit_probabilities": [
+      0.01,
+      0.02,
+      0.01
+    ],
+    "arrivals": [
+      [
+        5,
+        1,
+        2
+      ],
+      [
+        5,
+        1,
+        2
+      ],
+      [
+        5,
+        1,
+        2
+      ],
+      [
+        5,
+        1,
+        2
+      ],
+      [
+        5,
+        1,
+        2
+      ],
+      [
+        5,
+        1,
+        2
+      ],
+      [
+        5,
+        1,
+        2
+      ],
+      [
+        5,
+        1,
+        2
+      ],
+      [
+        5,
+        1,
+        2
+      ],
+      [
+        5,
+        1,
+        2
+      ],
+      [
+        5,
+        1,
+        2
+      ],
+      [
+        5,
+        1,
+        2
+      ]
+    ],
+    "probability_policy": "canonical cumulative thresholds at retention*p0, retention*(p0+p1), retention; interval widths reported as augmented probabilities",
+    "cumulative_arrivals": 96,
+    "cumulative_exits": 115,
+    "months": [
+      {
+        "month": 1,
+        "initial": [
+          600,
+          50,
+          350
+        ],
+        "core_flows": [
+          [
+            570,
+            3,
+            23
+          ],
+          [
+            11,
+            32,
+            7
+          ],
+          [
+            26,
+            6,
+            317
+          ]
+        ],
+        "exits_by_origin": [
+          4,
+          0,
+          1
+        ],
+        "arrivals": [
+          5,
+          1,
+          2
+        ],
+        "final": [
+          612,
+          42,
+          349
+        ],
+        "cumulative_arrivals": 8,
+        "cumulative_exits": 5,
+        "accounting_residual": 0
+      },
+      {
+        "month": 2,
+        "initial": [
+          612,
+          42,
+          349
+        ],
+        "core_flows": [
+          [
+            586,
+            5,
+            12
+          ],
+          [
+            10,
+            19,
+            13
+          ],
+          [
+            18,
+            4,
+            320
+          ]
+        ],
+        "exits_by_origin": [
+          9,
+          0,
+          7
+        ],
+        "arrivals": [
+          5,
+          1,
+          2
+        ],
+        "final": [
+          619,
+          29,
+          347
+        ],
+        "cumulative_arrivals": 16,
+        "cumulative_exits": 21,
+        "accounting_residual": 0
+      },
+      {
+        "month": 3,
+        "initial": [
+          619,
+          29,
+          347
+        ],
+        "core_flows": [
+          [
+            591,
+            5,
+            18
+          ],
+          [
+            9,
+            16,
+            4
+          ],
+          [
+            25,
+            4,
+            312
+          ]
+        ],
+        "exits_by_origin": [
+          5,
+          0,
+          6
+        ],
+        "arrivals": [
+          5,
+          1,
+          2
+        ],
+        "final": [
+          630,
+          26,
+          336
+        ],
+        "cumulative_arrivals": 24,
+        "cumulative_exits": 32,
+        "accounting_residual": 0
+      },
+      {
+        "month": 4,
+        "initial": [
+          630,
+          26,
+          336
+        ],
+        "core_flows": [
+          [
+            605,
+            5,
+            13
+          ],
+          [
+            7,
+            13,
+            6
+          ],
+          [
+            17,
+            6,
+            310
+          ]
+        ],
+        "exits_by_origin": [
+          7,
+          0,
+          3
+        ],
+        "arrivals": [
+          5,
+          1,
+          2
+        ],
+        "final": [
+          634,
+          25,
+          331
+        ],
+        "cumulative_arrivals": 32,
+        "cumulative_exits": 42,
+        "accounting_residual": 0
+      },
+      {
+        "month": 5,
+        "initial": [
+          634,
+          25,
+          331
+        ],
+        "core_flows": [
+          [
+            609,
+            6,
+            14
+          ],
+          [
+            8,
+            10,
+            6
+          ],
+          [
+            14,
+            9,
+            307
+          ]
+        ],
+        "exits_by_origin": [
+          5,
+          1,
+          1
+        ],
+        "arrivals": [
+          5,
+          1,
+          2
+        ],
+        "final": [
+          636,
+          26,
+          329
+        ],
+        "cumulative_arrivals": 40,
+        "cumulative_exits": 49,
+        "accounting_residual": 0
+      },
+      {
+        "month": 6,
+        "initial": [
+          636,
+          26,
+          329
+        ],
+        "core_flows": [
+          [
+            607,
+            3,
+            19
+          ],
+          [
+            7,
+            11,
+            8
+          ],
+          [
+            18,
+            6,
+            302
+          ]
+        ],
+        "exits_by_origin": [
+          7,
+          0,
+          3
+        ],
+        "arrivals": [
+          5,
+          1,
+          2
+        ],
+        "final": [
+          637,
+          21,
+          331
+        ],
+        "cumulative_arrivals": 48,
+        "cumulative_exits": 59,
+        "accounting_residual": 0
+      },
+      {
+        "month": 7,
+        "initial": [
+          637,
+          21,
+          331
+        ],
+        "core_flows": [
+          [
+            613,
+            3,
+            14
+          ],
+          [
+            3,
+            12,
+            6
+          ],
+          [
+            17,
+            6,
+            305
+          ]
+        ],
+        "exits_by_origin": [
+          7,
+          0,
+          3
+        ],
+        "arrivals": [
+          5,
+          1,
+          2
+        ],
+        "final": [
+          638,
+          22,
+          327
+        ],
+        "cumulative_arrivals": 56,
+        "cumulative_exits": 69,
+        "accounting_residual": 0
+      },
+      {
+        "month": 8,
+        "initial": [
+          638,
+          22,
+          327
+        ],
+        "core_flows": [
+          [
+            612,
+            7,
+            16
+          ],
+          [
+            10,
+            8,
+            3
+          ],
+          [
+            14,
+            5,
+            304
+          ]
+        ],
+        "exits_by_origin": [
+          3,
+          1,
+          4
+        ],
+        "arrivals": [
+          5,
+          1,
+          2
+        ],
+        "final": [
+          641,
+          21,
+          325
+        ],
+        "cumulative_arrivals": 64,
+        "cumulative_exits": 77,
+        "accounting_residual": 0
+      },
+      {
+        "month": 9,
+        "initial": [
+          641,
+          21,
+          325
+        ],
+        "core_flows": [
+          [
+            613,
+            8,
+            15
+          ],
+          [
+            1,
+            12,
+            8
+          ],
+          [
+            16,
+            5,
+            303
+          ]
+        ],
+        "exits_by_origin": [
+          5,
+          0,
+          1
+        ],
+        "arrivals": [
+          5,
+          1,
+          2
+        ],
+        "final": [
+          635,
+          26,
+          328
+        ],
+        "cumulative_arrivals": 72,
+        "cumulative_exits": 83,
+        "accounting_residual": 0
+      },
+      {
+        "month": 10,
+        "initial": [
+          635,
+          26,
+          328
+        ],
+        "core_flows": [
+          [
+            611,
+            3,
+            12
+          ],
+          [
+            5,
+            13,
+            8
+          ],
+          [
+            24,
+            3,
+            299
+          ]
+        ],
+        "exits_by_origin": [
+          9,
+          0,
+          2
+        ],
+        "arrivals": [
+          5,
+          1,
+          2
+        ],
+        "final": [
+          645,
+          20,
+          321
+        ],
+        "cumulative_arrivals": 80,
+        "cumulative_exits": 94,
+        "accounting_residual": 0
+      },
+      {
+        "month": 11,
+        "initial": [
+          645,
+          20,
+          321
+        ],
+        "core_flows": [
+          [
+            618,
+            4,
+            16
+          ],
+          [
+            3,
+            15,
+            2
+          ],
+          [
+            18,
+            8,
+            292
+          ]
+        ],
+        "exits_by_origin": [
+          7,
+          0,
+          3
+        ],
+        "arrivals": [
+          5,
+          1,
+          2
+        ],
+        "final": [
+          644,
+          28,
+          312
+        ],
+        "cumulative_arrivals": 88,
+        "cumulative_exits": 104,
+        "accounting_residual": 0
+      },
+      {
+        "month": 12,
+        "initial": [
+          644,
+          28,
+          312
+        ],
+        "core_flows": [
+          [
+            610,
+            4,
+            23
+          ],
+          [
+            9,
+            13,
+            6
+          ],
+          [
+            20,
+            9,
+            279
+          ]
+        ],
+        "exits_by_origin": [
+          7,
+          0,
+          4
+        ],
+        "arrivals": [
+          5,
+          1,
+          2
+        ],
+        "final": [
+          644,
+          27,
+          310
+        ],
+        "cumulative_arrivals": 96,
+        "cumulative_exits": 115,
+        "accounting_residual": 0
+      }
+    ],
+    "maximum_person_month_work": 12528,
+    "interpretation": "Explicit synthetic gross exit/arrival scenario; not BLS signed scope controls or observed migration",
+    "timing": "exits before surviving core transition; arrivals at month end have no same-month transition"
+  },
+  "monte_carlo_mean": [
+    594.6,
+    22.46,
+    354.96
+  ],
+  "monte_carlo_mean_exits": 123.98,
+  "limitations": [
+    "Core probabilities use verified retained CPS flows; gross exit probabilities and deterministic arrivals are explicit synthetic assumptions.",
+    "Outside is absorbing cumulative departures; no returning-person identity or BLS signed O-control conversion.",
+    "Conditional simulation precision is not survey, parameter or empirical uncertainty; no holdout, causal effect or whole-society validation.",
+    "No automatic population-age, ACS household or society coupling."
+  ],
+  "source_manifest": {
+    "schema": "institutional-lab/cps-labor-flows-sources/v1",
+    "retrieved_at_utc": "2026-11-01T19:24:22.363848+00:00",
+    "agency": "U.S. Bureau of Labor Statistics",
+    "product": "Research series on labor force status flows from the Current Population Survey",
+    "universe": "United States civilian noninstitutional population age 16 and over, both sexes",
+    "adjustment": "seasonally adjusted",
+    "units": "thousands of persons",
+    "temporal_convention": "Month labels describe destination month; first flow letter is origin status in previous month.",
+    "series": {
+      "E": {
+        "series_id": "LNS12000000",
+        "source_label": "Total employment"
+      },
+      "U": {
+        "series_id": "LNS13000000",
+        "source_label": "Total unemployment"
+      },
+      "N": {
+        "series_id": "LNS15000000",
+        "source_label": "Total not in labor force"
+      },
+      "EE": {
+        "series_id": "LNS17000000",
+        "source_label": "Employed to employed"
+      },
+      "EU": {
+        "series_id": "LNS17400000",
+        "source_label": "Employed to unemployed"
+      },
+      "EN": {
+        "series_id": "LNS17800000",
+        "source_label": "Employed to not in labor force"
+      },
+      "UE": {
+        "series_id": "LNS17100000",
+        "source_label": "Unemployed to employed"
+      },
+      "UU": {
+        "series_id": "LNS17500000",
+        "source_label": "Unemployed to unemployed"
+      },
+      "UN": {
+        "series_id": "LNS17900000",
+        "source_label": "Unemployed to not in labor force"
+      },
+      "NE": {
+        "series_id": "LNS17200000",
+        "source_label": "Not in labor force to employed"
+      },
+      "NU": {
+        "series_id": "LNS17600000",
+        "source_label": "Not in labor force to unemployed"
+      },
+      "NN": {
+        "series_id": "LNS18000000",
+        "source_label": "Not in labor force to not in labor force"
+      },
+      "OE": {
+        "series_id": "LNS17300000",
+        "source_label": "Other inflows to employed(1)"
+      },
+      "OU": {
+        "series_id": "LNS17700000",
+        "source_label": "Other inflows to unemployed(1)"
+      },
+      "ON": {
+        "series_id": "LNS18100000",
+        "source_label": "Other inflows to not in labor force(1)"
+      },
+      "EO": {
+        "series_id": "LNS18200000",
+        "source_label": "Employed to other outflows"
+      },
+      "UO": {
+        "series_id": "LNS18300000",
+        "source_label": "Unemployed to other outflows"
+      },
+      "NO": {
+        "series_id": "LNS18400000",
+        "source_label": "Not in labor force to other outflows"
+      }
+    },
+    "observation_count": 666,
+    "missing_observations": [],
+    "windows": {
+      "specified_at_utc": "2026-11-01T19:23:35Z",
+      "training_months": [
+        "2022-01",
+        "2023-12"
+      ],
+      "evaluation_months": [
+        "2024-01",
+        "2024-12"
+      ],
+      "starting_stock_month": "2021-12",
+      "selection": "Fixed before retrieving numerical historical source values; current-vintage retrospective assessment, not real-time forecast validation.",
+      "universe": "United States civilian noninstitutional population age 16 and over, both sexes",
+      "adjustment": "seasonally adjusted",
+      "units": "thousands of persons"
+    },
+    "limitations": [
+      "Current retrieved revised vintage, not data available at forecast origin. Seasonal factors may use later information.",
+      "BLS research flow estimates reconcile sample overlap, nonresponse and stock estimates; not raw independently sampled individual trajectories.",
+      "O inflows include persons turning 16 and population-control adjustments; O outflows include estimated deaths and population-control adjustments.",
+      "Other flows are survey-universe accounting terms, not separately identified migration, mortality or causal labor behavior.",
+      "Separately seasonally adjusted series and rounding may leave stock-flow discrepancies. Retain and report them.",
+      "No survey covariance or uncertainty intervals supplied by these point estimates."
+    ],
+    "files": {
+      "sources/series_catalog.html": {
+        "url": "https://www.bls.gov/webapps/legacy/cpsflowstab.htm",
+        "sha256": "34760cd42cc6493869736a27a90aa91d1788093c861cd6e9d3f26a56cdb746e1",
+        "bytes": 69637
+      },
+      "sources/methodology.html": {
+        "url": "https://www.bls.gov/cps/cps_flows.htm",
+        "sha256": "94fccbf5e8722f9ff049ec94f319a12009e8ccccd0e76972c48cfa963ee86dc8",
+        "bytes": 65783
+      },
+      "sources/bls_response.json": {
+        "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "sha256": "d547184d227f98365a166c2a54c90645e49ff13442887216bbe091dc5960a6f9",
+        "bytes": 74395
+      },
+      "sources/monthly.csv": {
+        "sha256": "eaa65d04c0b38ee4d5203009d93b3661852e53ec229adaf1eda448d940a65dab",
+        "bytes": 3515
+      },
+      "sources/request.json": {
+        "sha256": "080332412b0c2c04414c30140f6e7d9e2b3c32d53c52bab70eadb76e53e01309",
+        "bytes": 409
+      },
+      "sources/window_specification.json": {
+        "sha256": "f3d3fe943965d6a60b5d3437549da84201cb8724daf4a6d22eacd23553c9713a",
+        "bytes": 503
+      },
+      "sources/gross_flows_methodology.pdf": {
+        "url": "https://www.bls.gov/opub/mlr/2005/09/art1full.pdf",
+        "sha256": "a318546d5ea356a5f96e132da1085a0bab66b9a40c46f6c9f683303ef7568495",
+        "bytes": 67599
+      }
+    }
+  },
+  "source_csv_sha256": "eaa65d04c0b38ee4d5203009d93b3661852e53ec229adaf1eda448d940a65dab"
+}
