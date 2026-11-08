@@ -105,3 +105,72 @@ employer changes. CPS status and ACS household income cannot be silently joined.
 The short training/evaluation span does not test recessions or pandemic dynamics.
 The negative forecast result motivates additional evidence/model comparison,
 not retuning on this test year and calling the result an independent validation.
+
+## Opt-in recency-weighted development model
+
+`institutional_lab.empirical_labor_adaptive.fit_adaptive` now provides a separate,
+opt-in time-varying model. It does not alter the constant model, source vintage,
+existing calibration or retained retrospective result. For forecast month t,
+training runs contiguously from January 2022 through t-1. Each core flow cell is
+pooled with calendar weight `2 ** (-month_age / half_life_months)` and then each
+origin row is divided by its weighted exposure. Age is relative to t-1 so the
+latest month has weight one. Measuring age from t instead would multiply all
+weights by a common factor and give the same probabilities; the t-1 anchor
+avoids unnecessary numerical underflow. Older weights may underflow to zero
+for very short half lives. Every pooled origin must retain positive finite
+exposure, and all existing matrix/accounting checks still apply.
+
+Inputs must be strictly chronological, unique `YYYY-MM` rows, with no missing
+months and the final row exactly one month before the explicit forecast month.
+Current/future rows are rejected. Half life must be positive, finite and numeric,
+not boolean. All nine flow cells are nonnegative finite masses in **thousands
+of persons**. Weighted exposures are diagnostic weighted survey masses, **not
+effective sample sizes or independent trial counts**. E/U/N ordering and the
+external signed scope ledger remain unchanged. The source is already seasonally
+adjusted; this model applies **no additional seasonal adjustment**.
+
+The default half life is 12 months, chosen for this implementation without
+optimizing over alternatives. This design followed inspection of the original
+2024 losses, so the new report explicitly calls 2024 **previously inspected
+development evaluation, not a holdout**. Alternative half lives are sensitivity
+analyses, not an optimizer or new validation sample. Revised-vintage seasonal
+factors may themselves use later information, so even chronological code does
+not establish historical real-time forecasting.
+
+```sh
+python -m empirical.v22.adaptive_evaluate --output runs/labor-adaptive-development.json
+python -m empirical.v22.adaptive_evaluate --half-life-months 6 --output runs/labor-adaptive-sensitivity-6.json
+python -m unittest tests.test_empirical_labor_adaptive tests.test_empirical_labor_adaptive_evaluate -v
+```
+
+The runner verifies the unchanged official source bundle, retains its manifest
+and CSV hash, and refuses to overwrite existing reports or write inside the
+empirical input tree. Each monthly result records its entire training calendar,
+weights and fitted matrix. Only preceding-month observations enter that month's
+fit. Each strategy's full monthly signed errors and cell-level aggregate MAEs
+are retained, including unfavorable comparisons.
+
+| Development MAE | Adaptive (12 months) | Fixed 2022–23 | Last-month matrix | Persistence |
+|---|---:|---:|---:|---:|
+| Conditional core flow, thousand persons/cell-month | 164.419 | 216.919 | 168.760 | 3453.611 |
+| Transition probability/cell-month | 0.006987 | 0.009949 | 0.006089 | 0.131675 |
+| Closed one-step stocks, thousand persons/state-month | 237.663 | 283.509 | 292.021 | 190.000 |
+| Sequentially updated closed-stock path, same units | 475.936 | 554.370 | 379.809 | 376.361 |
+
+Persistence uses the identity transition matrix. Conditional flow errors supply
+outcome-month core exposure and are **not unconditional forecasts**. One-step
+stocks use each actual preceding stock. The recursive/closed-stock path starts
+from December 2023 stocks and does not reset to observed stocks, but adaptive
+and lagged matrices are updated using newly observed prior-month flows. It is
+therefore a **sequentially updated path, not a fixed-origin twelve-month-ahead
+forecast**. The fixed matrix and persistence receive no such flow updates;
+lagged-matrix recursion is the corresponding updated reference. Closed paths
+omit external population/scope changes.
+
+The adaptive model improves some descriptive scores, but loses probability
+error to the last-month matrix, one-step stock error to persistence, and recursive
+stock error to both updated lagged and persistence references. No blanket
+superiority is claimed. Recency weighting does not identify labor mechanisms,
+duration dependence, wages, institutional causes, demographic coupling or a
+validated whole-society model. No uncertainty interval is inferred from CPS
+aggregate masses, and no held-out or causal validity is established.

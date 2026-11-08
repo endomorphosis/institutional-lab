@@ -54,6 +54,8 @@ The v0.21 baseline connects explicit migration mass to demographic projection, w
 
 The v0.22 constant monthly E/U/N matrix is fitted to **2022–2023** BLS CPS estimates. It loses **all five reported aggregate 2024 comparisons**, including recursive closed-stock MAE **554.370 versus 376.361 thousand persons/state-month**. Scope-conditioned reconstruction is not forecasting. Revised current-vintage seasonally adjusted survey estimates are not independent individual histories, and the external scope account is not a fourth social state. See the [retained assessment](validation/empirical_labor/retrospective.json) and [labor source/measurement guide](empirical/v22/README.md). Unfavorable benchmarks are retained, not tuned away.
 
+An opt-in [recency-weighted labor model](empirical/v22/README.md#opt-in-recency-weighted-development-model) now updates transition estimates using strictly prior-month flows. Its already-inspected 2024 development assessment improves conditional flow error, but still loses stock prediction to persistence and probability error to the last-month matrix. It does not replace the fixed model or establish a holdout, causal mechanism or demographic coupling.
+
 The component guides and evidence include historical recovery limitations from their original component-only preparation. The full legacy source and CLI are restored in this checkout; that restoration neither changes the evidence nor establishes a full-check pass. `make check` below is the aggregate validation command. The older component-only checker excludes legacy CLI tests and is not a substitute.
 
 Offline source checks (no source refresh or new scientific trial):
