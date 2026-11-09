@@ -62,6 +62,8 @@ The opt-in [duration-dependent labor model](docs/DURATION_LABOR.md) also accepts
 
 The separate [duration occupation-count API](docs/DURATION_LABOR.md#cumulative-occupation-count-distribution) gives the exact distribution, covariance and marginal tails of cumulative E/U/N periods, including returns. Equal expected state-periods can hide different cumulative exposure risks; these are probabilities under stipulated inputs, not observed population variability or empirical uncertainty.
 
+Its opt-in [endpoint-conditioned extension](docs/DURATION_LABOR.md#occupation-counts-conditioned-on-endpoint-state) retains the joint count/endpoint law and exposure distributions among paths ending in each state. Even identical count distributions and endpoint shares can hide opposite endpoint-specific exposure patterns. Impossible endpoints have null conditional outputs; conditioning is not a causal intervention or empirical selection correction.
+
 The component guides and evidence include historical recovery limitations from their original component-only preparation. The full legacy source and CLI are restored in this checkout; that restoration neither changes the evidence nor establishes a full-check pass. `make check` below is the aggregate validation command. The older component-only checker excludes legacy CLI tests and is not a substitute.
 
 Offline source checks (no source refresh or new scientific trial):

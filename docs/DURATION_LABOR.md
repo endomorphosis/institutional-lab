@@ -409,3 +409,103 @@ need not be job periods. No independence across people or calendar-time effects
 are inferred, and neither the initial ages nor age-specific matrices are
 identified by the aggregate CPS source. Existing empirical findings and their
 unfavorable benchmarks remain unchanged.
+
+## Occupation counts conditioned on endpoint state
+
+The opt-in function `duration_endpoint_occupancy_distribution(initial_state,
+initial_age_weights, age_matrices, horizon)` in
+`institutional_lab.duration_occupancy` retains the **joint law of cumulative
+E/U/N occupation counts and the state at endpoint h**. Separate count and
+endpoint marginals do not identify this dependence. The original occupancy API
+and its output schema remain unchanged. Both functions use the same bounded
+inputs, exact path propagation and moment calculations.
+
+This answers a model question such as: among paths ending in E, how many U
+periods occurred in the preceding observation window? Counts still cover
+indices **0 through h-1**, not endpoint h. Thus the last transition can change
+the conditioning group without adding a counted period. A path can end in its
+initial state after leaving and returning; the endpoint is not an uninterrupted
+spell indicator or a first-exit destination.
+
+The new output has schema `institutional-lab/duration-endpoint-occupancy/v1`:
+
+- `joint_distribution`: positive-mass rows with `state_periods`,
+  `endpoint_state` and `mass`. Rows sort by the E/U/N count vector, then by
+  endpoint in E/U/N order. Their masses sum to one. Summing over endpoints
+  recovers the original `occupancy_distribution`; summing over counts gives
+  `endpoint_shares`.
+- `endpoint_shares`: E/U/N endpoint probabilities, unchanged from the original
+  occupancy and prevalent-duration models.
+- `by_endpoint`: exactly three rows in E/U/N order, with `endpoint_state` and
+  `endpoint_mass`. Each positive-mass row has
+  `conditional_occupancy_distribution`, `conditional_expected_state_periods`,
+  `conditional_state_period_covariance` and
+  `conditional_probability_at_least_state_periods`, using the original count
+  API's shapes and ordering. Conditional masses divide joint probabilities by
+  that endpoint's probability and sum to one.
+
+All four conditional fields are **null for a zero-probability endpoint**. A
+zero vector would incorrectly imply a defined distribution. A positive endpoint
+probability is retained exactly, however small. At horizon zero only the initial
+state is possible, its count law is unit mass on `(0, 0, 0)`, and no matrices are
+required. Fractions remain exact strings in JSON output.
+
+Endpoint-weighted conditional laws, means and tails recover the unconditional
+ones. For covariance, the weighted within-endpoint covariances must be combined
+with covariance between the endpoint-specific means. Omitting that second term
+can erase all exposure variability. The initial-age mixture is also reweighted
+by endpoint conditioning: separate age-conditioned outputs cannot simply be
+averaged using their original age weights.
+
+### Same marginals, different endpoint-specific exposure
+
+Consider two constructed models starting in U at age one over two transitions.
+Both assign one-half probability to counted path `U,U` and one-half to `U,E`.
+Both also have endpoint shares `(1/2, 1/2, 0)`. In model A, `U,U` ends in U and
+`U,E` ends in E. In model B those endpoints are reversed. All outputs of the
+original count API are identical, yet among paths ending in E, the U count is
+one with certainty in model A and two with certainty in model B.
+
+```python
+from fractions import Fraction as F
+from institutional_lab.duration_occupancy import (
+    duration_endpoint_occupancy_distribution, duration_occupancy_distribution,
+)
+
+identity = ((1, 0, 0), (0, 1, 0), (0, 0, 1))
+stay = ((1, 0, 0), (F(1, 2), F(1, 2), 0), (0, 0, 1))
+reverse = ((0, 1, 0), (F(1, 2), F(1, 2), 0), (0, 0, 1))
+exit_u = ((1, 0, 0), (1, 0, 0), (0, 0, 1))
+args_a = ('U', (1,), (stay, identity), 2)
+args_b = ('U', (1,), (reverse, exit_u), 2)
+assert duration_occupancy_distribution(*args_a) == duration_occupancy_distribution(*args_b)
+a = duration_endpoint_occupancy_distribution(*args_a)
+b = duration_endpoint_occupancy_distribution(*args_b)
+assert a['by_endpoint'][0]['conditional_expected_state_periods'] == ['1', '1', '0']
+assert b['by_endpoint'][0]['conditional_expected_state_periods'] == ['0', '2', '0']
+assert a['by_endpoint'][2]['conditional_occupancy_distribution'] is None
+```
+
+The implementation retains endpoint labels until after merging spell ages and
+count states. Conditional probabilities and moments have the same 12,000-bit
+guard as the original result. Normalization and second moments can exceed the
+guard even with individually valid bounded inputs; a `ValueError` is raised
+instead of rounding or returning partial conditional laws.
+
+Tests compare every joint mass and conditional moment/tail with independent
+complete-path enumeration, check recomposition including total covariance,
+and cover all initial states, initial-age mixtures, returns, impossible and rare
+endpoints, zero horizon, state relabelling, input/result guards and the maximum
+twelve initial ages and twelve transitions.
+
+```sh
+python -m unittest discover -s tests -p 'test_duration*occupancy.py' -v
+```
+
+These are exact **stipulated single-person model probabilities**, not empirical
+validation, population variability, sampling errors, parameter uncertainty or
+formal proofs. Conditioning selects paths within the model; it does not establish
+causal effects, infer observed age mixtures, or correct observational selection.
+The transition matrices and initial spell ages remain assumed, state spells
+need not be job spells, and all historical data and unfavorable empirical
+benchmarks are unchanged.
