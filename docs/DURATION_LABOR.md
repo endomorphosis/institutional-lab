@@ -171,3 +171,24 @@ observed job tenure, completed spell duration, causal effects, or formal proofs.
 They apply to state spells, not necessarily to individual jobs. Exhaustive short
 path tests cover all initial states, mixtures of initial ages, age-dependent
 stay probabilities, competing exits, and returns. Horizon zero has no entries.
+
+## Fixed-entry first-destination cohorts
+
+`first_destination_spell_cohorts` separates the changing population above by
+the step of first exit. At endpoint step `t`, each entry from step 1 through `t`
+reports `entry_step`, `spell_age = t - entry_step + 1`, and E/U/N vectors for
+`destination_mass`, `uninterrupted_mass`, and `conditional_survival`. Entry
+mass is the original probability of the first exit to that destination on that
+step. The conditional value divides uninterrupted mass by this fixed entry
+mass, and is null when the entry mass is zero. On entry, it is one for a
+positive cohort; later it cannot increase. Returning to the destination does
+not revive an ended spell. The cohort masses sum to the corresponding aggregate
+uninterrupted first-destination mass. Horizon zero produces no history entries.
+Because the stipulated transition matrices vary by spell age, not calendar
+entry time or prior history, equal-age cohorts in the same destination have
+the same conditional survival. The model does not identify cohort heterogeneity.
+
+This is an exact accounting of the stipulated model, not an empirical
+survival estimate, a causal finding, or a formal proof. The durations concern
+state spells, not necessarily jobs; the model assumes age-specific transition
+matrices and does not infer them or the initial age mix from data.

@@ -103,6 +103,96 @@ class PrevalentDurationLaborTests(unittest.TestCase):
                 prefix = prevalent_duration_labor('EUN'[origin], weights, matrices, t)
                 self.assertEqual(list(map(F, prefix['expected_state_periods'])), occ)
 
+    def test_fixed_entry_destination_cohorts_against_paths(self):
+        m1 = ((F(1,2),F(1,2),0), (F(1,3),F(1,3),F(1,3)), (0,F(1,4),F(3,4)))
+        m2 = ((F(1,3),F(2,3),0), (F(1,2),F(1,4),F(1,4)), (F(1,2),0,F(1,2)))
+        matrices = (m1, m2, m1, m2, m1, m2)
+        weights = (F(1,4), F(1,2), F(1,4))
+        for origin in range(3):
+            result = prevalent_duration_labor('EUN'[origin], weights, matrices, 4)
+            previous = {}
+            for t, entry in enumerate(result['first_exit_history'], 1):
+                entrants = [[F(0)]*3 for _ in range(t)]
+                survivors = [[F(0)]*3 for _ in range(t)]
+                for initial_age, weight in enumerate(weights, 1):
+                    for tail in product(range(3), repeat=t):
+                        path = (origin,) + tail
+                        age, probability = initial_age, weight
+                        for source, destination in zip(path, path[1:]):
+                            probability *= matrices[age-1][source][destination]
+                            age = age + 1 if source == destination else 1
+                        first = next((i for i in range(1, t+1) if path[i] != origin), None)
+                        if first is not None:
+                            d = path[first]
+                            entrants[first-1][d] += probability
+                            if all(x == d for x in path[first:]):
+                                survivors[first-1][d] += probability
+                cohorts = entry['first_destination_spell_cohorts']
+                self.assertEqual(len(cohorts), t)
+                for k, cohort in enumerate(cohorts, 1):
+                    self.assertEqual((cohort['entry_step'], cohort['spell_age']), (k, t-k+1))
+                    self.assertEqual(list(map(F, cohort['destination_mass'])), entrants[k-1])
+                    self.assertEqual(list(map(F, cohort['uninterrupted_mass'])), survivors[k-1])
+                    expected = [survivors[k-1][d] / entrants[k-1][d]
+                                if entrants[k-1][d] else None for d in range(3)]
+                    actual = [F(x) if x is not None else None for x in cohort['conditional_survival']]
+                    self.assertEqual(actual, expected)
+                    for d in range(3):
+                        if actual[d] is not None:
+                            if k == t:
+                                self.assertEqual(actual[d], 1)
+                            else:
+                                self.assertLessEqual(actual[d], previous[(k, d)])
+                            previous[(k, d)] = actual[d]
+                self.assertEqual([sum(F(c['uninterrupted_mass'][d]) for c in cohorts)
+                                  for d in range(3)],
+                                 list(map(F, entry['uninterrupted_first_destination_mass'])))
+
+    def test_fixed_cohort_mixture_uses_entry_mass_weights(self):
+        m = ((0,0,1), (F(1,2),F(1,2),0), (0,0,1))
+        later = ((0,0,1), (1,0,0), (0,0,1))
+        matrices = (m, m, later)
+        first = prevalent_duration_labor('U', (1,), matrices, 2)['first_exit_history'][-1]
+        second = prevalent_duration_labor('U', (0,1), matrices, 2)['first_exit_history'][-1]
+        mixed = prevalent_duration_labor('U', (F(1,4), F(3,4)), matrices, 2)['first_exit_history'][-1]
+        for a, b, c in zip(first['first_destination_spell_cohorts'],
+                           second['first_destination_spell_cohorts'],
+                           mixed['first_destination_spell_cohorts']):
+            for d in range(3):
+                for key in ('destination_mass', 'uninterrupted_mass'):
+                    self.assertEqual(F(c[key][d]), F(a[key][d])/4 + 3*F(b[key][d])/4)
+                if F(c['destination_mass'][d]):
+                    self.assertEqual(F(c['conditional_survival'][d]),
+                                     F(c['uninterrupted_mass'][d]) / F(c['destination_mass'][d]))
+                else:
+                    self.assertIsNone(c['conditional_survival'][d])
+
+    def test_fixed_cohorts_not_replenished_or_revived(self):
+        age1 = ((0,0,1), (F(1,2),F(1,2),0), (0,0,1))
+        age2 = ((0,0,1), (0,1,0), (0,0,1))
+        age3 = ((0,0,1), (1,0,0), (0,0,1))
+        entries = prevalent_duration_labor('U', (1,), (age1,age2,age3), 3)['first_exit_history']
+        cohorts = entries[-1]['first_destination_spell_cohorts']
+        self.assertEqual([c['destination_mass'][0] for c in cohorts], ['1/2','0','1/2'])
+        self.assertEqual([c['conditional_survival'][0] for c in cohorts], ['0',None,'1'])
+        self.assertEqual(entries[-1]['conditional_uninterrupted_first_destination'][0], '1/2')
+        cycle = ((0,0,1), (1,0,0), (0,1,0))
+        entries = prevalent_duration_labor('U', (1,), (cycle,)*4, 4)['first_exit_history']
+        self.assertEqual(entries[-1]['first_destination_spell_cohorts'][0]['conditional_survival'],
+                         ['0',None,None])
+        self.assertEqual(prevalent_duration_labor('U', (1,), (), 0)['first_exit_history'], [])
+
+    def test_fixed_cohort_age_product_and_maximum_horizon(self):
+        a = ((F(1,2),F(1,2),0), (1,0,0), (0,0,1))
+        b = ((F(1,3),F(2,3),0), (1,0,0), (0,0,1))
+        matrices = (a,b) + (a,)*21
+        out = prevalent_duration_labor('U', (0,)*11+(1,), matrices, 12)
+        for t, entry in enumerate(out['first_exit_history'], 1):
+            cohort = entry['first_destination_spell_cohorts'][0]
+            expected = F(1) if t == 1 else F(1,2) if t == 2 else F(1,6)*F(1,2)**(t-3)
+            self.assertEqual(F(cohort['conditional_survival'][0]), expected)
+            self.assertEqual(cohort['conditional_survival'][1:], [None,None])
+
     def test_same_exit_and_endpoint_marginals_can_have_different_joint_mass(self):
         # Both first-exit destinations and endpoint states are half E, half N.
         # Retaining those destinations versus swapping them changes the joint.

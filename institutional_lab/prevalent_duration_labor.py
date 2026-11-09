@@ -48,6 +48,7 @@ def prevalent_duration_labor(initial_state, initial_age_weights, age_matrices, h
     exited_mass = {}
     # First-destination spells which have never left that destination.
     destination_survivor = {}
+    first_exit_cohorts = []
     history = []
     for t in range(1, horizon + 1):
         for (state, age), value in mass.items():
@@ -85,6 +86,21 @@ def prevalent_duration_labor(initial_state, initial_age_weights, age_matrices, h
             if value:
                 next_destination_survivor[(destination, 1)] = value
         destination_survivor = next_destination_survivor
+        first_exit_cohorts.append(first_exit)
+        # Age uniquely identifies the first-exit step for uninterrupted spells.
+        # Keep zero-entry cohorts to make conditioning explicit at every step.
+        spell_cohorts = []
+        for entry_step, entrants in enumerate(first_exit_cohorts, 1):
+            spell_age = t - entry_step + 1
+            surviving = [destination_survivor.get((d, spell_age), F(0))
+                         for d in range(3)]
+            conditional = [_exact(value / total, 'cohort spell survival', 12000)
+                           if total else None
+                           for value, total in zip(surviving, entrants)]
+            spell_cohorts.append(dict(entry_step=entry_step, spell_age=spell_age,
+                                      destination_mass=entrants,
+                                      uninterrupted_mass=surviving,
+                                      conditional_survival=conditional))
         uninterrupted_destination = [
             _exact(sum((value for (d, _), value in destination_survivor.items()
                         if d == destination), F(0)), 'first destination spell total', 12000)
@@ -128,6 +144,9 @@ def prevalent_duration_labor(initial_state, initial_age_weights, age_matrices, h
                + (survivor_total if state == origin else 0) != shares[state]
                for state in range(3)):
             raise ValueError('first exit destination endpoint column conservation failed')
+        if any(sum(cohort['uninterrupted_mass'][d] for cohort in spell_cohorts)
+               != uninterrupted_destination[d] for d in range(3)):
+            raise ValueError('first destination cohort conservation failed')
         if any(value < 0 or value > destination_endpoint[d][d]
                for d, value in enumerate(uninterrupted_destination)):
             raise ValueError('first destination spell conservation failed')
@@ -137,6 +156,7 @@ def prevalent_duration_labor(initial_state, initial_age_weights, age_matrices, h
                                        cumulative_destination_mass=cumulative_first_exit,
                                        destination_endpoint_mass=destination_endpoint,
                                        conditional_endpoint_shares_by_destination=conditional_endpoints,
+                                       first_destination_spell_cohorts=spell_cohorts,
                                        uninterrupted_first_destination_mass=uninterrupted_destination,
                                        conditional_uninterrupted_first_destination=conditional_uninterrupted,
                                        uninterrupted_initial_state=survivor_total))
@@ -149,6 +169,7 @@ def prevalent_duration_labor(initial_state, initial_age_weights, age_matrices, h
         history=history, first_exit_history=first_exit_history,
         first_exit_accounting='E/U/N destination order; first exit is assigned once at the first state change. Conditional hazards divide destination mass by the pre-transition uninterrupted mass and are null when that mass is zero.',
         first_exit_endpoint_accounting='Rows are first-exit destinations E/U/N and columns are endpoint states E/U/N. Conditional endpoint rows condition on a first exit to that destination by this step and are null when its cumulative mass is zero. Endpoint membership does not imply uninterrupted residence after first exit.',
+        first_destination_cohort_accounting='Each cohort entered its first destination at entry_step. Spell age is one at entry. Conditional survival divides uninterrupted mass by that fixed cohort’s destination entry mass; it is null for zero entrants.',
         first_destination_spell_accounting='E/U/N order. Mass first exits to the destination by this step and stays there without interruption through this endpoint. Conditional values divide by cumulative first exits to that destination and are null when zero.',
         endpoint_shares=history[-1]['state_shares'] if history else tuple(F(i == origin) for i in range(3)),
         expected_state_periods=occupancy,
