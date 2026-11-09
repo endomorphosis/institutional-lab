@@ -11,7 +11,7 @@ MAX_TICKS=3
 
 
 def _evolving_engine(residents, *, initial_labor_states, labor_matrix, state_owner_values,
-                          destination_capacity,gains_per_resident,coupling='independent',state_value_schedule=None,fiscal_spec=None,epsilon=F(1,10),initial_profile='HH',ticks=3):
+                          destination_capacity,gains_per_resident,coupling='independent',state_value_schedule=None,fiscal_spec=None,fiscal_moments=False,epsilon=F(1,10),initial_profile='HH',ticks=3):
     if type(residents) not in (tuple,list) or len(residents)>2:raise ValueError('at most two residents supported')
     if type(ticks) is not int or not 0<=ticks<=MAX_TICKS:raise ValueError('integer ticks in [0,3] required')
     if type(initial_profile) is not str or initial_profile not in PROFILES:raise ValueError('valid initial profile required')
@@ -49,6 +49,7 @@ def _evolving_engine(residents, *, initial_labor_states, labor_matrix, state_own
         code=STATES.index(state);codes.append(code)
         if r['owner_pv']!=values[code]:raise ValueError('initial resident PV must equal supplied initial-state valuation')
     def bounded(value):return _exact(value,'evolving distribution result',RESULT_BITS)
+    if type(fiscal_moments) is not bool or (fiscal_moments and fiscal_spec is None):raise ValueError('moment accounting requires fiscal specification')
     fiscal=[]
     if fiscal_spec is not None:
         reward,discount=fiscal_spec
@@ -56,10 +57,12 @@ def _evolving_engine(residents, *, initial_labor_states, labor_matrix, state_own
         reward=tuple(_exact(v,'fiscal reward',32) for v in reward);discount=_exact(discount,'fiscal discount',32)
         if min(reward)<0 or not 0<=discount<=1:raise ValueError('nonnegative fiscal rewards and unit discount required')
     n=len(canonical);distribution={(tuple(codes),initial_profile):F(1)};decision_cache={}
+    moments={(tuple(codes),initial_profile):((F(0),F(0)),(F(0),F(0),F(0)))}
     for tick in range(ticks):
         values=schedule[tick]
         decision_cache={}
         following={}
+        next_moments={}
         gain_flow=[F(0),F(0)];receipt_flow=[F(0),F(0)]
         for (current,profile),weight in distribution.items():
             if current not in decision_cache:
@@ -93,6 +96,21 @@ def _evolving_engine(residents, *, initial_labor_states, labor_matrix, state_own
                         probability=bounded(bounded(weight*action_probability)*p)
                         state=(outcome,revised)
                         following[state]=bounded(following.get(state,F(0))+probability)
+                        if fiscal_moments:
+                            old_first,old_second=moments[(current,profile)]
+                            branch_probability=bounded(action_probability*p)
+                            increments=[]
+                            for owner in (0,1):
+                                gain=decision['extraction_gain_if_D'][owner] if revised[owner]=='D' else F(0)
+                                earned=bounded(sum((reward[outcome[i]] for i,r in enumerate(canonical) if r['owner']==owner and outcome[i]!=3),F(0)))
+                                increments.append(bounded(bounded(gain*discount**tick)+bounded(earned*discount**(tick+1))))
+                            old_accum=next_moments.get(state,((F(0),F(0)),(F(0),F(0),F(0))))
+                            first=tuple(bounded(old_accum[0][i]+bounded(branch_probability*bounded(old_first[i]+bounded(weight*increments[i])))) for i in (0,1))
+                            second=[]
+                            for k,(i,j) in enumerate(((0,0),(0,1),(1,1))):
+                                expanded=bounded(old_second[k]+bounded(increments[i]*old_first[j])+bounded(increments[j]*old_first[i])+bounded(bounded(weight*increments[i])*increments[j]))
+                                second.append(bounded(old_accum[1][k]+bounded(branch_probability*expanded)))
+                            next_moments[state]=(first,tuple(second))
                         if fiscal_spec is not None:
                             for i,r in enumerate(canonical):
                                 if outcome[i]!=3:receipt_flow[r['owner']]=bounded(receipt_flow[r['owner']]+bounded(probability*reward[outcome[i]]))
@@ -101,6 +119,7 @@ def _evolving_engine(residents, *, initial_labor_states, labor_matrix, state_own
                 discounted_extraction_gain=tuple(bounded(v*discount**tick) for v in gain_flow),
                 discounted_next_period_net_receipts=tuple(bounded(v*discount**(tick+1)) for v in receipt_flow)))
         distribution=following
+        if fiscal_moments:moments=next_moments
         if sum(distribution.values())!=1:raise ValueError('probability conservation failed')
     values=schedule[-1]
     occupancy={i:F(0) for i in range(min(n,destination_capacity)+1)};moved=[F(0)]*n
@@ -137,6 +156,18 @@ def _evolving_engine(residents, *, initial_labor_states, labor_matrix, state_own
         receipts=tuple(bounded(sum((row['discounted_next_period_net_receipts'][i] for row in fiscal),F(0))) for i in (0,1))
         result['fiscal_ledger']=dict(opportunities=fiscal,expected_discounted_extraction_gain=gains,expected_discounted_net_receipts=receipts,
             expected_discounted_total=tuple(bounded(gains[i]+receipts[i]) for i in (0,1)),terminal_continuation_value_excluded=True)
+    if fiscal_moments:
+        mean=tuple(bounded(sum((m[0][i] for m in moments.values()),F(0))) for i in (0,1))
+        raw=tuple(bounded(sum((m[1][k] for m in moments.values()),F(0))) for k in range(3))
+        cov=tuple(bounded(raw[k]-bounded(mean[i]*mean[j])) for k,(i,j) in enumerate(((0,0),(0,1),(1,1))))
+        determinant=bounded(bounded(cov[0]*cov[2])-bounded(cov[1]*cov[1]))
+        total_variance=bounded(cov[0]+2*cov[1]+cov[2])
+        if mean!=result['fiscal_ledger']['expected_discounted_total'] or min(cov[0],cov[2],determinant,total_variance)<0:
+            raise ValueError('exact fiscal moment identity or PSD failed')
+        result['fiscal_total_moments']=dict(mean=mean,raw_second_moment_matrix=((raw[0],raw[1]),(raw[1],raw[2])),
+            covariance_matrix=((cov[0],cov[1]),(cov[1],cov[2])),aggregate_total_mean=bounded(sum(mean)),aggregate_total_variance=total_variance,
+            covariance_determinant=determinant,terminal_continuation_value_excluded=True,
+            method='Exact state-conditioned weighted first/second moment recursion retains cross-time and cross-owner dependence.')
     return _jsonable(result)
 
 
