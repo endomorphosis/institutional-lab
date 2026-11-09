@@ -192,3 +192,27 @@ This is an exact accounting of the stipulated model, not an empirical
 survival estimate, a causal finding, or a formal proof. The durations concern
 state spells, not necessarily jobs; the model assumes age-specific transition
 matrices and does not infer them or the initial age mix from data.
+
+## Competing exits from the first destination spell
+
+The same history reports `first_destination_spell_risk_mass` in E/U/N order.
+At step `t` it counts first-destination spells still uninterrupted immediately
+before that transition. New first exits on step `t` enter after that transition
+and are not at risk of ending until the next step. The 3-by-3
+`first_destination_spell_exit_mass` table has rows for first destination and
+columns for the next state; its diagonal is zero. A spell contributes only at
+its first departure from its first destination, including a return to the initial
+state. Later departures or returns cannot create another contribution.
+
+`conditional_first_destination_spell_exit_hazards` divides each row by that
+row's pre-transition risk. A zero-risk row is null, rather than a vector of
+zeros. These aggregate hazards combine spells of different ages and can change
+as the risk-set composition changes. They are not fixed-cohort hazards.
+`cumulative_first_destination_spell_exit_mass` sums the exit tables through
+the current step. For each first destination, its cumulative exit row sum
+plus its uninterrupted mass equals the cumulative first-entry mass. Horizon
+zero has no history entries.
+
+These are exact probabilities under the stipulated age-specific matrices and
+initial age mix. They are not observed job separations, empirical evidence,
+causal effects, or formal proofs. A state spell can differ from a job spell.
