@@ -93,3 +93,53 @@ of any first exit conditional on survival to the beginning of the step. A
 changing survivor age mix can change these hazards even with fixed age-specific
 matrices. These are exact model probabilities under stipulated inputs, not
 empirically estimated hazards, confidence bounds, or formal proofs.
+
+## First-exit destination and later endpoint
+
+Each `first_exit_history` entry additionally reports `destination_endpoint_mass`,
+a three-by-three table with first-exit destinations in E/U/N row order and the
+current endpoint states in E/U/N column order. Its entry `(d, s)` is the joint
+probability of first leaving the initial state for `d` by this step and being in
+state `s` at this step. The first destination is never overwritten by a later
+return or another departure. Initial spells that have not ended are excluded
+from this table, and the initial-state destination row is always zero.
+
+For every step, each row sums exactly to the corresponding
+`cumulative_destination_mass`. Each column, plus the uninterrupted mass for the
+initial-state column only, sums exactly to that step's `state_shares`.
+`conditional_endpoint_shares_by_destination` divides each row by its cumulative
+first-exit mass. Its conditioning event is **first exit to this destination by
+the current step**, not first exit exactly at this step and not eventual exit
+beyond the horizon. A row is null when that event has zero probability. Thus
+even if the initial-spell risk set is exhausted and all subsequent hazards are
+null, endpoint rows for destinations reached earlier can remain well-defined.
+At horizon zero there are no first exits and `first_exit_history` stays empty.
+
+The labelled propagation retains current state and age as well as the first
+destination. Existing labelled mass takes one transition, then new first exits
+are added in their destination at age one; they do not take a second transition
+in that step. The same exact-arithmetic guards and horizon bounds apply. The
+existing outputs and default models are unchanged; these fields are additive.
+
+A constructed two-step example shows why the joint table adds information.
+Start in U and exit at the first step to E or N with probability one-half each.
+In one model, E and N are absorbing. In another, E and N swap at every step.
+Both have the same first-exit destination masses and hazards, two-step endpoint
+shares (one-half E, one-half N), and expected state occupancy. But among those whose first exit was
+to E, the probability of endpoint E at step two is one in the first model and
+zero in the second. Their joint tables distinguish these paths even though
+those marginal summaries agree. Their state-age distributions can differ.
+
+Endpoint E after a first exit to E does **not** imply uninterrupted employment:
+the path U → E → N → U → E has the same first destination and final E state.
+These conditional distributions also select people who exited by the chosen
+horizon, so their changes across horizons are not causal effects or measures
+of durable recovery. They are exact probabilities under the stipulated inputs,
+not empirical estimates, completed-spell statistics, or a formal proof.
+
+Tests compare the joint table and its conditional rows against complete short
+paths for all three initial states. Additional checks cover competing exits,
+returns and repeat departures, zero-mass rows, zero horizon, maximum supported
+age and horizon, and exact mixture linearity of the unconditional joint masses.
+Conditional rows use weights proportional to the cumulative exit mass, rather
+than a naive average under the original initial-age weights.
