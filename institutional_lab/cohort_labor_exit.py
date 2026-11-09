@@ -29,8 +29,16 @@ def _draw(rng, outcomes):
 
 
 def _cohort_engine(residents, *, labor_matrix,net_rewards,discount,initial_horizon,destination_capacity,
-                    gains_per_resident,seed,ticks=12,epsilon=F(1,10),initial_profile='HH',admission_rule='priority'):
+                    gains_per_resident,seed,ticks=12,epsilon=F(1,10),initial_profile='HH',admission_rule='priority',state_gates=None):
     """Residents supply labor_state, not a redundant fixed owner_pv label."""
+    if state_gates is not None:
+        if type(state_gates) is not dict or set(state_gates)!=set('EUN'):raise ValueError('exact E/U/N gate table required')
+        gates={}
+        for state,row in state_gates.items():
+            if type(row) is not dict or set(row)!={'affordable','demand_H','demand_D'} or any(type(v) is not bool for v in row.values()):raise ValueError('three boolean state gates required')
+            if row['demand_H'] and not row['demand_D']:raise ValueError('nested state demand gates required')
+            gates[state]=dict(row)
+        state_gates=gates
     if type(admission_rule) is not str or admission_rule not in ('priority','uniform_lottery'):raise ValueError('declared admission rule required')
     if type(residents) not in (list,tuple) or len(residents)>MAX_RESIDENTS:raise ValueError('at most 100 residents required')
     if type(ticks) is not int or not 0<=ticks<=MAX_TICKS or len(residents)*ticks>WORK_BUDGET:raise ValueError('tick/person-opportunity budget exceeded')
@@ -61,7 +69,8 @@ def _cohort_engine(residents, *, labor_matrix,net_rewards,discount,initial_horiz
         before=[dict(r) for r in remaining];free=destination_capacity-len(departed)
         counts=[sum(r['owner']==i for r in remaining) for i in (0,1)]
         baseline=[checked(sum((values['EUN'.index(r['labor_state'])] for r in remaining if r['owner']==i),F(0))) for i in (0,1)]
-        eligible={p:[r for r in remaining if r['affordable'] and r['demand_'+p[r['owner']]]] for p in PROFILES}
+        effective={r['id']:{key:r[key] and (state_gates[r['labor_state']][key] if state_gates is not None else True) for key in ('affordable','demand_H','demand_D')} for r in remaining}
+        eligible={p:[r for r in remaining if effective[r['id']]['affordable'] and effective[r['id']]['demand_'+p[r['owner']]]] for p in PROFILES}
         selected={p:eligible[p][:free] for p in PROFILES}
         if admission_rule=='priority':
             losses={p:tuple(sum((values['EUN'.index(r['labor_state'])] for r in selected[p] if r['owner']==i),F(0)) for i in (0,1)) for p in PROFILES}
@@ -78,6 +87,7 @@ def _cohort_engine(residents, *, labor_matrix,net_rewards,discount,initial_horiz
         remaining_ids={r['id'] for r in remaining};departed_ids={r['id'] for r in departed}
         if (len(remaining_ids)!=len(remaining) or len(departed_ids)!=len(departed) or remaining_ids & departed_ids or remaining_ids | departed_ids != ids or len(remaining)+len(departed)!=len(records) or len(departed)>destination_capacity):raise ValueError('stock conservation failure')
         history.append(dict(opportunity=t,pre_residents=before,pre_profile=old,free_slots_before=free,counterfactual_payoffs=payoffs,revision_probabilities=dict(branches),profile=profile,new_departure_ids=[r['id'] for r in moving],post_residents=[dict(r) for r in remaining],destination_occupancy=len(departed),discounted_extraction=gain,discounted_survivor_receipts=receipt))
+        if state_gates is not None:history[-1]['effective_pre_policy_flags']=effective
     inputs=dict(residents=records,labor_matrix=matrix,net_rewards=rewards,discount=delta,initial_horizon=initial_horizon,destination_capacity=destination_capacity,gains_per_resident=gains,seed=seed,ticks=ticks,epsilon=F(epsilon),initial_profile=initial_profile)
     result=_jsonable(dict(schema='institutional-lab/cohort-labor-exit/v1',inputs=inputs,input_sha256=_hash(inputs),state_owner_pv=values,history=history,remaining_residents=remaining,departed_residents=departed,terminal_profile=profile,discounted_extraction=gains_total,discounted_survivor_receipts=receipts_total,discounted_total=[checked(gains_total[i]+receipts_total[i]) for i in (0,1)],whole_society_validated=False,calendar_time_calibrated=False,
         limitations=['One sampled conditional path, not an exact expectation, empirical population or confidence interval.', 'Rolling no-further-exit continuation values guide myopic choices; terminal PV is not added to realized flows.', 'Net rewards exclude extraction; pre-exit D gains at t and survivor post-labor receipts at t+1 are discounted once.', 'Independent policy-invariant labor transitions; one monthly source step per policy opportunity is an imposed clock bridge.', 'Persistent slots, no return/replacement/release; current PV changes are not conserved fiscal cash or resident welfare.']))
@@ -87,6 +97,10 @@ def _cohort_engine(residents, *, labor_matrix,net_rewards,discount,initial_horiz
         result['inputs']['admission_rule']=admission_rule;result['input_sha256']=_hash(result['inputs'])
         result['limitations']+=['Risk-neutral decisions use uniform-subset expected retained PV; admission is realized once after the policy draw.',
             'Priority is only canonical draw/display ordering under lottery. The lottery law, not arbitrary priority relabeling of seed paths, is invariant.']
+    if state_gates is not None:
+        result['schema']='institutional-lab/state-gated-cohort/v1'
+        result['inputs']['state_gates']=state_gates;result['inputs']['admission_rule']=admission_rule;result['input_sha256']=_hash(result['inputs'])
+        result['limitations']+=['State gates AND immutable baseline flags use current pre-policy labor state; post-transition states change eligibility only next opportunity.', 'Joint labor/affordability/demand gates are synthetic scenario assumptions, not measured by CPS or SHED.']
     return result
 
 
