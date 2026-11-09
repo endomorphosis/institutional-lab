@@ -11,7 +11,7 @@ MAX_TICKS=3
 
 
 def _evolving_engine(residents, *, initial_labor_states, labor_matrix, state_owner_values,
-                          destination_capacity,gains_per_resident,coupling='independent',state_value_schedule=None,epsilon=F(1,10),initial_profile='HH',ticks=3):
+                          destination_capacity,gains_per_resident,coupling='independent',state_value_schedule=None,fiscal_spec=None,epsilon=F(1,10),initial_profile='HH',ticks=3):
     if type(residents) not in (tuple,list) or len(residents)>2:raise ValueError('at most two residents supported')
     if type(ticks) is not int or not 0<=ticks<=MAX_TICKS:raise ValueError('integer ticks in [0,3] required')
     if type(initial_profile) is not str or initial_profile not in PROFILES:raise ValueError('valid initial profile required')
@@ -49,11 +49,18 @@ def _evolving_engine(residents, *, initial_labor_states, labor_matrix, state_own
         code=STATES.index(state);codes.append(code)
         if r['owner_pv']!=values[code]:raise ValueError('initial resident PV must equal supplied initial-state valuation')
     def bounded(value):return _exact(value,'evolving distribution result',RESULT_BITS)
+    fiscal=[]
+    if fiscal_spec is not None:
+        reward,discount=fiscal_spec
+        if type(reward) not in (list,tuple) or len(reward)!=3:raise ValueError('three fiscal rewards required')
+        reward=tuple(_exact(v,'fiscal reward',32) for v in reward);discount=_exact(discount,'fiscal discount',32)
+        if min(reward)<0 or not 0<=discount<=1:raise ValueError('nonnegative fiscal rewards and unit discount required')
     n=len(canonical);distribution={(tuple(codes),initial_profile):F(1)};decision_cache={}
     for tick in range(ticks):
         values=schedule[tick]
         decision_cache={}
         following={}
+        gain_flow=[F(0),F(0)];receipt_flow=[F(0),F(0)]
         for (current,profile),weight in distribution.items():
             if current not in decision_cache:
                 remaining=[dict(r,owner_pv=values[current[i]]) for i,r in enumerate(canonical) if current[i]!=3]
@@ -66,6 +73,9 @@ def _evolving_engine(residents, *, initial_labor_states, labor_matrix, state_own
                 utility=[decision['payoffs'][p][owner] for p in choices];best=max(utility);ties=sum(v==best for v in utility)
                 for revised,u in zip(choices,utility):
                     action_probability=(epsilon/2+((1-epsilon)/ties if u==best else 0))/2
+                    if fiscal_spec is not None:
+                        for i in (0,1):
+                            if revised[i]=='D':gain_flow[i]=bounded(gain_flow[i]+bounded(weight*action_probability*decision['extraction_gain_if_D'][i]))
                     leaving=set(decision['counterfactual_departure_ids'][revised])
                     post_exit=tuple(3 if r['id'] in leaving else current[i] for i,r in enumerate(canonical))
                     survivors=[i for i,code in enumerate(post_exit) if code!=3]
@@ -83,6 +93,13 @@ def _evolving_engine(residents, *, initial_labor_states, labor_matrix, state_own
                         probability=bounded(bounded(weight*action_probability)*p)
                         state=(outcome,revised)
                         following[state]=bounded(following.get(state,F(0))+probability)
+                        if fiscal_spec is not None:
+                            for i,r in enumerate(canonical):
+                                if outcome[i]!=3:receipt_flow[r['owner']]=bounded(receipt_flow[r['owner']]+bounded(probability*reward[outcome[i]]))
+        if fiscal_spec is not None:
+            fiscal.append(dict(opportunity=tick,expected_extraction_gain=tuple(gain_flow),expected_next_period_net_receipts=tuple(receipt_flow),
+                discounted_extraction_gain=tuple(bounded(v*discount**tick) for v in gain_flow),
+                discounted_next_period_net_receipts=tuple(bounded(v*discount**(tick+1)) for v in receipt_flow)))
         distribution=following
         if sum(distribution.values())!=1:raise ValueError('probability conservation failed')
     values=schedule[-1]
@@ -102,7 +119,7 @@ def _evolving_engine(residents, *, initial_labor_states, labor_matrix, state_own
     if sum(remaining_counts)+expected_occupancy!=n or sum(moved)!=expected_occupancy:raise ValueError('expected resident conservation failed')
     inputs=dict(residents=validated['inputs']['residents'],initial_labor_states=initial_labor_states,labor_matrix=matrix,state_owner_values=schedule[0],
         destination_capacity=destination_capacity,gains_per_resident=tuple(gains_per_resident),epsilon=epsilon,initial_profile=initial_profile,ticks=ticks)
-    return _jsonable(dict(schema='institutional-lab/evolving-labor-exit/v1',inputs=inputs,input_sha256=_hash(inputs),
+    result=dict(schema='institutional-lab/evolving-labor-exit/v1',inputs=inputs,input_sha256=_hash(inputs),
         canonical_resident_ids=[r['id'] for r in canonical],states=states,probability_mass=sum(distribution.values()),
         destination_occupancy_distribution={str(k):v for k,v in occupancy.items()},per_resident_moved_probability={r['id']:moved[i] for i,r in enumerate(canonical)},
         expected_origin_counts=remaining_counts,expected_destination_occupancy=expected_occupancy,
@@ -114,7 +131,13 @@ def _evolving_engine(residents, *, initial_labor_states, labor_matrix, state_own
             'Labor matrix is policy-invariant and survivor transitions conditionally independent; no causal institutional employment effect or correlated shocks are inferred.',
             'Empirical core input is not a validated forecast: prior inspected development comparisons lost to persistence.',
             'Exact conditional model probabilities are not empirical uncertainty, causal institutional rankings or resident welfare.'],
-        whole_society_validated=False,calendar_time_calibrated=False))
+        whole_society_validated=False,calendar_time_calibrated=False)
+    if fiscal_spec is not None:
+        gains=tuple(bounded(sum((row['discounted_extraction_gain'][i] for row in fiscal),F(0))) for i in (0,1))
+        receipts=tuple(bounded(sum((row['discounted_next_period_net_receipts'][i] for row in fiscal),F(0))) for i in (0,1))
+        result['fiscal_ledger']=dict(opportunities=fiscal,expected_discounted_extraction_gain=gains,expected_discounted_net_receipts=receipts,
+            expected_discounted_total=tuple(bounded(gains[i]+receipts[i]) for i in (0,1)),terminal_continuation_value_excluded=True)
+    return _jsonable(result)
 
 
 def evolving_distribution(residents, *, initial_labor_states, labor_matrix, state_owner_values,
