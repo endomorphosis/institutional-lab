@@ -1,0 +1,2589 @@
+{
+ "schema": "institutional-lab/observed-core-turnover/v1",
+ "underlying_stock_report_hash": "1c3d7bbeddad0d7c1916b787a994ac95b6344fd8eaba1a245d0edd795e80626e",
+ "endpoints": [
+  {
+   "origin_month": "2022-12",
+   "target_month": "2023-01",
+   "core": {
+    "core_mass_thousands": "264610",
+    "observed_core_joint": [
+     [
+      "153023/264610",
+      "1417/264610",
+      "2368/132305"
+     ],
+     [
+      "789/132305",
+      "1334/132305",
+      "767/132305"
+     ],
+     [
+      "488/26461",
+      "1653/264610",
+      "93121/264610"
+     ]
+    ],
+    "core_origin_shares": [
+     "79588/132305",
+     "578/26461",
+     "49827/132305"
+    ],
+    "core_destination_shares": [
+     "159481/264610",
+     "2869/132305",
+     "99391/264610"
+    ],
+    "observed_core_state_change_share": "7899/132305",
+    "core_margin_bounds": {
+     "schema": "institutional-lab/aggregate-turnover-identification/v1",
+     "origin_shares": [
+      "79588/132305",
+      "578/26461",
+      "49827/132305"
+     ],
+     "destination_shares": [
+      "159481/264610",
+      "2869/132305",
+      "99391/264610"
+     ],
+     "state_change_lower": "61/52922",
+     "state_change_upper": "210563/264610",
+     "witnesses": {
+      "lower": [
+       [
+        "79588/132305",
+        "0",
+        "0"
+       ],
+       [
+        "21/132305",
+        "2869/132305",
+        "0"
+       ],
+       [
+        "263/264610",
+        "0",
+        "99391/264610"
+       ]
+      ],
+      "upper": [
+       [
+        "54047/264610",
+        "2869/132305",
+        "99391/264610"
+       ],
+       [
+        "578/26461",
+        "0",
+        "0"
+       ],
+       [
+        "49827/132305",
+        "0",
+        "0"
+       ]
+      ]
+     },
+     "definition": "Mass with different origin and destination E/U/N labels, not number of within-period transitions.",
+     "assumptions": [
+      "Closed fixed normalized population; all state transitions allowed.",
+      "Bounds describe jointly feasible aggregate mass, not the sum of independent off-diagonal cell bounds.",
+      "No statistical interval, observed gross-flow estimate, causal regime interpretation or Lean proof."
+     ]
+    },
+    "distance_above_core_lower": "15493/264610",
+    "distance_below_core_upper": "38953/52922"
+   },
+   "stock_only_bounds": {
+    "lower": "3298987/2934934997",
+    "upper": "2338097480/2934934997"
+   },
+   "origin_core_vs_stock_tv": "15727617/35040185420",
+   "destination_core_vs_stock_tv": "2709016/5864683735",
+   "stock_margin_comparison_valid": false
+  },
+  {
+   "origin_month": "2023-01",
+   "target_month": "2023-02",
+   "core": {
+    "core_mass_thousands": "265721",
+    "observed_core_joint": [
+     [
+      "153787/265721",
+      "35/6481",
+      "120/6481"
+     ],
+     [
+      "1659/265721",
+      "2860/265721",
+      "1250/265721"
+     ],
+     [
+      "4963/265721",
+      "1691/265721",
+      "93156/265721"
+     ]
+    ],
+    "core_origin_shares": [
+     "160142/265721",
+     "5769/265721",
+     "99810/265721"
+    ],
+    "core_destination_shares": [
+     "160409/265721",
+     "146/6481",
+     "99326/265721"
+    ],
+    "observed_core_state_change_share": "15918/265721",
+    "core_margin_bounds": {
+     "schema": "institutional-lab/aggregate-turnover-identification/v1",
+     "origin_shares": [
+      "160142/265721",
+      "5769/265721",
+      "99810/265721"
+     ],
+     "destination_shares": [
+      "160409/265721",
+      "146/6481",
+      "99326/265721"
+     ],
+     "state_change_lower": "484/265721",
+     "state_change_upper": "210891/265721",
+     "witnesses": {
+      "lower": [
+       [
+        "160142/265721",
+        "0",
+        "0"
+       ],
+       [
+        "0",
+        "5769/265721",
+        "0"
+       ],
+       [
+        "267/265721",
+        "217/265721",
+        "99326/265721"
+       ]
+      ],
+      "upper": [
+       [
+        "54830/265721",
+        "146/6481",
+        "99326/265721"
+       ],
+       [
+        "5769/265721",
+        "0",
+        "0"
+       ],
+       [
+        "99810/265721",
+        "0",
+        "0"
+       ]
+      ]
+     },
+     "definition": "Mass with different origin and destination E/U/N labels, not number of within-period transitions.",
+     "assumptions": [
+      "Closed fixed normalized population; all state transitions allowed.",
+      "Bounds describe jointly feasible aggregate mass, not the sum of independent off-diagonal cell bounds.",
+      "No statistical interval, observed gross-flow estimate, causal regime interpretation or Lean proof."
+     ]
+    },
+    "distance_above_core_lower": "15434/265721",
+    "distance_below_core_upper": "194973/265721"
+   },
+   "stock_only_bounds": {
+    "lower": "108189569/70775945706",
+    "upper": "18750769743/23591981902"
+   },
+   "origin_core_vs_stock_tv": "31481479/70671688602",
+   "destination_core_vs_stock_tv": "52206511/70711812473",
+   "stock_margin_comparison_valid": false
+  },
+  {
+   "origin_month": "2023-02",
+   "target_month": "2023-03",
+   "core": {
+    "core_mass_thousands": "265877",
+    "observed_core_joint": [
+     [
+      "154527/265877",
+      "1390/265877",
+      "4514/265877"
+     ],
+     [
+      "1675/265877",
+      "2934/265877",
+      "1376/265877"
+     ],
+     [
+      "4548/265877",
+      "1531/265877",
+      "93382/265877"
+     ]
+    ],
+    "core_origin_shares": [
+     "160431/265877",
+     "5985/265877",
+     "99461/265877"
+    ],
+    "core_destination_shares": [
+     "160750/265877",
+     "5855/265877",
+     "99272/265877"
+    ],
+    "observed_core_state_change_share": "15034/265877",
+    "core_margin_bounds": {
+     "schema": "institutional-lab/aggregate-turnover-identification/v1",
+     "origin_shares": [
+      "160431/265877",
+      "5985/265877",
+      "99461/265877"
+     ],
+     "destination_shares": [
+      "160750/265877",
+      "5855/265877",
+      "99272/265877"
+     ],
+     "state_change_lower": "319/265877",
+     "state_change_upper": "210573/265877",
+     "witnesses": {
+      "lower": [
+       [
+        "160431/265877",
+        "0",
+        "0"
+       ],
+       [
+        "130/265877",
+        "5855/265877",
+        "0"
+       ],
+       [
+        "189/265877",
+        "0",
+        "99272/265877"
+       ]
+      ],
+      "upper": [
+       [
+        "55304/265877",
+        "5855/265877",
+        "99272/265877"
+       ],
+       [
+        "5985/265877",
+        "0",
+        "0"
+       ],
+       [
+        "99461/265877",
+        "0",
+        "0"
+       ]
+      ]
+     },
+     "definition": "Mass with different origin and destination E/U/N labels, not number of within-period transitions.",
+     "assumptions": [
+      "Closed fixed normalized population; all state transitions allowed.",
+      "Bounds describe jointly feasible aggregate mass, not the sum of independent off-diagonal cell bounds.",
+      "No statistical interval, observed gross-flow estimate, causal regime interpretation or Lean proof."
+     ]
+    },
+    "distance_above_core_lower": "14715/265877",
+    "distance_below_core_upper": "195539/265877"
+   },
+   "stock_only_bounds": {
+    "lower": "92615/83559482",
+    "upper": "66259353/83559482"
+   },
+   "origin_core_vs_stock_tv": "31829620/70753326101",
+   "destination_core_vs_stock_tv": "38689521/70795600544",
+   "stock_margin_comparison_valid": false
+  },
+  {
+   "origin_month": "2023-03",
+   "target_month": "2023-04",
+   "core": {
+    "core_mass_thousands": "266037",
+    "observed_core_joint": [
+     [
+      "51487/88679",
+      "479/88679",
+      "4924/266037"
+     ],
+     [
+      "544/88679",
+      "972/88679",
+      "1310/266037"
+     ],
+     [
+      "4759/266037",
+      "1393/266037",
+      "93205/266037"
+     ]
+    ],
+    "core_origin_shares": [
+     "160822/266037",
+     "5858/266037",
+     "33119/88679"
+    ],
+    "core_destination_shares": [
+     "160852/266037",
+     "5746/266037",
+     "99439/266037"
+    ],
+    "observed_core_state_change_share": "15455/266037",
+    "core_margin_bounds": {
+     "schema": "institutional-lab/aggregate-turnover-identification/v1",
+     "origin_shares": [
+      "160822/266037",
+      "5858/266037",
+      "33119/88679"
+     ],
+     "destination_shares": [
+      "160852/266037",
+      "5746/266037",
+      "99439/266037"
+     ],
+     "state_change_lower": "112/266037",
+     "state_change_upper": "210400/266037",
+     "witnesses": {
+      "lower": [
+       [
+        "160822/266037",
+        "0",
+        "0"
+       ],
+       [
+        "10/88679",
+        "5746/266037",
+        "82/266037"
+       ],
+       [
+        "0",
+        "0",
+        "33119/88679"
+       ]
+      ],
+      "upper": [
+       [
+        "55637/266037",
+        "5746/266037",
+        "99439/266037"
+       ],
+       [
+        "5858/266037",
+        "0",
+        "0"
+       ],
+       [
+        "33119/88679",
+        "0",
+        "0"
+       ]
+      ]
+     },
+     "definition": "Mass with different origin and destination E/U/N labels, not number of within-period transitions.",
+     "assumptions": [
+      "Closed fixed normalized population; all state transitions allowed.",
+      "Bounds describe jointly feasible aggregate mass, not the sum of independent off-diagonal cell bounds.",
+      "No statistical interval, observed gross-flow estimate, causal regime interpretation or Lean proof."
+     ]
+    },
+    "distance_above_core_lower": "15343/266037",
+    "distance_below_core_upper": "194945/266037"
+   },
+   "stock_only_bounds": {
+    "lower": "37293873/70946310496",
+    "upper": "3511590199/4434144406"
+   },
+   "origin_core_vs_stock_tv": "10662267/23612734688",
+   "destination_core_vs_stock_tv": "47419976/70883696391",
+   "stock_margin_comparison_valid": false
+  },
+  {
+   "origin_month": "2023-04",
+   "target_month": "2023-05",
+   "core": {
+    "core_mass_thousands": "266208",
+    "observed_core_joint": [
+     [
+      "154727/266208",
+      "543/88736",
+      "1515/88736"
+     ],
+     [
+      "495/88736",
+      "2839/266208",
+      "1421/266208"
+     ],
+     [
+      "281/16638",
+      "269/44368",
+      "23363/66552"
+     ]
+    ],
+    "core_origin_shares": [
+     "160901/266208",
+     "1915/88736",
+     "49781/133104"
+    ],
+    "core_destination_shares": [
+     "40177/66552",
+     "3041/133104",
+     "49709/133104"
+    ],
+    "observed_core_state_change_share": "7595/133104",
+    "core_margin_bounds": {
+     "schema": "institutional-lab/aggregate-turnover-identification/v1",
+     "origin_shares": [
+      "160901/266208",
+      "1915/88736",
+      "49781/133104"
+     ],
+     "destination_shares": [
+      "40177/66552",
+      "3041/133104",
+      "49709/133104"
+     ],
+     "state_change_lower": "337/266208",
+     "state_change_upper": "1191/1504",
+     "witnesses": {
+      "lower": [
+       [
+        "40177/66552",
+        "193/266208",
+        "0"
+       ],
+       [
+        "0",
+        "1915/88736",
+        "0"
+       ],
+       [
+        "0",
+        "3/5546",
+        "49709/133104"
+       ]
+      ],
+      "upper": [
+       [
+        "313/1504",
+        "3041/133104",
+        "49709/133104"
+       ],
+       [
+        "1915/88736",
+        "0",
+        "0"
+       ],
+       [
+        "49781/133104",
+        "0",
+        "0"
+       ]
+      ]
+     },
+     "definition": "Mass with different origin and destination E/U/N labels, not number of within-period transitions.",
+     "assumptions": [
+      "Closed fixed normalized population; all state transitions allowed.",
+      "Bounds describe jointly feasible aggregate mass, not the sum of independent off-diagonal cell bounds.",
+      "No statistical interval, observed gross-flow estimate, causal regime interpretation or Lean proof."
+     ]
+    },
+    "distance_above_core_lower": "4951/88736",
+    "distance_below_core_upper": "195617/266208"
+   },
+   "stock_only_bounds": {
+    "lower": "44392783/35519249887",
+    "upper": "28161866473/35519249887"
+   },
+   "origin_core_vs_stock_tv": "7177/16054608",
+   "destination_core_vs_stock_tv": "10041463/17743961136",
+   "stock_margin_comparison_valid": false
+  },
+  {
+   "origin_month": "2023-05",
+   "target_month": "2023-06",
+   "core": {
+    "core_mass_thousands": "266333",
+    "observed_core_joint": [
+     [
+      "154610/266333",
+      "1441/266333",
+      "4705/266333"
+     ],
+     [
+      "1594/266333",
+      "2864/266333",
+      "1623/266333"
+     ],
+     [
+      "4702/266333",
+      "1665/266333",
+      "93129/266333"
+     ]
+    ],
+    "core_origin_shares": [
+     "160756/266333",
+     "6081/266333",
+     "99496/266333"
+    ],
+    "core_destination_shares": [
+     "160906/266333",
+     "5970/266333",
+     "99457/266333"
+    ],
+    "observed_core_state_change_share": "15730/266333",
+    "core_margin_bounds": {
+     "schema": "institutional-lab/aggregate-turnover-identification/v1",
+     "origin_shares": [
+      "160756/266333",
+      "6081/266333",
+      "99496/266333"
+     ],
+     "destination_shares": [
+      "160906/266333",
+      "5970/266333",
+      "99457/266333"
+     ],
+     "state_change_lower": "150/266333",
+     "state_change_upper": "211004/266333",
+     "witnesses": {
+      "lower": [
+       [
+        "160756/266333",
+        "0",
+        "0"
+       ],
+       [
+        "111/266333",
+        "5970/266333",
+        "0"
+       ],
+       [
+        "39/266333",
+        "0",
+        "99457/266333"
+       ]
+      ],
+      "upper": [
+       [
+        "55329/266333",
+        "5970/266333",
+        "99457/266333"
+       ],
+       [
+        "6081/266333",
+        "0",
+        "0"
+       ],
+       [
+        "99496/266333",
+        "0",
+        "0"
+       ]
+      ]
+     },
+     "definition": "Mass with different origin and destination E/U/N labels, not number of within-period transitions.",
+     "assumptions": [
+      "Closed fixed normalized population; all state transitions allowed.",
+      "Bounds describe jointly feasible aggregate mass, not the sum of independent off-diagonal cell bounds.",
+      "No statistical interval, observed gross-flow estimate, causal regime interpretation or Lean proof."
+     ]
+    },
+    "distance_above_core_lower": "15580/266333",
+    "distance_below_core_upper": "195274/266333"
+   },
+   "stock_only_bounds": {
+    "lower": "13754277/35566974509",
+    "upper": "28222398155/35566974509"
+   },
+   "origin_core_vs_stock_tv": "15917449/35504585897",
+   "destination_core_vs_stock_tv": "57459697/71057910733",
+   "stock_margin_comparison_valid": false
+  },
+  {
+   "origin_month": "2023-06",
+   "target_month": "2023-07",
+   "core": {
+    "core_mass_thousands": "266392",
+    "observed_core_joint": [
+     [
+      "2760/4757",
+      "683/133196",
+      "614/33299"
+     ],
+     [
+      "1805/266392",
+      "2823/266392",
+      "193/38056"
+     ],
+     [
+      "4831/266392",
+      "1725/266392",
+      "93019/266392"
+     ]
+    ],
+    "core_origin_shares": [
+     "80419/133196",
+     "5979/266392",
+     "14225/38056"
+    ],
+    "core_destination_shares": [
+     "5757/9514",
+     "2957/133196",
+     "49641/133196"
+    ],
+    "observed_core_state_change_share": "7995/133196",
+    "core_margin_bounds": {
+     "schema": "institutional-lab/aggregate-turnover-identification/v1",
+     "origin_shares": [
+      "80419/133196",
+      "5979/266392",
+      "14225/38056"
+     ],
+     "destination_shares": [
+      "5757/9514",
+      "2957/133196",
+      "49641/133196"
+     ],
+     "state_change_lower": "179/133196",
+     "state_change_upper": "105375/133196",
+     "witnesses": {
+      "lower": [
+       [
+        "80419/133196",
+        "0",
+        "0"
+       ],
+       [
+        "65/266392",
+        "2957/133196",
+        "0"
+       ],
+       [
+        "293/266392",
+        "0",
+        "49641/133196"
+       ]
+      ],
+      "upper": [
+       [
+        "27821/133196",
+        "2957/133196",
+        "49641/133196"
+       ],
+       [
+        "5979/266392",
+        "0",
+        "0"
+       ],
+       [
+        "14225/38056",
+        "0",
+        "0"
+       ]
+      ]
+     },
+     "definition": "Mass with different origin and destination E/U/N labels, not number of within-period transitions.",
+     "assumptions": [
+      "Closed fixed normalized population; all state transitions allowed.",
+      "Bounds describe jointly feasible aggregate mass, not the sum of independent off-diagonal cell bounds.",
+      "No statistical interval, observed gross-flow estimate, causal regime interpretation or Lean proof."
+     ]
+    },
+    "distance_above_core_lower": "1954/33299",
+    "distance_below_core_upper": "24345/33299"
+   },
+   "stock_only_bounds": {
+    "lower": "20240550/35618200301",
+    "upper": "28236047106/35618200301"
+   },
+   "origin_core_vs_stock_tv": "4380983/10153378856",
+   "destination_core_vs_stock_tv": "21554993/17781799196",
+   "stock_margin_comparison_valid": false
+  },
+  {
+   "origin_month": "2023-07",
+   "target_month": "2023-08",
+   "core": {
+    "core_mass_thousands": "266766",
+    "observed_core_joint": [
+     [
+      "77563/133383",
+      "764/133383",
+      "761/44461"
+     ],
+     [
+      "527/88922",
+      "502/44461",
+      "664/133383"
+     ],
+     [
+      "4675/266766",
+      "577/88922",
+      "31073/88922"
+     ]
+    ],
+    "core_origin_shares": [
+     "26870/44461",
+     "5921/266766",
+     "99625/266766"
+    ],
+    "core_destination_shares": [
+     "26897/44461",
+     "6271/266766",
+     "99113/266766"
+    ],
+    "observed_core_state_change_share": "15409/266766",
+    "core_margin_bounds": {
+     "schema": "institutional-lab/aggregate-turnover-identification/v1",
+     "origin_shares": [
+      "26870/44461",
+      "5921/266766",
+      "99625/266766"
+     ],
+     "destination_shares": [
+      "26897/44461",
+      "6271/266766",
+      "99113/266766"
+     ],
+     "state_change_lower": "256/133383",
+     "state_change_upper": "35155/44461",
+     "witnesses": {
+      "lower": [
+       [
+        "26870/44461",
+        "0",
+        "0"
+       ],
+       [
+        "0",
+        "5921/266766",
+        "0"
+       ],
+       [
+        "27/44461",
+        "175/133383",
+        "99113/266766"
+       ]
+      ],
+      "upper": [
+       [
+        "9306/44461",
+        "6271/266766",
+        "99113/266766"
+       ],
+       [
+        "5921/266766",
+        "0",
+        "0"
+       ],
+       [
+        "99625/266766",
+        "0",
+        "0"
+       ]
+      ]
+     },
+     "definition": "Mass with different origin and destination E/U/N labels, not number of within-period transitions.",
+     "assumptions": [
+      "Closed fixed normalized population; all state transitions allowed.",
+      "Bounds describe jointly feasible aggregate mass, not the sum of independent off-diagonal cell bounds.",
+      "No statistical interval, observed gross-flow estimate, causal regime interpretation or Lean proof."
+     ]
+    },
+    "distance_above_core_lower": "14897/266766",
+    "distance_below_core_upper": "195521/266766"
+   },
+   "stock_only_bounds": {
+    "lower": "40841841/23782135142",
+    "upper": "28244482742/35673202713"
+   },
+   "origin_core_vs_stock_tv": "7993957/17806763883",
+   "destination_core_vs_stock_tv": "15465643/23761114386",
+   "stock_margin_comparison_valid": false
+  },
+  {
+   "origin_month": "2023-08",
+   "target_month": "2023-09",
+   "core": {
+    "core_mass_thousands": "266976",
+    "observed_core_joint": [
+     [
+      "17233/29664",
+      "775/133488",
+      "4811/266976"
+     ],
+     [
+      "1783/266976",
+      "3005/266976",
+      "743/133488"
+     ],
+     [
+      "1123/66744",
+      "1705/266976",
+      "93047/266976"
+     ]
+    ],
+    "core_origin_shares": [
+     "80729/133488",
+     "3137/133488",
+     "24811/66744"
+    ],
+    "core_destination_shares": [
+     "40343/66744",
+     "1565/66744",
+     "6209/16686"
+    ],
+    "observed_core_state_change_share": "15827/266976",
+    "core_margin_bounds": {
+     "schema": "institutional-lab/aggregate-turnover-identification/v1",
+     "origin_shares": [
+      "80729/133488",
+      "3137/133488",
+      "24811/66744"
+     ],
+     "destination_shares": [
+      "40343/66744",
+      "1565/66744",
+      "6209/16686"
+     ],
+     "state_change_lower": "25/66744",
+     "state_change_upper": "11729/14832",
+     "witnesses": {
+      "lower": [
+       [
+        "40343/66744",
+        "0",
+        "43/133488"
+       ],
+       [
+        "0",
+        "1565/66744",
+        "7/133488"
+       ],
+       [
+        "0",
+        "0",
+        "24811/66744"
+       ]
+      ],
+      "upper": [
+       [
+        "3103/14832",
+        "1565/66744",
+        "6209/16686"
+       ],
+       [
+        "3137/133488",
+        "0",
+        "0"
+       ],
+       [
+        "24811/66744",
+        "0",
+        "0"
+       ]
+      ]
+     },
+     "definition": "Mass with different origin and destination E/U/N labels, not number of within-period transitions.",
+     "assumptions": [
+      "Closed fixed normalized population; all state transitions allowed.",
+      "Bounds describe jointly feasible aggregate mass, not the sum of independent off-diagonal cell bounds.",
+      "No statistical interval, observed gross-flow estimate, causal regime interpretation or Lean proof."
+     ]
+    },
+    "distance_above_core_lower": "15727/266976",
+    "distance_below_core_upper": "195295/266976"
+   },
+   "stock_only_bounds": {
+    "lower": "15084365/23819990317",
+    "upper": "56592686744/71459970951"
+   },
+   "origin_core_vs_stock_tv": "2689763/5944954824",
+   "destination_core_vs_stock_tv": "12921917/17849147688",
+   "stock_margin_comparison_valid": false
+  },
+  {
+   "origin_month": "2023-09",
+   "target_month": "2023-10",
+   "core": {
+    "core_mass_thousands": "267190",
+    "observed_core_joint": [
+     [
+      "77472/133595",
+      "143/24290",
+      "701/38170"
+     ],
+     [
+      "1719/267190",
+      "1521/133595",
+      "1511/267190"
+     ],
+     [
+      "2214/133595",
+      "365/53438",
+      "93241/267190"
+     ]
+    ],
+    "core_origin_shares": [
+     "80712/133595",
+     "448/19085",
+     "49747/133595"
+    ],
+    "core_destination_shares": [
+     "23013/38170",
+     "92/3817",
+     "14237/38170"
+    ],
+    "observed_core_state_change_share": "15963/267190",
+    "core_margin_bounds": {
+     "schema": "institutional-lab/aggregate-turnover-identification/v1",
+     "origin_shares": [
+      "80712/133595",
+      "448/19085",
+      "49747/133595"
+     ],
+     "destination_shares": [
+      "23013/38170",
+      "92/3817",
+      "14237/38170"
+     ],
+     "state_change_lower": "333/267190",
+     "state_change_upper": "42373/53438",
+     "witnesses": {
+      "lower": [
+       [
+        "23013/38170",
+        "12/19085",
+        "3/4858"
+       ],
+       [
+        "0",
+        "448/19085",
+        "0"
+       ],
+       [
+        "0",
+        "0",
+        "49747/133595"
+       ]
+      ],
+      "upper": [
+       [
+        "11065/53438",
+        "92/3817",
+        "14237/38170"
+       ],
+       [
+        "448/19085",
+        "0",
+        "0"
+       ],
+       [
+        "49747/133595",
+        "0",
+        "0"
+       ]
+      ]
+     },
+     "definition": "Mass with different origin and destination E/U/N labels, not number of within-period transitions.",
+     "assumptions": [
+      "Closed fixed normalized population; all state transitions allowed.",
+      "Bounds describe jointly feasible aggregate mass, not the sum of independent off-diagonal cell bounds.",
+      "No statistical interval, observed gross-flow estimate, causal regime interpretation or Lean proof."
+     ]
+    },
+    "distance_above_core_lower": "1563/26719",
+    "distance_below_core_upper": "13993/19085"
+   },
+   "stock_only_bounds": {
+    "lower": "102532447/71574964561",
+    "upper": "56830001583/71574964561"
+   },
+   "origin_core_vs_stock_tv": "15997721/35726910065",
+   "destination_core_vs_stock_tv": "6340699/10215933310",
+   "stock_margin_comparison_valid": false
+  },
+  {
+   "origin_month": "2023-10",
+   "target_month": "2023-11",
+   "core": {
+    "core_mass_thousands": "267390",
+    "observed_core_joint": [
+     [
+      "77594/133695",
+      "81/14855",
+      "301/17826"
+     ],
+     [
+      "314/44565",
+      "1562/133695",
+      "1453/267390"
+     ],
+     [
+      "787/44565",
+      "817/133695",
+      "46706/133695"
+     ]
+    ],
+    "core_origin_shares": [
+     "161161/267390",
+     "6461/267390",
+     "16628/44565"
+    ],
+    "core_destination_shares": [
+     "80897/133695",
+     "1036/44565",
+     "9938/26739"
+    ],
+    "observed_core_state_change_share": "2611/44565",
+    "core_margin_bounds": {
+     "schema": "institutional-lab/aggregate-turnover-identification/v1",
+     "origin_shares": [
+      "161161/267390",
+      "6461/267390",
+      "16628/44565"
+     ],
+     "destination_shares": [
+      "80897/133695",
+      "1036/44565",
+      "9938/26739"
+     ],
+     "state_change_lower": "211/89130",
+     "state_change_upper": "42365/53478",
+     "witnesses": {
+      "lower": [
+       [
+        "161161/267390",
+        "0",
+        "0"
+       ],
+       [
+        "49/53478",
+        "1036/44565",
+        "0"
+       ],
+       [
+        "194/133695",
+        "0",
+        "9938/26739"
+       ]
+      ],
+      "upper": [
+       [
+        "11113/53478",
+        "1036/44565",
+        "9938/26739"
+       ],
+       [
+        "6461/267390",
+        "0",
+        "0"
+       ],
+       [
+        "16628/44565",
+        "0",
+        "0"
+       ]
+      ]
+     },
+     "definition": "Mass with different origin and destination E/U/N labels, not number of within-period transitions.",
+     "assumptions": [
+      "Closed fixed normalized population; all state transitions allowed.",
+      "Bounds describe jointly feasible aggregate mass, not the sum of independent off-diagonal cell bounds.",
+      "No statistical interval, observed gross-flow estimate, causal regime interpretation or Lean proof."
+     ]
+    },
+    "distance_above_core_lower": "5011/89130",
+    "distance_below_core_upper": "196159/267390"
+   },
+   "stock_only_bounds": {
+    "lower": "149289351/71680415903",
+    "upper": "56867123339/71680415903"
+   },
+   "origin_core_vs_stock_tv": "5330026/11927510295",
+   "destination_core_vs_stock_tv": "5128850/7161265719",
+   "stock_margin_comparison_valid": false
+  },
+  {
+   "origin_month": "2023-11",
+   "target_month": "2023-12",
+   "core": {
+    "core_mass_thousands": "267585",
+    "observed_core_joint": [
+     [
+      "31084/53517",
+      "308/53517",
+      "4877/267585"
+     ],
+     [
+      "1696/267585",
+      "1011/89195",
+      "299/53517"
+     ],
+     [
+      "3841/267585",
+      "1742/267585",
+      "93941/267585"
+     ]
+    ],
+    "core_origin_shares": [
+     "161837/267585",
+     "6224/267585",
+     "99524/267585"
+    ],
+    "core_destination_shares": [
+     "160957/267585",
+     "421/17839",
+     "100313/267585"
+    ],
+    "observed_core_state_change_share": "15191/267585",
+    "core_margin_bounds": {
+     "schema": "institutional-lab/aggregate-turnover-identification/v1",
+     "origin_shares": [
+      "161837/267585",
+      "6224/267585",
+      "99524/267585"
+     ],
+     "destination_shares": [
+      "160957/267585",
+      "421/17839",
+      "100313/267585"
+     ],
+     "state_change_lower": "176/53517",
+     "state_change_upper": "70792/89195",
+     "witnesses": {
+      "lower": [
+       [
+        "160957/267585",
+        "91/267585",
+        "263/89195"
+       ],
+       [
+        "0",
+        "6224/267585",
+        "0"
+       ],
+       [
+        "0",
+        "0",
+        "99524/267585"
+       ]
+      ],
+      "upper": [
+       [
+        "18403/89195",
+        "421/17839",
+        "100313/267585"
+       ],
+       [
+        "6224/267585",
+        "0",
+        "0"
+       ],
+       [
+        "99524/267585",
+        "0",
+        "0"
+       ]
+      ]
+     },
+     "definition": "Mass with different origin and destination E/U/N labels, not number of within-period transitions.",
+     "assumptions": [
+      "Closed fixed normalized population; all state transitions allowed.",
+      "Bounds describe jointly feasible aggregate mass, not the sum of independent off-diagonal cell bounds.",
+      "No statistical interval, observed gross-flow estimate, causal regime interpretation or Lean proof."
+     ]
+    },
+    "distance_above_core_lower": "14311/267585",
+    "distance_below_core_upper": "39437/53517"
+   },
+   "stock_only_bounds": {
+    "lower": "40491792/11962224965",
+    "upper": "9505719932/11962224965"
+   },
+   "origin_core_vs_stock_tv": "32170016/71664882285",
+   "destination_core_vs_stock_tv": "254410/478067361",
+   "stock_margin_comparison_valid": false
+  },
+  {
+   "origin_month": "2023-12",
+   "target_month": "2024-01",
+   "core": {
+    "core_mass_thousands": "267136",
+    "observed_core_joint": [
+     [
+      "154651/267136",
+      "1495/267136",
+      "35/2087"
+     ],
+     [
+      "1691/267136",
+      "189/16696",
+      "1597/267136"
+     ],
+     [
+      "149/8348",
+      "1651/267136",
+      "93779/267136"
+     ]
+    ],
+    "core_origin_shares": [
+     "80313/133568",
+     "789/33392",
+     "50099/133568"
+    ],
+    "core_destination_shares": [
+     "80555/133568",
+     "3085/133568",
+     "6241/16696"
+    ],
+    "observed_core_state_change_share": "7841/133568",
+    "core_margin_bounds": {
+     "schema": "institutional-lab/aggregate-turnover-identification/v1",
+     "origin_shares": [
+      "80313/133568",
+      "789/33392",
+      "50099/133568"
+     ],
+     "destination_shares": [
+      "80555/133568",
+      "3085/133568",
+      "6241/16696"
+     ],
+     "state_change_lower": "121/66784",
+     "state_change_upper": "26567/33392",
+     "witnesses": {
+      "lower": [
+       [
+        "80313/133568",
+        "0",
+        "0"
+       ],
+       [
+        "71/133568",
+        "3085/133568",
+        "0"
+       ],
+       [
+        "171/133568",
+        "0",
+        "6241/16696"
+       ]
+      ],
+      "upper": [
+       [
+        "6825/33392",
+        "3085/133568",
+        "6241/16696"
+       ],
+       [
+        "789/33392",
+        "0",
+        "0"
+       ],
+       [
+        "50099/133568",
+        "0",
+        "0"
+       ]
+      ]
+     },
+     "definition": "Mass with different origin and destination E/U/N labels, not number of within-period transitions.",
+     "assumptions": [
+      "Closed fixed normalized population; all state transitions allowed.",
+      "Bounds describe jointly feasible aggregate mass, not the sum of independent off-diagonal cell bounds.",
+      "No statistical interval, observed gross-flow estimate, causal regime interpretation or Lean proof."
+     ]
+    },
+    "distance_above_core_lower": "7599/133568",
+    "distance_below_core_upper": "98427/133568"
+   },
+   "stock_only_bounds": {
+    "lower": "29389/22761284",
+    "upper": "90673967/113806420"
+   },
+   "origin_core_vs_stock_tv": "5655247/17897444160",
+   "destination_core_vs_stock_tv": "939083/1116711960",
+   "stock_margin_comparison_valid": false
+  },
+  {
+   "origin_month": "2024-01",
+   "target_month": "2024-02",
+   "core": {
+    "core_mass_thousands": "267304",
+    "observed_core_joint": [
+     [
+      "154869/267304",
+      "192/33413",
+      "2351/133652"
+     ],
+     [
+      "1607/267304",
+      "763/66826",
+      "1515/267304"
+     ],
+     [
+      "4579/267304",
+      "945/133652",
+      "46777/133652"
+     ]
+    ],
+    "core_origin_shares": [
+     "161107/267304",
+     "3087/133652",
+     "100023/267304"
+    ],
+    "core_destination_shares": [
+     "161055/267304",
+     "3239/133652",
+     "99771/267304"
+    ],
+    "observed_core_state_change_share": "15829/267304",
+    "core_margin_bounds": {
+     "schema": "institutional-lab/aggregate-turnover-identification/v1",
+     "origin_shares": [
+      "161107/267304",
+      "3087/133652",
+      "100023/267304"
+     ],
+     "destination_shares": [
+      "161055/267304",
+      "3239/133652",
+      "99771/267304"
+     ],
+     "state_change_lower": "38/33413",
+     "state_change_upper": "106223/133652",
+     "witnesses": {
+      "lower": [
+       [
+        "161055/267304",
+        "13/66826",
+        "0"
+       ],
+       [
+        "0",
+        "3087/133652",
+        "0"
+       ],
+       [
+        "0",
+        "63/66826",
+        "99771/267304"
+       ]
+      ],
+      "upper": [
+       [
+        "27429/133652",
+        "3239/133652",
+        "99771/267304"
+       ],
+       [
+        "3087/133652",
+        "0",
+        "0"
+       ],
+       [
+        "100023/267304",
+        "0",
+        "0"
+       ]
+      ]
+     },
+     "definition": "Mass with different origin and destination E/U/N labels, not number of within-period transitions.",
+     "assumptions": [
+      "Closed fixed normalized population; all state transitions allowed.",
+      "Bounds describe jointly feasible aggregate mass, not the sum of independent off-diagonal cell bounds.",
+      "No statistical interval, observed gross-flow estimate, causal regime interpretation or Lean proof."
+     ]
+    },
+    "distance_above_core_lower": "15525/267304",
+    "distance_below_core_upper": "196617/267304"
+   },
+   "stock_only_bounds": {
+    "lower": "421277/367299492",
+    "upper": "2714932357/3410638140"
+   },
+   "origin_core_vs_stock_tv": "8065277/17878628040",
+   "destination_core_vs_stock_tv": "58562987/71560221144",
+   "stock_margin_comparison_valid": false
+  },
+  {
+   "origin_month": "2024-02",
+   "target_month": "2024-03",
+   "core": {
+    "core_mass_thousands": "267475",
+    "observed_core_joint": [
+     [
+      "11923/20575",
+      "1506/267475",
+      "4552/267475"
+     ],
+     [
+      "344/53495",
+      "3233/267475",
+      "1531/267475"
+     ],
+     [
+      "4672/267475",
+      "137/20575",
+      "93481/267475"
+     ]
+    ],
+    "core_origin_shares": [
+     "12389/20575",
+     "6484/267475",
+     "99934/267475"
+    ],
+    "core_destination_shares": [
+     "161391/267475",
+     "1304/53495",
+     "99564/267475"
+    ],
+    "observed_core_state_change_share": "15762/267475",
+    "core_margin_bounds": {
+     "schema": "institutional-lab/aggregate-turnover-identification/v1",
+     "origin_shares": [
+      "12389/20575",
+      "6484/267475",
+      "99934/267475"
+     ],
+     "destination_shares": [
+      "161391/267475",
+      "1304/53495",
+      "99564/267475"
+     ],
+     "state_change_lower": "74/53495",
+     "state_change_upper": "212502/267475",
+     "witnesses": {
+      "lower": [
+       [
+        "12389/20575",
+        "0",
+        "0"
+       ],
+       [
+        "0",
+        "6484/267475",
+        "0"
+       ],
+       [
+        "334/267475",
+        "36/267475",
+        "99564/267475"
+       ]
+      ],
+      "upper": [
+       [
+        "54973/267475",
+        "1304/53495",
+        "99564/267475"
+       ],
+       [
+        "6484/267475",
+        "0",
+        "0"
+       ],
+       [
+        "99934/267475",
+        "0",
+        "0"
+       ]
+      ]
+     },
+     "definition": "Mass with different origin and destination E/U/N labels, not number of within-period transitions.",
+     "assumptions": [
+      "Closed fixed normalized population; all state transitions allowed.",
+      "Bounds describe jointly feasible aggregate mass, not the sum of independent off-diagonal cell bounds.",
+      "No statistical interval, observed gross-flow estimate, causal regime interpretation or Lean proof."
+     ]
+    },
+    "distance_above_core_lower": "1184/20575",
+    "distance_below_core_upper": "39348/53495"
+   },
+   "stock_only_bounds": {
+    "lower": "27225116/23905253745",
+    "upper": "19018216511/23905253745"
+   },
+   "origin_core_vs_stock_tv": "32050376/71605999725",
+   "destination_core_vs_stock_tv": "9917062/14330508075",
+   "stock_margin_comparison_valid": false
+  },
+  {
+   "origin_month": "2024-03",
+   "target_month": "2024-04",
+   "core": {
+    "core_mass_thousands": "267647",
+    "observed_core_joint": [
+     [
+      "155220/267647",
+      "1724/267647",
+      "4492/267647"
+     ],
+     [
+      "1791/267647",
+      "3130/267647",
+      "1597/267647"
+     ],
+     [
+      "4302/267647",
+      "1620/267647",
+      "93771/267647"
+     ]
+    ],
+    "core_origin_shares": [
+     "161436/267647",
+     "6518/267647",
+     "99693/267647"
+    ],
+    "core_destination_shares": [
+     "161313/267647",
+     "6474/267647",
+     "99860/267647"
+    ],
+    "observed_core_state_change_share": "15526/267647",
+    "core_margin_bounds": {
+     "schema": "institutional-lab/aggregate-turnover-identification/v1",
+     "origin_shares": [
+      "161436/267647",
+      "6518/267647",
+      "99693/267647"
+     ],
+     "destination_shares": [
+      "161313/267647",
+      "6474/267647",
+      "99860/267647"
+     ],
+     "state_change_lower": "167/267647",
+     "state_change_upper": "212545/267647",
+     "witnesses": {
+      "lower": [
+       [
+        "161313/267647",
+        "0",
+        "123/267647"
+       ],
+       [
+        "0",
+        "6474/267647",
+        "44/267647"
+       ],
+       [
+        "0",
+        "0",
+        "99693/267647"
+       ]
+      ],
+      "upper": [
+       [
+        "55102/267647",
+        "6474/267647",
+        "99860/267647"
+       ],
+       [
+        "6518/267647",
+        "0",
+        "0"
+       ],
+       [
+        "99693/267647",
+        "0",
+        "0"
+       ]
+      ]
+     },
+     "definition": "Mass with different origin and destination E/U/N labels, not number of within-period transitions.",
+     "assumptions": [
+      "Closed fixed normalized population; all state transitions allowed.",
+      "Bounds describe jointly feasible aggregate mass, not the sum of independent off-diagonal cell bounds.",
+      "No statistical interval, observed gross-flow estimate, causal regime interpretation or Lean proof."
+     ]
+    },
+    "distance_above_core_lower": "15359/267647",
+    "distance_below_core_upper": "197019/267647"
+   },
+   "stock_only_bounds": {
+    "lower": "23105069/35905430205",
+    "upper": "28546214849/35905430205"
+   },
+   "origin_core_vs_stock_tv": "32211289/71698616595",
+   "destination_core_vs_stock_tv": "17067136/35873530351",
+   "stock_margin_comparison_valid": false
+  },
+  {
+   "origin_month": "2024-04",
+   "target_month": "2024-05",
+   "core": {
+    "core_mass_thousands": "267828",
+    "observed_core_joint": [
+     [
+      "155123/267828",
+      "749/133914",
+      "2395/133914"
+     ],
+     [
+      "443/66957",
+      "1043/89276",
+      "791/133914"
+     ],
+     [
+      "2111/133914",
+      "995/133914",
+      "46861/133914"
+     ]
+    ],
+    "core_origin_shares": [
+     "161411/267828",
+     "2161/89276",
+     "49967/133914"
+    ],
+    "core_destination_shares": [
+     "14647/24348",
+     "6617/267828",
+     "50047/133914"
+    ],
+    "observed_core_state_change_share": "7927/133914",
+    "core_margin_bounds": {
+     "schema": "institutional-lab/aggregate-turnover-identification/v1",
+     "origin_shares": [
+      "161411/267828",
+      "2161/89276",
+      "49967/133914"
+     ],
+     "destination_shares": [
+      "14647/24348",
+      "6617/267828",
+      "50047/133914"
+     ],
+     "state_change_lower": "49/44638",
+     "state_change_upper": "53282/66957",
+     "witnesses": {
+      "lower": [
+       [
+        "14647/24348",
+        "67/133914",
+        "40/66957"
+       ],
+       [
+        "0",
+        "2161/89276",
+        "0"
+       ],
+       [
+        "0",
+        "0",
+        "49967/133914"
+       ]
+      ],
+      "upper": [
+       [
+        "13675/66957",
+        "6617/267828",
+        "50047/133914"
+       ],
+       [
+        "2161/89276",
+        "0",
+        "0"
+       ],
+       [
+        "49967/133914",
+        "0",
+        "0"
+       ]
+      ]
+     },
+     "definition": "Mass with different origin and destination E/U/N labels, not number of within-period transitions.",
+     "assumptions": [
+      "Closed fixed normalized population; all state transitions allowed.",
+      "Bounds describe jointly feasible aggregate mass, not the sum of independent off-diagonal cell bounds.",
+      "No statistical interval, observed gross-flow estimate, causal regime interpretation or Lean proof."
+     ]
+    },
+    "distance_above_core_lower": "3890/66957",
+    "distance_below_core_upper": "2989/4058"
+   },
+   "stock_only_bounds": {
+    "lower": "12317843/8988521046",
+    "upper": "7163004779/8988521046"
+   },
+   "origin_core_vs_stock_tv": "7980983/17948895162",
+   "destination_core_vs_stock_tv": "1413801/1995675704",
+   "stock_margin_comparison_valid": false
+  },
+  {
+   "origin_month": "2024-05",
+   "target_month": "2024-06",
+   "core": {
+    "core_mass_thousands": "268012",
+    "observed_core_joint": [
+     [
+      "77405/134006",
+      "1555/268012",
+      "4789/268012"
+     ],
+     [
+      "433/67003",
+      "1715/134006",
+      "1463/268012"
+     ],
+     [
+      "1126/67003",
+      "945/134006",
+      "93839/268012"
+     ]
+    ],
+    "core_origin_shares": [
+     "80577/134006",
+     "6625/268012",
+     "100233/268012"
+    ],
+    "core_destination_shares": [
+     "80523/134006",
+     "6875/268012",
+     "100091/268012"
+    ],
+    "observed_core_state_change_share": "15933/268012",
+    "core_margin_bounds": {
+     "schema": "institutional-lab/aggregate-turnover-identification/v1",
+     "origin_shares": [
+      "80577/134006",
+      "6625/268012",
+      "100233/268012"
+     ],
+     "destination_shares": [
+      "80523/134006",
+      "6875/268012",
+      "100091/268012"
+     ],
+     "state_change_lower": "125/134006",
+     "state_change_upper": "53456/67003",
+     "witnesses": {
+      "lower": [
+       [
+        "80523/134006",
+        "27/67003",
+        "0"
+       ],
+       [
+        "0",
+        "6625/268012",
+        "0"
+       ],
+       [
+        "0",
+        "71/134006",
+        "100091/268012"
+       ]
+      ],
+      "upper": [
+       [
+        "13547/67003",
+        "6875/268012",
+        "100091/268012"
+       ],
+       [
+        "6625/268012",
+        "0",
+        "0"
+       ],
+       [
+        "100233/268012",
+        "0",
+        "0"
+       ]
+      ]
+     },
+     "definition": "Mass with different origin and destination E/U/N labels, not number of within-period transitions.",
+     "assumptions": [
+      "Closed fixed normalized population; all state transitions allowed.",
+      "Bounds describe jointly feasible aggregate mass, not the sum of independent off-diagonal cell bounds.",
+      "No statistical interval, observed gross-flow estimate, causal regime interpretation or Lean proof."
+     ]
+    },
+    "distance_above_core_lower": "15683/268012",
+    "distance_below_core_upper": "197891/268012"
+   },
+   "stock_only_bounds": {
+    "lower": "11145977/12001326104",
+    "upper": "7190046839/9000994578"
+   },
+   "origin_core_vs_stock_tv": "8022877/17973420744",
+   "destination_core_vs_stock_tv": "20758501/35972302628",
+   "stock_margin_comparison_valid": false
+  },
+  {
+   "origin_month": "2024-06",
+   "target_month": "2024-07",
+   "core": {
+    "core_mass_thousands": "267986",
+    "observed_core_joint": [
+     [
+      "77527/133993",
+      "1767/267986",
+      "4173/267986"
+     ],
+     [
+      "1769/267986",
+      "3645/267986",
+      "730/133993"
+     ],
+     [
+      "2207/133993",
+      "832/133993",
+      "47020/133993"
+     ]
+    ],
+    "core_origin_shares": [
+     "80497/133993",
+     "3437/133993",
+     "50059/133993"
+    ],
+    "core_destination_shares": [
+     "161237/267986",
+     "3538/133993",
+     "99673/267986"
+    ],
+    "observed_core_state_change_share": "15247/267986",
+    "core_margin_bounds": {
+     "schema": "institutional-lab/aggregate-turnover-identification/v1",
+     "origin_shares": [
+      "80497/133993",
+      "3437/133993",
+      "50059/133993"
+     ],
+     "destination_shares": [
+      "161237/267986",
+      "3538/133993",
+      "99673/267986"
+     ],
+     "state_change_lower": "445/267986",
+     "state_change_upper": "213741/267986",
+     "witnesses": {
+      "lower": [
+       [
+        "80497/133993",
+        "0",
+        "0"
+       ],
+       [
+        "0",
+        "3437/133993",
+        "0"
+       ],
+       [
+        "243/267986",
+        "101/133993",
+        "99673/267986"
+       ]
+      ],
+      "upper": [
+       [
+        "54245/267986",
+        "3538/133993",
+        "99673/267986"
+       ],
+       [
+        "3437/133993",
+        "0",
+        "0"
+       ],
+       [
+        "50059/133993",
+        "0",
+        "0"
+       ]
+      ]
+     },
+     "definition": "Mass with different origin and destination E/U/N labels, not number of within-period transitions.",
+     "assumptions": [
+      "Closed fixed normalized population; all state transitions allowed.",
+      "Bounds describe jointly feasible aggregate mass, not the sum of independent off-diagonal cell bounds.",
+      "No statistical interval, observed gross-flow estimate, causal regime interpretation or Lean proof."
+     ]
+    },
+    "distance_above_core_lower": "7401/133993",
+    "distance_below_core_upper": "99247/133993"
+   },
+   "stock_only_bounds": {
+    "lower": "12478345/14422905302",
+    "upper": "28819064947/36057263255"
+   },
+   "origin_core_vs_stock_tv": "15829323/35968812934",
+   "destination_core_vs_stock_tv": "90176023/71993098970",
+   "stock_margin_comparison_valid": false
+  },
+  {
+   "origin_month": "2024-07",
+   "target_month": "2024-08",
+   "core": {
+    "core_mass_thousands": "268384",
+    "observed_core_joint": [
+     [
+      "38759/67096",
+      "1797/268384",
+      "553/33548"
+     ],
+     [
+      "1931/268384",
+      "1767/134192",
+      "1631/268384"
+     ],
+     [
+      "4391/268384",
+      "1695/268384",
+      "93945/268384"
+     ]
+    ],
+    "core_origin_shares": [
+     "161257/268384",
+     "887/33548",
+     "100031/268384"
+    ],
+    "core_destination_shares": [
+     "80679/134192",
+     "3513/134192",
+     "3125/8387"
+    ],
+    "observed_core_state_change_share": "15869/268384",
+    "core_margin_bounds": {
+     "schema": "institutional-lab/aggregate-turnover-identification/v1",
+     "origin_shares": [
+      "161257/268384",
+      "887/33548",
+      "100031/268384"
+     ],
+     "destination_shares": [
+      "80679/134192",
+      "3513/134192",
+      "3125/8387"
+     ],
+     "state_change_lower": "101/268384",
+     "state_change_upper": "214153/268384",
+     "witnesses": {
+      "lower": [
+       [
+        "161257/268384",
+        "0",
+        "0"
+       ],
+       [
+        "35/134192",
+        "3513/134192",
+        "0"
+       ],
+       [
+        "31/268384",
+        "0",
+        "3125/8387"
+       ]
+      ],
+      "upper": [
+       [
+        "54231/268384",
+        "3513/134192",
+        "3125/8387"
+       ],
+       [
+        "887/33548",
+        "0",
+        "0"
+       ],
+       [
+        "100031/268384",
+        "0",
+        "0"
+       ]
+      ]
+     },
+     "definition": "Mass with different origin and destination E/U/N labels, not number of within-period transitions.",
+     "assumptions": [
+      "Closed fixed normalized population; all state transitions allowed.",
+      "Bounds describe jointly feasible aggregate mass, not the sum of independent off-diagonal cell bounds.",
+      "No statistical interval, observed gross-flow estimate, causal regime interpretation or Lean proof."
+     ]
+    },
+    "distance_above_core_lower": "1971/33548",
+    "distance_below_core_upper": "49571/67096"
+   },
+   "stock_only_bounds": {
+    "lower": "119783/793701320",
+    "upper": "57720880303/72226820120"
+   },
+   "origin_core_vs_stock_tv": "6533601/14420003936",
+   "destination_core_vs_stock_tv": "3569107/4509790544",
+   "stock_margin_comparison_valid": false
+  },
+  {
+   "origin_month": "2024-08",
+   "target_month": "2024-09",
+   "core": {
+    "core_mass_thousands": "268618",
+    "observed_core_joint": [
+     [
+      "77750/134309",
+      "1579/268618",
+      "4323/268618"
+     ],
+     [
+      "1985/268618",
+      "1721/134309",
+      "817/134309"
+     ],
+     [
+      "4229/268618",
+      "899/134309",
+      "47064/134309"
+     ]
+    ],
+    "core_origin_shares": [
+     "80701/134309",
+     "7061/268618",
+     "100155/268618"
+    ],
+    "core_destination_shares": [
+     "11551/19187",
+     "6819/268618",
+     "100085/268618"
+    ],
+    "observed_core_state_change_share": "7774/134309",
+    "core_margin_bounds": {
+     "schema": "institutional-lab/aggregate-turnover-identification/v1",
+     "origin_shares": [
+      "80701/134309",
+      "7061/268618",
+      "100155/268618"
+     ],
+     "destination_shares": [
+      "11551/19187",
+      "6819/268618",
+      "100085/268618"
+     ],
+     "state_change_lower": "156/134309",
+     "state_change_upper": "107060/134309",
+     "witnesses": {
+      "lower": [
+       [
+        "80701/134309",
+        "0",
+        "0"
+       ],
+       [
+        "121/134309",
+        "6819/268618",
+        "0"
+       ],
+       [
+        "5/19187",
+        "0",
+        "100085/268618"
+       ]
+      ],
+      "upper": [
+       [
+        "27249/134309",
+        "6819/268618",
+        "100085/268618"
+       ],
+       [
+        "7061/268618",
+        "0",
+        "0"
+       ],
+       [
+        "100155/268618",
+        "0",
+        "0"
+       ]
+      ]
+     },
+     "definition": "Mass with different origin and destination E/U/N labels, not number of within-period transitions.",
+     "assumptions": [
+      "Closed fixed normalized population; all state transitions allowed.",
+      "Bounds describe jointly feasible aggregate mass, not the sum of independent off-diagonal cell bounds.",
+      "No statistical interval, observed gross-flow estimate, causal regime interpretation or Lean proof."
+     ]
+    },
+    "distance_above_core_lower": "7618/134309",
+    "distance_below_core_upper": "99286/134309"
+   },
+   "stock_only_bounds": {
+    "lower": "42781/46137610",
+    "upper": "515587801/645926540"
+   },
+   "origin_core_vs_stock_tv": "288431/644817509",
+   "destination_core_vs_stock_tv": "491007/737548280",
+   "stock_margin_comparison_valid": false
+  },
+  {
+   "origin_month": "2024-09",
+   "target_month": "2024-10",
+   "core": {
+    "core_mass_thousands": "268842",
+    "observed_core_joint": [
+     [
+      "155633/268842",
+      "119/19203",
+      "641/38406"
+     ],
+     [
+      "1681/268842",
+      "3607/268842",
+      "1559/268842"
+     ],
+     [
+      "2012/134421",
+      "276/44807",
+      "94529/268842"
+     ]
+    ],
+    "core_origin_shares": [
+     "80893/134421",
+     "6847/268842",
+     "33403/89614"
+    ],
+    "core_destination_shares": [
+     "80669/134421",
+     "6929/268842",
+     "33525/89614"
+    ],
+    "observed_core_state_change_share": "15073/268842",
+    "core_margin_bounds": {
+     "schema": "institutional-lab/aggregate-turnover-identification/v1",
+     "origin_shares": [
+      "80893/134421",
+      "6847/268842",
+      "33403/89614"
+     ],
+     "destination_shares": [
+      "80669/134421",
+      "6929/268842",
+      "33525/89614"
+     ],
+     "state_change_lower": "32/19203",
+     "state_change_upper": "35760/44807",
+     "witnesses": {
+      "lower": [
+       [
+        "80669/134421",
+        "41/134421",
+        "61/44807"
+       ],
+       [
+        "0",
+        "6847/268842",
+        "0"
+       ],
+       [
+        "0",
+        "0",
+        "33403/89614"
+       ]
+      ],
+      "upper": [
+       [
+        "9047/44807",
+        "6929/268842",
+        "33525/89614"
+       ],
+       [
+        "6847/268842",
+        "0",
+        "0"
+       ],
+       [
+        "33403/89614",
+        "0",
+        "0"
+       ]
+      ]
+     },
+     "definition": "Mass with different origin and destination E/U/N labels, not number of within-period transitions.",
+     "assumptions": [
+      "Closed fixed normalized population; all state transitions allowed.",
+      "Bounds describe jointly feasible aggregate mass, not the sum of independent off-diagonal cell bounds.",
+      "No statistical interval, observed gross-flow estimate, causal regime interpretation or Lean proof."
+     ]
+    },
+    "distance_above_core_lower": "4875/89614",
+    "distance_below_core_upper": "199487/268842"
+   },
+   "stock_only_bounds": {
+    "lower": "133109437/72460284120",
+    "upper": "57904755763/72460284120"
+   },
+   "origin_core_vs_stock_tv": "54997/123027220",
+   "destination_core_vs_stock_tv": "7270139/12066032223",
+   "stock_margin_comparison_valid": false
+  },
+  {
+   "origin_month": "2024-10",
+   "target_month": "2024-11",
+   "core": {
+    "core_mass_thousands": "269052",
+    "observed_core_joint": [
+     [
+      "38839/67263",
+      "1355/269052",
+      "1177/67263"
+     ],
+     [
+      "1499/269052",
+      "140/9609",
+      "255/44842"
+     ],
+     [
+      "1395/89684",
+      "901/134526",
+      "94697/269052"
+     ]
+    ],
+    "core_origin_shares": [
+     "161419/269052",
+     "6949/269052",
+     "25171/67263"
+    ],
+    "core_destination_shares": [
+     "13420/22421",
+     "337/12812",
+     "33645/89684"
+    ],
+    "observed_core_state_change_share": "15079/269052",
+    "core_margin_bounds": {
+     "schema": "institutional-lab/aggregate-turnover-identification/v1",
+     "origin_shares": [
+      "161419/269052",
+      "6949/269052",
+      "25171/67263"
+     ],
+     "destination_shares": [
+      "13420/22421",
+      "337/12812",
+      "33645/89684"
+     ],
+     "state_change_lower": "379/269052",
+     "state_change_upper": "215645/269052",
+     "witnesses": {
+      "lower": [
+       [
+        "13420/22421",
+        "32/67263",
+        "251/269052"
+       ],
+       [
+        "0",
+        "6949/269052",
+        "0"
+       ],
+       [
+        "0",
+        "0",
+        "25171/67263"
+       ]
+      ],
+      "upper": [
+       [
+        "53407/269052",
+        "337/12812",
+        "33645/89684"
+       ],
+       [
+        "6949/269052",
+        "0",
+        "0"
+       ],
+       [
+        "25171/67263",
+        "0",
+        "0"
+       ]
+      ]
+     },
+     "definition": "Mass with different origin and destination E/U/N labels, not number of within-period transitions.",
+     "assumptions": [
+      "Closed fixed normalized population; all state transitions allowed.",
+      "Bounds describe jointly feasible aggregate mass, not the sum of independent off-diagonal cell bounds.",
+      "No statistical interval, observed gross-flow estimate, causal regime interpretation or Lean proof."
+     ]
+    },
+    "distance_above_core_lower": "175/3203",
+    "distance_below_core_upper": "100283/134526"
+   },
+   "stock_only_bounds": {
+    "lower": "34946207/24187807269",
+    "upper": "19408437697/24187807269"
+   },
+   "origin_core_vs_stock_tv": "2719901/6037728669",
+   "destination_core_vs_stock_tv": "2847521/6041629923",
+   "stock_margin_comparison_valid": false
+  },
+  {
+   "origin_month": "2024-11",
+   "target_month": "2024-12",
+   "core": {
+    "core_mass_thousands": "269225",
+    "observed_core_joint": [
+     [
+      "155423/269225",
+      "301/53845",
+      "841/53845"
+     ],
+     [
+      "1799/269225",
+      "3681/269225",
+      "1607/269225"
+     ],
+     [
+      "4262/269225",
+      "343/53845",
+      "95028/269225"
+     ]
+    ],
+    "core_origin_shares": [
+     "161133/269225",
+     "7087/269225",
+     "20201/53845"
+    ],
+    "core_destination_shares": [
+     "161484/269225",
+     "6901/269225",
+     "20168/53845"
+    ],
+    "observed_core_state_change_share": "15093/269225",
+    "core_margin_bounds": {
+     "schema": "institutional-lab/aggregate-turnover-identification/v1",
+     "origin_shares": [
+      "161133/269225",
+      "7087/269225",
+      "20201/53845"
+     ],
+     "destination_shares": [
+      "161484/269225",
+      "6901/269225",
+      "20168/53845"
+     ],
+     "state_change_lower": "351/269225",
+     "state_change_upper": "215833/269225",
+     "witnesses": {
+      "lower": [
+       [
+        "161133/269225",
+        "0",
+        "0"
+       ],
+       [
+        "186/269225",
+        "6901/269225",
+        "0"
+       ],
+       [
+        "3/4895",
+        "0",
+        "20168/53845"
+       ]
+      ],
+      "upper": [
+       [
+        "53392/269225",
+        "6901/269225",
+        "20168/53845"
+       ],
+       [
+        "7087/269225",
+        "0",
+        "0"
+       ],
+       [
+        "20201/53845",
+        "0",
+        "0"
+       ]
+      ]
+     },
+     "definition": "Mass with different origin and destination E/U/N labels, not number of within-period transitions.",
+     "assumptions": [
+      "Closed fixed normalized population; all state transitions allowed.",
+      "Bounds describe jointly feasible aggregate mass, not the sum of independent off-diagonal cell bounds.",
+      "No statistical interval, observed gross-flow estimate, causal regime interpretation or Lean proof."
+     ]
+    },
+    "distance_above_core_lower": "14742/269225",
+    "distance_below_core_upper": "40148/53845"
+   },
+   "stock_only_bounds": {
+    "lower": "43428938/36328732197",
+    "upper": "29159445014/36328732197"
+   },
+   "origin_core_vs_stock_tv": "6499612/14509235235",
+   "destination_core_vs_stock_tv": "19615971/36296645275",
+   "stock_margin_comparison_valid": false
+  }
+ ],
+ "evidence_role": "descriptive_accounting_of_retained_rounded_survey_core_flows_not_forecast",
+ "held_out_validation_established": false,
+ "whole_society_validated": false,
+ "limitations": [
+  "Observed core joint is each target-month nine-cell E/U/N flow table normalized by its own total; external-universe flows are excluded.",
+  "Core-origin and destination margins generally differ from separately normalized stock margins. Only own-core-margin bounds are used to check observed-flow feasibility.",
+  "Stock-only bounds are shown for context, not scored against observed core turnover when margins differ. The comparison-valid flag tests exact mathematical margin equality, not survey validity.",
+  "Persistence is a stock forecast benchmark: its predictive success does not imply zero individual transitions. This report does not reject persistence as a stock forecast.",
+  "Rounded adjusted survey estimates are empirical inputs, not exact population probabilities; hash integrity is not external authentication or measurement certainty.",
+  "Endpoint E/U/N label changes are not employer/job turnover, within-month moves, migration or institutional exits. No causal institutional effect or society validation."
+ ],
+ "source_verification": {
+  "labor": {
+   "schema": "institutional-lab/cps-labor-flows-sources/v1",
+   "retrieved_at_utc": "2026-11-01T19:24:22.363848+00:00",
+   "agency": "U.S. Bureau of Labor Statistics",
+   "product": "Research series on labor force status flows from the Current Population Survey",
+   "universe": "United States civilian noninstitutional population age 16 and over, both sexes",
+   "adjustment": "seasonally adjusted",
+   "units": "thousands of persons",
+   "temporal_convention": "Month labels describe destination month; first flow letter is origin status in previous month.",
+   "series": {
+    "E": {
+     "series_id": "LNS12000000",
+     "source_label": "Total employment"
+    },
+    "U": {
+     "series_id": "LNS13000000",
+     "source_label": "Total unemployment"
+    },
+    "N": {
+     "series_id": "LNS15000000",
+     "source_label": "Total not in labor force"
+    },
+    "EE": {
+     "series_id": "LNS17000000",
+     "source_label": "Employed to employed"
+    },
+    "EU": {
+     "series_id": "LNS17400000",
+     "source_label": "Employed to unemployed"
+    },
+    "EN": {
+     "series_id": "LNS17800000",
+     "source_label": "Employed to not in labor force"
+    },
+    "UE": {
+     "series_id": "LNS17100000",
+     "source_label": "Unemployed to employed"
+    },
+    "UU": {
+     "series_id": "LNS17500000",
+     "source_label": "Unemployed to unemployed"
+    },
+    "UN": {
+     "series_id": "LNS17900000",
+     "source_label": "Unemployed to not in labor force"
+    },
+    "NE": {
+     "series_id": "LNS17200000",
+     "source_label": "Not in labor force to employed"
+    },
+    "NU": {
+     "series_id": "LNS17600000",
+     "source_label": "Not in labor force to unemployed"
+    },
+    "NN": {
+     "series_id": "LNS18000000",
+     "source_label": "Not in labor force to not in labor force"
+    },
+    "OE": {
+     "series_id": "LNS17300000",
+     "source_label": "Other inflows to employed(1)"
+    },
+    "OU": {
+     "series_id": "LNS17700000",
+     "source_label": "Other inflows to unemployed(1)"
+    },
+    "ON": {
+     "series_id": "LNS18100000",
+     "source_label": "Other inflows to not in labor force(1)"
+    },
+    "EO": {
+     "series_id": "LNS18200000",
+     "source_label": "Employed to other outflows"
+    },
+    "UO": {
+     "series_id": "LNS18300000",
+     "source_label": "Unemployed to other outflows"
+    },
+    "NO": {
+     "series_id": "LNS18400000",
+     "source_label": "Not in labor force to other outflows"
+    }
+   },
+   "observation_count": 666,
+   "missing_observations": [],
+   "windows": {
+    "specified_at_utc": "2026-11-01T19:23:35Z",
+    "training_months": [
+     "2022-01",
+     "2023-12"
+    ],
+    "evaluation_months": [
+     "2024-01",
+     "2024-12"
+    ],
+    "starting_stock_month": "2021-12",
+    "selection": "Fixed before retrieving numerical historical source values; current-vintage retrospective assessment, not real-time forecast validation.",
+    "universe": "United States civilian noninstitutional population age 16 and over, both sexes",
+    "adjustment": "seasonally adjusted",
+    "units": "thousands of persons"
+   },
+   "limitations": [
+    "Current retrieved revised vintage, not data available at forecast origin. Seasonal factors may use later information.",
+    "BLS research flow estimates reconcile sample overlap, nonresponse and stock estimates; not raw independently sampled individual trajectories.",
+    "O inflows include persons turning 16 and population-control adjustments; O outflows include estimated deaths and population-control adjustments.",
+    "Other flows are survey-universe accounting terms, not separately identified migration, mortality or causal labor behavior.",
+    "Separately seasonally adjusted series and rounding may leave stock-flow discrepancies. Retain and report them.",
+    "No survey covariance or uncertainty intervals supplied by these point estimates."
+   ],
+   "files": {
+    "sources/series_catalog.html": {
+     "url": "https://www.bls.gov/webapps/legacy/cpsflowstab.htm",
+     "sha256": "34760cd42cc6493869736a27a90aa91d1788093c861cd6e9d3f26a56cdb746e1",
+     "bytes": 69637
+    },
+    "sources/methodology.html": {
+     "url": "https://www.bls.gov/cps/cps_flows.htm",
+     "sha256": "94fccbf5e8722f9ff049ec94f319a12009e8ccccd0e76972c48cfa963ee86dc8",
+     "bytes": 65783
+    },
+    "sources/bls_response.json": {
+     "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+     "sha256": "d547184d227f98365a166c2a54c90645e49ff13442887216bbe091dc5960a6f9",
+     "bytes": 74395
+    },
+    "sources/monthly.csv": {
+     "sha256": "eaa65d04c0b38ee4d5203009d93b3661852e53ec229adaf1eda448d940a65dab",
+     "bytes": 3515
+    },
+    "sources/request.json": {
+     "sha256": "080332412b0c2c04414c30140f6e7d9e2b3c32d53c52bab70eadb76e53e01309",
+     "bytes": 409
+    },
+    "sources/window_specification.json": {
+     "sha256": "f3d3fe943965d6a60b5d3437549da84201cb8724daf4a6d22eacd23553c9713a",
+     "bytes": 503
+    },
+    "sources/gross_flows_methodology.pdf": {
+     "url": "https://www.bls.gov/opub/mlr/2005/09/art1full.pdf",
+     "sha256": "a318546d5ea356a5f96e132da1085a0bab66b9a40c46f6c9f683303ef7568495",
+     "bytes": 67599
+    }
+   }
+  },
+  "external_source_authentication": false
+ },
+ "labor_csv_sha256": "eaa65d04c0b38ee4d5203009d93b3661852e53ec229adaf1eda448d940a65dab"
+}
