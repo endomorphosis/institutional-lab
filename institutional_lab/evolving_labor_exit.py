@@ -2,6 +2,7 @@
 from fractions import Fraction as F
 from .labor_coupling import transport
 from .coupled_exit_revision import current_decision,PROFILES
+from .exit_admission import admission_decision,RULES
 from .shared_exit_stock import simulate_stock
 from .shared_exit_game import _exact,RESULT_BITS
 from .empirical_exit_game import _hash,_jsonable
@@ -11,7 +12,8 @@ MAX_TICKS=3
 
 
 def _evolving_engine(residents, *, initial_labor_states, labor_matrix, state_owner_values,
-                          destination_capacity,gains_per_resident,coupling='independent',state_value_schedule=None,fiscal_spec=None,fiscal_moments=False,epsilon=F(1,10),initial_profile='HH',ticks=3):
+                          destination_capacity,gains_per_resident,coupling='independent',admission_rule='priority',state_value_schedule=None,fiscal_spec=None,fiscal_moments=False,epsilon=F(1,10),initial_profile='HH',ticks=3):
+    if type(admission_rule) is not str or admission_rule not in RULES:raise ValueError('declared admission rule required')
     if type(residents) not in (tuple,list) or len(residents)>2:raise ValueError('at most two residents supported')
     if type(ticks) is not int or not 0<=ticks<=MAX_TICKS:raise ValueError('integer ticks in [0,3] required')
     if type(initial_profile) is not str or initial_profile not in PROFILES:raise ValueError('valid initial profile required')
@@ -69,7 +71,7 @@ def _evolving_engine(residents, *, initial_labor_states, labor_matrix, state_own
                 remaining=[dict(r,owner_pv=values[current[i]]) for i,r in enumerate(canonical) if current[i]!=3]
                 free=destination_capacity-current.count(3)
                 if free<0:raise ValueError('unreachable capacity violation')
-                decision_cache[current]=current_decision(remaining,free_capacity=free,gains_per_resident=gains_per_resident)
+                decision_cache[current]=admission_decision(remaining,free_capacity=free,gains_per_resident=gains_per_resident,admission_rule=admission_rule)
             decision=decision_cache[current]
             for owner in (0,1):
                 choices=[a+profile[1] if owner==0 else profile[0]+a for a in 'HD']
@@ -79,41 +81,43 @@ def _evolving_engine(residents, *, initial_labor_states, labor_matrix, state_own
                     if fiscal_spec is not None:
                         for i in (0,1):
                             if revised[i]=='D':gain_flow[i]=bounded(gain_flow[i]+bounded(weight*action_probability*decision['extraction_gain_if_D'][i]))
-                    leaving=set(decision['counterfactual_departure_ids'][revised])
-                    post_exit=tuple(3 if r['id'] in leaving else current[i] for i,r in enumerate(canonical))
-                    survivors=[i for i,code in enumerate(post_exit) if code!=3]
-                    if len(survivors)==2:
-                        joint=transport(matrix[post_exit[0]],matrix[post_exit[1]],coupling=coupling)
-                        outcomes=[((i,j),joint[i][j]) for i in range(3) for j in range(3) if joint[i][j]]
-                    elif len(survivors)==1:
-                        index=survivors[0];outcomes=[]
-                        for target,p in enumerate(matrix[post_exit[index]]):
-                            if p:
-                                codes=list(post_exit);codes[index]=target
-                                outcomes.append((tuple(codes),p))
-                    else:outcomes=[(post_exit,F(1))]
-                    for outcome,p in outcomes:
-                        probability=bounded(bounded(weight*action_probability)*p)
-                        state=(outcome,revised)
-                        following[state]=bounded(following.get(state,F(0))+probability)
-                        if fiscal_moments:
-                            old_first,old_second=moments[(current,profile)]
-                            branch_probability=bounded(action_probability*p)
-                            increments=[]
-                            for owner in (0,1):
-                                gain=decision['extraction_gain_if_D'][owner] if revised[owner]=='D' else F(0)
-                                earned=bounded(sum((reward[outcome[i]] for i,r in enumerate(canonical) if r['owner']==owner and outcome[i]!=3),F(0)))
-                                increments.append(bounded(bounded(gain*discount**tick)+bounded(earned*discount**(tick+1))))
-                            old_accum=next_moments.get(state,((F(0),F(0)),(F(0),F(0),F(0))))
-                            first=tuple(bounded(old_accum[0][i]+bounded(branch_probability*bounded(old_first[i]+bounded(weight*increments[i])))) for i in (0,1))
-                            second=[]
-                            for k,(i,j) in enumerate(((0,0),(0,1),(1,1))):
-                                expanded=bounded(old_second[k]+bounded(increments[i]*old_first[j])+bounded(increments[j]*old_first[i])+bounded(bounded(weight*increments[i])*increments[j]))
-                                second.append(bounded(old_accum[1][k]+bounded(branch_probability*expanded)))
-                            next_moments[state]=(first,tuple(second))
-                        if fiscal_spec is not None:
-                            for i,r in enumerate(canonical):
-                                if outcome[i]!=3:receipt_flow[r['owner']]=bounded(receipt_flow[r['owner']]+bounded(probability*reward[outcome[i]]))
+                    for allocation in decision['allocation_outcomes'][revised]:
+                        realization_probability=bounded(action_probability*allocation['probability'])
+                        leaving=set(allocation['departure_ids'])
+                        post_exit=tuple(3 if r['id'] in leaving else current[i] for i,r in enumerate(canonical))
+                        survivors=[i for i,code in enumerate(post_exit) if code!=3]
+                        if len(survivors)==2:
+                            joint=transport(matrix[post_exit[0]],matrix[post_exit[1]],coupling=coupling)
+                            outcomes=[((i,j),joint[i][j]) for i in range(3) for j in range(3) if joint[i][j]]
+                        elif len(survivors)==1:
+                            index=survivors[0];outcomes=[]
+                            for target,p in enumerate(matrix[post_exit[index]]):
+                                if p:
+                                    codes=list(post_exit);codes[index]=target
+                                    outcomes.append((tuple(codes),p))
+                        else:outcomes=[(post_exit,F(1))]
+                        for outcome,p in outcomes:
+                            probability=bounded(bounded(weight*realization_probability)*p)
+                            state=(outcome,revised)
+                            following[state]=bounded(following.get(state,F(0))+probability)
+                            if fiscal_moments:
+                                old_first,old_second=moments[(current,profile)]
+                                branch_probability=bounded(realization_probability*p)
+                                increments=[]
+                                for owner in (0,1):
+                                    gain=decision['extraction_gain_if_D'][owner] if revised[owner]=='D' else F(0)
+                                    earned=bounded(sum((reward[outcome[i]] for i,r in enumerate(canonical) if r['owner']==owner and outcome[i]!=3),F(0)))
+                                    increments.append(bounded(bounded(gain*discount**tick)+bounded(earned*discount**(tick+1))))
+                                old_accum=next_moments.get(state,((F(0),F(0)),(F(0),F(0),F(0))))
+                                first=tuple(bounded(old_accum[0][i]+bounded(branch_probability*bounded(old_first[i]+bounded(weight*increments[i])))) for i in (0,1))
+                                second=[]
+                                for k,(i,j) in enumerate(((0,0),(0,1),(1,1))):
+                                    expanded=bounded(old_second[k]+bounded(increments[i]*old_first[j])+bounded(increments[j]*old_first[i])+bounded(bounded(weight*increments[i])*increments[j]))
+                                    second.append(bounded(old_accum[1][k]+bounded(branch_probability*expanded)))
+                                next_moments[state]=(first,tuple(second))
+                            if fiscal_spec is not None:
+                                for i,r in enumerate(canonical):
+                                    if outcome[i]!=3:receipt_flow[r['owner']]=bounded(receipt_flow[r['owner']]+bounded(probability*reward[outcome[i]]))
         if fiscal_spec is not None:
             fiscal.append(dict(opportunity=tick,expected_extraction_gain=tuple(gain_flow),expected_next_period_net_receipts=tuple(receipt_flow),
                 discounted_extraction_gain=tuple(bounded(v*discount**tick) for v in gain_flow),
