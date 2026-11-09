@@ -46,6 +46,8 @@ def prevalent_duration_labor(initial_state, initial_age_weights, age_matrices, h
     # Keep the first destination fixed while current state and age can change.
     # This is distinct from the absorbing survivor mass and the unlabelled mass.
     exited_mass = {}
+    # First-destination spells which have never left that destination.
+    destination_survivor = {}
     history = []
     for t in range(1, horizon + 1):
         for (state, age), value in mass.items():
@@ -71,6 +73,26 @@ def prevalent_duration_labor(initial_state, initial_age_weights, age_matrices, h
                                 for x in first_exit] if at_risk else None)
         cumulative_first_exit = [_exact(a + b, 'cumulative first exit mass', 12000)
                                  for a, b in zip(cumulative_first_exit, first_exit)]
+        # Track the first destination spell separately: returning later does not
+        # restore a spell that has ended. Ages here start at one upon exit.
+        next_destination_survivor = {}
+        for (destination, age), value in destination_survivor.items():
+            survived = _exact(value * matrices[age - 1][destination][destination],
+                              'first destination spell survival', 12000)
+            if survived:
+                next_destination_survivor[(destination, age + 1)] = survived
+        for destination, value in enumerate(first_exit):
+            if value:
+                next_destination_survivor[(destination, 1)] = value
+        destination_survivor = next_destination_survivor
+        uninterrupted_destination = [
+            _exact(sum((value for (d, _), value in destination_survivor.items()
+                        if d == destination), F(0)), 'first destination spell total', 12000)
+            for destination in range(3)]
+        conditional_uninterrupted = [
+            _exact(value / total, 'conditional first destination spell survival', 12000)
+            if total else None
+            for value, total in zip(uninterrupted_destination, cumulative_first_exit)]
         next_exited_mass = {}
         for (first_destination, state, age), value in exited_mass.items():
             for destination, probability in enumerate(matrices[age - 1][state]):
@@ -106,12 +128,17 @@ def prevalent_duration_labor(initial_state, initial_age_weights, age_matrices, h
                + (survivor_total if state == origin else 0) != shares[state]
                for state in range(3)):
             raise ValueError('first exit destination endpoint column conservation failed')
+        if any(value < 0 or value > destination_endpoint[d][d]
+               for d, value in enumerate(uninterrupted_destination)):
+            raise ValueError('first destination spell conservation failed')
         first_exit_history.append(dict(step=t, at_risk_mass=at_risk,
                                        conditional_destination_hazards=conditional_hazards,
                                        destination_mass=first_exit,
                                        cumulative_destination_mass=cumulative_first_exit,
                                        destination_endpoint_mass=destination_endpoint,
                                        conditional_endpoint_shares_by_destination=conditional_endpoints,
+                                       uninterrupted_first_destination_mass=uninterrupted_destination,
+                                       conditional_uninterrupted_first_destination=conditional_uninterrupted,
                                        uninterrupted_initial_state=survivor_total))
         history.append(dict(step=t, state_shares=shares,
                             uninterrupted_initial_state=survivor_total,
@@ -122,6 +149,7 @@ def prevalent_duration_labor(initial_state, initial_age_weights, age_matrices, h
         history=history, first_exit_history=first_exit_history,
         first_exit_accounting='E/U/N destination order; first exit is assigned once at the first state change. Conditional hazards divide destination mass by the pre-transition uninterrupted mass and are null when that mass is zero.',
         first_exit_endpoint_accounting='Rows are first-exit destinations E/U/N and columns are endpoint states E/U/N. Conditional endpoint rows condition on a first exit to that destination by this step and are null when its cumulative mass is zero. Endpoint membership does not imply uninterrupted residence after first exit.',
+        first_destination_spell_accounting='E/U/N order. Mass first exits to the destination by this step and stays there without interruption through this endpoint. Conditional values divide by cumulative first exits to that destination and are null when zero.',
         endpoint_shares=history[-1]['state_shares'] if history else tuple(F(i == origin) for i in range(3)),
         expected_state_periods=occupancy,
         period_accounting='Occupancy sums indices 0..horizon-1; initial period included, endpoint excluded.',

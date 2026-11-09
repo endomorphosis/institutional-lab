@@ -51,6 +51,7 @@ class PrevalentDurationLaborTests(unittest.TestCase):
             for t, entry in enumerate(out['first_exit_history'], 1):
                 exits = [F(0)] * 3; cumulative = [F(0)] * 3; survivor = F(0)
                 destination_endpoint = [[F(0)] * 3 for _ in range(3)]
+                uninterrupted_destination = [F(0)] * 3
                 joint = {}; occ = [F(0)] * 3
                 for initial_age, weight in enumerate(weights, 1):
                     for tail in product(range(3), repeat=t):
@@ -63,6 +64,8 @@ class PrevalentDurationLaborTests(unittest.TestCase):
                         else:
                             cumulative[path[first]] += p
                             destination_endpoint[path[first]][path[-1]] += p
+                            if all(state == path[first] for state in path[first:]):
+                                uninterrupted_destination[path[first]] += p
                             if first == t: exits[path[first]] += p
                         joint[(path[-1], age)] = joint.get((path[-1], age), F(0)) + p
                         for state in range(3): occ[state] += p * sum(x == state for x in path[:-1])
@@ -70,6 +73,12 @@ class PrevalentDurationLaborTests(unittest.TestCase):
                 self.assertEqual(list(map(F, entry['cumulative_destination_mass'])), cumulative)
                 actual_endpoint = [list(map(F, row)) for row in entry['destination_endpoint_mass']]
                 self.assertEqual(actual_endpoint, destination_endpoint)
+                self.assertEqual(list(map(F, entry['uninterrupted_first_destination_mass'])),
+                                 uninterrupted_destination)
+                self.assertEqual([F(x) if x is not None else None
+                                  for x in entry['conditional_uninterrupted_first_destination']],
+                                 [value / total if total else None
+                                  for value, total in zip(uninterrupted_destination, cumulative)])
                 conditional = entry['conditional_endpoint_shares_by_destination']
                 self.assertEqual([list(map(F, row)) if row is not None else None for row in conditional],
                                  [[value / total for value in row] if total else None
@@ -112,6 +121,38 @@ class PrevalentDurationLaborTests(unittest.TestCase):
         self.assertEqual(b['first_exit_history'][-1]['destination_endpoint_mass'],
                          [['0','0','1/2'], ['0','0','0'], ['1/2','0','0']])
 
+    def test_destination_spell_ends_on_departure_and_does_not_restart_on_return(self):
+        # U -> E -> N -> U -> E: endpoint E returns but first E spell ended.
+        cycle = ((0,0,1), (1,0,0), (0,1,0))
+        entries = prevalent_duration_labor('U', (1,), (cycle,)*4, 4)['first_exit_history']
+        self.assertEqual([e['uninterrupted_first_destination_mass'][0] for e in entries],
+                         ['1', '0', '0', '0'])
+        self.assertEqual(entries[-1]['destination_endpoint_mass'][0][0], '1')
+        self.assertEqual([e['conditional_uninterrupted_first_destination'][0] for e in entries],
+                         ['1', '0', '0', '0'])
+        self.assertEqual(entries[-1]['conditional_uninterrupted_first_destination'][1:], [None, None])
+
+    def test_destination_spell_uses_age_dependent_stay_probability(self):
+        # First exit at step 1; destination stays with 1/2 at age one and
+        # 1/3 at age two. The conditional survivor is 1/6 by step three.
+        a = ((F(1,2),F(1,2),0), (1,0,0), (0,0,1))
+        b = ((F(1,3),F(2,3),0), (1,0,0), (0,0,1))
+        entries = prevalent_duration_labor('U', (1,), (a,b,a), 3)['first_exit_history']
+        self.assertEqual([e['uninterrupted_first_destination_mass'][0] for e in entries],
+                         ['1','1/2','1/6'])
+        self.assertEqual([e['conditional_uninterrupted_first_destination'][0] for e in entries],
+                         ['1','1/2','1/6'])
+
+    def test_destination_spell_conditioning_changes_with_new_first_exits(self):
+        age1 = ((0,0,1), (F(1,2),F(1,2),0), (0,0,1))
+        age2 = ((0,0,1), (0,1,0), (0,0,1))
+        age3 = ((0,0,1), (1,0,0), (0,0,1))
+        entries = prevalent_duration_labor('U', (1,), (age1,age2,age3), 3)['first_exit_history']
+        self.assertEqual([e['uninterrupted_first_destination_mass'][0] for e in entries],
+                         ['1/2', '0', '1/2'])
+        self.assertEqual([e['conditional_uninterrupted_first_destination'][0] for e in entries],
+                         ['1', '0', '1/2'])
+
     def test_first_destination_label_survives_returns_and_repeat_departures(self):
         # U -> E -> N -> U -> E: endpoint E need not mean continuous E residence.
         cycle = ((0,0,1), (1,0,0), (0,1,0))
@@ -137,6 +178,10 @@ class PrevalentDurationLaborTests(unittest.TestCase):
         naive = [(F(x) + F(y))/2 for x, y in zip(a['conditional_endpoint_shares_by_destination'][0],
                                                b['conditional_endpoint_shares_by_destination'][0])]
         self.assertNotEqual(list(map(F, mixed['conditional_endpoint_shares_by_destination'][0])), naive)
+        self.assertEqual(mixed['conditional_uninterrupted_first_destination'][0], '3/7')
+        naive_survival = (F(a['conditional_uninterrupted_first_destination'][0]) +
+                          F(b['conditional_uninterrupted_first_destination'][0])) / 2
+        self.assertNotEqual(F(mixed['conditional_uninterrupted_first_destination'][0]), naive_survival)
 
     def test_first_exit_zero_horizon_and_return_never_restarts_spell(self):
         # U -> E -> U -> E deterministically, with all ages using the same matrix.
@@ -177,6 +222,8 @@ class PrevalentDurationLaborTests(unittest.TestCase):
         self.assertEqual([e['conditional_destination_hazards'] for e in entries], [['0','0','0']]*2)
         self.assertEqual([e['destination_endpoint_mass'] for e in entries], [[['0']*3 for _ in range(3)]]*2)
         self.assertEqual([e['conditional_endpoint_shares_by_destination'] for e in entries], [[None]*3]*2)
+        self.assertEqual([e['uninterrupted_first_destination_mass'] for e in entries], [['0']*3]*2)
+        self.assertEqual([e['conditional_uninterrupted_first_destination'] for e in entries], [[None]*3]*2)
         self.assertEqual(prevalent_duration_labor('U', (1,), (), 0)['first_exit_history'], [])
 
     def test_maximum_age_horizon_and_mixture_linearity(self):
@@ -192,6 +239,9 @@ class PrevalentDurationLaborTests(unittest.TestCase):
             self.assertEqual(F(mixed['history'][t]['uninterrupted_initial_state']),
                              F(one['history'][t]['uninterrupted_initial_state'])/4 + 3*F(twelve['history'][t]['uninterrupted_initial_state'])/4)
             for d in range(3):
+                self.assertEqual(F(mixed['first_exit_history'][t]['uninterrupted_first_destination_mass'][d]),
+                                 F(one['first_exit_history'][t]['uninterrupted_first_destination_mass'][d])/4
+                                 + 3*F(twelve['first_exit_history'][t]['uninterrupted_first_destination_mass'][d])/4)
                 for s in range(3):
                     self.assertEqual(F(mixed['first_exit_history'][t]['destination_endpoint_mass'][d][s]),
                                      F(one['first_exit_history'][t]['destination_endpoint_mass'][d][s])/4
@@ -214,6 +264,9 @@ class PrevalentDurationLaborTests(unittest.TestCase):
             self.assertEqual(F(mixed['history'][t]['uninterrupted_initial_state']),
                              F(one['history'][t]['uninterrupted_initial_state'])/4 + 3*F(twelve['history'][t]['uninterrupted_initial_state'])/4)
             for d in range(3):
+                self.assertEqual(F(mixed['first_exit_history'][t]['uninterrupted_first_destination_mass'][d]),
+                                 F(one['first_exit_history'][t]['uninterrupted_first_destination_mass'][d])/4
+                                 + 3*F(twelve['first_exit_history'][t]['uninterrupted_first_destination_mass'][d])/4)
                 for s in range(3):
                     self.assertEqual(F(mixed['first_exit_history'][t]['destination_endpoint_mass'][d][s]),
                                      F(one['first_exit_history'][t]['destination_endpoint_mass'][d][s])/4

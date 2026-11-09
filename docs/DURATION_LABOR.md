@@ -143,3 +143,31 @@ returns and repeat departures, zero-mass rows, zero horizon, maximum supported
 age and horizon, and exact mixture linearity of the unconditional joint masses.
 Conditional rows use weights proportional to the cumulative exit mass, rather
 than a naive average under the original initial-age weights.
+
+## Uninterrupted first-destination spells
+
+Each `first_exit_history` entry also reports
+`uninterrupted_first_destination_mass`, in E/U/N order. Entry `d` is the
+probability of first exiting the initial state to `d` by the current step and
+then remaining in `d` without interruption through that step. The transition
+into `d` starts its spell at age one. Existing destination spells take one
+stay transition per later step; new first exits enter after that transition and
+are not advanced twice. Leaving `d` permanently ends this event, even if the
+path later returns. The initial-state entry is zero.
+
+`conditional_uninterrupted_first_destination` divides each entry by the
+corresponding `cumulative_destination_mass`. It is null for a destination with
+no first exits by that step. Its conditioning population includes all first
+exits to that destination *by the current step*, including newly arrived spells.
+As this population changes, the conditional proportion need not decrease over
+successive steps; it is not a fixed-entry-cohort survival curve. Each mass is
+at most the corresponding diagonal of `destination_endpoint_mass`, which also
+includes paths that left and returned. For example, in the deterministic path
+U → E → N → U → E, the final first-destination E / endpoint E mass is one,
+while uninterrupted first-destination E mass is zero.
+
+These are probabilities in the stipulated duration model, not estimates of
+observed job tenure, completed spell duration, causal effects, or formal proofs.
+They apply to state spells, not necessarily to individual jobs. Exhaustive short
+path tests cover all initial states, mixtures of initial ages, age-dependent
+stay probabilities, competing exits, and returns. Horizon zero has no entries.
