@@ -1,6 +1,6 @@
 """Exact tiny coupled exit process with survivor-only labor-state evolution."""
 from fractions import Fraction as F
-from itertools import product
+from .labor_coupling import transport
 from .coupled_exit_revision import current_decision,PROFILES
 from .shared_exit_stock import simulate_stock
 from .shared_exit_game import _exact,RESULT_BITS
@@ -10,8 +10,8 @@ STATES=('E','U','N','outside')
 MAX_TICKS=3
 
 
-def evolving_distribution(residents, *, initial_labor_states, labor_matrix, state_owner_values,
-                          destination_capacity,gains_per_resident,epsilon=F(1,10),initial_profile='HH',ticks=3):
+def _evolving_engine(residents, *, initial_labor_states, labor_matrix, state_owner_values,
+                          destination_capacity,gains_per_resident,coupling='independent',epsilon=F(1,10),initial_profile='HH',ticks=3):
     if type(residents) not in (tuple,list) or len(residents)>2:raise ValueError('at most two residents supported')
     if type(ticks) is not int or not 0<=ticks<=MAX_TICKS:raise ValueError('integer ticks in [0,3] required')
     if type(initial_profile) is not str or initial_profile not in PROFILES:raise ValueError('valid initial profile required')
@@ -56,11 +56,20 @@ def evolving_distribution(residents, *, initial_labor_states, labor_matrix, stat
                     action_probability=(epsilon/2+((1-epsilon)/ties if u==best else 0))/2
                     leaving=set(decision['counterfactual_departure_ids'][revised])
                     post_exit=tuple(3 if r['id'] in leaving else current[i] for i,r in enumerate(canonical))
-                    options=[((3,F(1)),) if code==3 else tuple((j,p) for j,p in enumerate(matrix[code]) if p) for code in post_exit]
-                    for outcome in product(*options):
-                        probability=bounded(weight*action_probability)
-                        for _,p in outcome:probability=bounded(probability*p)
-                        state=(tuple(code for code,_ in outcome),revised)
+                    survivors=[i for i,code in enumerate(post_exit) if code!=3]
+                    if len(survivors)==2:
+                        joint=transport(matrix[post_exit[0]],matrix[post_exit[1]],coupling=coupling)
+                        outcomes=[((i,j),joint[i][j]) for i in range(3) for j in range(3) if joint[i][j]]
+                    elif len(survivors)==1:
+                        index=survivors[0];outcomes=[]
+                        for target,p in enumerate(matrix[post_exit[index]]):
+                            if p:
+                                codes=list(post_exit);codes[index]=target
+                                outcomes.append((tuple(codes),p))
+                    else:outcomes=[(post_exit,F(1))]
+                    for outcome,p in outcomes:
+                        probability=bounded(bounded(weight*action_probability)*p)
+                        state=(outcome,revised)
                         following[state]=bounded(following.get(state,F(0))+probability)
         distribution=following
         if sum(distribution.values())!=1:raise ValueError('probability conservation failed')
@@ -93,3 +102,11 @@ def evolving_distribution(residents, *, initial_labor_states, labor_matrix, stat
             'Empirical core input is not a validated forecast: prior inspected development comparisons lost to persistence.',
             'Exact conditional model probabilities are not empirical uncertainty, causal institutional rankings or resident welfare.'],
         whole_society_validated=False,calendar_time_calibrated=False))
+
+
+def evolving_distribution(residents, *, initial_labor_states, labor_matrix, state_owner_values,
+                          destination_capacity,gains_per_resident,epsilon=F(1,10),initial_profile='HH',ticks=3):
+    """Backward-compatible independent-survivor public API."""
+    return _evolving_engine(residents,initial_labor_states=initial_labor_states,labor_matrix=labor_matrix,
+        state_owner_values=state_owner_values,destination_capacity=destination_capacity,gains_per_resident=gains_per_resident,
+        epsilon=epsilon,initial_profile=initial_profile,ticks=ticks)
