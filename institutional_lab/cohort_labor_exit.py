@@ -29,7 +29,7 @@ def _draw(rng, outcomes):
 
 
 def _cohort_engine(residents, *, labor_matrix,net_rewards,discount,initial_horizon,destination_capacity,
-                    gains_per_resident,seed,ticks=12,epsilon=F(1,10),initial_profile='HH',admission_rule='priority',state_gates=None,labor_coupling='independent'):
+                    gains_per_resident,seed,ticks=12,epsilon=F(1,10),initial_profile='HH',admission_rule='priority',state_gates=None,labor_coupling='independent',labor_clusters=None):
     """Residents supply labor_state, not a redundant fixed owner_pv label."""
     if type(labor_coupling) is not str or labor_coupling not in ('independent','common_uniform'):raise ValueError('declared labor coupling required')
     if state_gates is not None:
@@ -66,6 +66,10 @@ def _cohort_engine(residents, *, labor_matrix,net_rewards,discount,initial_horiz
         if type(r['labor_state']) is not str or r['labor_state'] not in ('E','U','N'):raise ValueError('E/U/N state required')
         if any(type(r[k]) is not bool for k in ('affordable','demand_H','demand_D')) or (r['demand_H'] and not r['demand_D']):raise ValueError('boolean nested demand/affordability required')
         ids.add(label);priorities.add(priority);records.append(dict(r))
+    if labor_clusters is not None:
+        if labor_coupling!='common_uniform' or type(labor_clusters) is not dict or set(labor_clusters)!=ids:raise ValueError('complete common-shock cluster mapping required')
+        if any(type(v) is not str or not 1<=len(v)<=64 or not v.isascii() or not all(c.isalnum() or c in '_-' for c in v) for v in labor_clusters.values()):raise ValueError('bounded ASCII cluster labels required')
+        labor_clusters=dict(labor_clusters)
     records.sort(key=lambda r:r['priority']);remaining=[dict(r) for r in records];departed=[];history=[];profile=initial_profile;rng=Random(seed)
     gains_total=[F(0),F(0)];receipts_total=[F(0),F(0)]
     def checked(v):return _exact(v,'derived accounting',RESULT_BITS)
@@ -85,11 +89,16 @@ def _cohort_engine(residents, *, labor_matrix,net_rewards,discount,initial_horiz
         moving=selected[profile] if admission_rule=='priority' else [eligible[profile][i] for i in _uniform_indices(rng,len(eligible[profile]),min(free,len(eligible[profile])))];moving_ids={r['id'] for r in moving};departed.extend(dict(r) for r in moving)
         remaining=[dict(r) for r in remaining if r['id'] not in moving_ids]
         gain=tuple(checked(delta**t*gains[i]*counts[i]) if profile[i]=='D' else F(0) for i in (0,1))
-        if labor_coupling=='independent' or len(remaining)<=1 or all(1 in matrix['EUN'.index(r['labor_state'])] for r in remaining):
-            for r in remaining:r['labor_state']=_draw(rng,tuple(zip('EUN',matrix['EUN'.index(r['labor_state'])])))
+        groups={}
+        if labor_clusters is None:groups[None]=remaining
         else:
-            mapping=_draw(rng,shock_intervals)
-            for r in remaining:r['labor_state']='EUN'[mapping['EUN'.index(r['labor_state'])]]
+            for r in remaining:groups.setdefault(labor_clusters[r['id']],[]).append(r)
+        for group in groups.values():
+            if labor_coupling=='independent' or len(group)<=1 or all(1 in matrix['EUN'.index(r['labor_state'])] for r in group):
+                for r in group:r['labor_state']=_draw(rng,tuple(zip('EUN',matrix['EUN'.index(r['labor_state'])])))
+            else:
+                mapping=_draw(rng,shock_intervals)
+                for r in group:r['labor_state']='EUN'[mapping['EUN'.index(r['labor_state'])]]
         receipt=tuple(checked(delta**(t+1)*sum((rewards['EUN'.index(r['labor_state'])] for r in remaining if r['owner']==i),F(0))) for i in (0,1))
         for i in (0,1):gains_total[i]=checked(gains_total[i]+gain[i]);receipts_total[i]=checked(receipts_total[i]+receipt[i])
         remaining_ids={r['id'] for r in remaining};departed_ids={r['id'] for r in departed}
@@ -114,6 +123,11 @@ def _cohort_engine(residents, *, labor_matrix,net_rewards,discount,initial_horiz
         result['inputs']['labor_coupling']=labor_coupling;result['input_sha256']=_hash(result['inputs'])
         result['limitations']=[line for line in result['limitations'] if not line.startswith('Independent policy-invariant labor transitions')]
         result['limitations']+=['Fresh common-uniform survivor labor quantile per opportunity, preserving conditional row marginals; arbitrary E/U/N order, not empirically identified dependence.', 'Policy and admission draws are separate; labor remains policy-invariant and one source month per opportunity is an imposed clock bridge.']
+    if labor_clusters is not None:
+        result['schema']='institutional-lab/clustered-shock-cohort/v1'
+        result['inputs']['labor_clusters']=labor_clusters;result['input_sha256']=_hash(result['inputs'])
+        result['limitations']=[line for line in result['limitations'] if not line.startswith('Fresh common-uniform')]
+        result['limitations']+=['Fresh independent common-uniform shock per nonempty survivor cluster; immutable cluster membership, arbitrary E/U/N order, not empirically identified dependence.', 'Clusters are drawn in first surviving priority order; labels do not alter draws. Departures never regroup survivors.']
     return result
 
 
