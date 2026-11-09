@@ -34,14 +34,15 @@ def summarize_vectors(vectors):
     return dict(run_count=n,outcome_order=OUTCOMES,mean=mean,unbiased_sample_covariance=cov,mcse=mcse)
 
 
-def run_ensemble(residents, *, seeds,configuration):
+def _ensemble_engine(residents, *, seeds,configuration,simulator=None):
+    if simulator is None:simulator=simulate_cohort
     if type(seeds) not in (list,tuple) or not 2<=len(seeds)<=MAX_RUNS or any(type(s) is not int or not 0<=s<2**64 for s in seeds) or len(set(seeds))!=len(seeds):raise ValueError('2 to 32 unique unsigned 64-bit seeds required')
     if type(configuration) is not dict or set(configuration)!=CONFIG_KEYS:raise ValueError('one complete exact configuration required, without seed or residents')
     if type(residents) not in (list,tuple) or type(configuration['ticks']) is not int:raise ValueError('resident sequence and integer ticks required')
     if len(seeds)*max(1,len(residents))*max(1,configuration['ticks'])>WORK_BUDGET:raise ValueError('ensemble work budget exceeded')
     runs=[];vectors=[];common=None
     for seed in sorted(seeds):
-        result=simulate_cohort(residents,seed=seed,**configuration)
+        result=simulator(residents,seed=seed,**configuration)
         normalized={k:v for k,v in result['inputs'].items() if k!='seed'}
         if common is None:common=normalized
         elif normalized!=common:raise ValueError('mixed run configurations rejected')
@@ -55,3 +56,7 @@ def run_ensemble(residents, *, seeds,configuration):
             'Exact rational sample statistics do not make sample means exact population expectations. Binary64 square roots are display-only.',
             'No empirical parameter uncertainty, normal approximation guarantee, confidence interval, causal contrast or welfare ranking.',
             'Shared seeds across capacity scenarios do not create matched causal trajectories; random draw consumption changes with departures.'],whole_society_validated=False,calendar_time_calibrated=False))
+
+
+def run_ensemble(residents, *, seeds,configuration):
+    return _ensemble_engine(residents,seeds=seeds,configuration=configuration)
