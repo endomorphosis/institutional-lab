@@ -10,13 +10,8 @@ from .empirical_exit_game import _jsonable
 from .shared_exit_game import _exact
 
 
-def prevalent_duration_labor(initial_state, initial_age_weights, age_matrices, horizon):
-    """Propagate a single initial state with an explicit distribution of ages.
-
-    The weight at zero-based index k is the mass at age k+1. Matrices are indexed
-    by the source age before transition; a stay increments age, a move resets
-    it to one. Up to twelve initial ages and twelve transitions are supported.
-    """
+def _prevalent_inputs(initial_state, initial_age_weights, age_matrices, horizon):
+    """Validate and detach shared bounded duration-model inputs."""
     if type(initial_state) is not str or initial_state not in ('E', 'U', 'N'):
         raise ValueError('initial state E/U/N required')
     if type(horizon) is not int or not 0 <= horizon <= 12:
@@ -37,6 +32,18 @@ def prevalent_duration_labor(initial_state, initial_age_weights, age_matrices, h
             raise ValueError('three rows per matrix required')
         matrices.append(tuple(_distribution(row) for row in matrix))
     origin = 'EUN'.index(initial_state)
+    return origin, weights, tuple(matrices)
+
+
+def prevalent_duration_labor(initial_state, initial_age_weights, age_matrices, horizon):
+    """Propagate a single initial state with an explicit distribution of ages.
+
+    The weight at zero-based index k is the mass at age k+1. Matrices are indexed
+    by the source age before transition; a stay increments age, a move resets
+    it to one. Up to twelve initial ages and twelve transitions are supported.
+    """
+    origin, weights, matrices = _prevalent_inputs(
+        initial_state, initial_age_weights, age_matrices, horizon)
     mass = {(origin, i + 1): w for i, w in enumerate(weights) if w}
     # Separate absorbing no-first-exit mass from endpoint mass, which may return.
     survivor = {i + 1: w for i, w in enumerate(weights) if w}

@@ -60,6 +60,8 @@ An opt-in [recency-weighted labor model](empirical/v22/README.md#opt-in-recency-
 
 The opt-in [duration-dependent labor model](docs/DURATION_LABOR.md) also accepts a stipulated distribution of initial spell ages in a separate API. It tracks first-exit risk, destinations and cumulative incidence by fixed initial-age group, distinguishing current risk from initial-mass conditioning. It also tracks first-exit destinations jointly with later endpoint states and separately tracks uninterrupted first-destination spells by fixed entry cohort and their competing exits both pooled and by entry cohort, retaining the first destination through returns and repeat departures. These ages and hazards are assumptions, not estimates from aggregate CPS flows.
 
+The separate [duration occupation-count API](docs/DURATION_LABOR.md#cumulative-occupation-count-distribution) gives the exact distribution, covariance and marginal tails of cumulative E/U/N periods, including returns. Equal expected state-periods can hide different cumulative exposure risks; these are probabilities under stipulated inputs, not observed population variability or empirical uncertainty.
+
 The component guides and evidence include historical recovery limitations from their original component-only preparation. The full legacy source and CLI are restored in this checkout; that restoration neither changes the evidence nor establishes a full-check pass. `make check` below is the aggregate validation command. The older component-only checker excludes legacy CLI tests and is not a substitute.
 
 Offline source checks (no source refresh or new scientific trial):

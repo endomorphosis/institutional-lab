@@ -313,3 +313,99 @@ model cohorts of the same destination and spell age share the same conditional
 hazards, because the stipulated transition matrices depend only on state and
 age. These values are exact outcomes of those assumptions, not observations,
 causal estimates, or formal proofs; state spells are not necessarily job spells.
+
+## Cumulative occupation-count distribution
+
+Expected state-periods alone hide differences in cumulative exposure. The
+separate opt-in API
+`duration_occupancy_distribution(initial_state, initial_age_weights,
+age_matrices, horizon)` in `institutional_lab.duration_occupancy` returns the
+**joint distribution of the number of periods in E, U and N**. It uses the same
+state, age-mixture, matrix and horizon inputs and bounds as
+`prevalent_duration_labor`, with shared validation. The existing APIs, defaults
+and outputs are unchanged; they do not run the extra count-state propagation.
+
+For horizon h, counts include observation indices **0 through h-1**, including
+the initial period and excluding endpoint h. They sum to h on every path. The
+last transition affects `endpoint_shares`, not the counted periods. At horizon
+zero, no matrices are needed and the law has unit mass on `(0, 0, 0)`. Initial
+spell age can exceed one without adding any pre-observation periods to the
+count. Leaving and returning to a state adds more cumulative periods; it does
+not restart the count or restore an uninterrupted spell.
+
+The output contains:
+
+- `occupancy_distribution`: positive-mass records, each with `state_periods`
+  (integer E/U/N counts) and exact `mass`. Records are sorted lexicographically
+  by the count vector and their masses sum to one.
+- `expected_state_periods`: the mean count for each state. These agree exactly
+  with the existing prevalent-duration API's expected occupancy.
+- `state_period_covariance`: the E/U/N-by-E/U/N covariance matrix of those
+  counts. Diagonal entries are variances. Every row sums to zero because the
+  total number of counted periods is fixed at h; off-diagonal entries can be
+  negative. This is not a matrix of parameter-estimation errors.
+- `probability_at_least_state_periods`: E/U/N rows, each of length h+1. Entry k
+  is `P(count >= k)`, including probability one at k=0. Marginal tails are not
+  independent events. The full joint law supports joint exposure questions.
+- `endpoint_shares`: E/U/N state probabilities at index h. These match the
+  existing model but do not identify the cumulative counts or their law.
+
+Fractions are serialized as exact strings, as in the existing duration APIs.
+Internally the recurrence retains current state, consecutive spell age and all
+three cumulative counts. Each step counts the source state, then advances the
+state and spell age. Equal internal states are merged, avoiding enumeration of
+every complete path. The 12-transition and 12-initial-age bounds remain; inputs
+retain their 128-bit fraction bound and propagated results a 12,000-bit guard.
+Admissible input fractions can still produce a result above that guard,
+especially for covariance, which involves products of means. In that case
+the API raises `ValueError` rather than rounding or returning a partial law;
+it does not guarantee a result for every combination of bounded inputs.
+
+### Same mean, different exposure
+
+This constructed example starts in U at age one and counts three periods.
+In model A, the first transition has a one-half chance of U staying U and a
+one-half chance of moving to absorbing E. U stays with certainty from age two
+onward. The counted paths are `U,U,U` and `U,E,E`, each with probability one-half.
+Model B instead alternates deterministically `U,E,U`. Both have expected E/U/N
+counts `(1, 2, 0)`, but model A's U-count variance is 1 and its probability of
+three U periods is one-half. Model B's variance and probability of three U
+periods are zero. Their endpoint shares need not match.
+
+```python
+from fractions import Fraction as F
+from institutional_lab.duration_occupancy import duration_occupancy_distribution
+
+identity = ((1, 0, 0), (0, 1, 0), (0, 0, 1))
+first = ((1, 0, 0), (F(1, 2), F(1, 2), 0), (0, 0, 1))
+result = duration_occupancy_distribution('U', (1,), (first, identity, identity), 3)
+assert result['expected_state_periods'] == ['1', '2', '0']
+assert result['state_period_covariance'][1][1] == '1'
+assert result['probability_at_least_state_periods'][1][3] == '1/2'
+```
+
+The law also includes variation from the stipulated initial-age mixture. A
+weighted average of separate age groups' variances generally omits variation
+between their means and gives the wrong pooled variance. The implementation
+mixes path masses first and then computes moments from the resulting law.
+
+Independent complete-path tests check all three origins, varying spell-age
+transitions, returns, initial-age mixtures, short horizons, every joint count,
+moments and tails. Additional tests cover zero horizon, absorbing states,
+deterministic cycles, trailing-zero ages, state relabelling, input guards and
+the maximum twelve positive age weights over twelve transitions. Means and
+endpoint shares are checked against the preceding duration model.
+
+```sh
+python -m unittest discover -s tests -p test_duration_occupancy.py -v
+```
+
+These are exact **single-person model probabilities**, not measured durations,
+observed population count variability, sampling error, confidence intervals,
+uncertainty in estimated parameters, causal estimates or formal proofs. The
+law includes returns and is not a completed-spell duration distribution, a
+number-of-separations distribution or a censoring correction. State periods
+need not be job periods. No independence across people or calendar-time effects
+are inferred, and neither the initial ages nor age-specific matrices are
+identified by the aggregate CPS source. Existing empirical findings and their
+unfavorable benchmarks remain unchanged.
