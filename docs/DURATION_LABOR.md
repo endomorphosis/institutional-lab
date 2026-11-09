@@ -80,5 +80,16 @@ the stipulated initial mass exactly at each step. The initial-state destination
 entry is always zero; later returns and repeat departures cannot be counted as
 first exits. At horizon zero the first-exit history is empty. Destination masses
 are unconditional probabilities under the supplied age mix and matrices, not
-conditional hazards, observed frequencies, or causal estimates. No new formal
-proof or empirical spell validation is asserted.
+observed frequencies or causal estimates. No new formal proof or empirical spell
+validation is asserted.
+
+Each first-exit entry also gives `at_risk_mass` before that transition and
+`conditional_destination_hazards`: the step's first-exit destination masses
+divided by that pre-transition uninterrupted mass, in E/U/N order. The risk
+set excludes those who exited and later returned. If no mass remains at risk,
+the entire hazard vector is null (undefined), not zero. When mass is at risk,
+zero means no transition to that destination. Hazard sums are the probability
+of any first exit conditional on survival to the beginning of the step. A
+changing survivor age mix can change these hazards even with fixed age-specific
+matrices. These are exact model probabilities under stipulated inputs, not
+empirically estimated hazards, confidence bounds, or formal proofs.

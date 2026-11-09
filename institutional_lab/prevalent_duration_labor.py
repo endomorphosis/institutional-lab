@@ -55,12 +55,17 @@ def prevalent_duration_labor(initial_state, initial_age_weights, age_matrices, h
         mass = {key: value for key, value in next_mass.items() if value}
         # First exits are transitions from the still-uninterrupted initial spell,
         # not transitions from all endpoint mass (which can include returns).
+        at_risk = _exact(sum(survivor.values(), F(0)), 'first exit risk mass', 12000)
         first_exit = [F(0)] * 3
         for age, value in survivor.items():
             for destination, probability in enumerate(matrices[age - 1][origin]):
                 if destination != origin:
                     first_exit[destination] = _exact(first_exit[destination] + value * probability,
                                                      'first exit mass', 12000)
+        # Undefined once nobody remains in the initial spell. Endpoint mass can
+        # include returners and is not the risk set for a first exit.
+        conditional_hazards = ([_exact(x / at_risk, 'first exit hazard', 12000)
+                                for x in first_exit] if at_risk else None)
         cumulative_first_exit = [_exact(a + b, 'cumulative first exit mass', 12000)
                                  for a, b in zip(cumulative_first_exit, first_exit)]
         survivor = {age + 1: _exact(value * matrices[age - 1][origin][origin], 'survivor mass', 12000)
@@ -71,7 +76,9 @@ def prevalent_duration_labor(initial_state, initial_age_weights, age_matrices, h
         survivor_total = _exact(sum(survivor.values(), F(0)), 'survivor total', 12000)
         if survivor_total + sum(cumulative_first_exit) != 1:
             raise ValueError('first exit mass conservation failed')
-        first_exit_history.append(dict(step=t, destination_mass=first_exit,
+        first_exit_history.append(dict(step=t, at_risk_mass=at_risk,
+                                       conditional_destination_hazards=conditional_hazards,
+                                       destination_mass=first_exit,
                                        cumulative_destination_mass=cumulative_first_exit,
                                        uninterrupted_initial_state=survivor_total))
         history.append(dict(step=t, state_shares=shares,
@@ -81,7 +88,7 @@ def prevalent_duration_labor(initial_state, initial_age_weights, age_matrices, h
     return _jsonable(dict(schema='institutional-lab/prevalent-duration-labor/v1',
         initial_state=initial_state, initial_age_weights=weights, horizon=horizon,
         history=history, first_exit_history=first_exit_history,
-        first_exit_accounting='E/U/N destination order; first exit is assigned once at the first state change. Initial-state destination is zero.',
+        first_exit_accounting='E/U/N destination order; first exit is assigned once at the first state change. Conditional hazards divide destination mass by the pre-transition uninterrupted mass and are null when that mass is zero.',
         endpoint_shares=history[-1]['state_shares'] if history else tuple(F(i == origin) for i in range(3)),
         expected_state_periods=occupancy,
         period_accounting='Occupancy sums indices 0..horizon-1; initial period included, endpoint excluded.',
