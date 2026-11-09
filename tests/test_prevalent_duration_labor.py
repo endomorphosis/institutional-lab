@@ -39,6 +39,52 @@ class PrevalentDurationLaborTests(unittest.TestCase):
             self.assertEqual(list(map(F,result['expected_state_periods'])), occ)
             self.assertEqual(F(result['history'][-1]['uninterrupted_initial_state']), survival)
 
+    def test_first_exit_destinations_against_all_paths_each_step(self):
+        # Age- and state-specific transitions include exits, returns and repeat exits.
+        m1 = ((F(1,2),F(1,2),0), (F(1,3),F(1,3),F(1,3)), (0,F(1,4),F(3,4)))
+        m2 = ((F(1,3),F(2,3),0), (F(1,2),F(1,4),F(1,4)), (F(1,2),0,F(1,2)))
+        matrices = (m1, m2, m1, m2, m1, m2)
+        weights = (F(1,4), F(1,2), F(1,4))
+        for origin in range(3):
+            out = prevalent_duration_labor('EUN'[origin], weights, matrices, 4)
+            for t, entry in enumerate(out['first_exit_history'], 1):
+                exits = [F(0)] * 3; cumulative = [F(0)] * 3; survivor = F(0)
+                joint = {}; occ = [F(0)] * 3
+                for initial_age, weight in enumerate(weights, 1):
+                    for tail in product(range(3), repeat=t):
+                        path = (origin,) + tail; age = initial_age; p = weight
+                        for a, b in zip(path, path[1:]):
+                            p *= matrices[age-1][a][b]
+                            age = age+1 if a == b else 1
+                        first = next((i for i, state in enumerate(path[1:], 1) if state != origin), None)
+                        if first is None: survivor += p
+                        else:
+                            cumulative[path[first]] += p
+                            if first == t: exits[path[first]] += p
+                        joint[(path[-1], age)] = joint.get((path[-1], age), F(0)) + p
+                        for state in range(3): occ[state] += p * sum(x == state for x in path[:-1])
+                self.assertEqual(list(map(F, entry['destination_mass'])), exits)
+                self.assertEqual(list(map(F, entry['cumulative_destination_mass'])), cumulative)
+                self.assertEqual(F(entry['uninterrupted_initial_state']), survivor)
+                self.assertEqual(sum(cumulative) + survivor, 1)
+                state_age = out['history'][t-1]['state_age_mass']
+                actual = {('EUN'.index(x['state']),x['consecutive_periods']):F(x['mass']) for x in state_age}
+                self.assertEqual(actual, {k:v for k,v in joint.items() if v})
+                prefix = prevalent_duration_labor('EUN'[origin], weights, matrices, t)
+                self.assertEqual(list(map(F, prefix['expected_state_periods'])), occ)
+
+    def test_first_exit_zero_horizon_and_return_never_restarts_spell(self):
+        # U -> E -> U -> E deterministically, with all ages using the same matrix.
+        m = ((0,1,0), (1,0,0), (0,0,1))
+        self.assertEqual(prevalent_duration_labor('U',(1,),(),0)['first_exit_history'], [])
+        out = prevalent_duration_labor('U',(0,1),(m,)*4,3)
+        self.assertEqual([x['destination_mass'] for x in out['first_exit_history']],
+                         [['1','0','0'],['0','0','0'],['0','0','0']])
+        self.assertEqual([x['cumulative_destination_mass'] for x in out['first_exit_history']],
+                         [['1','0','0']]*3)
+        self.assertEqual([x['uninterrupted_initial_state'] for x in out['first_exit_history']], ['0']*3)
+        self.assertEqual(out['history'][1]['state_shares'], ['0','1','0'])
+
     def test_maximum_age_horizon_and_mixture_linearity(self):
         m = ((F(1,2),F(1,2),0), (F(1,3),F(1,3),F(1,3)), (0,F(1,4),F(3,4)))
         weights = (F(1,4),) + (0,)*10 + (F(3,4),)

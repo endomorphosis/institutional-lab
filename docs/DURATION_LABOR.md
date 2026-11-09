@@ -72,3 +72,13 @@ implementation; no formal proof is claimed.
 ```
 python -m unittest tests.test_prevalent_duration_labor -v
 ```
+
+The prevalent model also reports `first_exit_history`: for each transition,
+E/U/N destination masses for the **first** departure from the initial spell,
+their cumulative totals, and the remaining uninterrupted mass. These partition
+the stipulated initial mass exactly at each step. The initial-state destination
+entry is always zero; later returns and repeat departures cannot be counted as
+first exits. At horizon zero the first-exit history is empty. Destination masses
+are unconditional probabilities under the supplied age mix and matrices, not
+conditional hazards, observed frequencies, or causal estimates. No new formal
+proof or empirical spell validation is asserted.
