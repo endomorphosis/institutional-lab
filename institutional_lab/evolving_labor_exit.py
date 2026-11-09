@@ -1,0 +1,95 @@
+"""Exact tiny coupled exit process with survivor-only labor-state evolution."""
+from fractions import Fraction as F
+from itertools import product
+from .coupled_exit_revision import current_decision,PROFILES
+from .shared_exit_stock import simulate_stock
+from .shared_exit_game import _exact,RESULT_BITS
+from .empirical_exit_game import _hash,_jsonable
+
+STATES=('E','U','N','outside')
+MAX_TICKS=3
+
+
+def evolving_distribution(residents, *, initial_labor_states, labor_matrix, state_owner_values,
+                          destination_capacity,gains_per_resident,epsilon=F(1,10),initial_profile='HH',ticks=3):
+    if type(residents) not in (tuple,list) or len(residents)>2:raise ValueError('at most two residents supported')
+    if type(ticks) is not int or not 0<=ticks<=MAX_TICKS:raise ValueError('integer ticks in [0,3] required')
+    if type(initial_profile) is not str or initial_profile not in PROFILES:raise ValueError('valid initial profile required')
+    if type(epsilon) not in (int,F):raise ValueError('exact epsilon required')
+    epsilon=F(epsilon)
+    if not 0<epsilon<=1 or epsilon.denominator.bit_length()>32:raise ValueError('epsilon in (0,1] with 32-bit denominator required')
+    if type(labor_matrix) not in (tuple,list) or len(labor_matrix)!=3:raise ValueError('exact 3x3 matrix required')
+    matrix=[]
+    for row in labor_matrix:
+        if type(row) not in (tuple,list) or len(row)!=3:raise ValueError('exact 3x3 matrix required')
+        converted=tuple(_exact(v,'labor probability',32) for v in row)
+        if min(converted)<0 or sum(converted)!=1:raise ValueError('exact stochastic labor rows required')
+        matrix.append(converted)
+    if type(state_owner_values) not in (tuple,list) or len(state_owner_values)!=3:raise ValueError('three exact state PV values required')
+    values=tuple(_exact(v,'state PV') for v in state_owner_values)
+    if min(values)<0:raise ValueError('nonnegative current values required')
+    validated=simulate_stock(residents,destination_capacity=destination_capacity,policies=[])
+    current_decision(residents,free_capacity=destination_capacity,gains_per_resident=gains_per_resident)
+    canonical=[dict(r,owner_pv=F(r['owner_pv'])) for r in validated['inputs']['residents']]
+    if type(initial_labor_states) is not dict or set(initial_labor_states)!={r['id'] for r in canonical}:raise ValueError('initial labor states must identify every resident exactly')
+    codes=[]
+    for r in canonical:
+        state=initial_labor_states[r['id']]
+        if type(state) is not str or state not in STATES[:3]:raise ValueError('initial states must be E/U/N')
+        code=STATES.index(state);codes.append(code)
+        if r['owner_pv']!=values[code]:raise ValueError('initial resident PV must equal supplied initial-state valuation')
+    def bounded(value):return _exact(value,'evolving distribution result',RESULT_BITS)
+    n=len(canonical);distribution={(tuple(codes),initial_profile):F(1)};decision_cache={}
+    for _ in range(ticks):
+        following={}
+        for (current,profile),weight in distribution.items():
+            if current not in decision_cache:
+                remaining=[dict(r,owner_pv=values[current[i]]) for i,r in enumerate(canonical) if current[i]!=3]
+                free=destination_capacity-current.count(3)
+                if free<0:raise ValueError('unreachable capacity violation')
+                decision_cache[current]=current_decision(remaining,free_capacity=free,gains_per_resident=gains_per_resident)
+            decision=decision_cache[current]
+            for owner in (0,1):
+                choices=[a+profile[1] if owner==0 else profile[0]+a for a in 'HD']
+                utility=[decision['payoffs'][p][owner] for p in choices];best=max(utility);ties=sum(v==best for v in utility)
+                for revised,u in zip(choices,utility):
+                    action_probability=(epsilon/2+((1-epsilon)/ties if u==best else 0))/2
+                    leaving=set(decision['counterfactual_departure_ids'][revised])
+                    post_exit=tuple(3 if r['id'] in leaving else current[i] for i,r in enumerate(canonical))
+                    options=[((3,F(1)),) if code==3 else tuple((j,p) for j,p in enumerate(matrix[code]) if p) for code in post_exit]
+                    for outcome in product(*options):
+                        probability=bounded(weight*action_probability)
+                        for _,p in outcome:probability=bounded(probability*p)
+                        state=(tuple(code for code,_ in outcome),revised)
+                        following[state]=bounded(following.get(state,F(0))+probability)
+        distribution=following
+        if sum(distribution.values())!=1:raise ValueError('probability conservation failed')
+    occupancy={i:F(0) for i in range(min(n,destination_capacity)+1)};moved=[F(0)]*n
+    remaining_counts=[F(0),F(0)];current_pv=[F(0),F(0)];states=[]
+    for (codes,profile),probability in sorted(distribution.items()):
+        occupied=codes.count(3)
+        if occupied>destination_capacity:raise ValueError('destination overflow')
+        occupancy[occupied]=bounded(occupancy[occupied]+probability)
+        states.append(dict(labor_states=[STATES[c] for c in codes],profile=profile,probability=probability))
+        for i,r in enumerate(canonical):
+            if codes[i]==3:moved[i]=bounded(moved[i]+probability)
+            else:
+                remaining_counts[r['owner']]=bounded(remaining_counts[r['owner']]+probability)
+                current_pv[r['owner']]=bounded(current_pv[r['owner']]+bounded(probability*values[codes[i]]))
+    expected_occupancy=bounded(sum((i*p for i,p in occupancy.items()),F(0)))
+    if sum(remaining_counts)+expected_occupancy!=n or sum(moved)!=expected_occupancy:raise ValueError('expected resident conservation failed')
+    inputs=dict(residents=validated['inputs']['residents'],initial_labor_states=initial_labor_states,labor_matrix=matrix,state_owner_values=values,
+        destination_capacity=destination_capacity,gains_per_resident=tuple(gains_per_resident),epsilon=epsilon,initial_profile=initial_profile,ticks=ticks)
+    return _jsonable(dict(schema='institutional-lab/evolving-labor-exit/v1',inputs=inputs,input_sha256=_hash(inputs),
+        canonical_resident_ids=[r['id'] for r in canonical],states=states,probability_mass=sum(distribution.values()),
+        destination_occupancy_distribution={str(k):v for k,v in occupancy.items()},per_resident_moved_probability={r['id']:moved[i] for i,r in enumerate(canonical)},
+        expected_origin_counts=remaining_counts,expected_destination_occupancy=expected_occupancy,
+        expected_current_remaining_owner_pv=current_pv,
+        timing='Current labor-state policy utility and one-owner noisy revision, then simultaneous irreversible exit, then independent one-step labor transition of survivors only.',
+        limitations=['One source monthly labor transition per policy opportunity is a stipulated clock bridge, not estimated cadence or historical calendar prediction.',
+            'Fixed state valuation beliefs are reused at each opportunity; current PV labels change with labor state. No cumulative removed-PV or fixed-value conservation claim is made.',
+            'Outside residents never transition or return. Capacity stocks persist with no replacements/releases.',
+            'Labor matrix is policy-invariant and survivor transitions conditionally independent; no causal institutional employment effect or correlated shocks are inferred.',
+            'Empirical core input is not a validated forecast: prior inspected development comparisons lost to persistence.',
+            'Exact conditional model probabilities are not empirical uncertainty, causal institutional rankings or resident welfare.'],
+        whole_society_validated=False,calendar_time_calibrated=False))
