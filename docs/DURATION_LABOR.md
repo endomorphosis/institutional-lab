@@ -46,3 +46,29 @@ data, elapsed-duration sampling correction, frailty, open-population mechanisms,
 Lean theorem, causal institutional comparison or society validation is claimed.
 The existing aggregate empirical fit and unfavorable forecast benchmarks remain
 unchanged; this is a separate opt-in sensitivity mechanism.
+
+## Prevalent initial spells
+
+`prevalent_duration_labor(initial_state, initial_age_weights, age_matrices,
+horizon)` is a separate opt-in generalization. The weight at zero-based index k is the
+initial mass at consecutive age k+1 within the same E, U or N state. Supply up
+to 12 weights, normalized and nonnegative, and up to 23 age-indexed transition
+matrices, with at least `max_positive_initial_age + horizon - 1` matrices for a
+positive horizon. At horizon zero no matrices are needed. Each state-age mass
+is advanced exactly; the returned no-first-exit mass follows each starting age
+separately, so a later return does not count as uninterrupted survival. The
+existing age-one API and default models are unchanged.
+
+For a small constructed example, let E be absorbing, U have a one-half chance
+of remaining U at ages one and two, and a three-quarter chance at age three.
+Starting at U age one versus age two gives identical first-step state shares,
+but the two-step U shares are 1/4 and 3/8 respectively. These are model results
+under stipulated matrices and ages, not empirical estimates. The model does
+not infer the initial age mix, correct length-biased sampling, estimate hazards
+from CPS aggregates, establish causal effects, or validate a whole society.
+An independent path enumeration and the age-one reduction test check the new
+implementation; no formal proof is claimed.
+
+```
+python -m unittest tests.test_prevalent_duration_labor -v
+```

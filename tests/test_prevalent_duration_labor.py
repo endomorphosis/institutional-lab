@@ -1,0 +1,92 @@
+from fractions import Fraction as F
+from itertools import product
+import unittest
+
+from institutional_lab.duration_labor import duration_labor
+from institutional_lab.prevalent_duration_labor import prevalent_duration_labor
+
+
+class PrevalentDurationLaborTests(unittest.TestCase):
+    def test_degenerate_age_one_reduces_to_original(self):
+        m = ((F(1,2),F(1,3),F(1,6)), (F(1,4),F(1,2),F(1,4)), (F(1,3),F(1,3),F(1,3)))
+        for s in 'EUN':
+            for h in (0, 1, 5, 12):
+                old = duration_labor(s, (m,)*12, h)
+                new = prevalent_duration_labor(s, (1,), (m,)*12, h)
+                for field in ('history', 'endpoint_shares', 'expected_state_periods'):
+                    self.assertEqual(new[field], old[field])
+
+    def test_mixture_against_independent_path_enumeration(self):
+        m1 = ((F(1,2),F(1,2),0), (F(1,3),F(1,3),F(1,3)), (0,F(1,4),F(3,4)))
+        m2 = ((F(1,3),F(2,3),0), (F(1,2),F(1,4),F(1,4)), (F(1,2),0,F(1,2)))
+        ms = (m1, m2, m1, m2, m1, m2)
+        weights = (F(1,4), F(1,2), F(1,4)); h = 4
+        for origin in range(3):
+            result = prevalent_duration_labor('EUN'[origin], weights, ms, h)
+            joint = {}; occ = [F(0)]*3; survival = F(0)
+            for initial_age, weight in enumerate(weights, 1):
+                for tail in product(range(3), repeat=h):
+                    path = (origin,)+tail; age = initial_age; p = weight
+                    for a, b in zip(path, path[1:]):
+                        p *= ms[age-1][a][b]
+                        age = age+1 if a == b else 1
+                    joint[(path[-1], age)] = joint.get((path[-1], age), F(0)) + p
+                    for state in range(3):
+                        occ[state] += p * sum(x == state for x in path[:-1])
+                    if all(x == origin for x in path): survival += p
+            actual = {('EUN'.index(x['state']),x['consecutive_periods']):F(x['mass']) for x in result['history'][-1]['state_age_mass']}
+            self.assertEqual(actual, {k:v for k,v in joint.items() if v})
+            self.assertEqual(list(map(F,result['expected_state_periods'])), occ)
+            self.assertEqual(F(result['history'][-1]['uninterrupted_initial_state']), survival)
+
+    def test_maximum_age_horizon_and_mixture_linearity(self):
+        m = ((F(1,2),F(1,2),0), (F(1,3),F(1,3),F(1,3)), (0,F(1,4),F(3,4)))
+        weights = (F(1,4),) + (0,)*10 + (F(3,4),)
+        mixed = prevalent_duration_labor('U', weights, (m,)*23, 12)
+        one = prevalent_duration_labor('U', (1,), (m,)*23, 12)
+        twelve = prevalent_duration_labor('U', (0,)*11+(1,), (m,)*23, 12)
+        for t in range(12):
+            for j in range(3):
+                self.assertEqual(F(mixed['history'][t]['state_shares'][j]),
+                                 F(one['history'][t]['state_shares'][j])/4 + 3*F(twelve['history'][t]['state_shares'][j])/4)
+            self.assertEqual(F(mixed['history'][t]['uninterrupted_initial_state']),
+                             F(one['history'][t]['uninterrupted_initial_state'])/4 + 3*F(twelve['history'][t]['uninterrupted_initial_state'])/4)
+        self.assertEqual(mixed['endpoint_shares'], one['endpoint_shares'])
+        with self.assertRaises(ValueError):
+            prevalent_duration_labor('U', weights, (m,)*22, 12)
+        varied = list((m,)*23)
+        varied[1] = ((1,0,0), (F(1,2),F(1,2),0), (0,0,1))
+        varied[11] = ((1,0,0), (F(3,4),F(1,4),0), (0,0,1))
+        varied = tuple(varied)
+        mixed = prevalent_duration_labor('U', weights, varied, 12)
+        one = prevalent_duration_labor('U', (1,), varied, 12)
+        twelve = prevalent_duration_labor('U', (0,)*11+(1,), varied, 12)
+        self.assertNotEqual(one['history'][0]['state_shares'], twelve['history'][0]['state_shares'])
+        for t in range(12):
+            for j in range(3):
+                self.assertEqual(F(mixed['history'][t]['state_shares'][j]),
+                                 F(one['history'][t]['state_shares'][j])/4 + 3*F(twelve['history'][t]['state_shares'][j])/4)
+            self.assertEqual(F(mixed['history'][t]['uninterrupted_initial_state']),
+                             F(one['history'][t]['uninterrupted_initial_state'])/4 + 3*F(twelve['history'][t]['uninterrupted_initial_state'])/4)
+
+    def test_identical_first_step_can_hide_prevalent_age_effect(self):
+        # E is absorbing; ages one and two share the U row, age three differs.
+        m = ((1,0,0),(F(1,2),F(1,2),0),(0,0,1))
+        later = ((1,0,0),(F(1,4),F(3,4),0),(0,0,1))
+        a = prevalent_duration_labor('U',(1,), (m,m,later),2)
+        b = prevalent_duration_labor('U',(0,1), (m,m,later),2)
+        self.assertEqual(a['history'][0]['state_shares'], b['history'][0]['state_shares'])
+        self.assertEqual(a['endpoint_shares'][1], '1/4')
+        self.assertEqual(b['endpoint_shares'][1], '3/8')
+
+    def test_bounds_and_invalid_inputs(self):
+        m = ((1,0,0),(0,1,0),(0,0,1))
+        self.assertEqual(prevalent_duration_labor('U',(0,1),(m,)*13,12)['endpoint_shares'], ['0','1','0'])
+        self.assertEqual(prevalent_duration_labor('U',(1,0),(),0)['history'], [])
+        tiny = F(1, 2**129)
+        oversized_matrix = ((1-tiny,tiny,0),(0,1,0),(0,0,1))
+        for args in [('U',(tiny,1-tiny),(m,)*2,1),('U',(1,),(oversized_matrix,),1),('X',(1,),(m,),1),('U',(),(m,),1),('U',(F(1,2),),(m,),1),
+                     ('U',(-1,2),(m,)*2,1),('U',(True,),(m,),1),('U',(1,),(),1),
+                     ('U',(0,1),(m,),1),('U',(1,),(m,),True),('U',(1,),(m,)*24,1),
+                     ('U',(1,),(((1,1,1),)*3,),1)]:
+            with self.assertRaises(ValueError): prevalent_duration_labor(*args)
