@@ -3,7 +3,7 @@ from fractions import Fraction as F
 from .labor_coupling import transport
 from .coupled_exit_revision import current_decision,PROFILES
 from .exit_admission import admission_decision,RULES
-from .policy_revision import revision_branches,REVISION_RULES
+from .policy_revision import revision_branches,ALL_REVISION_RULES
 from .shared_exit_stock import simulate_stock
 from .shared_exit_game import _exact,RESULT_BITS
 from .empirical_exit_game import _hash,_jsonable
@@ -14,7 +14,7 @@ MAX_TICKS=3
 
 def _evolving_engine(residents, *, initial_labor_states, labor_matrix, state_owner_values,
                           destination_capacity,gains_per_resident,coupling='independent',admission_rule='priority',revision_rule='asynchronous',state_value_schedule=None,fiscal_spec=None,fiscal_moments=False,epsilon=F(1,10),initial_profile='HH',ticks=3):
-    if type(revision_rule) is not str or revision_rule not in REVISION_RULES:raise ValueError('declared revision rule required')
+    if type(revision_rule) is not str or revision_rule not in ALL_REVISION_RULES:raise ValueError('declared revision rule required')
     if type(admission_rule) is not str or admission_rule not in RULES:raise ValueError('declared admission rule required')
     if type(residents) not in (tuple,list) or len(residents)>2:raise ValueError('at most two residents supported')
     if type(ticks) is not int or not 0<=ticks<=MAX_TICKS:raise ValueError('integer ticks in [0,3] required')
