@@ -1,0 +1,771 @@
+{
+ "schema": "institutional-lab/quantile-order-assessment/v1",
+ "source_stock_row": {
+  "month": "2023-12",
+  "E": "161058",
+  "U": "6329",
+  "N": "100603"
+ },
+ "source_stock_row_sha256": "9ddbd34d4c59744a70d94a5122fdef203459774934789fb974620ea7e77c7b74",
+ "exact_pre_origin_fit": {
+  "training_months": [
+   "2022-01",
+   "2022-02",
+   "2022-03",
+   "2022-04",
+   "2022-05",
+   "2022-06",
+   "2022-07",
+   "2022-08",
+   "2022-09",
+   "2022-10",
+   "2022-11",
+   "2022-12",
+   "2023-01",
+   "2023-02",
+   "2023-03",
+   "2023-04",
+   "2023-05",
+   "2023-06",
+   "2023-07",
+   "2023-08",
+   "2023-09",
+   "2023-10",
+   "2023-11",
+   "2023-12"
+  ],
+  "forecast_origin": "2023-12",
+  "source_core_rows_sha256": "f205c1a23b9c8bba61408e822354774bc7079bc1bc649e3a8ecec2ea1fbe33fa",
+  "pooled_core_mass_thousands": {
+   "EE": "3674607",
+   "EU": "36595",
+   "EN": "114493",
+   "UE": "41661",
+   "UU": "67878",
+   "UN": "35310",
+   "NE": "112440",
+   "NU": "40111",
+   "NN": "2235253"
+  },
+  "origin_exposure_thousands": [
+   "3825695",
+   "144849",
+   "2387804"
+  ],
+  "matrix": [
+   [
+    "3674607/3825695",
+    "7319/765139",
+    "114493/3825695"
+   ],
+   [
+    "13887/48283",
+    "22626/48283",
+    "11770/48283"
+   ],
+   [
+    "28110/596951",
+    "40111/2387804",
+    "2235253/2387804"
+   ]
+  ],
+  "interpretation": "Exact normalization of rounded decimal survey masses, not exact population probabilities; pooled model only"
+ },
+ "moments": {
+  "schema": "institutional-lab/quantile-order-sensitivity/v1",
+  "initial_counts": [
+   60,
+   2,
+   38
+  ],
+  "expected_counts": [
+   "1323087859341152718/22053283966078487",
+   "94806796563465229/44106567932156974",
+   "1669674277969926735/44106567932156974"
+  ],
+  "independent_count_covariance": [
+   [
+    "10677547181670687560181948534902508/2431736668442472406766425221045845",
+    "-413827442134207666292652772263603/486347333688494481353285044209169",
+    "-8608409970999649228718684673584493/2431736668442472406766425221045845"
+   ],
+   [
+    "-413827442134207666292652772263603/486347333688494481353285044209169",
+    "6591314560899529009150156645217305/3890778669507955850826280353673352",
+    "-3280695023825867678808934467108481/3890778669507955850826280353673352"
+   ],
+   [
+    "-8608409970999649228718684673584493/2431736668442472406766425221045845",
+    "-3280695023825867678808934467108481/3890778669507955850826280353673352",
+    "85270754887126532223794149724218349/19453893347539779254131401768366760"
+   ]
+  ],
+  "cases": {
+   "EUN": {
+    "count_covariance": [
+     [
+      "106256966182278269699734604119994760/486347333688494481353285044209169",
+      "-16121823300426758522296970603042950/486347333688494481353285044209169",
+      "-90135142881851511177437633516951810/486347333688494481353285044209169"
+     ],
+     [
+      "-16121823300426758522296970603042950/486347333688494481353285044209169",
+      "108838574329567622217494763347787643/1945389334753977925413140176836676",
+      "-44351281127860588128306880935615843/1945389334753977925413140176836676"
+     ],
+     [
+      "-90135142881851511177437633516951810/486347333688494481353285044209169",
+      "-44351281127860588128306880935615843/1945389334753977925413140176836676",
+      "404891852655266632838057415003423083/1945389334753977925413140176836676"
+     ]
+    ],
+    "count_distribution": [
+     {
+      "counts": [
+       0,
+       0,
+       100
+      ],
+      "probability": "114493/3825695"
+     },
+     {
+      "counts": [
+       0,
+       60,
+       40
+      ],
+      "probability": "7319/765139"
+     },
+     {
+      "counts": [
+       60,
+       0,
+       40
+      ],
+      "probability": "37733448246/184716031685"
+     },
+     {
+      "counts": [
+       60,
+       2,
+       38
+      ],
+      "probability": "22626/48283"
+     },
+     {
+      "counts": [
+       62,
+       0,
+       38
+      ],
+      "probability": "25793814215/115290340532"
+     },
+     {
+      "counts": [
+       62,
+       38,
+       0
+      ],
+      "probability": "40111/2387804"
+     },
+     {
+      "counts": [
+       100,
+       0,
+       0
+      ],
+      "probability": "28110/596951"
+     }
+    ]
+   },
+   "ENU": {
+    "count_covariance": [
+     [
+      "106256966182278269699734604119994760/486347333688494481353285044209169",
+      "-37674744122007107767818627085079403/486347333688494481353285044209169",
+      "-68582222060271161931915977034915357/486347333688494481353285044209169"
+     ],
+     [
+      "-37674744122007107767818627085079403/486347333688494481353285044209169",
+      "203127963567827300440679915505520211/1945389334753977925413140176836676",
+      "-52428987079798869369405407165202599/1945389334753977925413140176836676"
+     ],
+     [
+      "-68582222060271161931915977034915357/486347333688494481353285044209169",
+      "-52428987079798869369405407165202599/1945389334753977925413140176836676",
+      "326757875320883517097069315304864027/1945389334753977925413140176836676"
+     ]
+    ],
+    "count_distribution": [
+     {
+      "counts": [
+       0,
+       2,
+       98
+      ],
+      "probability": "207316078607/9135009823780"
+     },
+     {
+      "counts": [
+       0,
+       40,
+       60
+      ],
+      "probability": "13214152953/1827001964756"
+     },
+     {
+      "counts": [
+       0,
+       100,
+       0
+      ],
+      "probability": "7319/765139"
+     },
+     {
+      "counts": [
+       60,
+       0,
+       40
+      ],
+      "probability": "11770/48283"
+     },
+     {
+      "counts": [
+       60,
+       2,
+       38
+      ],
+      "probability": "79265193166/184716031685"
+     },
+     {
+      "counts": [
+       62,
+       0,
+       38
+      ],
+      "probability": "6932623407/28822585133"
+     },
+     {
+      "counts": [
+       100,
+       0,
+       0
+      ],
+      "probability": "28110/596951"
+     }
+    ]
+   },
+   "UEN": {
+    "count_covariance": [
+     [
+      "102775899931283625013038697631701080/486347333688494481353285044209169",
+      "-26167463829711895956847161378612681/486347333688494481353285044209169",
+      "-76608436101571729056191536253088399/486347333688494481353285044209169"
+     ],
+     [
+      "-26167463829711895956847161378612681/486347333688494481353285044209169",
+      "203127963567827300440679915505520211/1945389334753977925413140176836676",
+      "-98458108248979716613291269991069487/1945389334753977925413140176836676"
+     ],
+     [
+      "-76608436101571729056191536253088399/486347333688494481353285044209169",
+      "-98458108248979716613291269991069487/1945389334753977925413140176836676",
+      "404891852655266632838057415003423083/1945389334753977925413140176836676"
+     ]
+    ],
+    "count_distribution": [
+     {
+      "counts": [
+       0,
+       0,
+       100
+      ],
+      "probability": "114493/3825695"
+     },
+     {
+      "counts": [
+       0,
+       100,
+       0
+      ],
+      "probability": "7319/765139"
+     },
+     {
+      "counts": [
+       60,
+       0,
+       40
+      ],
+      "probability": "39500364631/184716031685"
+     },
+     {
+      "counts": [
+       60,
+       2,
+       38
+      ],
+      "probability": "46660833371/115290340532"
+     },
+     {
+      "counts": [
+       60,
+       40,
+       0
+      ],
+      "probability": "13214152953/1827001964756"
+     },
+     {
+      "counts": [
+       62,
+       0,
+       38
+      ],
+      "probability": "13887/48283"
+     },
+     {
+      "counts": [
+       98,
+       2,
+       0
+      ],
+      "probability": "28110/596951"
+     }
+    ]
+   },
+   "UNE": {
+    "count_covariance": [
+     [
+      "106256966182278269699734604119994760/486347333688494481353285044209169",
+      "-37674744122007107767818627085079403/486347333688494481353285044209169",
+      "-68582222060271161931915977034915357/486347333688494481353285044209169"
+     ],
+     [
+      "-37674744122007107767818627085079403/486347333688494481353285044209169",
+      "203127963567827300440679915505520211/1945389334753977925413140176836676",
+      "-52428987079798869369405407165202599/1945389334753977925413140176836676"
+     ],
+     [
+      "-68582222060271161931915977034915357/486347333688494481353285044209169",
+      "-52428987079798869369405407165202599/1945389334753977925413140176836676",
+      "326757875320883517097069315304864027/1945389334753977925413140176836676"
+     ]
+    ],
+    "count_distribution": [
+     {
+      "counts": [
+       0,
+       2,
+       98
+      ],
+      "probability": "207316078607/9135009823780"
+     },
+     {
+      "counts": [
+       0,
+       40,
+       60
+      ],
+      "probability": "13214152953/1827001964756"
+     },
+     {
+      "counts": [
+       0,
+       100,
+       0
+      ],
+      "probability": "7319/765139"
+     },
+     {
+      "counts": [
+       60,
+       0,
+       40
+      ],
+      "probability": "11770/48283"
+     },
+     {
+      "counts": [
+       60,
+       2,
+       38
+      ],
+      "probability": "79265193166/184716031685"
+     },
+     {
+      "counts": [
+       62,
+       0,
+       38
+      ],
+      "probability": "6932623407/28822585133"
+     },
+     {
+      "counts": [
+       100,
+       0,
+       0
+      ],
+      "probability": "28110/596951"
+     }
+    ]
+   },
+   "NEU": {
+    "count_covariance": [
+     [
+      "102775899931283625013038697631701080/486347333688494481353285044209169",
+      "-26167463829711895956847161378612681/486347333688494481353285044209169",
+      "-76608436101571729056191536253088399/486347333688494481353285044209169"
+     ],
+     [
+      "-26167463829711895956847161378612681/486347333688494481353285044209169",
+      "203127963567827300440679915505520211/1945389334753977925413140176836676",
+      "-98458108248979716613291269991069487/1945389334753977925413140176836676"
+     ],
+     [
+      "-76608436101571729056191536253088399/486347333688494481353285044209169",
+      "-98458108248979716613291269991069487/1945389334753977925413140176836676",
+      "404891852655266632838057415003423083/1945389334753977925413140176836676"
+     ]
+    ],
+    "count_distribution": [
+     {
+      "counts": [
+       0,
+       0,
+       100
+      ],
+      "probability": "114493/3825695"
+     },
+     {
+      "counts": [
+       0,
+       100,
+       0
+      ],
+      "probability": "7319/765139"
+     },
+     {
+      "counts": [
+       60,
+       0,
+       40
+      ],
+      "probability": "39500364631/184716031685"
+     },
+     {
+      "counts": [
+       60,
+       2,
+       38
+      ],
+      "probability": "46660833371/115290340532"
+     },
+     {
+      "counts": [
+       60,
+       40,
+       0
+      ],
+      "probability": "13214152953/1827001964756"
+     },
+     {
+      "counts": [
+       62,
+       0,
+       38
+      ],
+      "probability": "13887/48283"
+     },
+     {
+      "counts": [
+       98,
+       2,
+       0
+      ],
+      "probability": "28110/596951"
+     }
+    ]
+   },
+   "NUE": {
+    "count_covariance": [
+     [
+      "106256966182278269699734604119994760/486347333688494481353285044209169",
+      "-16121823300426758522296970603042950/486347333688494481353285044209169",
+      "-90135142881851511177437633516951810/486347333688494481353285044209169"
+     ],
+     [
+      "-16121823300426758522296970603042950/486347333688494481353285044209169",
+      "108838574329567622217494763347787643/1945389334753977925413140176836676",
+      "-44351281127860588128306880935615843/1945389334753977925413140176836676"
+     ],
+     [
+      "-90135142881851511177437633516951810/486347333688494481353285044209169",
+      "-44351281127860588128306880935615843/1945389334753977925413140176836676",
+      "404891852655266632838057415003423083/1945389334753977925413140176836676"
+     ]
+    ],
+    "count_distribution": [
+     {
+      "counts": [
+       0,
+       0,
+       100
+      ],
+      "probability": "114493/3825695"
+     },
+     {
+      "counts": [
+       0,
+       60,
+       40
+      ],
+      "probability": "7319/765139"
+     },
+     {
+      "counts": [
+       60,
+       0,
+       40
+      ],
+      "probability": "37733448246/184716031685"
+     },
+     {
+      "counts": [
+       60,
+       2,
+       38
+      ],
+      "probability": "22626/48283"
+     },
+     {
+      "counts": [
+       62,
+       0,
+       38
+      ],
+      "probability": "25793814215/115290340532"
+     },
+     {
+      "counts": [
+       62,
+       38,
+       0
+      ],
+      "probability": "40111/2387804"
+     },
+     {
+      "counts": [
+       100,
+       0,
+       0
+      ],
+      "probability": "28110/596951"
+     }
+    ]
+   }
+  },
+  "coordinate_variance_ranges": {
+   "E": {
+    "minimum": "102775899931283625013038697631701080/486347333688494481353285044209169",
+    "maximum": "106256966182278269699734604119994760/486347333688494481353285044209169",
+    "minimizing_orders": [
+     "UEN",
+     "NEU"
+    ],
+    "maximizing_orders": [
+     "EUN",
+     "ENU",
+     "UNE",
+     "NUE"
+    ]
+   },
+   "U": {
+    "minimum": "108838574329567622217494763347787643/1945389334753977925413140176836676",
+    "maximum": "203127963567827300440679915505520211/1945389334753977925413140176836676",
+    "minimizing_orders": [
+     "EUN",
+     "NUE"
+    ],
+    "maximizing_orders": [
+     "ENU",
+     "UEN",
+     "UNE",
+     "NEU"
+    ]
+   },
+   "N": {
+    "minimum": "326757875320883517097069315304864027/1945389334753977925413140176836676",
+    "maximum": "404891852655266632838057415003423083/1945389334753977925413140176836676",
+    "minimizing_orders": [
+     "ENU",
+     "UNE"
+    ],
+    "maximizing_orders": [
+     "EUN",
+     "UEN",
+     "NEU",
+     "NUE"
+    ]
+   }
+  },
+  "limitations": [
+   "Only the six shared destination-category orders are enumerated; ranges are not bounds over all dependence structures.",
+   "Origin labels and counts stay fixed. Results condition on one pre-transition survivor roster, with no exit or policy process.",
+   "Nominal ordering is an unmeasured modeling choice. Exact conditional moments are not empirical uncertainty or Lean proofs."
+  ]
+ },
+ "limitations": [
+  "December 2023 apportioned 100-person composition and pooled 2022\u20132023 matrix; no admission or ownership effects.",
+  "This stipulated fixed roster is not a surveyed cohort. CPS marginals do not identify common-shock category ordering.",
+  "Earlier inspected development forecasts lose to persistence at longer horizons. This calculation is not a new validation."
+ ],
+ "whole_society_validated": false,
+ "source_verification": {
+  "labor": {
+   "schema": "institutional-lab/cps-labor-flows-sources/v1",
+   "retrieved_at_utc": "2026-11-01T19:24:22.363848+00:00",
+   "agency": "U.S. Bureau of Labor Statistics",
+   "product": "Research series on labor force status flows from the Current Population Survey",
+   "universe": "United States civilian noninstitutional population age 16 and over, both sexes",
+   "adjustment": "seasonally adjusted",
+   "units": "thousands of persons",
+   "temporal_convention": "Month labels describe destination month; first flow letter is origin status in previous month.",
+   "series": {
+    "E": {
+     "series_id": "LNS12000000",
+     "source_label": "Total employment"
+    },
+    "U": {
+     "series_id": "LNS13000000",
+     "source_label": "Total unemployment"
+    },
+    "N": {
+     "series_id": "LNS15000000",
+     "source_label": "Total not in labor force"
+    },
+    "EE": {
+     "series_id": "LNS17000000",
+     "source_label": "Employed to employed"
+    },
+    "EU": {
+     "series_id": "LNS17400000",
+     "source_label": "Employed to unemployed"
+    },
+    "EN": {
+     "series_id": "LNS17800000",
+     "source_label": "Employed to not in labor force"
+    },
+    "UE": {
+     "series_id": "LNS17100000",
+     "source_label": "Unemployed to employed"
+    },
+    "UU": {
+     "series_id": "LNS17500000",
+     "source_label": "Unemployed to unemployed"
+    },
+    "UN": {
+     "series_id": "LNS17900000",
+     "source_label": "Unemployed to not in labor force"
+    },
+    "NE": {
+     "series_id": "LNS17200000",
+     "source_label": "Not in labor force to employed"
+    },
+    "NU": {
+     "series_id": "LNS17600000",
+     "source_label": "Not in labor force to unemployed"
+    },
+    "NN": {
+     "series_id": "LNS18000000",
+     "source_label": "Not in labor force to not in labor force"
+    },
+    "OE": {
+     "series_id": "LNS17300000",
+     "source_label": "Other inflows to employed(1)"
+    },
+    "OU": {
+     "series_id": "LNS17700000",
+     "source_label": "Other inflows to unemployed(1)"
+    },
+    "ON": {
+     "series_id": "LNS18100000",
+     "source_label": "Other inflows to not in labor force(1)"
+    },
+    "EO": {
+     "series_id": "LNS18200000",
+     "source_label": "Employed to other outflows"
+    },
+    "UO": {
+     "series_id": "LNS18300000",
+     "source_label": "Unemployed to other outflows"
+    },
+    "NO": {
+     "series_id": "LNS18400000",
+     "source_label": "Not in labor force to other outflows"
+    }
+   },
+   "observation_count": 666,
+   "missing_observations": [],
+   "windows": {
+    "specified_at_utc": "2026-11-01T19:23:35Z",
+    "training_months": [
+     "2022-01",
+     "2023-12"
+    ],
+    "evaluation_months": [
+     "2024-01",
+     "2024-12"
+    ],
+    "starting_stock_month": "2021-12",
+    "selection": "Fixed before retrieving numerical historical source values; current-vintage retrospective assessment, not real-time forecast validation.",
+    "universe": "United States civilian noninstitutional population age 16 and over, both sexes",
+    "adjustment": "seasonally adjusted",
+    "units": "thousands of persons"
+   },
+   "limitations": [
+    "Current retrieved revised vintage, not data available at forecast origin. Seasonal factors may use later information.",
+    "BLS research flow estimates reconcile sample overlap, nonresponse and stock estimates; not raw independently sampled individual trajectories.",
+    "O inflows include persons turning 16 and population-control adjustments; O outflows include estimated deaths and population-control adjustments.",
+    "Other flows are survey-universe accounting terms, not separately identified migration, mortality or causal labor behavior.",
+    "Separately seasonally adjusted series and rounding may leave stock-flow discrepancies. Retain and report them.",
+    "No survey covariance or uncertainty intervals supplied by these point estimates."
+   ],
+   "files": {
+    "sources/series_catalog.html": {
+     "url": "https://www.bls.gov/webapps/legacy/cpsflowstab.htm",
+     "sha256": "34760cd42cc6493869736a27a90aa91d1788093c861cd6e9d3f26a56cdb746e1",
+     "bytes": 69637
+    },
+    "sources/methodology.html": {
+     "url": "https://www.bls.gov/cps/cps_flows.htm",
+     "sha256": "94fccbf5e8722f9ff049ec94f319a12009e8ccccd0e76972c48cfa963ee86dc8",
+     "bytes": 65783
+    },
+    "sources/bls_response.json": {
+     "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+     "sha256": "d547184d227f98365a166c2a54c90645e49ff13442887216bbe091dc5960a6f9",
+     "bytes": 74395
+    },
+    "sources/monthly.csv": {
+     "sha256": "eaa65d04c0b38ee4d5203009d93b3661852e53ec229adaf1eda448d940a65dab",
+     "bytes": 3515
+    },
+    "sources/request.json": {
+     "sha256": "080332412b0c2c04414c30140f6e7d9e2b3c32d53c52bab70eadb76e53e01309",
+     "bytes": 409
+    },
+    "sources/window_specification.json": {
+     "sha256": "f3d3fe943965d6a60b5d3437549da84201cb8724daf4a6d22eacd23553c9713a",
+     "bytes": 503
+    },
+    "sources/gross_flows_methodology.pdf": {
+     "url": "https://www.bls.gov/opub/mlr/2005/09/art1full.pdf",
+     "sha256": "a318546d5ea356a5f96e132da1085a0bab66b9a40c46f6c9f683303ef7568495",
+     "bytes": 67599
+    }
+   }
+  },
+  "external_source_authentication": false
+ },
+ "labor_csv_sha256": "eaa65d04c0b38ee4d5203009d93b3661852e53ec229adaf1eda448d940a65dab"
+}
