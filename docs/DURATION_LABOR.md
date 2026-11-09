@@ -94,6 +94,81 @@ changing survivor age mix can change these hazards even with fixed age-specific
 matrices. These are exact model probabilities under stipulated inputs, not
 empirically estimated hazards, confidence bounds, or formal proofs.
 
+## First exits by fixed initial-age group
+
+Each `first_exit_history` record also contains `initial_age_groups`, in the
+same order as `initial_age_weights`, including zero-weight entries. A group's
+`initial_age` is its consecutive spell age **at observation start**, not its
+current age, demographic age, or first-destination entry time. `initial_mass`
+is its fixed initial weight. These groups are separate from the
+`first_destination_spell_cohorts` described below.
+
+Each group reports:
+
+- `pre_transition_risk_mass`: group mass still in its uninterrupted initial
+  spell immediately before this step.
+- `destination_mass`: that step's first departures by E/U/N destination.
+- `conditional_destination_hazards`: destination mass divided by the group's
+  pre-transition risk. The entire vector is null when risk is zero.
+- `cumulative_destination_mass`: first departures by E/U/N destination from
+  observation start through the current endpoint, counted only once.
+- `conditional_cumulative_exit_incidence`: cumulative destination mass divided
+  by the group's **fixed initial mass**, not its remaining risk.
+- `uninterrupted_mass` and `conditional_survival`: surviving group mass at the
+  endpoint and that mass divided by the fixed initial mass.
+
+All masses are shares of the full unit initial population; they are not
+renormalized within groups. Cumulative incidence and survival are null for a
+zero-initial-mass group. A positive group with no risk remaining instead keeps
+its defined cumulative incidence and has zero survival, although its hazards
+are null. An absorbing positive group has zero hazards and zero incidence, not
+null values. The initial-state destination is always zero. Returns and repeat
+departures never replenish risk or add another first exit.
+
+For every group, cumulative destination mass sums to initial mass minus
+uninterrupted mass. For a positive group, conditional incidence sums to one
+minus conditional survival; incidence cannot decrease. Group risks, exits,
+cumulative exits, and survivors sum exactly to their existing pooled fields.
+Pooled hazards weight group hazards by **current risk**, whereas pooled
+cumulative incidence weights group incidence by **initial mass**. Simply
+averaging hazards using initial weights generally gives the wrong answer.
+
+For an exact constructed example, start in U with weights 1/4 at age one and
+3/4 at age two. Let E and N be absorbing. U's E/U/N rows at ages one, two and
+three are `(1/2, 1/2, 0)`, `(0, 3/4, 1/4)` and `(1/4, 1/4, 1/2)`.
+At step two:
+
+| Initial age | Initial mass | Risk before step | First exits on step, E/U/N | Cumulative exits, E/U/N | Conditional incidence, E/U/N | Conditional survival |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | 1/4 | 1/8 | (0, 0, 1/32) | (1/8, 0, 1/32) | (1/2, 0, 1/8) | 3/8 |
+| 2 | 3/4 | 9/16 | (9/64, 0, 9/32) | (9/64, 0, 15/32) | (3/16, 0, 5/8) | 3/16 |
+
+The pooled risk is 11/16, giving hazards `(9/44, 0, 5/11)`. The pooled
+cumulative incidence is `(17/64, 0, 1/2)`. For E alone, an initial-weighted
+average of the step-two hazards would be 3/16, not the correct 9/44. This
+demonstrates the different conditioning populations without simulation error.
+
+The implementation retains the original survivor recurrence and derives each
+group's risk from its unique uninterrupted age `initial_age + step - 1`.
+Zero-weight groups do not require additional transition matrices. No group
+records exist at horizon zero, and all earlier outputs and input bounds are
+preserved. Exact tests cover complete short paths from all E/U/N origins,
+competing destinations, returns, depleted and absent groups, prefix consistency,
+mixture scaling, and the maximum twelve initial ages and twelve transitions.
+
+These are future first exits conditional on being observed in the initial
+state at the stipulated age, not incidence over a complete spell from onset.
+No pre-observation path, length-bias correction, censoring estimator, frailty,
+calendar-time effect, or age-specific CPS estimate is inferred. The transition
+law depends only on current state and current spell age, so changing other
+groups' weights does not change a positive group's conditional probabilities.
+This is exact model accounting under assumptions, not observed individual
+durations, causal evidence, a new formal proof, or whole-society validation.
+
+```
+python -m unittest discover -s tests -p test_initial_age_first_exits.py -v
+```
+
 ## First-exit destination and later endpoint
 
 Each `first_exit_history` entry additionally reports `destination_endpoint_mass`,

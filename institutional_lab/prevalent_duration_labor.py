@@ -43,6 +43,8 @@ def prevalent_duration_labor(initial_state, initial_age_weights, age_matrices, h
     occupancy = [F(0)] * 3
     first_exit_history = []
     cumulative_first_exit = [F(0)] * 3
+    # Fixed initial-age labels, not the changing age composition of survivors.
+    initial_age_cumulative_exits = [[F(0)] * 3 for _ in weights]
     # Keep the first destination fixed while current state and age can change.
     # This is distinct from the absorbing survivor mass and the unlabelled mass.
     exited_mass = {}
@@ -77,6 +79,35 @@ def prevalent_duration_labor(initial_state, initial_age_weights, age_matrices, h
                                 for x in first_exit] if at_risk else None)
         cumulative_first_exit = [_exact(a + b, 'cumulative first exit mass', 12000)
                                  for a, b in zip(cumulative_first_exit, first_exit)]
+        initial_age_groups = []
+        for initial_age, initial_mass in enumerate(weights, 1):
+            # Before its first exit, a group has only one possible current age.
+            # Zero groups stay visible without looking up unreachable matrices.
+            age = initial_age + t - 1
+            risk = survivor.get(age, F(0))
+            exits = ([_exact(risk * probability, 'initial age first exit mass', 12000)
+                      if destination != origin else F(0)
+                      for destination, probability in enumerate(matrices[age - 1][origin])]
+                     if risk else [F(0)] * 3)
+            cumulative = [_exact(old + new, 'initial age cumulative first exit mass', 12000)
+                          for old, new in zip(initial_age_cumulative_exits[initial_age - 1], exits)]
+            initial_age_cumulative_exits[initial_age - 1] = cumulative
+            uninterrupted = _exact(risk - sum(exits), 'initial age survivor mass', 12000)
+            hazards = ([_exact(value / risk, 'initial age first exit hazard', 12000)
+                        for value in exits] if risk else None)
+            incidence = ([_exact(value / initial_mass, 'initial age cumulative incidence', 12000)
+                          for value in cumulative] if initial_mass else None)
+            conditional_survival = (_exact(uninterrupted / initial_mass,
+                                           'initial age conditional survival', 12000)
+                                    if initial_mass else None)
+            initial_age_groups.append(dict(initial_age=initial_age, initial_mass=initial_mass,
+                                           pre_transition_risk_mass=risk,
+                                           destination_mass=exits,
+                                           conditional_destination_hazards=hazards,
+                                           cumulative_destination_mass=cumulative,
+                                           conditional_cumulative_exit_incidence=incidence,
+                                           uninterrupted_mass=uninterrupted,
+                                           conditional_survival=conditional_survival))
         # Track the first destination spell separately: returning later does not
         # restore a spell that has ended. Ages here start at one upon exit.
         next_destination_survivor = {}
@@ -187,6 +218,18 @@ def prevalent_duration_labor(initial_state, initial_age_weights, age_matrices, h
         survivor_total = _exact(sum(survivor.values(), F(0)), 'survivor total', 12000)
         if survivor_total + sum(cumulative_first_exit) != 1:
             raise ValueError('first exit mass conservation failed')
+        if any(group['uninterrupted_mass'] < 0 or
+               sum(group['cumulative_destination_mass']) + group['uninterrupted_mass']
+               != group['initial_mass'] for group in initial_age_groups):
+            raise ValueError('initial age first exit conservation failed')
+        if (sum(group['pre_transition_risk_mass'] for group in initial_age_groups) != at_risk or
+                sum(group['uninterrupted_mass'] for group in initial_age_groups) != survivor_total):
+            raise ValueError('initial age risk or survival does not sum to pooled mass')
+        if any(sum(group[field][d] for group in initial_age_groups) != pooled[d]
+               for field, pooled in (('destination_mass', first_exit),
+                                     ('cumulative_destination_mass', cumulative_first_exit))
+               for d in range(3)):
+            raise ValueError('initial age first exits do not sum to pooled exits')
         if any(min(row) < 0 or sum(row) != total
                for row, total in zip(destination_endpoint, cumulative_first_exit)):
             raise ValueError('first exit destination endpoint row conservation failed')
@@ -210,6 +253,7 @@ def prevalent_duration_labor(initial_state, initial_age_weights, age_matrices, h
                for d, value in enumerate(uninterrupted_destination)):
             raise ValueError('first destination spell conservation failed')
         first_exit_history.append(dict(step=t, at_risk_mass=at_risk,
+                                       initial_age_groups=initial_age_groups,
                                        conditional_destination_hazards=conditional_hazards,
                                        destination_mass=first_exit,
                                        cumulative_destination_mass=cumulative_first_exit,
@@ -231,6 +275,7 @@ def prevalent_duration_labor(initial_state, initial_age_weights, age_matrices, h
         initial_state=initial_state, initial_age_weights=weights, horizon=horizon,
         history=history, first_exit_history=first_exit_history,
         first_exit_accounting='E/U/N destination order; first exit is assigned once at the first state change. Conditional hazards divide destination mass by the pre-transition uninterrupted mass and are null when that mass is zero.',
+        initial_age_group_accounting='Each group retains its initial age and initial mass, including zero-weight groups. E/U/N first-exit hazards divide by the group pre-transition uninterrupted risk; zero risk gives a null vector. Cumulative exit incidence and survival divide by fixed initial mass; zero initial mass gives null values. Returns never restore risk.',
         first_exit_endpoint_accounting='Rows are first-exit destinations E/U/N and columns are endpoint states E/U/N. Conditional endpoint rows condition on a first exit to that destination by this step and are null when its cumulative mass is zero. Endpoint membership does not imply uninterrupted residence after first exit.',
         first_destination_exit_accounting='Rows are first destinations E/U/N; columns are next states E/U/N. Risk is uninterrupted first-destination mass before this transition, excluding new first exits on this step. Exit hazards condition on that risk and are null for zero-risk rows. Cumulative exits count each spell only once.',
         first_destination_cohort_accounting='Each cohort entered its first destination at entry_step. Spell age is one at entry. Conditional survival divides uninterrupted mass by that fixed cohort’s destination entry mass; it is null for zero entrants.',
