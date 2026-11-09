@@ -29,8 +29,9 @@ def _draw(rng, outcomes):
 
 
 def _cohort_engine(residents, *, labor_matrix,net_rewards,discount,initial_horizon,destination_capacity,
-                    gains_per_resident,seed,ticks=12,epsilon=F(1,10),initial_profile='HH',admission_rule='priority',state_gates=None):
+                    gains_per_resident,seed,ticks=12,epsilon=F(1,10),initial_profile='HH',admission_rule='priority',state_gates=None,labor_coupling='independent'):
     """Residents supply labor_state, not a redundant fixed owner_pv label."""
+    if type(labor_coupling) is not str or labor_coupling not in ('independent','common_uniform'):raise ValueError('declared labor coupling required')
     if state_gates is not None:
         if type(state_gates) is not dict or set(state_gates)!=set('EUN'):raise ValueError('exact E/U/N gate table required')
         gates={}
@@ -50,6 +51,9 @@ def _cohort_engine(residents, *, labor_matrix,net_rewards,discount,initial_horiz
     if any(v<0 for v in gains):raise ValueError('nonnegative gains required')
     calc=labor_owner_values(labor_matrix,net_rewards,discount,initial_horizon)
     matrix,rewards,delta,values=calc['matrix'],calc['rewards'],calc['discount'],calc['state_owner_pv']
+    if labor_coupling=='common_uniform':
+        from .common_labor_shock import common_uniform_intervals
+        shock_intervals=common_uniform_intervals(matrix)
     revision_branches({p:(0,0) for p in PROFILES},profile=initial_profile,epsilon=epsilon,revision_rule='asynchronous')
     records=[];ids=set();priorities=set()
     keys={'id','owner','labor_state','affordable','demand_H','demand_D','priority'}
@@ -81,7 +85,11 @@ def _cohort_engine(residents, *, labor_matrix,net_rewards,discount,initial_horiz
         moving=selected[profile] if admission_rule=='priority' else [eligible[profile][i] for i in _uniform_indices(rng,len(eligible[profile]),min(free,len(eligible[profile])))];moving_ids={r['id'] for r in moving};departed.extend(dict(r) for r in moving)
         remaining=[dict(r) for r in remaining if r['id'] not in moving_ids]
         gain=tuple(checked(delta**t*gains[i]*counts[i]) if profile[i]=='D' else F(0) for i in (0,1))
-        for r in remaining:r['labor_state']=_draw(rng,tuple(zip('EUN',matrix['EUN'.index(r['labor_state'])])))
+        if labor_coupling=='independent' or len(remaining)<=1 or all(1 in matrix['EUN'.index(r['labor_state'])] for r in remaining):
+            for r in remaining:r['labor_state']=_draw(rng,tuple(zip('EUN',matrix['EUN'.index(r['labor_state'])])))
+        else:
+            mapping=_draw(rng,shock_intervals)
+            for r in remaining:r['labor_state']='EUN'[mapping['EUN'.index(r['labor_state'])]]
         receipt=tuple(checked(delta**(t+1)*sum((rewards['EUN'.index(r['labor_state'])] for r in remaining if r['owner']==i),F(0))) for i in (0,1))
         for i in (0,1):gains_total[i]=checked(gains_total[i]+gain[i]);receipts_total[i]=checked(receipts_total[i]+receipt[i])
         remaining_ids={r['id'] for r in remaining};departed_ids={r['id'] for r in departed}
@@ -101,6 +109,11 @@ def _cohort_engine(residents, *, labor_matrix,net_rewards,discount,initial_horiz
         result['schema']='institutional-lab/state-gated-cohort/v1'
         result['inputs']['state_gates']=state_gates;result['inputs']['admission_rule']=admission_rule;result['input_sha256']=_hash(result['inputs'])
         result['limitations']+=['State gates AND immutable baseline flags use current pre-policy labor state; post-transition states change eligibility only next opportunity.', 'Joint labor/affordability/demand gates are synthetic scenario assumptions, not measured by CPS or SHED.']
+    if labor_coupling=='common_uniform':
+        result['schema']='institutional-lab/common-shock-cohort/v1'
+        result['inputs']['labor_coupling']=labor_coupling;result['input_sha256']=_hash(result['inputs'])
+        result['limitations']=[line for line in result['limitations'] if not line.startswith('Independent policy-invariant labor transitions')]
+        result['limitations']+=['Fresh common-uniform survivor labor quantile per opportunity, preserving conditional row marginals; arbitrary E/U/N order, not empirically identified dependence.', 'Policy and admission draws are separate; labor remains policy-invariant and one source month per opportunity is an imposed clock bridge.']
     return result
 
 
