@@ -509,3 +509,100 @@ causal effects, infer observed age mixtures, or correct observational selection.
 The transition matrices and initial spell ages remain assumed, state spells
 need not be job spells, and all historical data and unfavorable empirical
 benchmarks are unchanged.
+
+## First passage to a cumulative occupation threshold
+
+`duration_occupancy_first_passage(initial_state, initial_age_weights,
+age_matrices, horizon, *, target_state, threshold)` in
+`institutional_lab.duration_occupancy_first_passage` is a separate opt-in API
+for **when** cumulative exposure first reaches a chosen number of periods.
+It leaves the preceding APIs and their schemas unchanged. A fixed-horizon
+occupation law, even jointly with endpoint membership, does not identify the
+time at which a threshold is first reached.
+
+For a target state S, define C(t) as the number of S periods at indices
+**0 through t-1**, and T as the first observed-period count t at which
+C(t) reaches the threshold. Thus T=1 can occur in the initial observed period,
+not after one transition. The endpoint at index h is excluded. The initial
+spell age affects transition probabilities, but its pre-observation periods
+do not count toward the threshold. Departures and returns do not reset the
+cumulative count. This is not a first-exit time or an uninterrupted spell length.
+
+Inputs have the same exact-rational and size bounds as the prevalent model:
+up to 12 initial age weights, horizon 0..12, and at most 23 age matrices.
+`target_state` is E, U or N; `threshold` is an integer from 1 through 12
+(not a Boolean or a float). A threshold above the horizon is allowed and
+cannot be reached within that window. The shared matrix-validation contract
+still requires `max_positive_initial_age + horizon - 1` matrices at a positive
+horizon, and validates even matrices not used by surviving paths. Only h-1
+transitions affect this API's counted periods; no transition after the final
+observation is performed. At horizon zero no matrices are required.
+
+The schema is `institutional-lab/duration-occupancy-first-passage/v1`:
+
+- `first_passage_history` has one row for each `observed_periods` t=1..h.
+  `at_risk_mass` is P(T>=t), before counting index t-1;
+  `first_hit_mass` is P(T=t); `cumulative_hit_mass` is P(T<=t);
+  and `not_yet_hit_mass` is P(T>t). Hit paths leave the risk set permanently.
+- `conditional_hit_hazard` in each row is `first_hit_mass / at_risk_mass`.
+  It is null if the risk set is empty, not zero. Initial-age groups must be
+  pooled by their surviving masses; averaging their hazards with the original
+  age weights generally gives the wrong hazard.
+- `hit_by_horizon_mass` is P(T<=h), and `right_censored_mass` is P(T>h).
+  They sum to one. The latter means **not reached within this window**, not
+  never reached. No outcome beyond the finite supplied horizon is inferred.
+- `restricted_expected_observed_periods` is E[min(T,h)], the sum of the h
+  at-risk masses. Equivalently it is the sum of t times P(T=t) over t=1..h,
+  plus h times the right-censored mass. It is not the unrestricted mean T.
+- `conditional_expected_hit_periods` is E[T | T<=h], the mean only among
+  paths reaching the threshold inside the window. It is null if no path hits.
+  It generally differs from the restricted mean and cannot stand in for it.
+
+At horizon zero the history is empty, hit mass and restricted mean are zero,
+censored mass is one, and the conditional mean is null. All probabilities and
+means serialize as exact fraction strings, including rare positive masses.
+The implementation propagates only not-yet-hit `(state, spell age, count)`
+masses and absorbs first hits, rather than enumerating all paths or allowing
+repeat hits. Propagated values, hazards and means use the same 12,000-bit
+result guard; oversized exact results raise `ValueError` without rounding.
+
+### Same final exposure, different timing
+
+Two constructed deterministic models start in U at spell age two and count
+four observed periods. Model A follows `U,U,E,U`, then ends in E. Model B
+follows `U,E,U,U`, then also ends in E. Both have the same joint occupation
+and endpoint law: three U periods, one E period, endpoint E. But the second U
+period is accumulated at observed-period count two in A and three in B.
+
+```python
+from institutional_lab.duration_occupancy_first_passage import duration_occupancy_first_passage
+
+# U and E alternate, so cumulative U exposure crosses two periods on return.
+swap = ((0, 1, 0), (1, 0, 0), (0, 0, 1))
+result = duration_occupancy_first_passage(
+    'U', (1,), (swap,) * 4, 4, target_state='U', threshold=2)
+assert [r['first_hit_mass'] for r in result['first_passage_history']] == ['0', '0', '1', '0']
+assert result['restricted_expected_observed_periods'] == '3'
+assert result['right_censored_mass'] == '0'
+assert result['first_passage_history'][-1]['conditional_hit_hazard'] is None
+```
+
+For each threshold k<=h, the hit-by-horizon probability equals the original
+occupation API's marginal tail P(C(h)>=k). Prefix histories are unchanged when
+the horizon is extended with sufficient matrices. Independent complete-path
+tests check first-hit timing, hazards, censoring and both means across all
+states, age mixtures and short horizons. Regression coverage also includes
+returns, final-transition invariance, empty risk sets, rare positive hits,
+input guards, state relabelling, input immutability and the maximum age/horizon
+bounds. Existing outputs and historical data are preserved.
+
+```sh
+python -m unittest tests.test_duration_occupancy_first_passage -v
+```
+
+These are exact **stipulated single-person model outcomes**, not measured
+exposure durations, observed population variability, sampling errors, parameter
+uncertainty, empirical validation or a formal proof. Finite-window censoring
+here is bookkeeping, not a correction for censoring in individual data.
+Neither the age mix nor age-dependent hazards are identified by aggregate CPS
+flows. No causal policy effect or extrapolated long-run waiting time is claimed.

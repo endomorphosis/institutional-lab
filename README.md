@@ -64,6 +64,8 @@ The separate [duration occupation-count API](docs/DURATION_LABOR.md#cumulative-o
 
 Its opt-in [endpoint-conditioned extension](docs/DURATION_LABOR.md#occupation-counts-conditioned-on-endpoint-state) retains the joint count/endpoint law and exposure distributions among paths ending in each state. Even identical count distributions and endpoint shares can hide opposite endpoint-specific exposure patterns. Impossible endpoints have null conditional outputs; conditioning is not a causal intervention or empirical selection correction.
 
+The separate [cumulative-exposure first-passage API](docs/DURATION_LABOR.md#first-passage-to-a-cumulative-occupation-threshold) reports when a chosen number of E, U or N periods is first accumulated, including returns, with exact hit probabilities, conditional hazards and explicit finite-window censoring. Matching final occupation counts and endpoints need not imply matching exposure timing. Restricted waiting periods and the mean among paths that hit are reported separately; neither extrapolates beyond the stipulated window.
+
 The component guides and evidence include historical recovery limitations from their original component-only preparation. The full legacy source and CLI are restored in this checkout; that restoration neither changes the evidence nor establishes a full-check pass. `make check` below is the aggregate validation command. The older component-only checker excludes legacy CLI tests and is not a substitute.
 
 Offline source checks (no source refresh or new scientific trial):
