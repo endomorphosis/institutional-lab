@@ -148,6 +148,74 @@ class PrevalentDurationLaborTests(unittest.TestCase):
                                   for d in range(3)],
                                  list(map(F, entry['uninterrupted_first_destination_mass'])))
 
+    def test_cohort_competing_exits_against_paths(self):
+        a = ((F(1,4),F(1,2),F(1,4)), (F(1,2),F(1,2),0), (0,0,1))
+        b = ((F(3,4),0,F(1,4)), (F(1,2),F(1,2),0), (0,1,0))
+        matrices = (a,b,a,b,a,b)
+        weights = (F(1,4), F(1,2), F(1,4))
+        for origin in range(3):
+            out = prevalent_duration_labor('EUN'[origin], weights, matrices, 4)
+            for t, record in enumerate(out['first_exit_history'], 1):
+                for k, cohort in enumerate(record['first_destination_spell_cohorts'], 1):
+                    entrants = [F(0)]*3
+                    risks = [F(0)]*3
+                    survivors = [F(0)]*3
+                    exits = [[F(0)]*3 for _ in range(3)]
+                    cumulative = [[F(0)]*3 for _ in range(3)]
+                    for age0, weight in enumerate(weights, 1):
+                        for tail in product(range(3), repeat=t):
+                            path = (origin,) + tail
+                            age, p = age0, weight
+                            for source, dest in zip(path, path[1:]):
+                                p *= matrices[age-1][source][dest]
+                                age = age+1 if source == dest else 1
+                            first = next((i for i in range(1,t+1) if path[i] != origin), None)
+                            if first != k:
+                                continue
+                            d = path[k]
+                            entrants[d] += p
+                            end = next((i for i in range(k+1,t+1) if path[i] != d), None)
+                            if end is None:
+                                survivors[d] += p
+                            else:
+                                cumulative[d][path[end]] += p
+                            if k < t and (end is None or end == t):
+                                risks[d] += p
+                            if end == t:
+                                exits[d][path[end]] += p
+                    self.assertEqual(list(map(F, cohort['destination_mass'])), entrants)
+                    self.assertEqual(list(map(F, cohort['uninterrupted_mass'])), survivors)
+                    self.assertEqual(list(map(F, cohort['pre_transition_risk_mass'])), risks)
+                    self.assertEqual([list(map(F,row)) for row in cohort['exit_mass']], exits)
+                    self.assertEqual([list(map(F,row)) for row in cohort['cumulative_exit_mass']], cumulative)
+                    for d in range(3):
+                        hazard = cohort['conditional_exit_hazards'][d]
+                        incidence = cohort['conditional_cumulative_exit_incidence'][d]
+                        self.assertEqual([F(x) for x in hazard] if hazard is not None else None,
+                                         [x/risks[d] for x in exits[d]] if risks[d] else None)
+                        self.assertEqual([F(x) for x in incidence] if incidence is not None else None,
+                                         [x/entrants[d] for x in cumulative[d]] if entrants[d] else None)
+
+    def test_cohort_hazards_separate_changing_risk_composition(self):
+        a = ((F(1,4),F(1,2),F(1,4)), (F(1,2),F(1,2),0), (0,0,1))
+        b = ((F(3,4),0,F(1,4)), (F(1,2),F(1,2),0), (0,0,1))
+        entry = prevalent_duration_labor('U', (1,), (a,b,a), 3)['first_exit_history'][-1]
+        c1, c2, c3 = entry['first_destination_spell_cohorts']
+        self.assertEqual([c['pre_transition_risk_mass'][0] for c in (c1,c2,c3)], ['1/8','1/4','0'])
+        self.assertEqual([c['conditional_exit_hazards'][0] for c in (c1,c2,c3)],
+                         [['0','0','1/4'], ['0','1/2','1/4'], None])
+        self.assertEqual(entry['conditional_first_destination_spell_exit_hazards'][0],
+                         ['0','1/3','1/4'])
+        self.assertEqual(c3['conditional_cumulative_exit_incidence'][0], ['0','0','0'])
+
+    def test_extinct_cohort_retains_incidence_but_has_no_risk(self):
+        cycle = ((0,0,1), (1,0,0), (0,1,0))
+        c = prevalent_duration_labor('U', (1,), (cycle,)*4, 4)['first_exit_history'][-1]['first_destination_spell_cohorts'][0]
+        self.assertIsNone(c['conditional_exit_hazards'][0])
+        self.assertEqual(c['conditional_cumulative_exit_incidence'][0], ['0','0','1'])
+        self.assertEqual(c['uninterrupted_mass'][0], '0')
+        self.assertIsNone(c['conditional_cumulative_exit_incidence'][1])
+
     def test_fixed_cohort_mixture_uses_entry_mass_weights(self):
         m = ((0,0,1), (F(1,2),F(1,2),0), (0,0,1))
         later = ((0,0,1), (1,0,0), (0,0,1))

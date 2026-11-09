@@ -216,3 +216,25 @@ zero has no history entries.
 These are exact probabilities under the stipulated age-specific matrices and
 initial age mix. They are not observed job separations, empirical evidence,
 causal effects, or formal proofs. A state spell can differ from a job spell.
+
+## Competing exits by fixed entry cohort
+
+Each `first_destination_spell_cohorts` record also reports the cohort's
+`pre_transition_risk_mass` (E/U/N), `exit_mass` and `cumulative_exit_mass`
+(tables with first-destination rows and next-state columns), and corresponding
+`conditional_exit_hazards` and `conditional_cumulative_exit_incidence`.
+New entries have zero pre-transition risk and cannot exit their destination
+until the following step. Hazard rows divide the current exits by the
+pre-transition risk; zero-risk rows are null. Cumulative-incidence rows
+instead divide cumulative exits by the fixed destination entry mass; rows with
+zero entrants are null. A nonempty cohort whose spells have all ended therefore
+has null hazards but retains its cumulative incidence. The diagonal is zero.
+For each cohort and first destination, cumulative competing-exit mass plus
+uninterrupted mass equals entry mass. Summing cohort exits recovers the pooled
+exit table. Returns never restart a first-destination spell.
+
+This separates cohorts of different spell ages in the pooled hazard. Under this
+model cohorts of the same destination and spell age share the same conditional
+hazards, because the stipulated transition matrices depend only on state and
+age. These values are exact outcomes of those assumptions, not observations,
+causal estimates, or formal proofs; state spells are not necessarily job spells.
