@@ -13,7 +13,7 @@ from .shared_exit_game import _exact
 def prevalent_duration_labor(initial_state, initial_age_weights, age_matrices, horizon):
     """Propagate a single initial state with an explicit distribution of ages.
 
-    The kth weight is the mass at consecutive age k+1. Matrices are indexed
+    The weight at zero-based index k is the mass at age k+1. Matrices are indexed
     by the source age before transition; a stay increments age, a move resets
     it to one. Up to twelve initial ages and twelve transitions are supported.
     """
