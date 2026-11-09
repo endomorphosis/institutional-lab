@@ -6,7 +6,7 @@ from .empirical_exit_game import _hash,_jsonable
 
 
 def _fiscal_engine(residents, *, initial_labor_states,labor_matrix,net_rewards,discount,initial_horizon,
-                        destination_capacity,gains_per_resident,valuation_mode='rolling',_moments=False,_admission_rule='priority',epsilon=F(1,10),initial_profile='HH',ticks=3):
+                        destination_capacity,gains_per_resident,valuation_mode='rolling',_moments=False,_admission_rule='priority',_revision_rule='asynchronous',epsilon=F(1,10),initial_profile='HH',ticks=3):
     """net_rewards are stipulated net receipts EXCLUDING extraction gains.
 
     Both realized D policies collect from pre-exit current residents at t;
@@ -19,7 +19,7 @@ def _fiscal_engine(residents, *, initial_labor_states,labor_matrix,net_rewards,d
     calculations=[labor_owner_values(labor_matrix,net_rewards,discount,h) for h in horizons]
     schedule=[c['state_owner_pv'] for c in calculations]
     result=_evolving_engine(residents,initial_labor_states=initial_labor_states,labor_matrix=labor_matrix,state_owner_values=schedule[0],
-        state_value_schedule=schedule,admission_rule=_admission_rule,fiscal_moments=_moments,fiscal_spec=(calculations[0]['rewards'],calculations[0]['discount']),
+        state_value_schedule=schedule,admission_rule=_admission_rule,revision_rule=_revision_rule,fiscal_moments=_moments,fiscal_spec=(calculations[0]['rewards'],calculations[0]['discount']),
         destination_capacity=destination_capacity,gains_per_resident=gains_per_resident,epsilon=epsilon,initial_profile=initial_profile,ticks=ticks)
     result['schema']='institutional-lab/labor-exit-fiscal/v1'
     result['inputs'].update(_jsonable(dict(net_rewards=calculations[0]['rewards'],discount=calculations[0]['discount'],initial_horizon=initial_horizon,valuation_mode=valuation_mode)))
