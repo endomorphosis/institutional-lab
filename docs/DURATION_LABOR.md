@@ -606,3 +606,135 @@ uncertainty, empirical validation or a formal proof. Finite-window censoring
 here is bookkeeping, not a correction for censoring in individual data.
 Neither the age mix nor age-dependent hazards are identified by aggregate CPS
 flows. No causal policy effect or extrapolated long-run waiting time is claimed.
+
+## First-passage times conditioned on endpoint state
+
+`duration_endpoint_occupancy_first_passage(initial_state, initial_age_weights,
+age_matrices, horizon, *, target_state, threshold)` in
+`institutional_lab.duration_endpoint_occupancy_first_passage` adds a separate
+opt-in **joint first-hit time and endpoint law**. Its schema is
+`institutional-lab/duration-endpoint-occupancy-first-passage/v1`. Existing APIs,
+schemas, historical data and default models are unchanged.
+
+The first-hit convention is the same as above: T=t means the target threshold
+is first reached by counting indices **0 through t-1**. The conditioning event
+is X_h=s, the state **at index horizon**, which is not a counted period. Even
+when T=1, the path takes all h transitions. First-hit labels remain fixed through
+later departures, returns and additional target-state periods. Absorbing hit
+paths at their hit state would give the wrong endpoint law.
+
+Inputs retain the existing bounds: horizon 0..12, threshold 1..12, up to twelve
+initial age weights and twenty-three age-indexed matrices, exact integer or
+Fraction entries with the shared 128-bit input guard. For positive horizon,
+`max_positive_initial_age + horizon - 1` matrices are required; unlike the
+unconditioned first-passage implementation, all h transitions can matter here.
+Same-state transitions increment spell age and state changes reset it to one.
+Elapsed pre-observation age never contributes to the occupation threshold.
+
+### Output and conditioning contract
+
+- `joint_distribution` contains positive-mass rows with `first_hit_periods`,
+  `endpoint_state` and `mass`. An integer t labels P(T=t, X_h=s). A null
+  `first_hit_periods` labels P(T>h, X_h=s), **not** a never-hit probability.
+  Rows are ordered by t, then E/U/N, with right-censored rows last. Zero-mass
+  rows are omitted. All joint masses sum to one.
+- `endpoint_shares` is in E/U/N order. Summing joint masses over the hit-time
+  labels, including the right-censored label, recovers each endpoint share.
+- The five pooled fields `first_passage_history`, `hit_by_horizon_mass`,
+  `right_censored_mass`, `restricted_expected_observed_periods`, and
+  `conditional_expected_hit_periods` exactly recover the existing
+  unconditioned first-passage API's corresponding outputs.
+- `by_endpoint` always has three rows in E/U/N order, with `endpoint_state`
+  and `endpoint_mass`. Each conditional law divides by **all** P(X_h=s),
+  including paths that did not hit within the window. It is not conditioned
+  on hits alone.
+- `conditional_first_passage_history` uses the same row fields as the pooled
+  history, but its masses are conditional probabilities given X_h=s. At t,
+  `at_risk_mass` is P(T>=t | X_h=s), `first_hit_mass` is P(T=t | X_h=s),
+  `cumulative_hit_mass` is P(T<=t | X_h=s), and `not_yet_hit_mass` is
+  P(T>t | X_h=s). Its `conditional_hit_hazard` is
+  P(T=t | T>=t, X_h=s), with null for an empty conditional risk set.
+- `conditional_hit_by_horizon_mass` and `conditional_right_censored_mass`
+  sum to one for a possible endpoint. `conditional_restricted_expected_observed_periods`
+  is E[min(T,h) | X_h=s]. `conditional_expected_hit_periods` further conditions
+  on T<=h, giving E[T | X_h=s, T<=h], and is null if there are no such hits.
+
+For a zero-probability endpoint, **all five conditional fields are null**.
+For a positive endpoint with no hits, the history remains defined, hit mass is
+zero, right-censored mass is one, the restricted mean is h, and only the mean
+among hits is null. At horizon zero, the initial state is the sole possible
+endpoint, its conditional history is empty, censoring is one, restricted mean
+is zero, and its mean among hits is null. No matrices are needed at h=0.
+
+Endpoint-conditioned hazards use future information. They are not prospective
+transition hazards and do not describe an intervention that sets the endpoint.
+Unlike pooled first-passage histories, these conditional histories generally
+are **not prefix-consistent when h changes**, because X_h=s is then a different
+conditioning event. For example, let E be absorbing and U stay or enter E with
+equal probability at every age. Starting U, threshold one E period, the
+conditional probability of T=2 among E endpoints is 2/3 at h=2 but 4/7 at h=3.
+The pooled T=2 probability is 1/2 at both horizons.
+
+### Same first-passage and endpoint marginals, opposite association
+
+Consider the two-transition models below. Both start in U and have probability
+one-half of hitting one E period at T=2 and one-half of being right-censored.
+Both end in E or U with probability one-half each. In model A, every hit path
+ends E and every censored path ends U. In model B the association is reversed.
+The separate first-passage and endpoint marginals cannot recover this difference.
+
+```python
+from fractions import Fraction as F
+from institutional_lab.duration_endpoint_occupancy_first_passage import (
+    duration_endpoint_occupancy_first_passage,
+)
+
+identity = ((1, 0, 0), (0, 1, 0), (0, 0, 1))
+stay = ((1, 0, 0), (F(1, 2), F(1, 2), 0), (0, 0, 1))
+reverse = ((0, 1, 0), (F(1, 2), F(1, 2), 0), (0, 0, 1))
+exit_u = ((1, 0, 0), (1, 0, 0), (0, 0, 1))
+a = duration_endpoint_occupancy_first_passage(
+    'U', (1,), (stay, identity), 2, target_state='E', threshold=1)
+b = duration_endpoint_occupancy_first_passage(
+    'U', (1,), (reverse, exit_u), 2, target_state='E', threshold=1)
+assert a['first_passage_history'] == b['first_passage_history']
+assert a['endpoint_shares'] == b['endpoint_shares'] == ['1/2', '1/2', '0']
+assert a['by_endpoint'][0]['conditional_hit_by_horizon_mass'] == '1'
+assert b['by_endpoint'][0]['conditional_hit_by_horizon_mass'] == '0'
+assert b['by_endpoint'][0]['conditional_right_censored_mass'] == '1'
+assert b['by_endpoint'][2]['conditional_first_passage_history'] is None
+```
+
+The implementation propagates bounded `(state, spell age, capped count,
+first-hit label)` mass, retaining transitions after hits instead of enumerating
+all paths. The hit label becomes immutable when the threshold is reached;
+counts then cap at the threshold because later counts cannot affect either
+the recorded first hit or state/age transitions. Joint, conditional, hazard and
+moment arithmetic uses the 12,000-bit result guard. Oversized exact results
+raise `ValueError` rather than rounding or returning partial laws.
+
+Independent complete-path tests check every joint mass, conditional history,
+hazard, censoring probability and mean across all states, initial-age mixtures
+and short horizons. Crosschecks recover the unconditioned first-passage and
+prevalent-model endpoint marginals. For each possible endpoint, hit probability
+also equals the endpoint-conditioned occupation tail P(C(h)>=k | X_h=s).
+Additional tests cover post-hit transitions, returns, the last transition,
+horizon zero, impossible and rare endpoints, positive endpoints without hits,
+maximum ages/horizon/thresholds, state relabelling, and input validation and
+immutability. Mixture joint masses are linear in initial-age weights, but
+conditional laws reweight those ages by endpoint probability. Endpoint-weighted
+restricted means recover the pooled restricted mean; means among hits instead
+require weights proportional to the joint endpoint-and-hit mass.
+
+```sh
+python -m unittest tests.test_duration_endpoint_occupancy_first_passage -v
+```
+
+These are exact **stipulated single-person model laws**, not empirical duration
+estimates, population count distributions, sampling errors, parameter
+uncertainty, causal effects, empirical validation or formal proofs. Neither
+initial-age mixtures nor age-specific hazards are estimated from aggregate
+CPS flows. Right-censoring denotes only the finite model observation window;
+it does not identify who will never hit, justify extrapolation beyond the
+window, or correct observational censoring or selection. State spells need not
+be job spells. Existing unfavorable empirical benchmarks remain unchanged.

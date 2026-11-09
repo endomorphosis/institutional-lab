@@ -66,6 +66,8 @@ Its opt-in [endpoint-conditioned extension](docs/DURATION_LABOR.md#occupation-co
 
 The separate [cumulative-exposure first-passage API](docs/DURATION_LABOR.md#first-passage-to-a-cumulative-occupation-threshold) reports when a chosen number of E, U or N periods is first accumulated, including returns, with exact hit probabilities, conditional hazards and explicit finite-window censoring. Matching final occupation counts and endpoints need not imply matching exposure timing. Restricted waiting periods and the mean among paths that hit are reported separately; neither extrapolates beyond the stipulated window.
 
+Its opt-in [endpoint-conditioned first-passage extension](docs/DURATION_LABOR.md#first-passage-times-conditioned-on-endpoint-state) retains the joint first-hit time and endpoint law, continuing transitions after hits. Identical first-passage and endpoint marginals can conceal opposite endpoint-specific hit probabilities. Conditional histories include finite-window censoring, use nulls for impossible endpoints, and condition on future state rather than estimating prospective or causal hazards.
+
 The component guides and evidence include historical recovery limitations from their original component-only preparation. The full legacy source and CLI are restored in this checkout; that restoration neither changes the evidence nor establishes a full-check pass. `make check` below is the aggregate validation command. The older component-only checker excludes legacy CLI tests and is not a substitute.
 
 Offline source checks (no source refresh or new scientific trial):
