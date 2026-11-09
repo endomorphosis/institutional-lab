@@ -11,7 +11,7 @@ MAX_TICKS=3
 
 
 def _evolving_engine(residents, *, initial_labor_states, labor_matrix, state_owner_values,
-                          destination_capacity,gains_per_resident,coupling='independent',epsilon=F(1,10),initial_profile='HH',ticks=3):
+                          destination_capacity,gains_per_resident,coupling='independent',state_value_schedule=None,epsilon=F(1,10),initial_profile='HH',ticks=3):
     if type(residents) not in (tuple,list) or len(residents)>2:raise ValueError('at most two residents supported')
     if type(ticks) is not int or not 0<=ticks<=MAX_TICKS:raise ValueError('integer ticks in [0,3] required')
     if type(initial_profile) is not str or initial_profile not in PROFILES:raise ValueError('valid initial profile required')
@@ -28,6 +28,16 @@ def _evolving_engine(residents, *, initial_labor_states, labor_matrix, state_own
     if type(state_owner_values) not in (tuple,list) or len(state_owner_values)!=3:raise ValueError('three exact state PV values required')
     values=tuple(_exact(v,'state PV') for v in state_owner_values)
     if min(values)<0:raise ValueError('nonnegative current values required')
+    if state_value_schedule is not None:
+        if type(state_value_schedule) not in (list,tuple) or len(state_value_schedule)!=ticks+1:raise ValueError('valuation schedule must include each opportunity and terminal tick')
+        schedule=[]
+        for row in state_value_schedule:
+            if type(row) not in (list,tuple) or len(row)!=3:raise ValueError('three scheduled state values required')
+            converted=tuple(_exact(v,'scheduled PV') for v in row)
+            if min(converted)<0:raise ValueError('nonnegative scheduled PV required')
+            schedule.append(converted)
+        if schedule[0]!=values:raise ValueError('scheduled initial values must match initial beliefs')
+    else:schedule=[values]*(ticks+1)
     validated=simulate_stock(residents,destination_capacity=destination_capacity,policies=[])
     current_decision(residents,free_capacity=destination_capacity,gains_per_resident=gains_per_resident)
     canonical=[dict(r,owner_pv=F(r['owner_pv'])) for r in validated['inputs']['residents']]
@@ -40,7 +50,9 @@ def _evolving_engine(residents, *, initial_labor_states, labor_matrix, state_own
         if r['owner_pv']!=values[code]:raise ValueError('initial resident PV must equal supplied initial-state valuation')
     def bounded(value):return _exact(value,'evolving distribution result',RESULT_BITS)
     n=len(canonical);distribution={(tuple(codes),initial_profile):F(1)};decision_cache={}
-    for _ in range(ticks):
+    for tick in range(ticks):
+        values=schedule[tick]
+        decision_cache={}
         following={}
         for (current,profile),weight in distribution.items():
             if current not in decision_cache:
@@ -73,6 +85,7 @@ def _evolving_engine(residents, *, initial_labor_states, labor_matrix, state_own
                         following[state]=bounded(following.get(state,F(0))+probability)
         distribution=following
         if sum(distribution.values())!=1:raise ValueError('probability conservation failed')
+    values=schedule[-1]
     occupancy={i:F(0) for i in range(min(n,destination_capacity)+1)};moved=[F(0)]*n
     remaining_counts=[F(0),F(0)];current_pv=[F(0),F(0)];states=[]
     for (codes,profile),probability in sorted(distribution.items()):
@@ -87,7 +100,7 @@ def _evolving_engine(residents, *, initial_labor_states, labor_matrix, state_own
                 current_pv[r['owner']]=bounded(current_pv[r['owner']]+bounded(probability*values[codes[i]]))
     expected_occupancy=bounded(sum((i*p for i,p in occupancy.items()),F(0)))
     if sum(remaining_counts)+expected_occupancy!=n or sum(moved)!=expected_occupancy:raise ValueError('expected resident conservation failed')
-    inputs=dict(residents=validated['inputs']['residents'],initial_labor_states=initial_labor_states,labor_matrix=matrix,state_owner_values=values,
+    inputs=dict(residents=validated['inputs']['residents'],initial_labor_states=initial_labor_states,labor_matrix=matrix,state_owner_values=schedule[0],
         destination_capacity=destination_capacity,gains_per_resident=tuple(gains_per_resident),epsilon=epsilon,initial_profile=initial_profile,ticks=ticks)
     return _jsonable(dict(schema='institutional-lab/evolving-labor-exit/v1',inputs=inputs,input_sha256=_hash(inputs),
         canonical_resident_ids=[r['id'] for r in canonical],states=states,probability_mass=sum(distribution.values()),
