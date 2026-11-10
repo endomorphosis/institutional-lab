@@ -132,6 +132,14 @@ equilibria are retained. These are synthetic one-period outcomes, not estimated
 migration, mixed-equilibrium selection, causal regime rankings or new empirical
 validation.
 
+The separate [complete mixed-policy solver](docs/POLICY_MIXED_EQUILIBRIA.md)
+retains every independent mixed and pure Nash equilibrium, including degenerate
+continua. The reciprocal example also has a mixed equilibrium with each ruler
+extracting with probability 1/3; at zero financial exposure and private bias,
+every probability pair is an equilibrium. These are conditional expected-utility
+solutions, not selection rules, observed frequencies, dynamic stability or new
+empirical evidence. Existing pure-only reports remain unchanged.
+
 ## Ruler-preference frontier (0.24)
 
 The [exact preference model](docs/RULER_PREFERENCE_FRONTIER.md) extends exit discipline with the decision-maker's financial exposure, separate private/social/competitive benefits and governance penalties. A [Lean module](docs/BIASED_RULER_FORMAL_SCOPE.md) proves conditional thresholds, bounded-preference guarantees, finite-deterrence limits and exit-feedback reversal. These are two-action incentive results, not a proof that every monarchy fails or a full repeated-game equilibrium analysis.

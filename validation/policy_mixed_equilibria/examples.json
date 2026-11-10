@@ -1,0 +1,1306 @@
+{
+  "schema": "institutional-lab/policy-mixed-equilibria-examples/v1",
+  "evaluation_role": "synthetic_conditional_model_examples_no_empirical_inputs",
+  "bilateral_scenarios": {
+    "reciprocal_coordination": {
+      "continuation_input_sha256": "81a3fef81101fd5aa7ad1f8dd09c8053b40f22e0075387d6ef2912946906e97c",
+      "nash_set": {
+        "schema": "institutional-lab/two-policy-nash-set/v1",
+        "payoffs": {
+          "RR": [
+            "4",
+            "4"
+          ],
+          "RX": [
+            "5",
+            "3"
+          ],
+          "XR": [
+            "3",
+            "5"
+          ],
+          "XX": [
+            "7",
+            "7"
+          ]
+        },
+        "payoff_sha256": "e4b889f086634cd4b4c7a85217864b959668151affb8f33fd9438fd113adf136",
+        "deviation_endpoints": [
+          {
+            "against_R": "-1",
+            "against_X": "2"
+          },
+          {
+            "against_R": "-1",
+            "against_X": "2"
+          }
+        ],
+        "equilibrium_cells": [
+          {
+            "supports": [
+              [
+                "R"
+              ],
+              [
+                "R"
+              ]
+            ],
+            "extraction_probability_intervals": [
+              {
+                "lower": "0",
+                "upper": "0",
+                "lower_closed": true,
+                "upper_closed": true
+              },
+              {
+                "lower": "0",
+                "upper": "0",
+                "lower_closed": true,
+                "upper_closed": true
+              }
+            ],
+            "dimension": 0,
+            "point_outcome": {
+              "extraction_probabilities": [
+                "0",
+                "0"
+              ],
+              "profile_probabilities": {
+                "RR": "1",
+                "RX": "0",
+                "XR": "0",
+                "XX": "0"
+              },
+              "expected_owner_payoffs": [
+                "4",
+                "4"
+              ]
+            }
+          },
+          {
+            "supports": [
+              [
+                "X"
+              ],
+              [
+                "X"
+              ]
+            ],
+            "extraction_probability_intervals": [
+              {
+                "lower": "1",
+                "upper": "1",
+                "lower_closed": true,
+                "upper_closed": true
+              },
+              {
+                "lower": "1",
+                "upper": "1",
+                "lower_closed": true,
+                "upper_closed": true
+              }
+            ],
+            "dimension": 0,
+            "point_outcome": {
+              "extraction_probabilities": [
+                "1",
+                "1"
+              ],
+              "profile_probabilities": {
+                "RR": "0",
+                "RX": "0",
+                "XR": "0",
+                "XX": "1"
+              },
+              "expected_owner_payoffs": [
+                "7",
+                "7"
+              ]
+            }
+          },
+          {
+            "supports": [
+              [
+                "R",
+                "X"
+              ],
+              [
+                "R",
+                "X"
+              ]
+            ],
+            "extraction_probability_intervals": [
+              {
+                "lower": "1/3",
+                "upper": "1/3",
+                "lower_closed": true,
+                "upper_closed": true
+              },
+              {
+                "lower": "1/3",
+                "upper": "1/3",
+                "lower_closed": true,
+                "upper_closed": true
+              }
+            ],
+            "dimension": 0,
+            "point_outcome": {
+              "extraction_probabilities": [
+                "1/3",
+                "1/3"
+              ],
+              "profile_probabilities": {
+                "RR": "4/9",
+                "RX": "2/9",
+                "XR": "2/9",
+                "XX": "1/9"
+              },
+              "expected_owner_payoffs": [
+                "13/3",
+                "13/3"
+              ]
+            }
+          }
+        ],
+        "pure_nash_profiles": [
+          "RR",
+          "XX"
+        ],
+        "has_continuum": false,
+        "representation": "Union of disjoint Cartesian support cells; endpoints have explicit inclusion flags.",
+        "assumptions": [
+          "Two simultaneous policies R or X, independent ruler randomization and expected cardinal utility.",
+          "Residents observe realized policies before the bilateral movement continuation, if that model supplies the payoffs."
+        ],
+        "limitations": [
+          "All pure and mixed Nash equilibria are represented; no selection, coordination, correlated equilibrium, dynamic stability or ESS is established.",
+          "Positive-dimensional cells are continua, not single equilibria. Cell counts and mixing probabilities are not empirical frequencies or uncertainty intervals.",
+          "Exact Python arithmetic is not a Lean theorem, empirical evidence, causal institutional ranking or integrated-engine refinement."
+        ],
+        "whole_society_validated": false
+      }
+    },
+    "valuable_incoming_residents": {
+      "continuation_input_sha256": "53192669f0eb11b65bf3939118f0c564906f0b4e1f0fbd05f0cf66a8401ad1ec",
+      "nash_set": {
+        "schema": "institutional-lab/two-policy-nash-set/v1",
+        "payoffs": {
+          "RR": [
+            "4",
+            "4"
+          ],
+          "RX": [
+            "8",
+            "3"
+          ],
+          "XR": [
+            "3",
+            "8"
+          ],
+          "XX": [
+            "7",
+            "7"
+          ]
+        },
+        "payoff_sha256": "759ebe075bc92200613fb9851b1fc928fcae170f0c363c2842cdc9860ba95610",
+        "deviation_endpoints": [
+          {
+            "against_R": "-1",
+            "against_X": "-1"
+          },
+          {
+            "against_R": "-1",
+            "against_X": "-1"
+          }
+        ],
+        "equilibrium_cells": [
+          {
+            "supports": [
+              [
+                "R"
+              ],
+              [
+                "R"
+              ]
+            ],
+            "extraction_probability_intervals": [
+              {
+                "lower": "0",
+                "upper": "0",
+                "lower_closed": true,
+                "upper_closed": true
+              },
+              {
+                "lower": "0",
+                "upper": "0",
+                "lower_closed": true,
+                "upper_closed": true
+              }
+            ],
+            "dimension": 0,
+            "point_outcome": {
+              "extraction_probabilities": [
+                "0",
+                "0"
+              ],
+              "profile_probabilities": {
+                "RR": "1",
+                "RX": "0",
+                "XR": "0",
+                "XX": "0"
+              },
+              "expected_owner_payoffs": [
+                "4",
+                "4"
+              ]
+            }
+          }
+        ],
+        "pure_nash_profiles": [
+          "RR"
+        ],
+        "has_continuum": false,
+        "representation": "Union of disjoint Cartesian support cells; endpoints have explicit inclusion flags.",
+        "assumptions": [
+          "Two simultaneous policies R or X, independent ruler randomization and expected cardinal utility.",
+          "Residents observe realized policies before the bilateral movement continuation, if that model supplies the payoffs."
+        ],
+        "limitations": [
+          "All pure and mixed Nash equilibria are represented; no selection, coordination, correlated equilibrium, dynamic stability or ESS is established.",
+          "Positive-dimensional cells are continua, not single equilibria. Cell counts and mixing probabilities are not empirical frequencies or uncertainty intervals.",
+          "Exact Python arithmetic is not a Lean theorem, empirical evidence, causal institutional ranking or integrated-engine refinement."
+        ],
+        "whole_society_validated": false
+      }
+    },
+    "closed_admission": {
+      "continuation_input_sha256": "62e8a7239646261f6180768d34be939efd8ca5316488ac7dff705dba605bbd47",
+      "nash_set": {
+        "schema": "institutional-lab/two-policy-nash-set/v1",
+        "payoffs": {
+          "RR": [
+            "4",
+            "4"
+          ],
+          "RX": [
+            "4",
+            "7"
+          ],
+          "XR": [
+            "7",
+            "4"
+          ],
+          "XX": [
+            "7",
+            "7"
+          ]
+        },
+        "payoff_sha256": "f66e03f7d398435150ea3cbd43547f5489ce2ee6b7873eb0ff4f55873d07bd59",
+        "deviation_endpoints": [
+          {
+            "against_R": "3",
+            "against_X": "3"
+          },
+          {
+            "against_R": "3",
+            "against_X": "3"
+          }
+        ],
+        "equilibrium_cells": [
+          {
+            "supports": [
+              [
+                "X"
+              ],
+              [
+                "X"
+              ]
+            ],
+            "extraction_probability_intervals": [
+              {
+                "lower": "1",
+                "upper": "1",
+                "lower_closed": true,
+                "upper_closed": true
+              },
+              {
+                "lower": "1",
+                "upper": "1",
+                "lower_closed": true,
+                "upper_closed": true
+              }
+            ],
+            "dimension": 0,
+            "point_outcome": {
+              "extraction_probabilities": [
+                "1",
+                "1"
+              ],
+              "profile_probabilities": {
+                "RR": "0",
+                "RX": "0",
+                "XR": "0",
+                "XX": "1"
+              },
+              "expected_owner_payoffs": [
+                "7",
+                "7"
+              ]
+            }
+          }
+        ],
+        "pure_nash_profiles": [
+          "XX"
+        ],
+        "has_continuum": false,
+        "representation": "Union of disjoint Cartesian support cells; endpoints have explicit inclusion flags.",
+        "assumptions": [
+          "Two simultaneous policies R or X, independent ruler randomization and expected cardinal utility.",
+          "Residents observe realized policies before the bilateral movement continuation, if that model supplies the payoffs."
+        ],
+        "limitations": [
+          "All pure and mixed Nash equilibria are represented; no selection, coordination, correlated equilibrium, dynamic stability or ESS is established.",
+          "Positive-dimensional cells are continua, not single equilibria. Cell counts and mixing probabilities are not empirical frequencies or uncertainty intervals.",
+          "Exact Python arithmetic is not a Lean theorem, empirical evidence, causal institutional ranking or integrated-engine refinement."
+        ],
+        "whole_society_validated": false
+      }
+    },
+    "private_extraction_bias": {
+      "continuation_input_sha256": "9a6ac80df08623495dc4891d14de23925987f080a01c4f1bb6517cd5afac8d89",
+      "nash_set": {
+        "schema": "institutional-lab/two-policy-nash-set/v1",
+        "payoffs": {
+          "RR": [
+            "4",
+            "4"
+          ],
+          "RX": [
+            "5",
+            "7"
+          ],
+          "XR": [
+            "7",
+            "5"
+          ],
+          "XX": [
+            "11",
+            "11"
+          ]
+        },
+        "payoff_sha256": "0836617ba6de44b8d6152ec41dd1df131c7525291a51bddc216057b7ccb5c9b4",
+        "deviation_endpoints": [
+          {
+            "against_R": "3",
+            "against_X": "6"
+          },
+          {
+            "against_R": "3",
+            "against_X": "6"
+          }
+        ],
+        "equilibrium_cells": [
+          {
+            "supports": [
+              [
+                "X"
+              ],
+              [
+                "X"
+              ]
+            ],
+            "extraction_probability_intervals": [
+              {
+                "lower": "1",
+                "upper": "1",
+                "lower_closed": true,
+                "upper_closed": true
+              },
+              {
+                "lower": "1",
+                "upper": "1",
+                "lower_closed": true,
+                "upper_closed": true
+              }
+            ],
+            "dimension": 0,
+            "point_outcome": {
+              "extraction_probabilities": [
+                "1",
+                "1"
+              ],
+              "profile_probabilities": {
+                "RR": "0",
+                "RX": "0",
+                "XR": "0",
+                "XX": "1"
+              },
+              "expected_owner_payoffs": [
+                "11",
+                "11"
+              ]
+            }
+          }
+        ],
+        "pure_nash_profiles": [
+          "XX"
+        ],
+        "has_continuum": false,
+        "representation": "Union of disjoint Cartesian support cells; endpoints have explicit inclusion flags.",
+        "assumptions": [
+          "Two simultaneous policies R or X, independent ruler randomization and expected cardinal utility.",
+          "Residents observe realized policies before the bilateral movement continuation, if that model supplies the payoffs."
+        ],
+        "limitations": [
+          "All pure and mixed Nash equilibria are represented; no selection, coordination, correlated equilibrium, dynamic stability or ESS is established.",
+          "Positive-dimensional cells are continua, not single equilibria. Cell counts and mixing probabilities are not empirical frequencies or uncertainty intervals.",
+          "Exact Python arithmetic is not a Lean theorem, empirical evidence, causal institutional ranking or integrated-engine refinement."
+        ],
+        "whole_society_validated": false
+      }
+    },
+    "fractional_residual_exposure": {
+      "continuation_input_sha256": "b7a4750500a39db9fe54d56bb380c65b4d6c0e698079c1264ba92b3eda311dcb",
+      "nash_set": {
+        "schema": "institutional-lab/two-policy-nash-set/v1",
+        "payoffs": {
+          "RR": [
+            "2",
+            "2"
+          ],
+          "RX": [
+            "5/2",
+            "3/2"
+          ],
+          "XR": [
+            "3/2",
+            "5/2"
+          ],
+          "XX": [
+            "7/2",
+            "7/2"
+          ]
+        },
+        "payoff_sha256": "58c34f5384ead9139c6479d364721df3d29e351c6c293d8b565b5d407ce9fd1f",
+        "deviation_endpoints": [
+          {
+            "against_R": "-1/2",
+            "against_X": "1"
+          },
+          {
+            "against_R": "-1/2",
+            "against_X": "1"
+          }
+        ],
+        "equilibrium_cells": [
+          {
+            "supports": [
+              [
+                "R"
+              ],
+              [
+                "R"
+              ]
+            ],
+            "extraction_probability_intervals": [
+              {
+                "lower": "0",
+                "upper": "0",
+                "lower_closed": true,
+                "upper_closed": true
+              },
+              {
+                "lower": "0",
+                "upper": "0",
+                "lower_closed": true,
+                "upper_closed": true
+              }
+            ],
+            "dimension": 0,
+            "point_outcome": {
+              "extraction_probabilities": [
+                "0",
+                "0"
+              ],
+              "profile_probabilities": {
+                "RR": "1",
+                "RX": "0",
+                "XR": "0",
+                "XX": "0"
+              },
+              "expected_owner_payoffs": [
+                "2",
+                "2"
+              ]
+            }
+          },
+          {
+            "supports": [
+              [
+                "X"
+              ],
+              [
+                "X"
+              ]
+            ],
+            "extraction_probability_intervals": [
+              {
+                "lower": "1",
+                "upper": "1",
+                "lower_closed": true,
+                "upper_closed": true
+              },
+              {
+                "lower": "1",
+                "upper": "1",
+                "lower_closed": true,
+                "upper_closed": true
+              }
+            ],
+            "dimension": 0,
+            "point_outcome": {
+              "extraction_probabilities": [
+                "1",
+                "1"
+              ],
+              "profile_probabilities": {
+                "RR": "0",
+                "RX": "0",
+                "XR": "0",
+                "XX": "1"
+              },
+              "expected_owner_payoffs": [
+                "7/2",
+                "7/2"
+              ]
+            }
+          },
+          {
+            "supports": [
+              [
+                "R",
+                "X"
+              ],
+              [
+                "R",
+                "X"
+              ]
+            ],
+            "extraction_probability_intervals": [
+              {
+                "lower": "1/3",
+                "upper": "1/3",
+                "lower_closed": true,
+                "upper_closed": true
+              },
+              {
+                "lower": "1/3",
+                "upper": "1/3",
+                "lower_closed": true,
+                "upper_closed": true
+              }
+            ],
+            "dimension": 0,
+            "point_outcome": {
+              "extraction_probabilities": [
+                "1/3",
+                "1/3"
+              ],
+              "profile_probabilities": {
+                "RR": "4/9",
+                "RX": "2/9",
+                "XR": "2/9",
+                "XX": "1/9"
+              },
+              "expected_owner_payoffs": [
+                "13/6",
+                "13/6"
+              ]
+            }
+          }
+        ],
+        "pure_nash_profiles": [
+          "RR",
+          "XX"
+        ],
+        "has_continuum": false,
+        "representation": "Union of disjoint Cartesian support cells; endpoints have explicit inclusion flags.",
+        "assumptions": [
+          "Two simultaneous policies R or X, independent ruler randomization and expected cardinal utility.",
+          "Residents observe realized policies before the bilateral movement continuation, if that model supplies the payoffs."
+        ],
+        "limitations": [
+          "All pure and mixed Nash equilibria are represented; no selection, coordination, correlated equilibrium, dynamic stability or ESS is established.",
+          "Positive-dimensional cells are continua, not single equilibria. Cell counts and mixing probabilities are not empirical frequencies or uncertainty intervals.",
+          "Exact Python arithmetic is not a Lean theorem, empirical evidence, causal institutional ranking or integrated-engine refinement."
+        ],
+        "whole_society_validated": false
+      }
+    },
+    "zero_exposure_and_no_private_bias": {
+      "continuation_input_sha256": "36f60cb0916260c21693a02469d7d1c6bd20178af2136393f3f12358c40c6ba9",
+      "nash_set": {
+        "schema": "institutional-lab/two-policy-nash-set/v1",
+        "payoffs": {
+          "RR": [
+            "0",
+            "0"
+          ],
+          "RX": [
+            "0",
+            "0"
+          ],
+          "XR": [
+            "0",
+            "0"
+          ],
+          "XX": [
+            "0",
+            "0"
+          ]
+        },
+        "payoff_sha256": "9617f5ab1e9444e7f22edef9418ed9f4610993476bb14fc0a9bdd25d2b4f84ea",
+        "deviation_endpoints": [
+          {
+            "against_R": "0",
+            "against_X": "0"
+          },
+          {
+            "against_R": "0",
+            "against_X": "0"
+          }
+        ],
+        "equilibrium_cells": [
+          {
+            "supports": [
+              [
+                "R"
+              ],
+              [
+                "R"
+              ]
+            ],
+            "extraction_probability_intervals": [
+              {
+                "lower": "0",
+                "upper": "0",
+                "lower_closed": true,
+                "upper_closed": true
+              },
+              {
+                "lower": "0",
+                "upper": "0",
+                "lower_closed": true,
+                "upper_closed": true
+              }
+            ],
+            "dimension": 0,
+            "point_outcome": {
+              "extraction_probabilities": [
+                "0",
+                "0"
+              ],
+              "profile_probabilities": {
+                "RR": "1",
+                "RX": "0",
+                "XR": "0",
+                "XX": "0"
+              },
+              "expected_owner_payoffs": [
+                "0",
+                "0"
+              ]
+            }
+          },
+          {
+            "supports": [
+              [
+                "R"
+              ],
+              [
+                "X"
+              ]
+            ],
+            "extraction_probability_intervals": [
+              {
+                "lower": "0",
+                "upper": "0",
+                "lower_closed": true,
+                "upper_closed": true
+              },
+              {
+                "lower": "1",
+                "upper": "1",
+                "lower_closed": true,
+                "upper_closed": true
+              }
+            ],
+            "dimension": 0,
+            "point_outcome": {
+              "extraction_probabilities": [
+                "0",
+                "1"
+              ],
+              "profile_probabilities": {
+                "RR": "0",
+                "RX": "1",
+                "XR": "0",
+                "XX": "0"
+              },
+              "expected_owner_payoffs": [
+                "0",
+                "0"
+              ]
+            }
+          },
+          {
+            "supports": [
+              [
+                "R"
+              ],
+              [
+                "R",
+                "X"
+              ]
+            ],
+            "extraction_probability_intervals": [
+              {
+                "lower": "0",
+                "upper": "0",
+                "lower_closed": true,
+                "upper_closed": true
+              },
+              {
+                "lower": "0",
+                "upper": "1",
+                "lower_closed": false,
+                "upper_closed": false
+              }
+            ],
+            "dimension": 1
+          },
+          {
+            "supports": [
+              [
+                "X"
+              ],
+              [
+                "R"
+              ]
+            ],
+            "extraction_probability_intervals": [
+              {
+                "lower": "1",
+                "upper": "1",
+                "lower_closed": true,
+                "upper_closed": true
+              },
+              {
+                "lower": "0",
+                "upper": "0",
+                "lower_closed": true,
+                "upper_closed": true
+              }
+            ],
+            "dimension": 0,
+            "point_outcome": {
+              "extraction_probabilities": [
+                "1",
+                "0"
+              ],
+              "profile_probabilities": {
+                "RR": "0",
+                "RX": "0",
+                "XR": "1",
+                "XX": "0"
+              },
+              "expected_owner_payoffs": [
+                "0",
+                "0"
+              ]
+            }
+          },
+          {
+            "supports": [
+              [
+                "X"
+              ],
+              [
+                "X"
+              ]
+            ],
+            "extraction_probability_intervals": [
+              {
+                "lower": "1",
+                "upper": "1",
+                "lower_closed": true,
+                "upper_closed": true
+              },
+              {
+                "lower": "1",
+                "upper": "1",
+                "lower_closed": true,
+                "upper_closed": true
+              }
+            ],
+            "dimension": 0,
+            "point_outcome": {
+              "extraction_probabilities": [
+                "1",
+                "1"
+              ],
+              "profile_probabilities": {
+                "RR": "0",
+                "RX": "0",
+                "XR": "0",
+                "XX": "1"
+              },
+              "expected_owner_payoffs": [
+                "0",
+                "0"
+              ]
+            }
+          },
+          {
+            "supports": [
+              [
+                "X"
+              ],
+              [
+                "R",
+                "X"
+              ]
+            ],
+            "extraction_probability_intervals": [
+              {
+                "lower": "1",
+                "upper": "1",
+                "lower_closed": true,
+                "upper_closed": true
+              },
+              {
+                "lower": "0",
+                "upper": "1",
+                "lower_closed": false,
+                "upper_closed": false
+              }
+            ],
+            "dimension": 1
+          },
+          {
+            "supports": [
+              [
+                "R",
+                "X"
+              ],
+              [
+                "R"
+              ]
+            ],
+            "extraction_probability_intervals": [
+              {
+                "lower": "0",
+                "upper": "1",
+                "lower_closed": false,
+                "upper_closed": false
+              },
+              {
+                "lower": "0",
+                "upper": "0",
+                "lower_closed": true,
+                "upper_closed": true
+              }
+            ],
+            "dimension": 1
+          },
+          {
+            "supports": [
+              [
+                "R",
+                "X"
+              ],
+              [
+                "X"
+              ]
+            ],
+            "extraction_probability_intervals": [
+              {
+                "lower": "0",
+                "upper": "1",
+                "lower_closed": false,
+                "upper_closed": false
+              },
+              {
+                "lower": "1",
+                "upper": "1",
+                "lower_closed": true,
+                "upper_closed": true
+              }
+            ],
+            "dimension": 1
+          },
+          {
+            "supports": [
+              [
+                "R",
+                "X"
+              ],
+              [
+                "R",
+                "X"
+              ]
+            ],
+            "extraction_probability_intervals": [
+              {
+                "lower": "0",
+                "upper": "1",
+                "lower_closed": false,
+                "upper_closed": false
+              },
+              {
+                "lower": "0",
+                "upper": "1",
+                "lower_closed": false,
+                "upper_closed": false
+              }
+            ],
+            "dimension": 2
+          }
+        ],
+        "pure_nash_profiles": [
+          "RR",
+          "RX",
+          "XR",
+          "XX"
+        ],
+        "has_continuum": true,
+        "representation": "Union of disjoint Cartesian support cells; endpoints have explicit inclusion flags.",
+        "assumptions": [
+          "Two simultaneous policies R or X, independent ruler randomization and expected cardinal utility.",
+          "Residents observe realized policies before the bilateral movement continuation, if that model supplies the payoffs."
+        ],
+        "limitations": [
+          "All pure and mixed Nash equilibria are represented; no selection, coordination, correlated equilibrium, dynamic stability or ESS is established.",
+          "Positive-dimensional cells are continua, not single equilibria. Cell counts and mixing probabilities are not empirical frequencies or uncertainty intervals.",
+          "Exact Python arithmetic is not a Lean theorem, empirical evidence, causal institutional ranking or integrated-engine refinement."
+        ],
+        "whole_society_validated": false
+      }
+    }
+  },
+  "algebraic_controls": {
+    "matching_pennies": {
+      "schema": "institutional-lab/two-policy-nash-set/v1",
+      "payoffs": {
+        "RR": [
+          "1",
+          "-1"
+        ],
+        "RX": [
+          "-1",
+          "1"
+        ],
+        "XR": [
+          "-1",
+          "1"
+        ],
+        "XX": [
+          "1",
+          "-1"
+        ]
+      },
+      "payoff_sha256": "6d8e3019695a9227585d768275f0e974faa661c6883a66afb0b91ee53ad643fe",
+      "deviation_endpoints": [
+        {
+          "against_R": "-2",
+          "against_X": "2"
+        },
+        {
+          "against_R": "2",
+          "against_X": "-2"
+        }
+      ],
+      "equilibrium_cells": [
+        {
+          "supports": [
+            [
+              "R",
+              "X"
+            ],
+            [
+              "R",
+              "X"
+            ]
+          ],
+          "extraction_probability_intervals": [
+            {
+              "lower": "1/2",
+              "upper": "1/2",
+              "lower_closed": true,
+              "upper_closed": true
+            },
+            {
+              "lower": "1/2",
+              "upper": "1/2",
+              "lower_closed": true,
+              "upper_closed": true
+            }
+          ],
+          "dimension": 0,
+          "point_outcome": {
+            "extraction_probabilities": [
+              "1/2",
+              "1/2"
+            ],
+            "profile_probabilities": {
+              "RR": "1/4",
+              "RX": "1/4",
+              "XR": "1/4",
+              "XX": "1/4"
+            },
+            "expected_owner_payoffs": [
+              "0",
+              "0"
+            ]
+          }
+        }
+      ],
+      "pure_nash_profiles": [],
+      "has_continuum": false,
+      "representation": "Union of disjoint Cartesian support cells; endpoints have explicit inclusion flags.",
+      "assumptions": [
+        "Two simultaneous policies R or X, independent ruler randomization and expected cardinal utility.",
+        "Residents observe realized policies before the bilateral movement continuation, if that model supplies the payoffs."
+      ],
+      "limitations": [
+        "All pure and mixed Nash equilibria are represented; no selection, coordination, correlated equilibrium, dynamic stability or ESS is established.",
+        "Positive-dimensional cells are continua, not single equilibria. Cell counts and mixing probabilities are not empirical frequencies or uncertainty intervals.",
+        "Exact Python arithmetic is not a Lean theorem, empirical evidence, causal institutional ranking or integrated-engine refinement."
+      ],
+      "whole_society_validated": false
+    },
+    "boundary_continuum": {
+      "schema": "institutional-lab/two-policy-nash-set/v1",
+      "payoffs": {
+        "RR": [
+          "0",
+          "0"
+        ],
+        "RX": [
+          "0",
+          "0"
+        ],
+        "XR": [
+          "-1",
+          "0"
+        ],
+        "XX": [
+          "1",
+          "0"
+        ]
+      },
+      "payoff_sha256": "1ab651ecabcb3f415586490539c16ef9da7d56304638311c841a628f2043e349",
+      "deviation_endpoints": [
+        {
+          "against_R": "-1",
+          "against_X": "1"
+        },
+        {
+          "against_R": "0",
+          "against_X": "0"
+        }
+      ],
+      "equilibrium_cells": [
+        {
+          "supports": [
+            [
+              "R"
+            ],
+            [
+              "R"
+            ]
+          ],
+          "extraction_probability_intervals": [
+            {
+              "lower": "0",
+              "upper": "0",
+              "lower_closed": true,
+              "upper_closed": true
+            },
+            {
+              "lower": "0",
+              "upper": "0",
+              "lower_closed": true,
+              "upper_closed": true
+            }
+          ],
+          "dimension": 0,
+          "point_outcome": {
+            "extraction_probabilities": [
+              "0",
+              "0"
+            ],
+            "profile_probabilities": {
+              "RR": "1",
+              "RX": "0",
+              "XR": "0",
+              "XX": "0"
+            },
+            "expected_owner_payoffs": [
+              "0",
+              "0"
+            ]
+          }
+        },
+        {
+          "supports": [
+            [
+              "R"
+            ],
+            [
+              "R",
+              "X"
+            ]
+          ],
+          "extraction_probability_intervals": [
+            {
+              "lower": "0",
+              "upper": "0",
+              "lower_closed": true,
+              "upper_closed": true
+            },
+            {
+              "lower": "0",
+              "upper": "1/2",
+              "lower_closed": false,
+              "upper_closed": true
+            }
+          ],
+          "dimension": 1
+        },
+        {
+          "supports": [
+            [
+              "X"
+            ],
+            [
+              "X"
+            ]
+          ],
+          "extraction_probability_intervals": [
+            {
+              "lower": "1",
+              "upper": "1",
+              "lower_closed": true,
+              "upper_closed": true
+            },
+            {
+              "lower": "1",
+              "upper": "1",
+              "lower_closed": true,
+              "upper_closed": true
+            }
+          ],
+          "dimension": 0,
+          "point_outcome": {
+            "extraction_probabilities": [
+              "1",
+              "1"
+            ],
+            "profile_probabilities": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "0",
+              "XX": "1"
+            },
+            "expected_owner_payoffs": [
+              "1",
+              "0"
+            ]
+          }
+        },
+        {
+          "supports": [
+            [
+              "X"
+            ],
+            [
+              "R",
+              "X"
+            ]
+          ],
+          "extraction_probability_intervals": [
+            {
+              "lower": "1",
+              "upper": "1",
+              "lower_closed": true,
+              "upper_closed": true
+            },
+            {
+              "lower": "1/2",
+              "upper": "1",
+              "lower_closed": true,
+              "upper_closed": false
+            }
+          ],
+          "dimension": 1
+        },
+        {
+          "supports": [
+            [
+              "R",
+              "X"
+            ],
+            [
+              "R",
+              "X"
+            ]
+          ],
+          "extraction_probability_intervals": [
+            {
+              "lower": "0",
+              "upper": "1",
+              "lower_closed": false,
+              "upper_closed": false
+            },
+            {
+              "lower": "1/2",
+              "upper": "1/2",
+              "lower_closed": true,
+              "upper_closed": true
+            }
+          ],
+          "dimension": 1
+        }
+      ],
+      "pure_nash_profiles": [
+        "RR",
+        "XX"
+      ],
+      "has_continuum": true,
+      "representation": "Union of disjoint Cartesian support cells; endpoints have explicit inclusion flags.",
+      "assumptions": [
+        "Two simultaneous policies R or X, independent ruler randomization and expected cardinal utility.",
+        "Residents observe realized policies before the bilateral movement continuation, if that model supplies the payoffs."
+      ],
+      "limitations": [
+        "All pure and mixed Nash equilibria are represented; no selection, coordination, correlated equilibrium, dynamic stability or ESS is established.",
+        "Positive-dimensional cells are continua, not single equilibria. Cell counts and mixing probabilities are not empirical frequencies or uncertainty intervals.",
+        "Exact Python arithmetic is not a Lean theorem, empirical evidence, causal institutional ranking or integrated-engine refinement."
+      ],
+      "whole_society_validated": false
+    }
+  },
+  "empirical_data_used": false,
+  "preferences_estimated": false,
+  "equilibrium_selected": false,
+  "causal_institutional_ranking_established": false,
+  "whole_society_validated": false,
+  "limitations": [
+    "The six bilateral scenarios are unchanged constructed examples; controls are abstract payoff tables, not additional observed or calibrated jurisdictions.",
+    "All independent mixed and pure Nash equilibria are represented. Cells can be continua; neither cell counts nor mixing probabilities are observed frequencies.",
+    "Rulers maximize expected cardinal payoff. Residents respond after the realized policies, not to averaged utilities before uncertainty resolves.",
+    "Content hashes identify normalized inputs, not authentication, preregistration, executable identity or prospective evidence.",
+    "No selection, dynamic stability, ESS, causal regime comparison, new Lean theorem or whole-society validation is established."
+  ]
+}
