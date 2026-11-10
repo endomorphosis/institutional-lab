@@ -157,6 +157,15 @@ lucrative punishment can reward deviation. This is an explicitly reset episode
 game with public perfect monitoring, not persistent resident/fiscal dynamics,
 empirical evidence, equilibrium selection or a new Lean theorem.
 
+
+The separate [public-signal extension](docs/POLICY_PUBLIC_SIGNAL.md) allows false
+alarms and missed deviations. In the same constructed extraction plan, a 1/10
+false-alarm probability and 4/5 deviation-alarm probability raise the patience
+threshold from 1/4 to 1/3; weaker but still informative monitoring can make the
+plan infeasible at every allowed discount. Positive false alarms also cause
+almost-sure eventual reversion under obedience. Monitoring rates are stipulated,
+not estimated, and all candidate plans remain visible without selection.
+
 ## Ruler-preference frontier (0.24)
 
 The [exact preference model](docs/RULER_PREFERENCE_FRONTIER.md) extends exit discipline with the decision-maker's financial exposure, separate private/social/competitive benefits and governance penalties. A [Lean module](docs/BIASED_RULER_FORMAL_SCOPE.md) proves conditional thresholds, bounded-preference guarantees, finite-deterrence limits and exit-feedback reversal. These are two-action incentive results, not a proof that every monarchy fails or a full repeated-game equilibrium analysis.
