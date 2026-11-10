@@ -1,0 +1,2841 @@
+{
+  "schema": "institutional-lab/repeated-policy-plan-examples/v1",
+  "evaluation_role": "synthetic_conditional_model_examples_no_empirical_inputs",
+  "bilateral_scenarios": {
+    "reciprocal_coordination": {
+      "continuation_input_sha256": "81a3fef81101fd5aa7ad1f8dd09c8053b40f22e0075387d6ef2912946906e97c",
+      "repeated_game": {
+        "schema": "institutional-lab/repeated-policy-plans/v1",
+        "payoffs": {
+          "RR": [
+            "4",
+            "4"
+          ],
+          "RX": [
+            "5",
+            "3"
+          ],
+          "XR": [
+            "3",
+            "5"
+          ],
+          "XX": [
+            "7",
+            "7"
+          ]
+        },
+        "payoff_sha256": "e4b889f086634cd4b4c7a85217864b959668151affb8f33fd9438fd113adf136",
+        "pure_nash_punishment_profiles": [
+          "RR",
+          "XX"
+        ],
+        "plans": [
+          {
+            "target": "RR",
+            "punishment": "RR",
+            "owner_incentive_constraints": [
+              {
+                "owner": 0,
+                "deviation_profile": "XR",
+                "target_stage_payoff": "4",
+                "deviation_stage_payoff": "3",
+                "punishment_stage_payoff": "4",
+                "slack_at_zero": "1",
+                "slack_slope": "-1",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              },
+              {
+                "owner": 1,
+                "deviation_profile": "RX",
+                "target_stage_payoff": "4",
+                "deviation_stage_payoff": "3",
+                "punishment_stage_payoff": "4",
+                "slack_at_zero": "1",
+                "slack_slope": "-1",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              }
+            ],
+            "sustainable_for_some_discount_pair": true,
+            "common_discount_interval": {
+              "lower": "0",
+              "upper": "1",
+              "lower_closed": true,
+              "upper_closed": false
+            },
+            "sustainable_for_some_common_discount": true
+          },
+          {
+            "target": "RR",
+            "punishment": "XX",
+            "owner_incentive_constraints": [
+              {
+                "owner": 0,
+                "deviation_profile": "XR",
+                "target_stage_payoff": "4",
+                "deviation_stage_payoff": "3",
+                "punishment_stage_payoff": "7",
+                "slack_at_zero": "1",
+                "slack_slope": "-4",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1/4",
+                  "lower_closed": true,
+                  "upper_closed": true
+                }
+              },
+              {
+                "owner": 1,
+                "deviation_profile": "RX",
+                "target_stage_payoff": "4",
+                "deviation_stage_payoff": "3",
+                "punishment_stage_payoff": "7",
+                "slack_at_zero": "1",
+                "slack_slope": "-4",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1/4",
+                  "lower_closed": true,
+                  "upper_closed": true
+                }
+              }
+            ],
+            "sustainable_for_some_discount_pair": true,
+            "common_discount_interval": {
+              "lower": "0",
+              "upper": "1/4",
+              "lower_closed": true,
+              "upper_closed": true
+            },
+            "sustainable_for_some_common_discount": true
+          },
+          {
+            "target": "RX",
+            "punishment": "RR",
+            "owner_incentive_constraints": [
+              {
+                "owner": 0,
+                "deviation_profile": "XX",
+                "target_stage_payoff": "5",
+                "deviation_stage_payoff": "7",
+                "punishment_stage_payoff": "4",
+                "slack_at_zero": "-2",
+                "slack_slope": "3",
+                "discount_interval": {
+                  "lower": "2/3",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              },
+              {
+                "owner": 1,
+                "deviation_profile": "RR",
+                "target_stage_payoff": "3",
+                "deviation_stage_payoff": "4",
+                "punishment_stage_payoff": "4",
+                "slack_at_zero": "-1",
+                "slack_slope": "0",
+                "discount_interval": null
+              }
+            ],
+            "sustainable_for_some_discount_pair": false,
+            "common_discount_interval": null,
+            "sustainable_for_some_common_discount": false
+          },
+          {
+            "target": "RX",
+            "punishment": "XX",
+            "owner_incentive_constraints": [
+              {
+                "owner": 0,
+                "deviation_profile": "XX",
+                "target_stage_payoff": "5",
+                "deviation_stage_payoff": "7",
+                "punishment_stage_payoff": "7",
+                "slack_at_zero": "-2",
+                "slack_slope": "0",
+                "discount_interval": null
+              },
+              {
+                "owner": 1,
+                "deviation_profile": "RR",
+                "target_stage_payoff": "3",
+                "deviation_stage_payoff": "4",
+                "punishment_stage_payoff": "7",
+                "slack_at_zero": "-1",
+                "slack_slope": "-3",
+                "discount_interval": null
+              }
+            ],
+            "sustainable_for_some_discount_pair": false,
+            "common_discount_interval": null,
+            "sustainable_for_some_common_discount": false
+          },
+          {
+            "target": "XR",
+            "punishment": "RR",
+            "owner_incentive_constraints": [
+              {
+                "owner": 0,
+                "deviation_profile": "RR",
+                "target_stage_payoff": "3",
+                "deviation_stage_payoff": "4",
+                "punishment_stage_payoff": "4",
+                "slack_at_zero": "-1",
+                "slack_slope": "0",
+                "discount_interval": null
+              },
+              {
+                "owner": 1,
+                "deviation_profile": "XX",
+                "target_stage_payoff": "5",
+                "deviation_stage_payoff": "7",
+                "punishment_stage_payoff": "4",
+                "slack_at_zero": "-2",
+                "slack_slope": "3",
+                "discount_interval": {
+                  "lower": "2/3",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              }
+            ],
+            "sustainable_for_some_discount_pair": false,
+            "common_discount_interval": null,
+            "sustainable_for_some_common_discount": false
+          },
+          {
+            "target": "XR",
+            "punishment": "XX",
+            "owner_incentive_constraints": [
+              {
+                "owner": 0,
+                "deviation_profile": "RR",
+                "target_stage_payoff": "3",
+                "deviation_stage_payoff": "4",
+                "punishment_stage_payoff": "7",
+                "slack_at_zero": "-1",
+                "slack_slope": "-3",
+                "discount_interval": null
+              },
+              {
+                "owner": 1,
+                "deviation_profile": "XX",
+                "target_stage_payoff": "5",
+                "deviation_stage_payoff": "7",
+                "punishment_stage_payoff": "7",
+                "slack_at_zero": "-2",
+                "slack_slope": "0",
+                "discount_interval": null
+              }
+            ],
+            "sustainable_for_some_discount_pair": false,
+            "common_discount_interval": null,
+            "sustainable_for_some_common_discount": false
+          },
+          {
+            "target": "XX",
+            "punishment": "RR",
+            "owner_incentive_constraints": [
+              {
+                "owner": 0,
+                "deviation_profile": "RX",
+                "target_stage_payoff": "7",
+                "deviation_stage_payoff": "5",
+                "punishment_stage_payoff": "4",
+                "slack_at_zero": "2",
+                "slack_slope": "1",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              },
+              {
+                "owner": 1,
+                "deviation_profile": "XR",
+                "target_stage_payoff": "7",
+                "deviation_stage_payoff": "5",
+                "punishment_stage_payoff": "4",
+                "slack_at_zero": "2",
+                "slack_slope": "1",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              }
+            ],
+            "sustainable_for_some_discount_pair": true,
+            "common_discount_interval": {
+              "lower": "0",
+              "upper": "1",
+              "lower_closed": true,
+              "upper_closed": false
+            },
+            "sustainable_for_some_common_discount": true
+          },
+          {
+            "target": "XX",
+            "punishment": "XX",
+            "owner_incentive_constraints": [
+              {
+                "owner": 0,
+                "deviation_profile": "RX",
+                "target_stage_payoff": "7",
+                "deviation_stage_payoff": "5",
+                "punishment_stage_payoff": "7",
+                "slack_at_zero": "2",
+                "slack_slope": "-2",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              },
+              {
+                "owner": 1,
+                "deviation_profile": "XR",
+                "target_stage_payoff": "7",
+                "deviation_stage_payoff": "5",
+                "punishment_stage_payoff": "7",
+                "slack_at_zero": "2",
+                "slack_slope": "-2",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              }
+            ],
+            "sustainable_for_some_discount_pair": true,
+            "common_discount_interval": {
+              "lower": "0",
+              "upper": "1",
+              "lower_closed": true,
+              "upper_closed": false
+            },
+            "sustainable_for_some_common_discount": true
+          }
+        ],
+        "plan_family": "Pure constant targets followed forever by a pure stage Nash punishment after any deviation.",
+        "incentive_inequality": "slack_at_zero + discount * slack_slope >= 0, with 0 <= discount < 1.",
+        "assumptions": [
+          "The same two owners and bounded cardinal stage payoffs recur forever; each owner has a fixed geometric discount in [0,1).",
+          "Both actions are perfectly and publicly observed after simultaneous choice; any off-target profile switches the public state permanently to punishment.",
+          "The punishment state is absorbing even after further deviations. Its prescribed profile is a pure stage Nash equilibrium at every history.",
+          "When supplied by the bilateral bridge, the identical resident cohort, origin, resources, quotas and continuation reset exogenously each period; movement does not carry into the next period.",
+          "Bilateral owner payoff scores, including future net PV, are stipulated cardinal episode utilities, not repeated cash receipts or a valuation of the same continuing assets. Inter-episode patience is separate from discounting already inside net PV."
+        ],
+        "limitations": [
+          "These are exact incentive conditions within the specified grim-trigger family, not all subgame-perfect equilibria. No mixed punishment, finite punishment, renegotiation-proofness or coalition-proofness is solved.",
+          "No pure stage Nash means this family is empty, not that the repeated game has no equilibrium. Empty common-discount domains can coexist with feasible heterogeneous discount pairs.",
+          "More patience need not help: a punishment that rewards deviation can impose an upper bound. Discount one is excluded, and weak boundary indifference is permitted.",
+          "No plan, discount factor, monitoring technology, enforcement mechanism or equilibrium-selection rule is estimated or implemented in the integrated engine.",
+          "Exact arithmetic and a one-shot-deviation argument are not a new Lean theorem, empirical evidence, causal institutional ranking or whole-society validation."
+        ],
+        "equilibrium_selected": false,
+        "empirical_data_used": false,
+        "whole_society_validated": false
+      }
+    },
+    "valuable_incoming_residents": {
+      "continuation_input_sha256": "53192669f0eb11b65bf3939118f0c564906f0b4e1f0fbd05f0cf66a8401ad1ec",
+      "repeated_game": {
+        "schema": "institutional-lab/repeated-policy-plans/v1",
+        "payoffs": {
+          "RR": [
+            "4",
+            "4"
+          ],
+          "RX": [
+            "8",
+            "3"
+          ],
+          "XR": [
+            "3",
+            "8"
+          ],
+          "XX": [
+            "7",
+            "7"
+          ]
+        },
+        "payoff_sha256": "759ebe075bc92200613fb9851b1fc928fcae170f0c363c2842cdc9860ba95610",
+        "pure_nash_punishment_profiles": [
+          "RR"
+        ],
+        "plans": [
+          {
+            "target": "RR",
+            "punishment": "RR",
+            "owner_incentive_constraints": [
+              {
+                "owner": 0,
+                "deviation_profile": "XR",
+                "target_stage_payoff": "4",
+                "deviation_stage_payoff": "3",
+                "punishment_stage_payoff": "4",
+                "slack_at_zero": "1",
+                "slack_slope": "-1",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              },
+              {
+                "owner": 1,
+                "deviation_profile": "RX",
+                "target_stage_payoff": "4",
+                "deviation_stage_payoff": "3",
+                "punishment_stage_payoff": "4",
+                "slack_at_zero": "1",
+                "slack_slope": "-1",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              }
+            ],
+            "sustainable_for_some_discount_pair": true,
+            "common_discount_interval": {
+              "lower": "0",
+              "upper": "1",
+              "lower_closed": true,
+              "upper_closed": false
+            },
+            "sustainable_for_some_common_discount": true
+          },
+          {
+            "target": "RX",
+            "punishment": "RR",
+            "owner_incentive_constraints": [
+              {
+                "owner": 0,
+                "deviation_profile": "XX",
+                "target_stage_payoff": "8",
+                "deviation_stage_payoff": "7",
+                "punishment_stage_payoff": "4",
+                "slack_at_zero": "1",
+                "slack_slope": "3",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              },
+              {
+                "owner": 1,
+                "deviation_profile": "RR",
+                "target_stage_payoff": "3",
+                "deviation_stage_payoff": "4",
+                "punishment_stage_payoff": "4",
+                "slack_at_zero": "-1",
+                "slack_slope": "0",
+                "discount_interval": null
+              }
+            ],
+            "sustainable_for_some_discount_pair": false,
+            "common_discount_interval": null,
+            "sustainable_for_some_common_discount": false
+          },
+          {
+            "target": "XR",
+            "punishment": "RR",
+            "owner_incentive_constraints": [
+              {
+                "owner": 0,
+                "deviation_profile": "RR",
+                "target_stage_payoff": "3",
+                "deviation_stage_payoff": "4",
+                "punishment_stage_payoff": "4",
+                "slack_at_zero": "-1",
+                "slack_slope": "0",
+                "discount_interval": null
+              },
+              {
+                "owner": 1,
+                "deviation_profile": "XX",
+                "target_stage_payoff": "8",
+                "deviation_stage_payoff": "7",
+                "punishment_stage_payoff": "4",
+                "slack_at_zero": "1",
+                "slack_slope": "3",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              }
+            ],
+            "sustainable_for_some_discount_pair": false,
+            "common_discount_interval": null,
+            "sustainable_for_some_common_discount": false
+          },
+          {
+            "target": "XX",
+            "punishment": "RR",
+            "owner_incentive_constraints": [
+              {
+                "owner": 0,
+                "deviation_profile": "RX",
+                "target_stage_payoff": "7",
+                "deviation_stage_payoff": "8",
+                "punishment_stage_payoff": "4",
+                "slack_at_zero": "-1",
+                "slack_slope": "4",
+                "discount_interval": {
+                  "lower": "1/4",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              },
+              {
+                "owner": 1,
+                "deviation_profile": "XR",
+                "target_stage_payoff": "7",
+                "deviation_stage_payoff": "8",
+                "punishment_stage_payoff": "4",
+                "slack_at_zero": "-1",
+                "slack_slope": "4",
+                "discount_interval": {
+                  "lower": "1/4",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              }
+            ],
+            "sustainable_for_some_discount_pair": true,
+            "common_discount_interval": {
+              "lower": "1/4",
+              "upper": "1",
+              "lower_closed": true,
+              "upper_closed": false
+            },
+            "sustainable_for_some_common_discount": true
+          }
+        ],
+        "plan_family": "Pure constant targets followed forever by a pure stage Nash punishment after any deviation.",
+        "incentive_inequality": "slack_at_zero + discount * slack_slope >= 0, with 0 <= discount < 1.",
+        "assumptions": [
+          "The same two owners and bounded cardinal stage payoffs recur forever; each owner has a fixed geometric discount in [0,1).",
+          "Both actions are perfectly and publicly observed after simultaneous choice; any off-target profile switches the public state permanently to punishment.",
+          "The punishment state is absorbing even after further deviations. Its prescribed profile is a pure stage Nash equilibrium at every history.",
+          "When supplied by the bilateral bridge, the identical resident cohort, origin, resources, quotas and continuation reset exogenously each period; movement does not carry into the next period.",
+          "Bilateral owner payoff scores, including future net PV, are stipulated cardinal episode utilities, not repeated cash receipts or a valuation of the same continuing assets. Inter-episode patience is separate from discounting already inside net PV."
+        ],
+        "limitations": [
+          "These are exact incentive conditions within the specified grim-trigger family, not all subgame-perfect equilibria. No mixed punishment, finite punishment, renegotiation-proofness or coalition-proofness is solved.",
+          "No pure stage Nash means this family is empty, not that the repeated game has no equilibrium. Empty common-discount domains can coexist with feasible heterogeneous discount pairs.",
+          "More patience need not help: a punishment that rewards deviation can impose an upper bound. Discount one is excluded, and weak boundary indifference is permitted.",
+          "No plan, discount factor, monitoring technology, enforcement mechanism or equilibrium-selection rule is estimated or implemented in the integrated engine.",
+          "Exact arithmetic and a one-shot-deviation argument are not a new Lean theorem, empirical evidence, causal institutional ranking or whole-society validation."
+        ],
+        "equilibrium_selected": false,
+        "empirical_data_used": false,
+        "whole_society_validated": false
+      }
+    },
+    "closed_admission": {
+      "continuation_input_sha256": "62e8a7239646261f6180768d34be939efd8ca5316488ac7dff705dba605bbd47",
+      "repeated_game": {
+        "schema": "institutional-lab/repeated-policy-plans/v1",
+        "payoffs": {
+          "RR": [
+            "4",
+            "4"
+          ],
+          "RX": [
+            "4",
+            "7"
+          ],
+          "XR": [
+            "7",
+            "4"
+          ],
+          "XX": [
+            "7",
+            "7"
+          ]
+        },
+        "payoff_sha256": "f66e03f7d398435150ea3cbd43547f5489ce2ee6b7873eb0ff4f55873d07bd59",
+        "pure_nash_punishment_profiles": [
+          "XX"
+        ],
+        "plans": [
+          {
+            "target": "RR",
+            "punishment": "XX",
+            "owner_incentive_constraints": [
+              {
+                "owner": 0,
+                "deviation_profile": "XR",
+                "target_stage_payoff": "4",
+                "deviation_stage_payoff": "7",
+                "punishment_stage_payoff": "7",
+                "slack_at_zero": "-3",
+                "slack_slope": "0",
+                "discount_interval": null
+              },
+              {
+                "owner": 1,
+                "deviation_profile": "RX",
+                "target_stage_payoff": "4",
+                "deviation_stage_payoff": "7",
+                "punishment_stage_payoff": "7",
+                "slack_at_zero": "-3",
+                "slack_slope": "0",
+                "discount_interval": null
+              }
+            ],
+            "sustainable_for_some_discount_pair": false,
+            "common_discount_interval": null,
+            "sustainable_for_some_common_discount": false
+          },
+          {
+            "target": "RX",
+            "punishment": "XX",
+            "owner_incentive_constraints": [
+              {
+                "owner": 0,
+                "deviation_profile": "XX",
+                "target_stage_payoff": "4",
+                "deviation_stage_payoff": "7",
+                "punishment_stage_payoff": "7",
+                "slack_at_zero": "-3",
+                "slack_slope": "0",
+                "discount_interval": null
+              },
+              {
+                "owner": 1,
+                "deviation_profile": "RR",
+                "target_stage_payoff": "7",
+                "deviation_stage_payoff": "4",
+                "punishment_stage_payoff": "7",
+                "slack_at_zero": "3",
+                "slack_slope": "-3",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              }
+            ],
+            "sustainable_for_some_discount_pair": false,
+            "common_discount_interval": null,
+            "sustainable_for_some_common_discount": false
+          },
+          {
+            "target": "XR",
+            "punishment": "XX",
+            "owner_incentive_constraints": [
+              {
+                "owner": 0,
+                "deviation_profile": "RR",
+                "target_stage_payoff": "7",
+                "deviation_stage_payoff": "4",
+                "punishment_stage_payoff": "7",
+                "slack_at_zero": "3",
+                "slack_slope": "-3",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              },
+              {
+                "owner": 1,
+                "deviation_profile": "XX",
+                "target_stage_payoff": "4",
+                "deviation_stage_payoff": "7",
+                "punishment_stage_payoff": "7",
+                "slack_at_zero": "-3",
+                "slack_slope": "0",
+                "discount_interval": null
+              }
+            ],
+            "sustainable_for_some_discount_pair": false,
+            "common_discount_interval": null,
+            "sustainable_for_some_common_discount": false
+          },
+          {
+            "target": "XX",
+            "punishment": "XX",
+            "owner_incentive_constraints": [
+              {
+                "owner": 0,
+                "deviation_profile": "RX",
+                "target_stage_payoff": "7",
+                "deviation_stage_payoff": "4",
+                "punishment_stage_payoff": "7",
+                "slack_at_zero": "3",
+                "slack_slope": "-3",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              },
+              {
+                "owner": 1,
+                "deviation_profile": "XR",
+                "target_stage_payoff": "7",
+                "deviation_stage_payoff": "4",
+                "punishment_stage_payoff": "7",
+                "slack_at_zero": "3",
+                "slack_slope": "-3",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              }
+            ],
+            "sustainable_for_some_discount_pair": true,
+            "common_discount_interval": {
+              "lower": "0",
+              "upper": "1",
+              "lower_closed": true,
+              "upper_closed": false
+            },
+            "sustainable_for_some_common_discount": true
+          }
+        ],
+        "plan_family": "Pure constant targets followed forever by a pure stage Nash punishment after any deviation.",
+        "incentive_inequality": "slack_at_zero + discount * slack_slope >= 0, with 0 <= discount < 1.",
+        "assumptions": [
+          "The same two owners and bounded cardinal stage payoffs recur forever; each owner has a fixed geometric discount in [0,1).",
+          "Both actions are perfectly and publicly observed after simultaneous choice; any off-target profile switches the public state permanently to punishment.",
+          "The punishment state is absorbing even after further deviations. Its prescribed profile is a pure stage Nash equilibrium at every history.",
+          "When supplied by the bilateral bridge, the identical resident cohort, origin, resources, quotas and continuation reset exogenously each period; movement does not carry into the next period.",
+          "Bilateral owner payoff scores, including future net PV, are stipulated cardinal episode utilities, not repeated cash receipts or a valuation of the same continuing assets. Inter-episode patience is separate from discounting already inside net PV."
+        ],
+        "limitations": [
+          "These are exact incentive conditions within the specified grim-trigger family, not all subgame-perfect equilibria. No mixed punishment, finite punishment, renegotiation-proofness or coalition-proofness is solved.",
+          "No pure stage Nash means this family is empty, not that the repeated game has no equilibrium. Empty common-discount domains can coexist with feasible heterogeneous discount pairs.",
+          "More patience need not help: a punishment that rewards deviation can impose an upper bound. Discount one is excluded, and weak boundary indifference is permitted.",
+          "No plan, discount factor, monitoring technology, enforcement mechanism or equilibrium-selection rule is estimated or implemented in the integrated engine.",
+          "Exact arithmetic and a one-shot-deviation argument are not a new Lean theorem, empirical evidence, causal institutional ranking or whole-society validation."
+        ],
+        "equilibrium_selected": false,
+        "empirical_data_used": false,
+        "whole_society_validated": false
+      }
+    },
+    "private_extraction_bias": {
+      "continuation_input_sha256": "9a6ac80df08623495dc4891d14de23925987f080a01c4f1bb6517cd5afac8d89",
+      "repeated_game": {
+        "schema": "institutional-lab/repeated-policy-plans/v1",
+        "payoffs": {
+          "RR": [
+            "4",
+            "4"
+          ],
+          "RX": [
+            "5",
+            "7"
+          ],
+          "XR": [
+            "7",
+            "5"
+          ],
+          "XX": [
+            "11",
+            "11"
+          ]
+        },
+        "payoff_sha256": "0836617ba6de44b8d6152ec41dd1df131c7525291a51bddc216057b7ccb5c9b4",
+        "pure_nash_punishment_profiles": [
+          "XX"
+        ],
+        "plans": [
+          {
+            "target": "RR",
+            "punishment": "XX",
+            "owner_incentive_constraints": [
+              {
+                "owner": 0,
+                "deviation_profile": "XR",
+                "target_stage_payoff": "4",
+                "deviation_stage_payoff": "7",
+                "punishment_stage_payoff": "11",
+                "slack_at_zero": "-3",
+                "slack_slope": "-4",
+                "discount_interval": null
+              },
+              {
+                "owner": 1,
+                "deviation_profile": "RX",
+                "target_stage_payoff": "4",
+                "deviation_stage_payoff": "7",
+                "punishment_stage_payoff": "11",
+                "slack_at_zero": "-3",
+                "slack_slope": "-4",
+                "discount_interval": null
+              }
+            ],
+            "sustainable_for_some_discount_pair": false,
+            "common_discount_interval": null,
+            "sustainable_for_some_common_discount": false
+          },
+          {
+            "target": "RX",
+            "punishment": "XX",
+            "owner_incentive_constraints": [
+              {
+                "owner": 0,
+                "deviation_profile": "XX",
+                "target_stage_payoff": "5",
+                "deviation_stage_payoff": "11",
+                "punishment_stage_payoff": "11",
+                "slack_at_zero": "-6",
+                "slack_slope": "0",
+                "discount_interval": null
+              },
+              {
+                "owner": 1,
+                "deviation_profile": "RR",
+                "target_stage_payoff": "7",
+                "deviation_stage_payoff": "4",
+                "punishment_stage_payoff": "11",
+                "slack_at_zero": "3",
+                "slack_slope": "-7",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "3/7",
+                  "lower_closed": true,
+                  "upper_closed": true
+                }
+              }
+            ],
+            "sustainable_for_some_discount_pair": false,
+            "common_discount_interval": null,
+            "sustainable_for_some_common_discount": false
+          },
+          {
+            "target": "XR",
+            "punishment": "XX",
+            "owner_incentive_constraints": [
+              {
+                "owner": 0,
+                "deviation_profile": "RR",
+                "target_stage_payoff": "7",
+                "deviation_stage_payoff": "4",
+                "punishment_stage_payoff": "11",
+                "slack_at_zero": "3",
+                "slack_slope": "-7",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "3/7",
+                  "lower_closed": true,
+                  "upper_closed": true
+                }
+              },
+              {
+                "owner": 1,
+                "deviation_profile": "XX",
+                "target_stage_payoff": "5",
+                "deviation_stage_payoff": "11",
+                "punishment_stage_payoff": "11",
+                "slack_at_zero": "-6",
+                "slack_slope": "0",
+                "discount_interval": null
+              }
+            ],
+            "sustainable_for_some_discount_pair": false,
+            "common_discount_interval": null,
+            "sustainable_for_some_common_discount": false
+          },
+          {
+            "target": "XX",
+            "punishment": "XX",
+            "owner_incentive_constraints": [
+              {
+                "owner": 0,
+                "deviation_profile": "RX",
+                "target_stage_payoff": "11",
+                "deviation_stage_payoff": "5",
+                "punishment_stage_payoff": "11",
+                "slack_at_zero": "6",
+                "slack_slope": "-6",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              },
+              {
+                "owner": 1,
+                "deviation_profile": "XR",
+                "target_stage_payoff": "11",
+                "deviation_stage_payoff": "5",
+                "punishment_stage_payoff": "11",
+                "slack_at_zero": "6",
+                "slack_slope": "-6",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              }
+            ],
+            "sustainable_for_some_discount_pair": true,
+            "common_discount_interval": {
+              "lower": "0",
+              "upper": "1",
+              "lower_closed": true,
+              "upper_closed": false
+            },
+            "sustainable_for_some_common_discount": true
+          }
+        ],
+        "plan_family": "Pure constant targets followed forever by a pure stage Nash punishment after any deviation.",
+        "incentive_inequality": "slack_at_zero + discount * slack_slope >= 0, with 0 <= discount < 1.",
+        "assumptions": [
+          "The same two owners and bounded cardinal stage payoffs recur forever; each owner has a fixed geometric discount in [0,1).",
+          "Both actions are perfectly and publicly observed after simultaneous choice; any off-target profile switches the public state permanently to punishment.",
+          "The punishment state is absorbing even after further deviations. Its prescribed profile is a pure stage Nash equilibrium at every history.",
+          "When supplied by the bilateral bridge, the identical resident cohort, origin, resources, quotas and continuation reset exogenously each period; movement does not carry into the next period.",
+          "Bilateral owner payoff scores, including future net PV, are stipulated cardinal episode utilities, not repeated cash receipts or a valuation of the same continuing assets. Inter-episode patience is separate from discounting already inside net PV."
+        ],
+        "limitations": [
+          "These are exact incentive conditions within the specified grim-trigger family, not all subgame-perfect equilibria. No mixed punishment, finite punishment, renegotiation-proofness or coalition-proofness is solved.",
+          "No pure stage Nash means this family is empty, not that the repeated game has no equilibrium. Empty common-discount domains can coexist with feasible heterogeneous discount pairs.",
+          "More patience need not help: a punishment that rewards deviation can impose an upper bound. Discount one is excluded, and weak boundary indifference is permitted.",
+          "No plan, discount factor, monitoring technology, enforcement mechanism or equilibrium-selection rule is estimated or implemented in the integrated engine.",
+          "Exact arithmetic and a one-shot-deviation argument are not a new Lean theorem, empirical evidence, causal institutional ranking or whole-society validation."
+        ],
+        "equilibrium_selected": false,
+        "empirical_data_used": false,
+        "whole_society_validated": false
+      }
+    },
+    "fractional_residual_exposure": {
+      "continuation_input_sha256": "b7a4750500a39db9fe54d56bb380c65b4d6c0e698079c1264ba92b3eda311dcb",
+      "repeated_game": {
+        "schema": "institutional-lab/repeated-policy-plans/v1",
+        "payoffs": {
+          "RR": [
+            "2",
+            "2"
+          ],
+          "RX": [
+            "5/2",
+            "3/2"
+          ],
+          "XR": [
+            "3/2",
+            "5/2"
+          ],
+          "XX": [
+            "7/2",
+            "7/2"
+          ]
+        },
+        "payoff_sha256": "58c34f5384ead9139c6479d364721df3d29e351c6c293d8b565b5d407ce9fd1f",
+        "pure_nash_punishment_profiles": [
+          "RR",
+          "XX"
+        ],
+        "plans": [
+          {
+            "target": "RR",
+            "punishment": "RR",
+            "owner_incentive_constraints": [
+              {
+                "owner": 0,
+                "deviation_profile": "XR",
+                "target_stage_payoff": "2",
+                "deviation_stage_payoff": "3/2",
+                "punishment_stage_payoff": "2",
+                "slack_at_zero": "1/2",
+                "slack_slope": "-1/2",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              },
+              {
+                "owner": 1,
+                "deviation_profile": "RX",
+                "target_stage_payoff": "2",
+                "deviation_stage_payoff": "3/2",
+                "punishment_stage_payoff": "2",
+                "slack_at_zero": "1/2",
+                "slack_slope": "-1/2",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              }
+            ],
+            "sustainable_for_some_discount_pair": true,
+            "common_discount_interval": {
+              "lower": "0",
+              "upper": "1",
+              "lower_closed": true,
+              "upper_closed": false
+            },
+            "sustainable_for_some_common_discount": true
+          },
+          {
+            "target": "RR",
+            "punishment": "XX",
+            "owner_incentive_constraints": [
+              {
+                "owner": 0,
+                "deviation_profile": "XR",
+                "target_stage_payoff": "2",
+                "deviation_stage_payoff": "3/2",
+                "punishment_stage_payoff": "7/2",
+                "slack_at_zero": "1/2",
+                "slack_slope": "-2",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1/4",
+                  "lower_closed": true,
+                  "upper_closed": true
+                }
+              },
+              {
+                "owner": 1,
+                "deviation_profile": "RX",
+                "target_stage_payoff": "2",
+                "deviation_stage_payoff": "3/2",
+                "punishment_stage_payoff": "7/2",
+                "slack_at_zero": "1/2",
+                "slack_slope": "-2",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1/4",
+                  "lower_closed": true,
+                  "upper_closed": true
+                }
+              }
+            ],
+            "sustainable_for_some_discount_pair": true,
+            "common_discount_interval": {
+              "lower": "0",
+              "upper": "1/4",
+              "lower_closed": true,
+              "upper_closed": true
+            },
+            "sustainable_for_some_common_discount": true
+          },
+          {
+            "target": "RX",
+            "punishment": "RR",
+            "owner_incentive_constraints": [
+              {
+                "owner": 0,
+                "deviation_profile": "XX",
+                "target_stage_payoff": "5/2",
+                "deviation_stage_payoff": "7/2",
+                "punishment_stage_payoff": "2",
+                "slack_at_zero": "-1",
+                "slack_slope": "3/2",
+                "discount_interval": {
+                  "lower": "2/3",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              },
+              {
+                "owner": 1,
+                "deviation_profile": "RR",
+                "target_stage_payoff": "3/2",
+                "deviation_stage_payoff": "2",
+                "punishment_stage_payoff": "2",
+                "slack_at_zero": "-1/2",
+                "slack_slope": "0",
+                "discount_interval": null
+              }
+            ],
+            "sustainable_for_some_discount_pair": false,
+            "common_discount_interval": null,
+            "sustainable_for_some_common_discount": false
+          },
+          {
+            "target": "RX",
+            "punishment": "XX",
+            "owner_incentive_constraints": [
+              {
+                "owner": 0,
+                "deviation_profile": "XX",
+                "target_stage_payoff": "5/2",
+                "deviation_stage_payoff": "7/2",
+                "punishment_stage_payoff": "7/2",
+                "slack_at_zero": "-1",
+                "slack_slope": "0",
+                "discount_interval": null
+              },
+              {
+                "owner": 1,
+                "deviation_profile": "RR",
+                "target_stage_payoff": "3/2",
+                "deviation_stage_payoff": "2",
+                "punishment_stage_payoff": "7/2",
+                "slack_at_zero": "-1/2",
+                "slack_slope": "-3/2",
+                "discount_interval": null
+              }
+            ],
+            "sustainable_for_some_discount_pair": false,
+            "common_discount_interval": null,
+            "sustainable_for_some_common_discount": false
+          },
+          {
+            "target": "XR",
+            "punishment": "RR",
+            "owner_incentive_constraints": [
+              {
+                "owner": 0,
+                "deviation_profile": "RR",
+                "target_stage_payoff": "3/2",
+                "deviation_stage_payoff": "2",
+                "punishment_stage_payoff": "2",
+                "slack_at_zero": "-1/2",
+                "slack_slope": "0",
+                "discount_interval": null
+              },
+              {
+                "owner": 1,
+                "deviation_profile": "XX",
+                "target_stage_payoff": "5/2",
+                "deviation_stage_payoff": "7/2",
+                "punishment_stage_payoff": "2",
+                "slack_at_zero": "-1",
+                "slack_slope": "3/2",
+                "discount_interval": {
+                  "lower": "2/3",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              }
+            ],
+            "sustainable_for_some_discount_pair": false,
+            "common_discount_interval": null,
+            "sustainable_for_some_common_discount": false
+          },
+          {
+            "target": "XR",
+            "punishment": "XX",
+            "owner_incentive_constraints": [
+              {
+                "owner": 0,
+                "deviation_profile": "RR",
+                "target_stage_payoff": "3/2",
+                "deviation_stage_payoff": "2",
+                "punishment_stage_payoff": "7/2",
+                "slack_at_zero": "-1/2",
+                "slack_slope": "-3/2",
+                "discount_interval": null
+              },
+              {
+                "owner": 1,
+                "deviation_profile": "XX",
+                "target_stage_payoff": "5/2",
+                "deviation_stage_payoff": "7/2",
+                "punishment_stage_payoff": "7/2",
+                "slack_at_zero": "-1",
+                "slack_slope": "0",
+                "discount_interval": null
+              }
+            ],
+            "sustainable_for_some_discount_pair": false,
+            "common_discount_interval": null,
+            "sustainable_for_some_common_discount": false
+          },
+          {
+            "target": "XX",
+            "punishment": "RR",
+            "owner_incentive_constraints": [
+              {
+                "owner": 0,
+                "deviation_profile": "RX",
+                "target_stage_payoff": "7/2",
+                "deviation_stage_payoff": "5/2",
+                "punishment_stage_payoff": "2",
+                "slack_at_zero": "1",
+                "slack_slope": "1/2",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              },
+              {
+                "owner": 1,
+                "deviation_profile": "XR",
+                "target_stage_payoff": "7/2",
+                "deviation_stage_payoff": "5/2",
+                "punishment_stage_payoff": "2",
+                "slack_at_zero": "1",
+                "slack_slope": "1/2",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              }
+            ],
+            "sustainable_for_some_discount_pair": true,
+            "common_discount_interval": {
+              "lower": "0",
+              "upper": "1",
+              "lower_closed": true,
+              "upper_closed": false
+            },
+            "sustainable_for_some_common_discount": true
+          },
+          {
+            "target": "XX",
+            "punishment": "XX",
+            "owner_incentive_constraints": [
+              {
+                "owner": 0,
+                "deviation_profile": "RX",
+                "target_stage_payoff": "7/2",
+                "deviation_stage_payoff": "5/2",
+                "punishment_stage_payoff": "7/2",
+                "slack_at_zero": "1",
+                "slack_slope": "-1",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              },
+              {
+                "owner": 1,
+                "deviation_profile": "XR",
+                "target_stage_payoff": "7/2",
+                "deviation_stage_payoff": "5/2",
+                "punishment_stage_payoff": "7/2",
+                "slack_at_zero": "1",
+                "slack_slope": "-1",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              }
+            ],
+            "sustainable_for_some_discount_pair": true,
+            "common_discount_interval": {
+              "lower": "0",
+              "upper": "1",
+              "lower_closed": true,
+              "upper_closed": false
+            },
+            "sustainable_for_some_common_discount": true
+          }
+        ],
+        "plan_family": "Pure constant targets followed forever by a pure stage Nash punishment after any deviation.",
+        "incentive_inequality": "slack_at_zero + discount * slack_slope >= 0, with 0 <= discount < 1.",
+        "assumptions": [
+          "The same two owners and bounded cardinal stage payoffs recur forever; each owner has a fixed geometric discount in [0,1).",
+          "Both actions are perfectly and publicly observed after simultaneous choice; any off-target profile switches the public state permanently to punishment.",
+          "The punishment state is absorbing even after further deviations. Its prescribed profile is a pure stage Nash equilibrium at every history.",
+          "When supplied by the bilateral bridge, the identical resident cohort, origin, resources, quotas and continuation reset exogenously each period; movement does not carry into the next period.",
+          "Bilateral owner payoff scores, including future net PV, are stipulated cardinal episode utilities, not repeated cash receipts or a valuation of the same continuing assets. Inter-episode patience is separate from discounting already inside net PV."
+        ],
+        "limitations": [
+          "These are exact incentive conditions within the specified grim-trigger family, not all subgame-perfect equilibria. No mixed punishment, finite punishment, renegotiation-proofness or coalition-proofness is solved.",
+          "No pure stage Nash means this family is empty, not that the repeated game has no equilibrium. Empty common-discount domains can coexist with feasible heterogeneous discount pairs.",
+          "More patience need not help: a punishment that rewards deviation can impose an upper bound. Discount one is excluded, and weak boundary indifference is permitted.",
+          "No plan, discount factor, monitoring technology, enforcement mechanism or equilibrium-selection rule is estimated or implemented in the integrated engine.",
+          "Exact arithmetic and a one-shot-deviation argument are not a new Lean theorem, empirical evidence, causal institutional ranking or whole-society validation."
+        ],
+        "equilibrium_selected": false,
+        "empirical_data_used": false,
+        "whole_society_validated": false
+      }
+    },
+    "zero_exposure_and_no_private_bias": {
+      "continuation_input_sha256": "36f60cb0916260c21693a02469d7d1c6bd20178af2136393f3f12358c40c6ba9",
+      "repeated_game": {
+        "schema": "institutional-lab/repeated-policy-plans/v1",
+        "payoffs": {
+          "RR": [
+            "0",
+            "0"
+          ],
+          "RX": [
+            "0",
+            "0"
+          ],
+          "XR": [
+            "0",
+            "0"
+          ],
+          "XX": [
+            "0",
+            "0"
+          ]
+        },
+        "payoff_sha256": "9617f5ab1e9444e7f22edef9418ed9f4610993476bb14fc0a9bdd25d2b4f84ea",
+        "pure_nash_punishment_profiles": [
+          "RR",
+          "RX",
+          "XR",
+          "XX"
+        ],
+        "plans": [
+          {
+            "target": "RR",
+            "punishment": "RR",
+            "owner_incentive_constraints": [
+              {
+                "owner": 0,
+                "deviation_profile": "XR",
+                "target_stage_payoff": "0",
+                "deviation_stage_payoff": "0",
+                "punishment_stage_payoff": "0",
+                "slack_at_zero": "0",
+                "slack_slope": "0",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              },
+              {
+                "owner": 1,
+                "deviation_profile": "RX",
+                "target_stage_payoff": "0",
+                "deviation_stage_payoff": "0",
+                "punishment_stage_payoff": "0",
+                "slack_at_zero": "0",
+                "slack_slope": "0",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              }
+            ],
+            "sustainable_for_some_discount_pair": true,
+            "common_discount_interval": {
+              "lower": "0",
+              "upper": "1",
+              "lower_closed": true,
+              "upper_closed": false
+            },
+            "sustainable_for_some_common_discount": true
+          },
+          {
+            "target": "RR",
+            "punishment": "RX",
+            "owner_incentive_constraints": [
+              {
+                "owner": 0,
+                "deviation_profile": "XR",
+                "target_stage_payoff": "0",
+                "deviation_stage_payoff": "0",
+                "punishment_stage_payoff": "0",
+                "slack_at_zero": "0",
+                "slack_slope": "0",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              },
+              {
+                "owner": 1,
+                "deviation_profile": "RX",
+                "target_stage_payoff": "0",
+                "deviation_stage_payoff": "0",
+                "punishment_stage_payoff": "0",
+                "slack_at_zero": "0",
+                "slack_slope": "0",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              }
+            ],
+            "sustainable_for_some_discount_pair": true,
+            "common_discount_interval": {
+              "lower": "0",
+              "upper": "1",
+              "lower_closed": true,
+              "upper_closed": false
+            },
+            "sustainable_for_some_common_discount": true
+          },
+          {
+            "target": "RR",
+            "punishment": "XR",
+            "owner_incentive_constraints": [
+              {
+                "owner": 0,
+                "deviation_profile": "XR",
+                "target_stage_payoff": "0",
+                "deviation_stage_payoff": "0",
+                "punishment_stage_payoff": "0",
+                "slack_at_zero": "0",
+                "slack_slope": "0",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              },
+              {
+                "owner": 1,
+                "deviation_profile": "RX",
+                "target_stage_payoff": "0",
+                "deviation_stage_payoff": "0",
+                "punishment_stage_payoff": "0",
+                "slack_at_zero": "0",
+                "slack_slope": "0",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              }
+            ],
+            "sustainable_for_some_discount_pair": true,
+            "common_discount_interval": {
+              "lower": "0",
+              "upper": "1",
+              "lower_closed": true,
+              "upper_closed": false
+            },
+            "sustainable_for_some_common_discount": true
+          },
+          {
+            "target": "RR",
+            "punishment": "XX",
+            "owner_incentive_constraints": [
+              {
+                "owner": 0,
+                "deviation_profile": "XR",
+                "target_stage_payoff": "0",
+                "deviation_stage_payoff": "0",
+                "punishment_stage_payoff": "0",
+                "slack_at_zero": "0",
+                "slack_slope": "0",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              },
+              {
+                "owner": 1,
+                "deviation_profile": "RX",
+                "target_stage_payoff": "0",
+                "deviation_stage_payoff": "0",
+                "punishment_stage_payoff": "0",
+                "slack_at_zero": "0",
+                "slack_slope": "0",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              }
+            ],
+            "sustainable_for_some_discount_pair": true,
+            "common_discount_interval": {
+              "lower": "0",
+              "upper": "1",
+              "lower_closed": true,
+              "upper_closed": false
+            },
+            "sustainable_for_some_common_discount": true
+          },
+          {
+            "target": "RX",
+            "punishment": "RR",
+            "owner_incentive_constraints": [
+              {
+                "owner": 0,
+                "deviation_profile": "XX",
+                "target_stage_payoff": "0",
+                "deviation_stage_payoff": "0",
+                "punishment_stage_payoff": "0",
+                "slack_at_zero": "0",
+                "slack_slope": "0",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              },
+              {
+                "owner": 1,
+                "deviation_profile": "RR",
+                "target_stage_payoff": "0",
+                "deviation_stage_payoff": "0",
+                "punishment_stage_payoff": "0",
+                "slack_at_zero": "0",
+                "slack_slope": "0",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              }
+            ],
+            "sustainable_for_some_discount_pair": true,
+            "common_discount_interval": {
+              "lower": "0",
+              "upper": "1",
+              "lower_closed": true,
+              "upper_closed": false
+            },
+            "sustainable_for_some_common_discount": true
+          },
+          {
+            "target": "RX",
+            "punishment": "RX",
+            "owner_incentive_constraints": [
+              {
+                "owner": 0,
+                "deviation_profile": "XX",
+                "target_stage_payoff": "0",
+                "deviation_stage_payoff": "0",
+                "punishment_stage_payoff": "0",
+                "slack_at_zero": "0",
+                "slack_slope": "0",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              },
+              {
+                "owner": 1,
+                "deviation_profile": "RR",
+                "target_stage_payoff": "0",
+                "deviation_stage_payoff": "0",
+                "punishment_stage_payoff": "0",
+                "slack_at_zero": "0",
+                "slack_slope": "0",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              }
+            ],
+            "sustainable_for_some_discount_pair": true,
+            "common_discount_interval": {
+              "lower": "0",
+              "upper": "1",
+              "lower_closed": true,
+              "upper_closed": false
+            },
+            "sustainable_for_some_common_discount": true
+          },
+          {
+            "target": "RX",
+            "punishment": "XR",
+            "owner_incentive_constraints": [
+              {
+                "owner": 0,
+                "deviation_profile": "XX",
+                "target_stage_payoff": "0",
+                "deviation_stage_payoff": "0",
+                "punishment_stage_payoff": "0",
+                "slack_at_zero": "0",
+                "slack_slope": "0",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              },
+              {
+                "owner": 1,
+                "deviation_profile": "RR",
+                "target_stage_payoff": "0",
+                "deviation_stage_payoff": "0",
+                "punishment_stage_payoff": "0",
+                "slack_at_zero": "0",
+                "slack_slope": "0",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              }
+            ],
+            "sustainable_for_some_discount_pair": true,
+            "common_discount_interval": {
+              "lower": "0",
+              "upper": "1",
+              "lower_closed": true,
+              "upper_closed": false
+            },
+            "sustainable_for_some_common_discount": true
+          },
+          {
+            "target": "RX",
+            "punishment": "XX",
+            "owner_incentive_constraints": [
+              {
+                "owner": 0,
+                "deviation_profile": "XX",
+                "target_stage_payoff": "0",
+                "deviation_stage_payoff": "0",
+                "punishment_stage_payoff": "0",
+                "slack_at_zero": "0",
+                "slack_slope": "0",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              },
+              {
+                "owner": 1,
+                "deviation_profile": "RR",
+                "target_stage_payoff": "0",
+                "deviation_stage_payoff": "0",
+                "punishment_stage_payoff": "0",
+                "slack_at_zero": "0",
+                "slack_slope": "0",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              }
+            ],
+            "sustainable_for_some_discount_pair": true,
+            "common_discount_interval": {
+              "lower": "0",
+              "upper": "1",
+              "lower_closed": true,
+              "upper_closed": false
+            },
+            "sustainable_for_some_common_discount": true
+          },
+          {
+            "target": "XR",
+            "punishment": "RR",
+            "owner_incentive_constraints": [
+              {
+                "owner": 0,
+                "deviation_profile": "RR",
+                "target_stage_payoff": "0",
+                "deviation_stage_payoff": "0",
+                "punishment_stage_payoff": "0",
+                "slack_at_zero": "0",
+                "slack_slope": "0",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              },
+              {
+                "owner": 1,
+                "deviation_profile": "XX",
+                "target_stage_payoff": "0",
+                "deviation_stage_payoff": "0",
+                "punishment_stage_payoff": "0",
+                "slack_at_zero": "0",
+                "slack_slope": "0",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              }
+            ],
+            "sustainable_for_some_discount_pair": true,
+            "common_discount_interval": {
+              "lower": "0",
+              "upper": "1",
+              "lower_closed": true,
+              "upper_closed": false
+            },
+            "sustainable_for_some_common_discount": true
+          },
+          {
+            "target": "XR",
+            "punishment": "RX",
+            "owner_incentive_constraints": [
+              {
+                "owner": 0,
+                "deviation_profile": "RR",
+                "target_stage_payoff": "0",
+                "deviation_stage_payoff": "0",
+                "punishment_stage_payoff": "0",
+                "slack_at_zero": "0",
+                "slack_slope": "0",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              },
+              {
+                "owner": 1,
+                "deviation_profile": "XX",
+                "target_stage_payoff": "0",
+                "deviation_stage_payoff": "0",
+                "punishment_stage_payoff": "0",
+                "slack_at_zero": "0",
+                "slack_slope": "0",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              }
+            ],
+            "sustainable_for_some_discount_pair": true,
+            "common_discount_interval": {
+              "lower": "0",
+              "upper": "1",
+              "lower_closed": true,
+              "upper_closed": false
+            },
+            "sustainable_for_some_common_discount": true
+          },
+          {
+            "target": "XR",
+            "punishment": "XR",
+            "owner_incentive_constraints": [
+              {
+                "owner": 0,
+                "deviation_profile": "RR",
+                "target_stage_payoff": "0",
+                "deviation_stage_payoff": "0",
+                "punishment_stage_payoff": "0",
+                "slack_at_zero": "0",
+                "slack_slope": "0",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              },
+              {
+                "owner": 1,
+                "deviation_profile": "XX",
+                "target_stage_payoff": "0",
+                "deviation_stage_payoff": "0",
+                "punishment_stage_payoff": "0",
+                "slack_at_zero": "0",
+                "slack_slope": "0",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              }
+            ],
+            "sustainable_for_some_discount_pair": true,
+            "common_discount_interval": {
+              "lower": "0",
+              "upper": "1",
+              "lower_closed": true,
+              "upper_closed": false
+            },
+            "sustainable_for_some_common_discount": true
+          },
+          {
+            "target": "XR",
+            "punishment": "XX",
+            "owner_incentive_constraints": [
+              {
+                "owner": 0,
+                "deviation_profile": "RR",
+                "target_stage_payoff": "0",
+                "deviation_stage_payoff": "0",
+                "punishment_stage_payoff": "0",
+                "slack_at_zero": "0",
+                "slack_slope": "0",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              },
+              {
+                "owner": 1,
+                "deviation_profile": "XX",
+                "target_stage_payoff": "0",
+                "deviation_stage_payoff": "0",
+                "punishment_stage_payoff": "0",
+                "slack_at_zero": "0",
+                "slack_slope": "0",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              }
+            ],
+            "sustainable_for_some_discount_pair": true,
+            "common_discount_interval": {
+              "lower": "0",
+              "upper": "1",
+              "lower_closed": true,
+              "upper_closed": false
+            },
+            "sustainable_for_some_common_discount": true
+          },
+          {
+            "target": "XX",
+            "punishment": "RR",
+            "owner_incentive_constraints": [
+              {
+                "owner": 0,
+                "deviation_profile": "RX",
+                "target_stage_payoff": "0",
+                "deviation_stage_payoff": "0",
+                "punishment_stage_payoff": "0",
+                "slack_at_zero": "0",
+                "slack_slope": "0",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              },
+              {
+                "owner": 1,
+                "deviation_profile": "XR",
+                "target_stage_payoff": "0",
+                "deviation_stage_payoff": "0",
+                "punishment_stage_payoff": "0",
+                "slack_at_zero": "0",
+                "slack_slope": "0",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              }
+            ],
+            "sustainable_for_some_discount_pair": true,
+            "common_discount_interval": {
+              "lower": "0",
+              "upper": "1",
+              "lower_closed": true,
+              "upper_closed": false
+            },
+            "sustainable_for_some_common_discount": true
+          },
+          {
+            "target": "XX",
+            "punishment": "RX",
+            "owner_incentive_constraints": [
+              {
+                "owner": 0,
+                "deviation_profile": "RX",
+                "target_stage_payoff": "0",
+                "deviation_stage_payoff": "0",
+                "punishment_stage_payoff": "0",
+                "slack_at_zero": "0",
+                "slack_slope": "0",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              },
+              {
+                "owner": 1,
+                "deviation_profile": "XR",
+                "target_stage_payoff": "0",
+                "deviation_stage_payoff": "0",
+                "punishment_stage_payoff": "0",
+                "slack_at_zero": "0",
+                "slack_slope": "0",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              }
+            ],
+            "sustainable_for_some_discount_pair": true,
+            "common_discount_interval": {
+              "lower": "0",
+              "upper": "1",
+              "lower_closed": true,
+              "upper_closed": false
+            },
+            "sustainable_for_some_common_discount": true
+          },
+          {
+            "target": "XX",
+            "punishment": "XR",
+            "owner_incentive_constraints": [
+              {
+                "owner": 0,
+                "deviation_profile": "RX",
+                "target_stage_payoff": "0",
+                "deviation_stage_payoff": "0",
+                "punishment_stage_payoff": "0",
+                "slack_at_zero": "0",
+                "slack_slope": "0",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              },
+              {
+                "owner": 1,
+                "deviation_profile": "XR",
+                "target_stage_payoff": "0",
+                "deviation_stage_payoff": "0",
+                "punishment_stage_payoff": "0",
+                "slack_at_zero": "0",
+                "slack_slope": "0",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              }
+            ],
+            "sustainable_for_some_discount_pair": true,
+            "common_discount_interval": {
+              "lower": "0",
+              "upper": "1",
+              "lower_closed": true,
+              "upper_closed": false
+            },
+            "sustainable_for_some_common_discount": true
+          },
+          {
+            "target": "XX",
+            "punishment": "XX",
+            "owner_incentive_constraints": [
+              {
+                "owner": 0,
+                "deviation_profile": "RX",
+                "target_stage_payoff": "0",
+                "deviation_stage_payoff": "0",
+                "punishment_stage_payoff": "0",
+                "slack_at_zero": "0",
+                "slack_slope": "0",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              },
+              {
+                "owner": 1,
+                "deviation_profile": "XR",
+                "target_stage_payoff": "0",
+                "deviation_stage_payoff": "0",
+                "punishment_stage_payoff": "0",
+                "slack_at_zero": "0",
+                "slack_slope": "0",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              }
+            ],
+            "sustainable_for_some_discount_pair": true,
+            "common_discount_interval": {
+              "lower": "0",
+              "upper": "1",
+              "lower_closed": true,
+              "upper_closed": false
+            },
+            "sustainable_for_some_common_discount": true
+          }
+        ],
+        "plan_family": "Pure constant targets followed forever by a pure stage Nash punishment after any deviation.",
+        "incentive_inequality": "slack_at_zero + discount * slack_slope >= 0, with 0 <= discount < 1.",
+        "assumptions": [
+          "The same two owners and bounded cardinal stage payoffs recur forever; each owner has a fixed geometric discount in [0,1).",
+          "Both actions are perfectly and publicly observed after simultaneous choice; any off-target profile switches the public state permanently to punishment.",
+          "The punishment state is absorbing even after further deviations. Its prescribed profile is a pure stage Nash equilibrium at every history.",
+          "When supplied by the bilateral bridge, the identical resident cohort, origin, resources, quotas and continuation reset exogenously each period; movement does not carry into the next period.",
+          "Bilateral owner payoff scores, including future net PV, are stipulated cardinal episode utilities, not repeated cash receipts or a valuation of the same continuing assets. Inter-episode patience is separate from discounting already inside net PV."
+        ],
+        "limitations": [
+          "These are exact incentive conditions within the specified grim-trigger family, not all subgame-perfect equilibria. No mixed punishment, finite punishment, renegotiation-proofness or coalition-proofness is solved.",
+          "No pure stage Nash means this family is empty, not that the repeated game has no equilibrium. Empty common-discount domains can coexist with feasible heterogeneous discount pairs.",
+          "More patience need not help: a punishment that rewards deviation can impose an upper bound. Discount one is excluded, and weak boundary indifference is permitted.",
+          "No plan, discount factor, monitoring technology, enforcement mechanism or equilibrium-selection rule is estimated or implemented in the integrated engine.",
+          "Exact arithmetic and a one-shot-deviation argument are not a new Lean theorem, empirical evidence, causal institutional ranking or whole-society validation."
+        ],
+        "equilibrium_selected": false,
+        "empirical_data_used": false,
+        "whole_society_validated": false
+      }
+    }
+  },
+  "algebraic_controls": {
+    "prisoners_dilemma": {
+      "schema": "institutional-lab/repeated-policy-plans/v1",
+      "payoffs": {
+        "RR": [
+          "3",
+          "3"
+        ],
+        "RX": [
+          "0",
+          "5"
+        ],
+        "XR": [
+          "5",
+          "0"
+        ],
+        "XX": [
+          "1",
+          "1"
+        ]
+      },
+      "payoff_sha256": "3d9d35188de557caa549faea82e25bd28111896cf16f22648afcc5a2e5517287",
+      "pure_nash_punishment_profiles": [
+        "XX"
+      ],
+      "plans": [
+        {
+          "target": "RR",
+          "punishment": "XX",
+          "owner_incentive_constraints": [
+            {
+              "owner": 0,
+              "deviation_profile": "XR",
+              "target_stage_payoff": "3",
+              "deviation_stage_payoff": "5",
+              "punishment_stage_payoff": "1",
+              "slack_at_zero": "-2",
+              "slack_slope": "4",
+              "discount_interval": {
+                "lower": "1/2",
+                "upper": "1",
+                "lower_closed": true,
+                "upper_closed": false
+              }
+            },
+            {
+              "owner": 1,
+              "deviation_profile": "RX",
+              "target_stage_payoff": "3",
+              "deviation_stage_payoff": "5",
+              "punishment_stage_payoff": "1",
+              "slack_at_zero": "-2",
+              "slack_slope": "4",
+              "discount_interval": {
+                "lower": "1/2",
+                "upper": "1",
+                "lower_closed": true,
+                "upper_closed": false
+              }
+            }
+          ],
+          "sustainable_for_some_discount_pair": true,
+          "common_discount_interval": {
+            "lower": "1/2",
+            "upper": "1",
+            "lower_closed": true,
+            "upper_closed": false
+          },
+          "sustainable_for_some_common_discount": true
+        },
+        {
+          "target": "RX",
+          "punishment": "XX",
+          "owner_incentive_constraints": [
+            {
+              "owner": 0,
+              "deviation_profile": "XX",
+              "target_stage_payoff": "0",
+              "deviation_stage_payoff": "1",
+              "punishment_stage_payoff": "1",
+              "slack_at_zero": "-1",
+              "slack_slope": "0",
+              "discount_interval": null
+            },
+            {
+              "owner": 1,
+              "deviation_profile": "RR",
+              "target_stage_payoff": "5",
+              "deviation_stage_payoff": "3",
+              "punishment_stage_payoff": "1",
+              "slack_at_zero": "2",
+              "slack_slope": "2",
+              "discount_interval": {
+                "lower": "0",
+                "upper": "1",
+                "lower_closed": true,
+                "upper_closed": false
+              }
+            }
+          ],
+          "sustainable_for_some_discount_pair": false,
+          "common_discount_interval": null,
+          "sustainable_for_some_common_discount": false
+        },
+        {
+          "target": "XR",
+          "punishment": "XX",
+          "owner_incentive_constraints": [
+            {
+              "owner": 0,
+              "deviation_profile": "RR",
+              "target_stage_payoff": "5",
+              "deviation_stage_payoff": "3",
+              "punishment_stage_payoff": "1",
+              "slack_at_zero": "2",
+              "slack_slope": "2",
+              "discount_interval": {
+                "lower": "0",
+                "upper": "1",
+                "lower_closed": true,
+                "upper_closed": false
+              }
+            },
+            {
+              "owner": 1,
+              "deviation_profile": "XX",
+              "target_stage_payoff": "0",
+              "deviation_stage_payoff": "1",
+              "punishment_stage_payoff": "1",
+              "slack_at_zero": "-1",
+              "slack_slope": "0",
+              "discount_interval": null
+            }
+          ],
+          "sustainable_for_some_discount_pair": false,
+          "common_discount_interval": null,
+          "sustainable_for_some_common_discount": false
+        },
+        {
+          "target": "XX",
+          "punishment": "XX",
+          "owner_incentive_constraints": [
+            {
+              "owner": 0,
+              "deviation_profile": "RX",
+              "target_stage_payoff": "1",
+              "deviation_stage_payoff": "0",
+              "punishment_stage_payoff": "1",
+              "slack_at_zero": "1",
+              "slack_slope": "-1",
+              "discount_interval": {
+                "lower": "0",
+                "upper": "1",
+                "lower_closed": true,
+                "upper_closed": false
+              }
+            },
+            {
+              "owner": 1,
+              "deviation_profile": "XR",
+              "target_stage_payoff": "1",
+              "deviation_stage_payoff": "0",
+              "punishment_stage_payoff": "1",
+              "slack_at_zero": "1",
+              "slack_slope": "-1",
+              "discount_interval": {
+                "lower": "0",
+                "upper": "1",
+                "lower_closed": true,
+                "upper_closed": false
+              }
+            }
+          ],
+          "sustainable_for_some_discount_pair": true,
+          "common_discount_interval": {
+            "lower": "0",
+            "upper": "1",
+            "lower_closed": true,
+            "upper_closed": false
+          },
+          "sustainable_for_some_common_discount": true
+        }
+      ],
+      "plan_family": "Pure constant targets followed forever by a pure stage Nash punishment after any deviation.",
+      "incentive_inequality": "slack_at_zero + discount * slack_slope >= 0, with 0 <= discount < 1.",
+      "assumptions": [
+        "The same two owners and bounded cardinal stage payoffs recur forever; each owner has a fixed geometric discount in [0,1).",
+        "Both actions are perfectly and publicly observed after simultaneous choice; any off-target profile switches the public state permanently to punishment.",
+        "The punishment state is absorbing even after further deviations. Its prescribed profile is a pure stage Nash equilibrium at every history.",
+        "When supplied by the bilateral bridge, the identical resident cohort, origin, resources, quotas and continuation reset exogenously each period; movement does not carry into the next period.",
+        "Bilateral owner payoff scores, including future net PV, are stipulated cardinal episode utilities, not repeated cash receipts or a valuation of the same continuing assets. Inter-episode patience is separate from discounting already inside net PV."
+      ],
+      "limitations": [
+        "These are exact incentive conditions within the specified grim-trigger family, not all subgame-perfect equilibria. No mixed punishment, finite punishment, renegotiation-proofness or coalition-proofness is solved.",
+        "No pure stage Nash means this family is empty, not that the repeated game has no equilibrium. Empty common-discount domains can coexist with feasible heterogeneous discount pairs.",
+        "More patience need not help: a punishment that rewards deviation can impose an upper bound. Discount one is excluded, and weak boundary indifference is permitted.",
+        "No plan, discount factor, monitoring technology, enforcement mechanism or equilibrium-selection rule is estimated or implemented in the integrated engine.",
+        "Exact arithmetic and a one-shot-deviation argument are not a new Lean theorem, empirical evidence, causal institutional ranking or whole-society validation."
+      ],
+      "equilibrium_selected": false,
+      "empirical_data_used": false,
+      "whole_society_validated": false
+    },
+    "tempting_punishment": {
+      "schema": "institutional-lab/repeated-policy-plans/v1",
+      "payoffs": {
+        "RR": [
+          "2",
+          "2"
+        ],
+        "RX": [
+          "0",
+          "1"
+        ],
+        "XR": [
+          "1",
+          "0"
+        ],
+        "XX": [
+          "4",
+          "4"
+        ]
+      },
+      "payoff_sha256": "079d8e038a072fc7ed5162563a28034e2647c5b38c945c20809ad7d687a60615",
+      "pure_nash_punishment_profiles": [
+        "RR",
+        "XX"
+      ],
+      "plans": [
+        {
+          "target": "RR",
+          "punishment": "RR",
+          "owner_incentive_constraints": [
+            {
+              "owner": 0,
+              "deviation_profile": "XR",
+              "target_stage_payoff": "2",
+              "deviation_stage_payoff": "1",
+              "punishment_stage_payoff": "2",
+              "slack_at_zero": "1",
+              "slack_slope": "-1",
+              "discount_interval": {
+                "lower": "0",
+                "upper": "1",
+                "lower_closed": true,
+                "upper_closed": false
+              }
+            },
+            {
+              "owner": 1,
+              "deviation_profile": "RX",
+              "target_stage_payoff": "2",
+              "deviation_stage_payoff": "1",
+              "punishment_stage_payoff": "2",
+              "slack_at_zero": "1",
+              "slack_slope": "-1",
+              "discount_interval": {
+                "lower": "0",
+                "upper": "1",
+                "lower_closed": true,
+                "upper_closed": false
+              }
+            }
+          ],
+          "sustainable_for_some_discount_pair": true,
+          "common_discount_interval": {
+            "lower": "0",
+            "upper": "1",
+            "lower_closed": true,
+            "upper_closed": false
+          },
+          "sustainable_for_some_common_discount": true
+        },
+        {
+          "target": "RR",
+          "punishment": "XX",
+          "owner_incentive_constraints": [
+            {
+              "owner": 0,
+              "deviation_profile": "XR",
+              "target_stage_payoff": "2",
+              "deviation_stage_payoff": "1",
+              "punishment_stage_payoff": "4",
+              "slack_at_zero": "1",
+              "slack_slope": "-3",
+              "discount_interval": {
+                "lower": "0",
+                "upper": "1/3",
+                "lower_closed": true,
+                "upper_closed": true
+              }
+            },
+            {
+              "owner": 1,
+              "deviation_profile": "RX",
+              "target_stage_payoff": "2",
+              "deviation_stage_payoff": "1",
+              "punishment_stage_payoff": "4",
+              "slack_at_zero": "1",
+              "slack_slope": "-3",
+              "discount_interval": {
+                "lower": "0",
+                "upper": "1/3",
+                "lower_closed": true,
+                "upper_closed": true
+              }
+            }
+          ],
+          "sustainable_for_some_discount_pair": true,
+          "common_discount_interval": {
+            "lower": "0",
+            "upper": "1/3",
+            "lower_closed": true,
+            "upper_closed": true
+          },
+          "sustainable_for_some_common_discount": true
+        },
+        {
+          "target": "RX",
+          "punishment": "RR",
+          "owner_incentive_constraints": [
+            {
+              "owner": 0,
+              "deviation_profile": "XX",
+              "target_stage_payoff": "0",
+              "deviation_stage_payoff": "4",
+              "punishment_stage_payoff": "2",
+              "slack_at_zero": "-4",
+              "slack_slope": "2",
+              "discount_interval": null
+            },
+            {
+              "owner": 1,
+              "deviation_profile": "RR",
+              "target_stage_payoff": "1",
+              "deviation_stage_payoff": "2",
+              "punishment_stage_payoff": "2",
+              "slack_at_zero": "-1",
+              "slack_slope": "0",
+              "discount_interval": null
+            }
+          ],
+          "sustainable_for_some_discount_pair": false,
+          "common_discount_interval": null,
+          "sustainable_for_some_common_discount": false
+        },
+        {
+          "target": "RX",
+          "punishment": "XX",
+          "owner_incentive_constraints": [
+            {
+              "owner": 0,
+              "deviation_profile": "XX",
+              "target_stage_payoff": "0",
+              "deviation_stage_payoff": "4",
+              "punishment_stage_payoff": "4",
+              "slack_at_zero": "-4",
+              "slack_slope": "0",
+              "discount_interval": null
+            },
+            {
+              "owner": 1,
+              "deviation_profile": "RR",
+              "target_stage_payoff": "1",
+              "deviation_stage_payoff": "2",
+              "punishment_stage_payoff": "4",
+              "slack_at_zero": "-1",
+              "slack_slope": "-2",
+              "discount_interval": null
+            }
+          ],
+          "sustainable_for_some_discount_pair": false,
+          "common_discount_interval": null,
+          "sustainable_for_some_common_discount": false
+        },
+        {
+          "target": "XR",
+          "punishment": "RR",
+          "owner_incentive_constraints": [
+            {
+              "owner": 0,
+              "deviation_profile": "RR",
+              "target_stage_payoff": "1",
+              "deviation_stage_payoff": "2",
+              "punishment_stage_payoff": "2",
+              "slack_at_zero": "-1",
+              "slack_slope": "0",
+              "discount_interval": null
+            },
+            {
+              "owner": 1,
+              "deviation_profile": "XX",
+              "target_stage_payoff": "0",
+              "deviation_stage_payoff": "4",
+              "punishment_stage_payoff": "2",
+              "slack_at_zero": "-4",
+              "slack_slope": "2",
+              "discount_interval": null
+            }
+          ],
+          "sustainable_for_some_discount_pair": false,
+          "common_discount_interval": null,
+          "sustainable_for_some_common_discount": false
+        },
+        {
+          "target": "XR",
+          "punishment": "XX",
+          "owner_incentive_constraints": [
+            {
+              "owner": 0,
+              "deviation_profile": "RR",
+              "target_stage_payoff": "1",
+              "deviation_stage_payoff": "2",
+              "punishment_stage_payoff": "4",
+              "slack_at_zero": "-1",
+              "slack_slope": "-2",
+              "discount_interval": null
+            },
+            {
+              "owner": 1,
+              "deviation_profile": "XX",
+              "target_stage_payoff": "0",
+              "deviation_stage_payoff": "4",
+              "punishment_stage_payoff": "4",
+              "slack_at_zero": "-4",
+              "slack_slope": "0",
+              "discount_interval": null
+            }
+          ],
+          "sustainable_for_some_discount_pair": false,
+          "common_discount_interval": null,
+          "sustainable_for_some_common_discount": false
+        },
+        {
+          "target": "XX",
+          "punishment": "RR",
+          "owner_incentive_constraints": [
+            {
+              "owner": 0,
+              "deviation_profile": "RX",
+              "target_stage_payoff": "4",
+              "deviation_stage_payoff": "0",
+              "punishment_stage_payoff": "2",
+              "slack_at_zero": "4",
+              "slack_slope": "-2",
+              "discount_interval": {
+                "lower": "0",
+                "upper": "1",
+                "lower_closed": true,
+                "upper_closed": false
+              }
+            },
+            {
+              "owner": 1,
+              "deviation_profile": "XR",
+              "target_stage_payoff": "4",
+              "deviation_stage_payoff": "0",
+              "punishment_stage_payoff": "2",
+              "slack_at_zero": "4",
+              "slack_slope": "-2",
+              "discount_interval": {
+                "lower": "0",
+                "upper": "1",
+                "lower_closed": true,
+                "upper_closed": false
+              }
+            }
+          ],
+          "sustainable_for_some_discount_pair": true,
+          "common_discount_interval": {
+            "lower": "0",
+            "upper": "1",
+            "lower_closed": true,
+            "upper_closed": false
+          },
+          "sustainable_for_some_common_discount": true
+        },
+        {
+          "target": "XX",
+          "punishment": "XX",
+          "owner_incentive_constraints": [
+            {
+              "owner": 0,
+              "deviation_profile": "RX",
+              "target_stage_payoff": "4",
+              "deviation_stage_payoff": "0",
+              "punishment_stage_payoff": "4",
+              "slack_at_zero": "4",
+              "slack_slope": "-4",
+              "discount_interval": {
+                "lower": "0",
+                "upper": "1",
+                "lower_closed": true,
+                "upper_closed": false
+              }
+            },
+            {
+              "owner": 1,
+              "deviation_profile": "XR",
+              "target_stage_payoff": "4",
+              "deviation_stage_payoff": "0",
+              "punishment_stage_payoff": "4",
+              "slack_at_zero": "4",
+              "slack_slope": "-4",
+              "discount_interval": {
+                "lower": "0",
+                "upper": "1",
+                "lower_closed": true,
+                "upper_closed": false
+              }
+            }
+          ],
+          "sustainable_for_some_discount_pair": true,
+          "common_discount_interval": {
+            "lower": "0",
+            "upper": "1",
+            "lower_closed": true,
+            "upper_closed": false
+          },
+          "sustainable_for_some_common_discount": true
+        }
+      ],
+      "plan_family": "Pure constant targets followed forever by a pure stage Nash punishment after any deviation.",
+      "incentive_inequality": "slack_at_zero + discount * slack_slope >= 0, with 0 <= discount < 1.",
+      "assumptions": [
+        "The same two owners and bounded cardinal stage payoffs recur forever; each owner has a fixed geometric discount in [0,1).",
+        "Both actions are perfectly and publicly observed after simultaneous choice; any off-target profile switches the public state permanently to punishment.",
+        "The punishment state is absorbing even after further deviations. Its prescribed profile is a pure stage Nash equilibrium at every history.",
+        "When supplied by the bilateral bridge, the identical resident cohort, origin, resources, quotas and continuation reset exogenously each period; movement does not carry into the next period.",
+        "Bilateral owner payoff scores, including future net PV, are stipulated cardinal episode utilities, not repeated cash receipts or a valuation of the same continuing assets. Inter-episode patience is separate from discounting already inside net PV."
+      ],
+      "limitations": [
+        "These are exact incentive conditions within the specified grim-trigger family, not all subgame-perfect equilibria. No mixed punishment, finite punishment, renegotiation-proofness or coalition-proofness is solved.",
+        "No pure stage Nash means this family is empty, not that the repeated game has no equilibrium. Empty common-discount domains can coexist with feasible heterogeneous discount pairs.",
+        "More patience need not help: a punishment that rewards deviation can impose an upper bound. Discount one is excluded, and weak boundary indifference is permitted.",
+        "No plan, discount factor, monitoring technology, enforcement mechanism or equilibrium-selection rule is estimated or implemented in the integrated engine.",
+        "Exact arithmetic and a one-shot-deviation argument are not a new Lean theorem, empirical evidence, causal institutional ranking or whole-society validation."
+      ],
+      "equilibrium_selected": false,
+      "empirical_data_used": false,
+      "whole_society_validated": false
+    },
+    "heterogeneous_patience_only": {
+      "schema": "institutional-lab/repeated-policy-plans/v1",
+      "payoffs": {
+        "RR": [
+          "3",
+          "2"
+        ],
+        "RX": [
+          "0",
+          "1"
+        ],
+        "XR": [
+          "5",
+          "0"
+        ],
+        "XX": [
+          "2",
+          "4"
+        ]
+      },
+      "payoff_sha256": "810a07344c4e97ff3e41f29b7b2723a207cec6acf810e3c30491966708ab597a",
+      "pure_nash_punishment_profiles": [
+        "XX"
+      ],
+      "plans": [
+        {
+          "target": "RR",
+          "punishment": "XX",
+          "owner_incentive_constraints": [
+            {
+              "owner": 0,
+              "deviation_profile": "XR",
+              "target_stage_payoff": "3",
+              "deviation_stage_payoff": "5",
+              "punishment_stage_payoff": "2",
+              "slack_at_zero": "-2",
+              "slack_slope": "3",
+              "discount_interval": {
+                "lower": "2/3",
+                "upper": "1",
+                "lower_closed": true,
+                "upper_closed": false
+              }
+            },
+            {
+              "owner": 1,
+              "deviation_profile": "RX",
+              "target_stage_payoff": "2",
+              "deviation_stage_payoff": "1",
+              "punishment_stage_payoff": "4",
+              "slack_at_zero": "1",
+              "slack_slope": "-3",
+              "discount_interval": {
+                "lower": "0",
+                "upper": "1/3",
+                "lower_closed": true,
+                "upper_closed": true
+              }
+            }
+          ],
+          "sustainable_for_some_discount_pair": true,
+          "common_discount_interval": null,
+          "sustainable_for_some_common_discount": false
+        },
+        {
+          "target": "RX",
+          "punishment": "XX",
+          "owner_incentive_constraints": [
+            {
+              "owner": 0,
+              "deviation_profile": "XX",
+              "target_stage_payoff": "0",
+              "deviation_stage_payoff": "2",
+              "punishment_stage_payoff": "2",
+              "slack_at_zero": "-2",
+              "slack_slope": "0",
+              "discount_interval": null
+            },
+            {
+              "owner": 1,
+              "deviation_profile": "RR",
+              "target_stage_payoff": "1",
+              "deviation_stage_payoff": "2",
+              "punishment_stage_payoff": "4",
+              "slack_at_zero": "-1",
+              "slack_slope": "-2",
+              "discount_interval": null
+            }
+          ],
+          "sustainable_for_some_discount_pair": false,
+          "common_discount_interval": null,
+          "sustainable_for_some_common_discount": false
+        },
+        {
+          "target": "XR",
+          "punishment": "XX",
+          "owner_incentive_constraints": [
+            {
+              "owner": 0,
+              "deviation_profile": "RR",
+              "target_stage_payoff": "5",
+              "deviation_stage_payoff": "3",
+              "punishment_stage_payoff": "2",
+              "slack_at_zero": "2",
+              "slack_slope": "1",
+              "discount_interval": {
+                "lower": "0",
+                "upper": "1",
+                "lower_closed": true,
+                "upper_closed": false
+              }
+            },
+            {
+              "owner": 1,
+              "deviation_profile": "XX",
+              "target_stage_payoff": "0",
+              "deviation_stage_payoff": "4",
+              "punishment_stage_payoff": "4",
+              "slack_at_zero": "-4",
+              "slack_slope": "0",
+              "discount_interval": null
+            }
+          ],
+          "sustainable_for_some_discount_pair": false,
+          "common_discount_interval": null,
+          "sustainable_for_some_common_discount": false
+        },
+        {
+          "target": "XX",
+          "punishment": "XX",
+          "owner_incentive_constraints": [
+            {
+              "owner": 0,
+              "deviation_profile": "RX",
+              "target_stage_payoff": "2",
+              "deviation_stage_payoff": "0",
+              "punishment_stage_payoff": "2",
+              "slack_at_zero": "2",
+              "slack_slope": "-2",
+              "discount_interval": {
+                "lower": "0",
+                "upper": "1",
+                "lower_closed": true,
+                "upper_closed": false
+              }
+            },
+            {
+              "owner": 1,
+              "deviation_profile": "XR",
+              "target_stage_payoff": "4",
+              "deviation_stage_payoff": "0",
+              "punishment_stage_payoff": "4",
+              "slack_at_zero": "4",
+              "slack_slope": "-4",
+              "discount_interval": {
+                "lower": "0",
+                "upper": "1",
+                "lower_closed": true,
+                "upper_closed": false
+              }
+            }
+          ],
+          "sustainable_for_some_discount_pair": true,
+          "common_discount_interval": {
+            "lower": "0",
+            "upper": "1",
+            "lower_closed": true,
+            "upper_closed": false
+          },
+          "sustainable_for_some_common_discount": true
+        }
+      ],
+      "plan_family": "Pure constant targets followed forever by a pure stage Nash punishment after any deviation.",
+      "incentive_inequality": "slack_at_zero + discount * slack_slope >= 0, with 0 <= discount < 1.",
+      "assumptions": [
+        "The same two owners and bounded cardinal stage payoffs recur forever; each owner has a fixed geometric discount in [0,1).",
+        "Both actions are perfectly and publicly observed after simultaneous choice; any off-target profile switches the public state permanently to punishment.",
+        "The punishment state is absorbing even after further deviations. Its prescribed profile is a pure stage Nash equilibrium at every history.",
+        "When supplied by the bilateral bridge, the identical resident cohort, origin, resources, quotas and continuation reset exogenously each period; movement does not carry into the next period.",
+        "Bilateral owner payoff scores, including future net PV, are stipulated cardinal episode utilities, not repeated cash receipts or a valuation of the same continuing assets. Inter-episode patience is separate from discounting already inside net PV."
+      ],
+      "limitations": [
+        "These are exact incentive conditions within the specified grim-trigger family, not all subgame-perfect equilibria. No mixed punishment, finite punishment, renegotiation-proofness or coalition-proofness is solved.",
+        "No pure stage Nash means this family is empty, not that the repeated game has no equilibrium. Empty common-discount domains can coexist with feasible heterogeneous discount pairs.",
+        "More patience need not help: a punishment that rewards deviation can impose an upper bound. Discount one is excluded, and weak boundary indifference is permitted.",
+        "No plan, discount factor, monitoring technology, enforcement mechanism or equilibrium-selection rule is estimated or implemented in the integrated engine.",
+        "Exact arithmetic and a one-shot-deviation argument are not a new Lean theorem, empirical evidence, causal institutional ranking or whole-society validation."
+      ],
+      "equilibrium_selected": false,
+      "empirical_data_used": false,
+      "whole_society_validated": false
+    },
+    "matching_pennies": {
+      "schema": "institutional-lab/repeated-policy-plans/v1",
+      "payoffs": {
+        "RR": [
+          "1",
+          "-1"
+        ],
+        "RX": [
+          "-1",
+          "1"
+        ],
+        "XR": [
+          "-1",
+          "1"
+        ],
+        "XX": [
+          "1",
+          "-1"
+        ]
+      },
+      "payoff_sha256": "6d8e3019695a9227585d768275f0e974faa661c6883a66afb0b91ee53ad643fe",
+      "pure_nash_punishment_profiles": [],
+      "plans": [],
+      "plan_family": "Pure constant targets followed forever by a pure stage Nash punishment after any deviation.",
+      "incentive_inequality": "slack_at_zero + discount * slack_slope >= 0, with 0 <= discount < 1.",
+      "assumptions": [
+        "The same two owners and bounded cardinal stage payoffs recur forever; each owner has a fixed geometric discount in [0,1).",
+        "Both actions are perfectly and publicly observed after simultaneous choice; any off-target profile switches the public state permanently to punishment.",
+        "The punishment state is absorbing even after further deviations. Its prescribed profile is a pure stage Nash equilibrium at every history.",
+        "When supplied by the bilateral bridge, the identical resident cohort, origin, resources, quotas and continuation reset exogenously each period; movement does not carry into the next period.",
+        "Bilateral owner payoff scores, including future net PV, are stipulated cardinal episode utilities, not repeated cash receipts or a valuation of the same continuing assets. Inter-episode patience is separate from discounting already inside net PV."
+      ],
+      "limitations": [
+        "These are exact incentive conditions within the specified grim-trigger family, not all subgame-perfect equilibria. No mixed punishment, finite punishment, renegotiation-proofness or coalition-proofness is solved.",
+        "No pure stage Nash means this family is empty, not that the repeated game has no equilibrium. Empty common-discount domains can coexist with feasible heterogeneous discount pairs.",
+        "More patience need not help: a punishment that rewards deviation can impose an upper bound. Discount one is excluded, and weak boundary indifference is permitted.",
+        "No plan, discount factor, monitoring technology, enforcement mechanism or equilibrium-selection rule is estimated or implemented in the integrated engine.",
+        "Exact arithmetic and a one-shot-deviation argument are not a new Lean theorem, empirical evidence, causal institutional ranking or whole-society validation."
+      ],
+      "equilibrium_selected": false,
+      "empirical_data_used": false,
+      "whole_society_validated": false
+    }
+  },
+  "empirical_data_used": false,
+  "preferences_estimated": false,
+  "equilibrium_selected": false,
+  "causal_institutional_ranking_established": false,
+  "whole_society_validated": false,
+  "limitations": [
+    "Bilateral examples reuse the same one-period inputs, reset exogenously between periods. They do not simulate carried-over resident location, resources or financial stocks.",
+    "Abstract payoff controls are not observed or calibrated jurisdictions. Conditional repeated-game incentives are not new empirical evidence.",
+    "Every target and pure Nash punishment pair is retained, including infeasible plans. These do not exhaust subgame-perfect equilibria.",
+    "Public perfect monitoring, fixed owners, geometric patience and credible permanent reversion are assumptions; no discount factor or plan is selected.",
+    "Content hashes identify normalized inputs, not authentication, preregistration or executable identity. No new Lean theorem or causal regime ranking is established."
+  ]
+}
