@@ -140,6 +140,14 @@ every probability pair is an equilibrium. These are conditional expected-utility
 solutions, not selection rules, observed frequencies, dynamic stability or new
 empirical evidence. Existing pure-only reports remain unchanged.
 
+The opt-in [correlated-policy solver](docs/POLICY_CORRELATED_EQUILIBRIA.md)
+retains the full set of joint policy lotteries supported by private ruler
+recommendations, represented by all exact vertices and their convex hull. It
+also reports each owner's and each resident's own attainable expected-value
+range. A trusted recommendation device is assumed, not implemented or selected;
+these are conditional model possibilities, not observed coordination or new
+empirical evidence.
+
 ## Ruler-preference frontier (0.24)
 
 The [exact preference model](docs/RULER_PREFERENCE_FRONTIER.md) extends exit discipline with the decision-maker's financial exposure, separate private/social/competitive benefits and governance penalties. A [Lean module](docs/BIASED_RULER_FORMAL_SCOPE.md) proves conditional thresholds, bounded-preference guarantees, finite-deterrence limits and exit-feedback reversal. These are two-action incentive results, not a proof that every monarchy fails or a full repeated-game equilibrium analysis.
