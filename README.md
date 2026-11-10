@@ -64,6 +64,8 @@ A [matched online-blend evaluation](docs/ONLINE_BLEND_BRIER.md) now gives the un
 
 A [frozen-prediction influence diagnostic](docs/BLEND_INFLUENCE_DIAGNOSTIC.md) finds that omitting one of the 24 evaluation months changes the equal-row blend-versus-lagged ordering in 9 cases, while the stock- and realized-core-weighted orderings remain unchanged under all 24 omissions. This is sample sensitivity, not retraining, a confidence interval or new validation.
 
+A [contiguous-block influence diagnostic](docs/BLEND_BLOCK_INFLUENCE.md) shows that this single-month stability does not extend to longer periods: all three stock/core-weighted blend advantages over lagged reverse for 2 of 19 six-month omissions and 5 of 13 twelve-month omissions. All blocks, baselines and weightings are retained, with predictions and training histories frozen. Overlapping-block counts are descriptive sensitivity, not independent trials or new validation.
+
 A [labor-origin diagnostic](docs/BLEND_ORIGIN_DIAGNOSTIC.md) disaggregates the same frozen comparisons: the blend's favorable stock-weighted score masks a higher mean error than lagged for U origins in this inspected sample. Labor states are not demographic groups, and this is not a fairness or holdout validation.
 
 A [destination-residual diagnostic](docs/BLEND_RESIDUAL_DIAGNOSTIC.md) traces that U-origin difference to the U-to-U cell. The blend underpredicts its observed conditional share by 1.054 percentage points on average, versus 0.255 for lagged; larger squared mean residuals outweigh lower centered error variation. All states, destinations and baselines remain visible. This exact equal-month decomposition changes no prediction and establishes neither individual calibration nor demographic fairness.
