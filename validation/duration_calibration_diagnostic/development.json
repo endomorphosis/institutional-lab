@@ -1,0 +1,1022 @@
+{
+  "schema": "institutional-lab/duration-calibration-compatibility/v1",
+  "evaluation_role": "exploratory_inspected_development_pooled_reconstruction",
+  "states": "EUN",
+  "source_fit": {
+    "training_months": [
+      "2022-01",
+      "2022-02",
+      "2022-03",
+      "2022-04",
+      "2022-05",
+      "2022-06",
+      "2022-07",
+      "2022-08",
+      "2022-09",
+      "2022-10",
+      "2022-11",
+      "2022-12",
+      "2023-01",
+      "2023-02",
+      "2023-03",
+      "2023-04",
+      "2023-05",
+      "2023-06",
+      "2023-07",
+      "2023-08",
+      "2023-09",
+      "2023-10",
+      "2023-11",
+      "2023-12"
+    ],
+    "forecast_origin": "2023-12",
+    "source_core_rows_sha256": "f205c1a23b9c8bba61408e822354774bc7079bc1bc649e3a8ecec2ea1fbe33fa",
+    "pooled_core_mass_thousands": {
+      "EE": "3674607",
+      "EU": "36595",
+      "EN": "114493",
+      "UE": "41661",
+      "UU": "67878",
+      "UN": "35310",
+      "NE": "112440",
+      "NU": "40111",
+      "NN": "2235253"
+    },
+    "origin_exposure_thousands": [
+      "3825695",
+      "144849",
+      "2387804"
+    ],
+    "matrix": [
+      [
+        "3674607/3825695",
+        "7319/765139",
+        "114493/3825695"
+      ],
+      [
+        "13887/48283",
+        "22626/48283",
+        "11770/48283"
+      ],
+      [
+        "28110/596951",
+        "40111/2387804",
+        "2235253/2387804"
+      ]
+    ],
+    "interpretation": "Exact normalization of rounded decimal survey masses, not exact population probabilities; pooled model only"
+  },
+  "source_fit_sha256": "2b1c2047c6bdb828036a5e9aac252fadc0bd30e97e1c4dbf54b36bf3b91702b0",
+  "cases": {
+    "half_exit_odds": {
+      "age_two_exit_odds_multiplier": "1/2",
+      "compatibility": {
+        "state_age_weights": [
+          [
+            "1/2",
+            "1/2"
+          ],
+          [
+            "1/2",
+            "1/2"
+          ],
+          [
+            "1/2",
+            "1/2"
+          ]
+        ],
+        "age_matrices": [
+          [
+            [
+              "3674607/3825695",
+              "7319/765139",
+              "114493/3825695"
+            ],
+            [
+              "13887/48283",
+              "22626/48283",
+              "11770/48283"
+            ],
+            [
+              "28110/596951",
+              "40111/2387804",
+              "2235253/2387804"
+            ]
+          ],
+          [
+            [
+              "3674607/3750151",
+              "36595/7500302",
+              "114493/7500302"
+            ],
+            [
+              "13887/70909",
+              "45252/70909",
+              "11770/70909"
+            ],
+            [
+              "37480/1541019",
+              "40111/4623057",
+              "4470506/4623057"
+            ]
+          ]
+        ],
+        "implied_matrix": [
+          [
+            "13919128371261/14346933929945",
+            "82894972043/11477547143956",
+            "1296747374521/57387735719780"
+          ],
+          [
+            "827609652/3423699247",
+            "1894644675/3423699247",
+            "701444920/3423699247"
+          ],
+          [
+            "32845883785/919912833069",
+            "281212645571/22077907993656",
+            "21008394137245/22077907993656"
+          ]
+        ],
+        "by_state": {
+          "E": {
+            "source_row": [
+              "3674607/3825695",
+              "7319/765139",
+              "114493/3825695"
+            ],
+            "implied_row": [
+              "13919128371261/14346933929945",
+              "82894972043/11477547143956",
+              "1296747374521/57387735719780"
+            ],
+            "signed_residual": [
+              "138797255604/14346933929945",
+              "-26894448633/11477547143956",
+              "-420716779251/57387735719780"
+            ],
+            "l1": "277594511208/14346933929945",
+            "total_variation": "138797255604/14346933929945",
+            "mean_absolute_cell_residual": "92531503736/14346933929945"
+          },
+          "U": {
+            "source_row": [
+              "13887/48283",
+              "22626/48283",
+              "11770/48283"
+            ],
+            "implied_row": [
+              "827609652/3423699247",
+              "1894644675/3423699247",
+              "701444920/3423699247"
+            ],
+            "signed_residual": [
+              "-157103631/3423699247",
+              "290257641/3423699247",
+              "-133154010/3423699247"
+            ],
+            "l1": "580515282/3423699247",
+            "total_variation": "290257641/3423699247",
+            "mean_absolute_cell_residual": "193505094/3423699247"
+          },
+          "N": {
+            "source_row": [
+              "28110/596951",
+              "40111/2387804",
+              "2235253/2387804"
+            ],
+            "implied_row": [
+              "32845883785/919912833069",
+              "281212645571/22077907993656",
+              "21008394137245/22077907993656"
+            ],
+            "signed_residual": [
+              "-10472160305/919912833069",
+              "-89658233083/22077907993656",
+              "340990080403/22077907993656"
+            ],
+            "l1": "340990080403/11038953996828",
+            "total_variation": "340990080403/22077907993656",
+            "mean_absolute_cell_residual": "340990080403/33116861990484"
+          }
+        },
+        "equal_row_mean": {
+          "total_variation": "119179906252785858328536429586185293/3253373160311023631148695455371069720",
+          "mean_absolute_cell_residual": "119179906252785858328536429586185293/4880059740466535446723043183056604580"
+        },
+        "maximum_absolute_cell_residual": "290257641/3423699247",
+        "exactly_matches_target": false,
+        "origin_exposure_weights": [
+          "3825695/6358348",
+          "144849/6358348",
+          "596951/1589587"
+        ],
+        "origin_exposure_weighted_mean": {
+          "total_variation": "211869378395469420346003/15633407673686911347159048",
+          "mean_absolute_cell_residual": "211869378395469420346003/23450111510530367020738572"
+        }
+      }
+    },
+    "unchanged_exit_odds": {
+      "age_two_exit_odds_multiplier": "1",
+      "compatibility": {
+        "state_age_weights": [
+          [
+            "1/2",
+            "1/2"
+          ],
+          [
+            "1/2",
+            "1/2"
+          ],
+          [
+            "1/2",
+            "1/2"
+          ]
+        ],
+        "age_matrices": [
+          [
+            [
+              "3674607/3825695",
+              "7319/765139",
+              "114493/3825695"
+            ],
+            [
+              "13887/48283",
+              "22626/48283",
+              "11770/48283"
+            ],
+            [
+              "28110/596951",
+              "40111/2387804",
+              "2235253/2387804"
+            ]
+          ],
+          [
+            [
+              "3674607/3825695",
+              "7319/765139",
+              "114493/3825695"
+            ],
+            [
+              "13887/48283",
+              "22626/48283",
+              "11770/48283"
+            ],
+            [
+              "28110/596951",
+              "40111/2387804",
+              "2235253/2387804"
+            ]
+          ]
+        ],
+        "implied_matrix": [
+          [
+            "3674607/3825695",
+            "7319/765139",
+            "114493/3825695"
+          ],
+          [
+            "13887/48283",
+            "22626/48283",
+            "11770/48283"
+          ],
+          [
+            "28110/596951",
+            "40111/2387804",
+            "2235253/2387804"
+          ]
+        ],
+        "by_state": {
+          "E": {
+            "source_row": [
+              "3674607/3825695",
+              "7319/765139",
+              "114493/3825695"
+            ],
+            "implied_row": [
+              "3674607/3825695",
+              "7319/765139",
+              "114493/3825695"
+            ],
+            "signed_residual": [
+              "0",
+              "0",
+              "0"
+            ],
+            "l1": "0",
+            "total_variation": "0",
+            "mean_absolute_cell_residual": "0"
+          },
+          "U": {
+            "source_row": [
+              "13887/48283",
+              "22626/48283",
+              "11770/48283"
+            ],
+            "implied_row": [
+              "13887/48283",
+              "22626/48283",
+              "11770/48283"
+            ],
+            "signed_residual": [
+              "0",
+              "0",
+              "0"
+            ],
+            "l1": "0",
+            "total_variation": "0",
+            "mean_absolute_cell_residual": "0"
+          },
+          "N": {
+            "source_row": [
+              "28110/596951",
+              "40111/2387804",
+              "2235253/2387804"
+            ],
+            "implied_row": [
+              "28110/596951",
+              "40111/2387804",
+              "2235253/2387804"
+            ],
+            "signed_residual": [
+              "0",
+              "0",
+              "0"
+            ],
+            "l1": "0",
+            "total_variation": "0",
+            "mean_absolute_cell_residual": "0"
+          }
+        },
+        "equal_row_mean": {
+          "total_variation": "0",
+          "mean_absolute_cell_residual": "0"
+        },
+        "maximum_absolute_cell_residual": "0",
+        "exactly_matches_target": true,
+        "origin_exposure_weights": [
+          "3825695/6358348",
+          "144849/6358348",
+          "596951/1589587"
+        ],
+        "origin_exposure_weighted_mean": {
+          "total_variation": "0",
+          "mean_absolute_cell_residual": "0"
+        }
+      }
+    },
+    "double_exit_odds": {
+      "age_two_exit_odds_multiplier": "2",
+      "compatibility": {
+        "state_age_weights": [
+          [
+            "1/2",
+            "1/2"
+          ],
+          [
+            "1/2",
+            "1/2"
+          ],
+          [
+            "1/2",
+            "1/2"
+          ]
+        ],
+        "age_matrices": [
+          [
+            [
+              "3674607/3825695",
+              "7319/765139",
+              "114493/3825695"
+            ],
+            [
+              "13887/48283",
+              "22626/48283",
+              "11770/48283"
+            ],
+            [
+              "28110/596951",
+              "40111/2387804",
+              "2235253/2387804"
+            ]
+          ],
+          [
+            [
+              "3674607/3976783",
+              "73190/3976783",
+              "228986/3976783"
+            ],
+            [
+              "13887/36970",
+              "11313/36970",
+              "1177/3697"
+            ],
+            [
+              "14992/169357",
+              "80222/2540355",
+              "2235253/2540355"
+            ]
+          ]
+        ],
+        "implied_matrix": [
+          [
+            "14335520138073/15213958839185",
+            "85106598187/6085583535674",
+            "1331344411289/30427917678370"
+          ],
+          [
+            "1183908411/3570045020",
+            "1382708799/3570045020",
+            "100342781/357004502"
+          ],
+          [
+            "6855057331/101097830507",
+            "293450591893/12131739660840",
+            "11015682189227/12131739660840"
+          ]
+        ],
+        "by_state": {
+          "E": {
+            "source_row": [
+              "3674607/3825695",
+              "7319/765139",
+              "114493/3825695"
+            ],
+            "implied_row": [
+              "14335520138073/15213958839185",
+              "85106598187/6085583535674",
+              "1331344411289/30427917678370"
+            ],
+            "signed_residual": [
+              "-277594511208/15213958839185",
+              "26894448633/6085583535674",
+              "420716779251/30427917678370"
+            ],
+            "l1": "555189022416/15213958839185",
+            "total_variation": "277594511208/15213958839185",
+            "mean_absolute_cell_residual": "185063007472/15213958839185"
+          },
+          "U": {
+            "source_row": [
+              "13887/48283",
+              "22626/48283",
+              "11770/48283"
+            ],
+            "implied_row": [
+              "1183908411/3570045020",
+              "1382708799/3570045020",
+              "100342781/357004502"
+            ],
+            "signed_residual": [
+              "157103631/3570045020",
+              "-290257641/3570045020",
+              "13315401/357004502"
+            ],
+            "l1": "290257641/1785022510",
+            "total_variation": "290257641/3570045020",
+            "mean_absolute_cell_residual": "96752547/1785022510"
+          },
+          "N": {
+            "source_row": [
+              "28110/596951",
+              "40111/2387804",
+              "2235253/2387804"
+            ],
+            "implied_row": [
+              "6855057331/101097830507",
+              "293450591893/12131739660840",
+              "11015682189227/12131739660840"
+            ],
+            "signed_residual": [
+              "2094432061/101097830507",
+              "89658233083/12131739660840",
+              "-340990080403/12131739660840"
+            ],
+            "l1": "340990080403/6065869830420",
+            "total_variation": "340990080403/12131739660840",
+            "mean_absolute_cell_residual": "340990080403/18197609491260"
+          }
+        },
+        "equal_row_mean": {
+          "total_variation": "841169397040452698325642887957719/19767887761148330800787823261999240",
+          "mean_absolute_cell_residual": "841169397040452698325642887957719/29651831641722496201181734892998860"
+        },
+        "maximum_absolute_cell_residual": "290257641/3570045020",
+        "exactly_matches_target": false,
+        "origin_exposure_weights": [
+          "3825695/6358348",
+          "144849/6358348",
+          "596951/1589587"
+        ],
+        "origin_exposure_weighted_mean": {
+          "total_variation": "4442860294196814059113/189980941619481247142832",
+          "mean_absolute_cell_residual": "4442860294196814059113/284971412429221870714248"
+        }
+      }
+    }
+  },
+  "observational_equivalence": {
+    "initial_state": "U",
+    "initial_age_weights": [
+      "1/2",
+      "1/2",
+      "0"
+    ],
+    "epsilon": "13887/96566",
+    "source_stay_probability": "22626/48283",
+    "cases": {
+      "A": {
+        "compatibility": {
+          "state_age_weights": [
+            [
+              "1/2",
+              "1/2",
+              "0"
+            ],
+            [
+              "1/2",
+              "1/2",
+              "0"
+            ],
+            [
+              "1/2",
+              "1/2",
+              "0"
+            ]
+          ],
+          "age_matrices": [
+            [
+              [
+                "3674607/3825695",
+                "7319/765139",
+                "114493/3825695"
+              ],
+              [
+                "13887/96566",
+                "59139/96566",
+                "11770/48283"
+              ],
+              [
+                "28110/596951",
+                "40111/2387804",
+                "2235253/2387804"
+              ]
+            ],
+            [
+              [
+                "3674607/3825695",
+                "7319/765139",
+                "114493/3825695"
+              ],
+              [
+                "41661/96566",
+                "31365/96566",
+                "11770/48283"
+              ],
+              [
+                "28110/596951",
+                "40111/2387804",
+                "2235253/2387804"
+              ]
+            ],
+            [
+              [
+                "3674607/3825695",
+                "7319/765139",
+                "114493/3825695"
+              ],
+              [
+                "13887/48283",
+                "22626/48283",
+                "11770/48283"
+              ],
+              [
+                "28110/596951",
+                "40111/2387804",
+                "2235253/2387804"
+              ]
+            ]
+          ],
+          "implied_matrix": [
+            [
+              "3674607/3825695",
+              "7319/765139",
+              "114493/3825695"
+            ],
+            [
+              "13887/48283",
+              "22626/48283",
+              "11770/48283"
+            ],
+            [
+              "28110/596951",
+              "40111/2387804",
+              "2235253/2387804"
+            ]
+          ],
+          "by_state": {
+            "E": {
+              "source_row": [
+                "3674607/3825695",
+                "7319/765139",
+                "114493/3825695"
+              ],
+              "implied_row": [
+                "3674607/3825695",
+                "7319/765139",
+                "114493/3825695"
+              ],
+              "signed_residual": [
+                "0",
+                "0",
+                "0"
+              ],
+              "l1": "0",
+              "total_variation": "0",
+              "mean_absolute_cell_residual": "0"
+            },
+            "U": {
+              "source_row": [
+                "13887/48283",
+                "22626/48283",
+                "11770/48283"
+              ],
+              "implied_row": [
+                "13887/48283",
+                "22626/48283",
+                "11770/48283"
+              ],
+              "signed_residual": [
+                "0",
+                "0",
+                "0"
+              ],
+              "l1": "0",
+              "total_variation": "0",
+              "mean_absolute_cell_residual": "0"
+            },
+            "N": {
+              "source_row": [
+                "28110/596951",
+                "40111/2387804",
+                "2235253/2387804"
+              ],
+              "implied_row": [
+                "28110/596951",
+                "40111/2387804",
+                "2235253/2387804"
+              ],
+              "signed_residual": [
+                "0",
+                "0",
+                "0"
+              ],
+              "l1": "0",
+              "total_variation": "0",
+              "mean_absolute_cell_residual": "0"
+            }
+          },
+          "equal_row_mean": {
+            "total_variation": "0",
+            "mean_absolute_cell_residual": "0"
+          },
+          "maximum_absolute_cell_residual": "0",
+          "exactly_matches_target": true
+        },
+        "one_step_no_first_exit": "22626/48283",
+        "two_step_no_first_exit": "3274223715/18649984712"
+      },
+      "B": {
+        "compatibility": {
+          "state_age_weights": [
+            [
+              "1/2",
+              "1/2",
+              "0"
+            ],
+            [
+              "1/2",
+              "1/2",
+              "0"
+            ],
+            [
+              "1/2",
+              "1/2",
+              "0"
+            ]
+          ],
+          "age_matrices": [
+            [
+              [
+                "3674607/3825695",
+                "7319/765139",
+                "114493/3825695"
+              ],
+              [
+                "41661/96566",
+                "31365/96566",
+                "11770/48283"
+              ],
+              [
+                "28110/596951",
+                "40111/2387804",
+                "2235253/2387804"
+              ]
+            ],
+            [
+              [
+                "3674607/3825695",
+                "7319/765139",
+                "114493/3825695"
+              ],
+              [
+                "13887/96566",
+                "59139/96566",
+                "11770/48283"
+              ],
+              [
+                "28110/596951",
+                "40111/2387804",
+                "2235253/2387804"
+              ]
+            ],
+            [
+              [
+                "3674607/3825695",
+                "7319/765139",
+                "114493/3825695"
+              ],
+              [
+                "13887/48283",
+                "22626/48283",
+                "11770/48283"
+              ],
+              [
+                "28110/596951",
+                "40111/2387804",
+                "2235253/2387804"
+              ]
+            ]
+          ],
+          "implied_matrix": [
+            [
+              "3674607/3825695",
+              "7319/765139",
+              "114493/3825695"
+            ],
+            [
+              "13887/48283",
+              "22626/48283",
+              "11770/48283"
+            ],
+            [
+              "28110/596951",
+              "40111/2387804",
+              "2235253/2387804"
+            ]
+          ],
+          "by_state": {
+            "E": {
+              "source_row": [
+                "3674607/3825695",
+                "7319/765139",
+                "114493/3825695"
+              ],
+              "implied_row": [
+                "3674607/3825695",
+                "7319/765139",
+                "114493/3825695"
+              ],
+              "signed_residual": [
+                "0",
+                "0",
+                "0"
+              ],
+              "l1": "0",
+              "total_variation": "0",
+              "mean_absolute_cell_residual": "0"
+            },
+            "U": {
+              "source_row": [
+                "13887/48283",
+                "22626/48283",
+                "11770/48283"
+              ],
+              "implied_row": [
+                "13887/48283",
+                "22626/48283",
+                "11770/48283"
+              ],
+              "signed_residual": [
+                "0",
+                "0",
+                "0"
+              ],
+              "l1": "0",
+              "total_variation": "0",
+              "mean_absolute_cell_residual": "0"
+            },
+            "N": {
+              "source_row": [
+                "28110/596951",
+                "40111/2387804",
+                "2235253/2387804"
+              ],
+              "implied_row": [
+                "28110/596951",
+                "40111/2387804",
+                "2235253/2387804"
+              ],
+              "signed_residual": [
+                "0",
+                "0",
+                "0"
+              ],
+              "l1": "0",
+              "total_variation": "0",
+              "mean_absolute_cell_residual": "0"
+            }
+          },
+          "equal_row_mean": {
+            "total_variation": "0",
+            "mean_absolute_cell_residual": "0"
+          },
+          "maximum_absolute_cell_residual": "0",
+          "exactly_matches_target": true
+        },
+        "one_step_no_first_exit": "22626/48283",
+        "two_step_no_first_exit": "4531052763/18649984712"
+      }
+    },
+    "two_step_survival_B_minus_A": "157103631/2331248089",
+    "interpretation": "Constructed non-identification example for one pooled one-step table under a fixed stipulated age mix; not two empirically estimated schedules."
+  },
+  "units": {
+    "probabilities": "dimensionless",
+    "residuals_and_scores": "dimensionless probability differences; 1 = 100 percentage points",
+    "origin_exposures": "summed monthly represented-core origin flow masses in thousands; repeated observations, not unique people"
+  },
+  "held_out_validation_established": false,
+  "duration_calibration_established": false,
+  "whole_society_validated": false,
+  "limitations": [
+    "Target rows normalize Jan2022-Dec2023 destination-labeled rounded BLS CPS core flows by pooled origin exposure (Dec2021->Jan2022 through Nov2023->Dec2023). They are exposure-weighted pooled rows, not a single-month table or measured age-one transition probabilities.",
+    "The age-one matrix is set equal to the pooled target only as an explicit unvalidated assumption. Age-two exit odds multipliers 1/2, 1 and 2 and half-at-each-age weights are stipulated, not fitted or estimated.",
+    "Age weights are conditional on each initial E/U/N state. Pooled observed core-flow exposures weight discrepancies across origin states only; they contain no measured spell-age information and are not origin stock shares.",
+    "Equal-row mean absolute cell residual averages absolute probability discrepancies across all nine cells. Row total variation is half the L1 row residual; weighted scores reuse the same source exposures for every schedule.",
+    "Exact agreement is only with this pooled rounded-flow target at the stipulated initial age mix. It establishes neither agreement in any individual month nor future aggregate agreement as ages evolve.",
+    "The witness uses the same fixed initial age mix in both schedules. Two-step no-first-exit survival excludes returns; it is a stipulated model probability, not an observed duration distribution.",
+    "No forecasts, new observations, duration estimates, causal effects, significance tests, IID intervals or external validation are supplied. Revised survey estimates and already-inspected sources do not establish a holdout.",
+    "Rational arithmetic is exact for retained rounded source numbers and chosen model inputs, not exact population probabilities. Executable identities and regression tests are not Lean proofs or empirical validation.",
+    "Core rows condition on remaining in the represented civilian noninstitutional age-16+ survey universe. Scope flows, unobserved heterogeneity and job-to-job moves are not modeled; state spells are not job spells. Historical sources, defaults and adverse benchmarks are unchanged."
+  ],
+  "source_verification": {
+    "labor": {
+      "schema": "institutional-lab/cps-labor-flows-sources/v1",
+      "retrieved_at_utc": "2026-11-01T19:24:22.363848+00:00",
+      "agency": "U.S. Bureau of Labor Statistics",
+      "product": "Research series on labor force status flows from the Current Population Survey",
+      "universe": "United States civilian noninstitutional population age 16 and over, both sexes",
+      "adjustment": "seasonally adjusted",
+      "units": "thousands of persons",
+      "temporal_convention": "Month labels describe destination month; first flow letter is origin status in previous month.",
+      "series": {
+        "E": {
+          "series_id": "LNS12000000",
+          "source_label": "Total employment"
+        },
+        "U": {
+          "series_id": "LNS13000000",
+          "source_label": "Total unemployment"
+        },
+        "N": {
+          "series_id": "LNS15000000",
+          "source_label": "Total not in labor force"
+        },
+        "EE": {
+          "series_id": "LNS17000000",
+          "source_label": "Employed to employed"
+        },
+        "EU": {
+          "series_id": "LNS17400000",
+          "source_label": "Employed to unemployed"
+        },
+        "EN": {
+          "series_id": "LNS17800000",
+          "source_label": "Employed to not in labor force"
+        },
+        "UE": {
+          "series_id": "LNS17100000",
+          "source_label": "Unemployed to employed"
+        },
+        "UU": {
+          "series_id": "LNS17500000",
+          "source_label": "Unemployed to unemployed"
+        },
+        "UN": {
+          "series_id": "LNS17900000",
+          "source_label": "Unemployed to not in labor force"
+        },
+        "NE": {
+          "series_id": "LNS17200000",
+          "source_label": "Not in labor force to employed"
+        },
+        "NU": {
+          "series_id": "LNS17600000",
+          "source_label": "Not in labor force to unemployed"
+        },
+        "NN": {
+          "series_id": "LNS18000000",
+          "source_label": "Not in labor force to not in labor force"
+        },
+        "OE": {
+          "series_id": "LNS17300000",
+          "source_label": "Other inflows to employed(1)"
+        },
+        "OU": {
+          "series_id": "LNS17700000",
+          "source_label": "Other inflows to unemployed(1)"
+        },
+        "ON": {
+          "series_id": "LNS18100000",
+          "source_label": "Other inflows to not in labor force(1)"
+        },
+        "EO": {
+          "series_id": "LNS18200000",
+          "source_label": "Employed to other outflows"
+        },
+        "UO": {
+          "series_id": "LNS18300000",
+          "source_label": "Unemployed to other outflows"
+        },
+        "NO": {
+          "series_id": "LNS18400000",
+          "source_label": "Not in labor force to other outflows"
+        }
+      },
+      "observation_count": 666,
+      "missing_observations": [],
+      "windows": {
+        "specified_at_utc": "2026-11-01T19:23:35Z",
+        "training_months": [
+          "2022-01",
+          "2023-12"
+        ],
+        "evaluation_months": [
+          "2024-01",
+          "2024-12"
+        ],
+        "starting_stock_month": "2021-12",
+        "selection": "Fixed before retrieving numerical historical source values; current-vintage retrospective assessment, not real-time forecast validation.",
+        "universe": "United States civilian noninstitutional population age 16 and over, both sexes",
+        "adjustment": "seasonally adjusted",
+        "units": "thousands of persons"
+      },
+      "limitations": [
+        "Current retrieved revised vintage, not data available at forecast origin. Seasonal factors may use later information.",
+        "BLS research flow estimates reconcile sample overlap, nonresponse and stock estimates; not raw independently sampled individual trajectories.",
+        "O inflows include persons turning 16 and population-control adjustments; O outflows include estimated deaths and population-control adjustments.",
+        "Other flows are survey-universe accounting terms, not separately identified migration, mortality or causal labor behavior.",
+        "Separately seasonally adjusted series and rounding may leave stock-flow discrepancies. Retain and report them.",
+        "No survey covariance or uncertainty intervals supplied by these point estimates."
+      ],
+      "files": {
+        "sources/series_catalog.html": {
+          "url": "https://www.bls.gov/webapps/legacy/cpsflowstab.htm",
+          "sha256": "34760cd42cc6493869736a27a90aa91d1788093c861cd6e9d3f26a56cdb746e1",
+          "bytes": 69637
+        },
+        "sources/methodology.html": {
+          "url": "https://www.bls.gov/cps/cps_flows.htm",
+          "sha256": "94fccbf5e8722f9ff049ec94f319a12009e8ccccd0e76972c48cfa963ee86dc8",
+          "bytes": 65783
+        },
+        "sources/bls_response.json": {
+          "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+          "sha256": "d547184d227f98365a166c2a54c90645e49ff13442887216bbe091dc5960a6f9",
+          "bytes": 74395
+        },
+        "sources/monthly.csv": {
+          "sha256": "eaa65d04c0b38ee4d5203009d93b3661852e53ec229adaf1eda448d940a65dab",
+          "bytes": 3515
+        },
+        "sources/request.json": {
+          "sha256": "080332412b0c2c04414c30140f6e7d9e2b3c32d53c52bab70eadb76e53e01309",
+          "bytes": 409
+        },
+        "sources/window_specification.json": {
+          "sha256": "f3d3fe943965d6a60b5d3437549da84201cb8724daf4a6d22eacd23553c9713a",
+          "bytes": 503
+        },
+        "sources/gross_flows_methodology.pdf": {
+          "url": "https://www.bls.gov/opub/mlr/2005/09/art1full.pdf",
+          "sha256": "a318546d5ea356a5f96e132da1085a0bab66b9a40c46f6c9f683303ef7568495",
+          "bytes": 67599
+        }
+      }
+    },
+    "external_source_authentication": false
+  },
+  "labor_csv_sha256": "eaa65d04c0b38ee4d5203009d93b3661852e53ec229adaf1eda448d940a65dab"
+}

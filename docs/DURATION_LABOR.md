@@ -1,5 +1,10 @@
 # Opt-in duration-dependent labor-state propagation
 
+For a measured check of whether a stipulated age mix reproduces the pooled CPS
+table, see the [duration-calibration compatibility diagnostic](DURATION_CALIBRATION_DIAGNOSTIC.md).
+It reports exact cell discrepancies and a same-table/different-survival witness.
+It does not estimate ages or hazards from the aggregate flows.
+
 `duration_labor` propagates exact joint mass over E/U/N and consecutive periods
 in the current state. Same-state steps increment age; any state change resets
 age to one. The initial state has age one explicitly, rather than silently
