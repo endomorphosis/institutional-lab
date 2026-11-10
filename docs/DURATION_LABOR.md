@@ -738,3 +738,154 @@ CPS flows. Right-censoring denotes only the finite model observation window;
 it does not identify who will never hit, justify extrapolation beyond the
 window, or correct observational censoring or selection. State spells need not
 be job spells. Existing unfavorable empirical benchmarks remain unchanged.
+
+## Joint first-passage times for two cumulative exposures
+
+`duration_joint_occupancy_first_passage(initial_state, initial_age_weights,
+age_matrices, horizon, *, target_states, thresholds)` in
+`institutional_lab.duration_joint_occupancy_first_passage` is a separate opt-in
+API. It gives the joint first-hit times of **two distinct states on the same
+path**, rather than independent draws from the earlier marginal laws. Existing
+APIs, schemas, empirical outputs, historical data and defaults are unchanged.
+The new schema is `institutional-lab/duration-joint-occupancy-first-passage/v1`.
+
+### Inputs, observation window and resource bounds
+
+- `target_states` is a list or tuple of two distinct E/U/N strings. Its order
+  specifies both coordinates in every paired output. `thresholds` is a list
+  or tuple of two corresponding integers in 1..12. Booleans, floats and
+  integer-valued Fractions are rejected as thresholds; a threshold above the
+  horizon is valid and cannot be hit in that window.
+- Each T_i=t first reaches its threshold in indices **0 through t-1**. The
+  initial period counts, but the endpoint X_h and elapsed pre-observation age
+  do not. Cumulative counts include returns and do not reset on state changes.
+  Spell age still increments on stays and resets to one on moves.
+- Horizon is an integer 0..12. The shared input contract accepts up to twelve
+  initial age weights and twenty-three age matrices, with exact integer or
+  Fraction entries and a 128-bit numerator/denominator input guard. At positive
+  horizon it requires `max_positive_initial_age + horizon - 1` matrices and
+  validates every supplied matrix, including ones not needed for counted paths.
+  Only h-1 transitions affect these h observations; the last transition is not
+  performed. At h=0 no matrices are required and both thresholds are censored.
+- The implementation propagates `(state, spell age, capped counts, first-hit
+  labels)` masses. After a threshold is hit its count caps and its hit label
+  stays immutable, while state and age continue to evolve. The other threshold
+  can then be reached, including on a return. Even after both hits, later
+  observations cannot overwrite either first-hit label.
+- For each target after t observations, there are at most t+1 reachable
+  `(capped count, first-hit label)` combinations: a count below threshold with
+  no hit, or the threshold count with one first-hit time. At the largest input
+  bounds there are at most `3 * 23 * 13^2 = 11,661` propagation keys, before
+  tighter path restrictions, and at most `(h+1)^2` joint output cells. This is
+  bounded dynamic programming, not enumeration of the exponentially many paths.
+- Propagated and aggregated masses, conditional probabilities, moments and
+  association arithmetic use the 12,000-bit result guard. An oversized result
+  raises `ValueError`; it is not rounded and no partial law is returned. Exact
+  arithmetic does not imply all input-valid cases fit the result budget.
+
+### Joint law, marginals and conditioning
+
+- `joint_distribution` has positive-mass rows with `first_hit_periods=[T_1,T_2]`
+  and exact `mass`. An integer t is a first-hit observed-period count, and a
+  null entry means that coordinate has T_i>h. The two coordinates censor
+  separately. `[null,null]` means neither threshold is hit **within this
+  window**, not that neither can ever be hit. Joint masses sum to one.
+  Rows sort lexicographically by the first then second coordinate, with null
+  after integer hits. Distinct target states cannot first hit simultaneously
+  in one counted period, so positive integer diagonal cells are impossible.
+- `marginals`, in input target order, has `target_state`, `threshold` and the
+  five summary fields of the single-threshold first-passage API. These fields
+  exactly recover that API's output: history, hit and right-censored masses,
+  restricted mean E[min(T_i,h)], and mean among hits E[T_i | T_i<=h].
+  Histories condition only their hazard on having not hit earlier:
+  P(T_i=t | T_i>=t). A zero risk set gives a null hazard; no hits give a null
+  mean among hits. The marginal first-hit history is prefix-consistent as the
+  horizon grows, and collapsing later joint hit labels to null recovers the
+  earlier joint law.
+- Each marginal also reports `conditional_hit_by_horizon_given_other_hit`:
+  P(T_i<=h | T_j<=h). The denominator includes **all** paths on which the other
+  threshold hits, even paths where this threshold does not. It is null if the
+  other-hit event has zero probability, and zero when that event is possible
+  but no path hits both. Conditioning on the other complete-window event is
+  model-path selection, not a causal effect or prospective transition hazard.
+- `hit_status_distribution` contains all four `[False,False]`, `[False,True]`,
+  `[True,False]`, `[True,True]` rows with `hit_by_horizon` and `mass`, including
+  zero-mass rows. `both_hit_by_horizon_mass` is the last cell. Each status
+  probability also equals the corresponding joint occupation-count tail event.
+- `both_hit_frechet_bounds` is `[max(0,p1+p2-1), min(p1,p2)]`, where p1 and p2
+  are the marginal hit-by-horizon probabilities. It is the generic probability
+  bound from the two marginals, not a claim that both extremes are attainable
+  under the particular duration model. `hit_indicator_covariance` is the
+  both-hit mass minus p1*p2. It is **not covariance of the two hit times** and
+  zero does not imply their independence. For example, when both thresholds
+  certainly hit, their indicator covariance is zero even if their times are
+  perfectly dependent.
+
+All probabilities, bounds and means are exact fraction strings. At h=0 the
+joint law is `[null,null]` with mass one, histories are empty, hit probabilities
+and restricted means are zero, both marginal censored probabilities are one,
+and conditional fields with impossible conditioning events are null. There is
+no unrestricted waiting-time mean, extrapolation or never-hit inference.
+
+### Equal marginal timing and endpoint laws, opposite associations
+
+Both constructed models below start in N with equal mass at initial ages one
+and two, use h=3 and thresholds E1/U1, and end in E with certainty. In model A,
+the counted paths are `N,E,U` and `N,N,N`, equally likely. In model B they are
+`N,E,E` and `N,N,U`, equally likely. Thus both models have the same marginal E
+hit time (2 or censored, equally likely) and U hit time (3 or censored, equally
+likely), even after conditioning either marginal on the endpoint. But A hits
+both thresholds with probability 1/2, while B never hits both in the window.
+The marginal laws, including their endpoint extensions, cannot identify this
+joint exposure association.
+
+```python
+from fractions import Fraction as F
+from institutional_lab.duration_joint_occupancy_first_passage import (
+    duration_joint_occupancy_first_passage,
+)
+
+identity = ((1, 0, 0), (0, 1, 0), (0, 0, 1))
+a1 = ((0, 1, 0), (1, 0, 0), (1, 0, 0))
+b1 = ((1, 0, 0), (1, 0, 0), (1, 0, 0))
+ne = ((1, 0, 0), (0, 1, 0), (1, 0, 0))
+nu = ((1, 0, 0), (0, 1, 0), (0, 1, 0))
+kwargs = dict(target_states=('E', 'U'), thresholds=(1, 1))
+a = duration_joint_occupancy_first_passage(
+    'N', (F(1, 2), F(1, 2)), (a1, identity, identity, ne), 3, **kwargs)
+b = duration_joint_occupancy_first_passage(
+    'N', (F(1, 2), F(1, 2)), (b1, identity, nu, ne), 3, **kwargs)
+assert a['joint_distribution'] == [
+    {'first_hit_periods': [2, 3], 'mass': '1/2'},
+    {'first_hit_periods': [None, None], 'mass': '1/2'}]
+assert b['joint_distribution'] == [
+    {'first_hit_periods': [2, None], 'mass': '1/2'},
+    {'first_hit_periods': [None, 3], 'mass': '1/2'}]
+assert a['both_hit_by_horizon_mass'] == '1/2'
+assert b['both_hit_by_horizon_mass'] == '0'
+assert a['hit_indicator_covariance'] == '1/4'
+assert b['hit_indicator_covariance'] == '-1/4'
+```
+
+Independent complete-path tests multiply all transition probabilities and
+calculate both first hits from completed prefixes, rather than reusing the
+production recurrence. They cover all starting states, target orders, age
+mixtures and short horizons; all marginal history fields; the four joint
+occupation-tail identities; returns and frozen first hits; h=0; unreachable
+thresholds; final-transition invariance; rare exact conditional probabilities;
+maximum bounds; input validation and immutability; target swapping and state
+relabelling; and result-guard rejection under normal and optimized Python.
+
+```sh
+python -m unittest tests.test_duration_joint_occupancy_first_passage -v
+python -O -m unittest tests.test_duration_joint_occupancy_first_passage -v
+```
+
+These are exact **stipulated single-person model probabilities**, not measured
+joint waiting times, observed population variability, sampling errors,
+parameter uncertainty, empirical validation or a formal proof. Aggregate CPS
+flows do not identify the initial-age mixture or these age-specific transition
+hazards. State spells need not be job spells. Conditional comparisons and
+associations do not identify causal effects. Censoring only records the finite
+model observation window and is not a correction for observational censoring
+or selection. Existing unfavorable empirical benchmarks remain unchanged.

@@ -68,6 +68,8 @@ The separate [cumulative-exposure first-passage API](docs/DURATION_LABOR.md#firs
 
 Its opt-in [endpoint-conditioned first-passage extension](docs/DURATION_LABOR.md#first-passage-times-conditioned-on-endpoint-state) retains the joint first-hit time and endpoint law, continuing transitions after hits. Identical first-passage and endpoint marginals can conceal opposite endpoint-specific hit probabilities. Conditional histories include finite-window censoring, use nulls for impossible endpoints, and condition on future state rather than estimating prospective or causal hazards.
 
+The separate [joint cumulative-exposure first-passage API](docs/DURATION_LABOR.md#joint-first-passage-times-for-two-cumulative-exposures) retains both first-hit times for two distinct E/U/N thresholds on the same path, including paired finite-window censoring. Even identical single-threshold timing and endpoint laws can hide opposite associations between the two exposures. Exact marginal histories, both-hit probabilities and explicitly conditioned comparisons remain stipulated model outputs, not empirical evidence or causal estimates.
+
 The component guides and evidence include historical recovery limitations from their original component-only preparation. The full legacy source and CLI are restored in this checkout; that restoration neither changes the evidence nor establishes a full-check pass. `make check` below is the aggregate validation command. The older component-only checker excludes legacy CLI tests and is not a substitute.
 
 Offline source checks (no source refresh or new scientific trial):
