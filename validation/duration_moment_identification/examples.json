@@ -1,0 +1,662 @@
+{
+  "schema": "institutional-lab/duration-moment-identification-examples/v1",
+  "evaluation_role": "synthetic_conditional_model_examples_no_empirical_inputs",
+  "common_prefix": [
+    "1",
+    "1/2",
+    "1/4",
+    "1/8"
+  ],
+  "mean_new_spell_periods": "2",
+  "unrestricted": {
+    "schema": "institutional-lab/duration-moment-identification/v1",
+    "stationary_exit_probability": "1/2",
+    "mean_new_spell_periods": "2",
+    "supplied_horizon": 3,
+    "supplied_prevalent_survival": [
+      "1",
+      "1/2",
+      "1/4",
+      "1/8"
+    ],
+    "maximum_duration": null,
+    "conditioning_event": "no_first_exit_through_supplied_horizon",
+    "conditioning_probability": "1/8",
+    "restricted_mean_transitions_through_horizon": "7/4",
+    "bounds": {
+      "new_spell_second_moment": {
+        "lower": "11/2",
+        "upper": null,
+        "upper_kind": "unbounded",
+        "lower_attained": true,
+        "upper_attained": null
+      },
+      "new_spell_variance": {
+        "lower": "3/2",
+        "upper": null,
+        "upper_kind": "unbounded",
+        "lower_attained": true,
+        "upper_attained": null
+      },
+      "prevalent_mean_transitions_until_first_exit": {
+        "lower": "15/8",
+        "upper": null,
+        "upper_kind": "unbounded",
+        "lower_attained": true,
+        "upper_attained": null
+      },
+      "conditional_mean_additional_transitions": {
+        "lower": "1",
+        "upper": null,
+        "upper_kind": "unbounded",
+        "lower_attained": true,
+        "upper_attained": null
+      }
+    },
+    "lower_attaining_witness": {
+      "new_spell_pmf": [
+        {
+          "duration": 1,
+          "probability": "1/2"
+        },
+        {
+          "duration": 2,
+          "probability": "1/4"
+        },
+        {
+          "duration": 4,
+          "probability": "1/4"
+        }
+      ],
+      "prevalent_no_first_exit_probability": [
+        "1",
+        "1/2",
+        "1/4",
+        "1/8"
+      ],
+      "moments": {
+        "new_spell_second_moment": "11/2",
+        "new_spell_variance": "3/2",
+        "prevalent_mean_transitions_until_first_exit": "15/8",
+        "conditional_mean_additional_transitions": "1"
+      }
+    },
+    "unbounded_family_examples": [
+      {
+        "new_spell_pmf": [
+          {
+            "duration": 1,
+            "probability": "1/2"
+          },
+          {
+            "duration": 2,
+            "probability": "1/4"
+          },
+          {
+            "duration": 3,
+            "probability": "1/8"
+          },
+          {
+            "duration": 5,
+            "probability": "1/8"
+          }
+        ],
+        "prevalent_no_first_exit_probability": [
+          "1",
+          "1/2",
+          "1/4",
+          "1/8"
+        ],
+        "moments": {
+          "new_spell_second_moment": "23/4",
+          "new_spell_variance": "7/4",
+          "prevalent_mean_transitions_until_first_exit": "31/16",
+          "conditional_mean_additional_transitions": "3/2"
+        }
+      },
+      {
+        "new_spell_pmf": [
+          {
+            "duration": 1,
+            "probability": "1/2"
+          },
+          {
+            "duration": 2,
+            "probability": "1/4"
+          },
+          {
+            "duration": 3,
+            "probability": "3/16"
+          },
+          {
+            "duration": 7,
+            "probability": "1/16"
+          }
+        ],
+        "prevalent_no_first_exit_probability": [
+          "1",
+          "1/2",
+          "1/4",
+          "1/8"
+        ],
+        "moments": {
+          "new_spell_second_moment": "25/4",
+          "new_spell_variance": "9/4",
+          "prevalent_mean_transitions_until_first_exit": "33/16",
+          "conditional_mean_additional_transitions": "5/2"
+        }
+      }
+    ],
+    "unbounded_family": {
+      "minimum_integer_support": 4,
+      "tail_base_duration": 3,
+      "tail_total_mass": "1/4",
+      "high_duration_mass_numerator": "1/4",
+      "second_moment_slope_in_high_duration": "1/4",
+      "second_moment_intercept": "9/2"
+    },
+    "assumptions": [
+      "The supplied exact curve is equilibrium prevalent first-exit survival, not newly entered spell survival or endpoint retention after returns.",
+      "The new-spell law has positive-integer lengths and finite mean 1/e. A finite mean does not require a finite variance or finite prevalent expected wait.",
+      "T counts future transitions until first exit and R(t)=Pr(T>t). Conditional additional wait is E[T-h | T>h]; it is null when R(h)=0.",
+      "A finite hard duration cap is a support assumption, not observation censoring or an observed sample maximum. Without a cap and with R(h)>0, the reported upper bounds are unbounded even among finite-support laws.",
+      "All finite endpoints are attained by the supplied compatible witnesses. Unbounded upper bounds use null endpoints and null attainment, not a finite upper optimizer.",
+      "Moment ranges are marginal. Their values are linked by exact affine identities and cannot be chosen independently. No sampling model, calibration, demographic fairness, or causal intervention is established.",
+      "The algebra and exact runtime witness checks are not a new machine-checked formal proof."
+    ],
+    "empirical_data_used": false,
+    "duration_calibration_established": false,
+    "sampling_uncertainty_quantified": false,
+    "whole_society_validated": false
+  },
+  "arbitrary_hard_cap_scenarios": [
+    {
+      "schema": "institutional-lab/duration-moment-identification/v1",
+      "stationary_exit_probability": "1/2",
+      "mean_new_spell_periods": "2",
+      "supplied_horizon": 3,
+      "supplied_prevalent_survival": [
+        "1",
+        "1/2",
+        "1/4",
+        "1/8"
+      ],
+      "maximum_duration": 4,
+      "conditioning_event": "no_first_exit_through_supplied_horizon",
+      "conditioning_probability": "1/8",
+      "restricted_mean_transitions_through_horizon": "7/4",
+      "bounds": {
+        "new_spell_second_moment": {
+          "lower": "11/2",
+          "upper": "11/2",
+          "upper_kind": "finite",
+          "lower_attained": true,
+          "upper_attained": true
+        },
+        "new_spell_variance": {
+          "lower": "3/2",
+          "upper": "3/2",
+          "upper_kind": "finite",
+          "lower_attained": true,
+          "upper_attained": true
+        },
+        "prevalent_mean_transitions_until_first_exit": {
+          "lower": "15/8",
+          "upper": "15/8",
+          "upper_kind": "finite",
+          "lower_attained": true,
+          "upper_attained": true
+        },
+        "conditional_mean_additional_transitions": {
+          "lower": "1",
+          "upper": "1",
+          "upper_kind": "finite",
+          "lower_attained": true,
+          "upper_attained": true
+        }
+      },
+      "lower_attaining_witness": {
+        "new_spell_pmf": [
+          {
+            "duration": 1,
+            "probability": "1/2"
+          },
+          {
+            "duration": 2,
+            "probability": "1/4"
+          },
+          {
+            "duration": 4,
+            "probability": "1/4"
+          }
+        ],
+        "prevalent_no_first_exit_probability": [
+          "1",
+          "1/2",
+          "1/4",
+          "1/8"
+        ],
+        "moments": {
+          "new_spell_second_moment": "11/2",
+          "new_spell_variance": "3/2",
+          "prevalent_mean_transitions_until_first_exit": "15/8",
+          "conditional_mean_additional_transitions": "1"
+        }
+      },
+      "upper_attaining_witness": {
+        "new_spell_pmf": [
+          {
+            "duration": 1,
+            "probability": "1/2"
+          },
+          {
+            "duration": 2,
+            "probability": "1/4"
+          },
+          {
+            "duration": 4,
+            "probability": "1/4"
+          }
+        ],
+        "prevalent_no_first_exit_probability": [
+          "1",
+          "1/2",
+          "1/4",
+          "1/8"
+        ],
+        "moments": {
+          "new_spell_second_moment": "11/2",
+          "new_spell_variance": "3/2",
+          "prevalent_mean_transitions_until_first_exit": "15/8",
+          "conditional_mean_additional_transitions": "1"
+        }
+      },
+      "assumptions": [
+        "The supplied exact curve is equilibrium prevalent first-exit survival, not newly entered spell survival or endpoint retention after returns.",
+        "The new-spell law has positive-integer lengths and finite mean 1/e. A finite mean does not require a finite variance or finite prevalent expected wait.",
+        "T counts future transitions until first exit and R(t)=Pr(T>t). Conditional additional wait is E[T-h | T>h]; it is null when R(h)=0.",
+        "A finite hard duration cap is a support assumption, not observation censoring or an observed sample maximum. Without a cap and with R(h)>0, the reported upper bounds are unbounded even among finite-support laws.",
+        "All finite endpoints are attained by the supplied compatible witnesses. Unbounded upper bounds use null endpoints and null attainment, not a finite upper optimizer.",
+        "Moment ranges are marginal. Their values are linked by exact affine identities and cannot be chosen independently. No sampling model, calibration, demographic fairness, or causal intervention is established.",
+        "The algebra and exact runtime witness checks are not a new machine-checked formal proof."
+      ],
+      "empirical_data_used": false,
+      "duration_calibration_established": false,
+      "sampling_uncertainty_quantified": false,
+      "whole_society_validated": false
+    },
+    {
+      "schema": "institutional-lab/duration-moment-identification/v1",
+      "stationary_exit_probability": "1/2",
+      "mean_new_spell_periods": "2",
+      "supplied_horizon": 3,
+      "supplied_prevalent_survival": [
+        "1",
+        "1/2",
+        "1/4",
+        "1/8"
+      ],
+      "maximum_duration": 7,
+      "conditioning_event": "no_first_exit_through_supplied_horizon",
+      "conditioning_probability": "1/8",
+      "restricted_mean_transitions_through_horizon": "7/4",
+      "bounds": {
+        "new_spell_second_moment": {
+          "lower": "11/2",
+          "upper": "25/4",
+          "upper_kind": "finite",
+          "lower_attained": true,
+          "upper_attained": true
+        },
+        "new_spell_variance": {
+          "lower": "3/2",
+          "upper": "9/4",
+          "upper_kind": "finite",
+          "lower_attained": true,
+          "upper_attained": true
+        },
+        "prevalent_mean_transitions_until_first_exit": {
+          "lower": "15/8",
+          "upper": "33/16",
+          "upper_kind": "finite",
+          "lower_attained": true,
+          "upper_attained": true
+        },
+        "conditional_mean_additional_transitions": {
+          "lower": "1",
+          "upper": "5/2",
+          "upper_kind": "finite",
+          "lower_attained": true,
+          "upper_attained": true
+        }
+      },
+      "lower_attaining_witness": {
+        "new_spell_pmf": [
+          {
+            "duration": 1,
+            "probability": "1/2"
+          },
+          {
+            "duration": 2,
+            "probability": "1/4"
+          },
+          {
+            "duration": 4,
+            "probability": "1/4"
+          }
+        ],
+        "prevalent_no_first_exit_probability": [
+          "1",
+          "1/2",
+          "1/4",
+          "1/8"
+        ],
+        "moments": {
+          "new_spell_second_moment": "11/2",
+          "new_spell_variance": "3/2",
+          "prevalent_mean_transitions_until_first_exit": "15/8",
+          "conditional_mean_additional_transitions": "1"
+        }
+      },
+      "upper_attaining_witness": {
+        "new_spell_pmf": [
+          {
+            "duration": 1,
+            "probability": "1/2"
+          },
+          {
+            "duration": 2,
+            "probability": "1/4"
+          },
+          {
+            "duration": 3,
+            "probability": "3/16"
+          },
+          {
+            "duration": 7,
+            "probability": "1/16"
+          }
+        ],
+        "prevalent_no_first_exit_probability": [
+          "1",
+          "1/2",
+          "1/4",
+          "1/8"
+        ],
+        "moments": {
+          "new_spell_second_moment": "25/4",
+          "new_spell_variance": "9/4",
+          "prevalent_mean_transitions_until_first_exit": "33/16",
+          "conditional_mean_additional_transitions": "5/2"
+        }
+      },
+      "assumptions": [
+        "The supplied exact curve is equilibrium prevalent first-exit survival, not newly entered spell survival or endpoint retention after returns.",
+        "The new-spell law has positive-integer lengths and finite mean 1/e. A finite mean does not require a finite variance or finite prevalent expected wait.",
+        "T counts future transitions until first exit and R(t)=Pr(T>t). Conditional additional wait is E[T-h | T>h]; it is null when R(h)=0.",
+        "A finite hard duration cap is a support assumption, not observation censoring or an observed sample maximum. Without a cap and with R(h)>0, the reported upper bounds are unbounded even among finite-support laws.",
+        "All finite endpoints are attained by the supplied compatible witnesses. Unbounded upper bounds use null endpoints and null attainment, not a finite upper optimizer.",
+        "Moment ranges are marginal. Their values are linked by exact affine identities and cannot be chosen independently. No sampling model, calibration, demographic fairness, or causal intervention is established.",
+        "The algebra and exact runtime witness checks are not a new machine-checked formal proof."
+      ],
+      "empirical_data_used": false,
+      "duration_calibration_established": false,
+      "sampling_uncertainty_quantified": false,
+      "whole_society_validated": false
+    },
+    {
+      "schema": "institutional-lab/duration-moment-identification/v1",
+      "stationary_exit_probability": "1/2",
+      "mean_new_spell_periods": "2",
+      "supplied_horizon": 3,
+      "supplied_prevalent_survival": [
+        "1",
+        "1/2",
+        "1/4",
+        "1/8"
+      ],
+      "maximum_duration": 1000,
+      "conditioning_event": "no_first_exit_through_supplied_horizon",
+      "conditioning_probability": "1/8",
+      "restricted_mean_transitions_through_horizon": "7/4",
+      "bounds": {
+        "new_spell_second_moment": {
+          "lower": "11/2",
+          "upper": "509/2",
+          "upper_kind": "finite",
+          "lower_attained": true,
+          "upper_attained": true
+        },
+        "new_spell_variance": {
+          "lower": "3/2",
+          "upper": "501/2",
+          "upper_kind": "finite",
+          "lower_attained": true,
+          "upper_attained": true
+        },
+        "prevalent_mean_transitions_until_first_exit": {
+          "lower": "15/8",
+          "upper": "513/8",
+          "upper_kind": "finite",
+          "lower_attained": true,
+          "upper_attained": true
+        },
+        "conditional_mean_additional_transitions": {
+          "lower": "1",
+          "upper": "499",
+          "upper_kind": "finite",
+          "lower_attained": true,
+          "upper_attained": true
+        }
+      },
+      "lower_attaining_witness": {
+        "new_spell_pmf": [
+          {
+            "duration": 1,
+            "probability": "1/2"
+          },
+          {
+            "duration": 2,
+            "probability": "1/4"
+          },
+          {
+            "duration": 4,
+            "probability": "1/4"
+          }
+        ],
+        "prevalent_no_first_exit_probability": [
+          "1",
+          "1/2",
+          "1/4",
+          "1/8"
+        ],
+        "moments": {
+          "new_spell_second_moment": "11/2",
+          "new_spell_variance": "3/2",
+          "prevalent_mean_transitions_until_first_exit": "15/8",
+          "conditional_mean_additional_transitions": "1"
+        }
+      },
+      "upper_attaining_witness": {
+        "new_spell_pmf": [
+          {
+            "duration": 1,
+            "probability": "1/2"
+          },
+          {
+            "duration": 2,
+            "probability": "1/4"
+          },
+          {
+            "duration": 3,
+            "probability": "249/997"
+          },
+          {
+            "duration": 1000,
+            "probability": "1/3988"
+          }
+        ],
+        "prevalent_no_first_exit_probability": [
+          "1",
+          "1/2",
+          "1/4",
+          "1/8"
+        ],
+        "moments": {
+          "new_spell_second_moment": "509/2",
+          "new_spell_variance": "501/2",
+          "prevalent_mean_transitions_until_first_exit": "513/8",
+          "conditional_mean_additional_transitions": "499"
+        }
+      },
+      "assumptions": [
+        "The supplied exact curve is equilibrium prevalent first-exit survival, not newly entered spell survival or endpoint retention after returns.",
+        "The new-spell law has positive-integer lengths and finite mean 1/e. A finite mean does not require a finite variance or finite prevalent expected wait.",
+        "T counts future transitions until first exit and R(t)=Pr(T>t). Conditional additional wait is E[T-h | T>h]; it is null when R(h)=0.",
+        "A finite hard duration cap is a support assumption, not observation censoring or an observed sample maximum. Without a cap and with R(h)>0, the reported upper bounds are unbounded even among finite-support laws.",
+        "All finite endpoints are attained by the supplied compatible witnesses. Unbounded upper bounds use null endpoints and null attainment, not a finite upper optimizer.",
+        "Moment ranges are marginal. Their values are linked by exact affine identities and cannot be chosen independently. No sampling model, calibration, demographic fairness, or causal intervention is established.",
+        "The algebra and exact runtime witness checks are not a new machine-checked formal proof."
+      ],
+      "empirical_data_used": false,
+      "duration_calibration_established": false,
+      "sampling_uncertainty_quantified": false,
+      "whole_society_validated": false
+    }
+  ],
+  "exhausted_prefix": {
+    "schema": "institutional-lab/duration-moment-identification/v1",
+    "stationary_exit_probability": "1/2",
+    "mean_new_spell_periods": "2",
+    "supplied_horizon": 4,
+    "supplied_prevalent_survival": [
+      "1",
+      "1/2",
+      "1/4",
+      "1/8",
+      "0"
+    ],
+    "maximum_duration": null,
+    "conditioning_event": "no_first_exit_through_supplied_horizon",
+    "conditioning_probability": "0",
+    "restricted_mean_transitions_through_horizon": "15/8",
+    "bounds": {
+      "new_spell_second_moment": {
+        "lower": "11/2",
+        "upper": "11/2",
+        "upper_kind": "finite",
+        "lower_attained": true,
+        "upper_attained": true
+      },
+      "new_spell_variance": {
+        "lower": "3/2",
+        "upper": "3/2",
+        "upper_kind": "finite",
+        "lower_attained": true,
+        "upper_attained": true
+      },
+      "prevalent_mean_transitions_until_first_exit": {
+        "lower": "15/8",
+        "upper": "15/8",
+        "upper_kind": "finite",
+        "lower_attained": true,
+        "upper_attained": true
+      },
+      "conditional_mean_additional_transitions": null
+    },
+    "lower_attaining_witness": {
+      "new_spell_pmf": [
+        {
+          "duration": 1,
+          "probability": "1/2"
+        },
+        {
+          "duration": 2,
+          "probability": "1/4"
+        },
+        {
+          "duration": 4,
+          "probability": "1/4"
+        }
+      ],
+      "prevalent_no_first_exit_probability": [
+        "1",
+        "1/2",
+        "1/4",
+        "1/8",
+        "0"
+      ],
+      "moments": {
+        "new_spell_second_moment": "11/2",
+        "new_spell_variance": "3/2",
+        "prevalent_mean_transitions_until_first_exit": "15/8",
+        "conditional_mean_additional_transitions": null
+      }
+    },
+    "upper_attaining_witness": {
+      "new_spell_pmf": [
+        {
+          "duration": 1,
+          "probability": "1/2"
+        },
+        {
+          "duration": 2,
+          "probability": "1/4"
+        },
+        {
+          "duration": 4,
+          "probability": "1/4"
+        }
+      ],
+      "prevalent_no_first_exit_probability": [
+        "1",
+        "1/2",
+        "1/4",
+        "1/8",
+        "0"
+      ],
+      "moments": {
+        "new_spell_second_moment": "11/2",
+        "new_spell_variance": "3/2",
+        "prevalent_mean_transitions_until_first_exit": "15/8",
+        "conditional_mean_additional_transitions": null
+      }
+    },
+    "assumptions": [
+      "The supplied exact curve is equilibrium prevalent first-exit survival, not newly entered spell survival or endpoint retention after returns.",
+      "The new-spell law has positive-integer lengths and finite mean 1/e. A finite mean does not require a finite variance or finite prevalent expected wait.",
+      "T counts future transitions until first exit and R(t)=Pr(T>t). Conditional additional wait is E[T-h | T>h]; it is null when R(h)=0.",
+      "A finite hard duration cap is a support assumption, not observation censoring or an observed sample maximum. Without a cap and with R(h)>0, the reported upper bounds are unbounded even among finite-support laws.",
+      "All finite endpoints are attained by the supplied compatible witnesses. Unbounded upper bounds use null endpoints and null attainment, not a finite upper optimizer.",
+      "Moment ranges are marginal. Their values are linked by exact affine identities and cannot be chosen independently. No sampling model, calibration, demographic fairness, or causal intervention is established.",
+      "The algebra and exact runtime witness checks are not a new machine-checked formal proof."
+    ],
+    "empirical_data_used": false,
+    "duration_calibration_established": false,
+    "sampling_uncertainty_quantified": false,
+    "whole_society_validated": false
+  },
+  "geometric_law_reference": {
+    "new_spell_mean": "2",
+    "new_spell_second_moment": "6",
+    "new_spell_variance": "2",
+    "prevalent_mean_transitions_until_first_exit": "2",
+    "conditional_mean_additional_transitions_after_horizon_three": "2",
+    "finite_hard_cap_compatible": false,
+    "role": "stipulated infinite-support reference, not an estimated duration law"
+  },
+  "empirical_data_used": false,
+  "held_out_validation_established": false,
+  "duration_calibration_established": false,
+  "stationarity_empirically_established": false,
+  "sampling_uncertainty_quantified": false,
+  "whole_society_validated": false,
+  "limitations": [
+    "Exact finite prevalent-survival agreement and a known mean new-spell length do not identify duration variance or expected remaining first-exit wait.",
+    "All rates, prefixes and caps are synthetic assumptions. No CPS duration data, sampling intervals, empirical calibration or causal evidence are supplied.",
+    "Hard caps are support assumptions, not right-censoring boundaries or observed sample maxima. The finite prefix does not bound the unobserved tail.",
+    "New-spell means and prevalent waits refer to different populations. Length-biased prevalent sampling overweights long spells.",
+    "The conditional residual wait selects paths with no first exit through the supplied horizon; it is not a demographic subgroup or causal intervention.",
+    "Moment intervals are linked, not independently selectable. Exact computations and algebra are not a new Lean theorem."
+  ]
+}
