@@ -1,0 +1,286 @@
+{
+  "schema": "institutional-lab/duration-curve-identification-examples/v1",
+  "evaluation_role": "synthetic_conditional_model_examples_no_empirical_inputs",
+  "stationary_exit_probability": "1/2",
+  "supplied_prefix": [
+    "1",
+    "1/2",
+    "1/4",
+    "1/8"
+  ],
+  "constant_hazard_next_step_reference": "1/16",
+  "unrestricted": {
+    "schema": "institutional-lab/duration-curve-identification/v1",
+    "stationary_exit_probability": "1/2",
+    "mean_new_spell_periods": "2",
+    "supplied_horizon": 3,
+    "supplied_prevalent_survival": [
+      "1",
+      "1/2",
+      "1/4",
+      "1/8"
+    ],
+    "maximum_duration": null,
+    "compatible": true,
+    "identified_new_spell_pmf_prefix": [
+      {
+        "duration": 1,
+        "probability": "1/2"
+      },
+      {
+        "duration": 2,
+        "probability": "1/4"
+      }
+    ],
+    "identified_new_spell_survival": [
+      {
+        "at_least_duration": 1,
+        "probability": "1"
+      },
+      {
+        "at_least_duration": 2,
+        "probability": "1/2"
+      },
+      {
+        "at_least_duration": 3,
+        "probability": "1/4"
+      }
+    ],
+    "remaining_new_spell_tail": {
+      "at_least_duration": 3,
+      "probability": "1/4",
+      "conditional_mean_duration": "4"
+    },
+    "next_step": {
+      "horizon": 4,
+      "lower": "0",
+      "upper_supremum": "1/8",
+      "lower_attained": true,
+      "upper_attained": false
+    },
+    "lower_attaining_witness": {
+      "new_spell_pmf": [
+        {
+          "duration": 1,
+          "probability": "1/2"
+        },
+        {
+          "duration": 2,
+          "probability": "1/4"
+        },
+        {
+          "duration": 4,
+          "probability": "1/4"
+        }
+      ],
+      "prevalent_no_first_exit_probability": [
+        "1",
+        "1/2",
+        "1/4",
+        "1/8",
+        "0"
+      ]
+    },
+    "upper_approach_example": {
+      "new_spell_pmf": [
+        {
+          "duration": 1,
+          "probability": "1/2"
+        },
+        {
+          "duration": 2,
+          "probability": "1/4"
+        },
+        {
+          "duration": 3,
+          "probability": "1/8"
+        },
+        {
+          "duration": 5,
+          "probability": "1/8"
+        }
+      ],
+      "prevalent_no_first_exit_probability": [
+        "1",
+        "1/2",
+        "1/4",
+        "1/8",
+        "1/16"
+      ]
+    },
+    "assumptions": [
+      "The exact supplied curve is stipulated equilibrium prevalent first-exit survival, not new-spell survival or endpoint retention after returns.",
+      "Positive-integer finite-mean new-spell lengths have mean 1/e. Absorbing states are excluded. Compatibility does not establish stationarity in data.",
+      "The identified masses and remaining conditional mean are conditional on the entire supplied prefix. A witness is an existence construction, not an estimated or preferred duration law.",
+      "An optional maximum duration is a hard support restriction, not a censoring horizon. Uncapped positive next-step upper endpoints are unattained suprema.",
+      "Exact equality is required; noisy measured curves need a separate measurement and inference model. These checks supply no sampling intervals or formal proof certificate."
+    ],
+    "duration_calibration_established": false,
+    "sampling_uncertainty_quantified": false,
+    "whole_society_validated": false
+  },
+  "capped": {
+    "schema": "institutional-lab/duration-curve-identification/v1",
+    "stationary_exit_probability": "1/2",
+    "mean_new_spell_periods": "2",
+    "supplied_horizon": 3,
+    "supplied_prevalent_survival": [
+      "1",
+      "1/2",
+      "1/4",
+      "1/8"
+    ],
+    "maximum_duration": 7,
+    "compatible": true,
+    "identified_new_spell_pmf_prefix": [
+      {
+        "duration": 1,
+        "probability": "1/2"
+      },
+      {
+        "duration": 2,
+        "probability": "1/4"
+      }
+    ],
+    "identified_new_spell_survival": [
+      {
+        "at_least_duration": 1,
+        "probability": "1"
+      },
+      {
+        "at_least_duration": 2,
+        "probability": "1/2"
+      },
+      {
+        "at_least_duration": 3,
+        "probability": "1/4"
+      }
+    ],
+    "remaining_new_spell_tail": {
+      "at_least_duration": 3,
+      "probability": "1/4",
+      "conditional_mean_duration": "4"
+    },
+    "next_step": {
+      "horizon": 4,
+      "lower": "0",
+      "upper_supremum": "3/32",
+      "lower_attained": true,
+      "upper_attained": true
+    },
+    "lower_attaining_witness": {
+      "new_spell_pmf": [
+        {
+          "duration": 1,
+          "probability": "1/2"
+        },
+        {
+          "duration": 2,
+          "probability": "1/4"
+        },
+        {
+          "duration": 4,
+          "probability": "1/4"
+        }
+      ],
+      "prevalent_no_first_exit_probability": [
+        "1",
+        "1/2",
+        "1/4",
+        "1/8",
+        "0"
+      ]
+    },
+    "upper_attaining_witness": {
+      "new_spell_pmf": [
+        {
+          "duration": 1,
+          "probability": "1/2"
+        },
+        {
+          "duration": 2,
+          "probability": "1/4"
+        },
+        {
+          "duration": 3,
+          "probability": "3/16"
+        },
+        {
+          "duration": 7,
+          "probability": "1/16"
+        }
+      ],
+      "prevalent_no_first_exit_probability": [
+        "1",
+        "1/2",
+        "1/4",
+        "1/8",
+        "3/32"
+      ]
+    },
+    "assumptions": [
+      "The exact supplied curve is stipulated equilibrium prevalent first-exit survival, not new-spell survival or endpoint retention after returns.",
+      "Positive-integer finite-mean new-spell lengths have mean 1/e. Absorbing states are excluded. Compatibility does not establish stationarity in data.",
+      "The identified masses and remaining conditional mean are conditional on the entire supplied prefix. A witness is an existence construction, not an estimated or preferred duration law.",
+      "An optional maximum duration is a hard support restriction, not a censoring horizon. Uncapped positive next-step upper endpoints are unattained suprema.",
+      "Exact equality is required; noisy measured curves need a separate measurement and inference model. These checks supply no sampling intervals or formal proof certificate."
+    ],
+    "duration_calibration_established": false,
+    "sampling_uncertainty_quantified": false,
+    "whole_society_validated": false
+  },
+  "individually_feasible_but_jointly_incompatible": [
+    {
+      "label": "nonconvex_prefix",
+      "prevalent_survival": [
+        "1",
+        "1/2",
+        "2/5",
+        "1/10"
+      ],
+      "maximum_duration": null,
+      "individually_within_sharp_bounds": true,
+      "compatible": false,
+      "rejection": "survival must be nonincreasing and discretely convex"
+    },
+    {
+      "label": "positive_flat_terminal_segment",
+      "prevalent_survival": [
+        "1",
+        "1/2",
+        "1/4",
+        "1/4"
+      ],
+      "maximum_duration": null,
+      "individually_within_sharp_bounds": true,
+      "compatible": false,
+      "rejection": "a positive flat terminal segment has no finite-mean continuation"
+    },
+    {
+      "label": "joint_cap_violation",
+      "prevalent_survival": [
+        "1",
+        "1/2",
+        "1/5",
+        "3/20"
+      ],
+      "maximum_duration": 4,
+      "individually_within_sharp_bounds": true,
+      "compatible": false,
+      "rejection": "maximum duration is incompatible with the survival prefix"
+    }
+  ],
+  "empirical_data_used": false,
+  "held_out_validation_established": false,
+  "duration_calibration_established": false,
+  "stationarity_empirically_established": false,
+  "sampling_uncertainty_quantified": false,
+  "whole_society_validated": false,
+  "limitations": [
+    "All rates, curves and caps are stipulated synthetic examples, not CPS measurements, forecasts or estimated duration data.",
+    "The geometric prefix does not identify a geometric continuation; different exact spell laws reproduce its entire finite history.",
+    "Identification requires exact stationary renewal assumptions and excludes sampling error, measurement error and calendar nonstationarity.",
+    "The optional cap is an additional hard support assumption. It is neither an observed maximum nor administrative censoring.",
+    "Algebra and executable exact checks are not a new Lean theorem, empirical validation or causal effect."
+  ]
+}
