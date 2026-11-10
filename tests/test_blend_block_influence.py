@@ -182,7 +182,7 @@ class BlendBlockInfluenceTests(unittest.TestCase):
         self.assertNotEqual(changed['matched_report_hash'], self.result['matched_report_hash'])
 
     def test_cli_reproduction_and_output_guards(self):
-        with tempfile.TemporaryDirectory(dir=ROOT.parents[1] / 'runs') as tmp:
+        with tempfile.TemporaryDirectory() as tmp:
             output = Path(tmp) / 'report.json'
             cmd = [sys.executable, '-m', 'empirical.v24.blend_block_influence', '--output', str(output)]
             subprocess.run(cmd, check=True, capture_output=True)
