@@ -1,0 +1,2650 @@
+{
+  "schema": "institutional-lab/forgiving-signal-policy-examples/v1",
+  "evaluation_role": "synthetic_conditional_model_examples_no_empirical_inputs",
+  "scenarios": {
+    "absorbing": {
+      "schema": "institutional-lab/bilateral-forgiving-signal-competition/v1",
+      "continuation": {
+        "schema": "institutional-lab/bilateral-policy-competition/v1",
+        "inputs": {
+          "residents": [
+            {
+              "id": "resident_0",
+              "origin": 0,
+              "utility": [
+                [
+                  "4",
+                  "0"
+                ],
+                [
+                  "4",
+                  "0"
+                ]
+              ],
+              "owner_net_pv": [
+                "4",
+                "4"
+              ],
+              "moving_cost": "1",
+              "liquid_resources": "1",
+              "departure_allowed": true,
+              "admissible": true,
+              "priority": 0
+            },
+            {
+              "id": "resident_1",
+              "origin": 1,
+              "utility": [
+                [
+                  "4",
+                  "0"
+                ],
+                [
+                  "4",
+                  "0"
+                ]
+              ],
+              "owner_net_pv": [
+                "4",
+                "4"
+              ],
+              "moving_cost": "1",
+              "liquid_resources": "1",
+              "departure_allowed": true,
+              "admissible": true,
+              "priority": 1
+            }
+          ],
+          "admission_slots": [
+            1,
+            1
+          ],
+          "extraction_gains": [
+            "3",
+            "3"
+          ],
+          "exposures": [
+            "1",
+            "1"
+          ],
+          "policy_biases": [
+            "0",
+            "0"
+          ]
+        },
+        "input_sha256": "53192669f0eb11b65bf3939118f0c564906f0b4e1f0fbd05f0cf66a8401ad1ec",
+        "baseline_owner_pv": [
+          "4",
+          "4"
+        ],
+        "outcomes": {
+          "RR": {
+            "wants_to_move_to": [
+              [],
+              []
+            ],
+            "eligible_to_move_to": [
+              [],
+              []
+            ],
+            "admitted_to": [
+              [],
+              []
+            ],
+            "rejected_eligible_to": [
+              [],
+              []
+            ],
+            "unused_admission_slots": [
+              1,
+              1
+            ],
+            "final_jurisdiction": {
+              "resident_0": 0,
+              "resident_1": 1
+            },
+            "final_population": [
+              1,
+              1
+            ],
+            "resident_net_utilities": {
+              "resident_0": "4",
+              "resident_1": "4"
+            },
+            "retained_owner_pv": [
+              "4",
+              "4"
+            ],
+            "incoming_owner_pv": [
+              "0",
+              "0"
+            ],
+            "lost_owner_pv": [
+              "0",
+              "0"
+            ],
+            "future_owner_pv": [
+              "4",
+              "4"
+            ],
+            "immediate_extraction_gains": [
+              "0",
+              "0"
+            ],
+            "private_policy_increments": [
+              "0",
+              "0"
+            ],
+            "owner_payoffs": [
+              "4",
+              "4"
+            ],
+            "unilateral_deviations": [
+              {
+                "alternative": "XR",
+                "payoff_gain": "-1",
+                "retained_pv_change": "-4",
+                "incoming_pv_change": "0",
+                "extraction_gain_change": "3",
+                "private_bias_change": "0"
+              },
+              {
+                "alternative": "RX",
+                "payoff_gain": "-1",
+                "retained_pv_change": "-4",
+                "incoming_pv_change": "0",
+                "extraction_gain_change": "3",
+                "private_bias_change": "0"
+              }
+            ],
+            "is_pure_nash": true,
+            "is_strict_pure_nash": true
+          },
+          "RX": {
+            "wants_to_move_to": [
+              [
+                "resident_1"
+              ],
+              []
+            ],
+            "eligible_to_move_to": [
+              [
+                "resident_1"
+              ],
+              []
+            ],
+            "admitted_to": [
+              [
+                "resident_1"
+              ],
+              []
+            ],
+            "rejected_eligible_to": [
+              [],
+              []
+            ],
+            "unused_admission_slots": [
+              0,
+              1
+            ],
+            "final_jurisdiction": {
+              "resident_0": 0,
+              "resident_1": 0
+            },
+            "final_population": [
+              2,
+              0
+            ],
+            "resident_net_utilities": {
+              "resident_0": "4",
+              "resident_1": "3"
+            },
+            "retained_owner_pv": [
+              "4",
+              "0"
+            ],
+            "incoming_owner_pv": [
+              "4",
+              "0"
+            ],
+            "lost_owner_pv": [
+              "0",
+              "4"
+            ],
+            "future_owner_pv": [
+              "8",
+              "0"
+            ],
+            "immediate_extraction_gains": [
+              "0",
+              "3"
+            ],
+            "private_policy_increments": [
+              "0",
+              "0"
+            ],
+            "owner_payoffs": [
+              "8",
+              "3"
+            ],
+            "unilateral_deviations": [
+              {
+                "alternative": "XX",
+                "payoff_gain": "-1",
+                "retained_pv_change": "0",
+                "incoming_pv_change": "-4",
+                "extraction_gain_change": "3",
+                "private_bias_change": "0"
+              },
+              {
+                "alternative": "RR",
+                "payoff_gain": "1",
+                "retained_pv_change": "4",
+                "incoming_pv_change": "0",
+                "extraction_gain_change": "-3",
+                "private_bias_change": "0"
+              }
+            ],
+            "is_pure_nash": false,
+            "is_strict_pure_nash": false
+          },
+          "XR": {
+            "wants_to_move_to": [
+              [],
+              [
+                "resident_0"
+              ]
+            ],
+            "eligible_to_move_to": [
+              [],
+              [
+                "resident_0"
+              ]
+            ],
+            "admitted_to": [
+              [],
+              [
+                "resident_0"
+              ]
+            ],
+            "rejected_eligible_to": [
+              [],
+              []
+            ],
+            "unused_admission_slots": [
+              1,
+              0
+            ],
+            "final_jurisdiction": {
+              "resident_0": 1,
+              "resident_1": 1
+            },
+            "final_population": [
+              0,
+              2
+            ],
+            "resident_net_utilities": {
+              "resident_0": "3",
+              "resident_1": "4"
+            },
+            "retained_owner_pv": [
+              "0",
+              "4"
+            ],
+            "incoming_owner_pv": [
+              "0",
+              "4"
+            ],
+            "lost_owner_pv": [
+              "4",
+              "0"
+            ],
+            "future_owner_pv": [
+              "0",
+              "8"
+            ],
+            "immediate_extraction_gains": [
+              "3",
+              "0"
+            ],
+            "private_policy_increments": [
+              "0",
+              "0"
+            ],
+            "owner_payoffs": [
+              "3",
+              "8"
+            ],
+            "unilateral_deviations": [
+              {
+                "alternative": "RR",
+                "payoff_gain": "1",
+                "retained_pv_change": "4",
+                "incoming_pv_change": "0",
+                "extraction_gain_change": "-3",
+                "private_bias_change": "0"
+              },
+              {
+                "alternative": "XX",
+                "payoff_gain": "-1",
+                "retained_pv_change": "0",
+                "incoming_pv_change": "-4",
+                "extraction_gain_change": "3",
+                "private_bias_change": "0"
+              }
+            ],
+            "is_pure_nash": false,
+            "is_strict_pure_nash": false
+          },
+          "XX": {
+            "wants_to_move_to": [
+              [],
+              []
+            ],
+            "eligible_to_move_to": [
+              [],
+              []
+            ],
+            "admitted_to": [
+              [],
+              []
+            ],
+            "rejected_eligible_to": [
+              [],
+              []
+            ],
+            "unused_admission_slots": [
+              1,
+              1
+            ],
+            "final_jurisdiction": {
+              "resident_0": 0,
+              "resident_1": 1
+            },
+            "final_population": [
+              1,
+              1
+            ],
+            "resident_net_utilities": {
+              "resident_0": "0",
+              "resident_1": "0"
+            },
+            "retained_owner_pv": [
+              "4",
+              "4"
+            ],
+            "incoming_owner_pv": [
+              "0",
+              "0"
+            ],
+            "lost_owner_pv": [
+              "0",
+              "0"
+            ],
+            "future_owner_pv": [
+              "4",
+              "4"
+            ],
+            "immediate_extraction_gains": [
+              "3",
+              "3"
+            ],
+            "private_policy_increments": [
+              "0",
+              "0"
+            ],
+            "owner_payoffs": [
+              "7",
+              "7"
+            ],
+            "unilateral_deviations": [
+              {
+                "alternative": "RX",
+                "payoff_gain": "1",
+                "retained_pv_change": "0",
+                "incoming_pv_change": "4",
+                "extraction_gain_change": "-3",
+                "private_bias_change": "0"
+              },
+              {
+                "alternative": "XR",
+                "payoff_gain": "1",
+                "retained_pv_change": "0",
+                "incoming_pv_change": "4",
+                "extraction_gain_change": "-3",
+                "private_bias_change": "0"
+              }
+            ],
+            "is_pure_nash": false,
+            "is_strict_pure_nash": false
+          }
+        },
+        "pure_nash_profiles": [
+          "RR"
+        ],
+        "strict_pure_nash_profiles": [
+          "RR"
+        ],
+        "assumptions": [
+          "Two simultaneous publicly observed policies R (restraint) or X (extraction), followed by one deterministic movement round.",
+          "Strict utility improvement, no congestion utility, truthful costless applications, fixed unique priority and gross inbound admission quotas; ties and rejections stay.",
+          "Moving costs are paid once by movers only, with a separate exact liquidity condition; willingness, legal departure and admissibility are distinct.",
+          "Net future PV can be signed, is destination-specific and already discounted and net of service costs; immediate extraction and private policy bias are separate nonoverlapping increments.",
+          "Exposure scales both enterprise PV and immediate enterprise gain; private bias is not exposure-scaled. No endogenous receipt, quota or enforcement choice."
+        ],
+        "limitations": [
+          "Constructed one-period game, not estimated migration, measured preferences, empirical calibration or a causal institutional comparison.",
+          "All pure ruler Nash profiles are retained without selection. Mixed equilibria, dynamic commitment, resident strategic application, coordination and ESS are not solved.",
+          "No pure Nash profile means this solver leaves the policy outcome unresolved, not that the finite game has no mixed equilibrium.",
+          "Individual utility scales are not added into a welfare ranking. No integrated-engine behavior or empirical source is changed."
+        ],
+        "whole_society_validated": false
+      },
+      "forgiving_signal_game": {
+        "schema": "institutional-lab/forgiving-signal-policy-plans/v1",
+        "payoffs": {
+          "RR": [
+            "4",
+            "4"
+          ],
+          "RX": [
+            "8",
+            "3"
+          ],
+          "XR": [
+            "3",
+            "8"
+          ],
+          "XX": [
+            "7",
+            "7"
+          ]
+        },
+        "alarm_probabilities": {
+          "RR": "4/5",
+          "RX": "4/5",
+          "XR": "4/5",
+          "XX": "1/10"
+        },
+        "recovery_probability": "0",
+        "input_sha256": "e3559a91dabe5fde573f56a7def935f0c97ef85e9e86b3cea2250628608a71ba",
+        "pure_nash_punishment_profiles": [
+          "RR"
+        ],
+        "plans": [
+          {
+            "target": "RR",
+            "punishment": "RR",
+            "target_alarm_probability": "4/5",
+            "owner_incentive_constraints": [
+              {
+                "owner": 0,
+                "deviation_profile": "XR",
+                "target_stage_payoff": "4",
+                "deviation_stage_payoff": "3",
+                "punishment_stage_payoff": "4",
+                "deviation_alarm_probability": "4/5",
+                "deviation_minus_target_alarm_probability": "0",
+                "scaled_slack_at_zero": "1",
+                "scaled_slack_slope": "-1/5",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              },
+              {
+                "owner": 1,
+                "deviation_profile": "RX",
+                "target_stage_payoff": "4",
+                "deviation_stage_payoff": "3",
+                "punishment_stage_payoff": "4",
+                "deviation_alarm_probability": "4/5",
+                "deviation_minus_target_alarm_probability": "0",
+                "scaled_slack_at_zero": "1",
+                "scaled_slack_slope": "-1/5",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              }
+            ],
+            "sustainable_for_some_discount_pair": true,
+            "common_discount_interval": {
+              "lower": "0",
+              "upper": "1",
+              "lower_closed": true,
+              "upper_closed": false
+            },
+            "sustainable_for_some_common_discount": true,
+            "state_accounting_under_obedience": {
+              "initial_state": "target",
+              "target_spell": {
+                "exit_probability_each_episode": "4/5",
+                "expected_episodes_including_entry": "5/4",
+                "expectation_is_infinite": false,
+                "eventual_exit_probability": "1"
+              },
+              "punishment_spell_conditional_on_entry": {
+                "exit_probability_each_episode": "0",
+                "expected_episodes_including_entry": null,
+                "expectation_is_infinite": true,
+                "eventual_exit_probability": "0"
+              },
+              "transition_matrix": [
+                [
+                  "1/5",
+                  "4/5"
+                ],
+                [
+                  "0",
+                  "1"
+                ]
+              ],
+              "matrix_state_order": [
+                "target",
+                "punishment"
+              ],
+              "second_eigenvalue": "1/5",
+              "long_run_episode_shares_from_initial_target": {
+                "target": "0",
+                "punishment": "1"
+              },
+              "unique_stationary_distribution": true,
+              "episode_distribution_converges_from_initial_target": true,
+              "both_states_recur_almost_surely": false
+            }
+          },
+          {
+            "target": "RX",
+            "punishment": "RR",
+            "target_alarm_probability": "4/5",
+            "owner_incentive_constraints": [
+              {
+                "owner": 0,
+                "deviation_profile": "XX",
+                "target_stage_payoff": "8",
+                "deviation_stage_payoff": "7",
+                "punishment_stage_payoff": "4",
+                "deviation_alarm_probability": "1/10",
+                "deviation_minus_target_alarm_probability": "-7/10",
+                "scaled_slack_at_zero": "1",
+                "scaled_slack_slope": "-3",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1/3",
+                  "lower_closed": true,
+                  "upper_closed": true
+                }
+              },
+              {
+                "owner": 1,
+                "deviation_profile": "RR",
+                "target_stage_payoff": "3",
+                "deviation_stage_payoff": "4",
+                "punishment_stage_payoff": "4",
+                "deviation_alarm_probability": "4/5",
+                "deviation_minus_target_alarm_probability": "0",
+                "scaled_slack_at_zero": "-1",
+                "scaled_slack_slope": "1/5",
+                "discount_interval": null
+              }
+            ],
+            "sustainable_for_some_discount_pair": false,
+            "common_discount_interval": null,
+            "sustainable_for_some_common_discount": false,
+            "state_accounting_under_obedience": {
+              "initial_state": "target",
+              "target_spell": {
+                "exit_probability_each_episode": "4/5",
+                "expected_episodes_including_entry": "5/4",
+                "expectation_is_infinite": false,
+                "eventual_exit_probability": "1"
+              },
+              "punishment_spell_conditional_on_entry": {
+                "exit_probability_each_episode": "0",
+                "expected_episodes_including_entry": null,
+                "expectation_is_infinite": true,
+                "eventual_exit_probability": "0"
+              },
+              "transition_matrix": [
+                [
+                  "1/5",
+                  "4/5"
+                ],
+                [
+                  "0",
+                  "1"
+                ]
+              ],
+              "matrix_state_order": [
+                "target",
+                "punishment"
+              ],
+              "second_eigenvalue": "1/5",
+              "long_run_episode_shares_from_initial_target": {
+                "target": "0",
+                "punishment": "1"
+              },
+              "unique_stationary_distribution": true,
+              "episode_distribution_converges_from_initial_target": true,
+              "both_states_recur_almost_surely": false
+            }
+          },
+          {
+            "target": "XR",
+            "punishment": "RR",
+            "target_alarm_probability": "4/5",
+            "owner_incentive_constraints": [
+              {
+                "owner": 0,
+                "deviation_profile": "RR",
+                "target_stage_payoff": "3",
+                "deviation_stage_payoff": "4",
+                "punishment_stage_payoff": "4",
+                "deviation_alarm_probability": "4/5",
+                "deviation_minus_target_alarm_probability": "0",
+                "scaled_slack_at_zero": "-1",
+                "scaled_slack_slope": "1/5",
+                "discount_interval": null
+              },
+              {
+                "owner": 1,
+                "deviation_profile": "XX",
+                "target_stage_payoff": "8",
+                "deviation_stage_payoff": "7",
+                "punishment_stage_payoff": "4",
+                "deviation_alarm_probability": "1/10",
+                "deviation_minus_target_alarm_probability": "-7/10",
+                "scaled_slack_at_zero": "1",
+                "scaled_slack_slope": "-3",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1/3",
+                  "lower_closed": true,
+                  "upper_closed": true
+                }
+              }
+            ],
+            "sustainable_for_some_discount_pair": false,
+            "common_discount_interval": null,
+            "sustainable_for_some_common_discount": false,
+            "state_accounting_under_obedience": {
+              "initial_state": "target",
+              "target_spell": {
+                "exit_probability_each_episode": "4/5",
+                "expected_episodes_including_entry": "5/4",
+                "expectation_is_infinite": false,
+                "eventual_exit_probability": "1"
+              },
+              "punishment_spell_conditional_on_entry": {
+                "exit_probability_each_episode": "0",
+                "expected_episodes_including_entry": null,
+                "expectation_is_infinite": true,
+                "eventual_exit_probability": "0"
+              },
+              "transition_matrix": [
+                [
+                  "1/5",
+                  "4/5"
+                ],
+                [
+                  "0",
+                  "1"
+                ]
+              ],
+              "matrix_state_order": [
+                "target",
+                "punishment"
+              ],
+              "second_eigenvalue": "1/5",
+              "long_run_episode_shares_from_initial_target": {
+                "target": "0",
+                "punishment": "1"
+              },
+              "unique_stationary_distribution": true,
+              "episode_distribution_converges_from_initial_target": true,
+              "both_states_recur_almost_surely": false
+            }
+          },
+          {
+            "target": "XX",
+            "punishment": "RR",
+            "target_alarm_probability": "1/10",
+            "owner_incentive_constraints": [
+              {
+                "owner": 0,
+                "deviation_profile": "RX",
+                "target_stage_payoff": "7",
+                "deviation_stage_payoff": "8",
+                "punishment_stage_payoff": "4",
+                "deviation_alarm_probability": "4/5",
+                "deviation_minus_target_alarm_probability": "7/10",
+                "scaled_slack_at_zero": "-1",
+                "scaled_slack_slope": "3",
+                "discount_interval": {
+                  "lower": "1/3",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              },
+              {
+                "owner": 1,
+                "deviation_profile": "XR",
+                "target_stage_payoff": "7",
+                "deviation_stage_payoff": "8",
+                "punishment_stage_payoff": "4",
+                "deviation_alarm_probability": "4/5",
+                "deviation_minus_target_alarm_probability": "7/10",
+                "scaled_slack_at_zero": "-1",
+                "scaled_slack_slope": "3",
+                "discount_interval": {
+                  "lower": "1/3",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              }
+            ],
+            "sustainable_for_some_discount_pair": true,
+            "common_discount_interval": {
+              "lower": "1/3",
+              "upper": "1",
+              "lower_closed": true,
+              "upper_closed": false
+            },
+            "sustainable_for_some_common_discount": true,
+            "state_accounting_under_obedience": {
+              "initial_state": "target",
+              "target_spell": {
+                "exit_probability_each_episode": "1/10",
+                "expected_episodes_including_entry": "10",
+                "expectation_is_infinite": false,
+                "eventual_exit_probability": "1"
+              },
+              "punishment_spell_conditional_on_entry": {
+                "exit_probability_each_episode": "0",
+                "expected_episodes_including_entry": null,
+                "expectation_is_infinite": true,
+                "eventual_exit_probability": "0"
+              },
+              "transition_matrix": [
+                [
+                  "9/10",
+                  "1/10"
+                ],
+                [
+                  "0",
+                  "1"
+                ]
+              ],
+              "matrix_state_order": [
+                "target",
+                "punishment"
+              ],
+              "second_eigenvalue": "9/10",
+              "long_run_episode_shares_from_initial_target": {
+                "target": "0",
+                "punishment": "1"
+              },
+              "unique_stationary_distribution": true,
+              "episode_distribution_converges_from_initial_target": true,
+              "both_states_recur_almost_surely": false
+            }
+          }
+        ],
+        "plan_family": "Pure target until public alarm, then pure stage Nash punishment until action-independent public recovery; repeat indefinitely.",
+        "incentive_inequality": "scaled_slack_at_zero + discount * scaled_slack_slope >= 0, with 0 <= discount < 1.",
+        "scaling_denominator": "1 - discount * (1 - target_alarm_probability - recovery_probability), strictly positive on [0,1).",
+        "assumptions": [
+          "The same two owners, fixed bounded cardinal episode payoffs and fixed geometric discounts in [0,1) recur forever. The initial public state is target.",
+          "In target, a single public alarm has a fixed probability depending only on actual actions. In punishment, a separate public recovery coin has fixed probability independent of actions. Draws are conditionally independent of history and carry no direct payoff cost.",
+          "Only the public state and these signals determine the next state. Recovery is mechanical, not a strategic forgiveness choice. There is no private payoff-relevant state or monitoring manipulation.",
+          "Punishment must be pure stage Nash because neither owner can change its recovery probability through its action. Recovery occurs after the punishment episode, not before its payoff.",
+          "The bilateral bridge resets resident cohorts, origins, resources, quotas and all inputs exogenously each episode. Future net PV is a stipulated cardinal episode score, not repeated receipts from the same assets."
+        ],
+        "limitations": [
+          "The exact one-shot incentives characterize perfect public equilibria only within this specified two-state public-strategy family. This is not every repeated equilibrium or a new Lean proof.",
+          "No pure stage Nash means this family is empty, not that the repeated game has no equilibrium. Deterministic finite punishments, strategic pardons, renegotiation and mixed punishments are not solved.",
+          "Spells and long-run shares assume obedience even for infeasible plans. They count public states, not necessarily distinct actions or observed institutional regimes.",
+          "Long-run shares are almost-sure episode time averages and limits of expected Cesaro averages from the initial target. They need not be limits of the episode-by-episode distribution: q=recovery=1 alternates deterministically.",
+          "A positive recovery probability gives a finite expected punishment spell conditional on entry, but no deterministic upper bound unless it equals one. If both rates are zero, initial target persists and stationary distributions are nonunique.",
+          "No patience, plan, monitoring quality or recovery rate is selected or estimated. No empirical evidence, causal institutional ranking, persistent resident dynamics or whole-society validation is supplied."
+        ],
+        "equilibrium_selected": false,
+        "monitoring_estimated": false,
+        "recovery_estimated": false,
+        "empirical_data_used": false,
+        "whole_society_validated": false
+      },
+      "plan_resident_accounts": [
+        {
+          "target": "RR",
+          "punishment": "RR",
+          "target_minus_punishment_stage_utilities": {
+            "resident_0": "0",
+            "resident_1": "0"
+          },
+          "long_run_mean_episode_utilities_under_obedience": {
+            "resident_0": "4",
+            "resident_1": "4"
+          }
+        },
+        {
+          "target": "RX",
+          "punishment": "RR",
+          "target_minus_punishment_stage_utilities": {
+            "resident_0": "0",
+            "resident_1": "-1"
+          },
+          "long_run_mean_episode_utilities_under_obedience": {
+            "resident_0": "4",
+            "resident_1": "4"
+          }
+        },
+        {
+          "target": "XR",
+          "punishment": "RR",
+          "target_minus_punishment_stage_utilities": {
+            "resident_0": "-1",
+            "resident_1": "0"
+          },
+          "long_run_mean_episode_utilities_under_obedience": {
+            "resident_0": "4",
+            "resident_1": "4"
+          }
+        },
+        {
+          "target": "XX",
+          "punishment": "RR",
+          "target_minus_punishment_stage_utilities": {
+            "resident_0": "-4",
+            "resident_1": "-4"
+          },
+          "long_run_mean_episode_utilities_under_obedience": {
+            "resident_0": "4",
+            "resident_1": "4"
+          }
+        }
+      ],
+      "resident_comparison_scope": "Each fixed resident separately: episode utility difference and long-run episode average under obedience, even for infeasible plans. Not discounted lifetime utility, interpersonal welfare, or a persistent person trajectory.",
+      "resident_state_resets_each_period": true,
+      "monitoring_estimated": false,
+      "recovery_estimated": false,
+      "empirical_data_used": false,
+      "preferences_estimated": false,
+      "whole_society_validated": false
+    },
+    "mean_five_punishment_episodes": {
+      "schema": "institutional-lab/bilateral-forgiving-signal-competition/v1",
+      "continuation": {
+        "schema": "institutional-lab/bilateral-policy-competition/v1",
+        "inputs": {
+          "residents": [
+            {
+              "id": "resident_0",
+              "origin": 0,
+              "utility": [
+                [
+                  "4",
+                  "0"
+                ],
+                [
+                  "4",
+                  "0"
+                ]
+              ],
+              "owner_net_pv": [
+                "4",
+                "4"
+              ],
+              "moving_cost": "1",
+              "liquid_resources": "1",
+              "departure_allowed": true,
+              "admissible": true,
+              "priority": 0
+            },
+            {
+              "id": "resident_1",
+              "origin": 1,
+              "utility": [
+                [
+                  "4",
+                  "0"
+                ],
+                [
+                  "4",
+                  "0"
+                ]
+              ],
+              "owner_net_pv": [
+                "4",
+                "4"
+              ],
+              "moving_cost": "1",
+              "liquid_resources": "1",
+              "departure_allowed": true,
+              "admissible": true,
+              "priority": 1
+            }
+          ],
+          "admission_slots": [
+            1,
+            1
+          ],
+          "extraction_gains": [
+            "3",
+            "3"
+          ],
+          "exposures": [
+            "1",
+            "1"
+          ],
+          "policy_biases": [
+            "0",
+            "0"
+          ]
+        },
+        "input_sha256": "53192669f0eb11b65bf3939118f0c564906f0b4e1f0fbd05f0cf66a8401ad1ec",
+        "baseline_owner_pv": [
+          "4",
+          "4"
+        ],
+        "outcomes": {
+          "RR": {
+            "wants_to_move_to": [
+              [],
+              []
+            ],
+            "eligible_to_move_to": [
+              [],
+              []
+            ],
+            "admitted_to": [
+              [],
+              []
+            ],
+            "rejected_eligible_to": [
+              [],
+              []
+            ],
+            "unused_admission_slots": [
+              1,
+              1
+            ],
+            "final_jurisdiction": {
+              "resident_0": 0,
+              "resident_1": 1
+            },
+            "final_population": [
+              1,
+              1
+            ],
+            "resident_net_utilities": {
+              "resident_0": "4",
+              "resident_1": "4"
+            },
+            "retained_owner_pv": [
+              "4",
+              "4"
+            ],
+            "incoming_owner_pv": [
+              "0",
+              "0"
+            ],
+            "lost_owner_pv": [
+              "0",
+              "0"
+            ],
+            "future_owner_pv": [
+              "4",
+              "4"
+            ],
+            "immediate_extraction_gains": [
+              "0",
+              "0"
+            ],
+            "private_policy_increments": [
+              "0",
+              "0"
+            ],
+            "owner_payoffs": [
+              "4",
+              "4"
+            ],
+            "unilateral_deviations": [
+              {
+                "alternative": "XR",
+                "payoff_gain": "-1",
+                "retained_pv_change": "-4",
+                "incoming_pv_change": "0",
+                "extraction_gain_change": "3",
+                "private_bias_change": "0"
+              },
+              {
+                "alternative": "RX",
+                "payoff_gain": "-1",
+                "retained_pv_change": "-4",
+                "incoming_pv_change": "0",
+                "extraction_gain_change": "3",
+                "private_bias_change": "0"
+              }
+            ],
+            "is_pure_nash": true,
+            "is_strict_pure_nash": true
+          },
+          "RX": {
+            "wants_to_move_to": [
+              [
+                "resident_1"
+              ],
+              []
+            ],
+            "eligible_to_move_to": [
+              [
+                "resident_1"
+              ],
+              []
+            ],
+            "admitted_to": [
+              [
+                "resident_1"
+              ],
+              []
+            ],
+            "rejected_eligible_to": [
+              [],
+              []
+            ],
+            "unused_admission_slots": [
+              0,
+              1
+            ],
+            "final_jurisdiction": {
+              "resident_0": 0,
+              "resident_1": 0
+            },
+            "final_population": [
+              2,
+              0
+            ],
+            "resident_net_utilities": {
+              "resident_0": "4",
+              "resident_1": "3"
+            },
+            "retained_owner_pv": [
+              "4",
+              "0"
+            ],
+            "incoming_owner_pv": [
+              "4",
+              "0"
+            ],
+            "lost_owner_pv": [
+              "0",
+              "4"
+            ],
+            "future_owner_pv": [
+              "8",
+              "0"
+            ],
+            "immediate_extraction_gains": [
+              "0",
+              "3"
+            ],
+            "private_policy_increments": [
+              "0",
+              "0"
+            ],
+            "owner_payoffs": [
+              "8",
+              "3"
+            ],
+            "unilateral_deviations": [
+              {
+                "alternative": "XX",
+                "payoff_gain": "-1",
+                "retained_pv_change": "0",
+                "incoming_pv_change": "-4",
+                "extraction_gain_change": "3",
+                "private_bias_change": "0"
+              },
+              {
+                "alternative": "RR",
+                "payoff_gain": "1",
+                "retained_pv_change": "4",
+                "incoming_pv_change": "0",
+                "extraction_gain_change": "-3",
+                "private_bias_change": "0"
+              }
+            ],
+            "is_pure_nash": false,
+            "is_strict_pure_nash": false
+          },
+          "XR": {
+            "wants_to_move_to": [
+              [],
+              [
+                "resident_0"
+              ]
+            ],
+            "eligible_to_move_to": [
+              [],
+              [
+                "resident_0"
+              ]
+            ],
+            "admitted_to": [
+              [],
+              [
+                "resident_0"
+              ]
+            ],
+            "rejected_eligible_to": [
+              [],
+              []
+            ],
+            "unused_admission_slots": [
+              1,
+              0
+            ],
+            "final_jurisdiction": {
+              "resident_0": 1,
+              "resident_1": 1
+            },
+            "final_population": [
+              0,
+              2
+            ],
+            "resident_net_utilities": {
+              "resident_0": "3",
+              "resident_1": "4"
+            },
+            "retained_owner_pv": [
+              "0",
+              "4"
+            ],
+            "incoming_owner_pv": [
+              "0",
+              "4"
+            ],
+            "lost_owner_pv": [
+              "4",
+              "0"
+            ],
+            "future_owner_pv": [
+              "0",
+              "8"
+            ],
+            "immediate_extraction_gains": [
+              "3",
+              "0"
+            ],
+            "private_policy_increments": [
+              "0",
+              "0"
+            ],
+            "owner_payoffs": [
+              "3",
+              "8"
+            ],
+            "unilateral_deviations": [
+              {
+                "alternative": "RR",
+                "payoff_gain": "1",
+                "retained_pv_change": "4",
+                "incoming_pv_change": "0",
+                "extraction_gain_change": "-3",
+                "private_bias_change": "0"
+              },
+              {
+                "alternative": "XX",
+                "payoff_gain": "-1",
+                "retained_pv_change": "0",
+                "incoming_pv_change": "-4",
+                "extraction_gain_change": "3",
+                "private_bias_change": "0"
+              }
+            ],
+            "is_pure_nash": false,
+            "is_strict_pure_nash": false
+          },
+          "XX": {
+            "wants_to_move_to": [
+              [],
+              []
+            ],
+            "eligible_to_move_to": [
+              [],
+              []
+            ],
+            "admitted_to": [
+              [],
+              []
+            ],
+            "rejected_eligible_to": [
+              [],
+              []
+            ],
+            "unused_admission_slots": [
+              1,
+              1
+            ],
+            "final_jurisdiction": {
+              "resident_0": 0,
+              "resident_1": 1
+            },
+            "final_population": [
+              1,
+              1
+            ],
+            "resident_net_utilities": {
+              "resident_0": "0",
+              "resident_1": "0"
+            },
+            "retained_owner_pv": [
+              "4",
+              "4"
+            ],
+            "incoming_owner_pv": [
+              "0",
+              "0"
+            ],
+            "lost_owner_pv": [
+              "0",
+              "0"
+            ],
+            "future_owner_pv": [
+              "4",
+              "4"
+            ],
+            "immediate_extraction_gains": [
+              "3",
+              "3"
+            ],
+            "private_policy_increments": [
+              "0",
+              "0"
+            ],
+            "owner_payoffs": [
+              "7",
+              "7"
+            ],
+            "unilateral_deviations": [
+              {
+                "alternative": "RX",
+                "payoff_gain": "1",
+                "retained_pv_change": "0",
+                "incoming_pv_change": "4",
+                "extraction_gain_change": "-3",
+                "private_bias_change": "0"
+              },
+              {
+                "alternative": "XR",
+                "payoff_gain": "1",
+                "retained_pv_change": "0",
+                "incoming_pv_change": "4",
+                "extraction_gain_change": "-3",
+                "private_bias_change": "0"
+              }
+            ],
+            "is_pure_nash": false,
+            "is_strict_pure_nash": false
+          }
+        },
+        "pure_nash_profiles": [
+          "RR"
+        ],
+        "strict_pure_nash_profiles": [
+          "RR"
+        ],
+        "assumptions": [
+          "Two simultaneous publicly observed policies R (restraint) or X (extraction), followed by one deterministic movement round.",
+          "Strict utility improvement, no congestion utility, truthful costless applications, fixed unique priority and gross inbound admission quotas; ties and rejections stay.",
+          "Moving costs are paid once by movers only, with a separate exact liquidity condition; willingness, legal departure and admissibility are distinct.",
+          "Net future PV can be signed, is destination-specific and already discounted and net of service costs; immediate extraction and private policy bias are separate nonoverlapping increments.",
+          "Exposure scales both enterprise PV and immediate enterprise gain; private bias is not exposure-scaled. No endogenous receipt, quota or enforcement choice."
+        ],
+        "limitations": [
+          "Constructed one-period game, not estimated migration, measured preferences, empirical calibration or a causal institutional comparison.",
+          "All pure ruler Nash profiles are retained without selection. Mixed equilibria, dynamic commitment, resident strategic application, coordination and ESS are not solved.",
+          "No pure Nash profile means this solver leaves the policy outcome unresolved, not that the finite game has no mixed equilibrium.",
+          "Individual utility scales are not added into a welfare ranking. No integrated-engine behavior or empirical source is changed."
+        ],
+        "whole_society_validated": false
+      },
+      "forgiving_signal_game": {
+        "schema": "institutional-lab/forgiving-signal-policy-plans/v1",
+        "payoffs": {
+          "RR": [
+            "4",
+            "4"
+          ],
+          "RX": [
+            "8",
+            "3"
+          ],
+          "XR": [
+            "3",
+            "8"
+          ],
+          "XX": [
+            "7",
+            "7"
+          ]
+        },
+        "alarm_probabilities": {
+          "RR": "4/5",
+          "RX": "4/5",
+          "XR": "4/5",
+          "XX": "1/10"
+        },
+        "recovery_probability": "1/5",
+        "input_sha256": "1652c3f1db30b624859de33cb27a838e00180ae6849d4728287eb177e7ce463d",
+        "pure_nash_punishment_profiles": [
+          "RR"
+        ],
+        "plans": [
+          {
+            "target": "RR",
+            "punishment": "RR",
+            "target_alarm_probability": "4/5",
+            "owner_incentive_constraints": [
+              {
+                "owner": 0,
+                "deviation_profile": "XR",
+                "target_stage_payoff": "4",
+                "deviation_stage_payoff": "3",
+                "punishment_stage_payoff": "4",
+                "deviation_alarm_probability": "4/5",
+                "deviation_minus_target_alarm_probability": "0",
+                "scaled_slack_at_zero": "1",
+                "scaled_slack_slope": "0",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              },
+              {
+                "owner": 1,
+                "deviation_profile": "RX",
+                "target_stage_payoff": "4",
+                "deviation_stage_payoff": "3",
+                "punishment_stage_payoff": "4",
+                "deviation_alarm_probability": "4/5",
+                "deviation_minus_target_alarm_probability": "0",
+                "scaled_slack_at_zero": "1",
+                "scaled_slack_slope": "0",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              }
+            ],
+            "sustainable_for_some_discount_pair": true,
+            "common_discount_interval": {
+              "lower": "0",
+              "upper": "1",
+              "lower_closed": true,
+              "upper_closed": false
+            },
+            "sustainable_for_some_common_discount": true,
+            "state_accounting_under_obedience": {
+              "initial_state": "target",
+              "target_spell": {
+                "exit_probability_each_episode": "4/5",
+                "expected_episodes_including_entry": "5/4",
+                "expectation_is_infinite": false,
+                "eventual_exit_probability": "1"
+              },
+              "punishment_spell_conditional_on_entry": {
+                "exit_probability_each_episode": "1/5",
+                "expected_episodes_including_entry": "5",
+                "expectation_is_infinite": false,
+                "eventual_exit_probability": "1"
+              },
+              "transition_matrix": [
+                [
+                  "1/5",
+                  "4/5"
+                ],
+                [
+                  "1/5",
+                  "4/5"
+                ]
+              ],
+              "matrix_state_order": [
+                "target",
+                "punishment"
+              ],
+              "second_eigenvalue": "0",
+              "long_run_episode_shares_from_initial_target": {
+                "target": "1/5",
+                "punishment": "4/5"
+              },
+              "unique_stationary_distribution": true,
+              "episode_distribution_converges_from_initial_target": true,
+              "both_states_recur_almost_surely": true
+            }
+          },
+          {
+            "target": "RX",
+            "punishment": "RR",
+            "target_alarm_probability": "4/5",
+            "owner_incentive_constraints": [
+              {
+                "owner": 0,
+                "deviation_profile": "XX",
+                "target_stage_payoff": "8",
+                "deviation_stage_payoff": "7",
+                "punishment_stage_payoff": "4",
+                "deviation_alarm_probability": "1/10",
+                "deviation_minus_target_alarm_probability": "-7/10",
+                "scaled_slack_at_zero": "1",
+                "scaled_slack_slope": "-14/5",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "5/14",
+                  "lower_closed": true,
+                  "upper_closed": true
+                }
+              },
+              {
+                "owner": 1,
+                "deviation_profile": "RR",
+                "target_stage_payoff": "3",
+                "deviation_stage_payoff": "4",
+                "punishment_stage_payoff": "4",
+                "deviation_alarm_probability": "4/5",
+                "deviation_minus_target_alarm_probability": "0",
+                "scaled_slack_at_zero": "-1",
+                "scaled_slack_slope": "0",
+                "discount_interval": null
+              }
+            ],
+            "sustainable_for_some_discount_pair": false,
+            "common_discount_interval": null,
+            "sustainable_for_some_common_discount": false,
+            "state_accounting_under_obedience": {
+              "initial_state": "target",
+              "target_spell": {
+                "exit_probability_each_episode": "4/5",
+                "expected_episodes_including_entry": "5/4",
+                "expectation_is_infinite": false,
+                "eventual_exit_probability": "1"
+              },
+              "punishment_spell_conditional_on_entry": {
+                "exit_probability_each_episode": "1/5",
+                "expected_episodes_including_entry": "5",
+                "expectation_is_infinite": false,
+                "eventual_exit_probability": "1"
+              },
+              "transition_matrix": [
+                [
+                  "1/5",
+                  "4/5"
+                ],
+                [
+                  "1/5",
+                  "4/5"
+                ]
+              ],
+              "matrix_state_order": [
+                "target",
+                "punishment"
+              ],
+              "second_eigenvalue": "0",
+              "long_run_episode_shares_from_initial_target": {
+                "target": "1/5",
+                "punishment": "4/5"
+              },
+              "unique_stationary_distribution": true,
+              "episode_distribution_converges_from_initial_target": true,
+              "both_states_recur_almost_surely": true
+            }
+          },
+          {
+            "target": "XR",
+            "punishment": "RR",
+            "target_alarm_probability": "4/5",
+            "owner_incentive_constraints": [
+              {
+                "owner": 0,
+                "deviation_profile": "RR",
+                "target_stage_payoff": "3",
+                "deviation_stage_payoff": "4",
+                "punishment_stage_payoff": "4",
+                "deviation_alarm_probability": "4/5",
+                "deviation_minus_target_alarm_probability": "0",
+                "scaled_slack_at_zero": "-1",
+                "scaled_slack_slope": "0",
+                "discount_interval": null
+              },
+              {
+                "owner": 1,
+                "deviation_profile": "XX",
+                "target_stage_payoff": "8",
+                "deviation_stage_payoff": "7",
+                "punishment_stage_payoff": "4",
+                "deviation_alarm_probability": "1/10",
+                "deviation_minus_target_alarm_probability": "-7/10",
+                "scaled_slack_at_zero": "1",
+                "scaled_slack_slope": "-14/5",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "5/14",
+                  "lower_closed": true,
+                  "upper_closed": true
+                }
+              }
+            ],
+            "sustainable_for_some_discount_pair": false,
+            "common_discount_interval": null,
+            "sustainable_for_some_common_discount": false,
+            "state_accounting_under_obedience": {
+              "initial_state": "target",
+              "target_spell": {
+                "exit_probability_each_episode": "4/5",
+                "expected_episodes_including_entry": "5/4",
+                "expectation_is_infinite": false,
+                "eventual_exit_probability": "1"
+              },
+              "punishment_spell_conditional_on_entry": {
+                "exit_probability_each_episode": "1/5",
+                "expected_episodes_including_entry": "5",
+                "expectation_is_infinite": false,
+                "eventual_exit_probability": "1"
+              },
+              "transition_matrix": [
+                [
+                  "1/5",
+                  "4/5"
+                ],
+                [
+                  "1/5",
+                  "4/5"
+                ]
+              ],
+              "matrix_state_order": [
+                "target",
+                "punishment"
+              ],
+              "second_eigenvalue": "0",
+              "long_run_episode_shares_from_initial_target": {
+                "target": "1/5",
+                "punishment": "4/5"
+              },
+              "unique_stationary_distribution": true,
+              "episode_distribution_converges_from_initial_target": true,
+              "both_states_recur_almost_surely": true
+            }
+          },
+          {
+            "target": "XX",
+            "punishment": "RR",
+            "target_alarm_probability": "1/10",
+            "owner_incentive_constraints": [
+              {
+                "owner": 0,
+                "deviation_profile": "RX",
+                "target_stage_payoff": "7",
+                "deviation_stage_payoff": "8",
+                "punishment_stage_payoff": "4",
+                "deviation_alarm_probability": "4/5",
+                "deviation_minus_target_alarm_probability": "7/10",
+                "scaled_slack_at_zero": "-1",
+                "scaled_slack_slope": "14/5",
+                "discount_interval": {
+                  "lower": "5/14",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              },
+              {
+                "owner": 1,
+                "deviation_profile": "XR",
+                "target_stage_payoff": "7",
+                "deviation_stage_payoff": "8",
+                "punishment_stage_payoff": "4",
+                "deviation_alarm_probability": "4/5",
+                "deviation_minus_target_alarm_probability": "7/10",
+                "scaled_slack_at_zero": "-1",
+                "scaled_slack_slope": "14/5",
+                "discount_interval": {
+                  "lower": "5/14",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              }
+            ],
+            "sustainable_for_some_discount_pair": true,
+            "common_discount_interval": {
+              "lower": "5/14",
+              "upper": "1",
+              "lower_closed": true,
+              "upper_closed": false
+            },
+            "sustainable_for_some_common_discount": true,
+            "state_accounting_under_obedience": {
+              "initial_state": "target",
+              "target_spell": {
+                "exit_probability_each_episode": "1/10",
+                "expected_episodes_including_entry": "10",
+                "expectation_is_infinite": false,
+                "eventual_exit_probability": "1"
+              },
+              "punishment_spell_conditional_on_entry": {
+                "exit_probability_each_episode": "1/5",
+                "expected_episodes_including_entry": "5",
+                "expectation_is_infinite": false,
+                "eventual_exit_probability": "1"
+              },
+              "transition_matrix": [
+                [
+                  "9/10",
+                  "1/10"
+                ],
+                [
+                  "1/5",
+                  "4/5"
+                ]
+              ],
+              "matrix_state_order": [
+                "target",
+                "punishment"
+              ],
+              "second_eigenvalue": "7/10",
+              "long_run_episode_shares_from_initial_target": {
+                "target": "2/3",
+                "punishment": "1/3"
+              },
+              "unique_stationary_distribution": true,
+              "episode_distribution_converges_from_initial_target": true,
+              "both_states_recur_almost_surely": true
+            }
+          }
+        ],
+        "plan_family": "Pure target until public alarm, then pure stage Nash punishment until action-independent public recovery; repeat indefinitely.",
+        "incentive_inequality": "scaled_slack_at_zero + discount * scaled_slack_slope >= 0, with 0 <= discount < 1.",
+        "scaling_denominator": "1 - discount * (1 - target_alarm_probability - recovery_probability), strictly positive on [0,1).",
+        "assumptions": [
+          "The same two owners, fixed bounded cardinal episode payoffs and fixed geometric discounts in [0,1) recur forever. The initial public state is target.",
+          "In target, a single public alarm has a fixed probability depending only on actual actions. In punishment, a separate public recovery coin has fixed probability independent of actions. Draws are conditionally independent of history and carry no direct payoff cost.",
+          "Only the public state and these signals determine the next state. Recovery is mechanical, not a strategic forgiveness choice. There is no private payoff-relevant state or monitoring manipulation.",
+          "Punishment must be pure stage Nash because neither owner can change its recovery probability through its action. Recovery occurs after the punishment episode, not before its payoff.",
+          "The bilateral bridge resets resident cohorts, origins, resources, quotas and all inputs exogenously each episode. Future net PV is a stipulated cardinal episode score, not repeated receipts from the same assets."
+        ],
+        "limitations": [
+          "The exact one-shot incentives characterize perfect public equilibria only within this specified two-state public-strategy family. This is not every repeated equilibrium or a new Lean proof.",
+          "No pure stage Nash means this family is empty, not that the repeated game has no equilibrium. Deterministic finite punishments, strategic pardons, renegotiation and mixed punishments are not solved.",
+          "Spells and long-run shares assume obedience even for infeasible plans. They count public states, not necessarily distinct actions or observed institutional regimes.",
+          "Long-run shares are almost-sure episode time averages and limits of expected Cesaro averages from the initial target. They need not be limits of the episode-by-episode distribution: q=recovery=1 alternates deterministically.",
+          "A positive recovery probability gives a finite expected punishment spell conditional on entry, but no deterministic upper bound unless it equals one. If both rates are zero, initial target persists and stationary distributions are nonunique.",
+          "No patience, plan, monitoring quality or recovery rate is selected or estimated. No empirical evidence, causal institutional ranking, persistent resident dynamics or whole-society validation is supplied."
+        ],
+        "equilibrium_selected": false,
+        "monitoring_estimated": false,
+        "recovery_estimated": false,
+        "empirical_data_used": false,
+        "whole_society_validated": false
+      },
+      "plan_resident_accounts": [
+        {
+          "target": "RR",
+          "punishment": "RR",
+          "target_minus_punishment_stage_utilities": {
+            "resident_0": "0",
+            "resident_1": "0"
+          },
+          "long_run_mean_episode_utilities_under_obedience": {
+            "resident_0": "4",
+            "resident_1": "4"
+          }
+        },
+        {
+          "target": "RX",
+          "punishment": "RR",
+          "target_minus_punishment_stage_utilities": {
+            "resident_0": "0",
+            "resident_1": "-1"
+          },
+          "long_run_mean_episode_utilities_under_obedience": {
+            "resident_0": "4",
+            "resident_1": "19/5"
+          }
+        },
+        {
+          "target": "XR",
+          "punishment": "RR",
+          "target_minus_punishment_stage_utilities": {
+            "resident_0": "-1",
+            "resident_1": "0"
+          },
+          "long_run_mean_episode_utilities_under_obedience": {
+            "resident_0": "19/5",
+            "resident_1": "4"
+          }
+        },
+        {
+          "target": "XX",
+          "punishment": "RR",
+          "target_minus_punishment_stage_utilities": {
+            "resident_0": "-4",
+            "resident_1": "-4"
+          },
+          "long_run_mean_episode_utilities_under_obedience": {
+            "resident_0": "4/3",
+            "resident_1": "4/3"
+          }
+        }
+      ],
+      "resident_comparison_scope": "Each fixed resident separately: episode utility difference and long-run episode average under obedience, even for infeasible plans. Not discounted lifetime utility, interpersonal welfare, or a persistent person trajectory.",
+      "resident_state_resets_each_period": true,
+      "monitoring_estimated": false,
+      "recovery_estimated": false,
+      "empirical_data_used": false,
+      "preferences_estimated": false,
+      "whole_society_validated": false
+    },
+    "one_punishment_episode": {
+      "schema": "institutional-lab/bilateral-forgiving-signal-competition/v1",
+      "continuation": {
+        "schema": "institutional-lab/bilateral-policy-competition/v1",
+        "inputs": {
+          "residents": [
+            {
+              "id": "resident_0",
+              "origin": 0,
+              "utility": [
+                [
+                  "4",
+                  "0"
+                ],
+                [
+                  "4",
+                  "0"
+                ]
+              ],
+              "owner_net_pv": [
+                "4",
+                "4"
+              ],
+              "moving_cost": "1",
+              "liquid_resources": "1",
+              "departure_allowed": true,
+              "admissible": true,
+              "priority": 0
+            },
+            {
+              "id": "resident_1",
+              "origin": 1,
+              "utility": [
+                [
+                  "4",
+                  "0"
+                ],
+                [
+                  "4",
+                  "0"
+                ]
+              ],
+              "owner_net_pv": [
+                "4",
+                "4"
+              ],
+              "moving_cost": "1",
+              "liquid_resources": "1",
+              "departure_allowed": true,
+              "admissible": true,
+              "priority": 1
+            }
+          ],
+          "admission_slots": [
+            1,
+            1
+          ],
+          "extraction_gains": [
+            "3",
+            "3"
+          ],
+          "exposures": [
+            "1",
+            "1"
+          ],
+          "policy_biases": [
+            "0",
+            "0"
+          ]
+        },
+        "input_sha256": "53192669f0eb11b65bf3939118f0c564906f0b4e1f0fbd05f0cf66a8401ad1ec",
+        "baseline_owner_pv": [
+          "4",
+          "4"
+        ],
+        "outcomes": {
+          "RR": {
+            "wants_to_move_to": [
+              [],
+              []
+            ],
+            "eligible_to_move_to": [
+              [],
+              []
+            ],
+            "admitted_to": [
+              [],
+              []
+            ],
+            "rejected_eligible_to": [
+              [],
+              []
+            ],
+            "unused_admission_slots": [
+              1,
+              1
+            ],
+            "final_jurisdiction": {
+              "resident_0": 0,
+              "resident_1": 1
+            },
+            "final_population": [
+              1,
+              1
+            ],
+            "resident_net_utilities": {
+              "resident_0": "4",
+              "resident_1": "4"
+            },
+            "retained_owner_pv": [
+              "4",
+              "4"
+            ],
+            "incoming_owner_pv": [
+              "0",
+              "0"
+            ],
+            "lost_owner_pv": [
+              "0",
+              "0"
+            ],
+            "future_owner_pv": [
+              "4",
+              "4"
+            ],
+            "immediate_extraction_gains": [
+              "0",
+              "0"
+            ],
+            "private_policy_increments": [
+              "0",
+              "0"
+            ],
+            "owner_payoffs": [
+              "4",
+              "4"
+            ],
+            "unilateral_deviations": [
+              {
+                "alternative": "XR",
+                "payoff_gain": "-1",
+                "retained_pv_change": "-4",
+                "incoming_pv_change": "0",
+                "extraction_gain_change": "3",
+                "private_bias_change": "0"
+              },
+              {
+                "alternative": "RX",
+                "payoff_gain": "-1",
+                "retained_pv_change": "-4",
+                "incoming_pv_change": "0",
+                "extraction_gain_change": "3",
+                "private_bias_change": "0"
+              }
+            ],
+            "is_pure_nash": true,
+            "is_strict_pure_nash": true
+          },
+          "RX": {
+            "wants_to_move_to": [
+              [
+                "resident_1"
+              ],
+              []
+            ],
+            "eligible_to_move_to": [
+              [
+                "resident_1"
+              ],
+              []
+            ],
+            "admitted_to": [
+              [
+                "resident_1"
+              ],
+              []
+            ],
+            "rejected_eligible_to": [
+              [],
+              []
+            ],
+            "unused_admission_slots": [
+              0,
+              1
+            ],
+            "final_jurisdiction": {
+              "resident_0": 0,
+              "resident_1": 0
+            },
+            "final_population": [
+              2,
+              0
+            ],
+            "resident_net_utilities": {
+              "resident_0": "4",
+              "resident_1": "3"
+            },
+            "retained_owner_pv": [
+              "4",
+              "0"
+            ],
+            "incoming_owner_pv": [
+              "4",
+              "0"
+            ],
+            "lost_owner_pv": [
+              "0",
+              "4"
+            ],
+            "future_owner_pv": [
+              "8",
+              "0"
+            ],
+            "immediate_extraction_gains": [
+              "0",
+              "3"
+            ],
+            "private_policy_increments": [
+              "0",
+              "0"
+            ],
+            "owner_payoffs": [
+              "8",
+              "3"
+            ],
+            "unilateral_deviations": [
+              {
+                "alternative": "XX",
+                "payoff_gain": "-1",
+                "retained_pv_change": "0",
+                "incoming_pv_change": "-4",
+                "extraction_gain_change": "3",
+                "private_bias_change": "0"
+              },
+              {
+                "alternative": "RR",
+                "payoff_gain": "1",
+                "retained_pv_change": "4",
+                "incoming_pv_change": "0",
+                "extraction_gain_change": "-3",
+                "private_bias_change": "0"
+              }
+            ],
+            "is_pure_nash": false,
+            "is_strict_pure_nash": false
+          },
+          "XR": {
+            "wants_to_move_to": [
+              [],
+              [
+                "resident_0"
+              ]
+            ],
+            "eligible_to_move_to": [
+              [],
+              [
+                "resident_0"
+              ]
+            ],
+            "admitted_to": [
+              [],
+              [
+                "resident_0"
+              ]
+            ],
+            "rejected_eligible_to": [
+              [],
+              []
+            ],
+            "unused_admission_slots": [
+              1,
+              0
+            ],
+            "final_jurisdiction": {
+              "resident_0": 1,
+              "resident_1": 1
+            },
+            "final_population": [
+              0,
+              2
+            ],
+            "resident_net_utilities": {
+              "resident_0": "3",
+              "resident_1": "4"
+            },
+            "retained_owner_pv": [
+              "0",
+              "4"
+            ],
+            "incoming_owner_pv": [
+              "0",
+              "4"
+            ],
+            "lost_owner_pv": [
+              "4",
+              "0"
+            ],
+            "future_owner_pv": [
+              "0",
+              "8"
+            ],
+            "immediate_extraction_gains": [
+              "3",
+              "0"
+            ],
+            "private_policy_increments": [
+              "0",
+              "0"
+            ],
+            "owner_payoffs": [
+              "3",
+              "8"
+            ],
+            "unilateral_deviations": [
+              {
+                "alternative": "RR",
+                "payoff_gain": "1",
+                "retained_pv_change": "4",
+                "incoming_pv_change": "0",
+                "extraction_gain_change": "-3",
+                "private_bias_change": "0"
+              },
+              {
+                "alternative": "XX",
+                "payoff_gain": "-1",
+                "retained_pv_change": "0",
+                "incoming_pv_change": "-4",
+                "extraction_gain_change": "3",
+                "private_bias_change": "0"
+              }
+            ],
+            "is_pure_nash": false,
+            "is_strict_pure_nash": false
+          },
+          "XX": {
+            "wants_to_move_to": [
+              [],
+              []
+            ],
+            "eligible_to_move_to": [
+              [],
+              []
+            ],
+            "admitted_to": [
+              [],
+              []
+            ],
+            "rejected_eligible_to": [
+              [],
+              []
+            ],
+            "unused_admission_slots": [
+              1,
+              1
+            ],
+            "final_jurisdiction": {
+              "resident_0": 0,
+              "resident_1": 1
+            },
+            "final_population": [
+              1,
+              1
+            ],
+            "resident_net_utilities": {
+              "resident_0": "0",
+              "resident_1": "0"
+            },
+            "retained_owner_pv": [
+              "4",
+              "4"
+            ],
+            "incoming_owner_pv": [
+              "0",
+              "0"
+            ],
+            "lost_owner_pv": [
+              "0",
+              "0"
+            ],
+            "future_owner_pv": [
+              "4",
+              "4"
+            ],
+            "immediate_extraction_gains": [
+              "3",
+              "3"
+            ],
+            "private_policy_increments": [
+              "0",
+              "0"
+            ],
+            "owner_payoffs": [
+              "7",
+              "7"
+            ],
+            "unilateral_deviations": [
+              {
+                "alternative": "RX",
+                "payoff_gain": "1",
+                "retained_pv_change": "0",
+                "incoming_pv_change": "4",
+                "extraction_gain_change": "-3",
+                "private_bias_change": "0"
+              },
+              {
+                "alternative": "XR",
+                "payoff_gain": "1",
+                "retained_pv_change": "0",
+                "incoming_pv_change": "4",
+                "extraction_gain_change": "-3",
+                "private_bias_change": "0"
+              }
+            ],
+            "is_pure_nash": false,
+            "is_strict_pure_nash": false
+          }
+        },
+        "pure_nash_profiles": [
+          "RR"
+        ],
+        "strict_pure_nash_profiles": [
+          "RR"
+        ],
+        "assumptions": [
+          "Two simultaneous publicly observed policies R (restraint) or X (extraction), followed by one deterministic movement round.",
+          "Strict utility improvement, no congestion utility, truthful costless applications, fixed unique priority and gross inbound admission quotas; ties and rejections stay.",
+          "Moving costs are paid once by movers only, with a separate exact liquidity condition; willingness, legal departure and admissibility are distinct.",
+          "Net future PV can be signed, is destination-specific and already discounted and net of service costs; immediate extraction and private policy bias are separate nonoverlapping increments.",
+          "Exposure scales both enterprise PV and immediate enterprise gain; private bias is not exposure-scaled. No endogenous receipt, quota or enforcement choice."
+        ],
+        "limitations": [
+          "Constructed one-period game, not estimated migration, measured preferences, empirical calibration or a causal institutional comparison.",
+          "All pure ruler Nash profiles are retained without selection. Mixed equilibria, dynamic commitment, resident strategic application, coordination and ESS are not solved.",
+          "No pure Nash profile means this solver leaves the policy outcome unresolved, not that the finite game has no mixed equilibrium.",
+          "Individual utility scales are not added into a welfare ranking. No integrated-engine behavior or empirical source is changed."
+        ],
+        "whole_society_validated": false
+      },
+      "forgiving_signal_game": {
+        "schema": "institutional-lab/forgiving-signal-policy-plans/v1",
+        "payoffs": {
+          "RR": [
+            "4",
+            "4"
+          ],
+          "RX": [
+            "8",
+            "3"
+          ],
+          "XR": [
+            "3",
+            "8"
+          ],
+          "XX": [
+            "7",
+            "7"
+          ]
+        },
+        "alarm_probabilities": {
+          "RR": "4/5",
+          "RX": "4/5",
+          "XR": "4/5",
+          "XX": "1/10"
+        },
+        "recovery_probability": "1",
+        "input_sha256": "4f6dcea4d7f03f0bcaca60b6f1bf09a69673d7802d1e5fe0673b0b68ee1d607a",
+        "pure_nash_punishment_profiles": [
+          "RR"
+        ],
+        "plans": [
+          {
+            "target": "RR",
+            "punishment": "RR",
+            "target_alarm_probability": "4/5",
+            "owner_incentive_constraints": [
+              {
+                "owner": 0,
+                "deviation_profile": "XR",
+                "target_stage_payoff": "4",
+                "deviation_stage_payoff": "3",
+                "punishment_stage_payoff": "4",
+                "deviation_alarm_probability": "4/5",
+                "deviation_minus_target_alarm_probability": "0",
+                "scaled_slack_at_zero": "1",
+                "scaled_slack_slope": "4/5",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              },
+              {
+                "owner": 1,
+                "deviation_profile": "RX",
+                "target_stage_payoff": "4",
+                "deviation_stage_payoff": "3",
+                "punishment_stage_payoff": "4",
+                "deviation_alarm_probability": "4/5",
+                "deviation_minus_target_alarm_probability": "0",
+                "scaled_slack_at_zero": "1",
+                "scaled_slack_slope": "4/5",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              }
+            ],
+            "sustainable_for_some_discount_pair": true,
+            "common_discount_interval": {
+              "lower": "0",
+              "upper": "1",
+              "lower_closed": true,
+              "upper_closed": false
+            },
+            "sustainable_for_some_common_discount": true,
+            "state_accounting_under_obedience": {
+              "initial_state": "target",
+              "target_spell": {
+                "exit_probability_each_episode": "4/5",
+                "expected_episodes_including_entry": "5/4",
+                "expectation_is_infinite": false,
+                "eventual_exit_probability": "1"
+              },
+              "punishment_spell_conditional_on_entry": {
+                "exit_probability_each_episode": "1",
+                "expected_episodes_including_entry": "1",
+                "expectation_is_infinite": false,
+                "eventual_exit_probability": "1"
+              },
+              "transition_matrix": [
+                [
+                  "1/5",
+                  "4/5"
+                ],
+                [
+                  "1",
+                  "0"
+                ]
+              ],
+              "matrix_state_order": [
+                "target",
+                "punishment"
+              ],
+              "second_eigenvalue": "-4/5",
+              "long_run_episode_shares_from_initial_target": {
+                "target": "5/9",
+                "punishment": "4/9"
+              },
+              "unique_stationary_distribution": true,
+              "episode_distribution_converges_from_initial_target": true,
+              "both_states_recur_almost_surely": true
+            }
+          },
+          {
+            "target": "RX",
+            "punishment": "RR",
+            "target_alarm_probability": "4/5",
+            "owner_incentive_constraints": [
+              {
+                "owner": 0,
+                "deviation_profile": "XX",
+                "target_stage_payoff": "8",
+                "deviation_stage_payoff": "7",
+                "punishment_stage_payoff": "4",
+                "deviation_alarm_probability": "1/10",
+                "deviation_minus_target_alarm_probability": "-7/10",
+                "scaled_slack_at_zero": "1",
+                "scaled_slack_slope": "-2",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1/2",
+                  "lower_closed": true,
+                  "upper_closed": true
+                }
+              },
+              {
+                "owner": 1,
+                "deviation_profile": "RR",
+                "target_stage_payoff": "3",
+                "deviation_stage_payoff": "4",
+                "punishment_stage_payoff": "4",
+                "deviation_alarm_probability": "4/5",
+                "deviation_minus_target_alarm_probability": "0",
+                "scaled_slack_at_zero": "-1",
+                "scaled_slack_slope": "-4/5",
+                "discount_interval": null
+              }
+            ],
+            "sustainable_for_some_discount_pair": false,
+            "common_discount_interval": null,
+            "sustainable_for_some_common_discount": false,
+            "state_accounting_under_obedience": {
+              "initial_state": "target",
+              "target_spell": {
+                "exit_probability_each_episode": "4/5",
+                "expected_episodes_including_entry": "5/4",
+                "expectation_is_infinite": false,
+                "eventual_exit_probability": "1"
+              },
+              "punishment_spell_conditional_on_entry": {
+                "exit_probability_each_episode": "1",
+                "expected_episodes_including_entry": "1",
+                "expectation_is_infinite": false,
+                "eventual_exit_probability": "1"
+              },
+              "transition_matrix": [
+                [
+                  "1/5",
+                  "4/5"
+                ],
+                [
+                  "1",
+                  "0"
+                ]
+              ],
+              "matrix_state_order": [
+                "target",
+                "punishment"
+              ],
+              "second_eigenvalue": "-4/5",
+              "long_run_episode_shares_from_initial_target": {
+                "target": "5/9",
+                "punishment": "4/9"
+              },
+              "unique_stationary_distribution": true,
+              "episode_distribution_converges_from_initial_target": true,
+              "both_states_recur_almost_surely": true
+            }
+          },
+          {
+            "target": "XR",
+            "punishment": "RR",
+            "target_alarm_probability": "4/5",
+            "owner_incentive_constraints": [
+              {
+                "owner": 0,
+                "deviation_profile": "RR",
+                "target_stage_payoff": "3",
+                "deviation_stage_payoff": "4",
+                "punishment_stage_payoff": "4",
+                "deviation_alarm_probability": "4/5",
+                "deviation_minus_target_alarm_probability": "0",
+                "scaled_slack_at_zero": "-1",
+                "scaled_slack_slope": "-4/5",
+                "discount_interval": null
+              },
+              {
+                "owner": 1,
+                "deviation_profile": "XX",
+                "target_stage_payoff": "8",
+                "deviation_stage_payoff": "7",
+                "punishment_stage_payoff": "4",
+                "deviation_alarm_probability": "1/10",
+                "deviation_minus_target_alarm_probability": "-7/10",
+                "scaled_slack_at_zero": "1",
+                "scaled_slack_slope": "-2",
+                "discount_interval": {
+                  "lower": "0",
+                  "upper": "1/2",
+                  "lower_closed": true,
+                  "upper_closed": true
+                }
+              }
+            ],
+            "sustainable_for_some_discount_pair": false,
+            "common_discount_interval": null,
+            "sustainable_for_some_common_discount": false,
+            "state_accounting_under_obedience": {
+              "initial_state": "target",
+              "target_spell": {
+                "exit_probability_each_episode": "4/5",
+                "expected_episodes_including_entry": "5/4",
+                "expectation_is_infinite": false,
+                "eventual_exit_probability": "1"
+              },
+              "punishment_spell_conditional_on_entry": {
+                "exit_probability_each_episode": "1",
+                "expected_episodes_including_entry": "1",
+                "expectation_is_infinite": false,
+                "eventual_exit_probability": "1"
+              },
+              "transition_matrix": [
+                [
+                  "1/5",
+                  "4/5"
+                ],
+                [
+                  "1",
+                  "0"
+                ]
+              ],
+              "matrix_state_order": [
+                "target",
+                "punishment"
+              ],
+              "second_eigenvalue": "-4/5",
+              "long_run_episode_shares_from_initial_target": {
+                "target": "5/9",
+                "punishment": "4/9"
+              },
+              "unique_stationary_distribution": true,
+              "episode_distribution_converges_from_initial_target": true,
+              "both_states_recur_almost_surely": true
+            }
+          },
+          {
+            "target": "XX",
+            "punishment": "RR",
+            "target_alarm_probability": "1/10",
+            "owner_incentive_constraints": [
+              {
+                "owner": 0,
+                "deviation_profile": "RX",
+                "target_stage_payoff": "7",
+                "deviation_stage_payoff": "8",
+                "punishment_stage_payoff": "4",
+                "deviation_alarm_probability": "4/5",
+                "deviation_minus_target_alarm_probability": "7/10",
+                "scaled_slack_at_zero": "-1",
+                "scaled_slack_slope": "2",
+                "discount_interval": {
+                  "lower": "1/2",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              },
+              {
+                "owner": 1,
+                "deviation_profile": "XR",
+                "target_stage_payoff": "7",
+                "deviation_stage_payoff": "8",
+                "punishment_stage_payoff": "4",
+                "deviation_alarm_probability": "4/5",
+                "deviation_minus_target_alarm_probability": "7/10",
+                "scaled_slack_at_zero": "-1",
+                "scaled_slack_slope": "2",
+                "discount_interval": {
+                  "lower": "1/2",
+                  "upper": "1",
+                  "lower_closed": true,
+                  "upper_closed": false
+                }
+              }
+            ],
+            "sustainable_for_some_discount_pair": true,
+            "common_discount_interval": {
+              "lower": "1/2",
+              "upper": "1",
+              "lower_closed": true,
+              "upper_closed": false
+            },
+            "sustainable_for_some_common_discount": true,
+            "state_accounting_under_obedience": {
+              "initial_state": "target",
+              "target_spell": {
+                "exit_probability_each_episode": "1/10",
+                "expected_episodes_including_entry": "10",
+                "expectation_is_infinite": false,
+                "eventual_exit_probability": "1"
+              },
+              "punishment_spell_conditional_on_entry": {
+                "exit_probability_each_episode": "1",
+                "expected_episodes_including_entry": "1",
+                "expectation_is_infinite": false,
+                "eventual_exit_probability": "1"
+              },
+              "transition_matrix": [
+                [
+                  "9/10",
+                  "1/10"
+                ],
+                [
+                  "1",
+                  "0"
+                ]
+              ],
+              "matrix_state_order": [
+                "target",
+                "punishment"
+              ],
+              "second_eigenvalue": "-1/10",
+              "long_run_episode_shares_from_initial_target": {
+                "target": "10/11",
+                "punishment": "1/11"
+              },
+              "unique_stationary_distribution": true,
+              "episode_distribution_converges_from_initial_target": true,
+              "both_states_recur_almost_surely": true
+            }
+          }
+        ],
+        "plan_family": "Pure target until public alarm, then pure stage Nash punishment until action-independent public recovery; repeat indefinitely.",
+        "incentive_inequality": "scaled_slack_at_zero + discount * scaled_slack_slope >= 0, with 0 <= discount < 1.",
+        "scaling_denominator": "1 - discount * (1 - target_alarm_probability - recovery_probability), strictly positive on [0,1).",
+        "assumptions": [
+          "The same two owners, fixed bounded cardinal episode payoffs and fixed geometric discounts in [0,1) recur forever. The initial public state is target.",
+          "In target, a single public alarm has a fixed probability depending only on actual actions. In punishment, a separate public recovery coin has fixed probability independent of actions. Draws are conditionally independent of history and carry no direct payoff cost.",
+          "Only the public state and these signals determine the next state. Recovery is mechanical, not a strategic forgiveness choice. There is no private payoff-relevant state or monitoring manipulation.",
+          "Punishment must be pure stage Nash because neither owner can change its recovery probability through its action. Recovery occurs after the punishment episode, not before its payoff.",
+          "The bilateral bridge resets resident cohorts, origins, resources, quotas and all inputs exogenously each episode. Future net PV is a stipulated cardinal episode score, not repeated receipts from the same assets."
+        ],
+        "limitations": [
+          "The exact one-shot incentives characterize perfect public equilibria only within this specified two-state public-strategy family. This is not every repeated equilibrium or a new Lean proof.",
+          "No pure stage Nash means this family is empty, not that the repeated game has no equilibrium. Deterministic finite punishments, strategic pardons, renegotiation and mixed punishments are not solved.",
+          "Spells and long-run shares assume obedience even for infeasible plans. They count public states, not necessarily distinct actions or observed institutional regimes.",
+          "Long-run shares are almost-sure episode time averages and limits of expected Cesaro averages from the initial target. They need not be limits of the episode-by-episode distribution: q=recovery=1 alternates deterministically.",
+          "A positive recovery probability gives a finite expected punishment spell conditional on entry, but no deterministic upper bound unless it equals one. If both rates are zero, initial target persists and stationary distributions are nonunique.",
+          "No patience, plan, monitoring quality or recovery rate is selected or estimated. No empirical evidence, causal institutional ranking, persistent resident dynamics or whole-society validation is supplied."
+        ],
+        "equilibrium_selected": false,
+        "monitoring_estimated": false,
+        "recovery_estimated": false,
+        "empirical_data_used": false,
+        "whole_society_validated": false
+      },
+      "plan_resident_accounts": [
+        {
+          "target": "RR",
+          "punishment": "RR",
+          "target_minus_punishment_stage_utilities": {
+            "resident_0": "0",
+            "resident_1": "0"
+          },
+          "long_run_mean_episode_utilities_under_obedience": {
+            "resident_0": "4",
+            "resident_1": "4"
+          }
+        },
+        {
+          "target": "RX",
+          "punishment": "RR",
+          "target_minus_punishment_stage_utilities": {
+            "resident_0": "0",
+            "resident_1": "-1"
+          },
+          "long_run_mean_episode_utilities_under_obedience": {
+            "resident_0": "4",
+            "resident_1": "31/9"
+          }
+        },
+        {
+          "target": "XR",
+          "punishment": "RR",
+          "target_minus_punishment_stage_utilities": {
+            "resident_0": "-1",
+            "resident_1": "0"
+          },
+          "long_run_mean_episode_utilities_under_obedience": {
+            "resident_0": "31/9",
+            "resident_1": "4"
+          }
+        },
+        {
+          "target": "XX",
+          "punishment": "RR",
+          "target_minus_punishment_stage_utilities": {
+            "resident_0": "-4",
+            "resident_1": "-4"
+          },
+          "long_run_mean_episode_utilities_under_obedience": {
+            "resident_0": "4/11",
+            "resident_1": "4/11"
+          }
+        }
+      ],
+      "resident_comparison_scope": "Each fixed resident separately: episode utility difference and long-run episode average under obedience, even for infeasible plans. Not discounted lifetime utility, interpersonal welfare, or a persistent person trajectory.",
+      "resident_state_resets_each_period": true,
+      "monitoring_estimated": false,
+      "recovery_estimated": false,
+      "empirical_data_used": false,
+      "preferences_estimated": false,
+      "whole_society_validated": false
+    }
+  },
+  "empirical_data_used": false,
+  "preferences_estimated": false,
+  "monitoring_estimated": false,
+  "recovery_estimated": false,
+  "equilibrium_selected": false,
+  "causal_institutional_ranking_established": false,
+  "whole_society_validated": false,
+  "limitations": [
+    "The valuable-incoming-resident example, monitoring rates and recovery rates are stipulated, not calibrated. Every pure target/pure Nash punishment pair is retained, including infeasible plans.",
+    "State shares and separate resident episode averages condition on obedience. They are not unconditional predictions, interpersonal welfare, policy recommendations or persistent resident trajectories.",
+    "Recovery uses an action-independent public coin after a punishment episode. Its credibility or political implementation is assumed, not established.",
+    "No empirical data, new Lean theorem, causal institutional ranking or whole-society validation is supplied."
+  ]
+}

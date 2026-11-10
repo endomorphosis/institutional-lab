@@ -166,6 +166,15 @@ plan infeasible at every allowed discount. Positive false alarms also cause
 almost-sure eventual reversion under obedience. Monitoring rates are stipulated,
 not estimated, and all candidate plans remain visible without selection.
 
+
+The separate [public-forgiveness extension](docs/POLICY_FORGIVING_SIGNAL.md)
+lets punishment end through an action-independent public recovery coin. In the
+same noisy-monitoring extraction example, mean five-episode punishment raises
+the patience threshold from 1/3 to 5/14, but restores recurring extraction with
+long-run episode share 2/3 under obedience. Each resident's own episode average
+is retained separately. These are conditional reset-game possibilities, not
+estimated regime durations, persistent populations or a new Lean proof.
+
 ## Ruler-preference frontier (0.24)
 
 The [exact preference model](docs/RULER_PREFERENCE_FRONTIER.md) extends exit discipline with the decision-maker's financial exposure, separate private/social/competitive benefits and governance penalties. A [Lean module](docs/BIASED_RULER_FORMAL_SCOPE.md) proves conditional thresholds, bounded-preference guarantees, finite-deterrence limits and exit-feedback reversal. These are two-action incentive results, not a proof that every monarchy fails or a full repeated-game equilibrium analysis.
