@@ -123,6 +123,15 @@ python3 -m empirical.v23.ingest --verify
 python3 validation/empirical_exit/run_checks.py --help
 ```
 
+The opt-in [bilateral policy-competition game](docs/BILATERAL_POLICY_COMPETITION.md)
+makes both receiving jurisdictions active policy setters. A constructed example
+has both mutual restraint and mutual extraction as strict pure equilibria despite
+feasible individual exit; changing only the receiving owner's value of newcomers
+makes restraint the unique pure equilibrium. All unilateral incentives and pure
+equilibria are retained. These are synthetic one-period outcomes, not estimated
+migration, mixed-equilibrium selection, causal regime rankings or new empirical
+validation.
+
 ## Ruler-preference frontier (0.24)
 
 The [exact preference model](docs/RULER_PREFERENCE_FRONTIER.md) extends exit discipline with the decision-maker's financial exposure, separate private/social/competitive benefits and governance penalties. A [Lean module](docs/BIASED_RULER_FORMAL_SCOPE.md) proves conditional thresholds, bounded-preference guarantees, finite-deterrence limits and exit-feedback reversal. These are two-action incentive results, not a proof that every monarchy fails or a full repeated-game equilibrium analysis.

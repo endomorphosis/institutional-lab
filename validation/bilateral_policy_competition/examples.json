@@ -1,0 +1,2639 @@
+{
+  "schema": "institutional-lab/bilateral-policy-competition-examples/v1",
+  "evaluation_role": "synthetic_conditional_model_examples_no_empirical_inputs",
+  "scenarios": {
+    "reciprocal_coordination": {
+      "schema": "institutional-lab/bilateral-policy-competition/v1",
+      "inputs": {
+        "residents": [
+          {
+            "id": "resident_0",
+            "origin": 0,
+            "utility": [
+              [
+                "4",
+                "0"
+              ],
+              [
+                "4",
+                "0"
+              ]
+            ],
+            "owner_net_pv": [
+              "4",
+              "1"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "1",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 0
+          },
+          {
+            "id": "resident_1",
+            "origin": 1,
+            "utility": [
+              [
+                "4",
+                "0"
+              ],
+              [
+                "4",
+                "0"
+              ]
+            ],
+            "owner_net_pv": [
+              "1",
+              "4"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "1",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 1
+          }
+        ],
+        "admission_slots": [
+          1,
+          1
+        ],
+        "extraction_gains": [
+          "3",
+          "3"
+        ],
+        "exposures": [
+          "1",
+          "1"
+        ],
+        "policy_biases": [
+          "0",
+          "0"
+        ]
+      },
+      "input_sha256": "81a3fef81101fd5aa7ad1f8dd09c8053b40f22e0075387d6ef2912946906e97c",
+      "baseline_owner_pv": [
+        "4",
+        "4"
+      ],
+      "outcomes": {
+        "RR": {
+          "wants_to_move_to": [
+            [],
+            []
+          ],
+          "eligible_to_move_to": [
+            [],
+            []
+          ],
+          "admitted_to": [
+            [],
+            []
+          ],
+          "rejected_eligible_to": [
+            [],
+            []
+          ],
+          "unused_admission_slots": [
+            1,
+            1
+          ],
+          "final_jurisdiction": {
+            "resident_0": 0,
+            "resident_1": 1
+          },
+          "final_population": [
+            1,
+            1
+          ],
+          "resident_net_utilities": {
+            "resident_0": "4",
+            "resident_1": "4"
+          },
+          "retained_owner_pv": [
+            "4",
+            "4"
+          ],
+          "incoming_owner_pv": [
+            "0",
+            "0"
+          ],
+          "lost_owner_pv": [
+            "0",
+            "0"
+          ],
+          "future_owner_pv": [
+            "4",
+            "4"
+          ],
+          "immediate_extraction_gains": [
+            "0",
+            "0"
+          ],
+          "private_policy_increments": [
+            "0",
+            "0"
+          ],
+          "owner_payoffs": [
+            "4",
+            "4"
+          ],
+          "unilateral_deviations": [
+            {
+              "alternative": "XR",
+              "payoff_gain": "-1",
+              "retained_pv_change": "-4",
+              "incoming_pv_change": "0",
+              "extraction_gain_change": "3",
+              "private_bias_change": "0"
+            },
+            {
+              "alternative": "RX",
+              "payoff_gain": "-1",
+              "retained_pv_change": "-4",
+              "incoming_pv_change": "0",
+              "extraction_gain_change": "3",
+              "private_bias_change": "0"
+            }
+          ],
+          "is_pure_nash": true,
+          "is_strict_pure_nash": true
+        },
+        "RX": {
+          "wants_to_move_to": [
+            [
+              "resident_1"
+            ],
+            []
+          ],
+          "eligible_to_move_to": [
+            [
+              "resident_1"
+            ],
+            []
+          ],
+          "admitted_to": [
+            [
+              "resident_1"
+            ],
+            []
+          ],
+          "rejected_eligible_to": [
+            [],
+            []
+          ],
+          "unused_admission_slots": [
+            0,
+            1
+          ],
+          "final_jurisdiction": {
+            "resident_0": 0,
+            "resident_1": 0
+          },
+          "final_population": [
+            2,
+            0
+          ],
+          "resident_net_utilities": {
+            "resident_0": "4",
+            "resident_1": "3"
+          },
+          "retained_owner_pv": [
+            "4",
+            "0"
+          ],
+          "incoming_owner_pv": [
+            "1",
+            "0"
+          ],
+          "lost_owner_pv": [
+            "0",
+            "4"
+          ],
+          "future_owner_pv": [
+            "5",
+            "0"
+          ],
+          "immediate_extraction_gains": [
+            "0",
+            "3"
+          ],
+          "private_policy_increments": [
+            "0",
+            "0"
+          ],
+          "owner_payoffs": [
+            "5",
+            "3"
+          ],
+          "unilateral_deviations": [
+            {
+              "alternative": "XX",
+              "payoff_gain": "2",
+              "retained_pv_change": "0",
+              "incoming_pv_change": "-1",
+              "extraction_gain_change": "3",
+              "private_bias_change": "0"
+            },
+            {
+              "alternative": "RR",
+              "payoff_gain": "1",
+              "retained_pv_change": "4",
+              "incoming_pv_change": "0",
+              "extraction_gain_change": "-3",
+              "private_bias_change": "0"
+            }
+          ],
+          "is_pure_nash": false,
+          "is_strict_pure_nash": false
+        },
+        "XR": {
+          "wants_to_move_to": [
+            [],
+            [
+              "resident_0"
+            ]
+          ],
+          "eligible_to_move_to": [
+            [],
+            [
+              "resident_0"
+            ]
+          ],
+          "admitted_to": [
+            [],
+            [
+              "resident_0"
+            ]
+          ],
+          "rejected_eligible_to": [
+            [],
+            []
+          ],
+          "unused_admission_slots": [
+            1,
+            0
+          ],
+          "final_jurisdiction": {
+            "resident_0": 1,
+            "resident_1": 1
+          },
+          "final_population": [
+            0,
+            2
+          ],
+          "resident_net_utilities": {
+            "resident_0": "3",
+            "resident_1": "4"
+          },
+          "retained_owner_pv": [
+            "0",
+            "4"
+          ],
+          "incoming_owner_pv": [
+            "0",
+            "1"
+          ],
+          "lost_owner_pv": [
+            "4",
+            "0"
+          ],
+          "future_owner_pv": [
+            "0",
+            "5"
+          ],
+          "immediate_extraction_gains": [
+            "3",
+            "0"
+          ],
+          "private_policy_increments": [
+            "0",
+            "0"
+          ],
+          "owner_payoffs": [
+            "3",
+            "5"
+          ],
+          "unilateral_deviations": [
+            {
+              "alternative": "RR",
+              "payoff_gain": "1",
+              "retained_pv_change": "4",
+              "incoming_pv_change": "0",
+              "extraction_gain_change": "-3",
+              "private_bias_change": "0"
+            },
+            {
+              "alternative": "XX",
+              "payoff_gain": "2",
+              "retained_pv_change": "0",
+              "incoming_pv_change": "-1",
+              "extraction_gain_change": "3",
+              "private_bias_change": "0"
+            }
+          ],
+          "is_pure_nash": false,
+          "is_strict_pure_nash": false
+        },
+        "XX": {
+          "wants_to_move_to": [
+            [],
+            []
+          ],
+          "eligible_to_move_to": [
+            [],
+            []
+          ],
+          "admitted_to": [
+            [],
+            []
+          ],
+          "rejected_eligible_to": [
+            [],
+            []
+          ],
+          "unused_admission_slots": [
+            1,
+            1
+          ],
+          "final_jurisdiction": {
+            "resident_0": 0,
+            "resident_1": 1
+          },
+          "final_population": [
+            1,
+            1
+          ],
+          "resident_net_utilities": {
+            "resident_0": "0",
+            "resident_1": "0"
+          },
+          "retained_owner_pv": [
+            "4",
+            "4"
+          ],
+          "incoming_owner_pv": [
+            "0",
+            "0"
+          ],
+          "lost_owner_pv": [
+            "0",
+            "0"
+          ],
+          "future_owner_pv": [
+            "4",
+            "4"
+          ],
+          "immediate_extraction_gains": [
+            "3",
+            "3"
+          ],
+          "private_policy_increments": [
+            "0",
+            "0"
+          ],
+          "owner_payoffs": [
+            "7",
+            "7"
+          ],
+          "unilateral_deviations": [
+            {
+              "alternative": "RX",
+              "payoff_gain": "-2",
+              "retained_pv_change": "0",
+              "incoming_pv_change": "1",
+              "extraction_gain_change": "-3",
+              "private_bias_change": "0"
+            },
+            {
+              "alternative": "XR",
+              "payoff_gain": "-2",
+              "retained_pv_change": "0",
+              "incoming_pv_change": "1",
+              "extraction_gain_change": "-3",
+              "private_bias_change": "0"
+            }
+          ],
+          "is_pure_nash": true,
+          "is_strict_pure_nash": true
+        }
+      },
+      "pure_nash_profiles": [
+        "RR",
+        "XX"
+      ],
+      "strict_pure_nash_profiles": [
+        "RR",
+        "XX"
+      ],
+      "assumptions": [
+        "Two simultaneous publicly observed policies R (restraint) or X (extraction), followed by one deterministic movement round.",
+        "Strict utility improvement, no congestion utility, truthful costless applications, fixed unique priority and gross inbound admission quotas; ties and rejections stay.",
+        "Moving costs are paid once by movers only, with a separate exact liquidity condition; willingness, legal departure and admissibility are distinct.",
+        "Net future PV can be signed, is destination-specific and already discounted and net of service costs; immediate extraction and private policy bias are separate nonoverlapping increments.",
+        "Exposure scales both enterprise PV and immediate enterprise gain; private bias is not exposure-scaled. No endogenous receipt, quota or enforcement choice."
+      ],
+      "limitations": [
+        "Constructed one-period game, not estimated migration, measured preferences, empirical calibration or a causal institutional comparison.",
+        "All pure ruler Nash profiles are retained without selection. Mixed equilibria, dynamic commitment, resident strategic application, coordination and ESS are not solved.",
+        "No pure Nash profile means this solver leaves the policy outcome unresolved, not that the finite game has no mixed equilibrium.",
+        "Individual utility scales are not added into a welfare ranking. No integrated-engine behavior or empirical source is changed."
+      ],
+      "whole_society_validated": false
+    },
+    "valuable_incoming_residents": {
+      "schema": "institutional-lab/bilateral-policy-competition/v1",
+      "inputs": {
+        "residents": [
+          {
+            "id": "resident_0",
+            "origin": 0,
+            "utility": [
+              [
+                "4",
+                "0"
+              ],
+              [
+                "4",
+                "0"
+              ]
+            ],
+            "owner_net_pv": [
+              "4",
+              "4"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "1",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 0
+          },
+          {
+            "id": "resident_1",
+            "origin": 1,
+            "utility": [
+              [
+                "4",
+                "0"
+              ],
+              [
+                "4",
+                "0"
+              ]
+            ],
+            "owner_net_pv": [
+              "4",
+              "4"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "1",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 1
+          }
+        ],
+        "admission_slots": [
+          1,
+          1
+        ],
+        "extraction_gains": [
+          "3",
+          "3"
+        ],
+        "exposures": [
+          "1",
+          "1"
+        ],
+        "policy_biases": [
+          "0",
+          "0"
+        ]
+      },
+      "input_sha256": "53192669f0eb11b65bf3939118f0c564906f0b4e1f0fbd05f0cf66a8401ad1ec",
+      "baseline_owner_pv": [
+        "4",
+        "4"
+      ],
+      "outcomes": {
+        "RR": {
+          "wants_to_move_to": [
+            [],
+            []
+          ],
+          "eligible_to_move_to": [
+            [],
+            []
+          ],
+          "admitted_to": [
+            [],
+            []
+          ],
+          "rejected_eligible_to": [
+            [],
+            []
+          ],
+          "unused_admission_slots": [
+            1,
+            1
+          ],
+          "final_jurisdiction": {
+            "resident_0": 0,
+            "resident_1": 1
+          },
+          "final_population": [
+            1,
+            1
+          ],
+          "resident_net_utilities": {
+            "resident_0": "4",
+            "resident_1": "4"
+          },
+          "retained_owner_pv": [
+            "4",
+            "4"
+          ],
+          "incoming_owner_pv": [
+            "0",
+            "0"
+          ],
+          "lost_owner_pv": [
+            "0",
+            "0"
+          ],
+          "future_owner_pv": [
+            "4",
+            "4"
+          ],
+          "immediate_extraction_gains": [
+            "0",
+            "0"
+          ],
+          "private_policy_increments": [
+            "0",
+            "0"
+          ],
+          "owner_payoffs": [
+            "4",
+            "4"
+          ],
+          "unilateral_deviations": [
+            {
+              "alternative": "XR",
+              "payoff_gain": "-1",
+              "retained_pv_change": "-4",
+              "incoming_pv_change": "0",
+              "extraction_gain_change": "3",
+              "private_bias_change": "0"
+            },
+            {
+              "alternative": "RX",
+              "payoff_gain": "-1",
+              "retained_pv_change": "-4",
+              "incoming_pv_change": "0",
+              "extraction_gain_change": "3",
+              "private_bias_change": "0"
+            }
+          ],
+          "is_pure_nash": true,
+          "is_strict_pure_nash": true
+        },
+        "RX": {
+          "wants_to_move_to": [
+            [
+              "resident_1"
+            ],
+            []
+          ],
+          "eligible_to_move_to": [
+            [
+              "resident_1"
+            ],
+            []
+          ],
+          "admitted_to": [
+            [
+              "resident_1"
+            ],
+            []
+          ],
+          "rejected_eligible_to": [
+            [],
+            []
+          ],
+          "unused_admission_slots": [
+            0,
+            1
+          ],
+          "final_jurisdiction": {
+            "resident_0": 0,
+            "resident_1": 0
+          },
+          "final_population": [
+            2,
+            0
+          ],
+          "resident_net_utilities": {
+            "resident_0": "4",
+            "resident_1": "3"
+          },
+          "retained_owner_pv": [
+            "4",
+            "0"
+          ],
+          "incoming_owner_pv": [
+            "4",
+            "0"
+          ],
+          "lost_owner_pv": [
+            "0",
+            "4"
+          ],
+          "future_owner_pv": [
+            "8",
+            "0"
+          ],
+          "immediate_extraction_gains": [
+            "0",
+            "3"
+          ],
+          "private_policy_increments": [
+            "0",
+            "0"
+          ],
+          "owner_payoffs": [
+            "8",
+            "3"
+          ],
+          "unilateral_deviations": [
+            {
+              "alternative": "XX",
+              "payoff_gain": "-1",
+              "retained_pv_change": "0",
+              "incoming_pv_change": "-4",
+              "extraction_gain_change": "3",
+              "private_bias_change": "0"
+            },
+            {
+              "alternative": "RR",
+              "payoff_gain": "1",
+              "retained_pv_change": "4",
+              "incoming_pv_change": "0",
+              "extraction_gain_change": "-3",
+              "private_bias_change": "0"
+            }
+          ],
+          "is_pure_nash": false,
+          "is_strict_pure_nash": false
+        },
+        "XR": {
+          "wants_to_move_to": [
+            [],
+            [
+              "resident_0"
+            ]
+          ],
+          "eligible_to_move_to": [
+            [],
+            [
+              "resident_0"
+            ]
+          ],
+          "admitted_to": [
+            [],
+            [
+              "resident_0"
+            ]
+          ],
+          "rejected_eligible_to": [
+            [],
+            []
+          ],
+          "unused_admission_slots": [
+            1,
+            0
+          ],
+          "final_jurisdiction": {
+            "resident_0": 1,
+            "resident_1": 1
+          },
+          "final_population": [
+            0,
+            2
+          ],
+          "resident_net_utilities": {
+            "resident_0": "3",
+            "resident_1": "4"
+          },
+          "retained_owner_pv": [
+            "0",
+            "4"
+          ],
+          "incoming_owner_pv": [
+            "0",
+            "4"
+          ],
+          "lost_owner_pv": [
+            "4",
+            "0"
+          ],
+          "future_owner_pv": [
+            "0",
+            "8"
+          ],
+          "immediate_extraction_gains": [
+            "3",
+            "0"
+          ],
+          "private_policy_increments": [
+            "0",
+            "0"
+          ],
+          "owner_payoffs": [
+            "3",
+            "8"
+          ],
+          "unilateral_deviations": [
+            {
+              "alternative": "RR",
+              "payoff_gain": "1",
+              "retained_pv_change": "4",
+              "incoming_pv_change": "0",
+              "extraction_gain_change": "-3",
+              "private_bias_change": "0"
+            },
+            {
+              "alternative": "XX",
+              "payoff_gain": "-1",
+              "retained_pv_change": "0",
+              "incoming_pv_change": "-4",
+              "extraction_gain_change": "3",
+              "private_bias_change": "0"
+            }
+          ],
+          "is_pure_nash": false,
+          "is_strict_pure_nash": false
+        },
+        "XX": {
+          "wants_to_move_to": [
+            [],
+            []
+          ],
+          "eligible_to_move_to": [
+            [],
+            []
+          ],
+          "admitted_to": [
+            [],
+            []
+          ],
+          "rejected_eligible_to": [
+            [],
+            []
+          ],
+          "unused_admission_slots": [
+            1,
+            1
+          ],
+          "final_jurisdiction": {
+            "resident_0": 0,
+            "resident_1": 1
+          },
+          "final_population": [
+            1,
+            1
+          ],
+          "resident_net_utilities": {
+            "resident_0": "0",
+            "resident_1": "0"
+          },
+          "retained_owner_pv": [
+            "4",
+            "4"
+          ],
+          "incoming_owner_pv": [
+            "0",
+            "0"
+          ],
+          "lost_owner_pv": [
+            "0",
+            "0"
+          ],
+          "future_owner_pv": [
+            "4",
+            "4"
+          ],
+          "immediate_extraction_gains": [
+            "3",
+            "3"
+          ],
+          "private_policy_increments": [
+            "0",
+            "0"
+          ],
+          "owner_payoffs": [
+            "7",
+            "7"
+          ],
+          "unilateral_deviations": [
+            {
+              "alternative": "RX",
+              "payoff_gain": "1",
+              "retained_pv_change": "0",
+              "incoming_pv_change": "4",
+              "extraction_gain_change": "-3",
+              "private_bias_change": "0"
+            },
+            {
+              "alternative": "XR",
+              "payoff_gain": "1",
+              "retained_pv_change": "0",
+              "incoming_pv_change": "4",
+              "extraction_gain_change": "-3",
+              "private_bias_change": "0"
+            }
+          ],
+          "is_pure_nash": false,
+          "is_strict_pure_nash": false
+        }
+      },
+      "pure_nash_profiles": [
+        "RR"
+      ],
+      "strict_pure_nash_profiles": [
+        "RR"
+      ],
+      "assumptions": [
+        "Two simultaneous publicly observed policies R (restraint) or X (extraction), followed by one deterministic movement round.",
+        "Strict utility improvement, no congestion utility, truthful costless applications, fixed unique priority and gross inbound admission quotas; ties and rejections stay.",
+        "Moving costs are paid once by movers only, with a separate exact liquidity condition; willingness, legal departure and admissibility are distinct.",
+        "Net future PV can be signed, is destination-specific and already discounted and net of service costs; immediate extraction and private policy bias are separate nonoverlapping increments.",
+        "Exposure scales both enterprise PV and immediate enterprise gain; private bias is not exposure-scaled. No endogenous receipt, quota or enforcement choice."
+      ],
+      "limitations": [
+        "Constructed one-period game, not estimated migration, measured preferences, empirical calibration or a causal institutional comparison.",
+        "All pure ruler Nash profiles are retained without selection. Mixed equilibria, dynamic commitment, resident strategic application, coordination and ESS are not solved.",
+        "No pure Nash profile means this solver leaves the policy outcome unresolved, not that the finite game has no mixed equilibrium.",
+        "Individual utility scales are not added into a welfare ranking. No integrated-engine behavior or empirical source is changed."
+      ],
+      "whole_society_validated": false
+    },
+    "closed_admission": {
+      "schema": "institutional-lab/bilateral-policy-competition/v1",
+      "inputs": {
+        "residents": [
+          {
+            "id": "resident_0",
+            "origin": 0,
+            "utility": [
+              [
+                "4",
+                "0"
+              ],
+              [
+                "4",
+                "0"
+              ]
+            ],
+            "owner_net_pv": [
+              "4",
+              "1"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "1",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 0
+          },
+          {
+            "id": "resident_1",
+            "origin": 1,
+            "utility": [
+              [
+                "4",
+                "0"
+              ],
+              [
+                "4",
+                "0"
+              ]
+            ],
+            "owner_net_pv": [
+              "1",
+              "4"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "1",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 1
+          }
+        ],
+        "admission_slots": [
+          0,
+          0
+        ],
+        "extraction_gains": [
+          "3",
+          "3"
+        ],
+        "exposures": [
+          "1",
+          "1"
+        ],
+        "policy_biases": [
+          "0",
+          "0"
+        ]
+      },
+      "input_sha256": "62e8a7239646261f6180768d34be939efd8ca5316488ac7dff705dba605bbd47",
+      "baseline_owner_pv": [
+        "4",
+        "4"
+      ],
+      "outcomes": {
+        "RR": {
+          "wants_to_move_to": [
+            [],
+            []
+          ],
+          "eligible_to_move_to": [
+            [],
+            []
+          ],
+          "admitted_to": [
+            [],
+            []
+          ],
+          "rejected_eligible_to": [
+            [],
+            []
+          ],
+          "unused_admission_slots": [
+            0,
+            0
+          ],
+          "final_jurisdiction": {
+            "resident_0": 0,
+            "resident_1": 1
+          },
+          "final_population": [
+            1,
+            1
+          ],
+          "resident_net_utilities": {
+            "resident_0": "4",
+            "resident_1": "4"
+          },
+          "retained_owner_pv": [
+            "4",
+            "4"
+          ],
+          "incoming_owner_pv": [
+            "0",
+            "0"
+          ],
+          "lost_owner_pv": [
+            "0",
+            "0"
+          ],
+          "future_owner_pv": [
+            "4",
+            "4"
+          ],
+          "immediate_extraction_gains": [
+            "0",
+            "0"
+          ],
+          "private_policy_increments": [
+            "0",
+            "0"
+          ],
+          "owner_payoffs": [
+            "4",
+            "4"
+          ],
+          "unilateral_deviations": [
+            {
+              "alternative": "XR",
+              "payoff_gain": "3",
+              "retained_pv_change": "0",
+              "incoming_pv_change": "0",
+              "extraction_gain_change": "3",
+              "private_bias_change": "0"
+            },
+            {
+              "alternative": "RX",
+              "payoff_gain": "3",
+              "retained_pv_change": "0",
+              "incoming_pv_change": "0",
+              "extraction_gain_change": "3",
+              "private_bias_change": "0"
+            }
+          ],
+          "is_pure_nash": false,
+          "is_strict_pure_nash": false
+        },
+        "RX": {
+          "wants_to_move_to": [
+            [
+              "resident_1"
+            ],
+            []
+          ],
+          "eligible_to_move_to": [
+            [
+              "resident_1"
+            ],
+            []
+          ],
+          "admitted_to": [
+            [],
+            []
+          ],
+          "rejected_eligible_to": [
+            [
+              "resident_1"
+            ],
+            []
+          ],
+          "unused_admission_slots": [
+            0,
+            0
+          ],
+          "final_jurisdiction": {
+            "resident_0": 0,
+            "resident_1": 1
+          },
+          "final_population": [
+            1,
+            1
+          ],
+          "resident_net_utilities": {
+            "resident_0": "4",
+            "resident_1": "0"
+          },
+          "retained_owner_pv": [
+            "4",
+            "4"
+          ],
+          "incoming_owner_pv": [
+            "0",
+            "0"
+          ],
+          "lost_owner_pv": [
+            "0",
+            "0"
+          ],
+          "future_owner_pv": [
+            "4",
+            "4"
+          ],
+          "immediate_extraction_gains": [
+            "0",
+            "3"
+          ],
+          "private_policy_increments": [
+            "0",
+            "0"
+          ],
+          "owner_payoffs": [
+            "4",
+            "7"
+          ],
+          "unilateral_deviations": [
+            {
+              "alternative": "XX",
+              "payoff_gain": "3",
+              "retained_pv_change": "0",
+              "incoming_pv_change": "0",
+              "extraction_gain_change": "3",
+              "private_bias_change": "0"
+            },
+            {
+              "alternative": "RR",
+              "payoff_gain": "-3",
+              "retained_pv_change": "0",
+              "incoming_pv_change": "0",
+              "extraction_gain_change": "-3",
+              "private_bias_change": "0"
+            }
+          ],
+          "is_pure_nash": false,
+          "is_strict_pure_nash": false
+        },
+        "XR": {
+          "wants_to_move_to": [
+            [],
+            [
+              "resident_0"
+            ]
+          ],
+          "eligible_to_move_to": [
+            [],
+            [
+              "resident_0"
+            ]
+          ],
+          "admitted_to": [
+            [],
+            []
+          ],
+          "rejected_eligible_to": [
+            [],
+            [
+              "resident_0"
+            ]
+          ],
+          "unused_admission_slots": [
+            0,
+            0
+          ],
+          "final_jurisdiction": {
+            "resident_0": 0,
+            "resident_1": 1
+          },
+          "final_population": [
+            1,
+            1
+          ],
+          "resident_net_utilities": {
+            "resident_0": "0",
+            "resident_1": "4"
+          },
+          "retained_owner_pv": [
+            "4",
+            "4"
+          ],
+          "incoming_owner_pv": [
+            "0",
+            "0"
+          ],
+          "lost_owner_pv": [
+            "0",
+            "0"
+          ],
+          "future_owner_pv": [
+            "4",
+            "4"
+          ],
+          "immediate_extraction_gains": [
+            "3",
+            "0"
+          ],
+          "private_policy_increments": [
+            "0",
+            "0"
+          ],
+          "owner_payoffs": [
+            "7",
+            "4"
+          ],
+          "unilateral_deviations": [
+            {
+              "alternative": "RR",
+              "payoff_gain": "-3",
+              "retained_pv_change": "0",
+              "incoming_pv_change": "0",
+              "extraction_gain_change": "-3",
+              "private_bias_change": "0"
+            },
+            {
+              "alternative": "XX",
+              "payoff_gain": "3",
+              "retained_pv_change": "0",
+              "incoming_pv_change": "0",
+              "extraction_gain_change": "3",
+              "private_bias_change": "0"
+            }
+          ],
+          "is_pure_nash": false,
+          "is_strict_pure_nash": false
+        },
+        "XX": {
+          "wants_to_move_to": [
+            [],
+            []
+          ],
+          "eligible_to_move_to": [
+            [],
+            []
+          ],
+          "admitted_to": [
+            [],
+            []
+          ],
+          "rejected_eligible_to": [
+            [],
+            []
+          ],
+          "unused_admission_slots": [
+            0,
+            0
+          ],
+          "final_jurisdiction": {
+            "resident_0": 0,
+            "resident_1": 1
+          },
+          "final_population": [
+            1,
+            1
+          ],
+          "resident_net_utilities": {
+            "resident_0": "0",
+            "resident_1": "0"
+          },
+          "retained_owner_pv": [
+            "4",
+            "4"
+          ],
+          "incoming_owner_pv": [
+            "0",
+            "0"
+          ],
+          "lost_owner_pv": [
+            "0",
+            "0"
+          ],
+          "future_owner_pv": [
+            "4",
+            "4"
+          ],
+          "immediate_extraction_gains": [
+            "3",
+            "3"
+          ],
+          "private_policy_increments": [
+            "0",
+            "0"
+          ],
+          "owner_payoffs": [
+            "7",
+            "7"
+          ],
+          "unilateral_deviations": [
+            {
+              "alternative": "RX",
+              "payoff_gain": "-3",
+              "retained_pv_change": "0",
+              "incoming_pv_change": "0",
+              "extraction_gain_change": "-3",
+              "private_bias_change": "0"
+            },
+            {
+              "alternative": "XR",
+              "payoff_gain": "-3",
+              "retained_pv_change": "0",
+              "incoming_pv_change": "0",
+              "extraction_gain_change": "-3",
+              "private_bias_change": "0"
+            }
+          ],
+          "is_pure_nash": true,
+          "is_strict_pure_nash": true
+        }
+      },
+      "pure_nash_profiles": [
+        "XX"
+      ],
+      "strict_pure_nash_profiles": [
+        "XX"
+      ],
+      "assumptions": [
+        "Two simultaneous publicly observed policies R (restraint) or X (extraction), followed by one deterministic movement round.",
+        "Strict utility improvement, no congestion utility, truthful costless applications, fixed unique priority and gross inbound admission quotas; ties and rejections stay.",
+        "Moving costs are paid once by movers only, with a separate exact liquidity condition; willingness, legal departure and admissibility are distinct.",
+        "Net future PV can be signed, is destination-specific and already discounted and net of service costs; immediate extraction and private policy bias are separate nonoverlapping increments.",
+        "Exposure scales both enterprise PV and immediate enterprise gain; private bias is not exposure-scaled. No endogenous receipt, quota or enforcement choice."
+      ],
+      "limitations": [
+        "Constructed one-period game, not estimated migration, measured preferences, empirical calibration or a causal institutional comparison.",
+        "All pure ruler Nash profiles are retained without selection. Mixed equilibria, dynamic commitment, resident strategic application, coordination and ESS are not solved.",
+        "No pure Nash profile means this solver leaves the policy outcome unresolved, not that the finite game has no mixed equilibrium.",
+        "Individual utility scales are not added into a welfare ranking. No integrated-engine behavior or empirical source is changed."
+      ],
+      "whole_society_validated": false
+    },
+    "private_extraction_bias": {
+      "schema": "institutional-lab/bilateral-policy-competition/v1",
+      "inputs": {
+        "residents": [
+          {
+            "id": "resident_0",
+            "origin": 0,
+            "utility": [
+              [
+                "4",
+                "0"
+              ],
+              [
+                "4",
+                "0"
+              ]
+            ],
+            "owner_net_pv": [
+              "4",
+              "1"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "1",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 0
+          },
+          {
+            "id": "resident_1",
+            "origin": 1,
+            "utility": [
+              [
+                "4",
+                "0"
+              ],
+              [
+                "4",
+                "0"
+              ]
+            ],
+            "owner_net_pv": [
+              "1",
+              "4"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "1",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 1
+          }
+        ],
+        "admission_slots": [
+          1,
+          1
+        ],
+        "extraction_gains": [
+          "3",
+          "3"
+        ],
+        "exposures": [
+          "1",
+          "1"
+        ],
+        "policy_biases": [
+          "4",
+          "4"
+        ]
+      },
+      "input_sha256": "9a6ac80df08623495dc4891d14de23925987f080a01c4f1bb6517cd5afac8d89",
+      "baseline_owner_pv": [
+        "4",
+        "4"
+      ],
+      "outcomes": {
+        "RR": {
+          "wants_to_move_to": [
+            [],
+            []
+          ],
+          "eligible_to_move_to": [
+            [],
+            []
+          ],
+          "admitted_to": [
+            [],
+            []
+          ],
+          "rejected_eligible_to": [
+            [],
+            []
+          ],
+          "unused_admission_slots": [
+            1,
+            1
+          ],
+          "final_jurisdiction": {
+            "resident_0": 0,
+            "resident_1": 1
+          },
+          "final_population": [
+            1,
+            1
+          ],
+          "resident_net_utilities": {
+            "resident_0": "4",
+            "resident_1": "4"
+          },
+          "retained_owner_pv": [
+            "4",
+            "4"
+          ],
+          "incoming_owner_pv": [
+            "0",
+            "0"
+          ],
+          "lost_owner_pv": [
+            "0",
+            "0"
+          ],
+          "future_owner_pv": [
+            "4",
+            "4"
+          ],
+          "immediate_extraction_gains": [
+            "0",
+            "0"
+          ],
+          "private_policy_increments": [
+            "0",
+            "0"
+          ],
+          "owner_payoffs": [
+            "4",
+            "4"
+          ],
+          "unilateral_deviations": [
+            {
+              "alternative": "XR",
+              "payoff_gain": "3",
+              "retained_pv_change": "-4",
+              "incoming_pv_change": "0",
+              "extraction_gain_change": "3",
+              "private_bias_change": "4"
+            },
+            {
+              "alternative": "RX",
+              "payoff_gain": "3",
+              "retained_pv_change": "-4",
+              "incoming_pv_change": "0",
+              "extraction_gain_change": "3",
+              "private_bias_change": "4"
+            }
+          ],
+          "is_pure_nash": false,
+          "is_strict_pure_nash": false
+        },
+        "RX": {
+          "wants_to_move_to": [
+            [
+              "resident_1"
+            ],
+            []
+          ],
+          "eligible_to_move_to": [
+            [
+              "resident_1"
+            ],
+            []
+          ],
+          "admitted_to": [
+            [
+              "resident_1"
+            ],
+            []
+          ],
+          "rejected_eligible_to": [
+            [],
+            []
+          ],
+          "unused_admission_slots": [
+            0,
+            1
+          ],
+          "final_jurisdiction": {
+            "resident_0": 0,
+            "resident_1": 0
+          },
+          "final_population": [
+            2,
+            0
+          ],
+          "resident_net_utilities": {
+            "resident_0": "4",
+            "resident_1": "3"
+          },
+          "retained_owner_pv": [
+            "4",
+            "0"
+          ],
+          "incoming_owner_pv": [
+            "1",
+            "0"
+          ],
+          "lost_owner_pv": [
+            "0",
+            "4"
+          ],
+          "future_owner_pv": [
+            "5",
+            "0"
+          ],
+          "immediate_extraction_gains": [
+            "0",
+            "3"
+          ],
+          "private_policy_increments": [
+            "0",
+            "4"
+          ],
+          "owner_payoffs": [
+            "5",
+            "7"
+          ],
+          "unilateral_deviations": [
+            {
+              "alternative": "XX",
+              "payoff_gain": "6",
+              "retained_pv_change": "0",
+              "incoming_pv_change": "-1",
+              "extraction_gain_change": "3",
+              "private_bias_change": "4"
+            },
+            {
+              "alternative": "RR",
+              "payoff_gain": "-3",
+              "retained_pv_change": "4",
+              "incoming_pv_change": "0",
+              "extraction_gain_change": "-3",
+              "private_bias_change": "-4"
+            }
+          ],
+          "is_pure_nash": false,
+          "is_strict_pure_nash": false
+        },
+        "XR": {
+          "wants_to_move_to": [
+            [],
+            [
+              "resident_0"
+            ]
+          ],
+          "eligible_to_move_to": [
+            [],
+            [
+              "resident_0"
+            ]
+          ],
+          "admitted_to": [
+            [],
+            [
+              "resident_0"
+            ]
+          ],
+          "rejected_eligible_to": [
+            [],
+            []
+          ],
+          "unused_admission_slots": [
+            1,
+            0
+          ],
+          "final_jurisdiction": {
+            "resident_0": 1,
+            "resident_1": 1
+          },
+          "final_population": [
+            0,
+            2
+          ],
+          "resident_net_utilities": {
+            "resident_0": "3",
+            "resident_1": "4"
+          },
+          "retained_owner_pv": [
+            "0",
+            "4"
+          ],
+          "incoming_owner_pv": [
+            "0",
+            "1"
+          ],
+          "lost_owner_pv": [
+            "4",
+            "0"
+          ],
+          "future_owner_pv": [
+            "0",
+            "5"
+          ],
+          "immediate_extraction_gains": [
+            "3",
+            "0"
+          ],
+          "private_policy_increments": [
+            "4",
+            "0"
+          ],
+          "owner_payoffs": [
+            "7",
+            "5"
+          ],
+          "unilateral_deviations": [
+            {
+              "alternative": "RR",
+              "payoff_gain": "-3",
+              "retained_pv_change": "4",
+              "incoming_pv_change": "0",
+              "extraction_gain_change": "-3",
+              "private_bias_change": "-4"
+            },
+            {
+              "alternative": "XX",
+              "payoff_gain": "6",
+              "retained_pv_change": "0",
+              "incoming_pv_change": "-1",
+              "extraction_gain_change": "3",
+              "private_bias_change": "4"
+            }
+          ],
+          "is_pure_nash": false,
+          "is_strict_pure_nash": false
+        },
+        "XX": {
+          "wants_to_move_to": [
+            [],
+            []
+          ],
+          "eligible_to_move_to": [
+            [],
+            []
+          ],
+          "admitted_to": [
+            [],
+            []
+          ],
+          "rejected_eligible_to": [
+            [],
+            []
+          ],
+          "unused_admission_slots": [
+            1,
+            1
+          ],
+          "final_jurisdiction": {
+            "resident_0": 0,
+            "resident_1": 1
+          },
+          "final_population": [
+            1,
+            1
+          ],
+          "resident_net_utilities": {
+            "resident_0": "0",
+            "resident_1": "0"
+          },
+          "retained_owner_pv": [
+            "4",
+            "4"
+          ],
+          "incoming_owner_pv": [
+            "0",
+            "0"
+          ],
+          "lost_owner_pv": [
+            "0",
+            "0"
+          ],
+          "future_owner_pv": [
+            "4",
+            "4"
+          ],
+          "immediate_extraction_gains": [
+            "3",
+            "3"
+          ],
+          "private_policy_increments": [
+            "4",
+            "4"
+          ],
+          "owner_payoffs": [
+            "11",
+            "11"
+          ],
+          "unilateral_deviations": [
+            {
+              "alternative": "RX",
+              "payoff_gain": "-6",
+              "retained_pv_change": "0",
+              "incoming_pv_change": "1",
+              "extraction_gain_change": "-3",
+              "private_bias_change": "-4"
+            },
+            {
+              "alternative": "XR",
+              "payoff_gain": "-6",
+              "retained_pv_change": "0",
+              "incoming_pv_change": "1",
+              "extraction_gain_change": "-3",
+              "private_bias_change": "-4"
+            }
+          ],
+          "is_pure_nash": true,
+          "is_strict_pure_nash": true
+        }
+      },
+      "pure_nash_profiles": [
+        "XX"
+      ],
+      "strict_pure_nash_profiles": [
+        "XX"
+      ],
+      "assumptions": [
+        "Two simultaneous publicly observed policies R (restraint) or X (extraction), followed by one deterministic movement round.",
+        "Strict utility improvement, no congestion utility, truthful costless applications, fixed unique priority and gross inbound admission quotas; ties and rejections stay.",
+        "Moving costs are paid once by movers only, with a separate exact liquidity condition; willingness, legal departure and admissibility are distinct.",
+        "Net future PV can be signed, is destination-specific and already discounted and net of service costs; immediate extraction and private policy bias are separate nonoverlapping increments.",
+        "Exposure scales both enterprise PV and immediate enterprise gain; private bias is not exposure-scaled. No endogenous receipt, quota or enforcement choice."
+      ],
+      "limitations": [
+        "Constructed one-period game, not estimated migration, measured preferences, empirical calibration or a causal institutional comparison.",
+        "All pure ruler Nash profiles are retained without selection. Mixed equilibria, dynamic commitment, resident strategic application, coordination and ESS are not solved.",
+        "No pure Nash profile means this solver leaves the policy outcome unresolved, not that the finite game has no mixed equilibrium.",
+        "Individual utility scales are not added into a welfare ranking. No integrated-engine behavior or empirical source is changed."
+      ],
+      "whole_society_validated": false
+    },
+    "fractional_residual_exposure": {
+      "schema": "institutional-lab/bilateral-policy-competition/v1",
+      "inputs": {
+        "residents": [
+          {
+            "id": "resident_0",
+            "origin": 0,
+            "utility": [
+              [
+                "4",
+                "0"
+              ],
+              [
+                "4",
+                "0"
+              ]
+            ],
+            "owner_net_pv": [
+              "4",
+              "1"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "1",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 0
+          },
+          {
+            "id": "resident_1",
+            "origin": 1,
+            "utility": [
+              [
+                "4",
+                "0"
+              ],
+              [
+                "4",
+                "0"
+              ]
+            ],
+            "owner_net_pv": [
+              "1",
+              "4"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "1",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 1
+          }
+        ],
+        "admission_slots": [
+          1,
+          1
+        ],
+        "extraction_gains": [
+          "3",
+          "3"
+        ],
+        "exposures": [
+          "1/2",
+          "1/2"
+        ],
+        "policy_biases": [
+          "0",
+          "0"
+        ]
+      },
+      "input_sha256": "b7a4750500a39db9fe54d56bb380c65b4d6c0e698079c1264ba92b3eda311dcb",
+      "baseline_owner_pv": [
+        "4",
+        "4"
+      ],
+      "outcomes": {
+        "RR": {
+          "wants_to_move_to": [
+            [],
+            []
+          ],
+          "eligible_to_move_to": [
+            [],
+            []
+          ],
+          "admitted_to": [
+            [],
+            []
+          ],
+          "rejected_eligible_to": [
+            [],
+            []
+          ],
+          "unused_admission_slots": [
+            1,
+            1
+          ],
+          "final_jurisdiction": {
+            "resident_0": 0,
+            "resident_1": 1
+          },
+          "final_population": [
+            1,
+            1
+          ],
+          "resident_net_utilities": {
+            "resident_0": "4",
+            "resident_1": "4"
+          },
+          "retained_owner_pv": [
+            "4",
+            "4"
+          ],
+          "incoming_owner_pv": [
+            "0",
+            "0"
+          ],
+          "lost_owner_pv": [
+            "0",
+            "0"
+          ],
+          "future_owner_pv": [
+            "4",
+            "4"
+          ],
+          "immediate_extraction_gains": [
+            "0",
+            "0"
+          ],
+          "private_policy_increments": [
+            "0",
+            "0"
+          ],
+          "owner_payoffs": [
+            "2",
+            "2"
+          ],
+          "unilateral_deviations": [
+            {
+              "alternative": "XR",
+              "payoff_gain": "-1/2",
+              "retained_pv_change": "-4",
+              "incoming_pv_change": "0",
+              "extraction_gain_change": "3",
+              "private_bias_change": "0"
+            },
+            {
+              "alternative": "RX",
+              "payoff_gain": "-1/2",
+              "retained_pv_change": "-4",
+              "incoming_pv_change": "0",
+              "extraction_gain_change": "3",
+              "private_bias_change": "0"
+            }
+          ],
+          "is_pure_nash": true,
+          "is_strict_pure_nash": true
+        },
+        "RX": {
+          "wants_to_move_to": [
+            [
+              "resident_1"
+            ],
+            []
+          ],
+          "eligible_to_move_to": [
+            [
+              "resident_1"
+            ],
+            []
+          ],
+          "admitted_to": [
+            [
+              "resident_1"
+            ],
+            []
+          ],
+          "rejected_eligible_to": [
+            [],
+            []
+          ],
+          "unused_admission_slots": [
+            0,
+            1
+          ],
+          "final_jurisdiction": {
+            "resident_0": 0,
+            "resident_1": 0
+          },
+          "final_population": [
+            2,
+            0
+          ],
+          "resident_net_utilities": {
+            "resident_0": "4",
+            "resident_1": "3"
+          },
+          "retained_owner_pv": [
+            "4",
+            "0"
+          ],
+          "incoming_owner_pv": [
+            "1",
+            "0"
+          ],
+          "lost_owner_pv": [
+            "0",
+            "4"
+          ],
+          "future_owner_pv": [
+            "5",
+            "0"
+          ],
+          "immediate_extraction_gains": [
+            "0",
+            "3"
+          ],
+          "private_policy_increments": [
+            "0",
+            "0"
+          ],
+          "owner_payoffs": [
+            "5/2",
+            "3/2"
+          ],
+          "unilateral_deviations": [
+            {
+              "alternative": "XX",
+              "payoff_gain": "1",
+              "retained_pv_change": "0",
+              "incoming_pv_change": "-1",
+              "extraction_gain_change": "3",
+              "private_bias_change": "0"
+            },
+            {
+              "alternative": "RR",
+              "payoff_gain": "1/2",
+              "retained_pv_change": "4",
+              "incoming_pv_change": "0",
+              "extraction_gain_change": "-3",
+              "private_bias_change": "0"
+            }
+          ],
+          "is_pure_nash": false,
+          "is_strict_pure_nash": false
+        },
+        "XR": {
+          "wants_to_move_to": [
+            [],
+            [
+              "resident_0"
+            ]
+          ],
+          "eligible_to_move_to": [
+            [],
+            [
+              "resident_0"
+            ]
+          ],
+          "admitted_to": [
+            [],
+            [
+              "resident_0"
+            ]
+          ],
+          "rejected_eligible_to": [
+            [],
+            []
+          ],
+          "unused_admission_slots": [
+            1,
+            0
+          ],
+          "final_jurisdiction": {
+            "resident_0": 1,
+            "resident_1": 1
+          },
+          "final_population": [
+            0,
+            2
+          ],
+          "resident_net_utilities": {
+            "resident_0": "3",
+            "resident_1": "4"
+          },
+          "retained_owner_pv": [
+            "0",
+            "4"
+          ],
+          "incoming_owner_pv": [
+            "0",
+            "1"
+          ],
+          "lost_owner_pv": [
+            "4",
+            "0"
+          ],
+          "future_owner_pv": [
+            "0",
+            "5"
+          ],
+          "immediate_extraction_gains": [
+            "3",
+            "0"
+          ],
+          "private_policy_increments": [
+            "0",
+            "0"
+          ],
+          "owner_payoffs": [
+            "3/2",
+            "5/2"
+          ],
+          "unilateral_deviations": [
+            {
+              "alternative": "RR",
+              "payoff_gain": "1/2",
+              "retained_pv_change": "4",
+              "incoming_pv_change": "0",
+              "extraction_gain_change": "-3",
+              "private_bias_change": "0"
+            },
+            {
+              "alternative": "XX",
+              "payoff_gain": "1",
+              "retained_pv_change": "0",
+              "incoming_pv_change": "-1",
+              "extraction_gain_change": "3",
+              "private_bias_change": "0"
+            }
+          ],
+          "is_pure_nash": false,
+          "is_strict_pure_nash": false
+        },
+        "XX": {
+          "wants_to_move_to": [
+            [],
+            []
+          ],
+          "eligible_to_move_to": [
+            [],
+            []
+          ],
+          "admitted_to": [
+            [],
+            []
+          ],
+          "rejected_eligible_to": [
+            [],
+            []
+          ],
+          "unused_admission_slots": [
+            1,
+            1
+          ],
+          "final_jurisdiction": {
+            "resident_0": 0,
+            "resident_1": 1
+          },
+          "final_population": [
+            1,
+            1
+          ],
+          "resident_net_utilities": {
+            "resident_0": "0",
+            "resident_1": "0"
+          },
+          "retained_owner_pv": [
+            "4",
+            "4"
+          ],
+          "incoming_owner_pv": [
+            "0",
+            "0"
+          ],
+          "lost_owner_pv": [
+            "0",
+            "0"
+          ],
+          "future_owner_pv": [
+            "4",
+            "4"
+          ],
+          "immediate_extraction_gains": [
+            "3",
+            "3"
+          ],
+          "private_policy_increments": [
+            "0",
+            "0"
+          ],
+          "owner_payoffs": [
+            "7/2",
+            "7/2"
+          ],
+          "unilateral_deviations": [
+            {
+              "alternative": "RX",
+              "payoff_gain": "-1",
+              "retained_pv_change": "0",
+              "incoming_pv_change": "1",
+              "extraction_gain_change": "-3",
+              "private_bias_change": "0"
+            },
+            {
+              "alternative": "XR",
+              "payoff_gain": "-1",
+              "retained_pv_change": "0",
+              "incoming_pv_change": "1",
+              "extraction_gain_change": "-3",
+              "private_bias_change": "0"
+            }
+          ],
+          "is_pure_nash": true,
+          "is_strict_pure_nash": true
+        }
+      },
+      "pure_nash_profiles": [
+        "RR",
+        "XX"
+      ],
+      "strict_pure_nash_profiles": [
+        "RR",
+        "XX"
+      ],
+      "assumptions": [
+        "Two simultaneous publicly observed policies R (restraint) or X (extraction), followed by one deterministic movement round.",
+        "Strict utility improvement, no congestion utility, truthful costless applications, fixed unique priority and gross inbound admission quotas; ties and rejections stay.",
+        "Moving costs are paid once by movers only, with a separate exact liquidity condition; willingness, legal departure and admissibility are distinct.",
+        "Net future PV can be signed, is destination-specific and already discounted and net of service costs; immediate extraction and private policy bias are separate nonoverlapping increments.",
+        "Exposure scales both enterprise PV and immediate enterprise gain; private bias is not exposure-scaled. No endogenous receipt, quota or enforcement choice."
+      ],
+      "limitations": [
+        "Constructed one-period game, not estimated migration, measured preferences, empirical calibration or a causal institutional comparison.",
+        "All pure ruler Nash profiles are retained without selection. Mixed equilibria, dynamic commitment, resident strategic application, coordination and ESS are not solved.",
+        "No pure Nash profile means this solver leaves the policy outcome unresolved, not that the finite game has no mixed equilibrium.",
+        "Individual utility scales are not added into a welfare ranking. No integrated-engine behavior or empirical source is changed."
+      ],
+      "whole_society_validated": false
+    },
+    "zero_exposure_and_no_private_bias": {
+      "schema": "institutional-lab/bilateral-policy-competition/v1",
+      "inputs": {
+        "residents": [
+          {
+            "id": "resident_0",
+            "origin": 0,
+            "utility": [
+              [
+                "4",
+                "0"
+              ],
+              [
+                "4",
+                "0"
+              ]
+            ],
+            "owner_net_pv": [
+              "4",
+              "1"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "1",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 0
+          },
+          {
+            "id": "resident_1",
+            "origin": 1,
+            "utility": [
+              [
+                "4",
+                "0"
+              ],
+              [
+                "4",
+                "0"
+              ]
+            ],
+            "owner_net_pv": [
+              "1",
+              "4"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "1",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 1
+          }
+        ],
+        "admission_slots": [
+          1,
+          1
+        ],
+        "extraction_gains": [
+          "3",
+          "3"
+        ],
+        "exposures": [
+          "0",
+          "0"
+        ],
+        "policy_biases": [
+          "0",
+          "0"
+        ]
+      },
+      "input_sha256": "36f60cb0916260c21693a02469d7d1c6bd20178af2136393f3f12358c40c6ba9",
+      "baseline_owner_pv": [
+        "4",
+        "4"
+      ],
+      "outcomes": {
+        "RR": {
+          "wants_to_move_to": [
+            [],
+            []
+          ],
+          "eligible_to_move_to": [
+            [],
+            []
+          ],
+          "admitted_to": [
+            [],
+            []
+          ],
+          "rejected_eligible_to": [
+            [],
+            []
+          ],
+          "unused_admission_slots": [
+            1,
+            1
+          ],
+          "final_jurisdiction": {
+            "resident_0": 0,
+            "resident_1": 1
+          },
+          "final_population": [
+            1,
+            1
+          ],
+          "resident_net_utilities": {
+            "resident_0": "4",
+            "resident_1": "4"
+          },
+          "retained_owner_pv": [
+            "4",
+            "4"
+          ],
+          "incoming_owner_pv": [
+            "0",
+            "0"
+          ],
+          "lost_owner_pv": [
+            "0",
+            "0"
+          ],
+          "future_owner_pv": [
+            "4",
+            "4"
+          ],
+          "immediate_extraction_gains": [
+            "0",
+            "0"
+          ],
+          "private_policy_increments": [
+            "0",
+            "0"
+          ],
+          "owner_payoffs": [
+            "0",
+            "0"
+          ],
+          "unilateral_deviations": [
+            {
+              "alternative": "XR",
+              "payoff_gain": "0",
+              "retained_pv_change": "-4",
+              "incoming_pv_change": "0",
+              "extraction_gain_change": "3",
+              "private_bias_change": "0"
+            },
+            {
+              "alternative": "RX",
+              "payoff_gain": "0",
+              "retained_pv_change": "-4",
+              "incoming_pv_change": "0",
+              "extraction_gain_change": "3",
+              "private_bias_change": "0"
+            }
+          ],
+          "is_pure_nash": true,
+          "is_strict_pure_nash": false
+        },
+        "RX": {
+          "wants_to_move_to": [
+            [
+              "resident_1"
+            ],
+            []
+          ],
+          "eligible_to_move_to": [
+            [
+              "resident_1"
+            ],
+            []
+          ],
+          "admitted_to": [
+            [
+              "resident_1"
+            ],
+            []
+          ],
+          "rejected_eligible_to": [
+            [],
+            []
+          ],
+          "unused_admission_slots": [
+            0,
+            1
+          ],
+          "final_jurisdiction": {
+            "resident_0": 0,
+            "resident_1": 0
+          },
+          "final_population": [
+            2,
+            0
+          ],
+          "resident_net_utilities": {
+            "resident_0": "4",
+            "resident_1": "3"
+          },
+          "retained_owner_pv": [
+            "4",
+            "0"
+          ],
+          "incoming_owner_pv": [
+            "1",
+            "0"
+          ],
+          "lost_owner_pv": [
+            "0",
+            "4"
+          ],
+          "future_owner_pv": [
+            "5",
+            "0"
+          ],
+          "immediate_extraction_gains": [
+            "0",
+            "3"
+          ],
+          "private_policy_increments": [
+            "0",
+            "0"
+          ],
+          "owner_payoffs": [
+            "0",
+            "0"
+          ],
+          "unilateral_deviations": [
+            {
+              "alternative": "XX",
+              "payoff_gain": "0",
+              "retained_pv_change": "0",
+              "incoming_pv_change": "-1",
+              "extraction_gain_change": "3",
+              "private_bias_change": "0"
+            },
+            {
+              "alternative": "RR",
+              "payoff_gain": "0",
+              "retained_pv_change": "4",
+              "incoming_pv_change": "0",
+              "extraction_gain_change": "-3",
+              "private_bias_change": "0"
+            }
+          ],
+          "is_pure_nash": true,
+          "is_strict_pure_nash": false
+        },
+        "XR": {
+          "wants_to_move_to": [
+            [],
+            [
+              "resident_0"
+            ]
+          ],
+          "eligible_to_move_to": [
+            [],
+            [
+              "resident_0"
+            ]
+          ],
+          "admitted_to": [
+            [],
+            [
+              "resident_0"
+            ]
+          ],
+          "rejected_eligible_to": [
+            [],
+            []
+          ],
+          "unused_admission_slots": [
+            1,
+            0
+          ],
+          "final_jurisdiction": {
+            "resident_0": 1,
+            "resident_1": 1
+          },
+          "final_population": [
+            0,
+            2
+          ],
+          "resident_net_utilities": {
+            "resident_0": "3",
+            "resident_1": "4"
+          },
+          "retained_owner_pv": [
+            "0",
+            "4"
+          ],
+          "incoming_owner_pv": [
+            "0",
+            "1"
+          ],
+          "lost_owner_pv": [
+            "4",
+            "0"
+          ],
+          "future_owner_pv": [
+            "0",
+            "5"
+          ],
+          "immediate_extraction_gains": [
+            "3",
+            "0"
+          ],
+          "private_policy_increments": [
+            "0",
+            "0"
+          ],
+          "owner_payoffs": [
+            "0",
+            "0"
+          ],
+          "unilateral_deviations": [
+            {
+              "alternative": "RR",
+              "payoff_gain": "0",
+              "retained_pv_change": "4",
+              "incoming_pv_change": "0",
+              "extraction_gain_change": "-3",
+              "private_bias_change": "0"
+            },
+            {
+              "alternative": "XX",
+              "payoff_gain": "0",
+              "retained_pv_change": "0",
+              "incoming_pv_change": "-1",
+              "extraction_gain_change": "3",
+              "private_bias_change": "0"
+            }
+          ],
+          "is_pure_nash": true,
+          "is_strict_pure_nash": false
+        },
+        "XX": {
+          "wants_to_move_to": [
+            [],
+            []
+          ],
+          "eligible_to_move_to": [
+            [],
+            []
+          ],
+          "admitted_to": [
+            [],
+            []
+          ],
+          "rejected_eligible_to": [
+            [],
+            []
+          ],
+          "unused_admission_slots": [
+            1,
+            1
+          ],
+          "final_jurisdiction": {
+            "resident_0": 0,
+            "resident_1": 1
+          },
+          "final_population": [
+            1,
+            1
+          ],
+          "resident_net_utilities": {
+            "resident_0": "0",
+            "resident_1": "0"
+          },
+          "retained_owner_pv": [
+            "4",
+            "4"
+          ],
+          "incoming_owner_pv": [
+            "0",
+            "0"
+          ],
+          "lost_owner_pv": [
+            "0",
+            "0"
+          ],
+          "future_owner_pv": [
+            "4",
+            "4"
+          ],
+          "immediate_extraction_gains": [
+            "3",
+            "3"
+          ],
+          "private_policy_increments": [
+            "0",
+            "0"
+          ],
+          "owner_payoffs": [
+            "0",
+            "0"
+          ],
+          "unilateral_deviations": [
+            {
+              "alternative": "RX",
+              "payoff_gain": "0",
+              "retained_pv_change": "0",
+              "incoming_pv_change": "1",
+              "extraction_gain_change": "-3",
+              "private_bias_change": "0"
+            },
+            {
+              "alternative": "XR",
+              "payoff_gain": "0",
+              "retained_pv_change": "0",
+              "incoming_pv_change": "1",
+              "extraction_gain_change": "-3",
+              "private_bias_change": "0"
+            }
+          ],
+          "is_pure_nash": true,
+          "is_strict_pure_nash": false
+        }
+      },
+      "pure_nash_profiles": [
+        "RR",
+        "RX",
+        "XR",
+        "XX"
+      ],
+      "strict_pure_nash_profiles": [],
+      "assumptions": [
+        "Two simultaneous publicly observed policies R (restraint) or X (extraction), followed by one deterministic movement round.",
+        "Strict utility improvement, no congestion utility, truthful costless applications, fixed unique priority and gross inbound admission quotas; ties and rejections stay.",
+        "Moving costs are paid once by movers only, with a separate exact liquidity condition; willingness, legal departure and admissibility are distinct.",
+        "Net future PV can be signed, is destination-specific and already discounted and net of service costs; immediate extraction and private policy bias are separate nonoverlapping increments.",
+        "Exposure scales both enterprise PV and immediate enterprise gain; private bias is not exposure-scaled. No endogenous receipt, quota or enforcement choice."
+      ],
+      "limitations": [
+        "Constructed one-period game, not estimated migration, measured preferences, empirical calibration or a causal institutional comparison.",
+        "All pure ruler Nash profiles are retained without selection. Mixed equilibria, dynamic commitment, resident strategic application, coordination and ESS are not solved.",
+        "No pure Nash profile means this solver leaves the policy outcome unresolved, not that the finite game has no mixed equilibrium.",
+        "Individual utility scales are not added into a welfare ranking. No integrated-engine behavior or empirical source is changed."
+      ],
+      "whole_society_validated": false
+    }
+  },
+  "empirical_data_used": false,
+  "preferences_estimated": false,
+  "causal_institutional_ranking_established": false,
+  "mixed_equilibria_computed": false,
+  "whole_society_validated": false,
+  "limitations": [
+    "The examples are deliberately constructed illustrations, not a new scientific assay, prevalence estimate or empirical calibration.",
+    "Reciprocal destination policy and the value of incoming residents alter owner incentives; feasible individual exit alone does not select a restraint equilibrium.",
+    "All pure policy equilibria, including ties, are retained. Their counts are not probabilities and there is no equilibrium-selection rule.",
+    "The two strict pure equilibria in reciprocal_coordination do not exhaust its mixed equilibria. No dynamic stability, coalition-proofness, ESS or real-world regime conclusion is asserted.",
+    "Exact scenario arithmetic is not a new Lean theorem or a refinement proof for the integrated engine."
+  ]
+}
