@@ -175,6 +175,14 @@ long-run episode share 2/3 under obedience. Each resident's own episode average
 is retained separately. These are conditional reset-game possibilities, not
 estimated regime durations, persistent populations or a new Lean proof.
 
+The opt-in [persistent-resident trajectory model](docs/BILATERAL_RESIDENT_DYNAMICS.md)
+carries individual locations and moving funds across supplied bilateral policy
+paths, allowing return moves and empty jurisdictions. Exhausted funds can block
+later preferred exits, and reordering identical policies can change the final
+population even under the same final restraint policy. Owner accounts use
+explicit per-period receipts, not repeated future PV. These are stipulated,
+myopic path simulations, not solved dynamic equilibria or empirical calibration.
+
 ## Ruler-preference frontier (0.24)
 
 The [exact preference model](docs/RULER_PREFERENCE_FRONTIER.md) extends exit discipline with the decision-maker's financial exposure, separate private/social/competitive benefits and governance penalties. A [Lean module](docs/BIASED_RULER_FORMAL_SCOPE.md) proves conditional thresholds, bounded-preference guarantees, finite-deterrence limits and exit-feedback reversal. These are two-action incentive results, not a proof that every monarchy fails or a full repeated-game equilibrium analysis.

@@ -1,0 +1,4479 @@
+{
+  "schema": "institutional-lab/bilateral-resident-dynamics-examples/v1",
+  "evaluation_role": "synthetic_conditional_model_examples_no_empirical_inputs",
+  "scenarios": {
+    "depleted_moving_funds": {
+      "schema": "institutional-lab/bilateral-resident-dynamics/v1",
+      "inputs": {
+        "residents": [
+          {
+            "id": "resident_0",
+            "origin": 0,
+            "utility": [
+              [
+                "4",
+                "0"
+              ],
+              [
+                "4",
+                "0"
+              ]
+            ],
+            "owner_net_receipts": [
+              "4",
+              "1"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "1",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 0
+          },
+          {
+            "id": "resident_1",
+            "origin": 1,
+            "utility": [
+              [
+                "4",
+                "0"
+              ],
+              [
+                "4",
+                "0"
+              ]
+            ],
+            "owner_net_receipts": [
+              "1",
+              "4"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "1",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 1
+          }
+        ],
+        "policies": [
+          "XR",
+          "RX",
+          "XR",
+          "RX"
+        ],
+        "admission_slots": [
+          2,
+          2
+        ],
+        "extraction_gains": [
+          "3",
+          "3"
+        ],
+        "exposures": [
+          "1",
+          "1"
+        ],
+        "policy_biases": [
+          "0",
+          "0"
+        ],
+        "owner_discounts": [
+          "1",
+          "1"
+        ]
+      },
+      "input_sha256": "e1da63928e9f85502df53d460980c74bb3b9b5fe0538d263f16613cdadbd0a10",
+      "history": [
+        {
+          "period": 1,
+          "policy": "XR",
+          "locations_before": {
+            "resident_0": 0,
+            "resident_1": 1
+          },
+          "liquid_resources_before": {
+            "resident_0": "1",
+            "resident_1": "1"
+          },
+          "wants_to_move_to": [
+            [],
+            [
+              "resident_0"
+            ]
+          ],
+          "unaffordable_to": [
+            [],
+            []
+          ],
+          "departure_blocked_to": [
+            [],
+            []
+          ],
+          "admission_blocked_to": [
+            [],
+            []
+          ],
+          "eligible_to_move_to": [
+            [],
+            [
+              "resident_0"
+            ]
+          ],
+          "admitted_to": [
+            [],
+            [
+              "resident_0"
+            ]
+          ],
+          "rejected_eligible_to": [
+            [],
+            []
+          ],
+          "unused_admission_slots": [
+            2,
+            1
+          ],
+          "final_jurisdiction": {
+            "resident_0": 1,
+            "resident_1": 1
+          },
+          "final_population": [
+            0,
+            2
+          ],
+          "resident_moving_costs": {
+            "resident_0": "1",
+            "resident_1": "0"
+          },
+          "remaining_liquid_resources": {
+            "resident_0": "0",
+            "resident_1": "1"
+          },
+          "cumulative_moving_costs": {
+            "resident_0": "1",
+            "resident_1": "0"
+          },
+          "cumulative_move_counts": {
+            "resident_0": 1,
+            "resident_1": 0
+          },
+          "resident_net_utilities": {
+            "resident_0": "3",
+            "resident_1": "4"
+          },
+          "cumulative_resident_net_utilities": {
+            "resident_0": "3",
+            "resident_1": "4"
+          },
+          "owner_net_receipts": [
+            "0",
+            "5"
+          ],
+          "immediate_extraction_gains": [
+            "3",
+            "0"
+          ],
+          "private_policy_increments": [
+            "0",
+            "0"
+          ],
+          "owner_payoffs": [
+            "3",
+            "5"
+          ],
+          "owner_discount_factors": [
+            "1",
+            "1"
+          ],
+          "discounted_owner_payoffs": [
+            "3",
+            "5"
+          ],
+          "cumulative_owner_payoffs": [
+            "3",
+            "5"
+          ],
+          "cumulative_discounted_owner_payoffs": [
+            "3",
+            "5"
+          ]
+        },
+        {
+          "period": 2,
+          "policy": "RX",
+          "locations_before": {
+            "resident_0": 1,
+            "resident_1": 1
+          },
+          "liquid_resources_before": {
+            "resident_0": "0",
+            "resident_1": "1"
+          },
+          "wants_to_move_to": [
+            [
+              "resident_0",
+              "resident_1"
+            ],
+            []
+          ],
+          "unaffordable_to": [
+            [
+              "resident_0"
+            ],
+            []
+          ],
+          "departure_blocked_to": [
+            [],
+            []
+          ],
+          "admission_blocked_to": [
+            [],
+            []
+          ],
+          "eligible_to_move_to": [
+            [
+              "resident_1"
+            ],
+            []
+          ],
+          "admitted_to": [
+            [
+              "resident_1"
+            ],
+            []
+          ],
+          "rejected_eligible_to": [
+            [],
+            []
+          ],
+          "unused_admission_slots": [
+            1,
+            2
+          ],
+          "final_jurisdiction": {
+            "resident_0": 1,
+            "resident_1": 0
+          },
+          "final_population": [
+            1,
+            1
+          ],
+          "resident_moving_costs": {
+            "resident_0": "0",
+            "resident_1": "1"
+          },
+          "remaining_liquid_resources": {
+            "resident_0": "0",
+            "resident_1": "0"
+          },
+          "cumulative_moving_costs": {
+            "resident_0": "1",
+            "resident_1": "1"
+          },
+          "cumulative_move_counts": {
+            "resident_0": 1,
+            "resident_1": 1
+          },
+          "resident_net_utilities": {
+            "resident_0": "0",
+            "resident_1": "3"
+          },
+          "cumulative_resident_net_utilities": {
+            "resident_0": "3",
+            "resident_1": "7"
+          },
+          "owner_net_receipts": [
+            "1",
+            "1"
+          ],
+          "immediate_extraction_gains": [
+            "0",
+            "3"
+          ],
+          "private_policy_increments": [
+            "0",
+            "0"
+          ],
+          "owner_payoffs": [
+            "1",
+            "4"
+          ],
+          "owner_discount_factors": [
+            "1",
+            "1"
+          ],
+          "discounted_owner_payoffs": [
+            "1",
+            "4"
+          ],
+          "cumulative_owner_payoffs": [
+            "4",
+            "9"
+          ],
+          "cumulative_discounted_owner_payoffs": [
+            "4",
+            "9"
+          ]
+        },
+        {
+          "period": 3,
+          "policy": "XR",
+          "locations_before": {
+            "resident_0": 1,
+            "resident_1": 0
+          },
+          "liquid_resources_before": {
+            "resident_0": "0",
+            "resident_1": "0"
+          },
+          "wants_to_move_to": [
+            [],
+            [
+              "resident_1"
+            ]
+          ],
+          "unaffordable_to": [
+            [],
+            [
+              "resident_1"
+            ]
+          ],
+          "departure_blocked_to": [
+            [],
+            []
+          ],
+          "admission_blocked_to": [
+            [],
+            []
+          ],
+          "eligible_to_move_to": [
+            [],
+            []
+          ],
+          "admitted_to": [
+            [],
+            []
+          ],
+          "rejected_eligible_to": [
+            [],
+            []
+          ],
+          "unused_admission_slots": [
+            2,
+            2
+          ],
+          "final_jurisdiction": {
+            "resident_0": 1,
+            "resident_1": 0
+          },
+          "final_population": [
+            1,
+            1
+          ],
+          "resident_moving_costs": {
+            "resident_0": "0",
+            "resident_1": "0"
+          },
+          "remaining_liquid_resources": {
+            "resident_0": "0",
+            "resident_1": "0"
+          },
+          "cumulative_moving_costs": {
+            "resident_0": "1",
+            "resident_1": "1"
+          },
+          "cumulative_move_counts": {
+            "resident_0": 1,
+            "resident_1": 1
+          },
+          "resident_net_utilities": {
+            "resident_0": "4",
+            "resident_1": "0"
+          },
+          "cumulative_resident_net_utilities": {
+            "resident_0": "7",
+            "resident_1": "7"
+          },
+          "owner_net_receipts": [
+            "1",
+            "1"
+          ],
+          "immediate_extraction_gains": [
+            "3",
+            "0"
+          ],
+          "private_policy_increments": [
+            "0",
+            "0"
+          ],
+          "owner_payoffs": [
+            "4",
+            "1"
+          ],
+          "owner_discount_factors": [
+            "1",
+            "1"
+          ],
+          "discounted_owner_payoffs": [
+            "4",
+            "1"
+          ],
+          "cumulative_owner_payoffs": [
+            "8",
+            "10"
+          ],
+          "cumulative_discounted_owner_payoffs": [
+            "8",
+            "10"
+          ]
+        },
+        {
+          "period": 4,
+          "policy": "RX",
+          "locations_before": {
+            "resident_0": 1,
+            "resident_1": 0
+          },
+          "liquid_resources_before": {
+            "resident_0": "0",
+            "resident_1": "0"
+          },
+          "wants_to_move_to": [
+            [
+              "resident_0"
+            ],
+            []
+          ],
+          "unaffordable_to": [
+            [
+              "resident_0"
+            ],
+            []
+          ],
+          "departure_blocked_to": [
+            [],
+            []
+          ],
+          "admission_blocked_to": [
+            [],
+            []
+          ],
+          "eligible_to_move_to": [
+            [],
+            []
+          ],
+          "admitted_to": [
+            [],
+            []
+          ],
+          "rejected_eligible_to": [
+            [],
+            []
+          ],
+          "unused_admission_slots": [
+            2,
+            2
+          ],
+          "final_jurisdiction": {
+            "resident_0": 1,
+            "resident_1": 0
+          },
+          "final_population": [
+            1,
+            1
+          ],
+          "resident_moving_costs": {
+            "resident_0": "0",
+            "resident_1": "0"
+          },
+          "remaining_liquid_resources": {
+            "resident_0": "0",
+            "resident_1": "0"
+          },
+          "cumulative_moving_costs": {
+            "resident_0": "1",
+            "resident_1": "1"
+          },
+          "cumulative_move_counts": {
+            "resident_0": 1,
+            "resident_1": 1
+          },
+          "resident_net_utilities": {
+            "resident_0": "0",
+            "resident_1": "4"
+          },
+          "cumulative_resident_net_utilities": {
+            "resident_0": "7",
+            "resident_1": "11"
+          },
+          "owner_net_receipts": [
+            "1",
+            "1"
+          ],
+          "immediate_extraction_gains": [
+            "0",
+            "3"
+          ],
+          "private_policy_increments": [
+            "0",
+            "0"
+          ],
+          "owner_payoffs": [
+            "1",
+            "4"
+          ],
+          "owner_discount_factors": [
+            "1",
+            "1"
+          ],
+          "discounted_owner_payoffs": [
+            "1",
+            "4"
+          ],
+          "cumulative_owner_payoffs": [
+            "9",
+            "14"
+          ],
+          "cumulative_discounted_owner_payoffs": [
+            "9",
+            "14"
+          ]
+        }
+      ],
+      "final_jurisdiction": {
+        "resident_0": 1,
+        "resident_1": 0
+      },
+      "final_population": [
+        1,
+        1
+      ],
+      "remaining_liquid_resources": {
+        "resident_0": "0",
+        "resident_1": "0"
+      },
+      "cumulative_moving_costs": {
+        "resident_0": "1",
+        "resident_1": "1"
+      },
+      "cumulative_move_counts": {
+        "resident_0": 1,
+        "resident_1": 1
+      },
+      "cumulative_resident_net_utilities": {
+        "resident_0": "7",
+        "resident_1": "11"
+      },
+      "cumulative_owner_payoffs": [
+        "9",
+        "14"
+      ],
+      "cumulative_discounted_owner_payoffs": [
+        "9",
+        "14"
+      ],
+      "assumptions": [
+        "Fixed identified residents; locations and liquid funds persist. No birth, death, arrival, replacement, income, borrowing or replenishment.",
+        "Each period observes a supplied policy pair, then myopic strict utility improvement, eligibility and fixed priority determine simultaneous moves. Ties stay.",
+        "Moving cost is paid only on admission, on every move including returns, in both the declared utility and liquidity units. These conversions are stipulated.",
+        "Gross inbound quotas renew each period, independent of departures. They are not occupancy caps; jurisdictions can become empty.",
+        "Eligibility flags concern each current origin and alternative destination in every period, including returns, rather than only the initial departure.",
+        "Owner net receipts are per-period destination-specific amounts after movement, not capital values or future PV. Gains from X are separate per-period enterprise increments even in an empty jurisdiction.",
+        "Exposure scales receipts and extraction; private bias is unscaled. Discounted sums use delta^(period-1), including an undiscounted first period at delta=0.",
+        "Resident utility sums use that same resident's stipulated intertemporally comparable period scale; no interpersonal sum or discount is imposed."
+      ],
+      "limitations": [
+        "Policy paths and recurring payoffs are supplied, not solved dynamic Nash behavior, commitment, optimal migration or equilibrium selection.",
+        "Resident myopia ignores future policy, depleted funds and future options; no optimizing household budget model is established.",
+        "Moving spending leaves the modeled resident balance; no recipient, economy-wide conservation, tax incidence, resident wage or fiscal balance is modeled.",
+        "No empirical data, measured preferences, calendar calibration, causal institutional ranking, new Lean theorem or integrated-engine refinement."
+      ],
+      "dynamic_equilibrium_solved": false,
+      "empirical_data_used": false,
+      "calendar_time_calibrated": false,
+      "whole_society_validated": false
+    },
+    "funds_for_four_moves": {
+      "schema": "institutional-lab/bilateral-resident-dynamics/v1",
+      "inputs": {
+        "residents": [
+          {
+            "id": "resident_0",
+            "origin": 0,
+            "utility": [
+              [
+                "4",
+                "0"
+              ],
+              [
+                "4",
+                "0"
+              ]
+            ],
+            "owner_net_receipts": [
+              "4",
+              "1"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "4",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 0
+          },
+          {
+            "id": "resident_1",
+            "origin": 1,
+            "utility": [
+              [
+                "4",
+                "0"
+              ],
+              [
+                "4",
+                "0"
+              ]
+            ],
+            "owner_net_receipts": [
+              "1",
+              "4"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "4",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 1
+          }
+        ],
+        "policies": [
+          "XR",
+          "RX",
+          "XR",
+          "RX"
+        ],
+        "admission_slots": [
+          2,
+          2
+        ],
+        "extraction_gains": [
+          "3",
+          "3"
+        ],
+        "exposures": [
+          "1",
+          "1"
+        ],
+        "policy_biases": [
+          "0",
+          "0"
+        ],
+        "owner_discounts": [
+          "1",
+          "1"
+        ]
+      },
+      "input_sha256": "3d6865bd8f725da1d8f8a7459dc1e39690a7683f157f3fc5f73f0fb98d0cef4b",
+      "history": [
+        {
+          "period": 1,
+          "policy": "XR",
+          "locations_before": {
+            "resident_0": 0,
+            "resident_1": 1
+          },
+          "liquid_resources_before": {
+            "resident_0": "4",
+            "resident_1": "4"
+          },
+          "wants_to_move_to": [
+            [],
+            [
+              "resident_0"
+            ]
+          ],
+          "unaffordable_to": [
+            [],
+            []
+          ],
+          "departure_blocked_to": [
+            [],
+            []
+          ],
+          "admission_blocked_to": [
+            [],
+            []
+          ],
+          "eligible_to_move_to": [
+            [],
+            [
+              "resident_0"
+            ]
+          ],
+          "admitted_to": [
+            [],
+            [
+              "resident_0"
+            ]
+          ],
+          "rejected_eligible_to": [
+            [],
+            []
+          ],
+          "unused_admission_slots": [
+            2,
+            1
+          ],
+          "final_jurisdiction": {
+            "resident_0": 1,
+            "resident_1": 1
+          },
+          "final_population": [
+            0,
+            2
+          ],
+          "resident_moving_costs": {
+            "resident_0": "1",
+            "resident_1": "0"
+          },
+          "remaining_liquid_resources": {
+            "resident_0": "3",
+            "resident_1": "4"
+          },
+          "cumulative_moving_costs": {
+            "resident_0": "1",
+            "resident_1": "0"
+          },
+          "cumulative_move_counts": {
+            "resident_0": 1,
+            "resident_1": 0
+          },
+          "resident_net_utilities": {
+            "resident_0": "3",
+            "resident_1": "4"
+          },
+          "cumulative_resident_net_utilities": {
+            "resident_0": "3",
+            "resident_1": "4"
+          },
+          "owner_net_receipts": [
+            "0",
+            "5"
+          ],
+          "immediate_extraction_gains": [
+            "3",
+            "0"
+          ],
+          "private_policy_increments": [
+            "0",
+            "0"
+          ],
+          "owner_payoffs": [
+            "3",
+            "5"
+          ],
+          "owner_discount_factors": [
+            "1",
+            "1"
+          ],
+          "discounted_owner_payoffs": [
+            "3",
+            "5"
+          ],
+          "cumulative_owner_payoffs": [
+            "3",
+            "5"
+          ],
+          "cumulative_discounted_owner_payoffs": [
+            "3",
+            "5"
+          ]
+        },
+        {
+          "period": 2,
+          "policy": "RX",
+          "locations_before": {
+            "resident_0": 1,
+            "resident_1": 1
+          },
+          "liquid_resources_before": {
+            "resident_0": "3",
+            "resident_1": "4"
+          },
+          "wants_to_move_to": [
+            [
+              "resident_0",
+              "resident_1"
+            ],
+            []
+          ],
+          "unaffordable_to": [
+            [],
+            []
+          ],
+          "departure_blocked_to": [
+            [],
+            []
+          ],
+          "admission_blocked_to": [
+            [],
+            []
+          ],
+          "eligible_to_move_to": [
+            [
+              "resident_0",
+              "resident_1"
+            ],
+            []
+          ],
+          "admitted_to": [
+            [
+              "resident_0",
+              "resident_1"
+            ],
+            []
+          ],
+          "rejected_eligible_to": [
+            [],
+            []
+          ],
+          "unused_admission_slots": [
+            0,
+            2
+          ],
+          "final_jurisdiction": {
+            "resident_0": 0,
+            "resident_1": 0
+          },
+          "final_population": [
+            2,
+            0
+          ],
+          "resident_moving_costs": {
+            "resident_0": "1",
+            "resident_1": "1"
+          },
+          "remaining_liquid_resources": {
+            "resident_0": "2",
+            "resident_1": "3"
+          },
+          "cumulative_moving_costs": {
+            "resident_0": "2",
+            "resident_1": "1"
+          },
+          "cumulative_move_counts": {
+            "resident_0": 2,
+            "resident_1": 1
+          },
+          "resident_net_utilities": {
+            "resident_0": "3",
+            "resident_1": "3"
+          },
+          "cumulative_resident_net_utilities": {
+            "resident_0": "6",
+            "resident_1": "7"
+          },
+          "owner_net_receipts": [
+            "5",
+            "0"
+          ],
+          "immediate_extraction_gains": [
+            "0",
+            "3"
+          ],
+          "private_policy_increments": [
+            "0",
+            "0"
+          ],
+          "owner_payoffs": [
+            "5",
+            "3"
+          ],
+          "owner_discount_factors": [
+            "1",
+            "1"
+          ],
+          "discounted_owner_payoffs": [
+            "5",
+            "3"
+          ],
+          "cumulative_owner_payoffs": [
+            "8",
+            "8"
+          ],
+          "cumulative_discounted_owner_payoffs": [
+            "8",
+            "8"
+          ]
+        },
+        {
+          "period": 3,
+          "policy": "XR",
+          "locations_before": {
+            "resident_0": 0,
+            "resident_1": 0
+          },
+          "liquid_resources_before": {
+            "resident_0": "2",
+            "resident_1": "3"
+          },
+          "wants_to_move_to": [
+            [],
+            [
+              "resident_0",
+              "resident_1"
+            ]
+          ],
+          "unaffordable_to": [
+            [],
+            []
+          ],
+          "departure_blocked_to": [
+            [],
+            []
+          ],
+          "admission_blocked_to": [
+            [],
+            []
+          ],
+          "eligible_to_move_to": [
+            [],
+            [
+              "resident_0",
+              "resident_1"
+            ]
+          ],
+          "admitted_to": [
+            [],
+            [
+              "resident_0",
+              "resident_1"
+            ]
+          ],
+          "rejected_eligible_to": [
+            [],
+            []
+          ],
+          "unused_admission_slots": [
+            2,
+            0
+          ],
+          "final_jurisdiction": {
+            "resident_0": 1,
+            "resident_1": 1
+          },
+          "final_population": [
+            0,
+            2
+          ],
+          "resident_moving_costs": {
+            "resident_0": "1",
+            "resident_1": "1"
+          },
+          "remaining_liquid_resources": {
+            "resident_0": "1",
+            "resident_1": "2"
+          },
+          "cumulative_moving_costs": {
+            "resident_0": "3",
+            "resident_1": "2"
+          },
+          "cumulative_move_counts": {
+            "resident_0": 3,
+            "resident_1": 2
+          },
+          "resident_net_utilities": {
+            "resident_0": "3",
+            "resident_1": "3"
+          },
+          "cumulative_resident_net_utilities": {
+            "resident_0": "9",
+            "resident_1": "10"
+          },
+          "owner_net_receipts": [
+            "0",
+            "5"
+          ],
+          "immediate_extraction_gains": [
+            "3",
+            "0"
+          ],
+          "private_policy_increments": [
+            "0",
+            "0"
+          ],
+          "owner_payoffs": [
+            "3",
+            "5"
+          ],
+          "owner_discount_factors": [
+            "1",
+            "1"
+          ],
+          "discounted_owner_payoffs": [
+            "3",
+            "5"
+          ],
+          "cumulative_owner_payoffs": [
+            "11",
+            "13"
+          ],
+          "cumulative_discounted_owner_payoffs": [
+            "11",
+            "13"
+          ]
+        },
+        {
+          "period": 4,
+          "policy": "RX",
+          "locations_before": {
+            "resident_0": 1,
+            "resident_1": 1
+          },
+          "liquid_resources_before": {
+            "resident_0": "1",
+            "resident_1": "2"
+          },
+          "wants_to_move_to": [
+            [
+              "resident_0",
+              "resident_1"
+            ],
+            []
+          ],
+          "unaffordable_to": [
+            [],
+            []
+          ],
+          "departure_blocked_to": [
+            [],
+            []
+          ],
+          "admission_blocked_to": [
+            [],
+            []
+          ],
+          "eligible_to_move_to": [
+            [
+              "resident_0",
+              "resident_1"
+            ],
+            []
+          ],
+          "admitted_to": [
+            [
+              "resident_0",
+              "resident_1"
+            ],
+            []
+          ],
+          "rejected_eligible_to": [
+            [],
+            []
+          ],
+          "unused_admission_slots": [
+            0,
+            2
+          ],
+          "final_jurisdiction": {
+            "resident_0": 0,
+            "resident_1": 0
+          },
+          "final_population": [
+            2,
+            0
+          ],
+          "resident_moving_costs": {
+            "resident_0": "1",
+            "resident_1": "1"
+          },
+          "remaining_liquid_resources": {
+            "resident_0": "0",
+            "resident_1": "1"
+          },
+          "cumulative_moving_costs": {
+            "resident_0": "4",
+            "resident_1": "3"
+          },
+          "cumulative_move_counts": {
+            "resident_0": 4,
+            "resident_1": 3
+          },
+          "resident_net_utilities": {
+            "resident_0": "3",
+            "resident_1": "3"
+          },
+          "cumulative_resident_net_utilities": {
+            "resident_0": "12",
+            "resident_1": "13"
+          },
+          "owner_net_receipts": [
+            "5",
+            "0"
+          ],
+          "immediate_extraction_gains": [
+            "0",
+            "3"
+          ],
+          "private_policy_increments": [
+            "0",
+            "0"
+          ],
+          "owner_payoffs": [
+            "5",
+            "3"
+          ],
+          "owner_discount_factors": [
+            "1",
+            "1"
+          ],
+          "discounted_owner_payoffs": [
+            "5",
+            "3"
+          ],
+          "cumulative_owner_payoffs": [
+            "16",
+            "16"
+          ],
+          "cumulative_discounted_owner_payoffs": [
+            "16",
+            "16"
+          ]
+        }
+      ],
+      "final_jurisdiction": {
+        "resident_0": 0,
+        "resident_1": 0
+      },
+      "final_population": [
+        2,
+        0
+      ],
+      "remaining_liquid_resources": {
+        "resident_0": "0",
+        "resident_1": "1"
+      },
+      "cumulative_moving_costs": {
+        "resident_0": "4",
+        "resident_1": "3"
+      },
+      "cumulative_move_counts": {
+        "resident_0": 4,
+        "resident_1": 3
+      },
+      "cumulative_resident_net_utilities": {
+        "resident_0": "12",
+        "resident_1": "13"
+      },
+      "cumulative_owner_payoffs": [
+        "16",
+        "16"
+      ],
+      "cumulative_discounted_owner_payoffs": [
+        "16",
+        "16"
+      ],
+      "assumptions": [
+        "Fixed identified residents; locations and liquid funds persist. No birth, death, arrival, replacement, income, borrowing or replenishment.",
+        "Each period observes a supplied policy pair, then myopic strict utility improvement, eligibility and fixed priority determine simultaneous moves. Ties stay.",
+        "Moving cost is paid only on admission, on every move including returns, in both the declared utility and liquidity units. These conversions are stipulated.",
+        "Gross inbound quotas renew each period, independent of departures. They are not occupancy caps; jurisdictions can become empty.",
+        "Eligibility flags concern each current origin and alternative destination in every period, including returns, rather than only the initial departure.",
+        "Owner net receipts are per-period destination-specific amounts after movement, not capital values or future PV. Gains from X are separate per-period enterprise increments even in an empty jurisdiction.",
+        "Exposure scales receipts and extraction; private bias is unscaled. Discounted sums use delta^(period-1), including an undiscounted first period at delta=0.",
+        "Resident utility sums use that same resident's stipulated intertemporally comparable period scale; no interpersonal sum or discount is imposed."
+      ],
+      "limitations": [
+        "Policy paths and recurring payoffs are supplied, not solved dynamic Nash behavior, commitment, optimal migration or equilibrium selection.",
+        "Resident myopia ignores future policy, depleted funds and future options; no optimizing household budget model is established.",
+        "Moving spending leaves the modeled resident balance; no recipient, economy-wide conservation, tax incidence, resident wage or fiscal balance is modeled.",
+        "No empirical data, measured preferences, calendar calibration, causal institutional ranking, new Lean theorem or integrated-engine refinement."
+      ],
+      "dynamic_equilibrium_solved": false,
+      "empirical_data_used": false,
+      "calendar_time_calibrated": false,
+      "whole_society_validated": false
+    },
+    "first_path": {
+      "schema": "institutional-lab/bilateral-resident-dynamics/v1",
+      "inputs": {
+        "residents": [
+          {
+            "id": "resident_0",
+            "origin": 0,
+            "utility": [
+              [
+                "4",
+                "0"
+              ],
+              [
+                "4",
+                "0"
+              ]
+            ],
+            "owner_net_receipts": [
+              "4",
+              "1"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "2",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 0
+          },
+          {
+            "id": "resident_1",
+            "origin": 1,
+            "utility": [
+              [
+                "4",
+                "0"
+              ],
+              [
+                "4",
+                "0"
+              ]
+            ],
+            "owner_net_receipts": [
+              "1",
+              "4"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "2",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 1
+          }
+        ],
+        "policies": [
+          "XR",
+          "RX",
+          "RR"
+        ],
+        "admission_slots": [
+          1,
+          1
+        ],
+        "extraction_gains": [
+          "3",
+          "3"
+        ],
+        "exposures": [
+          "1",
+          "1"
+        ],
+        "policy_biases": [
+          "0",
+          "0"
+        ],
+        "owner_discounts": [
+          "1",
+          "1"
+        ]
+      },
+      "input_sha256": "206c46905c13290b5f4f1cad4c12bf52f4285534445e0b3eaf9b4571fade0e26",
+      "history": [
+        {
+          "period": 1,
+          "policy": "XR",
+          "locations_before": {
+            "resident_0": 0,
+            "resident_1": 1
+          },
+          "liquid_resources_before": {
+            "resident_0": "2",
+            "resident_1": "2"
+          },
+          "wants_to_move_to": [
+            [],
+            [
+              "resident_0"
+            ]
+          ],
+          "unaffordable_to": [
+            [],
+            []
+          ],
+          "departure_blocked_to": [
+            [],
+            []
+          ],
+          "admission_blocked_to": [
+            [],
+            []
+          ],
+          "eligible_to_move_to": [
+            [],
+            [
+              "resident_0"
+            ]
+          ],
+          "admitted_to": [
+            [],
+            [
+              "resident_0"
+            ]
+          ],
+          "rejected_eligible_to": [
+            [],
+            []
+          ],
+          "unused_admission_slots": [
+            1,
+            0
+          ],
+          "final_jurisdiction": {
+            "resident_0": 1,
+            "resident_1": 1
+          },
+          "final_population": [
+            0,
+            2
+          ],
+          "resident_moving_costs": {
+            "resident_0": "1",
+            "resident_1": "0"
+          },
+          "remaining_liquid_resources": {
+            "resident_0": "1",
+            "resident_1": "2"
+          },
+          "cumulative_moving_costs": {
+            "resident_0": "1",
+            "resident_1": "0"
+          },
+          "cumulative_move_counts": {
+            "resident_0": 1,
+            "resident_1": 0
+          },
+          "resident_net_utilities": {
+            "resident_0": "3",
+            "resident_1": "4"
+          },
+          "cumulative_resident_net_utilities": {
+            "resident_0": "3",
+            "resident_1": "4"
+          },
+          "owner_net_receipts": [
+            "0",
+            "5"
+          ],
+          "immediate_extraction_gains": [
+            "3",
+            "0"
+          ],
+          "private_policy_increments": [
+            "0",
+            "0"
+          ],
+          "owner_payoffs": [
+            "3",
+            "5"
+          ],
+          "owner_discount_factors": [
+            "1",
+            "1"
+          ],
+          "discounted_owner_payoffs": [
+            "3",
+            "5"
+          ],
+          "cumulative_owner_payoffs": [
+            "3",
+            "5"
+          ],
+          "cumulative_discounted_owner_payoffs": [
+            "3",
+            "5"
+          ]
+        },
+        {
+          "period": 2,
+          "policy": "RX",
+          "locations_before": {
+            "resident_0": 1,
+            "resident_1": 1
+          },
+          "liquid_resources_before": {
+            "resident_0": "1",
+            "resident_1": "2"
+          },
+          "wants_to_move_to": [
+            [
+              "resident_0",
+              "resident_1"
+            ],
+            []
+          ],
+          "unaffordable_to": [
+            [],
+            []
+          ],
+          "departure_blocked_to": [
+            [],
+            []
+          ],
+          "admission_blocked_to": [
+            [],
+            []
+          ],
+          "eligible_to_move_to": [
+            [
+              "resident_0",
+              "resident_1"
+            ],
+            []
+          ],
+          "admitted_to": [
+            [
+              "resident_0"
+            ],
+            []
+          ],
+          "rejected_eligible_to": [
+            [
+              "resident_1"
+            ],
+            []
+          ],
+          "unused_admission_slots": [
+            0,
+            1
+          ],
+          "final_jurisdiction": {
+            "resident_0": 0,
+            "resident_1": 1
+          },
+          "final_population": [
+            1,
+            1
+          ],
+          "resident_moving_costs": {
+            "resident_0": "1",
+            "resident_1": "0"
+          },
+          "remaining_liquid_resources": {
+            "resident_0": "0",
+            "resident_1": "2"
+          },
+          "cumulative_moving_costs": {
+            "resident_0": "2",
+            "resident_1": "0"
+          },
+          "cumulative_move_counts": {
+            "resident_0": 2,
+            "resident_1": 0
+          },
+          "resident_net_utilities": {
+            "resident_0": "3",
+            "resident_1": "0"
+          },
+          "cumulative_resident_net_utilities": {
+            "resident_0": "6",
+            "resident_1": "4"
+          },
+          "owner_net_receipts": [
+            "4",
+            "4"
+          ],
+          "immediate_extraction_gains": [
+            "0",
+            "3"
+          ],
+          "private_policy_increments": [
+            "0",
+            "0"
+          ],
+          "owner_payoffs": [
+            "4",
+            "7"
+          ],
+          "owner_discount_factors": [
+            "1",
+            "1"
+          ],
+          "discounted_owner_payoffs": [
+            "4",
+            "7"
+          ],
+          "cumulative_owner_payoffs": [
+            "7",
+            "12"
+          ],
+          "cumulative_discounted_owner_payoffs": [
+            "7",
+            "12"
+          ]
+        },
+        {
+          "period": 3,
+          "policy": "RR",
+          "locations_before": {
+            "resident_0": 0,
+            "resident_1": 1
+          },
+          "liquid_resources_before": {
+            "resident_0": "0",
+            "resident_1": "2"
+          },
+          "wants_to_move_to": [
+            [],
+            []
+          ],
+          "unaffordable_to": [
+            [],
+            []
+          ],
+          "departure_blocked_to": [
+            [],
+            []
+          ],
+          "admission_blocked_to": [
+            [],
+            []
+          ],
+          "eligible_to_move_to": [
+            [],
+            []
+          ],
+          "admitted_to": [
+            [],
+            []
+          ],
+          "rejected_eligible_to": [
+            [],
+            []
+          ],
+          "unused_admission_slots": [
+            1,
+            1
+          ],
+          "final_jurisdiction": {
+            "resident_0": 0,
+            "resident_1": 1
+          },
+          "final_population": [
+            1,
+            1
+          ],
+          "resident_moving_costs": {
+            "resident_0": "0",
+            "resident_1": "0"
+          },
+          "remaining_liquid_resources": {
+            "resident_0": "0",
+            "resident_1": "2"
+          },
+          "cumulative_moving_costs": {
+            "resident_0": "2",
+            "resident_1": "0"
+          },
+          "cumulative_move_counts": {
+            "resident_0": 2,
+            "resident_1": 0
+          },
+          "resident_net_utilities": {
+            "resident_0": "4",
+            "resident_1": "4"
+          },
+          "cumulative_resident_net_utilities": {
+            "resident_0": "10",
+            "resident_1": "8"
+          },
+          "owner_net_receipts": [
+            "4",
+            "4"
+          ],
+          "immediate_extraction_gains": [
+            "0",
+            "0"
+          ],
+          "private_policy_increments": [
+            "0",
+            "0"
+          ],
+          "owner_payoffs": [
+            "4",
+            "4"
+          ],
+          "owner_discount_factors": [
+            "1",
+            "1"
+          ],
+          "discounted_owner_payoffs": [
+            "4",
+            "4"
+          ],
+          "cumulative_owner_payoffs": [
+            "11",
+            "16"
+          ],
+          "cumulative_discounted_owner_payoffs": [
+            "11",
+            "16"
+          ]
+        }
+      ],
+      "final_jurisdiction": {
+        "resident_0": 0,
+        "resident_1": 1
+      },
+      "final_population": [
+        1,
+        1
+      ],
+      "remaining_liquid_resources": {
+        "resident_0": "0",
+        "resident_1": "2"
+      },
+      "cumulative_moving_costs": {
+        "resident_0": "2",
+        "resident_1": "0"
+      },
+      "cumulative_move_counts": {
+        "resident_0": 2,
+        "resident_1": 0
+      },
+      "cumulative_resident_net_utilities": {
+        "resident_0": "10",
+        "resident_1": "8"
+      },
+      "cumulative_owner_payoffs": [
+        "11",
+        "16"
+      ],
+      "cumulative_discounted_owner_payoffs": [
+        "11",
+        "16"
+      ],
+      "assumptions": [
+        "Fixed identified residents; locations and liquid funds persist. No birth, death, arrival, replacement, income, borrowing or replenishment.",
+        "Each period observes a supplied policy pair, then myopic strict utility improvement, eligibility and fixed priority determine simultaneous moves. Ties stay.",
+        "Moving cost is paid only on admission, on every move including returns, in both the declared utility and liquidity units. These conversions are stipulated.",
+        "Gross inbound quotas renew each period, independent of departures. They are not occupancy caps; jurisdictions can become empty.",
+        "Eligibility flags concern each current origin and alternative destination in every period, including returns, rather than only the initial departure.",
+        "Owner net receipts are per-period destination-specific amounts after movement, not capital values or future PV. Gains from X are separate per-period enterprise increments even in an empty jurisdiction.",
+        "Exposure scales receipts and extraction; private bias is unscaled. Discounted sums use delta^(period-1), including an undiscounted first period at delta=0.",
+        "Resident utility sums use that same resident's stipulated intertemporally comparable period scale; no interpersonal sum or discount is imposed."
+      ],
+      "limitations": [
+        "Policy paths and recurring payoffs are supplied, not solved dynamic Nash behavior, commitment, optimal migration or equilibrium selection.",
+        "Resident myopia ignores future policy, depleted funds and future options; no optimizing household budget model is established.",
+        "Moving spending leaves the modeled resident balance; no recipient, economy-wide conservation, tax incidence, resident wage or fiscal balance is modeled.",
+        "No empirical data, measured preferences, calendar calibration, causal institutional ranking, new Lean theorem or integrated-engine refinement."
+      ],
+      "dynamic_equilibrium_solved": false,
+      "empirical_data_used": false,
+      "calendar_time_calibrated": false,
+      "whole_society_validated": false
+    },
+    "reordered_path": {
+      "schema": "institutional-lab/bilateral-resident-dynamics/v1",
+      "inputs": {
+        "residents": [
+          {
+            "id": "resident_0",
+            "origin": 0,
+            "utility": [
+              [
+                "4",
+                "0"
+              ],
+              [
+                "4",
+                "0"
+              ]
+            ],
+            "owner_net_receipts": [
+              "4",
+              "1"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "2",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 0
+          },
+          {
+            "id": "resident_1",
+            "origin": 1,
+            "utility": [
+              [
+                "4",
+                "0"
+              ],
+              [
+                "4",
+                "0"
+              ]
+            ],
+            "owner_net_receipts": [
+              "1",
+              "4"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "2",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 1
+          }
+        ],
+        "policies": [
+          "RX",
+          "XR",
+          "RR"
+        ],
+        "admission_slots": [
+          1,
+          1
+        ],
+        "extraction_gains": [
+          "3",
+          "3"
+        ],
+        "exposures": [
+          "1",
+          "1"
+        ],
+        "policy_biases": [
+          "0",
+          "0"
+        ],
+        "owner_discounts": [
+          "1",
+          "1"
+        ]
+      },
+      "input_sha256": "de1d4e46d7fd6210d077233e779b761353048047acc6cca226c197ed571aa7a6",
+      "history": [
+        {
+          "period": 1,
+          "policy": "RX",
+          "locations_before": {
+            "resident_0": 0,
+            "resident_1": 1
+          },
+          "liquid_resources_before": {
+            "resident_0": "2",
+            "resident_1": "2"
+          },
+          "wants_to_move_to": [
+            [
+              "resident_1"
+            ],
+            []
+          ],
+          "unaffordable_to": [
+            [],
+            []
+          ],
+          "departure_blocked_to": [
+            [],
+            []
+          ],
+          "admission_blocked_to": [
+            [],
+            []
+          ],
+          "eligible_to_move_to": [
+            [
+              "resident_1"
+            ],
+            []
+          ],
+          "admitted_to": [
+            [
+              "resident_1"
+            ],
+            []
+          ],
+          "rejected_eligible_to": [
+            [],
+            []
+          ],
+          "unused_admission_slots": [
+            0,
+            1
+          ],
+          "final_jurisdiction": {
+            "resident_0": 0,
+            "resident_1": 0
+          },
+          "final_population": [
+            2,
+            0
+          ],
+          "resident_moving_costs": {
+            "resident_0": "0",
+            "resident_1": "1"
+          },
+          "remaining_liquid_resources": {
+            "resident_0": "2",
+            "resident_1": "1"
+          },
+          "cumulative_moving_costs": {
+            "resident_0": "0",
+            "resident_1": "1"
+          },
+          "cumulative_move_counts": {
+            "resident_0": 0,
+            "resident_1": 1
+          },
+          "resident_net_utilities": {
+            "resident_0": "4",
+            "resident_1": "3"
+          },
+          "cumulative_resident_net_utilities": {
+            "resident_0": "4",
+            "resident_1": "3"
+          },
+          "owner_net_receipts": [
+            "5",
+            "0"
+          ],
+          "immediate_extraction_gains": [
+            "0",
+            "3"
+          ],
+          "private_policy_increments": [
+            "0",
+            "0"
+          ],
+          "owner_payoffs": [
+            "5",
+            "3"
+          ],
+          "owner_discount_factors": [
+            "1",
+            "1"
+          ],
+          "discounted_owner_payoffs": [
+            "5",
+            "3"
+          ],
+          "cumulative_owner_payoffs": [
+            "5",
+            "3"
+          ],
+          "cumulative_discounted_owner_payoffs": [
+            "5",
+            "3"
+          ]
+        },
+        {
+          "period": 2,
+          "policy": "XR",
+          "locations_before": {
+            "resident_0": 0,
+            "resident_1": 0
+          },
+          "liquid_resources_before": {
+            "resident_0": "2",
+            "resident_1": "1"
+          },
+          "wants_to_move_to": [
+            [],
+            [
+              "resident_0",
+              "resident_1"
+            ]
+          ],
+          "unaffordable_to": [
+            [],
+            []
+          ],
+          "departure_blocked_to": [
+            [],
+            []
+          ],
+          "admission_blocked_to": [
+            [],
+            []
+          ],
+          "eligible_to_move_to": [
+            [],
+            [
+              "resident_0",
+              "resident_1"
+            ]
+          ],
+          "admitted_to": [
+            [],
+            [
+              "resident_0"
+            ]
+          ],
+          "rejected_eligible_to": [
+            [],
+            [
+              "resident_1"
+            ]
+          ],
+          "unused_admission_slots": [
+            1,
+            0
+          ],
+          "final_jurisdiction": {
+            "resident_0": 1,
+            "resident_1": 0
+          },
+          "final_population": [
+            1,
+            1
+          ],
+          "resident_moving_costs": {
+            "resident_0": "1",
+            "resident_1": "0"
+          },
+          "remaining_liquid_resources": {
+            "resident_0": "1",
+            "resident_1": "1"
+          },
+          "cumulative_moving_costs": {
+            "resident_0": "1",
+            "resident_1": "1"
+          },
+          "cumulative_move_counts": {
+            "resident_0": 1,
+            "resident_1": 1
+          },
+          "resident_net_utilities": {
+            "resident_0": "3",
+            "resident_1": "0"
+          },
+          "cumulative_resident_net_utilities": {
+            "resident_0": "7",
+            "resident_1": "3"
+          },
+          "owner_net_receipts": [
+            "1",
+            "1"
+          ],
+          "immediate_extraction_gains": [
+            "3",
+            "0"
+          ],
+          "private_policy_increments": [
+            "0",
+            "0"
+          ],
+          "owner_payoffs": [
+            "4",
+            "1"
+          ],
+          "owner_discount_factors": [
+            "1",
+            "1"
+          ],
+          "discounted_owner_payoffs": [
+            "4",
+            "1"
+          ],
+          "cumulative_owner_payoffs": [
+            "9",
+            "4"
+          ],
+          "cumulative_discounted_owner_payoffs": [
+            "9",
+            "4"
+          ]
+        },
+        {
+          "period": 3,
+          "policy": "RR",
+          "locations_before": {
+            "resident_0": 1,
+            "resident_1": 0
+          },
+          "liquid_resources_before": {
+            "resident_0": "1",
+            "resident_1": "1"
+          },
+          "wants_to_move_to": [
+            [],
+            []
+          ],
+          "unaffordable_to": [
+            [],
+            []
+          ],
+          "departure_blocked_to": [
+            [],
+            []
+          ],
+          "admission_blocked_to": [
+            [],
+            []
+          ],
+          "eligible_to_move_to": [
+            [],
+            []
+          ],
+          "admitted_to": [
+            [],
+            []
+          ],
+          "rejected_eligible_to": [
+            [],
+            []
+          ],
+          "unused_admission_slots": [
+            1,
+            1
+          ],
+          "final_jurisdiction": {
+            "resident_0": 1,
+            "resident_1": 0
+          },
+          "final_population": [
+            1,
+            1
+          ],
+          "resident_moving_costs": {
+            "resident_0": "0",
+            "resident_1": "0"
+          },
+          "remaining_liquid_resources": {
+            "resident_0": "1",
+            "resident_1": "1"
+          },
+          "cumulative_moving_costs": {
+            "resident_0": "1",
+            "resident_1": "1"
+          },
+          "cumulative_move_counts": {
+            "resident_0": 1,
+            "resident_1": 1
+          },
+          "resident_net_utilities": {
+            "resident_0": "4",
+            "resident_1": "4"
+          },
+          "cumulative_resident_net_utilities": {
+            "resident_0": "11",
+            "resident_1": "7"
+          },
+          "owner_net_receipts": [
+            "1",
+            "1"
+          ],
+          "immediate_extraction_gains": [
+            "0",
+            "0"
+          ],
+          "private_policy_increments": [
+            "0",
+            "0"
+          ],
+          "owner_payoffs": [
+            "1",
+            "1"
+          ],
+          "owner_discount_factors": [
+            "1",
+            "1"
+          ],
+          "discounted_owner_payoffs": [
+            "1",
+            "1"
+          ],
+          "cumulative_owner_payoffs": [
+            "10",
+            "5"
+          ],
+          "cumulative_discounted_owner_payoffs": [
+            "10",
+            "5"
+          ]
+        }
+      ],
+      "final_jurisdiction": {
+        "resident_0": 1,
+        "resident_1": 0
+      },
+      "final_population": [
+        1,
+        1
+      ],
+      "remaining_liquid_resources": {
+        "resident_0": "1",
+        "resident_1": "1"
+      },
+      "cumulative_moving_costs": {
+        "resident_0": "1",
+        "resident_1": "1"
+      },
+      "cumulative_move_counts": {
+        "resident_0": 1,
+        "resident_1": 1
+      },
+      "cumulative_resident_net_utilities": {
+        "resident_0": "11",
+        "resident_1": "7"
+      },
+      "cumulative_owner_payoffs": [
+        "10",
+        "5"
+      ],
+      "cumulative_discounted_owner_payoffs": [
+        "10",
+        "5"
+      ],
+      "assumptions": [
+        "Fixed identified residents; locations and liquid funds persist. No birth, death, arrival, replacement, income, borrowing or replenishment.",
+        "Each period observes a supplied policy pair, then myopic strict utility improvement, eligibility and fixed priority determine simultaneous moves. Ties stay.",
+        "Moving cost is paid only on admission, on every move including returns, in both the declared utility and liquidity units. These conversions are stipulated.",
+        "Gross inbound quotas renew each period, independent of departures. They are not occupancy caps; jurisdictions can become empty.",
+        "Eligibility flags concern each current origin and alternative destination in every period, including returns, rather than only the initial departure.",
+        "Owner net receipts are per-period destination-specific amounts after movement, not capital values or future PV. Gains from X are separate per-period enterprise increments even in an empty jurisdiction.",
+        "Exposure scales receipts and extraction; private bias is unscaled. Discounted sums use delta^(period-1), including an undiscounted first period at delta=0.",
+        "Resident utility sums use that same resident's stipulated intertemporally comparable period scale; no interpersonal sum or discount is imposed."
+      ],
+      "limitations": [
+        "Policy paths and recurring payoffs are supplied, not solved dynamic Nash behavior, commitment, optimal migration or equilibrium selection.",
+        "Resident myopia ignores future policy, depleted funds and future options; no optimizing household budget model is established.",
+        "Moving spending leaves the modeled resident balance; no recipient, economy-wide conservation, tax incidence, resident wage or fiscal balance is modeled.",
+        "No empirical data, measured preferences, calendar calibration, causal institutional ranking, new Lean theorem or integrated-engine refinement."
+      ],
+      "dynamic_equilibrium_solved": false,
+      "empirical_data_used": false,
+      "calendar_time_calibrated": false,
+      "whole_society_validated": false
+    },
+    "closed_admission": {
+      "schema": "institutional-lab/bilateral-resident-dynamics/v1",
+      "inputs": {
+        "residents": [
+          {
+            "id": "resident_0",
+            "origin": 0,
+            "utility": [
+              [
+                "4",
+                "0"
+              ],
+              [
+                "4",
+                "0"
+              ]
+            ],
+            "owner_net_receipts": [
+              "4",
+              "1"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "1",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 0
+          },
+          {
+            "id": "resident_1",
+            "origin": 1,
+            "utility": [
+              [
+                "4",
+                "0"
+              ],
+              [
+                "4",
+                "0"
+              ]
+            ],
+            "owner_net_receipts": [
+              "1",
+              "4"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "1",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 1
+          }
+        ],
+        "policies": [
+          "XR",
+          "RX",
+          "XR",
+          "RX"
+        ],
+        "admission_slots": [
+          0,
+          0
+        ],
+        "extraction_gains": [
+          "3",
+          "3"
+        ],
+        "exposures": [
+          "1",
+          "1"
+        ],
+        "policy_biases": [
+          "0",
+          "0"
+        ],
+        "owner_discounts": [
+          "1",
+          "1"
+        ]
+      },
+      "input_sha256": "982fc5affadcfd8bc94fe729626e935f7dac5b5dd7a57594bf5ebb57e2658d79",
+      "history": [
+        {
+          "period": 1,
+          "policy": "XR",
+          "locations_before": {
+            "resident_0": 0,
+            "resident_1": 1
+          },
+          "liquid_resources_before": {
+            "resident_0": "1",
+            "resident_1": "1"
+          },
+          "wants_to_move_to": [
+            [],
+            [
+              "resident_0"
+            ]
+          ],
+          "unaffordable_to": [
+            [],
+            []
+          ],
+          "departure_blocked_to": [
+            [],
+            []
+          ],
+          "admission_blocked_to": [
+            [],
+            []
+          ],
+          "eligible_to_move_to": [
+            [],
+            [
+              "resident_0"
+            ]
+          ],
+          "admitted_to": [
+            [],
+            []
+          ],
+          "rejected_eligible_to": [
+            [],
+            [
+              "resident_0"
+            ]
+          ],
+          "unused_admission_slots": [
+            0,
+            0
+          ],
+          "final_jurisdiction": {
+            "resident_0": 0,
+            "resident_1": 1
+          },
+          "final_population": [
+            1,
+            1
+          ],
+          "resident_moving_costs": {
+            "resident_0": "0",
+            "resident_1": "0"
+          },
+          "remaining_liquid_resources": {
+            "resident_0": "1",
+            "resident_1": "1"
+          },
+          "cumulative_moving_costs": {
+            "resident_0": "0",
+            "resident_1": "0"
+          },
+          "cumulative_move_counts": {
+            "resident_0": 0,
+            "resident_1": 0
+          },
+          "resident_net_utilities": {
+            "resident_0": "0",
+            "resident_1": "4"
+          },
+          "cumulative_resident_net_utilities": {
+            "resident_0": "0",
+            "resident_1": "4"
+          },
+          "owner_net_receipts": [
+            "4",
+            "4"
+          ],
+          "immediate_extraction_gains": [
+            "3",
+            "0"
+          ],
+          "private_policy_increments": [
+            "0",
+            "0"
+          ],
+          "owner_payoffs": [
+            "7",
+            "4"
+          ],
+          "owner_discount_factors": [
+            "1",
+            "1"
+          ],
+          "discounted_owner_payoffs": [
+            "7",
+            "4"
+          ],
+          "cumulative_owner_payoffs": [
+            "7",
+            "4"
+          ],
+          "cumulative_discounted_owner_payoffs": [
+            "7",
+            "4"
+          ]
+        },
+        {
+          "period": 2,
+          "policy": "RX",
+          "locations_before": {
+            "resident_0": 0,
+            "resident_1": 1
+          },
+          "liquid_resources_before": {
+            "resident_0": "1",
+            "resident_1": "1"
+          },
+          "wants_to_move_to": [
+            [
+              "resident_1"
+            ],
+            []
+          ],
+          "unaffordable_to": [
+            [],
+            []
+          ],
+          "departure_blocked_to": [
+            [],
+            []
+          ],
+          "admission_blocked_to": [
+            [],
+            []
+          ],
+          "eligible_to_move_to": [
+            [
+              "resident_1"
+            ],
+            []
+          ],
+          "admitted_to": [
+            [],
+            []
+          ],
+          "rejected_eligible_to": [
+            [
+              "resident_1"
+            ],
+            []
+          ],
+          "unused_admission_slots": [
+            0,
+            0
+          ],
+          "final_jurisdiction": {
+            "resident_0": 0,
+            "resident_1": 1
+          },
+          "final_population": [
+            1,
+            1
+          ],
+          "resident_moving_costs": {
+            "resident_0": "0",
+            "resident_1": "0"
+          },
+          "remaining_liquid_resources": {
+            "resident_0": "1",
+            "resident_1": "1"
+          },
+          "cumulative_moving_costs": {
+            "resident_0": "0",
+            "resident_1": "0"
+          },
+          "cumulative_move_counts": {
+            "resident_0": 0,
+            "resident_1": 0
+          },
+          "resident_net_utilities": {
+            "resident_0": "4",
+            "resident_1": "0"
+          },
+          "cumulative_resident_net_utilities": {
+            "resident_0": "4",
+            "resident_1": "4"
+          },
+          "owner_net_receipts": [
+            "4",
+            "4"
+          ],
+          "immediate_extraction_gains": [
+            "0",
+            "3"
+          ],
+          "private_policy_increments": [
+            "0",
+            "0"
+          ],
+          "owner_payoffs": [
+            "4",
+            "7"
+          ],
+          "owner_discount_factors": [
+            "1",
+            "1"
+          ],
+          "discounted_owner_payoffs": [
+            "4",
+            "7"
+          ],
+          "cumulative_owner_payoffs": [
+            "11",
+            "11"
+          ],
+          "cumulative_discounted_owner_payoffs": [
+            "11",
+            "11"
+          ]
+        },
+        {
+          "period": 3,
+          "policy": "XR",
+          "locations_before": {
+            "resident_0": 0,
+            "resident_1": 1
+          },
+          "liquid_resources_before": {
+            "resident_0": "1",
+            "resident_1": "1"
+          },
+          "wants_to_move_to": [
+            [],
+            [
+              "resident_0"
+            ]
+          ],
+          "unaffordable_to": [
+            [],
+            []
+          ],
+          "departure_blocked_to": [
+            [],
+            []
+          ],
+          "admission_blocked_to": [
+            [],
+            []
+          ],
+          "eligible_to_move_to": [
+            [],
+            [
+              "resident_0"
+            ]
+          ],
+          "admitted_to": [
+            [],
+            []
+          ],
+          "rejected_eligible_to": [
+            [],
+            [
+              "resident_0"
+            ]
+          ],
+          "unused_admission_slots": [
+            0,
+            0
+          ],
+          "final_jurisdiction": {
+            "resident_0": 0,
+            "resident_1": 1
+          },
+          "final_population": [
+            1,
+            1
+          ],
+          "resident_moving_costs": {
+            "resident_0": "0",
+            "resident_1": "0"
+          },
+          "remaining_liquid_resources": {
+            "resident_0": "1",
+            "resident_1": "1"
+          },
+          "cumulative_moving_costs": {
+            "resident_0": "0",
+            "resident_1": "0"
+          },
+          "cumulative_move_counts": {
+            "resident_0": 0,
+            "resident_1": 0
+          },
+          "resident_net_utilities": {
+            "resident_0": "0",
+            "resident_1": "4"
+          },
+          "cumulative_resident_net_utilities": {
+            "resident_0": "4",
+            "resident_1": "8"
+          },
+          "owner_net_receipts": [
+            "4",
+            "4"
+          ],
+          "immediate_extraction_gains": [
+            "3",
+            "0"
+          ],
+          "private_policy_increments": [
+            "0",
+            "0"
+          ],
+          "owner_payoffs": [
+            "7",
+            "4"
+          ],
+          "owner_discount_factors": [
+            "1",
+            "1"
+          ],
+          "discounted_owner_payoffs": [
+            "7",
+            "4"
+          ],
+          "cumulative_owner_payoffs": [
+            "18",
+            "15"
+          ],
+          "cumulative_discounted_owner_payoffs": [
+            "18",
+            "15"
+          ]
+        },
+        {
+          "period": 4,
+          "policy": "RX",
+          "locations_before": {
+            "resident_0": 0,
+            "resident_1": 1
+          },
+          "liquid_resources_before": {
+            "resident_0": "1",
+            "resident_1": "1"
+          },
+          "wants_to_move_to": [
+            [
+              "resident_1"
+            ],
+            []
+          ],
+          "unaffordable_to": [
+            [],
+            []
+          ],
+          "departure_blocked_to": [
+            [],
+            []
+          ],
+          "admission_blocked_to": [
+            [],
+            []
+          ],
+          "eligible_to_move_to": [
+            [
+              "resident_1"
+            ],
+            []
+          ],
+          "admitted_to": [
+            [],
+            []
+          ],
+          "rejected_eligible_to": [
+            [
+              "resident_1"
+            ],
+            []
+          ],
+          "unused_admission_slots": [
+            0,
+            0
+          ],
+          "final_jurisdiction": {
+            "resident_0": 0,
+            "resident_1": 1
+          },
+          "final_population": [
+            1,
+            1
+          ],
+          "resident_moving_costs": {
+            "resident_0": "0",
+            "resident_1": "0"
+          },
+          "remaining_liquid_resources": {
+            "resident_0": "1",
+            "resident_1": "1"
+          },
+          "cumulative_moving_costs": {
+            "resident_0": "0",
+            "resident_1": "0"
+          },
+          "cumulative_move_counts": {
+            "resident_0": 0,
+            "resident_1": 0
+          },
+          "resident_net_utilities": {
+            "resident_0": "4",
+            "resident_1": "0"
+          },
+          "cumulative_resident_net_utilities": {
+            "resident_0": "8",
+            "resident_1": "8"
+          },
+          "owner_net_receipts": [
+            "4",
+            "4"
+          ],
+          "immediate_extraction_gains": [
+            "0",
+            "3"
+          ],
+          "private_policy_increments": [
+            "0",
+            "0"
+          ],
+          "owner_payoffs": [
+            "4",
+            "7"
+          ],
+          "owner_discount_factors": [
+            "1",
+            "1"
+          ],
+          "discounted_owner_payoffs": [
+            "4",
+            "7"
+          ],
+          "cumulative_owner_payoffs": [
+            "22",
+            "22"
+          ],
+          "cumulative_discounted_owner_payoffs": [
+            "22",
+            "22"
+          ]
+        }
+      ],
+      "final_jurisdiction": {
+        "resident_0": 0,
+        "resident_1": 1
+      },
+      "final_population": [
+        1,
+        1
+      ],
+      "remaining_liquid_resources": {
+        "resident_0": "1",
+        "resident_1": "1"
+      },
+      "cumulative_moving_costs": {
+        "resident_0": "0",
+        "resident_1": "0"
+      },
+      "cumulative_move_counts": {
+        "resident_0": 0,
+        "resident_1": 0
+      },
+      "cumulative_resident_net_utilities": {
+        "resident_0": "8",
+        "resident_1": "8"
+      },
+      "cumulative_owner_payoffs": [
+        "22",
+        "22"
+      ],
+      "cumulative_discounted_owner_payoffs": [
+        "22",
+        "22"
+      ],
+      "assumptions": [
+        "Fixed identified residents; locations and liquid funds persist. No birth, death, arrival, replacement, income, borrowing or replenishment.",
+        "Each period observes a supplied policy pair, then myopic strict utility improvement, eligibility and fixed priority determine simultaneous moves. Ties stay.",
+        "Moving cost is paid only on admission, on every move including returns, in both the declared utility and liquidity units. These conversions are stipulated.",
+        "Gross inbound quotas renew each period, independent of departures. They are not occupancy caps; jurisdictions can become empty.",
+        "Eligibility flags concern each current origin and alternative destination in every period, including returns, rather than only the initial departure.",
+        "Owner net receipts are per-period destination-specific amounts after movement, not capital values or future PV. Gains from X are separate per-period enterprise increments even in an empty jurisdiction.",
+        "Exposure scales receipts and extraction; private bias is unscaled. Discounted sums use delta^(period-1), including an undiscounted first period at delta=0.",
+        "Resident utility sums use that same resident's stipulated intertemporally comparable period scale; no interpersonal sum or discount is imposed."
+      ],
+      "limitations": [
+        "Policy paths and recurring payoffs are supplied, not solved dynamic Nash behavior, commitment, optimal migration or equilibrium selection.",
+        "Resident myopia ignores future policy, depleted funds and future options; no optimizing household budget model is established.",
+        "Moving spending leaves the modeled resident balance; no recipient, economy-wide conservation, tax incidence, resident wage or fiscal balance is modeled.",
+        "No empirical data, measured preferences, calendar calibration, causal institutional ranking, new Lean theorem or integrated-engine refinement."
+      ],
+      "dynamic_equilibrium_solved": false,
+      "empirical_data_used": false,
+      "calendar_time_calibrated": false,
+      "whole_society_validated": false
+    },
+    "zero_moving_cost": {
+      "schema": "institutional-lab/bilateral-resident-dynamics/v1",
+      "inputs": {
+        "residents": [
+          {
+            "id": "resident_0",
+            "origin": 0,
+            "utility": [
+              [
+                "4",
+                "0"
+              ],
+              [
+                "4",
+                "0"
+              ]
+            ],
+            "owner_net_receipts": [
+              "4",
+              "1"
+            ],
+            "moving_cost": "0",
+            "liquid_resources": "0",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 0
+          },
+          {
+            "id": "resident_1",
+            "origin": 1,
+            "utility": [
+              [
+                "4",
+                "0"
+              ],
+              [
+                "4",
+                "0"
+              ]
+            ],
+            "owner_net_receipts": [
+              "1",
+              "4"
+            ],
+            "moving_cost": "0",
+            "liquid_resources": "0",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 1
+          }
+        ],
+        "policies": [
+          "XR",
+          "RX",
+          "XR",
+          "RX"
+        ],
+        "admission_slots": [
+          2,
+          2
+        ],
+        "extraction_gains": [
+          "3",
+          "3"
+        ],
+        "exposures": [
+          "1",
+          "1"
+        ],
+        "policy_biases": [
+          "0",
+          "0"
+        ],
+        "owner_discounts": [
+          "1",
+          "1"
+        ]
+      },
+      "input_sha256": "342f2e7dada195585fd739b2f8643ba96f8eae04bee41eaee594deba0d60745c",
+      "history": [
+        {
+          "period": 1,
+          "policy": "XR",
+          "locations_before": {
+            "resident_0": 0,
+            "resident_1": 1
+          },
+          "liquid_resources_before": {
+            "resident_0": "0",
+            "resident_1": "0"
+          },
+          "wants_to_move_to": [
+            [],
+            [
+              "resident_0"
+            ]
+          ],
+          "unaffordable_to": [
+            [],
+            []
+          ],
+          "departure_blocked_to": [
+            [],
+            []
+          ],
+          "admission_blocked_to": [
+            [],
+            []
+          ],
+          "eligible_to_move_to": [
+            [],
+            [
+              "resident_0"
+            ]
+          ],
+          "admitted_to": [
+            [],
+            [
+              "resident_0"
+            ]
+          ],
+          "rejected_eligible_to": [
+            [],
+            []
+          ],
+          "unused_admission_slots": [
+            2,
+            1
+          ],
+          "final_jurisdiction": {
+            "resident_0": 1,
+            "resident_1": 1
+          },
+          "final_population": [
+            0,
+            2
+          ],
+          "resident_moving_costs": {
+            "resident_0": "0",
+            "resident_1": "0"
+          },
+          "remaining_liquid_resources": {
+            "resident_0": "0",
+            "resident_1": "0"
+          },
+          "cumulative_moving_costs": {
+            "resident_0": "0",
+            "resident_1": "0"
+          },
+          "cumulative_move_counts": {
+            "resident_0": 1,
+            "resident_1": 0
+          },
+          "resident_net_utilities": {
+            "resident_0": "4",
+            "resident_1": "4"
+          },
+          "cumulative_resident_net_utilities": {
+            "resident_0": "4",
+            "resident_1": "4"
+          },
+          "owner_net_receipts": [
+            "0",
+            "5"
+          ],
+          "immediate_extraction_gains": [
+            "3",
+            "0"
+          ],
+          "private_policy_increments": [
+            "0",
+            "0"
+          ],
+          "owner_payoffs": [
+            "3",
+            "5"
+          ],
+          "owner_discount_factors": [
+            "1",
+            "1"
+          ],
+          "discounted_owner_payoffs": [
+            "3",
+            "5"
+          ],
+          "cumulative_owner_payoffs": [
+            "3",
+            "5"
+          ],
+          "cumulative_discounted_owner_payoffs": [
+            "3",
+            "5"
+          ]
+        },
+        {
+          "period": 2,
+          "policy": "RX",
+          "locations_before": {
+            "resident_0": 1,
+            "resident_1": 1
+          },
+          "liquid_resources_before": {
+            "resident_0": "0",
+            "resident_1": "0"
+          },
+          "wants_to_move_to": [
+            [
+              "resident_0",
+              "resident_1"
+            ],
+            []
+          ],
+          "unaffordable_to": [
+            [],
+            []
+          ],
+          "departure_blocked_to": [
+            [],
+            []
+          ],
+          "admission_blocked_to": [
+            [],
+            []
+          ],
+          "eligible_to_move_to": [
+            [
+              "resident_0",
+              "resident_1"
+            ],
+            []
+          ],
+          "admitted_to": [
+            [
+              "resident_0",
+              "resident_1"
+            ],
+            []
+          ],
+          "rejected_eligible_to": [
+            [],
+            []
+          ],
+          "unused_admission_slots": [
+            0,
+            2
+          ],
+          "final_jurisdiction": {
+            "resident_0": 0,
+            "resident_1": 0
+          },
+          "final_population": [
+            2,
+            0
+          ],
+          "resident_moving_costs": {
+            "resident_0": "0",
+            "resident_1": "0"
+          },
+          "remaining_liquid_resources": {
+            "resident_0": "0",
+            "resident_1": "0"
+          },
+          "cumulative_moving_costs": {
+            "resident_0": "0",
+            "resident_1": "0"
+          },
+          "cumulative_move_counts": {
+            "resident_0": 2,
+            "resident_1": 1
+          },
+          "resident_net_utilities": {
+            "resident_0": "4",
+            "resident_1": "4"
+          },
+          "cumulative_resident_net_utilities": {
+            "resident_0": "8",
+            "resident_1": "8"
+          },
+          "owner_net_receipts": [
+            "5",
+            "0"
+          ],
+          "immediate_extraction_gains": [
+            "0",
+            "3"
+          ],
+          "private_policy_increments": [
+            "0",
+            "0"
+          ],
+          "owner_payoffs": [
+            "5",
+            "3"
+          ],
+          "owner_discount_factors": [
+            "1",
+            "1"
+          ],
+          "discounted_owner_payoffs": [
+            "5",
+            "3"
+          ],
+          "cumulative_owner_payoffs": [
+            "8",
+            "8"
+          ],
+          "cumulative_discounted_owner_payoffs": [
+            "8",
+            "8"
+          ]
+        },
+        {
+          "period": 3,
+          "policy": "XR",
+          "locations_before": {
+            "resident_0": 0,
+            "resident_1": 0
+          },
+          "liquid_resources_before": {
+            "resident_0": "0",
+            "resident_1": "0"
+          },
+          "wants_to_move_to": [
+            [],
+            [
+              "resident_0",
+              "resident_1"
+            ]
+          ],
+          "unaffordable_to": [
+            [],
+            []
+          ],
+          "departure_blocked_to": [
+            [],
+            []
+          ],
+          "admission_blocked_to": [
+            [],
+            []
+          ],
+          "eligible_to_move_to": [
+            [],
+            [
+              "resident_0",
+              "resident_1"
+            ]
+          ],
+          "admitted_to": [
+            [],
+            [
+              "resident_0",
+              "resident_1"
+            ]
+          ],
+          "rejected_eligible_to": [
+            [],
+            []
+          ],
+          "unused_admission_slots": [
+            2,
+            0
+          ],
+          "final_jurisdiction": {
+            "resident_0": 1,
+            "resident_1": 1
+          },
+          "final_population": [
+            0,
+            2
+          ],
+          "resident_moving_costs": {
+            "resident_0": "0",
+            "resident_1": "0"
+          },
+          "remaining_liquid_resources": {
+            "resident_0": "0",
+            "resident_1": "0"
+          },
+          "cumulative_moving_costs": {
+            "resident_0": "0",
+            "resident_1": "0"
+          },
+          "cumulative_move_counts": {
+            "resident_0": 3,
+            "resident_1": 2
+          },
+          "resident_net_utilities": {
+            "resident_0": "4",
+            "resident_1": "4"
+          },
+          "cumulative_resident_net_utilities": {
+            "resident_0": "12",
+            "resident_1": "12"
+          },
+          "owner_net_receipts": [
+            "0",
+            "5"
+          ],
+          "immediate_extraction_gains": [
+            "3",
+            "0"
+          ],
+          "private_policy_increments": [
+            "0",
+            "0"
+          ],
+          "owner_payoffs": [
+            "3",
+            "5"
+          ],
+          "owner_discount_factors": [
+            "1",
+            "1"
+          ],
+          "discounted_owner_payoffs": [
+            "3",
+            "5"
+          ],
+          "cumulative_owner_payoffs": [
+            "11",
+            "13"
+          ],
+          "cumulative_discounted_owner_payoffs": [
+            "11",
+            "13"
+          ]
+        },
+        {
+          "period": 4,
+          "policy": "RX",
+          "locations_before": {
+            "resident_0": 1,
+            "resident_1": 1
+          },
+          "liquid_resources_before": {
+            "resident_0": "0",
+            "resident_1": "0"
+          },
+          "wants_to_move_to": [
+            [
+              "resident_0",
+              "resident_1"
+            ],
+            []
+          ],
+          "unaffordable_to": [
+            [],
+            []
+          ],
+          "departure_blocked_to": [
+            [],
+            []
+          ],
+          "admission_blocked_to": [
+            [],
+            []
+          ],
+          "eligible_to_move_to": [
+            [
+              "resident_0",
+              "resident_1"
+            ],
+            []
+          ],
+          "admitted_to": [
+            [
+              "resident_0",
+              "resident_1"
+            ],
+            []
+          ],
+          "rejected_eligible_to": [
+            [],
+            []
+          ],
+          "unused_admission_slots": [
+            0,
+            2
+          ],
+          "final_jurisdiction": {
+            "resident_0": 0,
+            "resident_1": 0
+          },
+          "final_population": [
+            2,
+            0
+          ],
+          "resident_moving_costs": {
+            "resident_0": "0",
+            "resident_1": "0"
+          },
+          "remaining_liquid_resources": {
+            "resident_0": "0",
+            "resident_1": "0"
+          },
+          "cumulative_moving_costs": {
+            "resident_0": "0",
+            "resident_1": "0"
+          },
+          "cumulative_move_counts": {
+            "resident_0": 4,
+            "resident_1": 3
+          },
+          "resident_net_utilities": {
+            "resident_0": "4",
+            "resident_1": "4"
+          },
+          "cumulative_resident_net_utilities": {
+            "resident_0": "16",
+            "resident_1": "16"
+          },
+          "owner_net_receipts": [
+            "5",
+            "0"
+          ],
+          "immediate_extraction_gains": [
+            "0",
+            "3"
+          ],
+          "private_policy_increments": [
+            "0",
+            "0"
+          ],
+          "owner_payoffs": [
+            "5",
+            "3"
+          ],
+          "owner_discount_factors": [
+            "1",
+            "1"
+          ],
+          "discounted_owner_payoffs": [
+            "5",
+            "3"
+          ],
+          "cumulative_owner_payoffs": [
+            "16",
+            "16"
+          ],
+          "cumulative_discounted_owner_payoffs": [
+            "16",
+            "16"
+          ]
+        }
+      ],
+      "final_jurisdiction": {
+        "resident_0": 0,
+        "resident_1": 0
+      },
+      "final_population": [
+        2,
+        0
+      ],
+      "remaining_liquid_resources": {
+        "resident_0": "0",
+        "resident_1": "0"
+      },
+      "cumulative_moving_costs": {
+        "resident_0": "0",
+        "resident_1": "0"
+      },
+      "cumulative_move_counts": {
+        "resident_0": 4,
+        "resident_1": 3
+      },
+      "cumulative_resident_net_utilities": {
+        "resident_0": "16",
+        "resident_1": "16"
+      },
+      "cumulative_owner_payoffs": [
+        "16",
+        "16"
+      ],
+      "cumulative_discounted_owner_payoffs": [
+        "16",
+        "16"
+      ],
+      "assumptions": [
+        "Fixed identified residents; locations and liquid funds persist. No birth, death, arrival, replacement, income, borrowing or replenishment.",
+        "Each period observes a supplied policy pair, then myopic strict utility improvement, eligibility and fixed priority determine simultaneous moves. Ties stay.",
+        "Moving cost is paid only on admission, on every move including returns, in both the declared utility and liquidity units. These conversions are stipulated.",
+        "Gross inbound quotas renew each period, independent of departures. They are not occupancy caps; jurisdictions can become empty.",
+        "Eligibility flags concern each current origin and alternative destination in every period, including returns, rather than only the initial departure.",
+        "Owner net receipts are per-period destination-specific amounts after movement, not capital values or future PV. Gains from X are separate per-period enterprise increments even in an empty jurisdiction.",
+        "Exposure scales receipts and extraction; private bias is unscaled. Discounted sums use delta^(period-1), including an undiscounted first period at delta=0.",
+        "Resident utility sums use that same resident's stipulated intertemporally comparable period scale; no interpersonal sum or discount is imposed."
+      ],
+      "limitations": [
+        "Policy paths and recurring payoffs are supplied, not solved dynamic Nash behavior, commitment, optimal migration or equilibrium selection.",
+        "Resident myopia ignores future policy, depleted funds and future options; no optimizing household budget model is established.",
+        "Moving spending leaves the modeled resident balance; no recipient, economy-wide conservation, tax incidence, resident wage or fiscal balance is modeled.",
+        "No empirical data, measured preferences, calendar calibration, causal institutional ranking, new Lean theorem or integrated-engine refinement."
+      ],
+      "dynamic_equilibrium_solved": false,
+      "empirical_data_used": false,
+      "calendar_time_calibrated": false,
+      "whole_society_validated": false
+    },
+    "signed_receipts_and_discount": {
+      "schema": "institutional-lab/bilateral-resident-dynamics/v1",
+      "inputs": {
+        "residents": [
+          {
+            "id": "resident_0",
+            "origin": 0,
+            "utility": [
+              [
+                "4",
+                "0"
+              ],
+              [
+                "4",
+                "0"
+              ]
+            ],
+            "owner_net_receipts": [
+              "-2",
+              "3"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "4",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 0
+          },
+          {
+            "id": "resident_1",
+            "origin": 1,
+            "utility": [
+              [
+                "4",
+                "0"
+              ],
+              [
+                "4",
+                "0"
+              ]
+            ],
+            "owner_net_receipts": [
+              "-2",
+              "3"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "4",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 1
+          }
+        ],
+        "policies": [
+          "XR",
+          "RX",
+          "XR",
+          "RX"
+        ],
+        "admission_slots": [
+          2,
+          2
+        ],
+        "extraction_gains": [
+          "3",
+          "3"
+        ],
+        "exposures": [
+          "1/2",
+          "0"
+        ],
+        "policy_biases": [
+          "-1",
+          "2"
+        ],
+        "owner_discounts": [
+          "1/2",
+          "0"
+        ]
+      },
+      "input_sha256": "87010ab498277419d3ccec19ed54386e9893506a6eac10531fb4750a70dca64d",
+      "history": [
+        {
+          "period": 1,
+          "policy": "XR",
+          "locations_before": {
+            "resident_0": 0,
+            "resident_1": 1
+          },
+          "liquid_resources_before": {
+            "resident_0": "4",
+            "resident_1": "4"
+          },
+          "wants_to_move_to": [
+            [],
+            [
+              "resident_0"
+            ]
+          ],
+          "unaffordable_to": [
+            [],
+            []
+          ],
+          "departure_blocked_to": [
+            [],
+            []
+          ],
+          "admission_blocked_to": [
+            [],
+            []
+          ],
+          "eligible_to_move_to": [
+            [],
+            [
+              "resident_0"
+            ]
+          ],
+          "admitted_to": [
+            [],
+            [
+              "resident_0"
+            ]
+          ],
+          "rejected_eligible_to": [
+            [],
+            []
+          ],
+          "unused_admission_slots": [
+            2,
+            1
+          ],
+          "final_jurisdiction": {
+            "resident_0": 1,
+            "resident_1": 1
+          },
+          "final_population": [
+            0,
+            2
+          ],
+          "resident_moving_costs": {
+            "resident_0": "1",
+            "resident_1": "0"
+          },
+          "remaining_liquid_resources": {
+            "resident_0": "3",
+            "resident_1": "4"
+          },
+          "cumulative_moving_costs": {
+            "resident_0": "1",
+            "resident_1": "0"
+          },
+          "cumulative_move_counts": {
+            "resident_0": 1,
+            "resident_1": 0
+          },
+          "resident_net_utilities": {
+            "resident_0": "3",
+            "resident_1": "4"
+          },
+          "cumulative_resident_net_utilities": {
+            "resident_0": "3",
+            "resident_1": "4"
+          },
+          "owner_net_receipts": [
+            "0",
+            "6"
+          ],
+          "immediate_extraction_gains": [
+            "3",
+            "0"
+          ],
+          "private_policy_increments": [
+            "-1",
+            "0"
+          ],
+          "owner_payoffs": [
+            "1/2",
+            "0"
+          ],
+          "owner_discount_factors": [
+            "1",
+            "1"
+          ],
+          "discounted_owner_payoffs": [
+            "1/2",
+            "0"
+          ],
+          "cumulative_owner_payoffs": [
+            "1/2",
+            "0"
+          ],
+          "cumulative_discounted_owner_payoffs": [
+            "1/2",
+            "0"
+          ]
+        },
+        {
+          "period": 2,
+          "policy": "RX",
+          "locations_before": {
+            "resident_0": 1,
+            "resident_1": 1
+          },
+          "liquid_resources_before": {
+            "resident_0": "3",
+            "resident_1": "4"
+          },
+          "wants_to_move_to": [
+            [
+              "resident_0",
+              "resident_1"
+            ],
+            []
+          ],
+          "unaffordable_to": [
+            [],
+            []
+          ],
+          "departure_blocked_to": [
+            [],
+            []
+          ],
+          "admission_blocked_to": [
+            [],
+            []
+          ],
+          "eligible_to_move_to": [
+            [
+              "resident_0",
+              "resident_1"
+            ],
+            []
+          ],
+          "admitted_to": [
+            [
+              "resident_0",
+              "resident_1"
+            ],
+            []
+          ],
+          "rejected_eligible_to": [
+            [],
+            []
+          ],
+          "unused_admission_slots": [
+            0,
+            2
+          ],
+          "final_jurisdiction": {
+            "resident_0": 0,
+            "resident_1": 0
+          },
+          "final_population": [
+            2,
+            0
+          ],
+          "resident_moving_costs": {
+            "resident_0": "1",
+            "resident_1": "1"
+          },
+          "remaining_liquid_resources": {
+            "resident_0": "2",
+            "resident_1": "3"
+          },
+          "cumulative_moving_costs": {
+            "resident_0": "2",
+            "resident_1": "1"
+          },
+          "cumulative_move_counts": {
+            "resident_0": 2,
+            "resident_1": 1
+          },
+          "resident_net_utilities": {
+            "resident_0": "3",
+            "resident_1": "3"
+          },
+          "cumulative_resident_net_utilities": {
+            "resident_0": "6",
+            "resident_1": "7"
+          },
+          "owner_net_receipts": [
+            "-4",
+            "0"
+          ],
+          "immediate_extraction_gains": [
+            "0",
+            "3"
+          ],
+          "private_policy_increments": [
+            "0",
+            "2"
+          ],
+          "owner_payoffs": [
+            "-2",
+            "2"
+          ],
+          "owner_discount_factors": [
+            "1/2",
+            "0"
+          ],
+          "discounted_owner_payoffs": [
+            "-1",
+            "0"
+          ],
+          "cumulative_owner_payoffs": [
+            "-3/2",
+            "2"
+          ],
+          "cumulative_discounted_owner_payoffs": [
+            "-1/2",
+            "0"
+          ]
+        },
+        {
+          "period": 3,
+          "policy": "XR",
+          "locations_before": {
+            "resident_0": 0,
+            "resident_1": 0
+          },
+          "liquid_resources_before": {
+            "resident_0": "2",
+            "resident_1": "3"
+          },
+          "wants_to_move_to": [
+            [],
+            [
+              "resident_0",
+              "resident_1"
+            ]
+          ],
+          "unaffordable_to": [
+            [],
+            []
+          ],
+          "departure_blocked_to": [
+            [],
+            []
+          ],
+          "admission_blocked_to": [
+            [],
+            []
+          ],
+          "eligible_to_move_to": [
+            [],
+            [
+              "resident_0",
+              "resident_1"
+            ]
+          ],
+          "admitted_to": [
+            [],
+            [
+              "resident_0",
+              "resident_1"
+            ]
+          ],
+          "rejected_eligible_to": [
+            [],
+            []
+          ],
+          "unused_admission_slots": [
+            2,
+            0
+          ],
+          "final_jurisdiction": {
+            "resident_0": 1,
+            "resident_1": 1
+          },
+          "final_population": [
+            0,
+            2
+          ],
+          "resident_moving_costs": {
+            "resident_0": "1",
+            "resident_1": "1"
+          },
+          "remaining_liquid_resources": {
+            "resident_0": "1",
+            "resident_1": "2"
+          },
+          "cumulative_moving_costs": {
+            "resident_0": "3",
+            "resident_1": "2"
+          },
+          "cumulative_move_counts": {
+            "resident_0": 3,
+            "resident_1": 2
+          },
+          "resident_net_utilities": {
+            "resident_0": "3",
+            "resident_1": "3"
+          },
+          "cumulative_resident_net_utilities": {
+            "resident_0": "9",
+            "resident_1": "10"
+          },
+          "owner_net_receipts": [
+            "0",
+            "6"
+          ],
+          "immediate_extraction_gains": [
+            "3",
+            "0"
+          ],
+          "private_policy_increments": [
+            "-1",
+            "0"
+          ],
+          "owner_payoffs": [
+            "1/2",
+            "0"
+          ],
+          "owner_discount_factors": [
+            "1/4",
+            "0"
+          ],
+          "discounted_owner_payoffs": [
+            "1/8",
+            "0"
+          ],
+          "cumulative_owner_payoffs": [
+            "-1",
+            "2"
+          ],
+          "cumulative_discounted_owner_payoffs": [
+            "-3/8",
+            "0"
+          ]
+        },
+        {
+          "period": 4,
+          "policy": "RX",
+          "locations_before": {
+            "resident_0": 1,
+            "resident_1": 1
+          },
+          "liquid_resources_before": {
+            "resident_0": "1",
+            "resident_1": "2"
+          },
+          "wants_to_move_to": [
+            [
+              "resident_0",
+              "resident_1"
+            ],
+            []
+          ],
+          "unaffordable_to": [
+            [],
+            []
+          ],
+          "departure_blocked_to": [
+            [],
+            []
+          ],
+          "admission_blocked_to": [
+            [],
+            []
+          ],
+          "eligible_to_move_to": [
+            [
+              "resident_0",
+              "resident_1"
+            ],
+            []
+          ],
+          "admitted_to": [
+            [
+              "resident_0",
+              "resident_1"
+            ],
+            []
+          ],
+          "rejected_eligible_to": [
+            [],
+            []
+          ],
+          "unused_admission_slots": [
+            0,
+            2
+          ],
+          "final_jurisdiction": {
+            "resident_0": 0,
+            "resident_1": 0
+          },
+          "final_population": [
+            2,
+            0
+          ],
+          "resident_moving_costs": {
+            "resident_0": "1",
+            "resident_1": "1"
+          },
+          "remaining_liquid_resources": {
+            "resident_0": "0",
+            "resident_1": "1"
+          },
+          "cumulative_moving_costs": {
+            "resident_0": "4",
+            "resident_1": "3"
+          },
+          "cumulative_move_counts": {
+            "resident_0": 4,
+            "resident_1": 3
+          },
+          "resident_net_utilities": {
+            "resident_0": "3",
+            "resident_1": "3"
+          },
+          "cumulative_resident_net_utilities": {
+            "resident_0": "12",
+            "resident_1": "13"
+          },
+          "owner_net_receipts": [
+            "-4",
+            "0"
+          ],
+          "immediate_extraction_gains": [
+            "0",
+            "3"
+          ],
+          "private_policy_increments": [
+            "0",
+            "2"
+          ],
+          "owner_payoffs": [
+            "-2",
+            "2"
+          ],
+          "owner_discount_factors": [
+            "1/8",
+            "0"
+          ],
+          "discounted_owner_payoffs": [
+            "-1/4",
+            "0"
+          ],
+          "cumulative_owner_payoffs": [
+            "-3",
+            "4"
+          ],
+          "cumulative_discounted_owner_payoffs": [
+            "-5/8",
+            "0"
+          ]
+        }
+      ],
+      "final_jurisdiction": {
+        "resident_0": 0,
+        "resident_1": 0
+      },
+      "final_population": [
+        2,
+        0
+      ],
+      "remaining_liquid_resources": {
+        "resident_0": "0",
+        "resident_1": "1"
+      },
+      "cumulative_moving_costs": {
+        "resident_0": "4",
+        "resident_1": "3"
+      },
+      "cumulative_move_counts": {
+        "resident_0": 4,
+        "resident_1": 3
+      },
+      "cumulative_resident_net_utilities": {
+        "resident_0": "12",
+        "resident_1": "13"
+      },
+      "cumulative_owner_payoffs": [
+        "-3",
+        "4"
+      ],
+      "cumulative_discounted_owner_payoffs": [
+        "-5/8",
+        "0"
+      ],
+      "assumptions": [
+        "Fixed identified residents; locations and liquid funds persist. No birth, death, arrival, replacement, income, borrowing or replenishment.",
+        "Each period observes a supplied policy pair, then myopic strict utility improvement, eligibility and fixed priority determine simultaneous moves. Ties stay.",
+        "Moving cost is paid only on admission, on every move including returns, in both the declared utility and liquidity units. These conversions are stipulated.",
+        "Gross inbound quotas renew each period, independent of departures. They are not occupancy caps; jurisdictions can become empty.",
+        "Eligibility flags concern each current origin and alternative destination in every period, including returns, rather than only the initial departure.",
+        "Owner net receipts are per-period destination-specific amounts after movement, not capital values or future PV. Gains from X are separate per-period enterprise increments even in an empty jurisdiction.",
+        "Exposure scales receipts and extraction; private bias is unscaled. Discounted sums use delta^(period-1), including an undiscounted first period at delta=0.",
+        "Resident utility sums use that same resident's stipulated intertemporally comparable period scale; no interpersonal sum or discount is imposed."
+      ],
+      "limitations": [
+        "Policy paths and recurring payoffs are supplied, not solved dynamic Nash behavior, commitment, optimal migration or equilibrium selection.",
+        "Resident myopia ignores future policy, depleted funds and future options; no optimizing household budget model is established.",
+        "Moving spending leaves the modeled resident balance; no recipient, economy-wide conservation, tax incidence, resident wage or fiscal balance is modeled.",
+        "No empirical data, measured preferences, calendar calibration, causal institutional ranking, new Lean theorem or integrated-engine refinement."
+      ],
+      "dynamic_equilibrium_solved": false,
+      "empirical_data_used": false,
+      "calendar_time_calibrated": false,
+      "whole_society_validated": false
+    },
+    "empty_initial_jurisdiction": {
+      "schema": "institutional-lab/bilateral-resident-dynamics/v1",
+      "inputs": {
+        "residents": [
+          {
+            "id": "resident_0",
+            "origin": 0,
+            "utility": [
+              [
+                "4",
+                "0"
+              ],
+              [
+                "4",
+                "0"
+              ]
+            ],
+            "owner_net_receipts": [
+              "4",
+              "1"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "1",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 0
+          }
+        ],
+        "policies": [
+          "XR",
+          "RR",
+          "RX"
+        ],
+        "admission_slots": [
+          2,
+          2
+        ],
+        "extraction_gains": [
+          "3",
+          "3"
+        ],
+        "exposures": [
+          "1",
+          "1"
+        ],
+        "policy_biases": [
+          "0",
+          "0"
+        ],
+        "owner_discounts": [
+          "1",
+          "1"
+        ]
+      },
+      "input_sha256": "6b2c6158393f78a67f5be3ae9a0ee21aa68b68b8cfe6fd34d783b95679e8442f",
+      "history": [
+        {
+          "period": 1,
+          "policy": "XR",
+          "locations_before": {
+            "resident_0": 0
+          },
+          "liquid_resources_before": {
+            "resident_0": "1"
+          },
+          "wants_to_move_to": [
+            [],
+            [
+              "resident_0"
+            ]
+          ],
+          "unaffordable_to": [
+            [],
+            []
+          ],
+          "departure_blocked_to": [
+            [],
+            []
+          ],
+          "admission_blocked_to": [
+            [],
+            []
+          ],
+          "eligible_to_move_to": [
+            [],
+            [
+              "resident_0"
+            ]
+          ],
+          "admitted_to": [
+            [],
+            [
+              "resident_0"
+            ]
+          ],
+          "rejected_eligible_to": [
+            [],
+            []
+          ],
+          "unused_admission_slots": [
+            2,
+            1
+          ],
+          "final_jurisdiction": {
+            "resident_0": 1
+          },
+          "final_population": [
+            0,
+            1
+          ],
+          "resident_moving_costs": {
+            "resident_0": "1"
+          },
+          "remaining_liquid_resources": {
+            "resident_0": "0"
+          },
+          "cumulative_moving_costs": {
+            "resident_0": "1"
+          },
+          "cumulative_move_counts": {
+            "resident_0": 1
+          },
+          "resident_net_utilities": {
+            "resident_0": "3"
+          },
+          "cumulative_resident_net_utilities": {
+            "resident_0": "3"
+          },
+          "owner_net_receipts": [
+            "0",
+            "1"
+          ],
+          "immediate_extraction_gains": [
+            "3",
+            "0"
+          ],
+          "private_policy_increments": [
+            "0",
+            "0"
+          ],
+          "owner_payoffs": [
+            "3",
+            "1"
+          ],
+          "owner_discount_factors": [
+            "1",
+            "1"
+          ],
+          "discounted_owner_payoffs": [
+            "3",
+            "1"
+          ],
+          "cumulative_owner_payoffs": [
+            "3",
+            "1"
+          ],
+          "cumulative_discounted_owner_payoffs": [
+            "3",
+            "1"
+          ]
+        },
+        {
+          "period": 2,
+          "policy": "RR",
+          "locations_before": {
+            "resident_0": 1
+          },
+          "liquid_resources_before": {
+            "resident_0": "0"
+          },
+          "wants_to_move_to": [
+            [],
+            []
+          ],
+          "unaffordable_to": [
+            [],
+            []
+          ],
+          "departure_blocked_to": [
+            [],
+            []
+          ],
+          "admission_blocked_to": [
+            [],
+            []
+          ],
+          "eligible_to_move_to": [
+            [],
+            []
+          ],
+          "admitted_to": [
+            [],
+            []
+          ],
+          "rejected_eligible_to": [
+            [],
+            []
+          ],
+          "unused_admission_slots": [
+            2,
+            2
+          ],
+          "final_jurisdiction": {
+            "resident_0": 1
+          },
+          "final_population": [
+            0,
+            1
+          ],
+          "resident_moving_costs": {
+            "resident_0": "0"
+          },
+          "remaining_liquid_resources": {
+            "resident_0": "0"
+          },
+          "cumulative_moving_costs": {
+            "resident_0": "1"
+          },
+          "cumulative_move_counts": {
+            "resident_0": 1
+          },
+          "resident_net_utilities": {
+            "resident_0": "4"
+          },
+          "cumulative_resident_net_utilities": {
+            "resident_0": "7"
+          },
+          "owner_net_receipts": [
+            "0",
+            "1"
+          ],
+          "immediate_extraction_gains": [
+            "0",
+            "0"
+          ],
+          "private_policy_increments": [
+            "0",
+            "0"
+          ],
+          "owner_payoffs": [
+            "0",
+            "1"
+          ],
+          "owner_discount_factors": [
+            "1",
+            "1"
+          ],
+          "discounted_owner_payoffs": [
+            "0",
+            "1"
+          ],
+          "cumulative_owner_payoffs": [
+            "3",
+            "2"
+          ],
+          "cumulative_discounted_owner_payoffs": [
+            "3",
+            "2"
+          ]
+        },
+        {
+          "period": 3,
+          "policy": "RX",
+          "locations_before": {
+            "resident_0": 1
+          },
+          "liquid_resources_before": {
+            "resident_0": "0"
+          },
+          "wants_to_move_to": [
+            [
+              "resident_0"
+            ],
+            []
+          ],
+          "unaffordable_to": [
+            [
+              "resident_0"
+            ],
+            []
+          ],
+          "departure_blocked_to": [
+            [],
+            []
+          ],
+          "admission_blocked_to": [
+            [],
+            []
+          ],
+          "eligible_to_move_to": [
+            [],
+            []
+          ],
+          "admitted_to": [
+            [],
+            []
+          ],
+          "rejected_eligible_to": [
+            [],
+            []
+          ],
+          "unused_admission_slots": [
+            2,
+            2
+          ],
+          "final_jurisdiction": {
+            "resident_0": 1
+          },
+          "final_population": [
+            0,
+            1
+          ],
+          "resident_moving_costs": {
+            "resident_0": "0"
+          },
+          "remaining_liquid_resources": {
+            "resident_0": "0"
+          },
+          "cumulative_moving_costs": {
+            "resident_0": "1"
+          },
+          "cumulative_move_counts": {
+            "resident_0": 1
+          },
+          "resident_net_utilities": {
+            "resident_0": "0"
+          },
+          "cumulative_resident_net_utilities": {
+            "resident_0": "7"
+          },
+          "owner_net_receipts": [
+            "0",
+            "1"
+          ],
+          "immediate_extraction_gains": [
+            "0",
+            "3"
+          ],
+          "private_policy_increments": [
+            "0",
+            "0"
+          ],
+          "owner_payoffs": [
+            "0",
+            "4"
+          ],
+          "owner_discount_factors": [
+            "1",
+            "1"
+          ],
+          "discounted_owner_payoffs": [
+            "0",
+            "4"
+          ],
+          "cumulative_owner_payoffs": [
+            "3",
+            "6"
+          ],
+          "cumulative_discounted_owner_payoffs": [
+            "3",
+            "6"
+          ]
+        }
+      ],
+      "final_jurisdiction": {
+        "resident_0": 1
+      },
+      "final_population": [
+        0,
+        1
+      ],
+      "remaining_liquid_resources": {
+        "resident_0": "0"
+      },
+      "cumulative_moving_costs": {
+        "resident_0": "1"
+      },
+      "cumulative_move_counts": {
+        "resident_0": 1
+      },
+      "cumulative_resident_net_utilities": {
+        "resident_0": "7"
+      },
+      "cumulative_owner_payoffs": [
+        "3",
+        "6"
+      ],
+      "cumulative_discounted_owner_payoffs": [
+        "3",
+        "6"
+      ],
+      "assumptions": [
+        "Fixed identified residents; locations and liquid funds persist. No birth, death, arrival, replacement, income, borrowing or replenishment.",
+        "Each period observes a supplied policy pair, then myopic strict utility improvement, eligibility and fixed priority determine simultaneous moves. Ties stay.",
+        "Moving cost is paid only on admission, on every move including returns, in both the declared utility and liquidity units. These conversions are stipulated.",
+        "Gross inbound quotas renew each period, independent of departures. They are not occupancy caps; jurisdictions can become empty.",
+        "Eligibility flags concern each current origin and alternative destination in every period, including returns, rather than only the initial departure.",
+        "Owner net receipts are per-period destination-specific amounts after movement, not capital values or future PV. Gains from X are separate per-period enterprise increments even in an empty jurisdiction.",
+        "Exposure scales receipts and extraction; private bias is unscaled. Discounted sums use delta^(period-1), including an undiscounted first period at delta=0.",
+        "Resident utility sums use that same resident's stipulated intertemporally comparable period scale; no interpersonal sum or discount is imposed."
+      ],
+      "limitations": [
+        "Policy paths and recurring payoffs are supplied, not solved dynamic Nash behavior, commitment, optimal migration or equilibrium selection.",
+        "Resident myopia ignores future policy, depleted funds and future options; no optimizing household budget model is established.",
+        "Moving spending leaves the modeled resident balance; no recipient, economy-wide conservation, tax incidence, resident wage or fiscal balance is modeled.",
+        "No empirical data, measured preferences, calendar calibration, causal institutional ranking, new Lean theorem or integrated-engine refinement."
+      ],
+      "dynamic_equilibrium_solved": false,
+      "empirical_data_used": false,
+      "calendar_time_calibrated": false,
+      "whole_society_validated": false
+    },
+    "no_periods": {
+      "schema": "institutional-lab/bilateral-resident-dynamics/v1",
+      "inputs": {
+        "residents": [
+          {
+            "id": "resident_0",
+            "origin": 0,
+            "utility": [
+              [
+                "4",
+                "0"
+              ],
+              [
+                "4",
+                "0"
+              ]
+            ],
+            "owner_net_receipts": [
+              "4",
+              "1"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "1",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 0
+          },
+          {
+            "id": "resident_1",
+            "origin": 1,
+            "utility": [
+              [
+                "4",
+                "0"
+              ],
+              [
+                "4",
+                "0"
+              ]
+            ],
+            "owner_net_receipts": [
+              "1",
+              "4"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "1",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 1
+          }
+        ],
+        "policies": [],
+        "admission_slots": [
+          2,
+          2
+        ],
+        "extraction_gains": [
+          "3",
+          "3"
+        ],
+        "exposures": [
+          "1",
+          "1"
+        ],
+        "policy_biases": [
+          "0",
+          "0"
+        ],
+        "owner_discounts": [
+          "1",
+          "1"
+        ]
+      },
+      "input_sha256": "3b3cebb0aa41a63aa36628a43968eca03d7b7f75900ffb15a47fa956a46f8457",
+      "history": [],
+      "final_jurisdiction": {
+        "resident_0": 0,
+        "resident_1": 1
+      },
+      "final_population": [
+        1,
+        1
+      ],
+      "remaining_liquid_resources": {
+        "resident_0": "1",
+        "resident_1": "1"
+      },
+      "cumulative_moving_costs": {
+        "resident_0": "0",
+        "resident_1": "0"
+      },
+      "cumulative_move_counts": {
+        "resident_0": 0,
+        "resident_1": 0
+      },
+      "cumulative_resident_net_utilities": {
+        "resident_0": "0",
+        "resident_1": "0"
+      },
+      "cumulative_owner_payoffs": [
+        "0",
+        "0"
+      ],
+      "cumulative_discounted_owner_payoffs": [
+        "0",
+        "0"
+      ],
+      "assumptions": [
+        "Fixed identified residents; locations and liquid funds persist. No birth, death, arrival, replacement, income, borrowing or replenishment.",
+        "Each period observes a supplied policy pair, then myopic strict utility improvement, eligibility and fixed priority determine simultaneous moves. Ties stay.",
+        "Moving cost is paid only on admission, on every move including returns, in both the declared utility and liquidity units. These conversions are stipulated.",
+        "Gross inbound quotas renew each period, independent of departures. They are not occupancy caps; jurisdictions can become empty.",
+        "Eligibility flags concern each current origin and alternative destination in every period, including returns, rather than only the initial departure.",
+        "Owner net receipts are per-period destination-specific amounts after movement, not capital values or future PV. Gains from X are separate per-period enterprise increments even in an empty jurisdiction.",
+        "Exposure scales receipts and extraction; private bias is unscaled. Discounted sums use delta^(period-1), including an undiscounted first period at delta=0.",
+        "Resident utility sums use that same resident's stipulated intertemporally comparable period scale; no interpersonal sum or discount is imposed."
+      ],
+      "limitations": [
+        "Policy paths and recurring payoffs are supplied, not solved dynamic Nash behavior, commitment, optimal migration or equilibrium selection.",
+        "Resident myopia ignores future policy, depleted funds and future options; no optimizing household budget model is established.",
+        "Moving spending leaves the modeled resident balance; no recipient, economy-wide conservation, tax incidence, resident wage or fiscal balance is modeled.",
+        "No empirical data, measured preferences, calendar calibration, causal institutional ranking, new Lean theorem or integrated-engine refinement."
+      ],
+      "dynamic_equilibrium_solved": false,
+      "empirical_data_used": false,
+      "calendar_time_calibrated": false,
+      "whole_society_validated": false
+    }
+  },
+  "empirical_data_used": false,
+  "preferences_estimated": false,
+  "dynamic_equilibrium_solved": false,
+  "causal_institutional_ranking_established": false,
+  "whole_society_validated": false,
+  "limitations": [
+    "Explicit paths are constructed examples, not selected equilibria, forecasts, measured migration or calibrated budget dynamics.",
+    "Finite funds can block later strictly preferred moves. Policy order and priority can change destinations under identical final policies.",
+    "Current receipts replace the one-shot future-PV input; no repeated receipt of existing capital values is assumed.",
+    "Fixed population identities persist without birth, death, household formation, employment, income or endogenous policy. No real-world ranking or new Lean theorem is established."
+  ]
+}
