@@ -14,6 +14,7 @@ from unittest.mock import patch
 from empirical.v22.evaluate import ROOT
 from empirical.v24.duration_calibration_diagnostic import (
     evaluate, main, mixture_compatibility, observational_equivalence_witness,
+    propagate_compatible_mix,
 )
 
 
@@ -145,6 +146,66 @@ class DurationCalibrationDiagnosticTests(unittest.TestCase):
         self.assertEqual(survival['B'] - survival['A'], p * epsilon)
         self.assertEqual(F(witness['two_step_survival_B_minus_A']), p * epsilon)
         self.assertGreater(p * epsilon, 0)
+
+    def test_dynamic_witness_enumerates_all_two_step_paths(self):
+        _, _, _, exposures, matrix = raw_source()
+        result = evaluate(ROOT / 'sources/monthly.csv')['observational_equivalence']
+        initial = [x / sum(exposures) for x in exposures]
+        second_by_case = {}
+        for label in ('A', 'B'):
+            case = result['cases'][label]
+            dynamic = case['dynamic_mixture']
+            schedules = [[[F(x) for x in row] for row in m]
+                         for m in case['compatibility']['age_matrices']]
+            joint = [[F(0)] * 3 for _ in range(3)]
+            second = [F(0)] * 3
+            for origin, age, first, last in product(range(3), range(2), range(3), range(3)):
+                mass = initial[origin] * F(1, 2) * schedules[age][origin][first]
+                next_age = age + 1 if first == origin else 0
+                joint[first][next_age] += mass * schedules[next_age][first][last]
+                second[last] += mass * schedules[next_age][first][last]
+            self.assertEqual(joint, [[F(x) for x in row] for row in dynamic['next_state_age_joint']])
+            self.assertEqual(second, list(map(F, dynamic['second_step_state_shares'])))
+            next_shares = [sum(row) for row in joint]
+            self.assertEqual(next_shares, list(map(F, dynamic['next_state_shares'])))
+            for state in range(3):
+                expected = [sum(joint[state][a] * schedules[a][state][d] for a in range(3)) /
+                            next_shares[state] for d in range(3)]
+                self.assertEqual(expected, list(map(F, dynamic['next_compatibility']['implied_matrix'][state])))
+            first = [sum(initial[i] * matrix[i][j] for i in range(3)) for j in range(3)]
+            repeated = [sum(first[i] * matrix[i][j] for i in range(3)) for j in range(3)]
+            self.assertEqual(next_shares, first)
+            self.assertEqual(repeated, list(map(F, dynamic['repeated_target_second_step_shares'])))
+            self.assertEqual([a-b for a,b in zip(second, repeated)],
+                             list(map(F, dynamic['second_step_share_residual'])))
+            second_by_case[label] = second
+        self.assertNotEqual(second_by_case['A'], second_by_case['B'])
+
+    def test_dynamic_mix_stationary_rows_and_zero_state_boundary(self):
+        m = ((F(1, 2), F(1, 4), F(1, 4)),) * 3
+        inputs = (m, (m, m, m), ((1, 0, 0), (0, 1, 0), (F(1, 2), F(1, 2), 0)),
+                  (F(1, 3),) * 3)
+        before = copy.deepcopy(inputs)
+        result = propagate_compatible_mix(*inputs)
+        self.assertTrue(result['next_compatibility']['exactly_matches_target'])
+        self.assertEqual(result['second_step_share_residual'], (0, 0, 0))
+        self.assertEqual(inputs, before)
+        # Valid bounded inputs can generate conditional rational weights whose
+        # numerators or denominators exceed the input budget after propagation.
+        primes = (2305843009213693951, 2305843009213693921, 2305843009213693907)
+        wide = tuple((F(1, x), F(1, x), 1-F(2, x)) for x in primes)
+        large = propagate_compatible_mix(wide, (wide,) * 3,
+                                         ((F(1, 2), F(1, 2), 0),) * 3,
+                                         (F(1, 3),) * 3)
+        self.assertTrue(large['next_compatibility']['exactly_matches_target'])
+        self.assertEqual(large['second_step_share_residual'], (0, 0, 0))
+        identity = ((1, 0, 0), (0, 1, 0), (0, 0, 1))
+        with self.assertRaises(ValueError):
+            propagate_compatible_mix(identity, (identity,) * 3, ((1, 0, 0),) * 3, (1, 0, 0))
+        with self.assertRaises(ValueError):
+            propagate_compatible_mix(m, (m,) * 3, ((0, 0, 1),) * 3, (F(1, 3),) * 3)
+        with self.assertRaises(ValueError):
+            propagate_compatible_mix(m, (m,) * 2, ((1, 0),) * 3, (F(1, 3),) * 3)
 
     def test_state_conditional_zero_weights_and_immutability(self):
         identity = [[1, 0, 0], [0, 1, 0], [0, 0, 1]]

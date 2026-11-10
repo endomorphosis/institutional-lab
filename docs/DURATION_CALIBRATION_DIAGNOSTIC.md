@@ -115,6 +115,37 @@ the other schedule.
 It is an algebraic row-mixture reconstruction, not a full data-generating model
 fitting the monthly sequence, observed stocks or stationarity.
 
+## Evolving the stipulated mix
+
+A further closed-model calculation gives both schedules the same initial state
+shares X/sum(X), solely as a convenient stipulated proxy. These are normalized
+pooled person-transition exposures, **not measured population stock shares**.
+Within every state the initial spell-age mix remains half at ages one and two.
+At each modeled transition a stayer ages by one; a switcher enters the new
+state at age one. No outside entry or exit is modeled. The first transition
+therefore matches the pooled P for either schedule, by construction.
+
+After that step, the model recomputes each conditional age mix using the mass
+actually in that origin state, then forms a new mixture of its age-specific
+rows. All three next-origin masses are positive in this example. The helper
+rejects a zero next-origin mass rather than assigning a spurious conditional
+row; it also requires exactly three supplied ages, zero initial age-three mass,
+and retains the existing 128-bit input limit, with a larger 12000-bit budget for derived age weights and state shares. The
+retained result stores the joint state-age masses, new conditional weights,
+rows and residuals, and second-step marginal shares. It also reports a
+hypothetical comparator that applies P twice to the same initial shares.
+
+For A and B, respectively, the next-origin U-row TV from P is approximately
+0.0321782 and 0.0528970; the E and N rows still match P in this construction.
+Relative to the repeated-P comparator, the modeled second-step U share differs
+by about +0.0007317 and -0.0012028 (probability units). These values depend on
+the stipulated starting shares and schedules, not a universal direction or
+an estimate of the true deviation. They show why a one-step mixture match alone
+does not guarantee dynamic agreement, but do not establish that the pooled
+2022–2023 row should match any particular subsequent month. No 2024 forecast
+validation or calibrated spell-age distribution is claimed. Tests independently
+enumerate all two-step paths, including returns.
+
 ## Reproduction and source protection
 
 Run from the repository root, choosing a new output path:
