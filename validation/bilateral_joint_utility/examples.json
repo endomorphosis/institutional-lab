@@ -1,0 +1,3696 @@
+{
+  "schema": "institutional-lab/bilateral-joint-utility-examples/v1",
+  "evaluation_role": "synthetic_conditional_model_examples_no_empirical_inputs",
+  "scenarios": {
+    "mixed_resident_continuation": {
+      "schema": "institutional-lab/bilateral-joint-utility/v1",
+      "inputs": {
+        "residents": [
+          {
+            "id": "a",
+            "origin": 1,
+            "utility": [
+              [
+                "2",
+                "0"
+              ],
+              [
+                "3",
+                "-2"
+              ]
+            ],
+            "owner_net_receipts": [
+              "2",
+              "1"
+            ],
+            "moving_cost": "2",
+            "liquid_resources": "4",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 0
+          },
+          {
+            "id": "b",
+            "origin": 1,
+            "utility": [
+              [
+                "5",
+                "3"
+              ],
+              [
+                "4",
+                "-1"
+              ]
+            ],
+            "owner_net_receipts": [
+              "-2",
+              "-3"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "4",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 1
+          }
+        ],
+        "admission_slots": [
+          1,
+          1
+        ],
+        "extraction_gains": [
+          "1",
+          "0"
+        ],
+        "exposures": [
+          "1",
+          "1"
+        ],
+        "policy_biases": [
+          "0",
+          "0"
+        ],
+        "owner_discounts": [
+          "1",
+          "1"
+        ],
+        "horizon": 3,
+        "resident_discount": "1",
+        "application_order": [
+          "SS",
+          "SA",
+          "AS",
+          "AA"
+        ],
+        "equilibrium_order": [
+          "RR",
+          "RX",
+          "XR",
+          "XX"
+        ]
+      },
+      "equilibrium_input_sha256": "a6a8ba5f4767d1ea25e6f50522195b9ec9e27a5cfc944108d31e82ee737824d3",
+      "resident_order": [
+        "a",
+        "b"
+      ],
+      "root": "s0",
+      "horizon": 3,
+      "tail_mass": "1/10",
+      "accumulated_utility_support_sizes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "joint_terminal_utility_distribution": [
+        {
+          "terminal_state": "s4",
+          "probability": "1",
+          "resident_discounted_utilities": [
+            "4",
+            "8"
+          ],
+          "jurisdictions": [
+            1,
+            0
+          ],
+          "liquid_resources": [
+            "4",
+            "3"
+          ]
+        }
+      ],
+      "terminal_state_probabilities": [
+        {
+          "state": "s4",
+          "probability": "1"
+        }
+      ],
+      "resident_utility_summaries": [
+        {
+          "distribution": [
+            {
+              "value": "4",
+              "probability": "1",
+              "cumulative_probability": "1"
+            }
+          ],
+          "mean": "4",
+          "variance": "0",
+          "minimum": "4",
+          "maximum": "4",
+          "lower_quantile": "4",
+          "lower_tail_mean": "4"
+        },
+        {
+          "distribution": [
+            {
+              "value": "8",
+              "probability": "1",
+              "cumulative_probability": "1"
+            }
+          ],
+          "mean": "8",
+          "variance": "0",
+          "minimum": "8",
+          "maximum": "8",
+          "lower_quantile": "8",
+          "lower_tail_mean": "8"
+        }
+      ],
+      "resident_utility_covariance": "0",
+      "reconciliation": {
+        "probability_conserved": true,
+        "resident_objectives": true,
+        "terminal_funds": true,
+        "terminal_locations": true
+      },
+      "interpretation": "Exact pathwise resident objectives under one selected finite-horizon equilibrium. Larger utility is preferred within each stipulated resident scale; no interpersonal comparison is supplied.",
+      "limitations": [
+        "Exactly two residents, at most four periods, fixed admission quotas and priorities, stipulated payoffs and the existing equilibrium selectors.",
+        "Resident discounting starts at exponent zero. Moving costs enter the realized net utility once per admission, as in the unchanged solver.",
+        "Lower quantiles use the smallest value whose cumulative probability reaches tail_mass. The lower-tail mean splits any boundary atom to average exactly that much probability.",
+        "Tail mass is an analyst-supplied descriptive choice, not an estimated confidence level or a risk preference used by the equilibrium solver.",
+        "Utility scales are person-specific. Covariance, means and tails are conditional model quantities, not an interpersonal welfare index or a fairness verdict.",
+        "No empirical data, calibrated uncertainty, full equilibrium correspondence, new Lean theorem or whole-society validation."
+      ],
+      "pathwise_utility_distribution": true,
+      "empirical_data_used": false,
+      "complete_dynamic_equilibrium_set": false,
+      "whole_society_validated": false
+    },
+    "strategic_scarcity": {
+      "schema": "institutional-lab/bilateral-joint-utility/v1",
+      "inputs": {
+        "residents": [
+          {
+            "id": "a",
+            "origin": 0,
+            "utility": [
+              [
+                "5",
+                "2"
+              ],
+              [
+                "2",
+                "1"
+              ]
+            ],
+            "owner_net_receipts": [
+              "3",
+              "4"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "3",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 0
+          },
+          {
+            "id": "b",
+            "origin": 0,
+            "utility": [
+              [
+                "2",
+                "-2"
+              ],
+              [
+                "5",
+                "3"
+              ]
+            ],
+            "owner_net_receipts": [
+              "5",
+              "0"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "3",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 1
+          }
+        ],
+        "admission_slots": [
+          1,
+          1
+        ],
+        "extraction_gains": [
+          "3",
+          "0"
+        ],
+        "exposures": [
+          "1",
+          "1"
+        ],
+        "policy_biases": [
+          "0",
+          "0"
+        ],
+        "owner_discounts": [
+          "1",
+          "1"
+        ],
+        "horizon": 2,
+        "resident_discount": "1",
+        "application_order": [
+          "SS",
+          "SA",
+          "AS",
+          "AA"
+        ],
+        "equilibrium_order": [
+          "RR",
+          "RX",
+          "XR",
+          "XX"
+        ]
+      },
+      "equilibrium_input_sha256": "8e6b96bfcea8d47e7bfe90d8b56b160b17c186bb979624f47f0a7df2d127eab5",
+      "resident_order": [
+        "a",
+        "b"
+      ],
+      "root": "s0",
+      "horizon": 2,
+      "tail_mass": "1/10",
+      "accumulated_utility_support_sizes": [
+        1,
+        1,
+        1
+      ],
+      "joint_terminal_utility_distribution": [
+        {
+          "terminal_state": "s11",
+          "probability": "1",
+          "resident_discounted_utilities": [
+            "5",
+            "2"
+          ],
+          "jurisdictions": [
+            0,
+            1
+          ],
+          "liquid_resources": [
+            "1",
+            "2"
+          ]
+        }
+      ],
+      "terminal_state_probabilities": [
+        {
+          "state": "s11",
+          "probability": "1"
+        }
+      ],
+      "resident_utility_summaries": [
+        {
+          "distribution": [
+            {
+              "value": "5",
+              "probability": "1",
+              "cumulative_probability": "1"
+            }
+          ],
+          "mean": "5",
+          "variance": "0",
+          "minimum": "5",
+          "maximum": "5",
+          "lower_quantile": "5",
+          "lower_tail_mean": "5"
+        },
+        {
+          "distribution": [
+            {
+              "value": "2",
+              "probability": "1",
+              "cumulative_probability": "1"
+            }
+          ],
+          "mean": "2",
+          "variance": "0",
+          "minimum": "2",
+          "maximum": "2",
+          "lower_quantile": "2",
+          "lower_tail_mean": "2"
+        }
+      ],
+      "resident_utility_covariance": "0",
+      "reconciliation": {
+        "probability_conserved": true,
+        "resident_objectives": true,
+        "terminal_funds": true,
+        "terminal_locations": true
+      },
+      "interpretation": "Exact pathwise resident objectives under one selected finite-horizon equilibrium. Larger utility is preferred within each stipulated resident scale; no interpersonal comparison is supplied.",
+      "limitations": [
+        "Exactly two residents, at most four periods, fixed admission quotas and priorities, stipulated payoffs and the existing equilibrium selectors.",
+        "Resident discounting starts at exponent zero. Moving costs enter the realized net utility once per admission, as in the unchanged solver.",
+        "Lower quantiles use the smallest value whose cumulative probability reaches tail_mass. The lower-tail mean splits any boundary atom to average exactly that much probability.",
+        "Tail mass is an analyst-supplied descriptive choice, not an estimated confidence level or a risk preference used by the equilibrium solver.",
+        "Utility scales are person-specific. Covariance, means and tails are conditional model quantities, not an interpersonal welfare index or a fairness verdict.",
+        "No empirical data, calibrated uncertainty, full equilibrium correspondence, new Lean theorem or whole-society validation."
+      ],
+      "pathwise_utility_distribution": true,
+      "empirical_data_used": false,
+      "complete_dynamic_equilibrium_set": false,
+      "whole_society_validated": false
+    },
+    "strategic_open": {
+      "schema": "institutional-lab/bilateral-joint-utility/v1",
+      "inputs": {
+        "residents": [
+          {
+            "id": "a",
+            "origin": 0,
+            "utility": [
+              [
+                "5",
+                "2"
+              ],
+              [
+                "2",
+                "1"
+              ]
+            ],
+            "owner_net_receipts": [
+              "3",
+              "4"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "3",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 0
+          },
+          {
+            "id": "b",
+            "origin": 0,
+            "utility": [
+              [
+                "2",
+                "-2"
+              ],
+              [
+                "5",
+                "3"
+              ]
+            ],
+            "owner_net_receipts": [
+              "5",
+              "0"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "3",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 1
+          }
+        ],
+        "admission_slots": [
+          2,
+          2
+        ],
+        "extraction_gains": [
+          "3",
+          "0"
+        ],
+        "exposures": [
+          "1",
+          "1"
+        ],
+        "policy_biases": [
+          "0",
+          "0"
+        ],
+        "owner_discounts": [
+          "1",
+          "1"
+        ],
+        "horizon": 2,
+        "resident_discount": "1",
+        "application_order": [
+          "SS",
+          "SA",
+          "AS",
+          "AA"
+        ],
+        "equilibrium_order": [
+          "RR",
+          "RX",
+          "XR",
+          "XX"
+        ]
+      },
+      "equilibrium_input_sha256": "2b9a2f41fae2c6c5ccee35e4cfad29e930fecc62dc7d681d198b2d16cbea6afc",
+      "resident_order": [
+        "a",
+        "b"
+      ],
+      "root": "s0",
+      "horizon": 2,
+      "tail_mass": "1/10",
+      "accumulated_utility_support_sizes": [
+        1,
+        1,
+        1
+      ],
+      "joint_terminal_utility_distribution": [
+        {
+          "terminal_state": "s3",
+          "probability": "1",
+          "resident_discounted_utilities": [
+            "7",
+            "9"
+          ],
+          "jurisdictions": [
+            0,
+            1
+          ],
+          "liquid_resources": [
+            "3",
+            "2"
+          ]
+        }
+      ],
+      "terminal_state_probabilities": [
+        {
+          "state": "s3",
+          "probability": "1"
+        }
+      ],
+      "resident_utility_summaries": [
+        {
+          "distribution": [
+            {
+              "value": "7",
+              "probability": "1",
+              "cumulative_probability": "1"
+            }
+          ],
+          "mean": "7",
+          "variance": "0",
+          "minimum": "7",
+          "maximum": "7",
+          "lower_quantile": "7",
+          "lower_tail_mean": "7"
+        },
+        {
+          "distribution": [
+            {
+              "value": "9",
+              "probability": "1",
+              "cumulative_probability": "1"
+            }
+          ],
+          "mean": "9",
+          "variance": "0",
+          "minimum": "9",
+          "maximum": "9",
+          "lower_quantile": "9",
+          "lower_tail_mean": "9"
+        }
+      ],
+      "resident_utility_covariance": "0",
+      "reconciliation": {
+        "probability_conserved": true,
+        "resident_objectives": true,
+        "terminal_funds": true,
+        "terminal_locations": true
+      },
+      "interpretation": "Exact pathwise resident objectives under one selected finite-horizon equilibrium. Larger utility is preferred within each stipulated resident scale; no interpersonal comparison is supplied.",
+      "limitations": [
+        "Exactly two residents, at most four periods, fixed admission quotas and priorities, stipulated payoffs and the existing equilibrium selectors.",
+        "Resident discounting starts at exponent zero. Moving costs enter the realized net utility once per admission, as in the unchanged solver.",
+        "Lower quantiles use the smallest value whose cumulative probability reaches tail_mass. The lower-tail mean splits any boundary atom to average exactly that much probability.",
+        "Tail mass is an analyst-supplied descriptive choice, not an estimated confidence level or a risk preference used by the equilibrium solver.",
+        "Utility scales are person-specific. Covariance, means and tails are conditional model quantities, not an interpersonal welfare index or a fairness verdict.",
+        "No empirical data, calibrated uncertainty, full equilibrium correspondence, new Lean theorem or whole-society validation."
+      ],
+      "pathwise_utility_distribution": true,
+      "empirical_data_used": false,
+      "complete_dynamic_equilibrium_set": false,
+      "whole_society_validated": false
+    },
+    "mixed_owners_scarce": {
+      "schema": "institutional-lab/bilateral-joint-utility/v1",
+      "inputs": {
+        "residents": [
+          {
+            "id": "a",
+            "origin": 0,
+            "utility": [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "2",
+                "-1"
+              ]
+            ],
+            "owner_net_receipts": [
+              "4",
+              "0"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "3",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 0
+          },
+          {
+            "id": "b",
+            "origin": 0,
+            "utility": [
+              [
+                "2",
+                "-1"
+              ],
+              [
+                "3",
+                "-2"
+              ]
+            ],
+            "owner_net_receipts": [
+              "2",
+              "4"
+            ],
+            "moving_cost": "0",
+            "liquid_resources": "3",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 1
+          }
+        ],
+        "admission_slots": [
+          1,
+          1
+        ],
+        "extraction_gains": [
+          "1",
+          "1"
+        ],
+        "exposures": [
+          "1",
+          "1"
+        ],
+        "policy_biases": [
+          "0",
+          "0"
+        ],
+        "owner_discounts": [
+          "1",
+          "1"
+        ],
+        "horizon": 2,
+        "resident_discount": "1",
+        "application_order": [
+          "SS",
+          "SA",
+          "AS",
+          "AA"
+        ],
+        "equilibrium_order": [
+          "RR",
+          "RX",
+          "XR",
+          "XX"
+        ]
+      },
+      "equilibrium_input_sha256": "2471749dac024bf0cd1d245a5242a8aa76d5067be0b822a804c78bbc36e0f4ca",
+      "resident_order": [
+        "a",
+        "b"
+      ],
+      "root": "s0",
+      "horizon": 2,
+      "tail_mass": "1/10",
+      "accumulated_utility_support_sizes": [
+        1,
+        4,
+        4
+      ],
+      "joint_terminal_utility_distribution": [
+        {
+          "terminal_state": "s2",
+          "probability": "5/56",
+          "resident_discounted_utilities": [
+            "0",
+            "1"
+          ],
+          "jurisdictions": [
+            0,
+            0
+          ],
+          "liquid_resources": [
+            "3",
+            "3"
+          ]
+        },
+        {
+          "terminal_state": "s6",
+          "probability": "1/28",
+          "resident_discounted_utilities": [
+            "1",
+            "1"
+          ],
+          "jurisdictions": [
+            1,
+            1
+          ],
+          "liquid_resources": [
+            "2",
+            "3"
+          ]
+        },
+        {
+          "terminal_state": "s6",
+          "probability": "1/4",
+          "resident_discounted_utilities": [
+            "3",
+            "2"
+          ],
+          "jurisdictions": [
+            1,
+            1
+          ],
+          "liquid_resources": [
+            "2",
+            "3"
+          ]
+        },
+        {
+          "terminal_state": "s6",
+          "probability": "5/8",
+          "resident_discounted_utilities": [
+            "3",
+            "5"
+          ],
+          "jurisdictions": [
+            1,
+            1
+          ],
+          "liquid_resources": [
+            "2",
+            "3"
+          ]
+        }
+      ],
+      "terminal_state_probabilities": [
+        {
+          "state": "s2",
+          "probability": "5/56"
+        },
+        {
+          "state": "s6",
+          "probability": "51/56"
+        }
+      ],
+      "resident_utility_summaries": [
+        {
+          "distribution": [
+            {
+              "value": "0",
+              "probability": "5/56",
+              "cumulative_probability": "5/56"
+            },
+            {
+              "value": "1",
+              "probability": "1/28",
+              "cumulative_probability": "1/8"
+            },
+            {
+              "value": "3",
+              "probability": "7/8",
+              "cumulative_probability": "1"
+            }
+          ],
+          "mean": "149/56",
+          "variance": "2607/3136",
+          "minimum": "0",
+          "maximum": "3",
+          "lower_quantile": "1",
+          "lower_tail_mean": "3/28"
+        },
+        {
+          "distribution": [
+            {
+              "value": "1",
+              "probability": "1/8",
+              "cumulative_probability": "1/8"
+            },
+            {
+              "value": "2",
+              "probability": "1/4",
+              "cumulative_probability": "3/8"
+            },
+            {
+              "value": "5",
+              "probability": "5/8",
+              "cumulative_probability": "1"
+            }
+          ],
+          "mean": "15/4",
+          "variance": "43/16",
+          "minimum": "1",
+          "maximum": "5",
+          "lower_quantile": "1",
+          "lower_tail_mean": "1"
+        }
+      ],
+      "resident_utility_covariance": "209/224",
+      "reconciliation": {
+        "probability_conserved": true,
+        "resident_objectives": true,
+        "terminal_funds": true,
+        "terminal_locations": true
+      },
+      "interpretation": "Exact pathwise resident objectives under one selected finite-horizon equilibrium. Larger utility is preferred within each stipulated resident scale; no interpersonal comparison is supplied.",
+      "limitations": [
+        "Exactly two residents, at most four periods, fixed admission quotas and priorities, stipulated payoffs and the existing equilibrium selectors.",
+        "Resident discounting starts at exponent zero. Moving costs enter the realized net utility once per admission, as in the unchanged solver.",
+        "Lower quantiles use the smallest value whose cumulative probability reaches tail_mass. The lower-tail mean splits any boundary atom to average exactly that much probability.",
+        "Tail mass is an analyst-supplied descriptive choice, not an estimated confidence level or a risk preference used by the equilibrium solver.",
+        "Utility scales are person-specific. Covariance, means and tails are conditional model quantities, not an interpersonal welfare index or a fairness verdict.",
+        "No empirical data, calibrated uncertainty, full equilibrium correspondence, new Lean theorem or whole-society validation."
+      ],
+      "pathwise_utility_distribution": true,
+      "empirical_data_used": false,
+      "complete_dynamic_equilibrium_set": false,
+      "whole_society_validated": false
+    },
+    "mixed_owners_open": {
+      "schema": "institutional-lab/bilateral-joint-utility/v1",
+      "inputs": {
+        "residents": [
+          {
+            "id": "a",
+            "origin": 0,
+            "utility": [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "2",
+                "-1"
+              ]
+            ],
+            "owner_net_receipts": [
+              "4",
+              "0"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "3",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 0
+          },
+          {
+            "id": "b",
+            "origin": 0,
+            "utility": [
+              [
+                "2",
+                "-1"
+              ],
+              [
+                "3",
+                "-2"
+              ]
+            ],
+            "owner_net_receipts": [
+              "2",
+              "4"
+            ],
+            "moving_cost": "0",
+            "liquid_resources": "3",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 1
+          }
+        ],
+        "admission_slots": [
+          2,
+          2
+        ],
+        "extraction_gains": [
+          "1",
+          "1"
+        ],
+        "exposures": [
+          "1",
+          "1"
+        ],
+        "policy_biases": [
+          "0",
+          "0"
+        ],
+        "owner_discounts": [
+          "1",
+          "1"
+        ],
+        "horizon": 2,
+        "resident_discount": "1",
+        "application_order": [
+          "SS",
+          "SA",
+          "AS",
+          "AA"
+        ],
+        "equilibrium_order": [
+          "RR",
+          "RX",
+          "XR",
+          "XX"
+        ]
+      },
+      "equilibrium_input_sha256": "aa6f6bd840dbf0d1f67d7c753000e7d4d3e687b1f1af8260e9cddea2017e0774",
+      "resident_order": [
+        "a",
+        "b"
+      ],
+      "root": "s0",
+      "horizon": 2,
+      "tail_mass": "1/10",
+      "accumulated_utility_support_sizes": [
+        1,
+        1,
+        1
+      ],
+      "joint_terminal_utility_distribution": [
+        {
+          "terminal_state": "s5",
+          "probability": "1",
+          "resident_discounted_utilities": [
+            "3",
+            "6"
+          ],
+          "jurisdictions": [
+            1,
+            1
+          ],
+          "liquid_resources": [
+            "2",
+            "3"
+          ]
+        }
+      ],
+      "terminal_state_probabilities": [
+        {
+          "state": "s5",
+          "probability": "1"
+        }
+      ],
+      "resident_utility_summaries": [
+        {
+          "distribution": [
+            {
+              "value": "3",
+              "probability": "1",
+              "cumulative_probability": "1"
+            }
+          ],
+          "mean": "3",
+          "variance": "0",
+          "minimum": "3",
+          "maximum": "3",
+          "lower_quantile": "3",
+          "lower_tail_mean": "3"
+        },
+        {
+          "distribution": [
+            {
+              "value": "6",
+              "probability": "1",
+              "cumulative_probability": "1"
+            }
+          ],
+          "mean": "6",
+          "variance": "0",
+          "minimum": "6",
+          "maximum": "6",
+          "lower_quantile": "6",
+          "lower_tail_mean": "6"
+        }
+      ],
+      "resident_utility_covariance": "0",
+      "reconciliation": {
+        "probability_conserved": true,
+        "resident_objectives": true,
+        "terminal_funds": true,
+        "terminal_locations": true
+      },
+      "interpretation": "Exact pathwise resident objectives under one selected finite-horizon equilibrium. Larger utility is preferred within each stipulated resident scale; no interpersonal comparison is supplied.",
+      "limitations": [
+        "Exactly two residents, at most four periods, fixed admission quotas and priorities, stipulated payoffs and the existing equilibrium selectors.",
+        "Resident discounting starts at exponent zero. Moving costs enter the realized net utility once per admission, as in the unchanged solver.",
+        "Lower quantiles use the smallest value whose cumulative probability reaches tail_mass. The lower-tail mean splits any boundary atom to average exactly that much probability.",
+        "Tail mass is an analyst-supplied descriptive choice, not an estimated confidence level or a risk preference used by the equilibrium solver.",
+        "Utility scales are person-specific. Covariance, means and tails are conditional model quantities, not an interpersonal welfare index or a fairness verdict.",
+        "No empirical data, calibrated uncertainty, full equilibrium correspondence, new Lean theorem or whole-society validation."
+      ],
+      "pathwise_utility_distribution": true,
+      "empirical_data_used": false,
+      "complete_dynamic_equilibrium_set": false,
+      "whole_society_validated": false
+    },
+    "scarce_admission": {
+      "schema": "institutional-lab/bilateral-joint-utility/v1",
+      "inputs": {
+        "residents": [
+          {
+            "id": "a",
+            "origin": 0,
+            "utility": [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "4",
+                "4"
+              ]
+            ],
+            "owner_net_receipts": [
+              "4",
+              "1"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "2",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 0
+          },
+          {
+            "id": "b",
+            "origin": 0,
+            "utility": [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "4",
+                "4"
+              ]
+            ],
+            "owner_net_receipts": [
+              "4",
+              "1"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "2",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 1
+          }
+        ],
+        "admission_slots": [
+          1,
+          1
+        ],
+        "extraction_gains": [
+          "1",
+          "1"
+        ],
+        "exposures": [
+          "1",
+          "1"
+        ],
+        "policy_biases": [
+          "0",
+          "0"
+        ],
+        "owner_discounts": [
+          "1",
+          "1"
+        ],
+        "horizon": 1,
+        "resident_discount": "1",
+        "application_order": [
+          "SS",
+          "SA",
+          "AS",
+          "AA"
+        ],
+        "equilibrium_order": [
+          "RR",
+          "RX",
+          "XR",
+          "XX"
+        ]
+      },
+      "equilibrium_input_sha256": "f7a635c8d3ea29f4db74defe18d2a3eecf36b98ddf8e810ea5d5dd0f539b33c2",
+      "resident_order": [
+        "a",
+        "b"
+      ],
+      "root": "s0",
+      "horizon": 1,
+      "tail_mass": "1/10",
+      "accumulated_utility_support_sizes": [
+        1,
+        1
+      ],
+      "joint_terminal_utility_distribution": [
+        {
+          "terminal_state": "s3",
+          "probability": "1",
+          "resident_discounted_utilities": [
+            "3",
+            "0"
+          ],
+          "jurisdictions": [
+            1,
+            0
+          ],
+          "liquid_resources": [
+            "1",
+            "2"
+          ]
+        }
+      ],
+      "terminal_state_probabilities": [
+        {
+          "state": "s3",
+          "probability": "1"
+        }
+      ],
+      "resident_utility_summaries": [
+        {
+          "distribution": [
+            {
+              "value": "3",
+              "probability": "1",
+              "cumulative_probability": "1"
+            }
+          ],
+          "mean": "3",
+          "variance": "0",
+          "minimum": "3",
+          "maximum": "3",
+          "lower_quantile": "3",
+          "lower_tail_mean": "3"
+        },
+        {
+          "distribution": [
+            {
+              "value": "0",
+              "probability": "1",
+              "cumulative_probability": "1"
+            }
+          ],
+          "mean": "0",
+          "variance": "0",
+          "minimum": "0",
+          "maximum": "0",
+          "lower_quantile": "0",
+          "lower_tail_mean": "0"
+        }
+      ],
+      "resident_utility_covariance": "0",
+      "reconciliation": {
+        "probability_conserved": true,
+        "resident_objectives": true,
+        "terminal_funds": true,
+        "terminal_locations": true
+      },
+      "interpretation": "Exact pathwise resident objectives under one selected finite-horizon equilibrium. Larger utility is preferred within each stipulated resident scale; no interpersonal comparison is supplied.",
+      "limitations": [
+        "Exactly two residents, at most four periods, fixed admission quotas and priorities, stipulated payoffs and the existing equilibrium selectors.",
+        "Resident discounting starts at exponent zero. Moving costs enter the realized net utility once per admission, as in the unchanged solver.",
+        "Lower quantiles use the smallest value whose cumulative probability reaches tail_mass. The lower-tail mean splits any boundary atom to average exactly that much probability.",
+        "Tail mass is an analyst-supplied descriptive choice, not an estimated confidence level or a risk preference used by the equilibrium solver.",
+        "Utility scales are person-specific. Covariance, means and tails are conditional model quantities, not an interpersonal welfare index or a fairness verdict.",
+        "No empirical data, calibrated uncertainty, full equilibrium correspondence, new Lean theorem or whole-society validation."
+      ],
+      "pathwise_utility_distribution": true,
+      "empirical_data_used": false,
+      "complete_dynamic_equilibrium_set": false,
+      "whole_society_validated": false
+    },
+    "open_admission": {
+      "schema": "institutional-lab/bilateral-joint-utility/v1",
+      "inputs": {
+        "residents": [
+          {
+            "id": "a",
+            "origin": 0,
+            "utility": [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "4",
+                "4"
+              ]
+            ],
+            "owner_net_receipts": [
+              "4",
+              "1"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "2",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 0
+          },
+          {
+            "id": "b",
+            "origin": 0,
+            "utility": [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "4",
+                "4"
+              ]
+            ],
+            "owner_net_receipts": [
+              "4",
+              "1"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "2",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 1
+          }
+        ],
+        "admission_slots": [
+          2,
+          2
+        ],
+        "extraction_gains": [
+          "1",
+          "1"
+        ],
+        "exposures": [
+          "1",
+          "1"
+        ],
+        "policy_biases": [
+          "0",
+          "0"
+        ],
+        "owner_discounts": [
+          "1",
+          "1"
+        ],
+        "horizon": 1,
+        "resident_discount": "1",
+        "application_order": [
+          "SS",
+          "SA",
+          "AS",
+          "AA"
+        ],
+        "equilibrium_order": [
+          "RR",
+          "RX",
+          "XR",
+          "XX"
+        ]
+      },
+      "equilibrium_input_sha256": "7e008cccddfc06c362976747132e3a886e5e49e4b13a511d39716822d50b66d7",
+      "resident_order": [
+        "a",
+        "b"
+      ],
+      "root": "s0",
+      "horizon": 1,
+      "tail_mass": "1/10",
+      "accumulated_utility_support_sizes": [
+        1,
+        1
+      ],
+      "joint_terminal_utility_distribution": [
+        {
+          "terminal_state": "s4",
+          "probability": "1",
+          "resident_discounted_utilities": [
+            "3",
+            "3"
+          ],
+          "jurisdictions": [
+            1,
+            1
+          ],
+          "liquid_resources": [
+            "1",
+            "1"
+          ]
+        }
+      ],
+      "terminal_state_probabilities": [
+        {
+          "state": "s4",
+          "probability": "1"
+        }
+      ],
+      "resident_utility_summaries": [
+        {
+          "distribution": [
+            {
+              "value": "3",
+              "probability": "1",
+              "cumulative_probability": "1"
+            }
+          ],
+          "mean": "3",
+          "variance": "0",
+          "minimum": "3",
+          "maximum": "3",
+          "lower_quantile": "3",
+          "lower_tail_mean": "3"
+        },
+        {
+          "distribution": [
+            {
+              "value": "3",
+              "probability": "1",
+              "cumulative_probability": "1"
+            }
+          ],
+          "mean": "3",
+          "variance": "0",
+          "minimum": "3",
+          "maximum": "3",
+          "lower_quantile": "3",
+          "lower_tail_mean": "3"
+        }
+      ],
+      "resident_utility_covariance": "0",
+      "reconciliation": {
+        "probability_conserved": true,
+        "resident_objectives": true,
+        "terminal_funds": true,
+        "terminal_locations": true
+      },
+      "interpretation": "Exact pathwise resident objectives under one selected finite-horizon equilibrium. Larger utility is preferred within each stipulated resident scale; no interpersonal comparison is supplied.",
+      "limitations": [
+        "Exactly two residents, at most four periods, fixed admission quotas and priorities, stipulated payoffs and the existing equilibrium selectors.",
+        "Resident discounting starts at exponent zero. Moving costs enter the realized net utility once per admission, as in the unchanged solver.",
+        "Lower quantiles use the smallest value whose cumulative probability reaches tail_mass. The lower-tail mean splits any boundary atom to average exactly that much probability.",
+        "Tail mass is an analyst-supplied descriptive choice, not an estimated confidence level or a risk preference used by the equilibrium solver.",
+        "Utility scales are person-specific. Covariance, means and tails are conditional model quantities, not an interpersonal welfare index or a fairness verdict.",
+        "No empirical data, calibrated uncertainty, full equilibrium correspondence, new Lean theorem or whole-society validation."
+      ],
+      "pathwise_utility_distribution": true,
+      "empirical_data_used": false,
+      "complete_dynamic_equilibrium_set": false,
+      "whole_society_validated": false
+    },
+    "reversed_priority": {
+      "schema": "institutional-lab/bilateral-joint-utility/v1",
+      "inputs": {
+        "residents": [
+          {
+            "id": "b",
+            "origin": 0,
+            "utility": [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "4",
+                "4"
+              ]
+            ],
+            "owner_net_receipts": [
+              "4",
+              "1"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "2",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 0
+          },
+          {
+            "id": "a",
+            "origin": 0,
+            "utility": [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "4",
+                "4"
+              ]
+            ],
+            "owner_net_receipts": [
+              "4",
+              "1"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "2",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 1
+          }
+        ],
+        "admission_slots": [
+          1,
+          1
+        ],
+        "extraction_gains": [
+          "1",
+          "1"
+        ],
+        "exposures": [
+          "1",
+          "1"
+        ],
+        "policy_biases": [
+          "0",
+          "0"
+        ],
+        "owner_discounts": [
+          "1",
+          "1"
+        ],
+        "horizon": 1,
+        "resident_discount": "1",
+        "application_order": [
+          "SS",
+          "SA",
+          "AS",
+          "AA"
+        ],
+        "equilibrium_order": [
+          "RR",
+          "RX",
+          "XR",
+          "XX"
+        ]
+      },
+      "equilibrium_input_sha256": "bd8eb63fb1f9babbea8bce39596a558c5704743bbec0818140e65a755d336ba8",
+      "resident_order": [
+        "a",
+        "b"
+      ],
+      "root": "s0",
+      "horizon": 1,
+      "tail_mass": "1/10",
+      "accumulated_utility_support_sizes": [
+        1,
+        1
+      ],
+      "joint_terminal_utility_distribution": [
+        {
+          "terminal_state": "s2",
+          "probability": "1",
+          "resident_discounted_utilities": [
+            "0",
+            "3"
+          ],
+          "jurisdictions": [
+            0,
+            1
+          ],
+          "liquid_resources": [
+            "2",
+            "1"
+          ]
+        }
+      ],
+      "terminal_state_probabilities": [
+        {
+          "state": "s2",
+          "probability": "1"
+        }
+      ],
+      "resident_utility_summaries": [
+        {
+          "distribution": [
+            {
+              "value": "0",
+              "probability": "1",
+              "cumulative_probability": "1"
+            }
+          ],
+          "mean": "0",
+          "variance": "0",
+          "minimum": "0",
+          "maximum": "0",
+          "lower_quantile": "0",
+          "lower_tail_mean": "0"
+        },
+        {
+          "distribution": [
+            {
+              "value": "3",
+              "probability": "1",
+              "cumulative_probability": "1"
+            }
+          ],
+          "mean": "3",
+          "variance": "0",
+          "minimum": "3",
+          "maximum": "3",
+          "lower_quantile": "3",
+          "lower_tail_mean": "3"
+        }
+      ],
+      "resident_utility_covariance": "0",
+      "reconciliation": {
+        "probability_conserved": true,
+        "resident_objectives": true,
+        "terminal_funds": true,
+        "terminal_locations": true
+      },
+      "interpretation": "Exact pathwise resident objectives under one selected finite-horizon equilibrium. Larger utility is preferred within each stipulated resident scale; no interpersonal comparison is supplied.",
+      "limitations": [
+        "Exactly two residents, at most four periods, fixed admission quotas and priorities, stipulated payoffs and the existing equilibrium selectors.",
+        "Resident discounting starts at exponent zero. Moving costs enter the realized net utility once per admission, as in the unchanged solver.",
+        "Lower quantiles use the smallest value whose cumulative probability reaches tail_mass. The lower-tail mean splits any boundary atom to average exactly that much probability.",
+        "Tail mass is an analyst-supplied descriptive choice, not an estimated confidence level or a risk preference used by the equilibrium solver.",
+        "Utility scales are person-specific. Covariance, means and tails are conditional model quantities, not an interpersonal welfare index or a fairness verdict.",
+        "No empirical data, calibrated uncertainty, full equilibrium correspondence, new Lean theorem or whole-society validation."
+      ],
+      "pathwise_utility_distribution": true,
+      "empirical_data_used": false,
+      "complete_dynamic_equilibrium_set": false,
+      "whole_society_validated": false
+    },
+    "rejected_application_tie": {
+      "schema": "institutional-lab/bilateral-joint-utility/v1",
+      "inputs": {
+        "residents": [
+          {
+            "id": "a",
+            "origin": 0,
+            "utility": [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "4",
+                "4"
+              ]
+            ],
+            "owner_net_receipts": [
+              "4",
+              "1"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "2",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 0
+          },
+          {
+            "id": "b",
+            "origin": 0,
+            "utility": [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "4",
+                "4"
+              ]
+            ],
+            "owner_net_receipts": [
+              "4",
+              "1"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "2",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 1
+          }
+        ],
+        "admission_slots": [
+          1,
+          1
+        ],
+        "extraction_gains": [
+          "1",
+          "1"
+        ],
+        "exposures": [
+          "1",
+          "1"
+        ],
+        "policy_biases": [
+          "0",
+          "0"
+        ],
+        "owner_discounts": [
+          "1",
+          "1"
+        ],
+        "horizon": 1,
+        "resident_discount": "1",
+        "application_order": [
+          "AA",
+          "AS",
+          "SA",
+          "SS"
+        ],
+        "equilibrium_order": [
+          "RR",
+          "RX",
+          "XR",
+          "XX"
+        ]
+      },
+      "equilibrium_input_sha256": "8efe7a68f578355ae372634ced85b6d5ec615460f74ae9299052110dc3e6d976",
+      "resident_order": [
+        "a",
+        "b"
+      ],
+      "root": "s0",
+      "horizon": 1,
+      "tail_mass": "1/10",
+      "accumulated_utility_support_sizes": [
+        1,
+        1
+      ],
+      "joint_terminal_utility_distribution": [
+        {
+          "terminal_state": "s3",
+          "probability": "1",
+          "resident_discounted_utilities": [
+            "3",
+            "0"
+          ],
+          "jurisdictions": [
+            1,
+            0
+          ],
+          "liquid_resources": [
+            "1",
+            "2"
+          ]
+        }
+      ],
+      "terminal_state_probabilities": [
+        {
+          "state": "s3",
+          "probability": "1"
+        }
+      ],
+      "resident_utility_summaries": [
+        {
+          "distribution": [
+            {
+              "value": "3",
+              "probability": "1",
+              "cumulative_probability": "1"
+            }
+          ],
+          "mean": "3",
+          "variance": "0",
+          "minimum": "3",
+          "maximum": "3",
+          "lower_quantile": "3",
+          "lower_tail_mean": "3"
+        },
+        {
+          "distribution": [
+            {
+              "value": "0",
+              "probability": "1",
+              "cumulative_probability": "1"
+            }
+          ],
+          "mean": "0",
+          "variance": "0",
+          "minimum": "0",
+          "maximum": "0",
+          "lower_quantile": "0",
+          "lower_tail_mean": "0"
+        }
+      ],
+      "resident_utility_covariance": "0",
+      "reconciliation": {
+        "probability_conserved": true,
+        "resident_objectives": true,
+        "terminal_funds": true,
+        "terminal_locations": true
+      },
+      "interpretation": "Exact pathwise resident objectives under one selected finite-horizon equilibrium. Larger utility is preferred within each stipulated resident scale; no interpersonal comparison is supplied.",
+      "limitations": [
+        "Exactly two residents, at most four periods, fixed admission quotas and priorities, stipulated payoffs and the existing equilibrium selectors.",
+        "Resident discounting starts at exponent zero. Moving costs enter the realized net utility once per admission, as in the unchanged solver.",
+        "Lower quantiles use the smallest value whose cumulative probability reaches tail_mass. The lower-tail mean splits any boundary atom to average exactly that much probability.",
+        "Tail mass is an analyst-supplied descriptive choice, not an estimated confidence level or a risk preference used by the equilibrium solver.",
+        "Utility scales are person-specific. Covariance, means and tails are conditional model quantities, not an interpersonal welfare index or a fairness verdict.",
+        "No empirical data, calibrated uncertainty, full equilibrium correspondence, new Lean theorem or whole-society validation."
+      ],
+      "pathwise_utility_distribution": true,
+      "empirical_data_used": false,
+      "complete_dynamic_equilibrium_set": false,
+      "whole_society_validated": false
+    },
+    "renewed_quota": {
+      "schema": "institutional-lab/bilateral-joint-utility/v1",
+      "inputs": {
+        "residents": [
+          {
+            "id": "a",
+            "origin": 0,
+            "utility": [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "4",
+                "4"
+              ]
+            ],
+            "owner_net_receipts": [
+              "4",
+              "1"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "2",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 0
+          },
+          {
+            "id": "b",
+            "origin": 0,
+            "utility": [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "4",
+                "4"
+              ]
+            ],
+            "owner_net_receipts": [
+              "4",
+              "1"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "2",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 1
+          }
+        ],
+        "admission_slots": [
+          1,
+          1
+        ],
+        "extraction_gains": [
+          "1",
+          "1"
+        ],
+        "exposures": [
+          "1",
+          "1"
+        ],
+        "policy_biases": [
+          "0",
+          "0"
+        ],
+        "owner_discounts": [
+          "1",
+          "1"
+        ],
+        "horizon": 2,
+        "resident_discount": "1",
+        "application_order": [
+          "SS",
+          "SA",
+          "AS",
+          "AA"
+        ],
+        "equilibrium_order": [
+          "RR",
+          "RX",
+          "XR",
+          "XX"
+        ]
+      },
+      "equilibrium_input_sha256": "d7798ed47a0828f8f76dc4bc059943b9cc691ff792208096e77e5bd0f1bbac0c",
+      "resident_order": [
+        "a",
+        "b"
+      ],
+      "root": "s0",
+      "horizon": 2,
+      "tail_mass": "1/10",
+      "accumulated_utility_support_sizes": [
+        1,
+        1,
+        1
+      ],
+      "joint_terminal_utility_distribution": [
+        {
+          "terminal_state": "s7",
+          "probability": "1",
+          "resident_discounted_utilities": [
+            "7",
+            "3"
+          ],
+          "jurisdictions": [
+            1,
+            1
+          ],
+          "liquid_resources": [
+            "1",
+            "1"
+          ]
+        }
+      ],
+      "terminal_state_probabilities": [
+        {
+          "state": "s7",
+          "probability": "1"
+        }
+      ],
+      "resident_utility_summaries": [
+        {
+          "distribution": [
+            {
+              "value": "7",
+              "probability": "1",
+              "cumulative_probability": "1"
+            }
+          ],
+          "mean": "7",
+          "variance": "0",
+          "minimum": "7",
+          "maximum": "7",
+          "lower_quantile": "7",
+          "lower_tail_mean": "7"
+        },
+        {
+          "distribution": [
+            {
+              "value": "3",
+              "probability": "1",
+              "cumulative_probability": "1"
+            }
+          ],
+          "mean": "3",
+          "variance": "0",
+          "minimum": "3",
+          "maximum": "3",
+          "lower_quantile": "3",
+          "lower_tail_mean": "3"
+        }
+      ],
+      "resident_utility_covariance": "0",
+      "reconciliation": {
+        "probability_conserved": true,
+        "resident_objectives": true,
+        "terminal_funds": true,
+        "terminal_locations": true
+      },
+      "interpretation": "Exact pathwise resident objectives under one selected finite-horizon equilibrium. Larger utility is preferred within each stipulated resident scale; no interpersonal comparison is supplied.",
+      "limitations": [
+        "Exactly two residents, at most four periods, fixed admission quotas and priorities, stipulated payoffs and the existing equilibrium selectors.",
+        "Resident discounting starts at exponent zero. Moving costs enter the realized net utility once per admission, as in the unchanged solver.",
+        "Lower quantiles use the smallest value whose cumulative probability reaches tail_mass. The lower-tail mean splits any boundary atom to average exactly that much probability.",
+        "Tail mass is an analyst-supplied descriptive choice, not an estimated confidence level or a risk preference used by the equilibrium solver.",
+        "Utility scales are person-specific. Covariance, means and tails are conditional model quantities, not an interpersonal welfare index or a fairness verdict.",
+        "No empirical data, calibrated uncertainty, full equilibrium correspondence, new Lean theorem or whole-society validation."
+      ],
+      "pathwise_utility_distribution": true,
+      "empirical_data_used": false,
+      "complete_dynamic_equilibrium_set": false,
+      "whole_society_validated": false
+    },
+    "simultaneous_two_way": {
+      "schema": "institutional-lab/bilateral-joint-utility/v1",
+      "inputs": {
+        "residents": [
+          {
+            "id": "a",
+            "origin": 0,
+            "utility": [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "4",
+                "4"
+              ]
+            ],
+            "owner_net_receipts": [
+              "4",
+              "1"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "2",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 0
+          },
+          {
+            "id": "b",
+            "origin": 1,
+            "utility": [
+              [
+                "4",
+                "4"
+              ],
+              [
+                "0",
+                "0"
+              ]
+            ],
+            "owner_net_receipts": [
+              "4",
+              "1"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "2",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 1
+          }
+        ],
+        "admission_slots": [
+          1,
+          1
+        ],
+        "extraction_gains": [
+          "1",
+          "1"
+        ],
+        "exposures": [
+          "1",
+          "1"
+        ],
+        "policy_biases": [
+          "0",
+          "0"
+        ],
+        "owner_discounts": [
+          "1",
+          "1"
+        ],
+        "horizon": 1,
+        "resident_discount": "1",
+        "application_order": [
+          "SS",
+          "SA",
+          "AS",
+          "AA"
+        ],
+        "equilibrium_order": [
+          "RR",
+          "RX",
+          "XR",
+          "XX"
+        ]
+      },
+      "equilibrium_input_sha256": "43fd555fd0e8fc9c135239ef1d1c4c7ec8a900b3db49b548540739dc85f5abb0",
+      "resident_order": [
+        "a",
+        "b"
+      ],
+      "root": "s0",
+      "horizon": 1,
+      "tail_mass": "1/10",
+      "accumulated_utility_support_sizes": [
+        1,
+        1
+      ],
+      "joint_terminal_utility_distribution": [
+        {
+          "terminal_state": "s4",
+          "probability": "1",
+          "resident_discounted_utilities": [
+            "3",
+            "3"
+          ],
+          "jurisdictions": [
+            1,
+            0
+          ],
+          "liquid_resources": [
+            "1",
+            "1"
+          ]
+        }
+      ],
+      "terminal_state_probabilities": [
+        {
+          "state": "s4",
+          "probability": "1"
+        }
+      ],
+      "resident_utility_summaries": [
+        {
+          "distribution": [
+            {
+              "value": "3",
+              "probability": "1",
+              "cumulative_probability": "1"
+            }
+          ],
+          "mean": "3",
+          "variance": "0",
+          "minimum": "3",
+          "maximum": "3",
+          "lower_quantile": "3",
+          "lower_tail_mean": "3"
+        },
+        {
+          "distribution": [
+            {
+              "value": "3",
+              "probability": "1",
+              "cumulative_probability": "1"
+            }
+          ],
+          "mean": "3",
+          "variance": "0",
+          "minimum": "3",
+          "maximum": "3",
+          "lower_quantile": "3",
+          "lower_tail_mean": "3"
+        }
+      ],
+      "resident_utility_covariance": "0",
+      "reconciliation": {
+        "probability_conserved": true,
+        "resident_objectives": true,
+        "terminal_funds": true,
+        "terminal_locations": true
+      },
+      "interpretation": "Exact pathwise resident objectives under one selected finite-horizon equilibrium. Larger utility is preferred within each stipulated resident scale; no interpersonal comparison is supplied.",
+      "limitations": [
+        "Exactly two residents, at most four periods, fixed admission quotas and priorities, stipulated payoffs and the existing equilibrium selectors.",
+        "Resident discounting starts at exponent zero. Moving costs enter the realized net utility once per admission, as in the unchanged solver.",
+        "Lower quantiles use the smallest value whose cumulative probability reaches tail_mass. The lower-tail mean splits any boundary atom to average exactly that much probability.",
+        "Tail mass is an analyst-supplied descriptive choice, not an estimated confidence level or a risk preference used by the equilibrium solver.",
+        "Utility scales are person-specific. Covariance, means and tails are conditional model quantities, not an interpersonal welfare index or a fairness verdict.",
+        "No empirical data, calibrated uncertainty, full equilibrium correspondence, new Lean theorem or whole-society validation."
+      ],
+      "pathwise_utility_distribution": true,
+      "empirical_data_used": false,
+      "complete_dynamic_equilibrium_set": false,
+      "whole_society_validated": false
+    },
+    "indifferent_stay": {
+      "schema": "institutional-lab/bilateral-joint-utility/v1",
+      "inputs": {
+        "residents": [
+          {
+            "id": "a",
+            "origin": 0,
+            "utility": [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0"
+              ]
+            ],
+            "owner_net_receipts": [
+              "4",
+              "1"
+            ],
+            "moving_cost": "0",
+            "liquid_resources": "0",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 0
+          },
+          {
+            "id": "b",
+            "origin": 0,
+            "utility": [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0"
+              ]
+            ],
+            "owner_net_receipts": [
+              "4",
+              "1"
+            ],
+            "moving_cost": "0",
+            "liquid_resources": "0",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 1
+          }
+        ],
+        "admission_slots": [
+          1,
+          1
+        ],
+        "extraction_gains": [
+          "1",
+          "1"
+        ],
+        "exposures": [
+          "1",
+          "1"
+        ],
+        "policy_biases": [
+          "0",
+          "0"
+        ],
+        "owner_discounts": [
+          "1",
+          "1"
+        ],
+        "horizon": 1,
+        "resident_discount": "1",
+        "application_order": [
+          "SS",
+          "SA",
+          "AS",
+          "AA"
+        ],
+        "equilibrium_order": [
+          "RR",
+          "RX",
+          "XR",
+          "XX"
+        ]
+      },
+      "equilibrium_input_sha256": "36b412a2927a4e7a6269ac9d7401e310b2f5bd8330b442c4ce2ccee5ea8f5642",
+      "resident_order": [
+        "a",
+        "b"
+      ],
+      "root": "s0",
+      "horizon": 1,
+      "tail_mass": "1/10",
+      "accumulated_utility_support_sizes": [
+        1,
+        1
+      ],
+      "joint_terminal_utility_distribution": [
+        {
+          "terminal_state": "s1",
+          "probability": "1",
+          "resident_discounted_utilities": [
+            "0",
+            "0"
+          ],
+          "jurisdictions": [
+            0,
+            0
+          ],
+          "liquid_resources": [
+            "0",
+            "0"
+          ]
+        }
+      ],
+      "terminal_state_probabilities": [
+        {
+          "state": "s1",
+          "probability": "1"
+        }
+      ],
+      "resident_utility_summaries": [
+        {
+          "distribution": [
+            {
+              "value": "0",
+              "probability": "1",
+              "cumulative_probability": "1"
+            }
+          ],
+          "mean": "0",
+          "variance": "0",
+          "minimum": "0",
+          "maximum": "0",
+          "lower_quantile": "0",
+          "lower_tail_mean": "0"
+        },
+        {
+          "distribution": [
+            {
+              "value": "0",
+              "probability": "1",
+              "cumulative_probability": "1"
+            }
+          ],
+          "mean": "0",
+          "variance": "0",
+          "minimum": "0",
+          "maximum": "0",
+          "lower_quantile": "0",
+          "lower_tail_mean": "0"
+        }
+      ],
+      "resident_utility_covariance": "0",
+      "reconciliation": {
+        "probability_conserved": true,
+        "resident_objectives": true,
+        "terminal_funds": true,
+        "terminal_locations": true
+      },
+      "interpretation": "Exact pathwise resident objectives under one selected finite-horizon equilibrium. Larger utility is preferred within each stipulated resident scale; no interpersonal comparison is supplied.",
+      "limitations": [
+        "Exactly two residents, at most four periods, fixed admission quotas and priorities, stipulated payoffs and the existing equilibrium selectors.",
+        "Resident discounting starts at exponent zero. Moving costs enter the realized net utility once per admission, as in the unchanged solver.",
+        "Lower quantiles use the smallest value whose cumulative probability reaches tail_mass. The lower-tail mean splits any boundary atom to average exactly that much probability.",
+        "Tail mass is an analyst-supplied descriptive choice, not an estimated confidence level or a risk preference used by the equilibrium solver.",
+        "Utility scales are person-specific. Covariance, means and tails are conditional model quantities, not an interpersonal welfare index or a fairness verdict.",
+        "No empirical data, calibrated uncertainty, full equilibrium correspondence, new Lean theorem or whole-society validation."
+      ],
+      "pathwise_utility_distribution": true,
+      "empirical_data_used": false,
+      "complete_dynamic_equilibrium_set": false,
+      "whole_society_validated": false
+    },
+    "indifferent_apply": {
+      "schema": "institutional-lab/bilateral-joint-utility/v1",
+      "inputs": {
+        "residents": [
+          {
+            "id": "a",
+            "origin": 0,
+            "utility": [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0"
+              ]
+            ],
+            "owner_net_receipts": [
+              "4",
+              "1"
+            ],
+            "moving_cost": "0",
+            "liquid_resources": "0",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 0
+          },
+          {
+            "id": "b",
+            "origin": 0,
+            "utility": [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0"
+              ]
+            ],
+            "owner_net_receipts": [
+              "4",
+              "1"
+            ],
+            "moving_cost": "0",
+            "liquid_resources": "0",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 1
+          }
+        ],
+        "admission_slots": [
+          1,
+          1
+        ],
+        "extraction_gains": [
+          "1",
+          "1"
+        ],
+        "exposures": [
+          "1",
+          "1"
+        ],
+        "policy_biases": [
+          "0",
+          "0"
+        ],
+        "owner_discounts": [
+          "1",
+          "1"
+        ],
+        "horizon": 1,
+        "resident_discount": "1",
+        "application_order": [
+          "AA",
+          "AS",
+          "SA",
+          "SS"
+        ],
+        "equilibrium_order": [
+          "RR",
+          "RX",
+          "XR",
+          "XX"
+        ]
+      },
+      "equilibrium_input_sha256": "be917bed4d22e47397a58a433e6dbfced662fe7a87bad1cc3a5a47c5c71c3e02",
+      "resident_order": [
+        "a",
+        "b"
+      ],
+      "root": "s0",
+      "horizon": 1,
+      "tail_mass": "1/10",
+      "accumulated_utility_support_sizes": [
+        1,
+        1
+      ],
+      "joint_terminal_utility_distribution": [
+        {
+          "terminal_state": "s3",
+          "probability": "1",
+          "resident_discounted_utilities": [
+            "0",
+            "0"
+          ],
+          "jurisdictions": [
+            1,
+            0
+          ],
+          "liquid_resources": [
+            "0",
+            "0"
+          ]
+        }
+      ],
+      "terminal_state_probabilities": [
+        {
+          "state": "s3",
+          "probability": "1"
+        }
+      ],
+      "resident_utility_summaries": [
+        {
+          "distribution": [
+            {
+              "value": "0",
+              "probability": "1",
+              "cumulative_probability": "1"
+            }
+          ],
+          "mean": "0",
+          "variance": "0",
+          "minimum": "0",
+          "maximum": "0",
+          "lower_quantile": "0",
+          "lower_tail_mean": "0"
+        },
+        {
+          "distribution": [
+            {
+              "value": "0",
+              "probability": "1",
+              "cumulative_probability": "1"
+            }
+          ],
+          "mean": "0",
+          "variance": "0",
+          "minimum": "0",
+          "maximum": "0",
+          "lower_quantile": "0",
+          "lower_tail_mean": "0"
+        }
+      ],
+      "resident_utility_covariance": "0",
+      "reconciliation": {
+        "probability_conserved": true,
+        "resident_objectives": true,
+        "terminal_funds": true,
+        "terminal_locations": true
+      },
+      "interpretation": "Exact pathwise resident objectives under one selected finite-horizon equilibrium. Larger utility is preferred within each stipulated resident scale; no interpersonal comparison is supplied.",
+      "limitations": [
+        "Exactly two residents, at most four periods, fixed admission quotas and priorities, stipulated payoffs and the existing equilibrium selectors.",
+        "Resident discounting starts at exponent zero. Moving costs enter the realized net utility once per admission, as in the unchanged solver.",
+        "Lower quantiles use the smallest value whose cumulative probability reaches tail_mass. The lower-tail mean splits any boundary atom to average exactly that much probability.",
+        "Tail mass is an analyst-supplied descriptive choice, not an estimated confidence level or a risk preference used by the equilibrium solver.",
+        "Utility scales are person-specific. Covariance, means and tails are conditional model quantities, not an interpersonal welfare index or a fairness verdict.",
+        "No empirical data, calibrated uncertainty, full equilibrium correspondence, new Lean theorem or whole-society validation."
+      ],
+      "pathwise_utility_distribution": true,
+      "empirical_data_used": false,
+      "complete_dynamic_equilibrium_set": false,
+      "whole_society_validated": false
+    },
+    "closed_admission": {
+      "schema": "institutional-lab/bilateral-joint-utility/v1",
+      "inputs": {
+        "residents": [
+          {
+            "id": "a",
+            "origin": 0,
+            "utility": [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "4",
+                "4"
+              ]
+            ],
+            "owner_net_receipts": [
+              "4",
+              "1"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "2",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 0
+          },
+          {
+            "id": "b",
+            "origin": 0,
+            "utility": [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "4",
+                "4"
+              ]
+            ],
+            "owner_net_receipts": [
+              "4",
+              "1"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "2",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 1
+          }
+        ],
+        "admission_slots": [
+          0,
+          0
+        ],
+        "extraction_gains": [
+          "1",
+          "1"
+        ],
+        "exposures": [
+          "1",
+          "1"
+        ],
+        "policy_biases": [
+          "0",
+          "0"
+        ],
+        "owner_discounts": [
+          "1",
+          "1"
+        ],
+        "horizon": 2,
+        "resident_discount": "1",
+        "application_order": [
+          "SS",
+          "SA",
+          "AS",
+          "AA"
+        ],
+        "equilibrium_order": [
+          "RR",
+          "RX",
+          "XR",
+          "XX"
+        ]
+      },
+      "equilibrium_input_sha256": "bcf03183b9ecbe81278315d04b2b8d1177247c889bb7ee8fa747ef0fdf820970",
+      "resident_order": [
+        "a",
+        "b"
+      ],
+      "root": "s0",
+      "horizon": 2,
+      "tail_mass": "1/10",
+      "accumulated_utility_support_sizes": [
+        1,
+        1,
+        1
+      ],
+      "joint_terminal_utility_distribution": [
+        {
+          "terminal_state": "s2",
+          "probability": "1",
+          "resident_discounted_utilities": [
+            "0",
+            "0"
+          ],
+          "jurisdictions": [
+            0,
+            0
+          ],
+          "liquid_resources": [
+            "2",
+            "2"
+          ]
+        }
+      ],
+      "terminal_state_probabilities": [
+        {
+          "state": "s2",
+          "probability": "1"
+        }
+      ],
+      "resident_utility_summaries": [
+        {
+          "distribution": [
+            {
+              "value": "0",
+              "probability": "1",
+              "cumulative_probability": "1"
+            }
+          ],
+          "mean": "0",
+          "variance": "0",
+          "minimum": "0",
+          "maximum": "0",
+          "lower_quantile": "0",
+          "lower_tail_mean": "0"
+        },
+        {
+          "distribution": [
+            {
+              "value": "0",
+              "probability": "1",
+              "cumulative_probability": "1"
+            }
+          ],
+          "mean": "0",
+          "variance": "0",
+          "minimum": "0",
+          "maximum": "0",
+          "lower_quantile": "0",
+          "lower_tail_mean": "0"
+        }
+      ],
+      "resident_utility_covariance": "0",
+      "reconciliation": {
+        "probability_conserved": true,
+        "resident_objectives": true,
+        "terminal_funds": true,
+        "terminal_locations": true
+      },
+      "interpretation": "Exact pathwise resident objectives under one selected finite-horizon equilibrium. Larger utility is preferred within each stipulated resident scale; no interpersonal comparison is supplied.",
+      "limitations": [
+        "Exactly two residents, at most four periods, fixed admission quotas and priorities, stipulated payoffs and the existing equilibrium selectors.",
+        "Resident discounting starts at exponent zero. Moving costs enter the realized net utility once per admission, as in the unchanged solver.",
+        "Lower quantiles use the smallest value whose cumulative probability reaches tail_mass. The lower-tail mean splits any boundary atom to average exactly that much probability.",
+        "Tail mass is an analyst-supplied descriptive choice, not an estimated confidence level or a risk preference used by the equilibrium solver.",
+        "Utility scales are person-specific. Covariance, means and tails are conditional model quantities, not an interpersonal welfare index or a fairness verdict.",
+        "No empirical data, calibrated uncertainty, full equilibrium correspondence, new Lean theorem or whole-society validation."
+      ],
+      "pathwise_utility_distribution": true,
+      "empirical_data_used": false,
+      "complete_dynamic_equilibrium_set": false,
+      "whole_society_validated": false
+    },
+    "signed_discounted_accounts": {
+      "schema": "institutional-lab/bilateral-joint-utility/v1",
+      "inputs": {
+        "residents": [
+          {
+            "id": "a",
+            "origin": 0,
+            "utility": [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "4",
+                "4"
+              ]
+            ],
+            "owner_net_receipts": [
+              "-2",
+              "3"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "2",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 0
+          },
+          {
+            "id": "b",
+            "origin": 0,
+            "utility": [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "4",
+                "4"
+              ]
+            ],
+            "owner_net_receipts": [
+              "-2",
+              "3"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "2",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 1
+          }
+        ],
+        "admission_slots": [
+          1,
+          1
+        ],
+        "extraction_gains": [
+          "1",
+          "1"
+        ],
+        "exposures": [
+          "1/2",
+          "0"
+        ],
+        "policy_biases": [
+          "-1",
+          "2"
+        ],
+        "owner_discounts": [
+          "1/2",
+          "0"
+        ],
+        "horizon": 2,
+        "resident_discount": "2/3",
+        "application_order": [
+          "SS",
+          "SA",
+          "AS",
+          "AA"
+        ],
+        "equilibrium_order": [
+          "RR",
+          "RX",
+          "XR",
+          "XX"
+        ]
+      },
+      "equilibrium_input_sha256": "13be860dc109ccb12af7dafd13b602b4241c6c42545f583a8441a8cdf7c5ac30",
+      "resident_order": [
+        "a",
+        "b"
+      ],
+      "root": "s0",
+      "horizon": 2,
+      "tail_mass": "1/10",
+      "accumulated_utility_support_sizes": [
+        1,
+        1,
+        1
+      ],
+      "joint_terminal_utility_distribution": [
+        {
+          "terminal_state": "s7",
+          "probability": "1",
+          "resident_discounted_utilities": [
+            "17/3",
+            "2"
+          ],
+          "jurisdictions": [
+            1,
+            1
+          ],
+          "liquid_resources": [
+            "1",
+            "1"
+          ]
+        }
+      ],
+      "terminal_state_probabilities": [
+        {
+          "state": "s7",
+          "probability": "1"
+        }
+      ],
+      "resident_utility_summaries": [
+        {
+          "distribution": [
+            {
+              "value": "17/3",
+              "probability": "1",
+              "cumulative_probability": "1"
+            }
+          ],
+          "mean": "17/3",
+          "variance": "0",
+          "minimum": "17/3",
+          "maximum": "17/3",
+          "lower_quantile": "17/3",
+          "lower_tail_mean": "17/3"
+        },
+        {
+          "distribution": [
+            {
+              "value": "2",
+              "probability": "1",
+              "cumulative_probability": "1"
+            }
+          ],
+          "mean": "2",
+          "variance": "0",
+          "minimum": "2",
+          "maximum": "2",
+          "lower_quantile": "2",
+          "lower_tail_mean": "2"
+        }
+      ],
+      "resident_utility_covariance": "0",
+      "reconciliation": {
+        "probability_conserved": true,
+        "resident_objectives": true,
+        "terminal_funds": true,
+        "terminal_locations": true
+      },
+      "interpretation": "Exact pathwise resident objectives under one selected finite-horizon equilibrium. Larger utility is preferred within each stipulated resident scale; no interpersonal comparison is supplied.",
+      "limitations": [
+        "Exactly two residents, at most four periods, fixed admission quotas and priorities, stipulated payoffs and the existing equilibrium selectors.",
+        "Resident discounting starts at exponent zero. Moving costs enter the realized net utility once per admission, as in the unchanged solver.",
+        "Lower quantiles use the smallest value whose cumulative probability reaches tail_mass. The lower-tail mean splits any boundary atom to average exactly that much probability.",
+        "Tail mass is an analyst-supplied descriptive choice, not an estimated confidence level or a risk preference used by the equilibrium solver.",
+        "Utility scales are person-specific. Covariance, means and tails are conditional model quantities, not an interpersonal welfare index or a fairness verdict.",
+        "No empirical data, calibrated uncertainty, full equilibrium correspondence, new Lean theorem or whole-society validation."
+      ],
+      "pathwise_utility_distribution": true,
+      "empirical_data_used": false,
+      "complete_dynamic_equilibrium_set": false,
+      "whole_society_validated": false
+    },
+    "zero_horizon": {
+      "schema": "institutional-lab/bilateral-joint-utility/v1",
+      "inputs": {
+        "residents": [
+          {
+            "id": "a",
+            "origin": 0,
+            "utility": [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "4",
+                "4"
+              ]
+            ],
+            "owner_net_receipts": [
+              "4",
+              "1"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "2",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 0
+          },
+          {
+            "id": "b",
+            "origin": 0,
+            "utility": [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "4",
+                "4"
+              ]
+            ],
+            "owner_net_receipts": [
+              "4",
+              "1"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "2",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 1
+          }
+        ],
+        "admission_slots": [
+          1,
+          1
+        ],
+        "extraction_gains": [
+          "1",
+          "1"
+        ],
+        "exposures": [
+          "1",
+          "1"
+        ],
+        "policy_biases": [
+          "0",
+          "0"
+        ],
+        "owner_discounts": [
+          "1",
+          "1"
+        ],
+        "horizon": 0,
+        "resident_discount": "1",
+        "application_order": [
+          "SS",
+          "SA",
+          "AS",
+          "AA"
+        ],
+        "equilibrium_order": [
+          "RR",
+          "RX",
+          "XR",
+          "XX"
+        ]
+      },
+      "equilibrium_input_sha256": "f85ae9007a70f2b63e5648fe4414165305d7c3a79a0ec0bef72f36b9e78bb550",
+      "resident_order": [
+        "a",
+        "b"
+      ],
+      "root": "s0",
+      "horizon": 0,
+      "tail_mass": "1/10",
+      "accumulated_utility_support_sizes": [
+        1
+      ],
+      "joint_terminal_utility_distribution": [
+        {
+          "terminal_state": "s0",
+          "probability": "1",
+          "resident_discounted_utilities": [
+            "0",
+            "0"
+          ],
+          "jurisdictions": [
+            0,
+            0
+          ],
+          "liquid_resources": [
+            "2",
+            "2"
+          ]
+        }
+      ],
+      "terminal_state_probabilities": [
+        {
+          "state": "s0",
+          "probability": "1"
+        }
+      ],
+      "resident_utility_summaries": [
+        {
+          "distribution": [
+            {
+              "value": "0",
+              "probability": "1",
+              "cumulative_probability": "1"
+            }
+          ],
+          "mean": "0",
+          "variance": "0",
+          "minimum": "0",
+          "maximum": "0",
+          "lower_quantile": "0",
+          "lower_tail_mean": "0"
+        },
+        {
+          "distribution": [
+            {
+              "value": "0",
+              "probability": "1",
+              "cumulative_probability": "1"
+            }
+          ],
+          "mean": "0",
+          "variance": "0",
+          "minimum": "0",
+          "maximum": "0",
+          "lower_quantile": "0",
+          "lower_tail_mean": "0"
+        }
+      ],
+      "resident_utility_covariance": "0",
+      "reconciliation": {
+        "probability_conserved": true,
+        "resident_objectives": true,
+        "terminal_funds": true,
+        "terminal_locations": true
+      },
+      "interpretation": "Exact pathwise resident objectives under one selected finite-horizon equilibrium. Larger utility is preferred within each stipulated resident scale; no interpersonal comparison is supplied.",
+      "limitations": [
+        "Exactly two residents, at most four periods, fixed admission quotas and priorities, stipulated payoffs and the existing equilibrium selectors.",
+        "Resident discounting starts at exponent zero. Moving costs enter the realized net utility once per admission, as in the unchanged solver.",
+        "Lower quantiles use the smallest value whose cumulative probability reaches tail_mass. The lower-tail mean splits any boundary atom to average exactly that much probability.",
+        "Tail mass is an analyst-supplied descriptive choice, not an estimated confidence level or a risk preference used by the equilibrium solver.",
+        "Utility scales are person-specific. Covariance, means and tails are conditional model quantities, not an interpersonal welfare index or a fairness verdict.",
+        "No empirical data, calibrated uncertainty, full equilibrium correspondence, new Lean theorem or whole-society validation."
+      ],
+      "pathwise_utility_distribution": true,
+      "empirical_data_used": false,
+      "complete_dynamic_equilibrium_set": false,
+      "whole_society_validated": false
+    },
+    "negative_location_dependence": {
+      "schema": "institutional-lab/bilateral-joint-utility/v1",
+      "inputs": {
+        "residents": [
+          {
+            "id": "a",
+            "origin": 1,
+            "utility": [
+              [
+                "5",
+                "0"
+              ],
+              [
+                "2",
+                "0"
+              ]
+            ],
+            "owner_net_receipts": [
+              "5",
+              "4"
+            ],
+            "moving_cost": "0",
+            "liquid_resources": "4",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 0
+          },
+          {
+            "id": "b",
+            "origin": 0,
+            "utility": [
+              [
+                "3",
+                "0"
+              ],
+              [
+                "6",
+                "2"
+              ]
+            ],
+            "owner_net_receipts": [
+              "2",
+              "-1"
+            ],
+            "moving_cost": "2",
+            "liquid_resources": "4",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 1
+          }
+        ],
+        "admission_slots": [
+          1,
+          1
+        ],
+        "extraction_gains": [
+          "2",
+          "1"
+        ],
+        "exposures": [
+          "1",
+          "1"
+        ],
+        "policy_biases": [
+          "0",
+          "0"
+        ],
+        "owner_discounts": [
+          "1",
+          "1"
+        ],
+        "horizon": 3,
+        "resident_discount": "1",
+        "application_order": [
+          "SS",
+          "SA",
+          "AS",
+          "AA"
+        ],
+        "equilibrium_order": [
+          "RR",
+          "RX",
+          "XR",
+          "XX"
+        ]
+      },
+      "equilibrium_input_sha256": "c014a2a6620bb31f59387f1ec71389db266cf94c68a14865ebf8ae2cae959e5f",
+      "resident_order": [
+        "a",
+        "b"
+      ],
+      "root": "s0",
+      "horizon": 3,
+      "tail_mass": "1/10",
+      "accumulated_utility_support_sizes": [
+        1,
+        1,
+        1,
+        4
+      ],
+      "joint_terminal_utility_distribution": [
+        {
+          "terminal_state": "s3",
+          "probability": "4/15",
+          "resident_discounted_utilities": [
+            "12",
+            "6"
+          ],
+          "jurisdictions": [
+            1,
+            0
+          ],
+          "liquid_resources": [
+            "4",
+            "4"
+          ]
+        },
+        {
+          "terminal_state": "s5",
+          "probability": "2/15",
+          "resident_discounted_utilities": [
+            "10",
+            "6"
+          ],
+          "jurisdictions": [
+            0,
+            0
+          ],
+          "liquid_resources": [
+            "4",
+            "4"
+          ]
+        },
+        {
+          "terminal_state": "s5",
+          "probability": "1/5",
+          "resident_discounted_utilities": [
+            "15",
+            "9"
+          ],
+          "jurisdictions": [
+            0,
+            0
+          ],
+          "liquid_resources": [
+            "4",
+            "4"
+          ]
+        },
+        {
+          "terminal_state": "s6",
+          "probability": "2/5",
+          "resident_discounted_utilities": [
+            "15",
+            "10"
+          ],
+          "jurisdictions": [
+            0,
+            1
+          ],
+          "liquid_resources": [
+            "4",
+            "2"
+          ]
+        }
+      ],
+      "terminal_state_probabilities": [
+        {
+          "state": "s3",
+          "probability": "4/15"
+        },
+        {
+          "state": "s5",
+          "probability": "1/3"
+        },
+        {
+          "state": "s6",
+          "probability": "2/5"
+        }
+      ],
+      "resident_utility_summaries": [
+        {
+          "distribution": [
+            {
+              "value": "10",
+              "probability": "2/15",
+              "cumulative_probability": "2/15"
+            },
+            {
+              "value": "12",
+              "probability": "4/15",
+              "cumulative_probability": "2/5"
+            },
+            {
+              "value": "15",
+              "probability": "3/5",
+              "cumulative_probability": "1"
+            }
+          ],
+          "mean": "203/15",
+          "variance": "806/225",
+          "minimum": "10",
+          "maximum": "15",
+          "lower_quantile": "10",
+          "lower_tail_mean": "10"
+        },
+        {
+          "distribution": [
+            {
+              "value": "6",
+              "probability": "2/5",
+              "cumulative_probability": "2/5"
+            },
+            {
+              "value": "9",
+              "probability": "1/5",
+              "cumulative_probability": "3/5"
+            },
+            {
+              "value": "10",
+              "probability": "2/5",
+              "cumulative_probability": "1"
+            }
+          ],
+          "mean": "41/5",
+          "variance": "84/25",
+          "minimum": "6",
+          "maximum": "10",
+          "lower_quantile": "6",
+          "lower_tail_mean": "6"
+        }
+      ],
+      "resident_utility_covariance": "242/75",
+      "reconciliation": {
+        "probability_conserved": true,
+        "resident_objectives": true,
+        "terminal_funds": true,
+        "terminal_locations": true
+      },
+      "interpretation": "Exact pathwise resident objectives under one selected finite-horizon equilibrium. Larger utility is preferred within each stipulated resident scale; no interpersonal comparison is supplied.",
+      "limitations": [
+        "Exactly two residents, at most four periods, fixed admission quotas and priorities, stipulated payoffs and the existing equilibrium selectors.",
+        "Resident discounting starts at exponent zero. Moving costs enter the realized net utility once per admission, as in the unchanged solver.",
+        "Lower quantiles use the smallest value whose cumulative probability reaches tail_mass. The lower-tail mean splits any boundary atom to average exactly that much probability.",
+        "Tail mass is an analyst-supplied descriptive choice, not an estimated confidence level or a risk preference used by the equilibrium solver.",
+        "Utility scales are person-specific. Covariance, means and tails are conditional model quantities, not an interpersonal welfare index or a fairness verdict.",
+        "No empirical data, calibrated uncertainty, full equilibrium correspondence, new Lean theorem or whole-society validation."
+      ],
+      "pathwise_utility_distribution": true,
+      "empirical_data_used": false,
+      "complete_dynamic_equilibrium_set": false,
+      "whole_society_validated": false
+    },
+    "correlated_moving_expenditure": {
+      "schema": "institutional-lab/bilateral-joint-utility/v1",
+      "inputs": {
+        "residents": [
+          {
+            "id": "a",
+            "origin": 0,
+            "utility": [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "2",
+                "-1"
+              ]
+            ],
+            "owner_net_receipts": [
+              "4",
+              "0"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "3",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 0
+          },
+          {
+            "id": "b",
+            "origin": 0,
+            "utility": [
+              [
+                "5",
+                "2"
+              ],
+              [
+                "3",
+                "-2"
+              ]
+            ],
+            "owner_net_receipts": [
+              "2",
+              "4"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "3",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 1
+          }
+        ],
+        "admission_slots": [
+          1,
+          1
+        ],
+        "extraction_gains": [
+          "1",
+          "1"
+        ],
+        "exposures": [
+          "1",
+          "1"
+        ],
+        "policy_biases": [
+          "0",
+          "0"
+        ],
+        "owner_discounts": [
+          "1",
+          "1"
+        ],
+        "horizon": 2,
+        "resident_discount": "1",
+        "application_order": [
+          "SS",
+          "SA",
+          "AS",
+          "AA"
+        ],
+        "equilibrium_order": [
+          "RR",
+          "RX",
+          "XR",
+          "XX"
+        ]
+      },
+      "equilibrium_input_sha256": "9227c5ddebaa239a1e786890f08d829f995b249d767d638bf0fbab29dffcc636",
+      "resident_order": [
+        "a",
+        "b"
+      ],
+      "root": "s0",
+      "horizon": 2,
+      "tail_mass": "1/10",
+      "accumulated_utility_support_sizes": [
+        1,
+        3,
+        6
+      ],
+      "joint_terminal_utility_distribution": [
+        {
+          "terminal_state": "s2",
+          "probability": "1/5",
+          "resident_discounted_utilities": [
+            "0",
+            "4"
+          ],
+          "jurisdictions": [
+            0,
+            0
+          ],
+          "liquid_resources": [
+            "3",
+            "3"
+          ]
+        },
+        {
+          "terminal_state": "s2",
+          "probability": "3/4",
+          "resident_discounted_utilities": [
+            "0",
+            "7"
+          ],
+          "jurisdictions": [
+            0,
+            0
+          ],
+          "liquid_resources": [
+            "3",
+            "3"
+          ]
+        },
+        {
+          "terminal_state": "s6",
+          "probability": "1/160",
+          "resident_discounted_utilities": [
+            "0",
+            "3"
+          ],
+          "jurisdictions": [
+            0,
+            0
+          ],
+          "liquid_resources": [
+            "3",
+            "1"
+          ]
+        },
+        {
+          "terminal_state": "s6",
+          "probability": "3/160",
+          "resident_discounted_utilities": [
+            "0",
+            "6"
+          ],
+          "jurisdictions": [
+            0,
+            0
+          ],
+          "liquid_resources": [
+            "3",
+            "1"
+          ]
+        },
+        {
+          "terminal_state": "s7",
+          "probability": "1/160",
+          "resident_discounted_utilities": [
+            "1",
+            "5"
+          ],
+          "jurisdictions": [
+            1,
+            1
+          ],
+          "liquid_resources": [
+            "2",
+            "2"
+          ]
+        },
+        {
+          "terminal_state": "s8",
+          "probability": "3/160",
+          "resident_discounted_utilities": [
+            "1",
+            "6"
+          ],
+          "jurisdictions": [
+            1,
+            0
+          ],
+          "liquid_resources": [
+            "2",
+            "1"
+          ]
+        }
+      ],
+      "terminal_state_probabilities": [
+        {
+          "state": "s2",
+          "probability": "19/20"
+        },
+        {
+          "state": "s6",
+          "probability": "1/40"
+        },
+        {
+          "state": "s7",
+          "probability": "1/160"
+        },
+        {
+          "state": "s8",
+          "probability": "3/160"
+        }
+      ],
+      "resident_utility_summaries": [
+        {
+          "distribution": [
+            {
+              "value": "0",
+              "probability": "39/40",
+              "cumulative_probability": "39/40"
+            },
+            {
+              "value": "1",
+              "probability": "1/40",
+              "cumulative_probability": "1"
+            }
+          ],
+          "mean": "1/40",
+          "variance": "39/1600",
+          "minimum": "0",
+          "maximum": "1",
+          "lower_quantile": "0",
+          "lower_tail_mean": "0"
+        },
+        {
+          "distribution": [
+            {
+              "value": "3",
+              "probability": "1/160",
+              "cumulative_probability": "1/160"
+            },
+            {
+              "value": "4",
+              "probability": "1/5",
+              "cumulative_probability": "33/160"
+            },
+            {
+              "value": "5",
+              "probability": "1/160",
+              "cumulative_probability": "17/80"
+            },
+            {
+              "value": "6",
+              "probability": "3/80",
+              "cumulative_probability": "1/4"
+            },
+            {
+              "value": "7",
+              "probability": "3/4",
+              "cumulative_probability": "1"
+            }
+          ],
+          "mean": "253/40",
+          "variance": "2411/1600",
+          "minimum": "3",
+          "maximum": "7",
+          "lower_quantile": "4",
+          "lower_tail_mean": "63/16"
+        }
+      ],
+      "resident_utility_covariance": "-23/1600",
+      "reconciliation": {
+        "probability_conserved": true,
+        "resident_objectives": true,
+        "terminal_funds": true,
+        "terminal_locations": true
+      },
+      "interpretation": "Exact pathwise resident objectives under one selected finite-horizon equilibrium. Larger utility is preferred within each stipulated resident scale; no interpersonal comparison is supplied.",
+      "limitations": [
+        "Exactly two residents, at most four periods, fixed admission quotas and priorities, stipulated payoffs and the existing equilibrium selectors.",
+        "Resident discounting starts at exponent zero. Moving costs enter the realized net utility once per admission, as in the unchanged solver.",
+        "Lower quantiles use the smallest value whose cumulative probability reaches tail_mass. The lower-tail mean splits any boundary atom to average exactly that much probability.",
+        "Tail mass is an analyst-supplied descriptive choice, not an estimated confidence level or a risk preference used by the equilibrium solver.",
+        "Utility scales are person-specific. Covariance, means and tails are conditional model quantities, not an interpersonal welfare index or a fairness verdict.",
+        "No empirical data, calibrated uncertainty, full equilibrium correspondence, new Lean theorem or whole-society validation."
+      ],
+      "pathwise_utility_distribution": true,
+      "empirical_data_used": false,
+      "complete_dynamic_equilibrium_set": false,
+      "whole_society_validated": false
+    },
+    "reachable_resident_mixing": {
+      "schema": "institutional-lab/bilateral-joint-utility/v1",
+      "inputs": {
+        "residents": [
+          {
+            "id": "a",
+            "origin": 0,
+            "utility": [
+              [
+                "3",
+                "0"
+              ],
+              [
+                "3",
+                "-2"
+              ]
+            ],
+            "owner_net_receipts": [
+              "2",
+              "1"
+            ],
+            "moving_cost": "2",
+            "liquid_resources": "4",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 0
+          },
+          {
+            "id": "b",
+            "origin": 1,
+            "utility": [
+              [
+                "5",
+                "3"
+              ],
+              [
+                "4",
+                "-1"
+              ]
+            ],
+            "owner_net_receipts": [
+              "-2",
+              "-3"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "4",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 1
+          }
+        ],
+        "admission_slots": [
+          1,
+          1
+        ],
+        "extraction_gains": [
+          "1",
+          "0"
+        ],
+        "exposures": [
+          "1",
+          "1"
+        ],
+        "policy_biases": [
+          "0",
+          "0"
+        ],
+        "owner_discounts": [
+          "1",
+          "1"
+        ],
+        "horizon": 3,
+        "resident_discount": "1",
+        "application_order": [
+          "SS",
+          "SA",
+          "AS",
+          "AA"
+        ],
+        "equilibrium_order": [
+          "RR",
+          "RX",
+          "XR",
+          "XX"
+        ]
+      },
+      "equilibrium_input_sha256": "90d879d7c1e6bb8cb4d134bbf3ae063b9d380b4ef5c169f08e531c452f800b4d",
+      "resident_order": [
+        "a",
+        "b"
+      ],
+      "root": "s0",
+      "horizon": 3,
+      "tail_mass": "1/10",
+      "accumulated_utility_support_sizes": [
+        1,
+        4,
+        4,
+        4
+      ],
+      "joint_terminal_utility_distribution": [
+        {
+          "terminal_state": "s4",
+          "probability": "1/4",
+          "resident_discounted_utilities": [
+            "3",
+            "11"
+          ],
+          "jurisdictions": [
+            0,
+            0
+          ],
+          "liquid_resources": [
+            "4",
+            "3"
+          ]
+        },
+        {
+          "terminal_state": "s4",
+          "probability": "1/4",
+          "resident_discounted_utilities": [
+            "6",
+            "12"
+          ],
+          "jurisdictions": [
+            0,
+            0
+          ],
+          "liquid_resources": [
+            "4",
+            "3"
+          ]
+        },
+        {
+          "terminal_state": "s6",
+          "probability": "1/4",
+          "resident_discounted_utilities": [
+            "2",
+            "9"
+          ],
+          "jurisdictions": [
+            1,
+            0
+          ],
+          "liquid_resources": [
+            "2",
+            "3"
+          ]
+        },
+        {
+          "terminal_state": "s6",
+          "probability": "1/4",
+          "resident_discounted_utilities": [
+            "7",
+            "8"
+          ],
+          "jurisdictions": [
+            1,
+            0
+          ],
+          "liquid_resources": [
+            "2",
+            "3"
+          ]
+        }
+      ],
+      "terminal_state_probabilities": [
+        {
+          "state": "s4",
+          "probability": "1/2"
+        },
+        {
+          "state": "s6",
+          "probability": "1/2"
+        }
+      ],
+      "resident_utility_summaries": [
+        {
+          "distribution": [
+            {
+              "value": "2",
+              "probability": "1/4",
+              "cumulative_probability": "1/4"
+            },
+            {
+              "value": "3",
+              "probability": "1/4",
+              "cumulative_probability": "1/2"
+            },
+            {
+              "value": "6",
+              "probability": "1/4",
+              "cumulative_probability": "3/4"
+            },
+            {
+              "value": "7",
+              "probability": "1/4",
+              "cumulative_probability": "1"
+            }
+          ],
+          "mean": "9/2",
+          "variance": "17/4",
+          "minimum": "2",
+          "maximum": "7",
+          "lower_quantile": "2",
+          "lower_tail_mean": "2"
+        },
+        {
+          "distribution": [
+            {
+              "value": "8",
+              "probability": "1/4",
+              "cumulative_probability": "1/4"
+            },
+            {
+              "value": "9",
+              "probability": "1/4",
+              "cumulative_probability": "1/2"
+            },
+            {
+              "value": "11",
+              "probability": "1/4",
+              "cumulative_probability": "3/4"
+            },
+            {
+              "value": "12",
+              "probability": "1/4",
+              "cumulative_probability": "1"
+            }
+          ],
+          "mean": "10",
+          "variance": "5/2",
+          "minimum": "8",
+          "maximum": "12",
+          "lower_quantile": "8",
+          "lower_tail_mean": "8"
+        }
+      ],
+      "resident_utility_covariance": "-1/4",
+      "reconciliation": {
+        "probability_conserved": true,
+        "resident_objectives": true,
+        "terminal_funds": true,
+        "terminal_locations": true
+      },
+      "interpretation": "Exact pathwise resident objectives under one selected finite-horizon equilibrium. Larger utility is preferred within each stipulated resident scale; no interpersonal comparison is supplied.",
+      "limitations": [
+        "Exactly two residents, at most four periods, fixed admission quotas and priorities, stipulated payoffs and the existing equilibrium selectors.",
+        "Resident discounting starts at exponent zero. Moving costs enter the realized net utility once per admission, as in the unchanged solver.",
+        "Lower quantiles use the smallest value whose cumulative probability reaches tail_mass. The lower-tail mean splits any boundary atom to average exactly that much probability.",
+        "Tail mass is an analyst-supplied descriptive choice, not an estimated confidence level or a risk preference used by the equilibrium solver.",
+        "Utility scales are person-specific. Covariance, means and tails are conditional model quantities, not an interpersonal welfare index or a fairness verdict.",
+        "No empirical data, calibrated uncertainty, full equilibrium correspondence, new Lean theorem or whole-society validation."
+      ],
+      "pathwise_utility_distribution": true,
+      "empirical_data_used": false,
+      "complete_dynamic_equilibrium_set": false,
+      "whole_society_validated": false
+    }
+  },
+  "empirical_data_used": false,
+  "interpersonal_welfare_comparison": false,
+  "causal_institutional_ranking_established": false,
+  "complete_dynamic_equilibrium_set": false,
+  "whole_society_validated": false
+}

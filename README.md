@@ -226,6 +226,14 @@ application, rejection, spending and payoff accounts reconcile with backward
 induction. These are conditional model risks, not measured migration uncertainty
 or a fairness ranking.
 
+The separate [individual utility-risk audit](docs/BILATERAL_JOINT_UTILITY.md)
+retains cumulative discounted payoff distributions when histories reach the same
+terminal locations and funds. Exact per-person marginal laws, variances,
+quantiles and lower-tail means expose risks hidden by expected payoffs, without
+adding interpersonal welfare weights or changing equilibrium behavior. These
+remain stipulated model outcomes, not calibrated human well-being or a fairness
+verdict.
+
 ## Ruler-preference frontier (0.24)
 
 The [exact preference model](docs/RULER_PREFERENCE_FRONTIER.md) extends exit discipline with the decision-maker's financial exposure, separate private/social/competitive benefits and governance penalties. A [Lean module](docs/BIASED_RULER_FORMAL_SCOPE.md) proves conditional thresholds, bounded-preference guarantees, finite-deterrence limits and exit-feedback reversal. These are two-action incentive results, not a proof that every monarchy fails or a full repeated-game equilibrium analysis.

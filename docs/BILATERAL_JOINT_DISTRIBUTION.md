@@ -7,6 +7,10 @@ law of terminal locations and liquid resources, rather than inferring independen
 outcomes from each resident's marginal. The underlying solver, equilibrium
 selectors, legacy defaults, source data and previous fixtures are unchanged.
 
+The separate [individual utility-risk audit](BILATERAL_JOINT_UTILITY.md) now
+retains cumulative discounted utility when histories share the same physical
+endpoint. It leaves this terminal-state report unchanged.
+
 This closes a diagnostic gap: shared policies and admission competition can
 create dependence between residents. Mean population and mean spending alone
 cannot describe concentration or liquidity risk. These are stipulated model
