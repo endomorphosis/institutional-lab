@@ -90,3 +90,15 @@ Official sources:
 - https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b07001.dat
 - https://api.census.gov/data/2024/acs/acs1/groups/B07001.html
 - https://www2.census.gov/programs-surveys/acs/tech_docs/subject_definitions/2024_ACSSubjectDefinitions.pdf#page=132
+
+## Prior-year reference model
+
+The opt-in [temporal workflow](../../docs/RESIDENTIAL_MOBILITY_TEMPORAL.md) adds
+verified official 2023 estimates and prior-only fitted endpoint-share baselines.
+It compares all 15 ages and all five categories with the already-inspected 2024
+table, retaining an unfavorable pooled ordering alongside favorable within-age
+comparisons. It does not modify this 2024 snapshot or fit a policy-exit mechanism.
+
+```sh
+python3 -m empirical.residential_mobility.temporal --output runs/mobility-temporal.json
+```

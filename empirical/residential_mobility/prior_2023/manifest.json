@@ -1,0 +1,27 @@
+{
+  "complete_table_download": {
+    "bytes": 3249646,
+    "sha256": "e866484e228ae3ff46ae153a1f2d1281afe1c942ec02db31703a7e2f48e5e834",
+    "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b07001.dat"
+  },
+  "data_kind": "observed survey estimates",
+  "extraction": "Unmodified header line and unique row starting with ASCII 0100000US|, retaining original line endings, in source order",
+  "geography": "0100000US",
+  "retention": "Only the byte-exact header and national row of the table are retained here; complete metadata is retained. Complete table download was checked during preparation, not bundled. Hashes establish retained-byte consistency, not independent source authentication.",
+  "retrieved_at_utc": "2026-11-11T05:04:48.212523+00:00",
+  "schema": "institutional-lab/acs-mobility-prior-source/v1",
+  "sources": {
+    "B07001.json": {
+      "bytes": 386008,
+      "sha256": "48246026caaaa702418610f596ff4dc24682d931c438a20e1e7ad847db5fa9d6",
+      "url": "https://api.census.gov/data/2023/acs/acs1/groups/B07001.json"
+    },
+    "acsdt1y2023-b07001-national.dat": {
+      "bytes": 3632,
+      "filename": "acsdt1y2023-b07001-national.dat",
+      "sha256": "69000dea1318833d7b4124cb02226900806217cde74a7cc0fa6048601d3252c2",
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b07001.dat"
+    }
+  },
+  "year": 2023
+}

@@ -46,6 +46,14 @@ reports equally weighted run discrepancies and conditional Monte Carlo variabili
 not independence of recurring person-observations. The integrated engine remains
 household-only and cannot pass the national ACS observation-coverage gate.
 
+The [prior-year mobility baseline](docs/RESIDENTIAL_MOBILITY_TEMPORAL.md) now fits
+descriptive age-specific endpoint shares from official 2023 ACS data and compares
+them with the already-inspected 2024 table. Mean within-age total variation is
+0.390% versus 5.500% for an age-blind prior baseline under 2024 age weights, but
+the pooled national metric slightly favors the age-blind baseline. Both results
+and all count MOEs are retained. This is retrospective aggregate evidence, not a
+calibrated migration hazard, policy effect, demographic fairness finding or holdout.
+
 The v0.20 starter target is **provisional U.S. national**, not a universal human model. Default empirical table forcing initializes July 2024 population estimates and holds 2024 period rates fixed, with no migration. Projection counts are calculated expected masses, **not observed calendar-year totals or official forecasts**. A three-coefficient fertility curve is available only through an explicitly selected fitted profile. In already-inspected 2025 retrospective assessment, it **fails to beat 2024 age-profile persistence** (weighted RMSE 4.055 versus 2.414 births per 1,000 female-years). Table forcing remains default.
 
 See the [CLI/profile guide](docs/EMPIRICAL_DEMOGRAPHY.md), [source manifest](empirical/v20/source_manifest.json), [calibration scope](empirical/v20/CALIBRATION_SCOPE.md), [parameter registry](empirical/v20/PARAMETER_REGISTRY.json), and [bounded numerical acceptance report](validation/empirical_demography/acceptance.json). Economic, political, mating, cultural and inherited behavioral mechanisms remain empirically unidentified. Numerical convergence is not empirical uncertainty or whole-society validation.

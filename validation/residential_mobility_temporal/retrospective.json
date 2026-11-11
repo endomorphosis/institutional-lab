@@ -1,0 +1,3275 @@
+{
+  "age_bins": [
+    "1 to 4 years",
+    "5 to 17 years",
+    "18 and 19 years",
+    "20 to 24 years",
+    "25 to 29 years",
+    "30 to 34 years",
+    "35 to 39 years",
+    "40 to 44 years",
+    "45 to 49 years",
+    "50 to 54 years",
+    "55 to 59 years",
+    "60 to 64 years",
+    "65 to 69 years",
+    "70 to 74 years",
+    "75 years and over"
+  ],
+  "categories": [
+    "same_house",
+    "within_county",
+    "different_county_same_state",
+    "different_state",
+    "from_abroad"
+  ],
+  "causal_policy_effect_identified": false,
+  "estimate_units": "survey-estimated current-resident persons age 1+",
+  "estimated_population_totals": {
+    "2023": 331383809,
+    "2024": 336636468
+  },
+  "evaluation_age_weights": {
+    "equal_age": {
+      "1 to 4 years": "1/15",
+      "18 and 19 years": "1/15",
+      "20 to 24 years": "1/15",
+      "25 to 29 years": "1/15",
+      "30 to 34 years": "1/15",
+      "35 to 39 years": "1/15",
+      "40 to 44 years": "1/15",
+      "45 to 49 years": "1/15",
+      "5 to 17 years": "1/15",
+      "50 to 54 years": "1/15",
+      "55 to 59 years": "1/15",
+      "60 to 64 years": "1/15",
+      "65 to 69 years": "1/15",
+      "70 to 74 years": "1/15",
+      "75 years and over": "1/15"
+    },
+    "prior_2023_age": {
+      "1 to 4 years": "14802610/331383809",
+      "18 and 19 years": "8856960/331383809",
+      "20 to 24 years": "21618383/331383809",
+      "25 to 29 years": "21906706/331383809",
+      "30 to 34 years": "23405056/331383809",
+      "35 to 39 years": "22650099/331383809",
+      "40 to 44 years": "22126485/331383809",
+      "45 to 49 years": "19859230/331383809",
+      "5 to 17 years": "54314739/331383809",
+      "50 to 54 years": "20661941/331383809",
+      "55 to 59 years": "20198508/331383809",
+      "60 to 64 years": "21676036/331383809",
+      "65 to 69 years": "19026961/331383809",
+      "70 to 74 years": "15797857/331383809",
+      "75 years and over": "24482238/331383809"
+    },
+    "target_2024_age": {
+      "1 to 4 years": "14890525/336636468",
+      "18 and 19 years": "2259601/84159117",
+      "20 to 24 years": "22232555/336636468",
+      "25 to 29 years": "2480439/37404052",
+      "30 to 34 years": "11937227/168318234",
+      "35 to 39 years": "645996/9351013",
+      "40 to 44 years": "22701029/336636468",
+      "45 to 49 years": "20348201/336636468",
+      "5 to 17 years": "7794895/48090924",
+      "50 to 54 years": "5118671/84159117",
+      "55 to 59 years": "554411/9351013",
+      "60 to 64 years": "21728465/336636468",
+      "65 to 69 years": "2765269/48090924",
+      "70 to 74 years": "4057052/84159117",
+      "75 years and over": "6415048/84159117"
+    }
+  },
+  "evaluation_role": "retrospective_development_comparison_of_observed_aggregate_tables",
+  "geography": "0100000US",
+  "held_out_validation_established": false,
+  "integrated_society_calibrated": false,
+  "limitations": [
+    "2024 was already inspected before this comparison was designed; no untouched holdout or forecast issuance is claimed.",
+    "2023 alone supplies probability estimates. Target-year weights are used only for clearly labeled descriptive evaluation and pooled standardization.",
+    "These are endpoint composition probabilities among current residents, not annual move events, origin-based hazards, individual longitudinal validation or policy-induced exit.",
+    "2023 and 2024 ACS use different population-control vintages; the 2024 international-migration methodology change can affect comparisons.",
+    "Cross-sections are not linked individual histories; no household, income, political exposure or migration-motive joint is observed.",
+    "Annual interview/lookback windows can overlap across years; the two tables are not assumed statistically independent.",
+    "Brier scores use survey-estimated masses, not independent individual trials; the observed-distribution term is not model error.",
+    "Equal-age, prior-age and target-age summaries answer different questions. Pooled discrepancy can conceal opposite age-specific errors.",
+    "No simulation parameter, strategic-game utility, admission quota, empirical source snapshot or historical result is modified."
+  ],
+  "methods": {
+    "always_same_house": {
+      "age_weighted_scores": {
+        "equal_age": {
+          "excess_brier": "3332399549335607738890925568656962530067720012725401442972217713078101274035880309595293109602866987167672577128297042751497597251754567163134098643151419143615461208067716684251789/124098585867401349153170529153784533658957706846730978027602784659067578649978057092002489675061353692539104428896294605386664821510035496864658314177226808357930535436092401809200000",
+          "expected_categorical_brier": "7475723847285344108601693054127859386498049256487957923321583334485755667841986954720598207/30508021797643814431836209029812622527657750981356076653949120590156525541777811919930913000",
+          "observed_distribution_term": "27076873262150653093798461015855090763179019936624498110453066432689579609366123507387078420687170849991928078543764581097109733810598997694694106398022847021222830684525012872147011/124098585867401349153170529153784533658957706846730978027602784659067578649978057092002489675061353692539104428896294605386664821510035496864658314177226808357930535436092401809200000",
+          "total_variation": "7475723847285344108601693054127859386498049256487957923321583334485755667841986954720598207/61016043595287628863672418059625245055315501962712153307898241180313051083555623839861826000"
+        },
+        "prior_2023_age": {
+          "excess_brier": "344197937911277229939846453211509062400150099648773335621767260701147199941056190807546482403627198081950949999087511743154680511372377759491459672344571764280998783167159714649461984897/14059576778206163423629598077786894198015080979410287417805920656180711316730532077117008022565813229172589164819290178570661506447282288778194198166006195148910788441101461944441431536000",
+          "expected_categorical_brier": "173941778559073532626148076913767703169469307300578372393364906229793795663844435521376427031571/740649411601335857268209070506923180182742371324195213690962232481054750200741387964271719178580",
+          "observed_distribution_term": "2957698684542770920259206041344704413346119414681183438946662581135559352032454091702660941229407191086469861011081397256954255767667584851907312695181828792231497095186853475033114038303/14059576778206163423629598077786894198015080979410287417805920656180711316730532077117008022565813229172589164819290178570661506447282288778194198166006195148910788441101461944441431536000",
+          "total_variation": "173941778559073532626148076913767703169469307300578372393364906229793795663844435521376427031571/1481298823202671714536418141013846360365484742648390427381924464962109500401482775928543438357160"
+        },
+        "target_2024_age": {
+          "excess_brier": "16827181729364346649948130944837964405366475989145576405640861337346138871298017370162345578841779/684674180241721627492051210820388529968529173545816233008179347145091221702391269699589423755685600",
+          "expected_categorical_brier": "6599659/28053039",
+          "observed_distribution_term": "144246850773848596317570047814749349657240904157946794389499298058583321289121032579981117908091821/684674180241721627492051210820388529968529173545816233008179347145091221702391269699589423755685600",
+          "total_variation": "6599659/56106078"
+        }
+      },
+      "by_age": {
+        "1 to 4 years": {
+          "observed_shares": {
+            "different_county_same_state": "471051/14890525",
+            "different_state": "26896/1145425",
+            "from_abroad": "27356/2978105",
+            "same_house": "12782008/14890525",
+            "within_county": "1151038/14890525"
+          },
+          "probabilities": {
+            "different_county_same_state": "0",
+            "different_state": "0",
+            "from_abroad": "0",
+            "same_house": "1",
+            "within_county": "0"
+          },
+          "scores": {
+            "excess_brier": "6133583953638/221727734775625",
+            "expected_categorical_brier": "4217034/14890525",
+            "observed_distribution_term": "56660266249212/221727734775625",
+            "total_variation": "2108517/14890525"
+          },
+          "share_difference": {
+            "different_county_same_state": "-471051/14890525",
+            "different_state": "-26896/1145425",
+            "from_abroad": "-27356/2978105",
+            "same_house": "2108517/14890525",
+            "within_county": "-1151038/14890525"
+          }
+        },
+        "18 and 19 years": {
+          "observed_shares": {
+            "different_county_same_state": "393321/4519202",
+            "different_state": "517847/9038404",
+            "from_abroad": "125057/9038404",
+            "same_house": "1734962/2259601",
+            "within_county": "334505/4519202"
+          },
+          "probabilities": {
+            "different_county_same_state": "0",
+            "different_state": "0",
+            "from_abroad": "0",
+            "same_house": "1",
+            "within_county": "0"
+          },
+          "scores": {
+            "excess_brier": "2877061035029/40846373433608",
+            "expected_categorical_brier": "1049278/2259601",
+            "observed_distribution_term": "16090535909595/40846373433608",
+            "total_variation": "524639/2259601"
+          },
+          "share_difference": {
+            "different_county_same_state": "-393321/4519202",
+            "different_state": "-517847/9038404",
+            "from_abroad": "-125057/9038404",
+            "same_house": "524639/2259601",
+            "within_county": "-334505/4519202"
+          }
+        },
+        "20 to 24 years": {
+          "observed_shares": {
+            "different_county_same_state": "1637991/22232555",
+            "different_state": "1101286/22232555",
+            "from_abroad": "326269/22232555",
+            "same_house": "3279143/4446511",
+            "within_county": "2771294/22232555"
+          },
+          "probabilities": {
+            "different_county_same_state": "0",
+            "different_state": "0",
+            "from_abroad": "0",
+            "same_house": "1",
+            "within_county": "0"
+          },
+          "scores": {
+            "excess_brier": "45751068450274/494286501828025",
+            "expected_categorical_brier": "2334736/4446511",
+            "observed_distribution_term": "213784664202126/494286501828025",
+            "total_variation": "1167368/4446511"
+          },
+          "share_difference": {
+            "different_county_same_state": "-1637991/22232555",
+            "different_state": "-1101286/22232555",
+            "from_abroad": "-326269/22232555",
+            "same_house": "1167368/4446511",
+            "within_county": "-2771294/22232555"
+          }
+        },
+        "25 to 29 years": {
+          "observed_shares": {
+            "different_county_same_state": "468008/7441317",
+            "different_state": "25957/572409",
+            "from_abroad": "23866/1717227",
+            "same_house": "16955077/22323951",
+            "within_county": "2642269/22323951"
+          },
+          "probabilities": {
+            "different_county_same_state": "0",
+            "different_state": "0",
+            "from_abroad": "0",
+            "same_house": "1",
+            "within_county": "0"
+          },
+          "scores": {
+            "excess_brier": "12966244923902/166119596083467",
+            "expected_categorical_brier": "10737748/22323951",
+            "observed_distribution_term": "66936741810214/166119596083467",
+            "total_variation": "5368874/22323951"
+          },
+          "share_difference": {
+            "different_county_same_state": "-468008/7441317",
+            "different_state": "-25957/572409",
+            "from_abroad": "-23866/1717227",
+            "same_house": "5368874/22323951",
+            "within_county": "-2642269/22323951"
+          }
+        },
+        "30 to 34 years": {
+          "observed_shares": {
+            "different_county_same_state": "507637/11937227",
+            "different_state": "374916/11937227",
+            "from_abroad": "277629/23874454",
+            "same_house": "9841987/11937227",
+            "within_county": "2147745/23874454"
+          },
+          "probabilities": {
+            "different_county_same_state": "0",
+            "different_state": "0",
+            "from_abroad": "0",
+            "same_house": "1",
+            "within_county": "0"
+          },
+          "scores": {
+            "excess_brier": "11921519200183/284994776899058",
+            "expected_categorical_brier": "4190480/11937227",
+            "observed_distribution_term": "88123902797737/284994776899058",
+            "total_variation": "2095240/11937227"
+          },
+          "share_difference": {
+            "different_county_same_state": "-507637/11937227",
+            "different_state": "-374916/11937227",
+            "from_abroad": "-277629/23874454",
+            "same_house": "2095240/11937227",
+            "within_county": "-2147745/23874454"
+          }
+        },
+        "35 to 39 years": {
+          "observed_shares": {
+            "different_county_same_state": "745409/23255856",
+            "different_state": "41971/1788912",
+            "from_abroad": "222569/23255856",
+            "same_house": "10082921/11627928",
+            "within_county": "175157/2583984"
+          },
+          "probabilities": {
+            "different_county_same_state": "0",
+            "different_state": "0",
+            "from_abroad": "0",
+            "same_house": "1",
+            "within_county": "0"
+          },
+          "scores": {
+            "excess_brier": "808508778871/33802177393296",
+            "expected_categorical_brier": "1545007/5813964",
+            "observed_distribution_term": "8174106298877/33802177393296",
+            "total_variation": "1545007/11627928"
+          },
+          "share_difference": {
+            "different_county_same_state": "-745409/23255856",
+            "different_state": "-41971/1788912",
+            "from_abroad": "-222569/23255856",
+            "same_house": "1545007/11627928",
+            "within_county": "-175157/2583984"
+          }
+        },
+        "40 to 44 years": {
+          "observed_shares": {
+            "different_county_same_state": "563032/22701029",
+            "different_state": "392731/22701029",
+            "from_abroad": "163651/22701029",
+            "same_house": "20368373/22701029",
+            "within_county": "1213242/22701029"
+          },
+          "probabilities": {
+            "different_county_same_state": "0",
+            "different_state": "0",
+            "from_abroad": "0",
+            "same_house": "1",
+            "within_county": "0"
+          },
+          "scores": {
+            "excess_brier": "7411264486086/515336717658841",
+            "expected_categorical_brier": "4665312/22701029",
+            "observed_distribution_term": "98496118519962/515336717658841",
+            "total_variation": "2332656/22701029"
+          },
+          "share_difference": {
+            "different_county_same_state": "-563032/22701029",
+            "different_state": "-392731/22701029",
+            "from_abroad": "-163651/22701029",
+            "same_house": "2332656/22701029",
+            "within_county": "-1213242/22701029"
+          }
+        },
+        "45 to 49 years": {
+          "observed_shares": {
+            "different_county_same_state": "413952/20348201",
+            "different_state": "283324/20348201",
+            "from_abroad": "120943/20348201",
+            "same_house": "18623795/20348201",
+            "within_county": "906187/20348201"
+          },
+          "probabilities": {
+            "different_county_same_state": "0",
+            "different_state": "0",
+            "from_abroad": "0",
+            "same_house": "1",
+            "within_county": "0"
+          },
+          "scores": {
+            "excess_brier": "4061006888334/414049283936401",
+            "expected_categorical_brier": "3448812/20348201",
+            "observed_distribution_term": "66116112898878/414049283936401",
+            "total_variation": "1724406/20348201"
+          },
+          "share_difference": {
+            "different_county_same_state": "-413952/20348201",
+            "different_state": "-283324/20348201",
+            "from_abroad": "-120943/20348201",
+            "same_house": "1724406/20348201",
+            "within_county": "-906187/20348201"
+          }
+        },
+        "5 to 17 years": {
+          "observed_shares": {
+            "different_county_same_state": "1089939/54564265",
+            "different_state": "109008/7794895",
+            "from_abroad": "401592/54564265",
+            "same_house": "49372504/54564265",
+            "within_county": "2937174/54564265"
+          },
+          "probabilities": {
+            "different_county_same_state": "0",
+            "different_state": "0",
+            "from_abroad": "0",
+            "same_house": "1",
+            "within_county": "0"
+          },
+          "scores": {
+            "excess_brier": "37512871004718/2977259014990225",
+            "expected_categorical_brier": "10383522/54564265",
+            "observed_distribution_term": "529056375036612/2977259014990225",
+            "total_variation": "5191761/54564265"
+          },
+          "share_difference": {
+            "different_county_same_state": "-1089939/54564265",
+            "different_state": "-109008/7794895",
+            "from_abroad": "-401592/54564265",
+            "same_house": "5191761/54564265",
+            "within_county": "-2937174/54564265"
+          }
+        },
+        "50 to 54 years": {
+          "observed_shares": {
+            "different_county_same_state": "97042/5118671",
+            "different_state": "132225/10237342",
+            "from_abroad": "22636/5118671",
+            "same_house": "4737254/5118671",
+            "within_county": "391253/10237342"
+          },
+          "probabilities": {
+            "different_county_same_state": "0",
+            "different_state": "0",
+            "from_abroad": "0",
+            "same_house": "1",
+            "within_county": "0"
+          },
+          "scores": {
+            "excess_brier": "396098112615/52401585612482",
+            "expected_categorical_brier": "762834/5118671",
+            "observed_distribution_term": "7413294434613/52401585612482",
+            "total_variation": "381417/5118671"
+          },
+          "share_difference": {
+            "different_county_same_state": "-97042/5118671",
+            "different_state": "-132225/10237342",
+            "from_abroad": "-22636/5118671",
+            "same_house": "381417/5118671",
+            "within_county": "-391253/10237342"
+          }
+        },
+        "55 to 59 years": {
+          "observed_shares": {
+            "different_county_same_state": "347125/19958796",
+            "different_state": "21539/1663233",
+            "from_abroad": "84787/19958796",
+            "same_house": "18583979/19958796",
+            "within_county": "52649/1535292"
+          },
+          "probabilities": {
+            "different_county_same_state": "0",
+            "different_state": "0",
+            "from_abroad": "0",
+            "same_house": "1",
+            "within_county": "0"
+          },
+          "scores": {
+            "excess_brier": "638266524619/99588384442404",
+            "expected_categorical_brier": "1374817/9979398",
+            "observed_distribution_term": "13081579495547/99588384442404",
+            "total_variation": "1374817/19958796"
+          },
+          "share_difference": {
+            "different_county_same_state": "-347125/19958796",
+            "different_state": "-21539/1663233",
+            "from_abroad": "-84787/19958796",
+            "same_house": "1374817/19958796",
+            "within_county": "-52649/1535292"
+          }
+        },
+        "60 to 64 years": {
+          "observed_shares": {
+            "different_county_same_state": "333192/21728465",
+            "different_state": "275531/21728465",
+            "from_abroad": "86093/21728465",
+            "same_house": "4070577/4345693",
+            "within_county": "680764/21728465"
+          },
+          "probabilities": {
+            "different_county_same_state": "0",
+            "different_state": "0",
+            "from_abroad": "0",
+            "same_house": "1",
+            "within_county": "0"
+          },
+          "scores": {
+            "excess_brier": "510001241114/94425238251245",
+            "expected_categorical_brier": "550232/4345693",
+            "observed_distribution_term": "11445695512766/94425238251245",
+            "total_variation": "275116/4345693"
+          },
+          "share_difference": {
+            "different_county_same_state": "-333192/21728465",
+            "different_state": "-275531/21728465",
+            "from_abroad": "-86093/21728465",
+            "same_house": "275116/4345693",
+            "within_county": "-680764/21728465"
+          }
+        },
+        "65 to 69 years": {
+          "observed_shares": {
+            "different_county_same_state": "250596/19356883",
+            "different_state": "216570/19356883",
+            "from_abroad": "67996/19356883",
+            "same_house": "18294330/19356883",
+            "within_county": "527391/19356883"
+          },
+          "probabilities": {
+            "different_county_same_state": "0",
+            "different_state": "0",
+            "from_abroad": "0",
+            "same_house": "1",
+            "within_county": "0"
+          },
+          "scores": {
+            "excess_brier": "217354931546/53526988496527",
+            "expected_categorical_brier": "2125106/19356883",
+            "observed_distribution_term": "5659134811968/53526988496527",
+            "total_variation": "1062553/19356883"
+          },
+          "share_difference": {
+            "different_county_same_state": "-250596/19356883",
+            "different_state": "-216570/19356883",
+            "from_abroad": "-67996/19356883",
+            "same_house": "1062553/19356883",
+            "within_county": "-527391/19356883"
+          }
+        },
+        "70 to 74 years": {
+          "observed_shares": {
+            "different_county_same_state": "178339/16228208",
+            "different_state": "164787/16228208",
+            "from_abroad": "27679/8114104",
+            "same_house": "7715709/8114104",
+            "within_county": "199153/8114104"
+          },
+          "probabilities": {
+            "different_county_same_state": "0",
+            "different_state": "0",
+            "from_abroad": "0",
+            "same_house": "1",
+            "within_county": "0"
+          },
+          "scores": {
+            "excess_brier": "427773018095/131677367445632",
+            "expected_categorical_brier": "398395/4057052",
+            "observed_distribution_term": "12502700834225/131677367445632",
+            "total_variation": "398395/8114104"
+          },
+          "share_difference": {
+            "different_county_same_state": "-178339/16228208",
+            "different_state": "-164787/16228208",
+            "from_abroad": "-27679/8114104",
+            "same_house": "398395/8114104",
+            "within_county": "-199153/8114104"
+          }
+        },
+        "75 years and over": {
+          "observed_shares": {
+            "different_county_same_state": "339029/25660192",
+            "different_state": "262131/25660192",
+            "from_abroad": "82667/25660192",
+            "same_house": "12069875/12830096",
+            "within_county": "836615/25660192"
+          },
+          "probabilities": {
+            "different_county_same_state": "0",
+            "different_state": "0",
+            "from_abroad": "0",
+            "same_house": "1",
+            "within_county": "0"
+          },
+          "scores": {
+            "excess_brier": "200134730655/41152840842304",
+            "expected_categorical_brier": "760221/6415048",
+            "observed_distribution_term": "4676719474953/41152840842304",
+            "total_variation": "760221/12830096"
+          },
+          "share_difference": {
+            "different_county_same_state": "-339029/25660192",
+            "different_state": "-262131/25660192",
+            "from_abroad": "-82667/25660192",
+            "same_house": "760221/12830096",
+            "within_county": "-836615/25660192"
+          }
+        }
+      },
+      "target_age_standardized_pooled_probabilities": {
+        "different_county_same_state": "0",
+        "different_state": "0",
+        "from_abroad": "0",
+        "same_house": "1",
+        "within_county": "0"
+      },
+      "target_age_standardized_pooled_scores": {
+        "excess_brier": "132625057368929/7082756974219689",
+        "expected_categorical_brier": "6599659/28053039",
+        "observed_distribution_term": "1533639364454380/7082756974219689",
+        "total_variation": "6599659/56106078"
+      }
+    },
+    "prior_age_profile": {
+      "age_weighted_scores": {
+        "equal_age": {
+          "excess_brier": "69942192599490898493702326578380959000920374731755752677649617679212708308173684483266387653344629623403178525405247715357716851398908249317106533758289369605870208999030971831756952783078262829035449753781561518318127993992338847414464327385498155181946296692243131269138873151529404311153494316886701848040437596567638513718810207425760876803279/1145855498444988639774450768377501386799612169683410325882295047718234593432914710085853009207242766030196697111268694015624456458031467390867894174346205172761114642700644305680087182204875952414123111631645865134501532125720423627281293419307437125352233002883183653837282315348864140586160574053819466333684920130305431902449271804227417189171200000",
+          "expected_categorical_brier": "3214687950605752702143964934289308366097453861213599983768172658474816350375649977667683424129097494481894240984750658762536625822310240952794904007935673136666530341717478638982152319868730867920609623446615460111629300864122384632467133675356333322139290381532474887/14729420605576162762702566227635904914936058288003523653158723536986037053065270427814604000980213360224324078891707902209307256969906935918082309258201056865261170594294998355288341148634176953169217634547411099805154352195544142206922112153553709279868198787085107200",
+          "observed_distribution_term": "27076873262150653093798461015855090763179019936624498110453066432689579609366123507387078420687170849991928078543764581097109733810598997694694106398022847021222830684525012872147011/124098585867401349153170529153784533658957706846730978027602784659067578649978057092002489675061353692539104428896294605386664821510035496864658314177226808357930535436092401809200000",
+          "total_variation": "882872961776338417660255926011815117794952583617986879628383101450532847867498690115938709423420584924504159893942259213184071928772706192333904873572520831020151734880966093/185406755414547015887809197323575159210663741675190517129411628614610279372326304414513835701568181727833187544307975653363968535135762763958083206436321240311652073351381056000"
+        },
+        "prior_2023_age": {
+          "excess_brier": "95048866290223774973187887230110380201093616051368164545647822318809892852403591416035667615470130087070318205139530445436429678360587411816688926158663859619589993899071564233992455886896113451948397836315381806743554695293090075334607356721120187230509340500861927/2670138417035775745881836732651445152925551763758551932162910155632859473482664894036861754483697943745035509959116342073270539211759436117420944180027671134428576797500694954703262185420051984858570305188512859631476661954388955862014557394653927766357244626984030176000",
+          "expected_categorical_brier": "28727609436874746485956805330802589026345670520242055144649833004623426859534054160539963176270596906271440474402426494902812918907134129919699888379077521471459583263660503455872379/136535104052453253632190507720708759460024853632259276371164825376006549842123599883944688351079669631496806677875851646868923458954309770757327842861780996804621358110951221661605120",
+          "observed_distribution_term": "2957698684542770920259206041344704413346119414681183438946662581135559352032454091702660941229407191086469861011081397256954255767667584851907312695181828792231497095186853475033114038303/14059576778206163423629598077786894198015080979410287417805920656180711316730532077117008022565813229172589164819290178570661506447282288778194198166006195148910788441101461944441431536000",
+          "total_variation": "523863656690844867870585782389056950037457112419844442426878372278683919283028260957171483880229/134798192911443126022814050832260018793259111581003528891755126311551964536534932609497452890501560"
+        },
+        "target_2024_age": {
+          "excess_brier": "1737920118982642577367362518099391758078060867215350419517972935821024380294461761095547417919862303985580017544303195031165146887945411018441599048628955438600196677738984680143479355025305465436353532781916069953230781760068103096890602434289914852565280452850633203121/48612354199486083700287392445170931573999167724663068374056958185092616459421776571415267154006348661493413192210371594974809722677626011727113391391808860950869336925577737219510551822110513270606733635464267168454927934489568876182627303788943081767388764168688377482444800",
+          "expected_categorical_brier": "839418880424314173236176364316543615380065271928130143010882283707607094296136018738489659654210029198686416813884592811702408670915695031806596635641164247412581614712741765547313441233135698223/3983663564337134515542161057906485594131308872683795078947498817890628349515390606424311505606663329494004841820478403490992939666169647821902715073179138907339400118195368186074552704131078553600",
+          "observed_distribution_term": "144246850773848596317570047814749349657240904157946794389499298058583321289121032579981117908091821/684674180241721627492051210820388529968529173545816233008179347145091221702391269699589423755685600",
+          "total_variation": "7812591075929009670642326395937173058437792152852082406293726232210153285686253034288751403718454333/2005776482062802324166214966853338049476682275910846441132927986089219263362999309615405468111138821120"
+        }
+      },
+      "by_age": {
+        "1 to 4 years": {
+          "observed_shares": {
+            "different_county_same_state": "471051/14890525",
+            "different_state": "26896/1145425",
+            "from_abroad": "27356/2978105",
+            "same_house": "12782008/14890525",
+            "within_county": "1151038/14890525"
+          },
+          "probabilities": {
+            "different_county_same_state": "49565/1480261",
+            "different_state": "367509/14802610",
+            "from_abroad": "11863/1480261",
+            "same_house": "12646799/14802610",
+            "within_county": "587011/7401305"
+          },
+          "scores": {
+            "excess_brier": "26179396600679483390921/971687486671244555000701250",
+            "expected_categorical_brier": "16677117053377472309/65255421596702907050",
+            "observed_distribution_term": "56660266249212/221727734775625",
+            "total_variation": "229568155291/44083726854050"
+          },
+          "share_difference": {
+            "different_county_same_state": "40770447314/22041863427025",
+            "different_state": "4564599553/3391055911850",
+            "from_abroad": "-5164760301/4408372685405",
+            "same_house": "-177920552281/44083726854050",
+            "within_county": "44343733237/22041863427025"
+          }
+        },
+        "18 and 19 years": {
+          "observed_shares": {
+            "different_county_same_state": "393321/4519202",
+            "different_state": "517847/9038404",
+            "from_abroad": "125057/9038404",
+            "same_house": "1734962/2259601",
+            "within_county": "334505/4519202"
+          },
+          "probabilities": {
+            "different_county_same_state": "71681/738080",
+            "different_state": "146749/2214240",
+            "from_abroad": "9447/738080",
+            "same_house": "827083/1107120",
+            "within_county": "56647/738080"
+          },
+          "scores": {
+            "excess_brier": "1945881815934456525061/3129125008157694275587200",
+            "expected_categorical_brier": "546378000314447461/1384813074590467200",
+            "observed_distribution_term": "16090535909595/40846373433608",
+            "total_variation": "109054312093/5003298918240"
+          },
+          "share_difference": {
+            "different_county_same_state": "16819277441/1667766306080",
+            "different_state": "44934801829/5003298918240",
+            "from_abroad": "-1729066993/1667766306080",
+            "same_house": "-51933555557/2501649459120",
+            "within_county": "4553892647/1667766306080"
+          }
+        },
+        "20 to 24 years": {
+          "observed_shares": {
+            "different_county_same_state": "1637991/22232555",
+            "different_state": "1101286/22232555",
+            "from_abroad": "326269/22232555",
+            "same_house": "3279143/4446511",
+            "within_county": "2771294/22232555"
+          },
+          "probabilities": {
+            "different_county_same_state": "1661477/21618383",
+            "different_state": "1136507/21618383",
+            "from_abroad": "296299/21618383",
+            "same_house": "15761082/21618383",
+            "within_county": "2763018/21618383"
+          },
+          "scores": {
+            "excess_brier": "23306165587876031033540026/231007012780004734161999859225",
+            "expected_categorical_brier": "4495053649542726356888/10390484259681567600395",
+            "observed_distribution_term": "213784664202126/494286501828025",
+            "total_variation": "4505648393417/480631889058565"
+          },
+          "share_difference": {
+            "different_county_same_state": "1528161995182/480631889058565",
+            "different_state": "1459431844847/480631889058565",
+            "from_abroad": "-465924389082/480631889058565",
+            "same_house": "-807944800867/96126377811713",
+            "within_county": "1518054553388/480631889058565"
+          }
+        },
+        "25 to 29 years": {
+          "observed_shares": {
+            "different_county_same_state": "468008/7441317",
+            "different_state": "25957/572409",
+            "from_abroad": "23866/1717227",
+            "same_house": "16955077/22323951",
+            "within_county": "2642269/22323951"
+          },
+          "probabilities": {
+            "different_county_same_state": "704575/10953353",
+            "different_state": "1079139/21906706",
+            "from_abroad": "144798/10953353",
+            "same_house": "8243819/10953353",
+            "within_county": "2641183/21906706"
+          },
+          "scores": {
+            "excess_brier": "2786737952823759960002113/39860710030479388424175490806",
+            "expected_categorical_brier": "2158809258690647153545/5356674098211296256318",
+            "observed_distribution_term": "66936741810214/166119596083467",
+            "total_variation": "1846234052488/244522115657703"
+          },
+          "share_difference": {
+            "different_county_same_state": "116709094451/81507371885901",
+            "different_state": "49076508209/12539595674754",
+            "from_abroad": "-12761687552/18809393512131",
+            "same_house": "-1680332114312/244522115657703",
+            "within_county": "1078229718119/489044231315406"
+          }
+        },
+        "30 to 34 years": {
+          "observed_shares": {
+            "different_county_same_state": "507637/11937227",
+            "different_state": "374916/11937227",
+            "from_abroad": "277629/23874454",
+            "same_house": "9841987/11937227",
+            "within_county": "2147745/23874454"
+          },
+          "probabilities": {
+            "different_county_same_state": "514219/11702528",
+            "different_state": "48283/1462816",
+            "from_abroad": "272729/23405056",
+            "same_house": "19257885/23405056",
+            "within_county": "518369/5851264"
+          },
+          "scores": {
+            "excess_brier": "360035042977099687457375/39029795754078529065871081472",
+            "expected_categorical_brier": "1011026651273432576829/3269586458737739431936",
+            "observed_distribution_term": "88123902797737/284994776899058",
+            "total_variation": "849004409685/279391466419712"
+          },
+          "share_difference": {
+            "different_county_same_state": "197712724377/139695733209856",
+            "different_state": "27932007785/17461966651232",
+            "from_abroad": "6666836371/279391466419712",
+            "same_house": "-466512101377/279391466419712",
+            "within_county": "-95623077077/69847866604928"
+          }
+        },
+        "35 to 39 years": {
+          "observed_shares": {
+            "different_county_same_state": "745409/23255856",
+            "different_state": "41971/1788912",
+            "from_abroad": "222569/23255856",
+            "same_house": "10082921/11627928",
+            "within_county": "175157/2583984"
+          },
+          "probabilities": {
+            "different_county_same_state": "756151/22650099",
+            "different_state": "560786/22650099",
+            "from_abroad": "4961/481917",
+            "same_house": "19579063/22650099",
+            "within_county": "1520932/22650099"
+          },
+          "scores": {
+            "excess_brier": "22656875890984032873223/1926825460523160890578099344",
+            "expected_categorical_brier": "240440717044531497977/994240140043777820388",
+            "observed_distribution_term": "8174106298877/33802177393296",
+            "total_variation": "588594304175/175582480243248"
+          },
+          "share_difference": {
+            "different_county_same_state": "233783708255/175582480243248",
+            "different_state": "17516499901/13506344634096",
+            "from_abroad": "2704172281/3735797451984",
+            "same_house": "-238407995905/87791240121624",
+            "within_county": "-4139937495/6503054823824"
+          }
+        },
+        "40 to 44 years": {
+          "observed_shares": {
+            "different_county_same_state": "563032/22701029",
+            "different_state": "392731/22701029",
+            "from_abroad": "163651/22701029",
+            "same_house": "20368373/22701029",
+            "within_county": "1213242/22701029"
+          },
+          "probabilities": {
+            "different_county_same_state": "568069/22126485",
+            "different_state": "27071/1475099",
+            "from_abroad": "156869/22126485",
+            "same_house": "19799027/22126485",
+            "within_county": "239291/4425297"
+          },
+          "scores": {
+            "excess_brier": "2068076960435945713008526/252299239986537761605503894225",
+            "expected_categorical_brier": "2124305890037315364344/11114000162130877926525",
+            "observed_distribution_term": "98496118519962/515336717658841",
+            "total_variation": "1282147238656/502293977653065"
+          },
+          "share_difference": {
+            "different_county_same_state": "437831740481/502293977653065",
+            "different_state": "35222450690/33486265176871",
+            "from_abroad": "-59933678534/502293977653065",
+            "same_house": "-1222213560122/502293977653065",
+            "within_county": "63195747565/100458795530613"
+          }
+        },
+        "45 to 49 years": {
+          "observed_shares": {
+            "different_county_same_state": "413952/20348201",
+            "different_state": "283324/20348201",
+            "from_abroad": "120943/20348201",
+            "same_house": "18623795/20348201",
+            "within_county": "906187/20348201"
+          },
+          "probabilities": {
+            "different_county_same_state": "12312/584095",
+            "different_state": "300643/19859230",
+            "from_abroad": "110219/19859230",
+            "same_house": "18104427/19859230",
+            "within_county": "925333/19859230"
+          },
+          "scores": {
+            "excess_brier": "2754837728280305946297/141259939227553550036979025",
+            "expected_categorical_brier": "18847347121527072399/118016279024785058425",
+            "observed_distribution_term": "66116112898878/414049283936401",
+            "total_variation": "47670155291/11885282463095"
+          },
+          "share_difference": {
+            "different_county_same_state": "8739757272/11885282463095",
+            "different_state": "28879277219/23770564926190",
+            "from_abroad": "-9357440463/23770564926190",
+            "same_house": "-85982870119/23770564926190",
+            "within_county": "48981518819/23770564926190"
+          }
+        },
+        "5 to 17 years": {
+          "observed_shares": {
+            "different_county_same_state": "1089939/54564265",
+            "different_state": "109008/7794895",
+            "from_abroad": "401592/54564265",
+            "same_house": "49372504/54564265",
+            "within_county": "2937174/54564265"
+          },
+          "probabilities": {
+            "different_county_same_state": "359086/18104913",
+            "different_state": "797687/54314739",
+            "from_abroad": "374063/54314739",
+            "same_house": "5451812/6034971",
+            "within_county": "2999423/54314739"
+          },
+          "scores": {
+            "excess_brier": "14257344538101269999595556/2927728215200741813876925789075",
+            "expected_categorical_brier": "9534977731549724066416/53656513382902561115355",
+            "observed_distribution_term": "529056375036612/2977259014990225",
+            "total_variation": "1241897916836/592728762440367"
+          },
+          "share_difference": {
+            "different_county_same_state": "-139987108517/987881270733945",
+            "different_state": "297145338953/423377687457405",
+            "from_abroad": "-1401892005793/2963643812201835",
+            "same_house": "-487515139204/329293756911315",
+            "within_county": "4129472211509/2963643812201835"
+          }
+        },
+        "50 to 54 years": {
+          "observed_shares": {
+            "different_county_same_state": "97042/5118671",
+            "different_state": "132225/10237342",
+            "from_abroad": "22636/5118671",
+            "same_house": "4737254/5118671",
+            "within_county": "391253/10237342"
+          },
+          "probabilities": {
+            "different_county_same_state": "395823/20661941",
+            "different_state": "285626/20661941",
+            "from_abroad": "92830/20661941",
+            "same_house": "19045091/20661941",
+            "within_county": "842571/20661941"
+          },
+          "scores": {
+            "excess_brier": "478655146591080092963877/22371065151534582678961137842",
+            "expected_categorical_brier": "309194634992225305815/2185241555037878257751",
+            "observed_distribution_term": "7413294434613/52401585612482",
+            "total_variation": "395307655953/105761678200411"
+          },
+          "share_difference": {
+            "different_county_same_state": "21011632711/105761678200411",
+            "different_state": "192025897367/211523356400822",
+            "from_abroad": "7462532454/105761678200411",
+            "same_house": "-395307655953/105761678200411",
+            "within_county": "541641084209/211523356400822"
+          }
+        },
+        "55 to 59 years": {
+          "observed_shares": {
+            "different_county_same_state": "347125/19958796",
+            "different_state": "21539/1663233",
+            "from_abroad": "84787/19958796",
+            "same_house": "18583979/19958796",
+            "within_county": "52649/1535292"
+          },
+          "probabilities": {
+            "different_county_same_state": "335945/20198508",
+            "different_state": "6029/439098",
+            "from_abroad": "82745/20198508",
+            "same_house": "18793465/20198508",
+            "within_county": "709019/20198508"
+          },
+          "scores": {
+            "excess_brier": "1356264788698475536/582960883557697539140961",
+            "expected_categorical_brier": "2025807560009072737/15421939605899288748",
+            "observed_distribution_term": "13081579495547/99588384442404",
+            "total_variation": "1214288116/763518751281"
+          },
+          "share_difference": {
+            "different_county_same_state": "-580207135/763518751281",
+            "different_state": "5756565/7376992766",
+            "from_abroad": "-21033169/138821591142",
+            "same_house": "-1036797103/1527037502562",
+            "within_county": "95151329/117464423274"
+          }
+        },
+        "60 to 64 years": {
+          "observed_shares": {
+            "different_county_same_state": "333192/21728465",
+            "different_state": "275531/21728465",
+            "from_abroad": "86093/21728465",
+            "same_house": "4070577/4345693",
+            "within_county": "680764/21728465"
+          },
+          "probabilities": {
+            "different_county_same_state": "82375/5419009",
+            "different_state": "307071/21676036",
+            "from_abroad": "41095/10838018",
+            "same_house": "20272125/21676036",
+            "within_county": "342575/10838018"
+          },
+          "scores": {
+            "excess_brier": "99015443120165938518469/22182874433925650565465126760",
+            "expected_categorical_brier": "618769458652334769209/5104565470668464285320",
+            "observed_distribution_term": "11445695512766/94425238251245",
+            "total_variation": "166150884829/94197397912948"
+          },
+          "share_difference": {
+            "different_county_same_state": "-15688142353/117746747391185",
+            "different_state": "699761600899/470986989564740",
+            "from_abroad": "-40146214499/235493494782370",
+            "same_house": "-137541885147/94197397912948",
+            "within_county": "65496411623/235493494782370"
+          }
+        },
+        "65 to 69 years": {
+          "observed_shares": {
+            "different_county_same_state": "250596/19356883",
+            "different_state": "216570/19356883",
+            "from_abroad": "67996/19356883",
+            "same_house": "18294330/19356883",
+            "within_county": "527391/19356883"
+          },
+          "probabilities": {
+            "different_county_same_state": "241847/19026961",
+            "different_state": "12352/1001419",
+            "from_abroad": "67244/19026961",
+            "same_house": "17978445/19026961",
+            "within_county": "504737/19026961"
+          },
+          "scores": {
+            "excess_brier": "37425309622451426818546/19378121118974922592986355567",
+            "expected_categorical_brier": "740899743030101533546/7007680308488947221043",
+            "observed_distribution_term": "5659134811968/53526988496527",
+            "total_variation": "430036214030/368302657922563"
+          },
+          "share_difference": {
+            "different_county_same_state": "-86676235855/368302657922563",
+            "different_state": "22218905986/19384350416977",
+            "from_abroad": "7877000296/368302657922563",
+            "same_house": "-78847044195/368302657922563",
+            "within_county": "-264512933980/368302657922563"
+          }
+        },
+        "70 to 74 years": {
+          "observed_shares": {
+            "different_county_same_state": "178339/16228208",
+            "different_state": "164787/16228208",
+            "from_abroad": "27679/8114104",
+            "same_house": "7715709/8114104",
+            "within_county": "199153/8114104"
+          },
+          "probabilities": {
+            "different_county_same_state": "170701/15797857",
+            "different_state": "172682/15797857",
+            "from_abroad": "53834/15797857",
+            "same_house": "14989333/15797857",
+            "within_county": "411307/15797857"
+          },
+          "scores": {
+            "excess_brier": "236250952731756454240415/32863021580538589664043632768",
+            "expected_categorical_brier": "192292573322293132055/2025055482437653600696",
+            "observed_distribution_term": "12502700834225/131677367445632",
+            "total_variation": "581432270011/256370909350256"
+          },
+          "share_difference": {
+            "different_county_same_state": "-47202685715/256370909350256",
+            "different_state": "199037952397/256370909350256",
+            "from_abroad": "-454209167/128185454675128",
+            "same_house": "-266660582981/128185454675128",
+            "within_county": "191197158807/128185454675128"
+          }
+        },
+        "75 years and over": {
+          "observed_shares": {
+            "different_county_same_state": "339029/25660192",
+            "different_state": "262131/25660192",
+            "from_abroad": "82667/25660192",
+            "same_house": "12069875/12830096",
+            "within_county": "836615/25660192"
+          },
+          "probabilities": {
+            "different_county_same_state": "54844/4080373",
+            "different_state": "132577/12241119",
+            "from_abroad": "7345/2225658",
+            "same_house": "7661519/8160746",
+            "within_county": "37394/1112829"
+          },
+          "scores": {
+            "excess_brier": "10536373316728225006867/2055515734804493408962899648",
+            "expected_categorical_brier": "145660559884500363619/1281683775276190238304",
+            "observed_distribution_term": "4676719474953/41152840842304",
+            "total_variation": "100579925463/52351577305808"
+          },
+          "share_difference": {
+            "different_county_same_state": "23942792231/104703154611616",
+            "different_state": "193174510195/314109463834848",
+            "from_abroad": "2242820177/28555405803168",
+            "same_house": "-100579925463/52351577305808",
+            "within_county": "28527785813/28555405803168"
+          }
+        }
+      },
+      "target_age_standardized_pooled_probabilities": {
+        "different_county_same_state": "2037975004168343486260019267470654079043985420785263594299640916740761235002183292494549660108356319/66859216068760077472207165561777934982556075863694881371097599536307308778766643653846848937037960704",
+        "different_state": "24888671170135425851712968637656036992222320258928925195033312431934748793631823131108602745465633/1090095914164566480525116829811596766019936019516764370180939122874575686610325711747502971799531968",
+        "from_abroad": "5685475246945258233146124775663234013640275591894542618963315964612757814608080068353918466617379/775929006600697224048825905939395763820766837876536340863801928854630275962475554976946022480131072",
+        "same_house": "195914320507885994919759677287813085883716947413564629589438056406185188100147587942586790768140484703/222864053562533591574023885205926449941853586212316271236991998454357695929222145512822829790126535680",
+        "within_county": "2748096338644895209107788600011911049112750110993869362957154188364677651830933586803480752426388177/45585829137790961912868521973939501124470051725246510025748363320209528712795438854895578820707700480"
+      },
+      "target_age_standardized_pooled_scores": {
+        "excess_brier": "606565024909915299582944913462025273249308919892556393346629668878935233158590741320492666737948449359778845396681920394753938820449262144359865376682437855409561453068633979336086436685886645493909/39442542117610109545676594224140670138271921974039248712137269396731656996515606040795833369976157073705353444863074700631962735945777921516741854171923142736709262736119743532932476676427508626895667200",
+        "expected_categorical_brier": "8541155880199029449123386758049276678604623966273123584447635024175483394112692234837613771676984336462568434928394405963489942581308873445868276119952382008398795240703741769561478188181496036713717909/39442542117610109545676594224140670138271921974039248712137269396731656996515606040795833369976157073705353444863074700631962735945777921516741854171923142736709262736119743532932476676427508626895667200",
+        "observed_distribution_term": "1533639364454380/7082756974219689",
+        "total_variation": "3560695400534990238265373028602764057601934903535502983522034070562347181746073800202810431314821919/1002888241031401162083107483426669024738341137955423220566463993044609631681499654807702734055569410560"
+      }
+    },
+    "prior_pooled": {
+      "age_weighted_scores": {
+        "equal_age": {
+          "excess_brier": "91036498352044790405436640755203727289216631934321934123515683148135877551373638129234298143378539050052367146224686551600543021728869314542980705818746764505917397902678210390379191635381540261309/13627914609142976871101656187256590422133345490121262483519603698656059762267639752961768882314145137617472358802589639949280258044322002969151152375109445753176884378805720747756327782451271825200000",
+          "expected_categorical_brier": "94170607190228706863818534969329315424066244786446502018786473102163911522759908749486564870819267256181028/418780674499788963640379447470443235369891761746896513561794022991233225402029990278377270449866876936644125",
+          "observed_distribution_term": "27076873262150653093798461015855090763179019936624498110453066432689579609366123507387078420687170849991928078543764581097109733810598997694694106398022847021222830684525012872147011/124098585867401349153170529153784533658957706846730978027602784659067578649978057092002489675061353692539104428896294605386664821510035496864658314177226808357930535436092401809200000",
+          "total_variation": "1206157893180697157974730263087012747241393746922083101667610699856382726917483699019643859821470813/20219728936716468903422107624839002818988866737150529333763268946732794680480239891424617933575234000"
+        },
+        "prior_2023_age": {
+          "excess_brier": "405782748865641446079419581741423612407012161592623700803822725712433748587124513877583764212135610932258484459697105827843169482155808690040348305195955435787152047982714440767437053226155819/69539046353580695859684430091882078949525936931349725646228364325327515051754763377786803838827121508444813669103659344045313218748932276918745515372417123373781780220975740516679820295707472000",
+          "expected_categorical_brier": "14414675317393562381784003110732861793643287402435208484715529890121341810427695925418405931522896250713/66671550169120631027324091139573052397196698387565614099390093212534642850074426312975485842764875930212",
+          "observed_distribution_term": "2957698684542770920259206041344704413346119414681183438946662581135559352032454091702660941229407191086469861011081397256954255767667584851907312695181828792231497095186853475033114038303/14059576778206163423629598077786894198015080979410287417805920656180711316730532077117008022565813229172589164819290178570661506447282288778194198166006195148910788441101461944441431536000",
+          "total_variation": "2450792429824684429407957615738234011231691726518620839015981077940968965447822115956592795885640795245249/44669938613310822788307141063513945106121787919668961446591362452398210709549865629693575514652466873242040"
+        },
+        "target_2024_age": {
+          "excess_brier": "441008673344865019631714855849587034594384396272535233281564135114363171817138730104070562646530155699980164139699/75187651802808865848148138333995490746353619315612134553043434476415758913913203177273205917719443478476020273573600",
+          "expected_categorical_brier": "2001298590309626392804577/9241952694628958292251277",
+          "observed_distribution_term": "144246850773848596317570047814749349657240904157946794389499298058583321289121032579981117908091821/684674180241721627492051210820388529968529173545816233008179347145091221702391269699589423755685600",
+          "total_variation": "340857574760105/6197548611897034"
+        }
+      },
+      "by_age": {
+        "1 to 4 years": {
+          "observed_shares": {
+            "different_county_same_state": "471051/14890525",
+            "different_state": "26896/1145425",
+            "from_abroad": "27356/2978105",
+            "same_house": "12782008/14890525",
+            "within_county": "1151038/14890525"
+          },
+          "probabilities": {
+            "different_county_same_state": "10077853/331383809",
+            "different_state": "7550415/331383809",
+            "from_abroad": "2424574/331383809",
+            "same_house": "291381909/331383809",
+            "within_county": "19949058/331383809"
+          },
+          "scores": {
+            "excess_brier": "17879165339491067314137560978/24349081940624002170709219575625",
+            "expected_categorical_brier": "419061065421239850976358/1635206410829974240042525",
+            "observed_distribution_term": "56660266249212/221727734775625",
+            "total_variation": "103079102803753/4934478892509725"
+          },
+          "share_difference": {
+            "different_county_same_state": "-6034152570434/4934478892509725",
+            "different_state": "-264464825489/379575299423825",
+            "from_abroad": "-1844699526734/986895778501945",
+            "same_house": "103079102803753/4934478892509725",
+            "within_county": "-84383409868292/4934478892509725"
+          }
+        },
+        "18 and 19 years": {
+          "observed_shares": {
+            "different_county_same_state": "393321/4519202",
+            "different_state": "517847/9038404",
+            "from_abroad": "125057/9038404",
+            "same_house": "1734962/2259601",
+            "within_county": "334505/4519202"
+          },
+          "probabilities": {
+            "different_county_same_state": "10077853/331383809",
+            "different_state": "7550415/331383809",
+            "from_abroad": "2424574/331383809",
+            "same_house": "291381909/331383809",
+            "within_county": "19949058/331383809"
+          },
+          "scores": {
+            "excess_brier": "76506000543152284190624599697/4485553847012845334622653149448",
+            "expected_categorical_brier": "203962102607232037482923/496277201927778990032162",
+            "observed_distribution_term": "16090535909595/40846373433608",
+            "total_variation": "83468536928051/748795186200209"
+          },
+          "share_difference": {
+            "different_county_same_state": "-84796357706383/1497590372400418",
+            "different_state": "-103362410201563/2995180744800836",
+            "from_abroad": "-19527585662217/2995180744800836",
+            "same_house": "83468536928051/748795186200209",
+            "within_county": "-20695718217829/1497590372400418"
+          }
+        },
+        "20 to 24 years": {
+          "observed_shares": {
+            "different_county_same_state": "1637991/22232555",
+            "different_state": "1101286/22232555",
+            "from_abroad": "326269/22232555",
+            "same_house": "3279143/4446511",
+            "within_county": "2771294/22232555"
+          },
+          "probabilities": {
+            "different_county_same_state": "10077853/331383809",
+            "different_state": "7550415/331383809",
+            "from_abroad": "2424574/331383809",
+            "same_house": "291381909/331383809",
+            "within_county": "19949058/331383809"
+          },
+          "scores": {
+            "excess_brier": "1460652059375661313579726423354/54280185324285628704041206980025",
+            "expected_categorical_brier": "1121664329046363310250072/2441473115630912807998955",
+            "observed_distribution_term": "213784664202126/494286501828025",
+            "total_variation": "208977965973812/1473501751940399"
+          },
+          "share_difference": {
+            "different_county_same_state": "-318747275583304/7367508759701995",
+            "different_state": "-197083332718049/7367508759701995",
+            "from_abroad": "-54215789172051/7367508759701995",
+            "same_house": "208977965973812/1473501751940399",
+            "within_county": "-474843432395656/7367508759701995"
+          }
+        },
+        "25 to 29 years": {
+          "observed_shares": {
+            "different_county_same_state": "468008/7441317",
+            "different_state": "25957/572409",
+            "from_abroad": "23866/1717227",
+            "same_house": "16955077/22323951",
+            "within_county": "2642269/22323951"
+          },
+          "probabilities": {
+            "different_county_same_state": "10077853/331383809",
+            "different_state": "7550415/331383809",
+            "from_abroad": "2424574/331383809",
+            "same_house": "291381909/331383809",
+            "within_county": "19949058/331383809"
+          },
+          "scores": {
+            "excess_brier": "352790930787905561317519800854/18242461463257414962804651663627",
+            "expected_categorical_brier": "1035228650024071012199564/2451509788288472989768431",
+            "observed_distribution_term": "66936741810214/166119596083467",
+            "total_variation": "886157460654166/7397795914309359"
+          },
+          "share_difference": {
+            "different_county_same_state": "-80097774830071/2465931971436453",
+            "different_state": "-4279804030478/189687074725881",
+            "from_abroad": "-3745262049296/569061224177643",
+            "same_house": "886157460654166/7397795914309359",
+            "within_county": "-430263372334463/7397795914309359"
+          }
+        },
+        "30 to 34 years": {
+          "observed_shares": {
+            "different_county_same_state": "507637/11937227",
+            "different_state": "374916/11937227",
+            "from_abroad": "277629/23874454",
+            "same_house": "9841987/11937227",
+            "within_county": "2147745/23874454"
+          },
+          "probabilities": {
+            "different_county_same_state": "10077853/331383809",
+            "different_state": "7550415/331383809",
+            "from_abroad": "2424574/331383809",
+            "same_house": "291381909/331383809",
+            "within_county": "19949058/331383809"
+          },
+          "scores": {
+            "excess_brier": "129240449113743311388101785327/31296766651168974091555846630898",
+            "expected_categorical_brier": "410756493259749650477156/1310889315046491705802187",
+            "observed_distribution_term": "88123902797737/284994776899058",
+            "total_variation": "216816851237860/3955803752157643"
+          },
+          "share_difference": {
+            "different_county_same_state": "-47921063715702/3955803752157643",
+            "different_state": "-34110074335839/3955803752157643",
+            "from_abroad": "-34116375076265/7911607504315286",
+            "same_house": "216816851237860/3955803752157643",
+            "within_county": "-235455051296373/7911607504315286"
+          }
+        },
+        "35 to 39 years": {
+          "observed_shares": {
+            "different_county_same_state": "745409/23255856",
+            "different_state": "41971/1788912",
+            "from_abroad": "222569/23255856",
+            "same_house": "10082921/11627928",
+            "within_county": "175157/2583984"
+          },
+          "probabilities": {
+            "different_county_same_state": "10077853/331383809",
+            "different_state": "7550415/331383809",
+            "from_abroad": "2424574/331383809",
+            "same_house": "291381909/331383809",
+            "within_county": "19949058/331383809"
+          },
+          "scores": {
+            "excess_brier": "792950912241097015760975539/3711993846659513128055825183376",
+            "expected_categorical_brier": "38632605263356191998921/159615446821631210997171",
+            "observed_distribution_term": "8174106298877/33802177393296",
+            "total_variation": "46851091528463/3853307071417752"
+          },
+          "share_difference": {
+            "different_county_same_state": "-12647375525713/7706614142835504",
+            "different_state": "-401481849059/592816472525808",
+            "from_abroad": "-17370219179977/7706614142835504",
+            "same_house": "46851091528463/3853307071417752",
+            "within_county": "-6496147145941/856290460315056"
+          }
+        },
+        "40 to 44 years": {
+          "observed_shares": {
+            "different_county_same_state": "563032/22701029",
+            "different_state": "392731/22701029",
+            "from_abroad": "163651/22701029",
+            "same_house": "20368373/22701029",
+            "within_county": "1213242/22701029"
+          },
+          "probabilities": {
+            "different_county_same_state": "10077853/331383809",
+            "different_state": "7550415/331383809",
+            "from_abroad": "2424574/331383809",
+            "same_house": "291381909/331383809",
+            "within_county": "19949058/331383809"
+          },
+          "scores": {
+            "excess_brier": "24312274724169982618258695338/56591819593453769895669617570521",
+            "expected_categorical_brier": "477541615956672199601140/2492918695159315020286949",
+            "observed_distribution_term": "98496118519962/515336717658841",
+            "total_variation": "135079861588396/7522753458239461"
+          },
+          "share_difference": {
+            "different_county_same_state": "42197944461849/7522753458239461",
+            "different_state": "41257495184656/7522753458239461",
+            "from_abroad": "809032959987/7522753458239461",
+            "same_house": "-135079861588396/7522753458239461",
+            "within_county": "50815388981904/7522753458239461"
+          }
+        },
+        "45 to 49 years": {
+          "observed_shares": {
+            "different_county_same_state": "413952/20348201",
+            "different_state": "283324/20348201",
+            "from_abroad": "120943/20348201",
+            "same_house": "18623795/20348201",
+            "within_county": "906187/20348201"
+          },
+          "probabilities": {
+            "different_county_same_state": "10077853/331383809",
+            "different_state": "7550415/331383809",
+            "from_abroad": "2424574/331383809",
+            "same_house": "291381909/331383809",
+            "within_county": "19949058/331383809"
+          },
+          "scores": {
+            "excess_brier": "78241660482262282544114407336/45468916877837630795803107956881",
+            "expected_categorical_brier": "360660764570391303348854/2234542349853809228432681",
+            "observed_distribution_term": "66116112898878/414049283936401",
+            "total_variation": "242526473039446/6743064353677609"
+          },
+          "share_difference": {
+            "different_county_same_state": "67889187989285/6743064353677609",
+            "different_state": "59748375752299/6743064353677609",
+            "from_abroad": "9257167079487/6743064353677609",
+            "same_house": "-242526473039446/6743064353677609",
+            "within_county": "105631742218375/6743064353677609"
+          }
+        },
+        "5 to 17 years": {
+          "observed_shares": {
+            "different_county_same_state": "1089939/54564265",
+            "different_state": "109008/7794895",
+            "from_abroad": "401592/54564265",
+            "same_house": "49372504/54564265",
+            "within_county": "2937174/54564265"
+          },
+          "probabilities": {
+            "different_county_same_state": "10077853/331383809",
+            "different_state": "7550415/331383809",
+            "from_abroad": "2424574/331383809",
+            "same_house": "291381909/331383809",
+            "within_county": "19949058/331383809"
+          },
+          "scores": {
+            "excess_brier": "287829846796318747442841219618/326948380128528060341627883598225",
+            "expected_categorical_brier": "1070046059544128691669366/5991987248953652364631465",
+            "observed_distribution_term": "529056375036612/2977259014990225",
+            "total_variation": "462994724881669/18081713970985385"
+          },
+          "share_difference": {
+            "different_county_same_state": "188702504325394/18081713970985385",
+            "different_state": "22731205879953/2583101995855055",
+            "from_abroad": "-785988375818/18081713970985385",
+            "same_house": "-462208736505851/18081713970985385",
+            "within_county": "115173779396604/18081713970985385"
+          }
+        },
+        "50 to 54 years": {
+          "observed_shares": {
+            "different_county_same_state": "97042/5118671",
+            "different_state": "132225/10237342",
+            "from_abroad": "22636/5118671",
+            "same_house": "4737254/5118671",
+            "within_county": "391253/10237342"
+          },
+          "probabilities": {
+            "different_county_same_state": "10077853/331383809",
+            "different_state": "7550415/331383809",
+            "from_abroad": "2424574/331383809",
+            "same_house": "291381909/331383809",
+            "within_county": "19949058/331383809"
+          },
+          "scores": {
+            "excess_brier": "16424758888752975667196960821/5754492117046666158873717339842",
+            "expected_categorical_brier": "81126271241775485228347/562108027361659516588751",
+            "observed_distribution_term": "7413294434613/52401585612482",
+            "total_variation": "78361147197547/1696244692997839"
+          },
+          "share_difference": {
+            "different_county_same_state": "19427066300385/1696244692997839",
+            "different_state": "33478956451905/3392489385995678",
+            "from_abroad": "4909392720630/1696244692997839",
+            "same_house": "-78361147197547/1696244692997839",
+            "within_county": "74570419901159/3392489385995678"
+          }
+        },
+        "55 to 59 years": {
+          "observed_shares": {
+            "different_county_same_state": "347125/19958796",
+            "different_state": "21539/1663233",
+            "from_abroad": "84787/19958796",
+            "same_house": "18583979/19958796",
+            "within_county": "52649/1535292"
+          },
+          "probabilities": {
+            "different_county_same_state": "10077853/331383809",
+            "different_state": "7550415/331383809",
+            "from_abroad": "2424574/331383809",
+            "same_house": "291381909/331383809",
+            "within_county": "19949058/331383809"
+          },
+          "scores": {
+            "excess_brier": "39732005418359410445079945157/10936321230072082099475141388324",
+            "expected_categorical_brier": "73966819023966490999984/547944937664179848297219",
+            "observed_distribution_term": "13081579495547/99588384442404",
+            "total_variation": "342797667574447/6614021841533964"
+          },
+          "share_difference": {
+            "different_county_same_state": "86110207445863/6614021841533964",
+            "different_state": "5420423529644/551168486794497",
+            "from_abroad": "20294538839221/6614021841533964",
+            "same_house": "-342797667574447/6614021841533964",
+            "within_county": "13180602994895/508770910887228"
+          }
+        },
+        "60 to 64 years": {
+          "observed_shares": {
+            "different_county_same_state": "333192/21728465",
+            "different_state": "275531/21728465",
+            "from_abroad": "86093/21728465",
+            "same_house": "4070577/4345693",
+            "within_county": "680764/21728465"
+          },
+          "probabilities": {
+            "different_county_same_state": "10077853/331383809",
+            "different_state": "7550415/331383809",
+            "from_abroad": "2424574/331383809",
+            "same_house": "291381909/331383809",
+            "within_county": "19949058/331383809"
+          },
+          "scores": {
+            "excess_brier": "46343381974081105729339481174/10369329149414377924140447108845",
+            "expected_categorical_brier": "59979158870838916755668/477223271382234222442333",
+            "observed_distribution_term": "11445695512766/94425238251245",
+            "total_variation": "82666988819856/1440092299084637"
+          },
+          "share_difference": {
+            "different_county_same_state": "108561842097317/7200461495423185",
+            "different_state": "72752415785396/7200461495423185",
+            "from_abroad": "24152445030673/7200461495423185",
+            "same_house": "-82666988819856/1440092299084637",
+            "within_county": "207868241185894/7200461495423185"
+          }
+        },
+        "65 to 69 years": {
+          "observed_shares": {
+            "different_county_same_state": "250596/19356883",
+            "different_state": "216570/19356883",
+            "from_abroad": "67996/19356883",
+            "same_house": "18294330/19356883",
+            "within_county": "527391/19356883"
+          },
+          "probabilities": {
+            "different_county_same_state": "10077853/331383809",
+            "different_state": "7550415/331383809",
+            "from_abroad": "2424574/331383809",
+            "same_house": "291381909/331383809",
+            "within_county": "19949058/331383809"
+          },
+          "scores": {
+            "excess_brier": "34516361102270385459282257984/5878078492326041878123167225487",
+            "expected_categorical_brier": "33888490500754456029824/303668648114783866706389",
+            "observed_distribution_term": "5659134811968/53526988496527",
+            "total_variation": "422199237673323/6414557618907347"
+          },
+          "share_difference": {
+            "different_county_same_state": "112032364412035/6414557618907347",
+            "different_state": "74384708241315/6414557618907347",
+            "from_abroad": "24399421766078/6414557618907347",
+            "same_house": "-422199237673323/6414557618907347",
+            "within_county": "211382743253895/6414557618907347"
+          }
+        },
+        "70 to 74 years": {
+          "observed_shares": {
+            "different_county_same_state": "178339/16228208",
+            "different_state": "164787/16228208",
+            "from_abroad": "27679/8114104",
+            "same_house": "7715709/8114104",
+            "within_county": "199153/8114104"
+          },
+          "probabilities": {
+            "different_county_same_state": "10077853/331383809",
+            "different_state": "7550415/331383809",
+            "from_abroad": "2424574/331383809",
+            "same_house": "291381909/331383809",
+            "within_county": "19949058/331383809"
+          },
+          "scores": {
+            "excess_brier": "100522043033097147225531844399/14460180242692020320143765284992",
+            "expected_categorical_brier": "45399621344621177596689/445526093906733889538012",
+            "observed_distribution_term": "12502700834225/131677367445632",
+            "total_variation": "192557924211045/2688882690142136"
+          },
+          "share_difference": {
+            "different_county_same_state": "104446837564173/5377765380284272",
+            "different_state": "67921961372637/5377765380284272",
+            "from_abroad": "10500873142385/2688882690142136",
+            "same_house": "-192557924211045/2688882690142136",
+            "within_county": "95872651600255/2688882690142136"
+          }
+        },
+        "75 years and over": {
+          "observed_shares": {
+            "different_county_same_state": "339029/25660192",
+            "different_state": "262131/25660192",
+            "from_abroad": "82667/25660192",
+            "same_house": "12069875/12830096",
+            "within_county": "836615/25660192"
+          },
+          "probabilities": {
+            "different_county_same_state": "10077853/331383809",
+            "different_state": "7550415/331383809",
+            "from_abroad": "2424574/331383809",
+            "same_house": "291381909/331383809",
+            "within_county": "19949058/331383809"
+          },
+          "scores": {
+            "excess_brier": "22637875930146421370296668071/4519208635639179798719134940224",
+            "expected_categorical_brier": "41793365803381045497859/352234982157513069171044",
+            "observed_distribution_term": "4676719474953/41152840842304",
+            "total_variation": "261303286520611/4251686082315664"
+          },
+          "share_difference": {
+            "different_county_same_state": "146250921546315/8503372164631328",
+            "different_state": "106879129342701/8503372164631328",
+            "from_abroad": "34820529019605/8503372164631328",
+            "same_house": "-261303286520611/4251686082315664",
+            "within_county": "234655993132601/8503372164631328"
+          }
+        }
+      },
+      "target_age_standardized_pooled_probabilities": {
+        "different_county_same_state": "10077853/331383809",
+        "different_state": "7550415/331383809",
+        "from_abroad": "2424574/331383809",
+        "same_house": "291381909/331383809",
+        "within_county": "19949058/331383809"
+      },
+      "target_age_standardized_pooled_scores": {
+        "excess_brier": "10564406270305358376467081729/777794578135743772505695414442409",
+        "expected_categorical_brier": "2001298590309626392804577/9241952694628958292251277",
+        "observed_distribution_term": "1533639364454380/7082756974219689",
+        "total_variation": "124510971346973/37185291671382204"
+      }
+    }
+  },
+  "pooled_target_shares": {
+    "different_county_same_state": "9963763/336636468",
+    "different_state": "2385869/112212156",
+    "from_abroad": "40511/5343436",
+    "same_house": "49506419/56106078",
+    "within_county": "19924391/336636468"
+  },
+  "probability_encoding": "exact rational strings",
+  "prospective_issuance_established": false,
+  "schema": "institutional-lab/acs-mobility-temporal/v1",
+  "source_observations": {
+    "2023": [
+      {
+        "age": "1 year and over",
+        "category": "total",
+        "estimate": 331383809,
+        "moe_90": 36464,
+        "moe_variable": "B07001_001M",
+        "source_label": "Estimate!!Total:",
+        "variable": "B07001_001E"
+      },
+      {
+        "age": "1 to 4 years",
+        "category": "total",
+        "estimate": 14802610,
+        "moe_90": 38313,
+        "moe_variable": "B07001_002M",
+        "source_label": "Estimate!!Total:!!1 to 4 years",
+        "variable": "B07001_002E"
+      },
+      {
+        "age": "5 to 17 years",
+        "category": "total",
+        "estimate": 54314739,
+        "moe_90": 27651,
+        "moe_variable": "B07001_003M",
+        "source_label": "Estimate!!Total:!!5 to 17 years",
+        "variable": "B07001_003E"
+      },
+      {
+        "age": "18 and 19 years",
+        "category": "total",
+        "estimate": 8856960,
+        "moe_90": 36787,
+        "moe_variable": "B07001_004M",
+        "source_label": "Estimate!!Total:!!18 and 19 years",
+        "variable": "B07001_004E"
+      },
+      {
+        "age": "20 to 24 years",
+        "category": "total",
+        "estimate": 21618383,
+        "moe_90": 37891,
+        "moe_variable": "B07001_005M",
+        "source_label": "Estimate!!Total:!!20 to 24 years",
+        "variable": "B07001_005E"
+      },
+      {
+        "age": "25 to 29 years",
+        "category": "total",
+        "estimate": 21906706,
+        "moe_90": 31604,
+        "moe_variable": "B07001_006M",
+        "source_label": "Estimate!!Total:!!25 to 29 years",
+        "variable": "B07001_006E"
+      },
+      {
+        "age": "30 to 34 years",
+        "category": "total",
+        "estimate": 23405056,
+        "moe_90": 26432,
+        "moe_variable": "B07001_007M",
+        "source_label": "Estimate!!Total:!!30 to 34 years",
+        "variable": "B07001_007E"
+      },
+      {
+        "age": "35 to 39 years",
+        "category": "total",
+        "estimate": 22650099,
+        "moe_90": 74504,
+        "moe_variable": "B07001_008M",
+        "source_label": "Estimate!!Total:!!35 to 39 years",
+        "variable": "B07001_008E"
+      },
+      {
+        "age": "40 to 44 years",
+        "category": "total",
+        "estimate": 22126485,
+        "moe_90": 76443,
+        "moe_variable": "B07001_009M",
+        "source_label": "Estimate!!Total:!!40 to 44 years",
+        "variable": "B07001_009E"
+      },
+      {
+        "age": "45 to 49 years",
+        "category": "total",
+        "estimate": 19859230,
+        "moe_90": 24126,
+        "moe_variable": "B07001_010M",
+        "source_label": "Estimate!!Total:!!45 to 49 years",
+        "variable": "B07001_010E"
+      },
+      {
+        "age": "50 to 54 years",
+        "category": "total",
+        "estimate": 20661941,
+        "moe_90": 28593,
+        "moe_variable": "B07001_011M",
+        "source_label": "Estimate!!Total:!!50 to 54 years",
+        "variable": "B07001_011E"
+      },
+      {
+        "age": "55 to 59 years",
+        "category": "total",
+        "estimate": 20198508,
+        "moe_90": 52191,
+        "moe_variable": "B07001_012M",
+        "source_label": "Estimate!!Total:!!55 to 59 years",
+        "variable": "B07001_012E"
+      },
+      {
+        "age": "60 to 64 years",
+        "category": "total",
+        "estimate": 21676036,
+        "moe_90": 55481,
+        "moe_variable": "B07001_013M",
+        "source_label": "Estimate!!Total:!!60 to 64 years",
+        "variable": "B07001_013E"
+      },
+      {
+        "age": "65 to 69 years",
+        "category": "total",
+        "estimate": 19026961,
+        "moe_90": 53797,
+        "moe_variable": "B07001_014M",
+        "source_label": "Estimate!!Total:!!65 to 69 years",
+        "variable": "B07001_014E"
+      },
+      {
+        "age": "70 to 74 years",
+        "category": "total",
+        "estimate": 15797857,
+        "moe_90": 48866,
+        "moe_variable": "B07001_015M",
+        "source_label": "Estimate!!Total:!!70 to 74 years",
+        "variable": "B07001_015E"
+      },
+      {
+        "age": "75 years and over",
+        "category": "total",
+        "estimate": 24482238,
+        "moe_90": 15842,
+        "moe_variable": "B07001_016M",
+        "source_label": "Estimate!!Total:!!75 years and over",
+        "variable": "B07001_016E"
+      },
+      {
+        "age": "1 year and over",
+        "category": "same_house",
+        "estimate": 291381909,
+        "moe_90": 229417,
+        "moe_variable": "B07001_017M",
+        "source_label": "Estimate!!Total:!!Same house 1 year ago:",
+        "variable": "B07001_017E"
+      },
+      {
+        "age": "1 to 4 years",
+        "category": "same_house",
+        "estimate": 12646799,
+        "moe_90": 45907,
+        "moe_variable": "B07001_018M",
+        "source_label": "Estimate!!Total:!!Same house 1 year ago:!!1 to 4 years",
+        "variable": "B07001_018E"
+      },
+      {
+        "age": "5 to 17 years",
+        "category": "same_house",
+        "estimate": 49066308,
+        "moe_90": 67150,
+        "moe_variable": "B07001_019M",
+        "source_label": "Estimate!!Total:!!Same house 1 year ago:!!5 to 17 years",
+        "variable": "B07001_019E"
+      },
+      {
+        "age": "18 and 19 years",
+        "category": "same_house",
+        "estimate": 6616664,
+        "moe_90": 37312,
+        "moe_variable": "B07001_020M",
+        "source_label": "Estimate!!Total:!!Same house 1 year ago:!!18 and 19 years",
+        "variable": "B07001_020E"
+      },
+      {
+        "age": "20 to 24 years",
+        "category": "same_house",
+        "estimate": 15761082,
+        "moe_90": 58328,
+        "moe_variable": "B07001_021M",
+        "source_label": "Estimate!!Total:!!Same house 1 year ago:!!20 to 24 years",
+        "variable": "B07001_021E"
+      },
+      {
+        "age": "25 to 29 years",
+        "category": "same_house",
+        "estimate": 16487638,
+        "moe_90": 46931,
+        "moe_variable": "B07001_022M",
+        "source_label": "Estimate!!Total:!!Same house 1 year ago:!!25 to 29 years",
+        "variable": "B07001_022E"
+      },
+      {
+        "age": "30 to 34 years",
+        "category": "same_house",
+        "estimate": 19257885,
+        "moe_90": 51187,
+        "moe_variable": "B07001_023M",
+        "source_label": "Estimate!!Total:!!Same house 1 year ago:!!30 to 34 years",
+        "variable": "B07001_023E"
+      },
+      {
+        "age": "35 to 39 years",
+        "category": "same_house",
+        "estimate": 19579063,
+        "moe_90": 73151,
+        "moe_variable": "B07001_024M",
+        "source_label": "Estimate!!Total:!!Same house 1 year ago:!!35 to 39 years",
+        "variable": "B07001_024E"
+      },
+      {
+        "age": "40 to 44 years",
+        "category": "same_house",
+        "estimate": 19799027,
+        "moe_90": 79469,
+        "moe_variable": "B07001_025M",
+        "source_label": "Estimate!!Total:!!Same house 1 year ago:!!40 to 44 years",
+        "variable": "B07001_025E"
+      },
+      {
+        "age": "45 to 49 years",
+        "category": "same_house",
+        "estimate": 18104427,
+        "moe_90": 33316,
+        "moe_variable": "B07001_026M",
+        "source_label": "Estimate!!Total:!!Same house 1 year ago:!!45 to 49 years",
+        "variable": "B07001_026E"
+      },
+      {
+        "age": "50 to 54 years",
+        "category": "same_house",
+        "estimate": 19045091,
+        "moe_90": 36341,
+        "moe_variable": "B07001_027M",
+        "source_label": "Estimate!!Total:!!Same house 1 year ago:!!50 to 54 years",
+        "variable": "B07001_027E"
+      },
+      {
+        "age": "55 to 59 years",
+        "category": "same_house",
+        "estimate": 18793465,
+        "moe_90": 53713,
+        "moe_variable": "B07001_028M",
+        "source_label": "Estimate!!Total:!!Same house 1 year ago:!!55 to 59 years",
+        "variable": "B07001_028E"
+      },
+      {
+        "age": "60 to 64 years",
+        "category": "same_house",
+        "estimate": 20272125,
+        "moe_90": 57149,
+        "moe_variable": "B07001_029M",
+        "source_label": "Estimate!!Total:!!Same house 1 year ago:!!60 to 64 years",
+        "variable": "B07001_029E"
+      },
+      {
+        "age": "65 to 69 years",
+        "category": "same_house",
+        "estimate": 17978445,
+        "moe_90": 51885,
+        "moe_variable": "B07001_030M",
+        "source_label": "Estimate!!Total:!!Same house 1 year ago:!!65 to 69 years",
+        "variable": "B07001_030E"
+      },
+      {
+        "age": "70 to 74 years",
+        "category": "same_house",
+        "estimate": 14989333,
+        "moe_90": 48307,
+        "moe_variable": "B07001_031M",
+        "source_label": "Estimate!!Total:!!Same house 1 year ago:!!70 to 74 years",
+        "variable": "B07001_031E"
+      },
+      {
+        "age": "75 years and over",
+        "category": "same_house",
+        "estimate": 22984557,
+        "moe_90": 29484,
+        "moe_variable": "B07001_032M",
+        "source_label": "Estimate!!Total:!!Same house 1 year ago:!!75 years and over",
+        "variable": "B07001_032E"
+      },
+      {
+        "age": "1 year and over",
+        "category": "within_county",
+        "estimate": 19949058,
+        "moe_90": 155133,
+        "moe_variable": "B07001_033M",
+        "source_label": "Estimate!!Total:!!Moved within same county:",
+        "variable": "B07001_033E"
+      },
+      {
+        "age": "1 to 4 years",
+        "category": "within_county",
+        "estimate": 1174022,
+        "moe_90": 25997,
+        "moe_variable": "B07001_034M",
+        "source_label": "Estimate!!Total:!!Moved within same county:!!1 to 4 years",
+        "variable": "B07001_034E"
+      },
+      {
+        "age": "5 to 17 years",
+        "category": "within_county",
+        "estimate": 2999423,
+        "moe_90": 53407,
+        "moe_variable": "B07001_035M",
+        "source_label": "Estimate!!Total:!!Moved within same county:!!5 to 17 years",
+        "variable": "B07001_035E"
+      },
+      {
+        "age": "18 and 19 years",
+        "category": "within_county",
+        "estimate": 679764,
+        "moe_90": 18079,
+        "moe_variable": "B07001_036M",
+        "source_label": "Estimate!!Total:!!Moved within same county:!!18 and 19 years",
+        "variable": "B07001_036E"
+      },
+      {
+        "age": "20 to 24 years",
+        "category": "within_county",
+        "estimate": 2763018,
+        "moe_90": 36644,
+        "moe_variable": "B07001_037M",
+        "source_label": "Estimate!!Total:!!Moved within same county:!!20 to 24 years",
+        "variable": "B07001_037E"
+      },
+      {
+        "age": "25 to 29 years",
+        "category": "within_county",
+        "estimate": 2641183,
+        "moe_90": 31972,
+        "moe_variable": "B07001_038M",
+        "source_label": "Estimate!!Total:!!Moved within same county:!!25 to 29 years",
+        "variable": "B07001_038E"
+      },
+      {
+        "age": "30 to 34 years",
+        "category": "within_county",
+        "estimate": 2073476,
+        "moe_90": 32267,
+        "moe_variable": "B07001_039M",
+        "source_label": "Estimate!!Total:!!Moved within same county:!!30 to 34 years",
+        "variable": "B07001_039E"
+      },
+      {
+        "age": "35 to 39 years",
+        "category": "within_county",
+        "estimate": 1520932,
+        "moe_90": 29426,
+        "moe_variable": "B07001_040M",
+        "source_label": "Estimate!!Total:!!Moved within same county:!!35 to 39 years",
+        "variable": "B07001_040E"
+      },
+      {
+        "age": "40 to 44 years",
+        "category": "within_county",
+        "estimate": 1196455,
+        "moe_90": 24683,
+        "moe_variable": "B07001_041M",
+        "source_label": "Estimate!!Total:!!Moved within same county:!!40 to 44 years",
+        "variable": "B07001_041E"
+      },
+      {
+        "age": "45 to 49 years",
+        "category": "within_county",
+        "estimate": 925333,
+        "moe_90": 19362,
+        "moe_variable": "B07001_042M",
+        "source_label": "Estimate!!Total:!!Moved within same county:!!45 to 49 years",
+        "variable": "B07001_042E"
+      },
+      {
+        "age": "50 to 54 years",
+        "category": "within_county",
+        "estimate": 842571,
+        "moe_90": 18040,
+        "moe_variable": "B07001_043M",
+        "source_label": "Estimate!!Total:!!Moved within same county:!!50 to 54 years",
+        "variable": "B07001_043E"
+      },
+      {
+        "age": "55 to 59 years",
+        "category": "within_county",
+        "estimate": 709019,
+        "moe_90": 17528,
+        "moe_variable": "B07001_044M",
+        "source_label": "Estimate!!Total:!!Moved within same county:!!55 to 59 years",
+        "variable": "B07001_044E"
+      },
+      {
+        "age": "60 to 64 years",
+        "category": "within_county",
+        "estimate": 685150,
+        "moe_90": 18306,
+        "moe_variable": "B07001_045M",
+        "source_label": "Estimate!!Total:!!Moved within same county:!!60 to 64 years",
+        "variable": "B07001_045E"
+      },
+      {
+        "age": "65 to 69 years",
+        "category": "within_county",
+        "estimate": 504737,
+        "moe_90": 12157,
+        "moe_variable": "B07001_046M",
+        "source_label": "Estimate!!Total:!!Moved within same county:!!65 to 69 years",
+        "variable": "B07001_046E"
+      },
+      {
+        "age": "70 to 74 years",
+        "category": "within_county",
+        "estimate": 411307,
+        "moe_90": 11524,
+        "moe_variable": "B07001_047M",
+        "source_label": "Estimate!!Total:!!Moved within same county:!!70 to 74 years",
+        "variable": "B07001_047E"
+      },
+      {
+        "age": "75 years and over",
+        "category": "within_county",
+        "estimate": 822668,
+        "moe_90": 15248,
+        "moe_variable": "B07001_048M",
+        "source_label": "Estimate!!Total:!!Moved within same county:!!75 years and over",
+        "variable": "B07001_048E"
+      },
+      {
+        "age": "1 year and over",
+        "category": "different_county_same_state",
+        "estimate": 10077853,
+        "moe_90": 86207,
+        "moe_variable": "B07001_049M",
+        "source_label": "Estimate!!Total:!!Moved from different county within same state:",
+        "variable": "B07001_049E"
+      },
+      {
+        "age": "1 to 4 years",
+        "category": "different_county_same_state",
+        "estimate": 495650,
+        "moe_90": 17187,
+        "moe_variable": "B07001_050M",
+        "source_label": "Estimate!!Total:!!Moved from different county within same state:!!1 to 4 years",
+        "variable": "B07001_050E"
+      },
+      {
+        "age": "5 to 17 years",
+        "category": "different_county_same_state",
+        "estimate": 1077258,
+        "moe_90": 25087,
+        "moe_variable": "B07001_051M",
+        "source_label": "Estimate!!Total:!!Moved from different county within same state:!!5 to 17 years",
+        "variable": "B07001_051E"
+      },
+      {
+        "age": "18 and 19 years",
+        "category": "different_county_same_state",
+        "estimate": 860172,
+        "moe_90": 16116,
+        "moe_variable": "B07001_052M",
+        "source_label": "Estimate!!Total:!!Moved from different county within same state:!!18 and 19 years",
+        "variable": "B07001_052E"
+      },
+      {
+        "age": "20 to 24 years",
+        "category": "different_county_same_state",
+        "estimate": 1661477,
+        "moe_90": 29610,
+        "moe_variable": "B07001_053M",
+        "source_label": "Estimate!!Total:!!Moved from different county within same state:!!20 to 24 years",
+        "variable": "B07001_053E"
+      },
+      {
+        "age": "25 to 29 years",
+        "category": "different_county_same_state",
+        "estimate": 1409150,
+        "moe_90": 23789,
+        "moe_variable": "B07001_054M",
+        "source_label": "Estimate!!Total:!!Moved from different county within same state:!!25 to 29 years",
+        "variable": "B07001_054E"
+      },
+      {
+        "age": "30 to 34 years",
+        "category": "different_county_same_state",
+        "estimate": 1028438,
+        "moe_90": 23196,
+        "moe_variable": "B07001_055M",
+        "source_label": "Estimate!!Total:!!Moved from different county within same state:!!30 to 34 years",
+        "variable": "B07001_055E"
+      },
+      {
+        "age": "35 to 39 years",
+        "category": "different_county_same_state",
+        "estimate": 756151,
+        "moe_90": 20859,
+        "moe_variable": "B07001_056M",
+        "source_label": "Estimate!!Total:!!Moved from different county within same state:!!35 to 39 years",
+        "variable": "B07001_056E"
+      },
+      {
+        "age": "40 to 44 years",
+        "category": "different_county_same_state",
+        "estimate": 568069,
+        "moe_90": 15584,
+        "moe_variable": "B07001_057M",
+        "source_label": "Estimate!!Total:!!Moved from different county within same state:!!40 to 44 years",
+        "variable": "B07001_057E"
+      },
+      {
+        "age": "45 to 49 years",
+        "category": "different_county_same_state",
+        "estimate": 418608,
+        "moe_90": 14729,
+        "moe_variable": "B07001_058M",
+        "source_label": "Estimate!!Total:!!Moved from different county within same state:!!45 to 49 years",
+        "variable": "B07001_058E"
+      },
+      {
+        "age": "50 to 54 years",
+        "category": "different_county_same_state",
+        "estimate": 395823,
+        "moe_90": 11080,
+        "moe_variable": "B07001_059M",
+        "source_label": "Estimate!!Total:!!Moved from different county within same state:!!50 to 54 years",
+        "variable": "B07001_059E"
+      },
+      {
+        "age": "55 to 59 years",
+        "category": "different_county_same_state",
+        "estimate": 335945,
+        "moe_90": 10209,
+        "moe_variable": "B07001_060M",
+        "source_label": "Estimate!!Total:!!Moved from different county within same state:!!55 to 59 years",
+        "variable": "B07001_060E"
+      },
+      {
+        "age": "60 to 64 years",
+        "category": "different_county_same_state",
+        "estimate": 329500,
+        "moe_90": 12840,
+        "moe_variable": "B07001_061M",
+        "source_label": "Estimate!!Total:!!Moved from different county within same state:!!60 to 64 years",
+        "variable": "B07001_061E"
+      },
+      {
+        "age": "65 to 69 years",
+        "category": "different_county_same_state",
+        "estimate": 241847,
+        "moe_90": 8356,
+        "moe_variable": "B07001_062M",
+        "source_label": "Estimate!!Total:!!Moved from different county within same state:!!65 to 69 years",
+        "variable": "B07001_062E"
+      },
+      {
+        "age": "70 to 74 years",
+        "category": "different_county_same_state",
+        "estimate": 170701,
+        "moe_90": 7112,
+        "moe_variable": "B07001_063M",
+        "source_label": "Estimate!!Total:!!Moved from different county within same state:!!70 to 74 years",
+        "variable": "B07001_063E"
+      },
+      {
+        "age": "75 years and over",
+        "category": "different_county_same_state",
+        "estimate": 329064,
+        "moe_90": 10487,
+        "moe_variable": "B07001_064M",
+        "source_label": "Estimate!!Total:!!Moved from different county within same state:!!75 years and over",
+        "variable": "B07001_064E"
+      },
+      {
+        "age": "1 year and over",
+        "category": "different_state",
+        "estimate": 7550415,
+        "moe_90": 76295,
+        "moe_variable": "B07001_065M",
+        "source_label": "Estimate!!Total:!!Moved from different state:",
+        "variable": "B07001_065E"
+      },
+      {
+        "age": "1 to 4 years",
+        "category": "different_state",
+        "estimate": 367509,
+        "moe_90": 13674,
+        "moe_variable": "B07001_066M",
+        "source_label": "Estimate!!Total:!!Moved from different state:!!1 to 4 years",
+        "variable": "B07001_066E"
+      },
+      {
+        "age": "5 to 17 years",
+        "category": "different_state",
+        "estimate": 797687,
+        "moe_90": 23303,
+        "moe_variable": "B07001_067M",
+        "source_label": "Estimate!!Total:!!Moved from different state:!!5 to 17 years",
+        "variable": "B07001_067E"
+      },
+      {
+        "age": "18 and 19 years",
+        "category": "different_state",
+        "estimate": 586996,
+        "moe_90": 12672,
+        "moe_variable": "B07001_068M",
+        "source_label": "Estimate!!Total:!!Moved from different state:!!18 and 19 years",
+        "variable": "B07001_068E"
+      },
+      {
+        "age": "20 to 24 years",
+        "category": "different_state",
+        "estimate": 1136507,
+        "moe_90": 24833,
+        "moe_variable": "B07001_069M",
+        "source_label": "Estimate!!Total:!!Moved from different state:!!20 to 24 years",
+        "variable": "B07001_069E"
+      },
+      {
+        "age": "25 to 29 years",
+        "category": "different_state",
+        "estimate": 1079139,
+        "moe_90": 25127,
+        "moe_variable": "B07001_070M",
+        "source_label": "Estimate!!Total:!!Moved from different state:!!25 to 29 years",
+        "variable": "B07001_070E"
+      },
+      {
+        "age": "30 to 34 years",
+        "category": "different_state",
+        "estimate": 772528,
+        "moe_90": 19495,
+        "moe_variable": "B07001_071M",
+        "source_label": "Estimate!!Total:!!Moved from different state:!!30 to 34 years",
+        "variable": "B07001_071E"
+      },
+      {
+        "age": "35 to 39 years",
+        "category": "different_state",
+        "estimate": 560786,
+        "moe_90": 14935,
+        "moe_variable": "B07001_072M",
+        "source_label": "Estimate!!Total:!!Moved from different state:!!35 to 39 years",
+        "variable": "B07001_072E"
+      },
+      {
+        "age": "40 to 44 years",
+        "category": "different_state",
+        "estimate": 406065,
+        "moe_90": 13450,
+        "moe_variable": "B07001_073M",
+        "source_label": "Estimate!!Total:!!Moved from different state:!!40 to 44 years",
+        "variable": "B07001_073E"
+      },
+      {
+        "age": "45 to 49 years",
+        "category": "different_state",
+        "estimate": 300643,
+        "moe_90": 11244,
+        "moe_variable": "B07001_074M",
+        "source_label": "Estimate!!Total:!!Moved from different state:!!45 to 49 years",
+        "variable": "B07001_074E"
+      },
+      {
+        "age": "50 to 54 years",
+        "category": "different_state",
+        "estimate": 285626,
+        "moe_90": 10075,
+        "moe_variable": "B07001_075M",
+        "source_label": "Estimate!!Total:!!Moved from different state:!!50 to 54 years",
+        "variable": "B07001_075E"
+      },
+      {
+        "age": "55 to 59 years",
+        "category": "different_state",
+        "estimate": 277334,
+        "moe_90": 9293,
+        "moe_variable": "B07001_076M",
+        "source_label": "Estimate!!Total:!!Moved from different state:!!55 to 59 years",
+        "variable": "B07001_076E"
+      },
+      {
+        "age": "60 to 64 years",
+        "category": "different_state",
+        "estimate": 307071,
+        "moe_90": 12238,
+        "moe_variable": "B07001_077M",
+        "source_label": "Estimate!!Total:!!Moved from different state:!!60 to 64 years",
+        "variable": "B07001_077E"
+      },
+      {
+        "age": "65 to 69 years",
+        "category": "different_state",
+        "estimate": 234688,
+        "moe_90": 8263,
+        "moe_variable": "B07001_078M",
+        "source_label": "Estimate!!Total:!!Moved from different state:!!65 to 69 years",
+        "variable": "B07001_078E"
+      },
+      {
+        "age": "70 to 74 years",
+        "category": "different_state",
+        "estimate": 172682,
+        "moe_90": 7530,
+        "moe_variable": "B07001_079M",
+        "source_label": "Estimate!!Total:!!Moved from different state:!!70 to 74 years",
+        "variable": "B07001_079E"
+      },
+      {
+        "age": "75 years and over",
+        "category": "different_state",
+        "estimate": 265154,
+        "moe_90": 9228,
+        "moe_variable": "B07001_080M",
+        "source_label": "Estimate!!Total:!!Moved from different state:!!75 years and over",
+        "variable": "B07001_080E"
+      },
+      {
+        "age": "1 year and over",
+        "category": "from_abroad",
+        "estimate": 2424574,
+        "moe_90": 44025,
+        "moe_variable": "B07001_081M",
+        "source_label": "Estimate!!Total:!!Moved from abroad:",
+        "variable": "B07001_081E"
+      },
+      {
+        "age": "1 to 4 years",
+        "category": "from_abroad",
+        "estimate": 118630,
+        "moe_90": 7951,
+        "moe_variable": "B07001_082M",
+        "source_label": "Estimate!!Total:!!Moved from abroad:!!1 to 4 years",
+        "variable": "B07001_082E"
+      },
+      {
+        "age": "5 to 17 years",
+        "category": "from_abroad",
+        "estimate": 374063,
+        "moe_90": 17128,
+        "moe_variable": "B07001_083M",
+        "source_label": "Estimate!!Total:!!Moved from abroad:!!5 to 17 years",
+        "variable": "B07001_083E"
+      },
+      {
+        "age": "18 and 19 years",
+        "category": "from_abroad",
+        "estimate": 113364,
+        "moe_90": 6545,
+        "moe_variable": "B07001_084M",
+        "source_label": "Estimate!!Total:!!Moved from abroad:!!18 and 19 years",
+        "variable": "B07001_084E"
+      },
+      {
+        "age": "20 to 24 years",
+        "category": "from_abroad",
+        "estimate": 296299,
+        "moe_90": 12032,
+        "moe_variable": "B07001_085M",
+        "source_label": "Estimate!!Total:!!Moved from abroad:!!20 to 24 years",
+        "variable": "B07001_085E"
+      },
+      {
+        "age": "25 to 29 years",
+        "category": "from_abroad",
+        "estimate": 289596,
+        "moe_90": 12570,
+        "moe_variable": "B07001_086M",
+        "source_label": "Estimate!!Total:!!Moved from abroad:!!25 to 29 years",
+        "variable": "B07001_086E"
+      },
+      {
+        "age": "30 to 34 years",
+        "category": "from_abroad",
+        "estimate": 272729,
+        "moe_90": 12114,
+        "moe_variable": "B07001_087M",
+        "source_label": "Estimate!!Total:!!Moved from abroad:!!30 to 34 years",
+        "variable": "B07001_087E"
+      },
+      {
+        "age": "35 to 39 years",
+        "category": "from_abroad",
+        "estimate": 233167,
+        "moe_90": 10623,
+        "moe_variable": "B07001_088M",
+        "source_label": "Estimate!!Total:!!Moved from abroad:!!35 to 39 years",
+        "variable": "B07001_088E"
+      },
+      {
+        "age": "40 to 44 years",
+        "category": "from_abroad",
+        "estimate": 156869,
+        "moe_90": 9481,
+        "moe_variable": "B07001_089M",
+        "source_label": "Estimate!!Total:!!Moved from abroad:!!40 to 44 years",
+        "variable": "B07001_089E"
+      },
+      {
+        "age": "45 to 49 years",
+        "category": "from_abroad",
+        "estimate": 110219,
+        "moe_90": 7159,
+        "moe_variable": "B07001_090M",
+        "source_label": "Estimate!!Total:!!Moved from abroad:!!45 to 49 years",
+        "variable": "B07001_090E"
+      },
+      {
+        "age": "50 to 54 years",
+        "category": "from_abroad",
+        "estimate": 92830,
+        "moe_90": 6382,
+        "moe_variable": "B07001_091M",
+        "source_label": "Estimate!!Total:!!Moved from abroad:!!50 to 54 years",
+        "variable": "B07001_091E"
+      },
+      {
+        "age": "55 to 59 years",
+        "category": "from_abroad",
+        "estimate": 82745,
+        "moe_90": 5488,
+        "moe_variable": "B07001_092M",
+        "source_label": "Estimate!!Total:!!Moved from abroad:!!55 to 59 years",
+        "variable": "B07001_092E"
+      },
+      {
+        "age": "60 to 64 years",
+        "category": "from_abroad",
+        "estimate": 82190,
+        "moe_90": 6591,
+        "moe_variable": "B07001_093M",
+        "source_label": "Estimate!!Total:!!Moved from abroad:!!60 to 64 years",
+        "variable": "B07001_093E"
+      },
+      {
+        "age": "65 to 69 years",
+        "category": "from_abroad",
+        "estimate": 67244,
+        "moe_90": 3929,
+        "moe_variable": "B07001_094M",
+        "source_label": "Estimate!!Total:!!Moved from abroad:!!65 to 69 years",
+        "variable": "B07001_094E"
+      },
+      {
+        "age": "70 to 74 years",
+        "category": "from_abroad",
+        "estimate": 53834,
+        "moe_90": 3717,
+        "moe_variable": "B07001_095M",
+        "source_label": "Estimate!!Total:!!Moved from abroad:!!70 to 74 years",
+        "variable": "B07001_095E"
+      },
+      {
+        "age": "75 years and over",
+        "category": "from_abroad",
+        "estimate": 80795,
+        "moe_90": 4644,
+        "moe_variable": "B07001_096M",
+        "source_label": "Estimate!!Total:!!Moved from abroad:!!75 years and over",
+        "variable": "B07001_096E"
+      }
+    ],
+    "2024": [
+      {
+        "age": "1 year and over",
+        "category": "total",
+        "estimate": 336636468,
+        "moe_90": 32733,
+        "moe_variable": "B07001_001M",
+        "source_label": "Estimate!!Total:",
+        "variable": "B07001_001E"
+      },
+      {
+        "age": "1 to 4 years",
+        "category": "total",
+        "estimate": 14890525,
+        "moe_90": 36411,
+        "moe_variable": "B07001_002M",
+        "source_label": "Estimate!!Total:!!1 to 4 years",
+        "variable": "B07001_002E"
+      },
+      {
+        "age": "5 to 17 years",
+        "category": "total",
+        "estimate": 54564265,
+        "moe_90": 31737,
+        "moe_variable": "B07001_003M",
+        "source_label": "Estimate!!Total:!!5 to 17 years",
+        "variable": "B07001_003E"
+      },
+      {
+        "age": "18 and 19 years",
+        "category": "total",
+        "estimate": 9038404,
+        "moe_90": 37312,
+        "moe_variable": "B07001_004M",
+        "source_label": "Estimate!!Total:!!18 and 19 years",
+        "variable": "B07001_004E"
+      },
+      {
+        "age": "20 to 24 years",
+        "category": "total",
+        "estimate": 22232555,
+        "moe_90": 38762,
+        "moe_variable": "B07001_005M",
+        "source_label": "Estimate!!Total:!!20 to 24 years",
+        "variable": "B07001_005E"
+      },
+      {
+        "age": "25 to 29 years",
+        "category": "total",
+        "estimate": 22323951,
+        "moe_90": 32411,
+        "moe_variable": "B07001_006M",
+        "source_label": "Estimate!!Total:!!25 to 29 years",
+        "variable": "B07001_006E"
+      },
+      {
+        "age": "30 to 34 years",
+        "category": "total",
+        "estimate": 23874454,
+        "moe_90": 27146,
+        "moe_variable": "B07001_007M",
+        "source_label": "Estimate!!Total:!!30 to 34 years",
+        "variable": "B07001_007E"
+      },
+      {
+        "age": "35 to 39 years",
+        "category": "total",
+        "estimate": 23255856,
+        "moe_90": 79543,
+        "moe_variable": "B07001_008M",
+        "source_label": "Estimate!!Total:!!35 to 39 years",
+        "variable": "B07001_008E"
+      },
+      {
+        "age": "40 to 44 years",
+        "category": "total",
+        "estimate": 22701029,
+        "moe_90": 81788,
+        "moe_variable": "B07001_009M",
+        "source_label": "Estimate!!Total:!!40 to 44 years",
+        "variable": "B07001_009E"
+      },
+      {
+        "age": "45 to 49 years",
+        "category": "total",
+        "estimate": 20348201,
+        "moe_90": 28210,
+        "moe_variable": "B07001_010M",
+        "source_label": "Estimate!!Total:!!45 to 49 years",
+        "variable": "B07001_010E"
+      },
+      {
+        "age": "50 to 54 years",
+        "category": "total",
+        "estimate": 20474684,
+        "moe_90": 28087,
+        "moe_variable": "B07001_011M",
+        "source_label": "Estimate!!Total:!!50 to 54 years",
+        "variable": "B07001_011E"
+      },
+      {
+        "age": "55 to 59 years",
+        "category": "total",
+        "estimate": 19958796,
+        "moe_90": 64318,
+        "moe_variable": "B07001_012M",
+        "source_label": "Estimate!!Total:!!55 to 59 years",
+        "variable": "B07001_012E"
+      },
+      {
+        "age": "60 to 64 years",
+        "category": "total",
+        "estimate": 21728465,
+        "moe_90": 68510,
+        "moe_variable": "B07001_013M",
+        "source_label": "Estimate!!Total:!!60 to 64 years",
+        "variable": "B07001_013E"
+      },
+      {
+        "age": "65 to 69 years",
+        "category": "total",
+        "estimate": 19356883,
+        "moe_90": 56140,
+        "moe_variable": "B07001_014M",
+        "source_label": "Estimate!!Total:!!65 to 69 years",
+        "variable": "B07001_014E"
+      },
+      {
+        "age": "70 to 74 years",
+        "category": "total",
+        "estimate": 16228208,
+        "moe_90": 55248,
+        "moe_variable": "B07001_015M",
+        "source_label": "Estimate!!Total:!!70 to 74 years",
+        "variable": "B07001_015E"
+      },
+      {
+        "age": "75 years and over",
+        "category": "total",
+        "estimate": 25660192,
+        "moe_90": 16745,
+        "moe_variable": "B07001_016M",
+        "source_label": "Estimate!!Total:!!75 years and over",
+        "variable": "B07001_016E"
+      },
+      {
+        "age": "1 year and over",
+        "category": "same_house",
+        "estimate": 297038514,
+        "moe_90": 210231,
+        "moe_variable": "B07001_017M",
+        "source_label": "Estimate!!Total:!!Same house 1 year ago:",
+        "variable": "B07001_017E"
+      },
+      {
+        "age": "1 to 4 years",
+        "category": "same_house",
+        "estimate": 12782008,
+        "moe_90": 45214,
+        "moe_variable": "B07001_018M",
+        "source_label": "Estimate!!Total:!!Same house 1 year ago:!!1 to 4 years",
+        "variable": "B07001_018E"
+      },
+      {
+        "age": "5 to 17 years",
+        "category": "same_house",
+        "estimate": 49372504,
+        "moe_90": 59471,
+        "moe_variable": "B07001_019M",
+        "source_label": "Estimate!!Total:!!Same house 1 year ago:!!5 to 17 years",
+        "variable": "B07001_019E"
+      },
+      {
+        "age": "18 and 19 years",
+        "category": "same_house",
+        "estimate": 6939848,
+        "moe_90": 40249,
+        "moe_variable": "B07001_020M",
+        "source_label": "Estimate!!Total:!!Same house 1 year ago:!!18 and 19 years",
+        "variable": "B07001_020E"
+      },
+      {
+        "age": "20 to 24 years",
+        "category": "same_house",
+        "estimate": 16395715,
+        "moe_90": 53077,
+        "moe_variable": "B07001_021M",
+        "source_label": "Estimate!!Total:!!Same house 1 year ago:!!20 to 24 years",
+        "variable": "B07001_021E"
+      },
+      {
+        "age": "25 to 29 years",
+        "category": "same_house",
+        "estimate": 16955077,
+        "moe_90": 58737,
+        "moe_variable": "B07001_022M",
+        "source_label": "Estimate!!Total:!!Same house 1 year ago:!!25 to 29 years",
+        "variable": "B07001_022E"
+      },
+      {
+        "age": "30 to 34 years",
+        "category": "same_house",
+        "estimate": 19683974,
+        "moe_90": 53546,
+        "moe_variable": "B07001_023M",
+        "source_label": "Estimate!!Total:!!Same house 1 year ago:!!30 to 34 years",
+        "variable": "B07001_023E"
+      },
+      {
+        "age": "35 to 39 years",
+        "category": "same_house",
+        "estimate": 20165842,
+        "moe_90": 82604,
+        "moe_variable": "B07001_024M",
+        "source_label": "Estimate!!Total:!!Same house 1 year ago:!!35 to 39 years",
+        "variable": "B07001_024E"
+      },
+      {
+        "age": "40 to 44 years",
+        "category": "same_house",
+        "estimate": 20368373,
+        "moe_90": 80571,
+        "moe_variable": "B07001_025M",
+        "source_label": "Estimate!!Total:!!Same house 1 year ago:!!40 to 44 years",
+        "variable": "B07001_025E"
+      },
+      {
+        "age": "45 to 49 years",
+        "category": "same_house",
+        "estimate": 18623795,
+        "moe_90": 41012,
+        "moe_variable": "B07001_026M",
+        "source_label": "Estimate!!Total:!!Same house 1 year ago:!!45 to 49 years",
+        "variable": "B07001_026E"
+      },
+      {
+        "age": "50 to 54 years",
+        "category": "same_house",
+        "estimate": 18949016,
+        "moe_90": 37854,
+        "moe_variable": "B07001_027M",
+        "source_label": "Estimate!!Total:!!Same house 1 year ago:!!50 to 54 years",
+        "variable": "B07001_027E"
+      },
+      {
+        "age": "55 to 59 years",
+        "category": "same_house",
+        "estimate": 18583979,
+        "moe_90": 64391,
+        "moe_variable": "B07001_028M",
+        "source_label": "Estimate!!Total:!!Same house 1 year ago:!!55 to 59 years",
+        "variable": "B07001_028E"
+      },
+      {
+        "age": "60 to 64 years",
+        "category": "same_house",
+        "estimate": 20352885,
+        "moe_90": 67934,
+        "moe_variable": "B07001_029M",
+        "source_label": "Estimate!!Total:!!Same house 1 year ago:!!60 to 64 years",
+        "variable": "B07001_029E"
+      },
+      {
+        "age": "65 to 69 years",
+        "category": "same_house",
+        "estimate": 18294330,
+        "moe_90": 53497,
+        "moe_variable": "B07001_030M",
+        "source_label": "Estimate!!Total:!!Same house 1 year ago:!!65 to 69 years",
+        "variable": "B07001_030E"
+      },
+      {
+        "age": "70 to 74 years",
+        "category": "same_house",
+        "estimate": 15431418,
+        "moe_90": 55044,
+        "moe_variable": "B07001_031M",
+        "source_label": "Estimate!!Total:!!Same house 1 year ago:!!70 to 74 years",
+        "variable": "B07001_031E"
+      },
+      {
+        "age": "75 years and over",
+        "category": "same_house",
+        "estimate": 24139750,
+        "moe_90": 30369,
+        "moe_variable": "B07001_032M",
+        "source_label": "Estimate!!Total:!!Same house 1 year ago:!!75 years and over",
+        "variable": "B07001_032E"
+      },
+      {
+        "age": "1 year and over",
+        "category": "within_county",
+        "estimate": 19924391,
+        "moe_90": 155113,
+        "moe_variable": "B07001_033M",
+        "source_label": "Estimate!!Total:!!Moved within same county:",
+        "variable": "B07001_033E"
+      },
+      {
+        "age": "1 to 4 years",
+        "category": "within_county",
+        "estimate": 1151038,
+        "moe_90": 24641,
+        "moe_variable": "B07001_034M",
+        "source_label": "Estimate!!Total:!!Moved within same county:!!1 to 4 years",
+        "variable": "B07001_034E"
+      },
+      {
+        "age": "5 to 17 years",
+        "category": "within_county",
+        "estimate": 2937174,
+        "moe_90": 49125,
+        "moe_variable": "B07001_035M",
+        "source_label": "Estimate!!Total:!!Moved within same county:!!5 to 17 years",
+        "variable": "B07001_035E"
+      },
+      {
+        "age": "18 and 19 years",
+        "category": "within_county",
+        "estimate": 669010,
+        "moe_90": 16983,
+        "moe_variable": "B07001_036M",
+        "source_label": "Estimate!!Total:!!Moved within same county:!!18 and 19 years",
+        "variable": "B07001_036E"
+      },
+      {
+        "age": "20 to 24 years",
+        "category": "within_county",
+        "estimate": 2771294,
+        "moe_90": 32689,
+        "moe_variable": "B07001_037M",
+        "source_label": "Estimate!!Total:!!Moved within same county:!!20 to 24 years",
+        "variable": "B07001_037E"
+      },
+      {
+        "age": "25 to 29 years",
+        "category": "within_county",
+        "estimate": 2642269,
+        "moe_90": 34210,
+        "moe_variable": "B07001_038M",
+        "source_label": "Estimate!!Total:!!Moved within same county:!!25 to 29 years",
+        "variable": "B07001_038E"
+      },
+      {
+        "age": "30 to 34 years",
+        "category": "within_county",
+        "estimate": 2147745,
+        "moe_90": 33210,
+        "moe_variable": "B07001_039M",
+        "source_label": "Estimate!!Total:!!Moved within same county:!!30 to 34 years",
+        "variable": "B07001_039E"
+      },
+      {
+        "age": "35 to 39 years",
+        "category": "within_county",
+        "estimate": 1576413,
+        "moe_90": 30156,
+        "moe_variable": "B07001_040M",
+        "source_label": "Estimate!!Total:!!Moved within same county:!!35 to 39 years",
+        "variable": "B07001_040E"
+      },
+      {
+        "age": "40 to 44 years",
+        "category": "within_county",
+        "estimate": 1213242,
+        "moe_90": 21537,
+        "moe_variable": "B07001_041M",
+        "source_label": "Estimate!!Total:!!Moved within same county:!!40 to 44 years",
+        "variable": "B07001_041E"
+      },
+      {
+        "age": "45 to 49 years",
+        "category": "within_county",
+        "estimate": 906187,
+        "moe_90": 20579,
+        "moe_variable": "B07001_042M",
+        "source_label": "Estimate!!Total:!!Moved within same county:!!45 to 49 years",
+        "variable": "B07001_042E"
+      },
+      {
+        "age": "50 to 54 years",
+        "category": "within_county",
+        "estimate": 782506,
+        "moe_90": 20867,
+        "moe_variable": "B07001_043M",
+        "source_label": "Estimate!!Total:!!Moved within same county:!!50 to 54 years",
+        "variable": "B07001_043E"
+      },
+      {
+        "age": "55 to 59 years",
+        "category": "within_county",
+        "estimate": 684437,
+        "moe_90": 17792,
+        "moe_variable": "B07001_044M",
+        "source_label": "Estimate!!Total:!!Moved within same county:!!55 to 59 years",
+        "variable": "B07001_044E"
+      },
+      {
+        "age": "60 to 64 years",
+        "category": "within_county",
+        "estimate": 680764,
+        "moe_90": 16100,
+        "moe_variable": "B07001_045M",
+        "source_label": "Estimate!!Total:!!Moved within same county:!!60 to 64 years",
+        "variable": "B07001_045E"
+      },
+      {
+        "age": "65 to 69 years",
+        "category": "within_county",
+        "estimate": 527391,
+        "moe_90": 13263,
+        "moe_variable": "B07001_046M",
+        "source_label": "Estimate!!Total:!!Moved within same county:!!65 to 69 years",
+        "variable": "B07001_046E"
+      },
+      {
+        "age": "70 to 74 years",
+        "category": "within_county",
+        "estimate": 398306,
+        "moe_90": 10506,
+        "moe_variable": "B07001_047M",
+        "source_label": "Estimate!!Total:!!Moved within same county:!!70 to 74 years",
+        "variable": "B07001_047E"
+      },
+      {
+        "age": "75 years and over",
+        "category": "within_county",
+        "estimate": 836615,
+        "moe_90": 15397,
+        "moe_variable": "B07001_048M",
+        "source_label": "Estimate!!Total:!!Moved within same county:!!75 years and over",
+        "variable": "B07001_048E"
+      },
+      {
+        "age": "1 year and over",
+        "category": "different_county_same_state",
+        "estimate": 9963763,
+        "moe_90": 84488,
+        "moe_variable": "B07001_049M",
+        "source_label": "Estimate!!Total:!!Moved from different county within same state:",
+        "variable": "B07001_049E"
+      },
+      {
+        "age": "1 to 4 years",
+        "category": "different_county_same_state",
+        "estimate": 471051,
+        "moe_90": 17593,
+        "moe_variable": "B07001_050M",
+        "source_label": "Estimate!!Total:!!Moved from different county within same state:!!1 to 4 years",
+        "variable": "B07001_050E"
+      },
+      {
+        "age": "5 to 17 years",
+        "category": "different_county_same_state",
+        "estimate": 1089939,
+        "moe_90": 30184,
+        "moe_variable": "B07001_051M",
+        "source_label": "Estimate!!Total:!!Moved from different county within same state:!!5 to 17 years",
+        "variable": "B07001_051E"
+      },
+      {
+        "age": "18 and 19 years",
+        "category": "different_county_same_state",
+        "estimate": 786642,
+        "moe_90": 16874,
+        "moe_variable": "B07001_052M",
+        "source_label": "Estimate!!Total:!!Moved from different county within same state:!!18 and 19 years",
+        "variable": "B07001_052E"
+      },
+      {
+        "age": "20 to 24 years",
+        "category": "different_county_same_state",
+        "estimate": 1637991,
+        "moe_90": 29234,
+        "moe_variable": "B07001_053M",
+        "source_label": "Estimate!!Total:!!Moved from different county within same state:!!20 to 24 years",
+        "variable": "B07001_053E"
+      },
+      {
+        "age": "25 to 29 years",
+        "category": "different_county_same_state",
+        "estimate": 1404024,
+        "moe_90": 21061,
+        "moe_variable": "B07001_054M",
+        "source_label": "Estimate!!Total:!!Moved from different county within same state:!!25 to 29 years",
+        "variable": "B07001_054E"
+      },
+      {
+        "age": "30 to 34 years",
+        "category": "different_county_same_state",
+        "estimate": 1015274,
+        "moe_90": 17642,
+        "moe_variable": "B07001_055M",
+        "source_label": "Estimate!!Total:!!Moved from different county within same state:!!30 to 34 years",
+        "variable": "B07001_055E"
+      },
+      {
+        "age": "35 to 39 years",
+        "category": "different_county_same_state",
+        "estimate": 745409,
+        "moe_90": 19022,
+        "moe_variable": "B07001_056M",
+        "source_label": "Estimate!!Total:!!Moved from different county within same state:!!35 to 39 years",
+        "variable": "B07001_056E"
+      },
+      {
+        "age": "40 to 44 years",
+        "category": "different_county_same_state",
+        "estimate": 563032,
+        "moe_90": 17538,
+        "moe_variable": "B07001_057M",
+        "source_label": "Estimate!!Total:!!Moved from different county within same state:!!40 to 44 years",
+        "variable": "B07001_057E"
+      },
+      {
+        "age": "45 to 49 years",
+        "category": "different_county_same_state",
+        "estimate": 413952,
+        "moe_90": 13105,
+        "moe_variable": "B07001_058M",
+        "source_label": "Estimate!!Total:!!Moved from different county within same state:!!45 to 49 years",
+        "variable": "B07001_058E"
+      },
+      {
+        "age": "50 to 54 years",
+        "category": "different_county_same_state",
+        "estimate": 388168,
+        "moe_90": 12710,
+        "moe_variable": "B07001_059M",
+        "source_label": "Estimate!!Total:!!Moved from different county within same state:!!50 to 54 years",
+        "variable": "B07001_059E"
+      },
+      {
+        "age": "55 to 59 years",
+        "category": "different_county_same_state",
+        "estimate": 347125,
+        "moe_90": 10579,
+        "moe_variable": "B07001_060M",
+        "source_label": "Estimate!!Total:!!Moved from different county within same state:!!55 to 59 years",
+        "variable": "B07001_060E"
+      },
+      {
+        "age": "60 to 64 years",
+        "category": "different_county_same_state",
+        "estimate": 333192,
+        "moe_90": 10124,
+        "moe_variable": "B07001_061M",
+        "source_label": "Estimate!!Total:!!Moved from different county within same state:!!60 to 64 years",
+        "variable": "B07001_061E"
+      },
+      {
+        "age": "65 to 69 years",
+        "category": "different_county_same_state",
+        "estimate": 250596,
+        "moe_90": 9332,
+        "moe_variable": "B07001_062M",
+        "source_label": "Estimate!!Total:!!Moved from different county within same state:!!65 to 69 years",
+        "variable": "B07001_062E"
+      },
+      {
+        "age": "70 to 74 years",
+        "category": "different_county_same_state",
+        "estimate": 178339,
+        "moe_90": 7446,
+        "moe_variable": "B07001_063M",
+        "source_label": "Estimate!!Total:!!Moved from different county within same state:!!70 to 74 years",
+        "variable": "B07001_063E"
+      },
+      {
+        "age": "75 years and over",
+        "category": "different_county_same_state",
+        "estimate": 339029,
+        "moe_90": 10262,
+        "moe_variable": "B07001_064M",
+        "source_label": "Estimate!!Total:!!Moved from different county within same state:!!75 years and over",
+        "variable": "B07001_064E"
+      },
+      {
+        "age": "1 year and over",
+        "category": "different_state",
+        "estimate": 7157607,
+        "moe_90": 75154,
+        "moe_variable": "B07001_065M",
+        "source_label": "Estimate!!Total:!!Moved from different state:",
+        "variable": "B07001_065E"
+      },
+      {
+        "age": "1 to 4 years",
+        "category": "different_state",
+        "estimate": 349648,
+        "moe_90": 16219,
+        "moe_variable": "B07001_066M",
+        "source_label": "Estimate!!Total:!!Moved from different state:!!1 to 4 years",
+        "variable": "B07001_066E"
+      },
+      {
+        "age": "5 to 17 years",
+        "category": "different_state",
+        "estimate": 763056,
+        "moe_90": 23810,
+        "moe_variable": "B07001_067M",
+        "source_label": "Estimate!!Total:!!Moved from different state:!!5 to 17 years",
+        "variable": "B07001_067E"
+      },
+      {
+        "age": "18 and 19 years",
+        "category": "different_state",
+        "estimate": 517847,
+        "moe_90": 12635,
+        "moe_variable": "B07001_068M",
+        "source_label": "Estimate!!Total:!!Moved from different state:!!18 and 19 years",
+        "variable": "B07001_068E"
+      },
+      {
+        "age": "20 to 24 years",
+        "category": "different_state",
+        "estimate": 1101286,
+        "moe_90": 23876,
+        "moe_variable": "B07001_069M",
+        "source_label": "Estimate!!Total:!!Moved from different state:!!20 to 24 years",
+        "variable": "B07001_069E"
+      },
+      {
+        "age": "25 to 29 years",
+        "category": "different_state",
+        "estimate": 1012323,
+        "moe_90": 21480,
+        "moe_variable": "B07001_070M",
+        "source_label": "Estimate!!Total:!!Moved from different state:!!25 to 29 years",
+        "variable": "B07001_070E"
+      },
+      {
+        "age": "30 to 34 years",
+        "category": "different_state",
+        "estimate": 749832,
+        "moe_90": 22177,
+        "moe_variable": "B07001_071M",
+        "source_label": "Estimate!!Total:!!Moved from different state:!!30 to 34 years",
+        "variable": "B07001_071E"
+      },
+      {
+        "age": "35 to 39 years",
+        "category": "different_state",
+        "estimate": 545623,
+        "moe_90": 18878,
+        "moe_variable": "B07001_072M",
+        "source_label": "Estimate!!Total:!!Moved from different state:!!35 to 39 years",
+        "variable": "B07001_072E"
+      },
+      {
+        "age": "40 to 44 years",
+        "category": "different_state",
+        "estimate": 392731,
+        "moe_90": 14223,
+        "moe_variable": "B07001_073M",
+        "source_label": "Estimate!!Total:!!Moved from different state:!!40 to 44 years",
+        "variable": "B07001_073E"
+      },
+      {
+        "age": "45 to 49 years",
+        "category": "different_state",
+        "estimate": 283324,
+        "moe_90": 10422,
+        "moe_variable": "B07001_074M",
+        "source_label": "Estimate!!Total:!!Moved from different state:!!45 to 49 years",
+        "variable": "B07001_074E"
+      },
+      {
+        "age": "50 to 54 years",
+        "category": "different_state",
+        "estimate": 264450,
+        "moe_90": 11671,
+        "moe_variable": "B07001_075M",
+        "source_label": "Estimate!!Total:!!Moved from different state:!!50 to 54 years",
+        "variable": "B07001_075E"
+      },
+      {
+        "age": "55 to 59 years",
+        "category": "different_state",
+        "estimate": 258468,
+        "moe_90": 9761,
+        "moe_variable": "B07001_076M",
+        "source_label": "Estimate!!Total:!!Moved from different state:!!55 to 59 years",
+        "variable": "B07001_076E"
+      },
+      {
+        "age": "60 to 64 years",
+        "category": "different_state",
+        "estimate": 275531,
+        "moe_90": 10232,
+        "moe_variable": "B07001_077M",
+        "source_label": "Estimate!!Total:!!Moved from different state:!!60 to 64 years",
+        "variable": "B07001_077E"
+      },
+      {
+        "age": "65 to 69 years",
+        "category": "different_state",
+        "estimate": 216570,
+        "moe_90": 8127,
+        "moe_variable": "B07001_078M",
+        "source_label": "Estimate!!Total:!!Moved from different state:!!65 to 69 years",
+        "variable": "B07001_078E"
+      },
+      {
+        "age": "70 to 74 years",
+        "category": "different_state",
+        "estimate": 164787,
+        "moe_90": 7979,
+        "moe_variable": "B07001_079M",
+        "source_label": "Estimate!!Total:!!Moved from different state:!!70 to 74 years",
+        "variable": "B07001_079E"
+      },
+      {
+        "age": "75 years and over",
+        "category": "different_state",
+        "estimate": 262131,
+        "moe_90": 9865,
+        "moe_variable": "B07001_080M",
+        "source_label": "Estimate!!Total:!!Moved from different state:!!75 years and over",
+        "variable": "B07001_080E"
+      },
+      {
+        "age": "1 year and over",
+        "category": "from_abroad",
+        "estimate": 2552193,
+        "moe_90": 45595,
+        "moe_variable": "B07001_081M",
+        "source_label": "Estimate!!Total:!!Moved from abroad:",
+        "variable": "B07001_081E"
+      },
+      {
+        "age": "1 to 4 years",
+        "category": "from_abroad",
+        "estimate": 136780,
+        "moe_90": 8902,
+        "moe_variable": "B07001_082M",
+        "source_label": "Estimate!!Total:!!Moved from abroad:!!1 to 4 years",
+        "variable": "B07001_082E"
+      },
+      {
+        "age": "5 to 17 years",
+        "category": "from_abroad",
+        "estimate": 401592,
+        "moe_90": 18255,
+        "moe_variable": "B07001_083M",
+        "source_label": "Estimate!!Total:!!Moved from abroad:!!5 to 17 years",
+        "variable": "B07001_083E"
+      },
+      {
+        "age": "18 and 19 years",
+        "category": "from_abroad",
+        "estimate": 125057,
+        "moe_90": 6440,
+        "moe_variable": "B07001_084M",
+        "source_label": "Estimate!!Total:!!Moved from abroad:!!18 and 19 years",
+        "variable": "B07001_084E"
+      },
+      {
+        "age": "20 to 24 years",
+        "category": "from_abroad",
+        "estimate": 326269,
+        "moe_90": 13828,
+        "moe_variable": "B07001_085M",
+        "source_label": "Estimate!!Total:!!Moved from abroad:!!20 to 24 years",
+        "variable": "B07001_085E"
+      },
+      {
+        "age": "25 to 29 years",
+        "category": "from_abroad",
+        "estimate": 310258,
+        "moe_90": 12795,
+        "moe_variable": "B07001_086M",
+        "source_label": "Estimate!!Total:!!Moved from abroad:!!25 to 29 years",
+        "variable": "B07001_086E"
+      },
+      {
+        "age": "30 to 34 years",
+        "category": "from_abroad",
+        "estimate": 277629,
+        "moe_90": 10178,
+        "moe_variable": "B07001_087M",
+        "source_label": "Estimate!!Total:!!Moved from abroad:!!30 to 34 years",
+        "variable": "B07001_087E"
+      },
+      {
+        "age": "35 to 39 years",
+        "category": "from_abroad",
+        "estimate": 222569,
+        "moe_90": 9873,
+        "moe_variable": "B07001_088M",
+        "source_label": "Estimate!!Total:!!Moved from abroad:!!35 to 39 years",
+        "variable": "B07001_088E"
+      },
+      {
+        "age": "40 to 44 years",
+        "category": "from_abroad",
+        "estimate": 163651,
+        "moe_90": 8741,
+        "moe_variable": "B07001_089M",
+        "source_label": "Estimate!!Total:!!Moved from abroad:!!40 to 44 years",
+        "variable": "B07001_089E"
+      },
+      {
+        "age": "45 to 49 years",
+        "category": "from_abroad",
+        "estimate": 120943,
+        "moe_90": 6678,
+        "moe_variable": "B07001_090M",
+        "source_label": "Estimate!!Total:!!Moved from abroad:!!45 to 49 years",
+        "variable": "B07001_090E"
+      },
+      {
+        "age": "50 to 54 years",
+        "category": "from_abroad",
+        "estimate": 90544,
+        "moe_90": 6446,
+        "moe_variable": "B07001_091M",
+        "source_label": "Estimate!!Total:!!Moved from abroad:!!50 to 54 years",
+        "variable": "B07001_091E"
+      },
+      {
+        "age": "55 to 59 years",
+        "category": "from_abroad",
+        "estimate": 84787,
+        "moe_90": 5375,
+        "moe_variable": "B07001_092M",
+        "source_label": "Estimate!!Total:!!Moved from abroad:!!55 to 59 years",
+        "variable": "B07001_092E"
+      },
+      {
+        "age": "60 to 64 years",
+        "category": "from_abroad",
+        "estimate": 86093,
+        "moe_90": 6156,
+        "moe_variable": "B07001_093M",
+        "source_label": "Estimate!!Total:!!Moved from abroad:!!60 to 64 years",
+        "variable": "B07001_093E"
+      },
+      {
+        "age": "65 to 69 years",
+        "category": "from_abroad",
+        "estimate": 67996,
+        "moe_90": 5073,
+        "moe_variable": "B07001_094M",
+        "source_label": "Estimate!!Total:!!Moved from abroad:!!65 to 69 years",
+        "variable": "B07001_094E"
+      },
+      {
+        "age": "70 to 74 years",
+        "category": "from_abroad",
+        "estimate": 55358,
+        "moe_90": 4260,
+        "moe_variable": "B07001_095M",
+        "source_label": "Estimate!!Total:!!Moved from abroad:!!70 to 74 years",
+        "variable": "B07001_095E"
+      },
+      {
+        "age": "75 years and over",
+        "category": "from_abroad",
+        "estimate": 82667,
+        "moe_90": 5136,
+        "moe_variable": "B07001_096M",
+        "source_label": "Estimate!!Total:!!Moved from abroad:!!75 years and over",
+        "variable": "B07001_096E"
+      }
+    ]
+  },
+  "source_sha256": {
+    "2023": {
+      "B07001.json": "48246026caaaa702418610f596ff4dc24682d931c438a20e1e7ad847db5fa9d6",
+      "acsdt1y2023-b07001-national.dat": "69000dea1318833d7b4124cb02226900806217cde74a7cc0fa6048601d3252c2"
+    },
+    "2024": {
+      "B07001.json": "1c1ab461b33387583f1174366405b500049cc496d3f0571251dbfff24a8e5bad",
+      "acsdt1y2024-b07001.dat": "d78fd11345a5942fd67fe13c43240dbe5115d0fcd35c1a882c546b628ee43281"
+    }
+  },
+  "target_year": 2024,
+  "training_year": 2023,
+  "uncertainty": "Source count MOEs retained; no derived share uncertainty, independence, effective sample size, significance test or confidence interval is inferred."
+}
