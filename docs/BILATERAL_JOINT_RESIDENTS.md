@@ -123,6 +123,10 @@ marginals; `root_expected_terminal_population` sums to two. They are model
 expectations, not observed migration frequencies, confidence intervals or a
 joint terminal-state distribution.
 
+The separate opt-in [forward distribution audit](BILATERAL_JOINT_DISTRIBUTION.md)
+computes that joint terminal law, including moving funds and dependence, from
+the same selected equilibrium. It leaves this solver's report unchanged.
+
 At elapsed t, each resident has at most t+1 move counts. Fixed costs determine
 remaining funds and location parity. Thus at most `sum((t+1)^2, t=0..H)` public
 states are needed: 55 states, 30 decision states and 480 policy/application edges

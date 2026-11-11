@@ -1,0 +1,6424 @@
+{
+  "schema": "institutional-lab/bilateral-joint-distribution-examples/v1",
+  "evaluation_role": "synthetic_conditional_model_examples_no_empirical_inputs",
+  "scenarios": {
+    "mixed_resident_continuation": {
+      "schema": "institutional-lab/bilateral-joint-distribution/v1",
+      "inputs": {
+        "residents": [
+          {
+            "id": "a",
+            "origin": 1,
+            "utility": [
+              [
+                "2",
+                "0"
+              ],
+              [
+                "3",
+                "-2"
+              ]
+            ],
+            "owner_net_receipts": [
+              "2",
+              "1"
+            ],
+            "moving_cost": "2",
+            "liquid_resources": "4",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 0
+          },
+          {
+            "id": "b",
+            "origin": 1,
+            "utility": [
+              [
+                "5",
+                "3"
+              ],
+              [
+                "4",
+                "-1"
+              ]
+            ],
+            "owner_net_receipts": [
+              "-2",
+              "-3"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "4",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 1
+          }
+        ],
+        "admission_slots": [
+          1,
+          1
+        ],
+        "extraction_gains": [
+          "1",
+          "0"
+        ],
+        "exposures": [
+          "1",
+          "1"
+        ],
+        "policy_biases": [
+          "0",
+          "0"
+        ],
+        "owner_discounts": [
+          "1",
+          "1"
+        ],
+        "horizon": 3,
+        "resident_discount": "1",
+        "application_order": [
+          "SS",
+          "SA",
+          "AS",
+          "AA"
+        ],
+        "equilibrium_order": [
+          "RR",
+          "RX",
+          "XR",
+          "XX"
+        ]
+      },
+      "equilibrium_input_sha256": "a6a8ba5f4767d1ea25e6f50522195b9ec9e27a5cfc944108d31e82ee737824d3",
+      "resident_order": [
+        "a",
+        "b"
+      ],
+      "root": "s0",
+      "horizon": 3,
+      "state_probabilities": [
+        {
+          "state": "s0",
+          "elapsed_period": 0,
+          "probability": "1"
+        },
+        {
+          "state": "s1",
+          "elapsed_period": 1,
+          "probability": "0"
+        },
+        {
+          "state": "s2",
+          "elapsed_period": 2,
+          "probability": "0"
+        },
+        {
+          "state": "s3",
+          "elapsed_period": 3,
+          "probability": "0"
+        },
+        {
+          "state": "s4",
+          "elapsed_period": 3,
+          "probability": "1"
+        },
+        {
+          "state": "s5",
+          "elapsed_period": 3,
+          "probability": "0"
+        },
+        {
+          "state": "s6",
+          "elapsed_period": 2,
+          "probability": "1"
+        },
+        {
+          "state": "s7",
+          "elapsed_period": 3,
+          "probability": "0"
+        },
+        {
+          "state": "s8",
+          "elapsed_period": 3,
+          "probability": "0"
+        },
+        {
+          "state": "s9",
+          "elapsed_period": 3,
+          "probability": "0"
+        },
+        {
+          "state": "s10",
+          "elapsed_period": 2,
+          "probability": "0"
+        },
+        {
+          "state": "s11",
+          "elapsed_period": 3,
+          "probability": "0"
+        },
+        {
+          "state": "s12",
+          "elapsed_period": 3,
+          "probability": "0"
+        },
+        {
+          "state": "s13",
+          "elapsed_period": 1,
+          "probability": "1"
+        },
+        {
+          "state": "s14",
+          "elapsed_period": 2,
+          "probability": "0"
+        },
+        {
+          "state": "s15",
+          "elapsed_period": 3,
+          "probability": "0"
+        },
+        {
+          "state": "s16",
+          "elapsed_period": 2,
+          "probability": "0"
+        },
+        {
+          "state": "s17",
+          "elapsed_period": 2,
+          "probability": "0"
+        },
+        {
+          "state": "s18",
+          "elapsed_period": 3,
+          "probability": "0"
+        },
+        {
+          "state": "s19",
+          "elapsed_period": 3,
+          "probability": "0"
+        },
+        {
+          "state": "s20",
+          "elapsed_period": 3,
+          "probability": "0"
+        },
+        {
+          "state": "s21",
+          "elapsed_period": 1,
+          "probability": "0"
+        },
+        {
+          "state": "s22",
+          "elapsed_period": 2,
+          "probability": "0"
+        },
+        {
+          "state": "s23",
+          "elapsed_period": 2,
+          "probability": "0"
+        }
+      ],
+      "reachable_state_count": 4,
+      "solved_state_count": 24,
+      "periods": [
+        {
+          "elapsed_period": 0,
+          "edges": [
+            {
+              "source": "s0",
+              "policy": "XX",
+              "application": "SA",
+              "successor": "s13",
+              "probability": "1"
+            }
+          ],
+          "expected_accounts": {
+            "applications": [
+              "0",
+              "1"
+            ],
+            "admissions": [
+              "0",
+              "1"
+            ],
+            "rejections": [
+              "0",
+              "0"
+            ],
+            "moving_costs": [
+              "0",
+              "1"
+            ],
+            "resident_net_utilities": [
+              "-2",
+              "2"
+            ],
+            "resident_discounted_values": [
+              "-2",
+              "2"
+            ],
+            "owner_payoffs": [
+              "-1",
+              "1"
+            ]
+          }
+        },
+        {
+          "elapsed_period": 1,
+          "edges": [
+            {
+              "source": "s13",
+              "policy": "XR",
+              "application": "SS",
+              "successor": "s6",
+              "probability": "1"
+            }
+          ],
+          "expected_accounts": {
+            "applications": [
+              "0",
+              "0"
+            ],
+            "admissions": [
+              "0",
+              "0"
+            ],
+            "rejections": [
+              "0",
+              "0"
+            ],
+            "moving_costs": [
+              "0",
+              "0"
+            ],
+            "resident_net_utilities": [
+              "3",
+              "3"
+            ],
+            "resident_discounted_values": [
+              "3",
+              "3"
+            ],
+            "owner_payoffs": [
+              "-1",
+              "1"
+            ]
+          }
+        },
+        {
+          "elapsed_period": 2,
+          "edges": [
+            {
+              "source": "s6",
+              "policy": "XR",
+              "application": "SS",
+              "successor": "s4",
+              "probability": "1"
+            }
+          ],
+          "expected_accounts": {
+            "applications": [
+              "0",
+              "0"
+            ],
+            "admissions": [
+              "0",
+              "0"
+            ],
+            "rejections": [
+              "0",
+              "0"
+            ],
+            "moving_costs": [
+              "0",
+              "0"
+            ],
+            "resident_net_utilities": [
+              "3",
+              "3"
+            ],
+            "resident_discounted_values": [
+              "3",
+              "3"
+            ],
+            "owner_payoffs": [
+              "-1",
+              "1"
+            ]
+          }
+        }
+      ],
+      "terminal_states": [
+        {
+          "state": "s4",
+          "probability": "1",
+          "jurisdictions": [
+            1,
+            0
+          ],
+          "liquid_resources": [
+            "4",
+            "3"
+          ],
+          "moving_expenditure": [
+            "0",
+            "1"
+          ],
+          "can_pay_one_more_move": [
+            true,
+            true
+          ]
+        }
+      ],
+      "terminal_location_probabilities": {
+        "00": "0",
+        "01": "0",
+        "10": "1",
+        "11": "0"
+      },
+      "terminal_affordability_probabilities": {
+        "00": "0",
+        "01": "0",
+        "10": "0",
+        "11": "1"
+      },
+      "terminal_same_jurisdiction_probability": "0",
+      "terminal_jurisdiction_one_marginals": [
+        "1",
+        "0"
+      ],
+      "terminal_jurisdiction_one_covariance": "0",
+      "expected_terminal_funds": [
+        "4",
+        "3"
+      ],
+      "expected_accounts": {
+        "applications": [
+          "0",
+          "1"
+        ],
+        "admissions": [
+          "0",
+          "1"
+        ],
+        "rejections": [
+          "0",
+          "0"
+        ],
+        "moving_costs": [
+          "0",
+          "1"
+        ],
+        "resident_net_utilities": [
+          "4",
+          "8"
+        ],
+        "resident_discounted_values": [
+          "4",
+          "8"
+        ],
+        "owner_payoffs": [
+          "-3",
+          "3"
+        ]
+      },
+      "moving_expenditure_variances": [
+        "0",
+        "0"
+      ],
+      "moving_expenditure_covariance": "0",
+      "reconciliation": {
+        "resident_objectives": true,
+        "owner_objectives": true,
+        "resident_undiscounted_utilities": true,
+        "moving_costs": true,
+        "final_funds": true,
+        "location_marginals": true,
+        "funds_conserved": true,
+        "applications_resolved": true,
+        "expenditure_from_admissions": true
+      },
+      "interpretation": "Exact forward probability law conditional on one selected finite-horizon equilibrium. State probabilities are unconditional at their own elapsed period, not a distribution pooled across periods.",
+      "limitations": [
+        "Two residents, two jurisdictions, at most four periods, stipulated priorities and quotas, and the existing ordered-pure/otherwise-mixed equilibrium selectors.",
+        "Policy and application probabilities are multiplied conditionally at each public state; terminal resident locations and spending are not presumed independent.",
+        "Terminal affordability means funds cover the stipulated cost of one additional move. It ignores permission, quotas and demand, and does not predict a move beyond the terminal horizon.",
+        "Applications, admissions and rejections are expected event counts, not probabilities of ever experiencing an event. Returns and repeated rejected applications remain possible.",
+        "Location covariance and expenditure risk do not aggregate interpersonal utility or establish fairness, welfare dominance, causality or institutional superiority.",
+        "No empirical data, calibrated uncertainty, full equilibrium correspondence, new Lean theorem or whole-society validation."
+      ],
+      "joint_terminal_distribution": true,
+      "empirical_data_used": false,
+      "complete_dynamic_equilibrium_set": false,
+      "whole_society_validated": false
+    },
+    "strategic_scarcity": {
+      "schema": "institutional-lab/bilateral-joint-distribution/v1",
+      "inputs": {
+        "residents": [
+          {
+            "id": "a",
+            "origin": 0,
+            "utility": [
+              [
+                "5",
+                "2"
+              ],
+              [
+                "2",
+                "1"
+              ]
+            ],
+            "owner_net_receipts": [
+              "3",
+              "4"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "3",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 0
+          },
+          {
+            "id": "b",
+            "origin": 0,
+            "utility": [
+              [
+                "2",
+                "-2"
+              ],
+              [
+                "5",
+                "3"
+              ]
+            ],
+            "owner_net_receipts": [
+              "5",
+              "0"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "3",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 1
+          }
+        ],
+        "admission_slots": [
+          1,
+          1
+        ],
+        "extraction_gains": [
+          "3",
+          "0"
+        ],
+        "exposures": [
+          "1",
+          "1"
+        ],
+        "policy_biases": [
+          "0",
+          "0"
+        ],
+        "owner_discounts": [
+          "1",
+          "1"
+        ],
+        "horizon": 2,
+        "resident_discount": "1",
+        "application_order": [
+          "SS",
+          "SA",
+          "AS",
+          "AA"
+        ],
+        "equilibrium_order": [
+          "RR",
+          "RX",
+          "XR",
+          "XX"
+        ]
+      },
+      "equilibrium_input_sha256": "8e6b96bfcea8d47e7bfe90d8b56b160b17c186bb979624f47f0a7df2d127eab5",
+      "resident_order": [
+        "a",
+        "b"
+      ],
+      "root": "s0",
+      "horizon": 2,
+      "state_probabilities": [
+        {
+          "state": "s0",
+          "elapsed_period": 0,
+          "probability": "1"
+        },
+        {
+          "state": "s1",
+          "elapsed_period": 1,
+          "probability": "0"
+        },
+        {
+          "state": "s2",
+          "elapsed_period": 2,
+          "probability": "0"
+        },
+        {
+          "state": "s3",
+          "elapsed_period": 2,
+          "probability": "0"
+        },
+        {
+          "state": "s4",
+          "elapsed_period": 2,
+          "probability": "0"
+        },
+        {
+          "state": "s5",
+          "elapsed_period": 1,
+          "probability": "0"
+        },
+        {
+          "state": "s6",
+          "elapsed_period": 2,
+          "probability": "0"
+        },
+        {
+          "state": "s7",
+          "elapsed_period": 2,
+          "probability": "0"
+        },
+        {
+          "state": "s8",
+          "elapsed_period": 2,
+          "probability": "0"
+        },
+        {
+          "state": "s9",
+          "elapsed_period": 1,
+          "probability": "1"
+        },
+        {
+          "state": "s10",
+          "elapsed_period": 2,
+          "probability": "0"
+        },
+        {
+          "state": "s11",
+          "elapsed_period": 2,
+          "probability": "1"
+        }
+      ],
+      "reachable_state_count": 3,
+      "solved_state_count": 12,
+      "periods": [
+        {
+          "elapsed_period": 0,
+          "edges": [
+            {
+              "source": "s0",
+              "policy": "XR",
+              "application": "AA",
+              "successor": "s9",
+              "probability": "1"
+            }
+          ],
+          "expected_accounts": {
+            "applications": [
+              "1",
+              "1"
+            ],
+            "admissions": [
+              "1",
+              "0"
+            ],
+            "rejections": [
+              "0",
+              "1"
+            ],
+            "moving_costs": [
+              "1",
+              "0"
+            ],
+            "resident_net_utilities": [
+              "1",
+              "-2"
+            ],
+            "resident_discounted_values": [
+              "1",
+              "-2"
+            ],
+            "owner_payoffs": [
+              "8",
+              "4"
+            ]
+          }
+        },
+        {
+          "elapsed_period": 1,
+          "edges": [
+            {
+              "source": "s9",
+              "policy": "RR",
+              "application": "AA",
+              "successor": "s11",
+              "probability": "1"
+            }
+          ],
+          "expected_accounts": {
+            "applications": [
+              "1",
+              "1"
+            ],
+            "admissions": [
+              "1",
+              "1"
+            ],
+            "rejections": [
+              "0",
+              "0"
+            ],
+            "moving_costs": [
+              "1",
+              "1"
+            ],
+            "resident_net_utilities": [
+              "4",
+              "4"
+            ],
+            "resident_discounted_values": [
+              "4",
+              "4"
+            ],
+            "owner_payoffs": [
+              "3",
+              "0"
+            ]
+          }
+        }
+      ],
+      "terminal_states": [
+        {
+          "state": "s11",
+          "probability": "1",
+          "jurisdictions": [
+            0,
+            1
+          ],
+          "liquid_resources": [
+            "1",
+            "2"
+          ],
+          "moving_expenditure": [
+            "2",
+            "1"
+          ],
+          "can_pay_one_more_move": [
+            true,
+            true
+          ]
+        }
+      ],
+      "terminal_location_probabilities": {
+        "00": "0",
+        "01": "1",
+        "10": "0",
+        "11": "0"
+      },
+      "terminal_affordability_probabilities": {
+        "00": "0",
+        "01": "0",
+        "10": "0",
+        "11": "1"
+      },
+      "terminal_same_jurisdiction_probability": "0",
+      "terminal_jurisdiction_one_marginals": [
+        "0",
+        "1"
+      ],
+      "terminal_jurisdiction_one_covariance": "0",
+      "expected_terminal_funds": [
+        "1",
+        "2"
+      ],
+      "expected_accounts": {
+        "applications": [
+          "2",
+          "2"
+        ],
+        "admissions": [
+          "2",
+          "1"
+        ],
+        "rejections": [
+          "0",
+          "1"
+        ],
+        "moving_costs": [
+          "2",
+          "1"
+        ],
+        "resident_net_utilities": [
+          "5",
+          "2"
+        ],
+        "resident_discounted_values": [
+          "5",
+          "2"
+        ],
+        "owner_payoffs": [
+          "11",
+          "4"
+        ]
+      },
+      "moving_expenditure_variances": [
+        "0",
+        "0"
+      ],
+      "moving_expenditure_covariance": "0",
+      "reconciliation": {
+        "resident_objectives": true,
+        "owner_objectives": true,
+        "resident_undiscounted_utilities": true,
+        "moving_costs": true,
+        "final_funds": true,
+        "location_marginals": true,
+        "funds_conserved": true,
+        "applications_resolved": true,
+        "expenditure_from_admissions": true
+      },
+      "interpretation": "Exact forward probability law conditional on one selected finite-horizon equilibrium. State probabilities are unconditional at their own elapsed period, not a distribution pooled across periods.",
+      "limitations": [
+        "Two residents, two jurisdictions, at most four periods, stipulated priorities and quotas, and the existing ordered-pure/otherwise-mixed equilibrium selectors.",
+        "Policy and application probabilities are multiplied conditionally at each public state; terminal resident locations and spending are not presumed independent.",
+        "Terminal affordability means funds cover the stipulated cost of one additional move. It ignores permission, quotas and demand, and does not predict a move beyond the terminal horizon.",
+        "Applications, admissions and rejections are expected event counts, not probabilities of ever experiencing an event. Returns and repeated rejected applications remain possible.",
+        "Location covariance and expenditure risk do not aggregate interpersonal utility or establish fairness, welfare dominance, causality or institutional superiority.",
+        "No empirical data, calibrated uncertainty, full equilibrium correspondence, new Lean theorem or whole-society validation."
+      ],
+      "joint_terminal_distribution": true,
+      "empirical_data_used": false,
+      "complete_dynamic_equilibrium_set": false,
+      "whole_society_validated": false
+    },
+    "strategic_open": {
+      "schema": "institutional-lab/bilateral-joint-distribution/v1",
+      "inputs": {
+        "residents": [
+          {
+            "id": "a",
+            "origin": 0,
+            "utility": [
+              [
+                "5",
+                "2"
+              ],
+              [
+                "2",
+                "1"
+              ]
+            ],
+            "owner_net_receipts": [
+              "3",
+              "4"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "3",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 0
+          },
+          {
+            "id": "b",
+            "origin": 0,
+            "utility": [
+              [
+                "2",
+                "-2"
+              ],
+              [
+                "5",
+                "3"
+              ]
+            ],
+            "owner_net_receipts": [
+              "5",
+              "0"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "3",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 1
+          }
+        ],
+        "admission_slots": [
+          2,
+          2
+        ],
+        "extraction_gains": [
+          "3",
+          "0"
+        ],
+        "exposures": [
+          "1",
+          "1"
+        ],
+        "policy_biases": [
+          "0",
+          "0"
+        ],
+        "owner_discounts": [
+          "1",
+          "1"
+        ],
+        "horizon": 2,
+        "resident_discount": "1",
+        "application_order": [
+          "SS",
+          "SA",
+          "AS",
+          "AA"
+        ],
+        "equilibrium_order": [
+          "RR",
+          "RX",
+          "XR",
+          "XX"
+        ]
+      },
+      "equilibrium_input_sha256": "2b9a2f41fae2c6c5ccee35e4cfad29e930fecc62dc7d681d198b2d16cbea6afc",
+      "resident_order": [
+        "a",
+        "b"
+      ],
+      "root": "s0",
+      "horizon": 2,
+      "state_probabilities": [
+        {
+          "state": "s0",
+          "elapsed_period": 0,
+          "probability": "1"
+        },
+        {
+          "state": "s1",
+          "elapsed_period": 1,
+          "probability": "0"
+        },
+        {
+          "state": "s2",
+          "elapsed_period": 2,
+          "probability": "0"
+        },
+        {
+          "state": "s3",
+          "elapsed_period": 2,
+          "probability": "1"
+        },
+        {
+          "state": "s4",
+          "elapsed_period": 2,
+          "probability": "0"
+        },
+        {
+          "state": "s5",
+          "elapsed_period": 2,
+          "probability": "0"
+        },
+        {
+          "state": "s6",
+          "elapsed_period": 1,
+          "probability": "1"
+        },
+        {
+          "state": "s7",
+          "elapsed_period": 2,
+          "probability": "0"
+        },
+        {
+          "state": "s8",
+          "elapsed_period": 2,
+          "probability": "0"
+        },
+        {
+          "state": "s9",
+          "elapsed_period": 1,
+          "probability": "0"
+        },
+        {
+          "state": "s10",
+          "elapsed_period": 2,
+          "probability": "0"
+        },
+        {
+          "state": "s11",
+          "elapsed_period": 2,
+          "probability": "0"
+        },
+        {
+          "state": "s12",
+          "elapsed_period": 1,
+          "probability": "0"
+        },
+        {
+          "state": "s13",
+          "elapsed_period": 2,
+          "probability": "0"
+        }
+      ],
+      "reachable_state_count": 3,
+      "solved_state_count": 14,
+      "periods": [
+        {
+          "elapsed_period": 0,
+          "edges": [
+            {
+              "source": "s0",
+              "policy": "RR",
+              "application": "SA",
+              "successor": "s6",
+              "probability": "1"
+            }
+          ],
+          "expected_accounts": {
+            "applications": [
+              "0",
+              "1"
+            ],
+            "admissions": [
+              "0",
+              "1"
+            ],
+            "rejections": [
+              "0",
+              "0"
+            ],
+            "moving_costs": [
+              "0",
+              "1"
+            ],
+            "resident_net_utilities": [
+              "5",
+              "4"
+            ],
+            "resident_discounted_values": [
+              "5",
+              "4"
+            ],
+            "owner_payoffs": [
+              "3",
+              "0"
+            ]
+          }
+        },
+        {
+          "elapsed_period": 1,
+          "edges": [
+            {
+              "source": "s6",
+              "policy": "XR",
+              "application": "SS",
+              "successor": "s3",
+              "probability": "1"
+            }
+          ],
+          "expected_accounts": {
+            "applications": [
+              "0",
+              "0"
+            ],
+            "admissions": [
+              "0",
+              "0"
+            ],
+            "rejections": [
+              "0",
+              "0"
+            ],
+            "moving_costs": [
+              "0",
+              "0"
+            ],
+            "resident_net_utilities": [
+              "2",
+              "5"
+            ],
+            "resident_discounted_values": [
+              "2",
+              "5"
+            ],
+            "owner_payoffs": [
+              "6",
+              "0"
+            ]
+          }
+        }
+      ],
+      "terminal_states": [
+        {
+          "state": "s3",
+          "probability": "1",
+          "jurisdictions": [
+            0,
+            1
+          ],
+          "liquid_resources": [
+            "3",
+            "2"
+          ],
+          "moving_expenditure": [
+            "0",
+            "1"
+          ],
+          "can_pay_one_more_move": [
+            true,
+            true
+          ]
+        }
+      ],
+      "terminal_location_probabilities": {
+        "00": "0",
+        "01": "1",
+        "10": "0",
+        "11": "0"
+      },
+      "terminal_affordability_probabilities": {
+        "00": "0",
+        "01": "0",
+        "10": "0",
+        "11": "1"
+      },
+      "terminal_same_jurisdiction_probability": "0",
+      "terminal_jurisdiction_one_marginals": [
+        "0",
+        "1"
+      ],
+      "terminal_jurisdiction_one_covariance": "0",
+      "expected_terminal_funds": [
+        "3",
+        "2"
+      ],
+      "expected_accounts": {
+        "applications": [
+          "0",
+          "1"
+        ],
+        "admissions": [
+          "0",
+          "1"
+        ],
+        "rejections": [
+          "0",
+          "0"
+        ],
+        "moving_costs": [
+          "0",
+          "1"
+        ],
+        "resident_net_utilities": [
+          "7",
+          "9"
+        ],
+        "resident_discounted_values": [
+          "7",
+          "9"
+        ],
+        "owner_payoffs": [
+          "9",
+          "0"
+        ]
+      },
+      "moving_expenditure_variances": [
+        "0",
+        "0"
+      ],
+      "moving_expenditure_covariance": "0",
+      "reconciliation": {
+        "resident_objectives": true,
+        "owner_objectives": true,
+        "resident_undiscounted_utilities": true,
+        "moving_costs": true,
+        "final_funds": true,
+        "location_marginals": true,
+        "funds_conserved": true,
+        "applications_resolved": true,
+        "expenditure_from_admissions": true
+      },
+      "interpretation": "Exact forward probability law conditional on one selected finite-horizon equilibrium. State probabilities are unconditional at their own elapsed period, not a distribution pooled across periods.",
+      "limitations": [
+        "Two residents, two jurisdictions, at most four periods, stipulated priorities and quotas, and the existing ordered-pure/otherwise-mixed equilibrium selectors.",
+        "Policy and application probabilities are multiplied conditionally at each public state; terminal resident locations and spending are not presumed independent.",
+        "Terminal affordability means funds cover the stipulated cost of one additional move. It ignores permission, quotas and demand, and does not predict a move beyond the terminal horizon.",
+        "Applications, admissions and rejections are expected event counts, not probabilities of ever experiencing an event. Returns and repeated rejected applications remain possible.",
+        "Location covariance and expenditure risk do not aggregate interpersonal utility or establish fairness, welfare dominance, causality or institutional superiority.",
+        "No empirical data, calibrated uncertainty, full equilibrium correspondence, new Lean theorem or whole-society validation."
+      ],
+      "joint_terminal_distribution": true,
+      "empirical_data_used": false,
+      "complete_dynamic_equilibrium_set": false,
+      "whole_society_validated": false
+    },
+    "mixed_owners_scarce": {
+      "schema": "institutional-lab/bilateral-joint-distribution/v1",
+      "inputs": {
+        "residents": [
+          {
+            "id": "a",
+            "origin": 0,
+            "utility": [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "2",
+                "-1"
+              ]
+            ],
+            "owner_net_receipts": [
+              "4",
+              "0"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "3",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 0
+          },
+          {
+            "id": "b",
+            "origin": 0,
+            "utility": [
+              [
+                "2",
+                "-1"
+              ],
+              [
+                "3",
+                "-2"
+              ]
+            ],
+            "owner_net_receipts": [
+              "2",
+              "4"
+            ],
+            "moving_cost": "0",
+            "liquid_resources": "3",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 1
+          }
+        ],
+        "admission_slots": [
+          1,
+          1
+        ],
+        "extraction_gains": [
+          "1",
+          "1"
+        ],
+        "exposures": [
+          "1",
+          "1"
+        ],
+        "policy_biases": [
+          "0",
+          "0"
+        ],
+        "owner_discounts": [
+          "1",
+          "1"
+        ],
+        "horizon": 2,
+        "resident_discount": "1",
+        "application_order": [
+          "SS",
+          "SA",
+          "AS",
+          "AA"
+        ],
+        "equilibrium_order": [
+          "RR",
+          "RX",
+          "XR",
+          "XX"
+        ]
+      },
+      "equilibrium_input_sha256": "2471749dac024bf0cd1d245a5242a8aa76d5067be0b822a804c78bbc36e0f4ca",
+      "resident_order": [
+        "a",
+        "b"
+      ],
+      "root": "s0",
+      "horizon": 2,
+      "state_probabilities": [
+        {
+          "state": "s0",
+          "elapsed_period": 0,
+          "probability": "1"
+        },
+        {
+          "state": "s1",
+          "elapsed_period": 1,
+          "probability": "5/56"
+        },
+        {
+          "state": "s2",
+          "elapsed_period": 2,
+          "probability": "5/56"
+        },
+        {
+          "state": "s3",
+          "elapsed_period": 2,
+          "probability": "0"
+        },
+        {
+          "state": "s4",
+          "elapsed_period": 2,
+          "probability": "0"
+        },
+        {
+          "state": "s5",
+          "elapsed_period": 1,
+          "probability": "1/28"
+        },
+        {
+          "state": "s6",
+          "elapsed_period": 2,
+          "probability": "51/56"
+        },
+        {
+          "state": "s7",
+          "elapsed_period": 1,
+          "probability": "7/8"
+        },
+        {
+          "state": "s8",
+          "elapsed_period": 2,
+          "probability": "0"
+        },
+        {
+          "state": "s9",
+          "elapsed_period": 2,
+          "probability": "0"
+        }
+      ],
+      "reachable_state_count": 6,
+      "solved_state_count": 10,
+      "periods": [
+        {
+          "elapsed_period": 0,
+          "edges": [
+            {
+              "source": "s0",
+              "policy": "RR",
+              "application": "AS",
+              "successor": "s7",
+              "probability": "5/8"
+            },
+            {
+              "source": "s0",
+              "policy": "RX",
+              "application": "SS",
+              "successor": "s1",
+              "probability": "5/56"
+            },
+            {
+              "source": "s0",
+              "policy": "XR",
+              "application": "AS",
+              "successor": "s7",
+              "probability": "1/4"
+            },
+            {
+              "source": "s0",
+              "policy": "XX",
+              "application": "SA",
+              "successor": "s5",
+              "probability": "1/28"
+            }
+          ],
+          "expected_accounts": {
+            "applications": [
+              "7/8",
+              "1/28"
+            ],
+            "admissions": [
+              "7/8",
+              "1/28"
+            ],
+            "rejections": [
+              "0",
+              "0"
+            ],
+            "moving_costs": [
+              "7/8",
+              "0"
+            ],
+            "resident_net_utilities": [
+              "7/8",
+              "31/28"
+            ],
+            "resident_discounted_values": [
+              "7/8",
+              "31/28"
+            ],
+            "owner_payoffs": [
+              "19/7",
+              "15/56"
+            ]
+          }
+        },
+        {
+          "elapsed_period": 1,
+          "edges": [
+            {
+              "source": "s1",
+              "policy": "XX",
+              "application": "SS",
+              "successor": "s2",
+              "probability": "5/56"
+            },
+            {
+              "source": "s5",
+              "policy": "XR",
+              "application": "AS",
+              "successor": "s6",
+              "probability": "1/28"
+            },
+            {
+              "source": "s7",
+              "policy": "XR",
+              "application": "SA",
+              "successor": "s6",
+              "probability": "7/8"
+            }
+          ],
+          "expected_accounts": {
+            "applications": [
+              "1/28",
+              "7/8"
+            ],
+            "admissions": [
+              "1/28",
+              "7/8"
+            ],
+            "rejections": [
+              "0",
+              "0"
+            ],
+            "moving_costs": [
+              "1/28",
+              "0"
+            ],
+            "resident_net_utilities": [
+              "25/14",
+              "37/14"
+            ],
+            "resident_discounted_values": [
+              "25/14",
+              "37/14"
+            ],
+            "owner_payoffs": [
+              "43/28",
+              "209/56"
+            ]
+          }
+        }
+      ],
+      "terminal_states": [
+        {
+          "state": "s2",
+          "probability": "5/56",
+          "jurisdictions": [
+            0,
+            0
+          ],
+          "liquid_resources": [
+            "3",
+            "3"
+          ],
+          "moving_expenditure": [
+            "0",
+            "0"
+          ],
+          "can_pay_one_more_move": [
+            true,
+            true
+          ]
+        },
+        {
+          "state": "s6",
+          "probability": "51/56",
+          "jurisdictions": [
+            1,
+            1
+          ],
+          "liquid_resources": [
+            "2",
+            "3"
+          ],
+          "moving_expenditure": [
+            "1",
+            "0"
+          ],
+          "can_pay_one_more_move": [
+            true,
+            true
+          ]
+        }
+      ],
+      "terminal_location_probabilities": {
+        "00": "5/56",
+        "01": "0",
+        "10": "0",
+        "11": "51/56"
+      },
+      "terminal_affordability_probabilities": {
+        "00": "0",
+        "01": "0",
+        "10": "0",
+        "11": "1"
+      },
+      "terminal_same_jurisdiction_probability": "1",
+      "terminal_jurisdiction_one_marginals": [
+        "51/56",
+        "51/56"
+      ],
+      "terminal_jurisdiction_one_covariance": "255/3136",
+      "expected_terminal_funds": [
+        "117/56",
+        "3"
+      ],
+      "expected_accounts": {
+        "applications": [
+          "51/56",
+          "51/56"
+        ],
+        "admissions": [
+          "51/56",
+          "51/56"
+        ],
+        "rejections": [
+          "0",
+          "0"
+        ],
+        "moving_costs": [
+          "51/56",
+          "0"
+        ],
+        "resident_net_utilities": [
+          "149/56",
+          "15/4"
+        ],
+        "resident_discounted_values": [
+          "149/56",
+          "15/4"
+        ],
+        "owner_payoffs": [
+          "17/4",
+          "4"
+        ]
+      },
+      "moving_expenditure_variances": [
+        "255/3136",
+        "0"
+      ],
+      "moving_expenditure_covariance": "0",
+      "reconciliation": {
+        "resident_objectives": true,
+        "owner_objectives": true,
+        "resident_undiscounted_utilities": true,
+        "moving_costs": true,
+        "final_funds": true,
+        "location_marginals": true,
+        "funds_conserved": true,
+        "applications_resolved": true,
+        "expenditure_from_admissions": true
+      },
+      "interpretation": "Exact forward probability law conditional on one selected finite-horizon equilibrium. State probabilities are unconditional at their own elapsed period, not a distribution pooled across periods.",
+      "limitations": [
+        "Two residents, two jurisdictions, at most four periods, stipulated priorities and quotas, and the existing ordered-pure/otherwise-mixed equilibrium selectors.",
+        "Policy and application probabilities are multiplied conditionally at each public state; terminal resident locations and spending are not presumed independent.",
+        "Terminal affordability means funds cover the stipulated cost of one additional move. It ignores permission, quotas and demand, and does not predict a move beyond the terminal horizon.",
+        "Applications, admissions and rejections are expected event counts, not probabilities of ever experiencing an event. Returns and repeated rejected applications remain possible.",
+        "Location covariance and expenditure risk do not aggregate interpersonal utility or establish fairness, welfare dominance, causality or institutional superiority.",
+        "No empirical data, calibrated uncertainty, full equilibrium correspondence, new Lean theorem or whole-society validation."
+      ],
+      "joint_terminal_distribution": true,
+      "empirical_data_used": false,
+      "complete_dynamic_equilibrium_set": false,
+      "whole_society_validated": false
+    },
+    "mixed_owners_open": {
+      "schema": "institutional-lab/bilateral-joint-distribution/v1",
+      "inputs": {
+        "residents": [
+          {
+            "id": "a",
+            "origin": 0,
+            "utility": [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "2",
+                "-1"
+              ]
+            ],
+            "owner_net_receipts": [
+              "4",
+              "0"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "3",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 0
+          },
+          {
+            "id": "b",
+            "origin": 0,
+            "utility": [
+              [
+                "2",
+                "-1"
+              ],
+              [
+                "3",
+                "-2"
+              ]
+            ],
+            "owner_net_receipts": [
+              "2",
+              "4"
+            ],
+            "moving_cost": "0",
+            "liquid_resources": "3",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 1
+          }
+        ],
+        "admission_slots": [
+          2,
+          2
+        ],
+        "extraction_gains": [
+          "1",
+          "1"
+        ],
+        "exposures": [
+          "1",
+          "1"
+        ],
+        "policy_biases": [
+          "0",
+          "0"
+        ],
+        "owner_discounts": [
+          "1",
+          "1"
+        ],
+        "horizon": 2,
+        "resident_discount": "1",
+        "application_order": [
+          "SS",
+          "SA",
+          "AS",
+          "AA"
+        ],
+        "equilibrium_order": [
+          "RR",
+          "RX",
+          "XR",
+          "XX"
+        ]
+      },
+      "equilibrium_input_sha256": "aa6f6bd840dbf0d1f67d7c753000e7d4d3e687b1f1af8260e9cddea2017e0774",
+      "resident_order": [
+        "a",
+        "b"
+      ],
+      "root": "s0",
+      "horizon": 2,
+      "state_probabilities": [
+        {
+          "state": "s0",
+          "elapsed_period": 0,
+          "probability": "1"
+        },
+        {
+          "state": "s1",
+          "elapsed_period": 1,
+          "probability": "0"
+        },
+        {
+          "state": "s2",
+          "elapsed_period": 2,
+          "probability": "0"
+        },
+        {
+          "state": "s3",
+          "elapsed_period": 2,
+          "probability": "0"
+        },
+        {
+          "state": "s4",
+          "elapsed_period": 2,
+          "probability": "0"
+        },
+        {
+          "state": "s5",
+          "elapsed_period": 2,
+          "probability": "1"
+        },
+        {
+          "state": "s6",
+          "elapsed_period": 1,
+          "probability": "0"
+        },
+        {
+          "state": "s7",
+          "elapsed_period": 1,
+          "probability": "0"
+        },
+        {
+          "state": "s8",
+          "elapsed_period": 2,
+          "probability": "0"
+        },
+        {
+          "state": "s9",
+          "elapsed_period": 2,
+          "probability": "0"
+        },
+        {
+          "state": "s10",
+          "elapsed_period": 1,
+          "probability": "1"
+        }
+      ],
+      "reachable_state_count": 3,
+      "solved_state_count": 11,
+      "periods": [
+        {
+          "elapsed_period": 0,
+          "edges": [
+            {
+              "source": "s0",
+              "policy": "XR",
+              "application": "AA",
+              "successor": "s10",
+              "probability": "1"
+            }
+          ],
+          "expected_accounts": {
+            "applications": [
+              "1",
+              "1"
+            ],
+            "admissions": [
+              "1",
+              "1"
+            ],
+            "rejections": [
+              "0",
+              "0"
+            ],
+            "moving_costs": [
+              "1",
+              "0"
+            ],
+            "resident_net_utilities": [
+              "1",
+              "3"
+            ],
+            "resident_discounted_values": [
+              "1",
+              "3"
+            ],
+            "owner_payoffs": [
+              "1",
+              "4"
+            ]
+          }
+        },
+        {
+          "elapsed_period": 1,
+          "edges": [
+            {
+              "source": "s10",
+              "policy": "XR",
+              "application": "SS",
+              "successor": "s5",
+              "probability": "1"
+            }
+          ],
+          "expected_accounts": {
+            "applications": [
+              "0",
+              "0"
+            ],
+            "admissions": [
+              "0",
+              "0"
+            ],
+            "rejections": [
+              "0",
+              "0"
+            ],
+            "moving_costs": [
+              "0",
+              "0"
+            ],
+            "resident_net_utilities": [
+              "2",
+              "3"
+            ],
+            "resident_discounted_values": [
+              "2",
+              "3"
+            ],
+            "owner_payoffs": [
+              "1",
+              "4"
+            ]
+          }
+        }
+      ],
+      "terminal_states": [
+        {
+          "state": "s5",
+          "probability": "1",
+          "jurisdictions": [
+            1,
+            1
+          ],
+          "liquid_resources": [
+            "2",
+            "3"
+          ],
+          "moving_expenditure": [
+            "1",
+            "0"
+          ],
+          "can_pay_one_more_move": [
+            true,
+            true
+          ]
+        }
+      ],
+      "terminal_location_probabilities": {
+        "00": "0",
+        "01": "0",
+        "10": "0",
+        "11": "1"
+      },
+      "terminal_affordability_probabilities": {
+        "00": "0",
+        "01": "0",
+        "10": "0",
+        "11": "1"
+      },
+      "terminal_same_jurisdiction_probability": "1",
+      "terminal_jurisdiction_one_marginals": [
+        "1",
+        "1"
+      ],
+      "terminal_jurisdiction_one_covariance": "0",
+      "expected_terminal_funds": [
+        "2",
+        "3"
+      ],
+      "expected_accounts": {
+        "applications": [
+          "1",
+          "1"
+        ],
+        "admissions": [
+          "1",
+          "1"
+        ],
+        "rejections": [
+          "0",
+          "0"
+        ],
+        "moving_costs": [
+          "1",
+          "0"
+        ],
+        "resident_net_utilities": [
+          "3",
+          "6"
+        ],
+        "resident_discounted_values": [
+          "3",
+          "6"
+        ],
+        "owner_payoffs": [
+          "2",
+          "8"
+        ]
+      },
+      "moving_expenditure_variances": [
+        "0",
+        "0"
+      ],
+      "moving_expenditure_covariance": "0",
+      "reconciliation": {
+        "resident_objectives": true,
+        "owner_objectives": true,
+        "resident_undiscounted_utilities": true,
+        "moving_costs": true,
+        "final_funds": true,
+        "location_marginals": true,
+        "funds_conserved": true,
+        "applications_resolved": true,
+        "expenditure_from_admissions": true
+      },
+      "interpretation": "Exact forward probability law conditional on one selected finite-horizon equilibrium. State probabilities are unconditional at their own elapsed period, not a distribution pooled across periods.",
+      "limitations": [
+        "Two residents, two jurisdictions, at most four periods, stipulated priorities and quotas, and the existing ordered-pure/otherwise-mixed equilibrium selectors.",
+        "Policy and application probabilities are multiplied conditionally at each public state; terminal resident locations and spending are not presumed independent.",
+        "Terminal affordability means funds cover the stipulated cost of one additional move. It ignores permission, quotas and demand, and does not predict a move beyond the terminal horizon.",
+        "Applications, admissions and rejections are expected event counts, not probabilities of ever experiencing an event. Returns and repeated rejected applications remain possible.",
+        "Location covariance and expenditure risk do not aggregate interpersonal utility or establish fairness, welfare dominance, causality or institutional superiority.",
+        "No empirical data, calibrated uncertainty, full equilibrium correspondence, new Lean theorem or whole-society validation."
+      ],
+      "joint_terminal_distribution": true,
+      "empirical_data_used": false,
+      "complete_dynamic_equilibrium_set": false,
+      "whole_society_validated": false
+    },
+    "scarce_admission": {
+      "schema": "institutional-lab/bilateral-joint-distribution/v1",
+      "inputs": {
+        "residents": [
+          {
+            "id": "a",
+            "origin": 0,
+            "utility": [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "4",
+                "4"
+              ]
+            ],
+            "owner_net_receipts": [
+              "4",
+              "1"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "2",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 0
+          },
+          {
+            "id": "b",
+            "origin": 0,
+            "utility": [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "4",
+                "4"
+              ]
+            ],
+            "owner_net_receipts": [
+              "4",
+              "1"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "2",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 1
+          }
+        ],
+        "admission_slots": [
+          1,
+          1
+        ],
+        "extraction_gains": [
+          "1",
+          "1"
+        ],
+        "exposures": [
+          "1",
+          "1"
+        ],
+        "policy_biases": [
+          "0",
+          "0"
+        ],
+        "owner_discounts": [
+          "1",
+          "1"
+        ],
+        "horizon": 1,
+        "resident_discount": "1",
+        "application_order": [
+          "SS",
+          "SA",
+          "AS",
+          "AA"
+        ],
+        "equilibrium_order": [
+          "RR",
+          "RX",
+          "XR",
+          "XX"
+        ]
+      },
+      "equilibrium_input_sha256": "f7a635c8d3ea29f4db74defe18d2a3eecf36b98ddf8e810ea5d5dd0f539b33c2",
+      "resident_order": [
+        "a",
+        "b"
+      ],
+      "root": "s0",
+      "horizon": 1,
+      "state_probabilities": [
+        {
+          "state": "s0",
+          "elapsed_period": 0,
+          "probability": "1"
+        },
+        {
+          "state": "s1",
+          "elapsed_period": 1,
+          "probability": "0"
+        },
+        {
+          "state": "s2",
+          "elapsed_period": 1,
+          "probability": "0"
+        },
+        {
+          "state": "s3",
+          "elapsed_period": 1,
+          "probability": "1"
+        }
+      ],
+      "reachable_state_count": 2,
+      "solved_state_count": 4,
+      "periods": [
+        {
+          "elapsed_period": 0,
+          "edges": [
+            {
+              "source": "s0",
+              "policy": "XX",
+              "application": "AS",
+              "successor": "s3",
+              "probability": "1"
+            }
+          ],
+          "expected_accounts": {
+            "applications": [
+              "1",
+              "0"
+            ],
+            "admissions": [
+              "1",
+              "0"
+            ],
+            "rejections": [
+              "0",
+              "0"
+            ],
+            "moving_costs": [
+              "1",
+              "0"
+            ],
+            "resident_net_utilities": [
+              "3",
+              "0"
+            ],
+            "resident_discounted_values": [
+              "3",
+              "0"
+            ],
+            "owner_payoffs": [
+              "5",
+              "2"
+            ]
+          }
+        }
+      ],
+      "terminal_states": [
+        {
+          "state": "s3",
+          "probability": "1",
+          "jurisdictions": [
+            1,
+            0
+          ],
+          "liquid_resources": [
+            "1",
+            "2"
+          ],
+          "moving_expenditure": [
+            "1",
+            "0"
+          ],
+          "can_pay_one_more_move": [
+            true,
+            true
+          ]
+        }
+      ],
+      "terminal_location_probabilities": {
+        "00": "0",
+        "01": "0",
+        "10": "1",
+        "11": "0"
+      },
+      "terminal_affordability_probabilities": {
+        "00": "0",
+        "01": "0",
+        "10": "0",
+        "11": "1"
+      },
+      "terminal_same_jurisdiction_probability": "0",
+      "terminal_jurisdiction_one_marginals": [
+        "1",
+        "0"
+      ],
+      "terminal_jurisdiction_one_covariance": "0",
+      "expected_terminal_funds": [
+        "1",
+        "2"
+      ],
+      "expected_accounts": {
+        "applications": [
+          "1",
+          "0"
+        ],
+        "admissions": [
+          "1",
+          "0"
+        ],
+        "rejections": [
+          "0",
+          "0"
+        ],
+        "moving_costs": [
+          "1",
+          "0"
+        ],
+        "resident_net_utilities": [
+          "3",
+          "0"
+        ],
+        "resident_discounted_values": [
+          "3",
+          "0"
+        ],
+        "owner_payoffs": [
+          "5",
+          "2"
+        ]
+      },
+      "moving_expenditure_variances": [
+        "0",
+        "0"
+      ],
+      "moving_expenditure_covariance": "0",
+      "reconciliation": {
+        "resident_objectives": true,
+        "owner_objectives": true,
+        "resident_undiscounted_utilities": true,
+        "moving_costs": true,
+        "final_funds": true,
+        "location_marginals": true,
+        "funds_conserved": true,
+        "applications_resolved": true,
+        "expenditure_from_admissions": true
+      },
+      "interpretation": "Exact forward probability law conditional on one selected finite-horizon equilibrium. State probabilities are unconditional at their own elapsed period, not a distribution pooled across periods.",
+      "limitations": [
+        "Two residents, two jurisdictions, at most four periods, stipulated priorities and quotas, and the existing ordered-pure/otherwise-mixed equilibrium selectors.",
+        "Policy and application probabilities are multiplied conditionally at each public state; terminal resident locations and spending are not presumed independent.",
+        "Terminal affordability means funds cover the stipulated cost of one additional move. It ignores permission, quotas and demand, and does not predict a move beyond the terminal horizon.",
+        "Applications, admissions and rejections are expected event counts, not probabilities of ever experiencing an event. Returns and repeated rejected applications remain possible.",
+        "Location covariance and expenditure risk do not aggregate interpersonal utility or establish fairness, welfare dominance, causality or institutional superiority.",
+        "No empirical data, calibrated uncertainty, full equilibrium correspondence, new Lean theorem or whole-society validation."
+      ],
+      "joint_terminal_distribution": true,
+      "empirical_data_used": false,
+      "complete_dynamic_equilibrium_set": false,
+      "whole_society_validated": false
+    },
+    "open_admission": {
+      "schema": "institutional-lab/bilateral-joint-distribution/v1",
+      "inputs": {
+        "residents": [
+          {
+            "id": "a",
+            "origin": 0,
+            "utility": [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "4",
+                "4"
+              ]
+            ],
+            "owner_net_receipts": [
+              "4",
+              "1"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "2",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 0
+          },
+          {
+            "id": "b",
+            "origin": 0,
+            "utility": [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "4",
+                "4"
+              ]
+            ],
+            "owner_net_receipts": [
+              "4",
+              "1"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "2",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 1
+          }
+        ],
+        "admission_slots": [
+          2,
+          2
+        ],
+        "extraction_gains": [
+          "1",
+          "1"
+        ],
+        "exposures": [
+          "1",
+          "1"
+        ],
+        "policy_biases": [
+          "0",
+          "0"
+        ],
+        "owner_discounts": [
+          "1",
+          "1"
+        ],
+        "horizon": 1,
+        "resident_discount": "1",
+        "application_order": [
+          "SS",
+          "SA",
+          "AS",
+          "AA"
+        ],
+        "equilibrium_order": [
+          "RR",
+          "RX",
+          "XR",
+          "XX"
+        ]
+      },
+      "equilibrium_input_sha256": "7e008cccddfc06c362976747132e3a886e5e49e4b13a511d39716822d50b66d7",
+      "resident_order": [
+        "a",
+        "b"
+      ],
+      "root": "s0",
+      "horizon": 1,
+      "state_probabilities": [
+        {
+          "state": "s0",
+          "elapsed_period": 0,
+          "probability": "1"
+        },
+        {
+          "state": "s1",
+          "elapsed_period": 1,
+          "probability": "0"
+        },
+        {
+          "state": "s2",
+          "elapsed_period": 1,
+          "probability": "0"
+        },
+        {
+          "state": "s3",
+          "elapsed_period": 1,
+          "probability": "0"
+        },
+        {
+          "state": "s4",
+          "elapsed_period": 1,
+          "probability": "1"
+        }
+      ],
+      "reachable_state_count": 2,
+      "solved_state_count": 5,
+      "periods": [
+        {
+          "elapsed_period": 0,
+          "edges": [
+            {
+              "source": "s0",
+              "policy": "XX",
+              "application": "AA",
+              "successor": "s4",
+              "probability": "1"
+            }
+          ],
+          "expected_accounts": {
+            "applications": [
+              "1",
+              "1"
+            ],
+            "admissions": [
+              "1",
+              "1"
+            ],
+            "rejections": [
+              "0",
+              "0"
+            ],
+            "moving_costs": [
+              "1",
+              "1"
+            ],
+            "resident_net_utilities": [
+              "3",
+              "3"
+            ],
+            "resident_discounted_values": [
+              "3",
+              "3"
+            ],
+            "owner_payoffs": [
+              "1",
+              "3"
+            ]
+          }
+        }
+      ],
+      "terminal_states": [
+        {
+          "state": "s4",
+          "probability": "1",
+          "jurisdictions": [
+            1,
+            1
+          ],
+          "liquid_resources": [
+            "1",
+            "1"
+          ],
+          "moving_expenditure": [
+            "1",
+            "1"
+          ],
+          "can_pay_one_more_move": [
+            true,
+            true
+          ]
+        }
+      ],
+      "terminal_location_probabilities": {
+        "00": "0",
+        "01": "0",
+        "10": "0",
+        "11": "1"
+      },
+      "terminal_affordability_probabilities": {
+        "00": "0",
+        "01": "0",
+        "10": "0",
+        "11": "1"
+      },
+      "terminal_same_jurisdiction_probability": "1",
+      "terminal_jurisdiction_one_marginals": [
+        "1",
+        "1"
+      ],
+      "terminal_jurisdiction_one_covariance": "0",
+      "expected_terminal_funds": [
+        "1",
+        "1"
+      ],
+      "expected_accounts": {
+        "applications": [
+          "1",
+          "1"
+        ],
+        "admissions": [
+          "1",
+          "1"
+        ],
+        "rejections": [
+          "0",
+          "0"
+        ],
+        "moving_costs": [
+          "1",
+          "1"
+        ],
+        "resident_net_utilities": [
+          "3",
+          "3"
+        ],
+        "resident_discounted_values": [
+          "3",
+          "3"
+        ],
+        "owner_payoffs": [
+          "1",
+          "3"
+        ]
+      },
+      "moving_expenditure_variances": [
+        "0",
+        "0"
+      ],
+      "moving_expenditure_covariance": "0",
+      "reconciliation": {
+        "resident_objectives": true,
+        "owner_objectives": true,
+        "resident_undiscounted_utilities": true,
+        "moving_costs": true,
+        "final_funds": true,
+        "location_marginals": true,
+        "funds_conserved": true,
+        "applications_resolved": true,
+        "expenditure_from_admissions": true
+      },
+      "interpretation": "Exact forward probability law conditional on one selected finite-horizon equilibrium. State probabilities are unconditional at their own elapsed period, not a distribution pooled across periods.",
+      "limitations": [
+        "Two residents, two jurisdictions, at most four periods, stipulated priorities and quotas, and the existing ordered-pure/otherwise-mixed equilibrium selectors.",
+        "Policy and application probabilities are multiplied conditionally at each public state; terminal resident locations and spending are not presumed independent.",
+        "Terminal affordability means funds cover the stipulated cost of one additional move. It ignores permission, quotas and demand, and does not predict a move beyond the terminal horizon.",
+        "Applications, admissions and rejections are expected event counts, not probabilities of ever experiencing an event. Returns and repeated rejected applications remain possible.",
+        "Location covariance and expenditure risk do not aggregate interpersonal utility or establish fairness, welfare dominance, causality or institutional superiority.",
+        "No empirical data, calibrated uncertainty, full equilibrium correspondence, new Lean theorem or whole-society validation."
+      ],
+      "joint_terminal_distribution": true,
+      "empirical_data_used": false,
+      "complete_dynamic_equilibrium_set": false,
+      "whole_society_validated": false
+    },
+    "reversed_priority": {
+      "schema": "institutional-lab/bilateral-joint-distribution/v1",
+      "inputs": {
+        "residents": [
+          {
+            "id": "b",
+            "origin": 0,
+            "utility": [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "4",
+                "4"
+              ]
+            ],
+            "owner_net_receipts": [
+              "4",
+              "1"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "2",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 0
+          },
+          {
+            "id": "a",
+            "origin": 0,
+            "utility": [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "4",
+                "4"
+              ]
+            ],
+            "owner_net_receipts": [
+              "4",
+              "1"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "2",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 1
+          }
+        ],
+        "admission_slots": [
+          1,
+          1
+        ],
+        "extraction_gains": [
+          "1",
+          "1"
+        ],
+        "exposures": [
+          "1",
+          "1"
+        ],
+        "policy_biases": [
+          "0",
+          "0"
+        ],
+        "owner_discounts": [
+          "1",
+          "1"
+        ],
+        "horizon": 1,
+        "resident_discount": "1",
+        "application_order": [
+          "SS",
+          "SA",
+          "AS",
+          "AA"
+        ],
+        "equilibrium_order": [
+          "RR",
+          "RX",
+          "XR",
+          "XX"
+        ]
+      },
+      "equilibrium_input_sha256": "bd8eb63fb1f9babbea8bce39596a558c5704743bbec0818140e65a755d336ba8",
+      "resident_order": [
+        "a",
+        "b"
+      ],
+      "root": "s0",
+      "horizon": 1,
+      "state_probabilities": [
+        {
+          "state": "s0",
+          "elapsed_period": 0,
+          "probability": "1"
+        },
+        {
+          "state": "s1",
+          "elapsed_period": 1,
+          "probability": "0"
+        },
+        {
+          "state": "s2",
+          "elapsed_period": 1,
+          "probability": "1"
+        },
+        {
+          "state": "s3",
+          "elapsed_period": 1,
+          "probability": "0"
+        }
+      ],
+      "reachable_state_count": 2,
+      "solved_state_count": 4,
+      "periods": [
+        {
+          "elapsed_period": 0,
+          "edges": [
+            {
+              "source": "s0",
+              "policy": "XX",
+              "application": "SA",
+              "successor": "s2",
+              "probability": "1"
+            }
+          ],
+          "expected_accounts": {
+            "applications": [
+              "0",
+              "1"
+            ],
+            "admissions": [
+              "0",
+              "1"
+            ],
+            "rejections": [
+              "0",
+              "0"
+            ],
+            "moving_costs": [
+              "0",
+              "1"
+            ],
+            "resident_net_utilities": [
+              "0",
+              "3"
+            ],
+            "resident_discounted_values": [
+              "0",
+              "3"
+            ],
+            "owner_payoffs": [
+              "5",
+              "2"
+            ]
+          }
+        }
+      ],
+      "terminal_states": [
+        {
+          "state": "s2",
+          "probability": "1",
+          "jurisdictions": [
+            0,
+            1
+          ],
+          "liquid_resources": [
+            "2",
+            "1"
+          ],
+          "moving_expenditure": [
+            "0",
+            "1"
+          ],
+          "can_pay_one_more_move": [
+            true,
+            true
+          ]
+        }
+      ],
+      "terminal_location_probabilities": {
+        "00": "0",
+        "01": "1",
+        "10": "0",
+        "11": "0"
+      },
+      "terminal_affordability_probabilities": {
+        "00": "0",
+        "01": "0",
+        "10": "0",
+        "11": "1"
+      },
+      "terminal_same_jurisdiction_probability": "0",
+      "terminal_jurisdiction_one_marginals": [
+        "0",
+        "1"
+      ],
+      "terminal_jurisdiction_one_covariance": "0",
+      "expected_terminal_funds": [
+        "2",
+        "1"
+      ],
+      "expected_accounts": {
+        "applications": [
+          "0",
+          "1"
+        ],
+        "admissions": [
+          "0",
+          "1"
+        ],
+        "rejections": [
+          "0",
+          "0"
+        ],
+        "moving_costs": [
+          "0",
+          "1"
+        ],
+        "resident_net_utilities": [
+          "0",
+          "3"
+        ],
+        "resident_discounted_values": [
+          "0",
+          "3"
+        ],
+        "owner_payoffs": [
+          "5",
+          "2"
+        ]
+      },
+      "moving_expenditure_variances": [
+        "0",
+        "0"
+      ],
+      "moving_expenditure_covariance": "0",
+      "reconciliation": {
+        "resident_objectives": true,
+        "owner_objectives": true,
+        "resident_undiscounted_utilities": true,
+        "moving_costs": true,
+        "final_funds": true,
+        "location_marginals": true,
+        "funds_conserved": true,
+        "applications_resolved": true,
+        "expenditure_from_admissions": true
+      },
+      "interpretation": "Exact forward probability law conditional on one selected finite-horizon equilibrium. State probabilities are unconditional at their own elapsed period, not a distribution pooled across periods.",
+      "limitations": [
+        "Two residents, two jurisdictions, at most four periods, stipulated priorities and quotas, and the existing ordered-pure/otherwise-mixed equilibrium selectors.",
+        "Policy and application probabilities are multiplied conditionally at each public state; terminal resident locations and spending are not presumed independent.",
+        "Terminal affordability means funds cover the stipulated cost of one additional move. It ignores permission, quotas and demand, and does not predict a move beyond the terminal horizon.",
+        "Applications, admissions and rejections are expected event counts, not probabilities of ever experiencing an event. Returns and repeated rejected applications remain possible.",
+        "Location covariance and expenditure risk do not aggregate interpersonal utility or establish fairness, welfare dominance, causality or institutional superiority.",
+        "No empirical data, calibrated uncertainty, full equilibrium correspondence, new Lean theorem or whole-society validation."
+      ],
+      "joint_terminal_distribution": true,
+      "empirical_data_used": false,
+      "complete_dynamic_equilibrium_set": false,
+      "whole_society_validated": false
+    },
+    "rejected_application_tie": {
+      "schema": "institutional-lab/bilateral-joint-distribution/v1",
+      "inputs": {
+        "residents": [
+          {
+            "id": "a",
+            "origin": 0,
+            "utility": [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "4",
+                "4"
+              ]
+            ],
+            "owner_net_receipts": [
+              "4",
+              "1"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "2",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 0
+          },
+          {
+            "id": "b",
+            "origin": 0,
+            "utility": [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "4",
+                "4"
+              ]
+            ],
+            "owner_net_receipts": [
+              "4",
+              "1"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "2",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 1
+          }
+        ],
+        "admission_slots": [
+          1,
+          1
+        ],
+        "extraction_gains": [
+          "1",
+          "1"
+        ],
+        "exposures": [
+          "1",
+          "1"
+        ],
+        "policy_biases": [
+          "0",
+          "0"
+        ],
+        "owner_discounts": [
+          "1",
+          "1"
+        ],
+        "horizon": 1,
+        "resident_discount": "1",
+        "application_order": [
+          "AA",
+          "AS",
+          "SA",
+          "SS"
+        ],
+        "equilibrium_order": [
+          "RR",
+          "RX",
+          "XR",
+          "XX"
+        ]
+      },
+      "equilibrium_input_sha256": "8efe7a68f578355ae372634ced85b6d5ec615460f74ae9299052110dc3e6d976",
+      "resident_order": [
+        "a",
+        "b"
+      ],
+      "root": "s0",
+      "horizon": 1,
+      "state_probabilities": [
+        {
+          "state": "s0",
+          "elapsed_period": 0,
+          "probability": "1"
+        },
+        {
+          "state": "s1",
+          "elapsed_period": 1,
+          "probability": "0"
+        },
+        {
+          "state": "s2",
+          "elapsed_period": 1,
+          "probability": "0"
+        },
+        {
+          "state": "s3",
+          "elapsed_period": 1,
+          "probability": "1"
+        }
+      ],
+      "reachable_state_count": 2,
+      "solved_state_count": 4,
+      "periods": [
+        {
+          "elapsed_period": 0,
+          "edges": [
+            {
+              "source": "s0",
+              "policy": "XX",
+              "application": "AA",
+              "successor": "s3",
+              "probability": "1"
+            }
+          ],
+          "expected_accounts": {
+            "applications": [
+              "1",
+              "1"
+            ],
+            "admissions": [
+              "1",
+              "0"
+            ],
+            "rejections": [
+              "0",
+              "1"
+            ],
+            "moving_costs": [
+              "1",
+              "0"
+            ],
+            "resident_net_utilities": [
+              "3",
+              "0"
+            ],
+            "resident_discounted_values": [
+              "3",
+              "0"
+            ],
+            "owner_payoffs": [
+              "5",
+              "2"
+            ]
+          }
+        }
+      ],
+      "terminal_states": [
+        {
+          "state": "s3",
+          "probability": "1",
+          "jurisdictions": [
+            1,
+            0
+          ],
+          "liquid_resources": [
+            "1",
+            "2"
+          ],
+          "moving_expenditure": [
+            "1",
+            "0"
+          ],
+          "can_pay_one_more_move": [
+            true,
+            true
+          ]
+        }
+      ],
+      "terminal_location_probabilities": {
+        "00": "0",
+        "01": "0",
+        "10": "1",
+        "11": "0"
+      },
+      "terminal_affordability_probabilities": {
+        "00": "0",
+        "01": "0",
+        "10": "0",
+        "11": "1"
+      },
+      "terminal_same_jurisdiction_probability": "0",
+      "terminal_jurisdiction_one_marginals": [
+        "1",
+        "0"
+      ],
+      "terminal_jurisdiction_one_covariance": "0",
+      "expected_terminal_funds": [
+        "1",
+        "2"
+      ],
+      "expected_accounts": {
+        "applications": [
+          "1",
+          "1"
+        ],
+        "admissions": [
+          "1",
+          "0"
+        ],
+        "rejections": [
+          "0",
+          "1"
+        ],
+        "moving_costs": [
+          "1",
+          "0"
+        ],
+        "resident_net_utilities": [
+          "3",
+          "0"
+        ],
+        "resident_discounted_values": [
+          "3",
+          "0"
+        ],
+        "owner_payoffs": [
+          "5",
+          "2"
+        ]
+      },
+      "moving_expenditure_variances": [
+        "0",
+        "0"
+      ],
+      "moving_expenditure_covariance": "0",
+      "reconciliation": {
+        "resident_objectives": true,
+        "owner_objectives": true,
+        "resident_undiscounted_utilities": true,
+        "moving_costs": true,
+        "final_funds": true,
+        "location_marginals": true,
+        "funds_conserved": true,
+        "applications_resolved": true,
+        "expenditure_from_admissions": true
+      },
+      "interpretation": "Exact forward probability law conditional on one selected finite-horizon equilibrium. State probabilities are unconditional at their own elapsed period, not a distribution pooled across periods.",
+      "limitations": [
+        "Two residents, two jurisdictions, at most four periods, stipulated priorities and quotas, and the existing ordered-pure/otherwise-mixed equilibrium selectors.",
+        "Policy and application probabilities are multiplied conditionally at each public state; terminal resident locations and spending are not presumed independent.",
+        "Terminal affordability means funds cover the stipulated cost of one additional move. It ignores permission, quotas and demand, and does not predict a move beyond the terminal horizon.",
+        "Applications, admissions and rejections are expected event counts, not probabilities of ever experiencing an event. Returns and repeated rejected applications remain possible.",
+        "Location covariance and expenditure risk do not aggregate interpersonal utility or establish fairness, welfare dominance, causality or institutional superiority.",
+        "No empirical data, calibrated uncertainty, full equilibrium correspondence, new Lean theorem or whole-society validation."
+      ],
+      "joint_terminal_distribution": true,
+      "empirical_data_used": false,
+      "complete_dynamic_equilibrium_set": false,
+      "whole_society_validated": false
+    },
+    "renewed_quota": {
+      "schema": "institutional-lab/bilateral-joint-distribution/v1",
+      "inputs": {
+        "residents": [
+          {
+            "id": "a",
+            "origin": 0,
+            "utility": [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "4",
+                "4"
+              ]
+            ],
+            "owner_net_receipts": [
+              "4",
+              "1"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "2",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 0
+          },
+          {
+            "id": "b",
+            "origin": 0,
+            "utility": [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "4",
+                "4"
+              ]
+            ],
+            "owner_net_receipts": [
+              "4",
+              "1"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "2",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 1
+          }
+        ],
+        "admission_slots": [
+          1,
+          1
+        ],
+        "extraction_gains": [
+          "1",
+          "1"
+        ],
+        "exposures": [
+          "1",
+          "1"
+        ],
+        "policy_biases": [
+          "0",
+          "0"
+        ],
+        "owner_discounts": [
+          "1",
+          "1"
+        ],
+        "horizon": 2,
+        "resident_discount": "1",
+        "application_order": [
+          "SS",
+          "SA",
+          "AS",
+          "AA"
+        ],
+        "equilibrium_order": [
+          "RR",
+          "RX",
+          "XR",
+          "XX"
+        ]
+      },
+      "equilibrium_input_sha256": "d7798ed47a0828f8f76dc4bc059943b9cc691ff792208096e77e5bd0f1bbac0c",
+      "resident_order": [
+        "a",
+        "b"
+      ],
+      "root": "s0",
+      "horizon": 2,
+      "state_probabilities": [
+        {
+          "state": "s0",
+          "elapsed_period": 0,
+          "probability": "1"
+        },
+        {
+          "state": "s1",
+          "elapsed_period": 1,
+          "probability": "0"
+        },
+        {
+          "state": "s2",
+          "elapsed_period": 2,
+          "probability": "0"
+        },
+        {
+          "state": "s3",
+          "elapsed_period": 2,
+          "probability": "0"
+        },
+        {
+          "state": "s4",
+          "elapsed_period": 2,
+          "probability": "0"
+        },
+        {
+          "state": "s5",
+          "elapsed_period": 1,
+          "probability": "0"
+        },
+        {
+          "state": "s6",
+          "elapsed_period": 2,
+          "probability": "0"
+        },
+        {
+          "state": "s7",
+          "elapsed_period": 2,
+          "probability": "1"
+        },
+        {
+          "state": "s8",
+          "elapsed_period": 2,
+          "probability": "0"
+        },
+        {
+          "state": "s9",
+          "elapsed_period": 1,
+          "probability": "1"
+        },
+        {
+          "state": "s10",
+          "elapsed_period": 2,
+          "probability": "0"
+        },
+        {
+          "state": "s11",
+          "elapsed_period": 2,
+          "probability": "0"
+        }
+      ],
+      "reachable_state_count": 3,
+      "solved_state_count": 12,
+      "periods": [
+        {
+          "elapsed_period": 0,
+          "edges": [
+            {
+              "source": "s0",
+              "policy": "XX",
+              "application": "AS",
+              "successor": "s9",
+              "probability": "1"
+            }
+          ],
+          "expected_accounts": {
+            "applications": [
+              "1",
+              "0"
+            ],
+            "admissions": [
+              "1",
+              "0"
+            ],
+            "rejections": [
+              "0",
+              "0"
+            ],
+            "moving_costs": [
+              "1",
+              "0"
+            ],
+            "resident_net_utilities": [
+              "3",
+              "0"
+            ],
+            "resident_discounted_values": [
+              "3",
+              "0"
+            ],
+            "owner_payoffs": [
+              "5",
+              "2"
+            ]
+          }
+        },
+        {
+          "elapsed_period": 1,
+          "edges": [
+            {
+              "source": "s9",
+              "policy": "XX",
+              "application": "SA",
+              "successor": "s7",
+              "probability": "1"
+            }
+          ],
+          "expected_accounts": {
+            "applications": [
+              "0",
+              "1"
+            ],
+            "admissions": [
+              "0",
+              "1"
+            ],
+            "rejections": [
+              "0",
+              "0"
+            ],
+            "moving_costs": [
+              "0",
+              "1"
+            ],
+            "resident_net_utilities": [
+              "4",
+              "3"
+            ],
+            "resident_discounted_values": [
+              "4",
+              "3"
+            ],
+            "owner_payoffs": [
+              "1",
+              "3"
+            ]
+          }
+        }
+      ],
+      "terminal_states": [
+        {
+          "state": "s7",
+          "probability": "1",
+          "jurisdictions": [
+            1,
+            1
+          ],
+          "liquid_resources": [
+            "1",
+            "1"
+          ],
+          "moving_expenditure": [
+            "1",
+            "1"
+          ],
+          "can_pay_one_more_move": [
+            true,
+            true
+          ]
+        }
+      ],
+      "terminal_location_probabilities": {
+        "00": "0",
+        "01": "0",
+        "10": "0",
+        "11": "1"
+      },
+      "terminal_affordability_probabilities": {
+        "00": "0",
+        "01": "0",
+        "10": "0",
+        "11": "1"
+      },
+      "terminal_same_jurisdiction_probability": "1",
+      "terminal_jurisdiction_one_marginals": [
+        "1",
+        "1"
+      ],
+      "terminal_jurisdiction_one_covariance": "0",
+      "expected_terminal_funds": [
+        "1",
+        "1"
+      ],
+      "expected_accounts": {
+        "applications": [
+          "1",
+          "1"
+        ],
+        "admissions": [
+          "1",
+          "1"
+        ],
+        "rejections": [
+          "0",
+          "0"
+        ],
+        "moving_costs": [
+          "1",
+          "1"
+        ],
+        "resident_net_utilities": [
+          "7",
+          "3"
+        ],
+        "resident_discounted_values": [
+          "7",
+          "3"
+        ],
+        "owner_payoffs": [
+          "6",
+          "5"
+        ]
+      },
+      "moving_expenditure_variances": [
+        "0",
+        "0"
+      ],
+      "moving_expenditure_covariance": "0",
+      "reconciliation": {
+        "resident_objectives": true,
+        "owner_objectives": true,
+        "resident_undiscounted_utilities": true,
+        "moving_costs": true,
+        "final_funds": true,
+        "location_marginals": true,
+        "funds_conserved": true,
+        "applications_resolved": true,
+        "expenditure_from_admissions": true
+      },
+      "interpretation": "Exact forward probability law conditional on one selected finite-horizon equilibrium. State probabilities are unconditional at their own elapsed period, not a distribution pooled across periods.",
+      "limitations": [
+        "Two residents, two jurisdictions, at most four periods, stipulated priorities and quotas, and the existing ordered-pure/otherwise-mixed equilibrium selectors.",
+        "Policy and application probabilities are multiplied conditionally at each public state; terminal resident locations and spending are not presumed independent.",
+        "Terminal affordability means funds cover the stipulated cost of one additional move. It ignores permission, quotas and demand, and does not predict a move beyond the terminal horizon.",
+        "Applications, admissions and rejections are expected event counts, not probabilities of ever experiencing an event. Returns and repeated rejected applications remain possible.",
+        "Location covariance and expenditure risk do not aggregate interpersonal utility or establish fairness, welfare dominance, causality or institutional superiority.",
+        "No empirical data, calibrated uncertainty, full equilibrium correspondence, new Lean theorem or whole-society validation."
+      ],
+      "joint_terminal_distribution": true,
+      "empirical_data_used": false,
+      "complete_dynamic_equilibrium_set": false,
+      "whole_society_validated": false
+    },
+    "simultaneous_two_way": {
+      "schema": "institutional-lab/bilateral-joint-distribution/v1",
+      "inputs": {
+        "residents": [
+          {
+            "id": "a",
+            "origin": 0,
+            "utility": [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "4",
+                "4"
+              ]
+            ],
+            "owner_net_receipts": [
+              "4",
+              "1"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "2",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 0
+          },
+          {
+            "id": "b",
+            "origin": 1,
+            "utility": [
+              [
+                "4",
+                "4"
+              ],
+              [
+                "0",
+                "0"
+              ]
+            ],
+            "owner_net_receipts": [
+              "4",
+              "1"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "2",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 1
+          }
+        ],
+        "admission_slots": [
+          1,
+          1
+        ],
+        "extraction_gains": [
+          "1",
+          "1"
+        ],
+        "exposures": [
+          "1",
+          "1"
+        ],
+        "policy_biases": [
+          "0",
+          "0"
+        ],
+        "owner_discounts": [
+          "1",
+          "1"
+        ],
+        "horizon": 1,
+        "resident_discount": "1",
+        "application_order": [
+          "SS",
+          "SA",
+          "AS",
+          "AA"
+        ],
+        "equilibrium_order": [
+          "RR",
+          "RX",
+          "XR",
+          "XX"
+        ]
+      },
+      "equilibrium_input_sha256": "43fd555fd0e8fc9c135239ef1d1c4c7ec8a900b3db49b548540739dc85f5abb0",
+      "resident_order": [
+        "a",
+        "b"
+      ],
+      "root": "s0",
+      "horizon": 1,
+      "state_probabilities": [
+        {
+          "state": "s0",
+          "elapsed_period": 0,
+          "probability": "1"
+        },
+        {
+          "state": "s1",
+          "elapsed_period": 1,
+          "probability": "0"
+        },
+        {
+          "state": "s2",
+          "elapsed_period": 1,
+          "probability": "0"
+        },
+        {
+          "state": "s3",
+          "elapsed_period": 1,
+          "probability": "0"
+        },
+        {
+          "state": "s4",
+          "elapsed_period": 1,
+          "probability": "1"
+        }
+      ],
+      "reachable_state_count": 2,
+      "solved_state_count": 5,
+      "periods": [
+        {
+          "elapsed_period": 0,
+          "edges": [
+            {
+              "source": "s0",
+              "policy": "XX",
+              "application": "AA",
+              "successor": "s4",
+              "probability": "1"
+            }
+          ],
+          "expected_accounts": {
+            "applications": [
+              "1",
+              "1"
+            ],
+            "admissions": [
+              "1",
+              "1"
+            ],
+            "rejections": [
+              "0",
+              "0"
+            ],
+            "moving_costs": [
+              "1",
+              "1"
+            ],
+            "resident_net_utilities": [
+              "3",
+              "3"
+            ],
+            "resident_discounted_values": [
+              "3",
+              "3"
+            ],
+            "owner_payoffs": [
+              "5",
+              "2"
+            ]
+          }
+        }
+      ],
+      "terminal_states": [
+        {
+          "state": "s4",
+          "probability": "1",
+          "jurisdictions": [
+            1,
+            0
+          ],
+          "liquid_resources": [
+            "1",
+            "1"
+          ],
+          "moving_expenditure": [
+            "1",
+            "1"
+          ],
+          "can_pay_one_more_move": [
+            true,
+            true
+          ]
+        }
+      ],
+      "terminal_location_probabilities": {
+        "00": "0",
+        "01": "0",
+        "10": "1",
+        "11": "0"
+      },
+      "terminal_affordability_probabilities": {
+        "00": "0",
+        "01": "0",
+        "10": "0",
+        "11": "1"
+      },
+      "terminal_same_jurisdiction_probability": "0",
+      "terminal_jurisdiction_one_marginals": [
+        "1",
+        "0"
+      ],
+      "terminal_jurisdiction_one_covariance": "0",
+      "expected_terminal_funds": [
+        "1",
+        "1"
+      ],
+      "expected_accounts": {
+        "applications": [
+          "1",
+          "1"
+        ],
+        "admissions": [
+          "1",
+          "1"
+        ],
+        "rejections": [
+          "0",
+          "0"
+        ],
+        "moving_costs": [
+          "1",
+          "1"
+        ],
+        "resident_net_utilities": [
+          "3",
+          "3"
+        ],
+        "resident_discounted_values": [
+          "3",
+          "3"
+        ],
+        "owner_payoffs": [
+          "5",
+          "2"
+        ]
+      },
+      "moving_expenditure_variances": [
+        "0",
+        "0"
+      ],
+      "moving_expenditure_covariance": "0",
+      "reconciliation": {
+        "resident_objectives": true,
+        "owner_objectives": true,
+        "resident_undiscounted_utilities": true,
+        "moving_costs": true,
+        "final_funds": true,
+        "location_marginals": true,
+        "funds_conserved": true,
+        "applications_resolved": true,
+        "expenditure_from_admissions": true
+      },
+      "interpretation": "Exact forward probability law conditional on one selected finite-horizon equilibrium. State probabilities are unconditional at their own elapsed period, not a distribution pooled across periods.",
+      "limitations": [
+        "Two residents, two jurisdictions, at most four periods, stipulated priorities and quotas, and the existing ordered-pure/otherwise-mixed equilibrium selectors.",
+        "Policy and application probabilities are multiplied conditionally at each public state; terminal resident locations and spending are not presumed independent.",
+        "Terminal affordability means funds cover the stipulated cost of one additional move. It ignores permission, quotas and demand, and does not predict a move beyond the terminal horizon.",
+        "Applications, admissions and rejections are expected event counts, not probabilities of ever experiencing an event. Returns and repeated rejected applications remain possible.",
+        "Location covariance and expenditure risk do not aggregate interpersonal utility or establish fairness, welfare dominance, causality or institutional superiority.",
+        "No empirical data, calibrated uncertainty, full equilibrium correspondence, new Lean theorem or whole-society validation."
+      ],
+      "joint_terminal_distribution": true,
+      "empirical_data_used": false,
+      "complete_dynamic_equilibrium_set": false,
+      "whole_society_validated": false
+    },
+    "indifferent_stay": {
+      "schema": "institutional-lab/bilateral-joint-distribution/v1",
+      "inputs": {
+        "residents": [
+          {
+            "id": "a",
+            "origin": 0,
+            "utility": [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0"
+              ]
+            ],
+            "owner_net_receipts": [
+              "4",
+              "1"
+            ],
+            "moving_cost": "0",
+            "liquid_resources": "0",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 0
+          },
+          {
+            "id": "b",
+            "origin": 0,
+            "utility": [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0"
+              ]
+            ],
+            "owner_net_receipts": [
+              "4",
+              "1"
+            ],
+            "moving_cost": "0",
+            "liquid_resources": "0",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 1
+          }
+        ],
+        "admission_slots": [
+          1,
+          1
+        ],
+        "extraction_gains": [
+          "1",
+          "1"
+        ],
+        "exposures": [
+          "1",
+          "1"
+        ],
+        "policy_biases": [
+          "0",
+          "0"
+        ],
+        "owner_discounts": [
+          "1",
+          "1"
+        ],
+        "horizon": 1,
+        "resident_discount": "1",
+        "application_order": [
+          "SS",
+          "SA",
+          "AS",
+          "AA"
+        ],
+        "equilibrium_order": [
+          "RR",
+          "RX",
+          "XR",
+          "XX"
+        ]
+      },
+      "equilibrium_input_sha256": "36b412a2927a4e7a6269ac9d7401e310b2f5bd8330b442c4ce2ccee5ea8f5642",
+      "resident_order": [
+        "a",
+        "b"
+      ],
+      "root": "s0",
+      "horizon": 1,
+      "state_probabilities": [
+        {
+          "state": "s0",
+          "elapsed_period": 0,
+          "probability": "1"
+        },
+        {
+          "state": "s1",
+          "elapsed_period": 1,
+          "probability": "1"
+        },
+        {
+          "state": "s2",
+          "elapsed_period": 1,
+          "probability": "0"
+        },
+        {
+          "state": "s3",
+          "elapsed_period": 1,
+          "probability": "0"
+        }
+      ],
+      "reachable_state_count": 2,
+      "solved_state_count": 4,
+      "periods": [
+        {
+          "elapsed_period": 0,
+          "edges": [
+            {
+              "source": "s0",
+              "policy": "XX",
+              "application": "SS",
+              "successor": "s1",
+              "probability": "1"
+            }
+          ],
+          "expected_accounts": {
+            "applications": [
+              "0",
+              "0"
+            ],
+            "admissions": [
+              "0",
+              "0"
+            ],
+            "rejections": [
+              "0",
+              "0"
+            ],
+            "moving_costs": [
+              "0",
+              "0"
+            ],
+            "resident_net_utilities": [
+              "0",
+              "0"
+            ],
+            "resident_discounted_values": [
+              "0",
+              "0"
+            ],
+            "owner_payoffs": [
+              "9",
+              "1"
+            ]
+          }
+        }
+      ],
+      "terminal_states": [
+        {
+          "state": "s1",
+          "probability": "1",
+          "jurisdictions": [
+            0,
+            0
+          ],
+          "liquid_resources": [
+            "0",
+            "0"
+          ],
+          "moving_expenditure": [
+            "0",
+            "0"
+          ],
+          "can_pay_one_more_move": [
+            true,
+            true
+          ]
+        }
+      ],
+      "terminal_location_probabilities": {
+        "00": "1",
+        "01": "0",
+        "10": "0",
+        "11": "0"
+      },
+      "terminal_affordability_probabilities": {
+        "00": "0",
+        "01": "0",
+        "10": "0",
+        "11": "1"
+      },
+      "terminal_same_jurisdiction_probability": "1",
+      "terminal_jurisdiction_one_marginals": [
+        "0",
+        "0"
+      ],
+      "terminal_jurisdiction_one_covariance": "0",
+      "expected_terminal_funds": [
+        "0",
+        "0"
+      ],
+      "expected_accounts": {
+        "applications": [
+          "0",
+          "0"
+        ],
+        "admissions": [
+          "0",
+          "0"
+        ],
+        "rejections": [
+          "0",
+          "0"
+        ],
+        "moving_costs": [
+          "0",
+          "0"
+        ],
+        "resident_net_utilities": [
+          "0",
+          "0"
+        ],
+        "resident_discounted_values": [
+          "0",
+          "0"
+        ],
+        "owner_payoffs": [
+          "9",
+          "1"
+        ]
+      },
+      "moving_expenditure_variances": [
+        "0",
+        "0"
+      ],
+      "moving_expenditure_covariance": "0",
+      "reconciliation": {
+        "resident_objectives": true,
+        "owner_objectives": true,
+        "resident_undiscounted_utilities": true,
+        "moving_costs": true,
+        "final_funds": true,
+        "location_marginals": true,
+        "funds_conserved": true,
+        "applications_resolved": true,
+        "expenditure_from_admissions": true
+      },
+      "interpretation": "Exact forward probability law conditional on one selected finite-horizon equilibrium. State probabilities are unconditional at their own elapsed period, not a distribution pooled across periods.",
+      "limitations": [
+        "Two residents, two jurisdictions, at most four periods, stipulated priorities and quotas, and the existing ordered-pure/otherwise-mixed equilibrium selectors.",
+        "Policy and application probabilities are multiplied conditionally at each public state; terminal resident locations and spending are not presumed independent.",
+        "Terminal affordability means funds cover the stipulated cost of one additional move. It ignores permission, quotas and demand, and does not predict a move beyond the terminal horizon.",
+        "Applications, admissions and rejections are expected event counts, not probabilities of ever experiencing an event. Returns and repeated rejected applications remain possible.",
+        "Location covariance and expenditure risk do not aggregate interpersonal utility or establish fairness, welfare dominance, causality or institutional superiority.",
+        "No empirical data, calibrated uncertainty, full equilibrium correspondence, new Lean theorem or whole-society validation."
+      ],
+      "joint_terminal_distribution": true,
+      "empirical_data_used": false,
+      "complete_dynamic_equilibrium_set": false,
+      "whole_society_validated": false
+    },
+    "indifferent_apply": {
+      "schema": "institutional-lab/bilateral-joint-distribution/v1",
+      "inputs": {
+        "residents": [
+          {
+            "id": "a",
+            "origin": 0,
+            "utility": [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0"
+              ]
+            ],
+            "owner_net_receipts": [
+              "4",
+              "1"
+            ],
+            "moving_cost": "0",
+            "liquid_resources": "0",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 0
+          },
+          {
+            "id": "b",
+            "origin": 0,
+            "utility": [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0"
+              ]
+            ],
+            "owner_net_receipts": [
+              "4",
+              "1"
+            ],
+            "moving_cost": "0",
+            "liquid_resources": "0",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 1
+          }
+        ],
+        "admission_slots": [
+          1,
+          1
+        ],
+        "extraction_gains": [
+          "1",
+          "1"
+        ],
+        "exposures": [
+          "1",
+          "1"
+        ],
+        "policy_biases": [
+          "0",
+          "0"
+        ],
+        "owner_discounts": [
+          "1",
+          "1"
+        ],
+        "horizon": 1,
+        "resident_discount": "1",
+        "application_order": [
+          "AA",
+          "AS",
+          "SA",
+          "SS"
+        ],
+        "equilibrium_order": [
+          "RR",
+          "RX",
+          "XR",
+          "XX"
+        ]
+      },
+      "equilibrium_input_sha256": "be917bed4d22e47397a58a433e6dbfced662fe7a87bad1cc3a5a47c5c71c3e02",
+      "resident_order": [
+        "a",
+        "b"
+      ],
+      "root": "s0",
+      "horizon": 1,
+      "state_probabilities": [
+        {
+          "state": "s0",
+          "elapsed_period": 0,
+          "probability": "1"
+        },
+        {
+          "state": "s1",
+          "elapsed_period": 1,
+          "probability": "0"
+        },
+        {
+          "state": "s2",
+          "elapsed_period": 1,
+          "probability": "0"
+        },
+        {
+          "state": "s3",
+          "elapsed_period": 1,
+          "probability": "1"
+        }
+      ],
+      "reachable_state_count": 2,
+      "solved_state_count": 4,
+      "periods": [
+        {
+          "elapsed_period": 0,
+          "edges": [
+            {
+              "source": "s0",
+              "policy": "XX",
+              "application": "AA",
+              "successor": "s3",
+              "probability": "1"
+            }
+          ],
+          "expected_accounts": {
+            "applications": [
+              "1",
+              "1"
+            ],
+            "admissions": [
+              "1",
+              "0"
+            ],
+            "rejections": [
+              "0",
+              "1"
+            ],
+            "moving_costs": [
+              "0",
+              "0"
+            ],
+            "resident_net_utilities": [
+              "0",
+              "0"
+            ],
+            "resident_discounted_values": [
+              "0",
+              "0"
+            ],
+            "owner_payoffs": [
+              "5",
+              "2"
+            ]
+          }
+        }
+      ],
+      "terminal_states": [
+        {
+          "state": "s3",
+          "probability": "1",
+          "jurisdictions": [
+            1,
+            0
+          ],
+          "liquid_resources": [
+            "0",
+            "0"
+          ],
+          "moving_expenditure": [
+            "0",
+            "0"
+          ],
+          "can_pay_one_more_move": [
+            true,
+            true
+          ]
+        }
+      ],
+      "terminal_location_probabilities": {
+        "00": "0",
+        "01": "0",
+        "10": "1",
+        "11": "0"
+      },
+      "terminal_affordability_probabilities": {
+        "00": "0",
+        "01": "0",
+        "10": "0",
+        "11": "1"
+      },
+      "terminal_same_jurisdiction_probability": "0",
+      "terminal_jurisdiction_one_marginals": [
+        "1",
+        "0"
+      ],
+      "terminal_jurisdiction_one_covariance": "0",
+      "expected_terminal_funds": [
+        "0",
+        "0"
+      ],
+      "expected_accounts": {
+        "applications": [
+          "1",
+          "1"
+        ],
+        "admissions": [
+          "1",
+          "0"
+        ],
+        "rejections": [
+          "0",
+          "1"
+        ],
+        "moving_costs": [
+          "0",
+          "0"
+        ],
+        "resident_net_utilities": [
+          "0",
+          "0"
+        ],
+        "resident_discounted_values": [
+          "0",
+          "0"
+        ],
+        "owner_payoffs": [
+          "5",
+          "2"
+        ]
+      },
+      "moving_expenditure_variances": [
+        "0",
+        "0"
+      ],
+      "moving_expenditure_covariance": "0",
+      "reconciliation": {
+        "resident_objectives": true,
+        "owner_objectives": true,
+        "resident_undiscounted_utilities": true,
+        "moving_costs": true,
+        "final_funds": true,
+        "location_marginals": true,
+        "funds_conserved": true,
+        "applications_resolved": true,
+        "expenditure_from_admissions": true
+      },
+      "interpretation": "Exact forward probability law conditional on one selected finite-horizon equilibrium. State probabilities are unconditional at their own elapsed period, not a distribution pooled across periods.",
+      "limitations": [
+        "Two residents, two jurisdictions, at most four periods, stipulated priorities and quotas, and the existing ordered-pure/otherwise-mixed equilibrium selectors.",
+        "Policy and application probabilities are multiplied conditionally at each public state; terminal resident locations and spending are not presumed independent.",
+        "Terminal affordability means funds cover the stipulated cost of one additional move. It ignores permission, quotas and demand, and does not predict a move beyond the terminal horizon.",
+        "Applications, admissions and rejections are expected event counts, not probabilities of ever experiencing an event. Returns and repeated rejected applications remain possible.",
+        "Location covariance and expenditure risk do not aggregate interpersonal utility or establish fairness, welfare dominance, causality or institutional superiority.",
+        "No empirical data, calibrated uncertainty, full equilibrium correspondence, new Lean theorem or whole-society validation."
+      ],
+      "joint_terminal_distribution": true,
+      "empirical_data_used": false,
+      "complete_dynamic_equilibrium_set": false,
+      "whole_society_validated": false
+    },
+    "closed_admission": {
+      "schema": "institutional-lab/bilateral-joint-distribution/v1",
+      "inputs": {
+        "residents": [
+          {
+            "id": "a",
+            "origin": 0,
+            "utility": [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "4",
+                "4"
+              ]
+            ],
+            "owner_net_receipts": [
+              "4",
+              "1"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "2",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 0
+          },
+          {
+            "id": "b",
+            "origin": 0,
+            "utility": [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "4",
+                "4"
+              ]
+            ],
+            "owner_net_receipts": [
+              "4",
+              "1"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "2",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 1
+          }
+        ],
+        "admission_slots": [
+          0,
+          0
+        ],
+        "extraction_gains": [
+          "1",
+          "1"
+        ],
+        "exposures": [
+          "1",
+          "1"
+        ],
+        "policy_biases": [
+          "0",
+          "0"
+        ],
+        "owner_discounts": [
+          "1",
+          "1"
+        ],
+        "horizon": 2,
+        "resident_discount": "1",
+        "application_order": [
+          "SS",
+          "SA",
+          "AS",
+          "AA"
+        ],
+        "equilibrium_order": [
+          "RR",
+          "RX",
+          "XR",
+          "XX"
+        ]
+      },
+      "equilibrium_input_sha256": "bcf03183b9ecbe81278315d04b2b8d1177247c889bb7ee8fa747ef0fdf820970",
+      "resident_order": [
+        "a",
+        "b"
+      ],
+      "root": "s0",
+      "horizon": 2,
+      "state_probabilities": [
+        {
+          "state": "s0",
+          "elapsed_period": 0,
+          "probability": "1"
+        },
+        {
+          "state": "s1",
+          "elapsed_period": 1,
+          "probability": "1"
+        },
+        {
+          "state": "s2",
+          "elapsed_period": 2,
+          "probability": "1"
+        }
+      ],
+      "reachable_state_count": 3,
+      "solved_state_count": 3,
+      "periods": [
+        {
+          "elapsed_period": 0,
+          "edges": [
+            {
+              "source": "s0",
+              "policy": "XX",
+              "application": "SS",
+              "successor": "s1",
+              "probability": "1"
+            }
+          ],
+          "expected_accounts": {
+            "applications": [
+              "0",
+              "0"
+            ],
+            "admissions": [
+              "0",
+              "0"
+            ],
+            "rejections": [
+              "0",
+              "0"
+            ],
+            "moving_costs": [
+              "0",
+              "0"
+            ],
+            "resident_net_utilities": [
+              "0",
+              "0"
+            ],
+            "resident_discounted_values": [
+              "0",
+              "0"
+            ],
+            "owner_payoffs": [
+              "9",
+              "1"
+            ]
+          }
+        },
+        {
+          "elapsed_period": 1,
+          "edges": [
+            {
+              "source": "s1",
+              "policy": "XX",
+              "application": "SS",
+              "successor": "s2",
+              "probability": "1"
+            }
+          ],
+          "expected_accounts": {
+            "applications": [
+              "0",
+              "0"
+            ],
+            "admissions": [
+              "0",
+              "0"
+            ],
+            "rejections": [
+              "0",
+              "0"
+            ],
+            "moving_costs": [
+              "0",
+              "0"
+            ],
+            "resident_net_utilities": [
+              "0",
+              "0"
+            ],
+            "resident_discounted_values": [
+              "0",
+              "0"
+            ],
+            "owner_payoffs": [
+              "9",
+              "1"
+            ]
+          }
+        }
+      ],
+      "terminal_states": [
+        {
+          "state": "s2",
+          "probability": "1",
+          "jurisdictions": [
+            0,
+            0
+          ],
+          "liquid_resources": [
+            "2",
+            "2"
+          ],
+          "moving_expenditure": [
+            "0",
+            "0"
+          ],
+          "can_pay_one_more_move": [
+            true,
+            true
+          ]
+        }
+      ],
+      "terminal_location_probabilities": {
+        "00": "1",
+        "01": "0",
+        "10": "0",
+        "11": "0"
+      },
+      "terminal_affordability_probabilities": {
+        "00": "0",
+        "01": "0",
+        "10": "0",
+        "11": "1"
+      },
+      "terminal_same_jurisdiction_probability": "1",
+      "terminal_jurisdiction_one_marginals": [
+        "0",
+        "0"
+      ],
+      "terminal_jurisdiction_one_covariance": "0",
+      "expected_terminal_funds": [
+        "2",
+        "2"
+      ],
+      "expected_accounts": {
+        "applications": [
+          "0",
+          "0"
+        ],
+        "admissions": [
+          "0",
+          "0"
+        ],
+        "rejections": [
+          "0",
+          "0"
+        ],
+        "moving_costs": [
+          "0",
+          "0"
+        ],
+        "resident_net_utilities": [
+          "0",
+          "0"
+        ],
+        "resident_discounted_values": [
+          "0",
+          "0"
+        ],
+        "owner_payoffs": [
+          "18",
+          "2"
+        ]
+      },
+      "moving_expenditure_variances": [
+        "0",
+        "0"
+      ],
+      "moving_expenditure_covariance": "0",
+      "reconciliation": {
+        "resident_objectives": true,
+        "owner_objectives": true,
+        "resident_undiscounted_utilities": true,
+        "moving_costs": true,
+        "final_funds": true,
+        "location_marginals": true,
+        "funds_conserved": true,
+        "applications_resolved": true,
+        "expenditure_from_admissions": true
+      },
+      "interpretation": "Exact forward probability law conditional on one selected finite-horizon equilibrium. State probabilities are unconditional at their own elapsed period, not a distribution pooled across periods.",
+      "limitations": [
+        "Two residents, two jurisdictions, at most four periods, stipulated priorities and quotas, and the existing ordered-pure/otherwise-mixed equilibrium selectors.",
+        "Policy and application probabilities are multiplied conditionally at each public state; terminal resident locations and spending are not presumed independent.",
+        "Terminal affordability means funds cover the stipulated cost of one additional move. It ignores permission, quotas and demand, and does not predict a move beyond the terminal horizon.",
+        "Applications, admissions and rejections are expected event counts, not probabilities of ever experiencing an event. Returns and repeated rejected applications remain possible.",
+        "Location covariance and expenditure risk do not aggregate interpersonal utility or establish fairness, welfare dominance, causality or institutional superiority.",
+        "No empirical data, calibrated uncertainty, full equilibrium correspondence, new Lean theorem or whole-society validation."
+      ],
+      "joint_terminal_distribution": true,
+      "empirical_data_used": false,
+      "complete_dynamic_equilibrium_set": false,
+      "whole_society_validated": false
+    },
+    "signed_discounted_accounts": {
+      "schema": "institutional-lab/bilateral-joint-distribution/v1",
+      "inputs": {
+        "residents": [
+          {
+            "id": "a",
+            "origin": 0,
+            "utility": [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "4",
+                "4"
+              ]
+            ],
+            "owner_net_receipts": [
+              "-2",
+              "3"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "2",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 0
+          },
+          {
+            "id": "b",
+            "origin": 0,
+            "utility": [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "4",
+                "4"
+              ]
+            ],
+            "owner_net_receipts": [
+              "-2",
+              "3"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "2",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 1
+          }
+        ],
+        "admission_slots": [
+          1,
+          1
+        ],
+        "extraction_gains": [
+          "1",
+          "1"
+        ],
+        "exposures": [
+          "1/2",
+          "0"
+        ],
+        "policy_biases": [
+          "-1",
+          "2"
+        ],
+        "owner_discounts": [
+          "1/2",
+          "0"
+        ],
+        "horizon": 2,
+        "resident_discount": "2/3",
+        "application_order": [
+          "SS",
+          "SA",
+          "AS",
+          "AA"
+        ],
+        "equilibrium_order": [
+          "RR",
+          "RX",
+          "XR",
+          "XX"
+        ]
+      },
+      "equilibrium_input_sha256": "13be860dc109ccb12af7dafd13b602b4241c6c42545f583a8441a8cdf7c5ac30",
+      "resident_order": [
+        "a",
+        "b"
+      ],
+      "root": "s0",
+      "horizon": 2,
+      "state_probabilities": [
+        {
+          "state": "s0",
+          "elapsed_period": 0,
+          "probability": "1"
+        },
+        {
+          "state": "s1",
+          "elapsed_period": 1,
+          "probability": "0"
+        },
+        {
+          "state": "s2",
+          "elapsed_period": 2,
+          "probability": "0"
+        },
+        {
+          "state": "s3",
+          "elapsed_period": 2,
+          "probability": "0"
+        },
+        {
+          "state": "s4",
+          "elapsed_period": 2,
+          "probability": "0"
+        },
+        {
+          "state": "s5",
+          "elapsed_period": 1,
+          "probability": "0"
+        },
+        {
+          "state": "s6",
+          "elapsed_period": 2,
+          "probability": "0"
+        },
+        {
+          "state": "s7",
+          "elapsed_period": 2,
+          "probability": "1"
+        },
+        {
+          "state": "s8",
+          "elapsed_period": 2,
+          "probability": "0"
+        },
+        {
+          "state": "s9",
+          "elapsed_period": 1,
+          "probability": "1"
+        },
+        {
+          "state": "s10",
+          "elapsed_period": 2,
+          "probability": "0"
+        },
+        {
+          "state": "s11",
+          "elapsed_period": 2,
+          "probability": "0"
+        }
+      ],
+      "reachable_state_count": 3,
+      "solved_state_count": 12,
+      "periods": [
+        {
+          "elapsed_period": 0,
+          "edges": [
+            {
+              "source": "s0",
+              "policy": "RX",
+              "application": "AS",
+              "successor": "s9",
+              "probability": "1"
+            }
+          ],
+          "expected_accounts": {
+            "applications": [
+              "1",
+              "0"
+            ],
+            "admissions": [
+              "1",
+              "0"
+            ],
+            "rejections": [
+              "0",
+              "0"
+            ],
+            "moving_costs": [
+              "1",
+              "0"
+            ],
+            "resident_net_utilities": [
+              "3",
+              "0"
+            ],
+            "resident_discounted_values": [
+              "3",
+              "0"
+            ],
+            "owner_payoffs": [
+              "-1",
+              "2"
+            ]
+          }
+        },
+        {
+          "elapsed_period": 1,
+          "edges": [
+            {
+              "source": "s9",
+              "policy": "RX",
+              "application": "SA",
+              "successor": "s7",
+              "probability": "1"
+            }
+          ],
+          "expected_accounts": {
+            "applications": [
+              "0",
+              "1"
+            ],
+            "admissions": [
+              "0",
+              "1"
+            ],
+            "rejections": [
+              "0",
+              "0"
+            ],
+            "moving_costs": [
+              "0",
+              "1"
+            ],
+            "resident_net_utilities": [
+              "4",
+              "3"
+            ],
+            "resident_discounted_values": [
+              "8/3",
+              "2"
+            ],
+            "owner_payoffs": [
+              "0",
+              "0"
+            ]
+          }
+        }
+      ],
+      "terminal_states": [
+        {
+          "state": "s7",
+          "probability": "1",
+          "jurisdictions": [
+            1,
+            1
+          ],
+          "liquid_resources": [
+            "1",
+            "1"
+          ],
+          "moving_expenditure": [
+            "1",
+            "1"
+          ],
+          "can_pay_one_more_move": [
+            true,
+            true
+          ]
+        }
+      ],
+      "terminal_location_probabilities": {
+        "00": "0",
+        "01": "0",
+        "10": "0",
+        "11": "1"
+      },
+      "terminal_affordability_probabilities": {
+        "00": "0",
+        "01": "0",
+        "10": "0",
+        "11": "1"
+      },
+      "terminal_same_jurisdiction_probability": "1",
+      "terminal_jurisdiction_one_marginals": [
+        "1",
+        "1"
+      ],
+      "terminal_jurisdiction_one_covariance": "0",
+      "expected_terminal_funds": [
+        "1",
+        "1"
+      ],
+      "expected_accounts": {
+        "applications": [
+          "1",
+          "1"
+        ],
+        "admissions": [
+          "1",
+          "1"
+        ],
+        "rejections": [
+          "0",
+          "0"
+        ],
+        "moving_costs": [
+          "1",
+          "1"
+        ],
+        "resident_net_utilities": [
+          "7",
+          "3"
+        ],
+        "resident_discounted_values": [
+          "17/3",
+          "2"
+        ],
+        "owner_payoffs": [
+          "-1",
+          "2"
+        ]
+      },
+      "moving_expenditure_variances": [
+        "0",
+        "0"
+      ],
+      "moving_expenditure_covariance": "0",
+      "reconciliation": {
+        "resident_objectives": true,
+        "owner_objectives": true,
+        "resident_undiscounted_utilities": true,
+        "moving_costs": true,
+        "final_funds": true,
+        "location_marginals": true,
+        "funds_conserved": true,
+        "applications_resolved": true,
+        "expenditure_from_admissions": true
+      },
+      "interpretation": "Exact forward probability law conditional on one selected finite-horizon equilibrium. State probabilities are unconditional at their own elapsed period, not a distribution pooled across periods.",
+      "limitations": [
+        "Two residents, two jurisdictions, at most four periods, stipulated priorities and quotas, and the existing ordered-pure/otherwise-mixed equilibrium selectors.",
+        "Policy and application probabilities are multiplied conditionally at each public state; terminal resident locations and spending are not presumed independent.",
+        "Terminal affordability means funds cover the stipulated cost of one additional move. It ignores permission, quotas and demand, and does not predict a move beyond the terminal horizon.",
+        "Applications, admissions and rejections are expected event counts, not probabilities of ever experiencing an event. Returns and repeated rejected applications remain possible.",
+        "Location covariance and expenditure risk do not aggregate interpersonal utility or establish fairness, welfare dominance, causality or institutional superiority.",
+        "No empirical data, calibrated uncertainty, full equilibrium correspondence, new Lean theorem or whole-society validation."
+      ],
+      "joint_terminal_distribution": true,
+      "empirical_data_used": false,
+      "complete_dynamic_equilibrium_set": false,
+      "whole_society_validated": false
+    },
+    "zero_horizon": {
+      "schema": "institutional-lab/bilateral-joint-distribution/v1",
+      "inputs": {
+        "residents": [
+          {
+            "id": "a",
+            "origin": 0,
+            "utility": [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "4",
+                "4"
+              ]
+            ],
+            "owner_net_receipts": [
+              "4",
+              "1"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "2",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 0
+          },
+          {
+            "id": "b",
+            "origin": 0,
+            "utility": [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "4",
+                "4"
+              ]
+            ],
+            "owner_net_receipts": [
+              "4",
+              "1"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "2",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 1
+          }
+        ],
+        "admission_slots": [
+          1,
+          1
+        ],
+        "extraction_gains": [
+          "1",
+          "1"
+        ],
+        "exposures": [
+          "1",
+          "1"
+        ],
+        "policy_biases": [
+          "0",
+          "0"
+        ],
+        "owner_discounts": [
+          "1",
+          "1"
+        ],
+        "horizon": 0,
+        "resident_discount": "1",
+        "application_order": [
+          "SS",
+          "SA",
+          "AS",
+          "AA"
+        ],
+        "equilibrium_order": [
+          "RR",
+          "RX",
+          "XR",
+          "XX"
+        ]
+      },
+      "equilibrium_input_sha256": "f85ae9007a70f2b63e5648fe4414165305d7c3a79a0ec0bef72f36b9e78bb550",
+      "resident_order": [
+        "a",
+        "b"
+      ],
+      "root": "s0",
+      "horizon": 0,
+      "state_probabilities": [
+        {
+          "state": "s0",
+          "elapsed_period": 0,
+          "probability": "1"
+        }
+      ],
+      "reachable_state_count": 1,
+      "solved_state_count": 1,
+      "periods": [],
+      "terminal_states": [
+        {
+          "state": "s0",
+          "probability": "1",
+          "jurisdictions": [
+            0,
+            0
+          ],
+          "liquid_resources": [
+            "2",
+            "2"
+          ],
+          "moving_expenditure": [
+            "0",
+            "0"
+          ],
+          "can_pay_one_more_move": [
+            true,
+            true
+          ]
+        }
+      ],
+      "terminal_location_probabilities": {
+        "00": "1",
+        "01": "0",
+        "10": "0",
+        "11": "0"
+      },
+      "terminal_affordability_probabilities": {
+        "00": "0",
+        "01": "0",
+        "10": "0",
+        "11": "1"
+      },
+      "terminal_same_jurisdiction_probability": "1",
+      "terminal_jurisdiction_one_marginals": [
+        "0",
+        "0"
+      ],
+      "terminal_jurisdiction_one_covariance": "0",
+      "expected_terminal_funds": [
+        "2",
+        "2"
+      ],
+      "expected_accounts": {
+        "applications": [
+          "0",
+          "0"
+        ],
+        "admissions": [
+          "0",
+          "0"
+        ],
+        "rejections": [
+          "0",
+          "0"
+        ],
+        "moving_costs": [
+          "0",
+          "0"
+        ],
+        "resident_net_utilities": [
+          "0",
+          "0"
+        ],
+        "resident_discounted_values": [
+          "0",
+          "0"
+        ],
+        "owner_payoffs": [
+          "0",
+          "0"
+        ]
+      },
+      "moving_expenditure_variances": [
+        "0",
+        "0"
+      ],
+      "moving_expenditure_covariance": "0",
+      "reconciliation": {
+        "resident_objectives": true,
+        "owner_objectives": true,
+        "resident_undiscounted_utilities": true,
+        "moving_costs": true,
+        "final_funds": true,
+        "location_marginals": true,
+        "funds_conserved": true,
+        "applications_resolved": true,
+        "expenditure_from_admissions": true
+      },
+      "interpretation": "Exact forward probability law conditional on one selected finite-horizon equilibrium. State probabilities are unconditional at their own elapsed period, not a distribution pooled across periods.",
+      "limitations": [
+        "Two residents, two jurisdictions, at most four periods, stipulated priorities and quotas, and the existing ordered-pure/otherwise-mixed equilibrium selectors.",
+        "Policy and application probabilities are multiplied conditionally at each public state; terminal resident locations and spending are not presumed independent.",
+        "Terminal affordability means funds cover the stipulated cost of one additional move. It ignores permission, quotas and demand, and does not predict a move beyond the terminal horizon.",
+        "Applications, admissions and rejections are expected event counts, not probabilities of ever experiencing an event. Returns and repeated rejected applications remain possible.",
+        "Location covariance and expenditure risk do not aggregate interpersonal utility or establish fairness, welfare dominance, causality or institutional superiority.",
+        "No empirical data, calibrated uncertainty, full equilibrium correspondence, new Lean theorem or whole-society validation."
+      ],
+      "joint_terminal_distribution": true,
+      "empirical_data_used": false,
+      "complete_dynamic_equilibrium_set": false,
+      "whole_society_validated": false
+    },
+    "negative_location_dependence": {
+      "schema": "institutional-lab/bilateral-joint-distribution/v1",
+      "inputs": {
+        "residents": [
+          {
+            "id": "a",
+            "origin": 1,
+            "utility": [
+              [
+                "5",
+                "0"
+              ],
+              [
+                "2",
+                "0"
+              ]
+            ],
+            "owner_net_receipts": [
+              "5",
+              "4"
+            ],
+            "moving_cost": "0",
+            "liquid_resources": "4",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 0
+          },
+          {
+            "id": "b",
+            "origin": 0,
+            "utility": [
+              [
+                "3",
+                "0"
+              ],
+              [
+                "6",
+                "2"
+              ]
+            ],
+            "owner_net_receipts": [
+              "2",
+              "-1"
+            ],
+            "moving_cost": "2",
+            "liquid_resources": "4",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 1
+          }
+        ],
+        "admission_slots": [
+          1,
+          1
+        ],
+        "extraction_gains": [
+          "2",
+          "1"
+        ],
+        "exposures": [
+          "1",
+          "1"
+        ],
+        "policy_biases": [
+          "0",
+          "0"
+        ],
+        "owner_discounts": [
+          "1",
+          "1"
+        ],
+        "horizon": 3,
+        "resident_discount": "1",
+        "application_order": [
+          "SS",
+          "SA",
+          "AS",
+          "AA"
+        ],
+        "equilibrium_order": [
+          "RR",
+          "RX",
+          "XR",
+          "XX"
+        ]
+      },
+      "equilibrium_input_sha256": "c014a2a6620bb31f59387f1ec71389db266cf94c68a14865ebf8ae2cae959e5f",
+      "resident_order": [
+        "a",
+        "b"
+      ],
+      "root": "s0",
+      "horizon": 3,
+      "state_probabilities": [
+        {
+          "state": "s0",
+          "elapsed_period": 0,
+          "probability": "1"
+        },
+        {
+          "state": "s1",
+          "elapsed_period": 1,
+          "probability": "0"
+        },
+        {
+          "state": "s2",
+          "elapsed_period": 2,
+          "probability": "0"
+        },
+        {
+          "state": "s3",
+          "elapsed_period": 3,
+          "probability": "4/15"
+        },
+        {
+          "state": "s4",
+          "elapsed_period": 3,
+          "probability": "0"
+        },
+        {
+          "state": "s5",
+          "elapsed_period": 3,
+          "probability": "1/3"
+        },
+        {
+          "state": "s6",
+          "elapsed_period": 3,
+          "probability": "2/5"
+        },
+        {
+          "state": "s7",
+          "elapsed_period": 2,
+          "probability": "0"
+        },
+        {
+          "state": "s8",
+          "elapsed_period": 3,
+          "probability": "0"
+        },
+        {
+          "state": "s9",
+          "elapsed_period": 2,
+          "probability": "1"
+        },
+        {
+          "state": "s10",
+          "elapsed_period": 2,
+          "probability": "0"
+        },
+        {
+          "state": "s11",
+          "elapsed_period": 3,
+          "probability": "0"
+        },
+        {
+          "state": "s12",
+          "elapsed_period": 1,
+          "probability": "0"
+        },
+        {
+          "state": "s13",
+          "elapsed_period": 2,
+          "probability": "0"
+        },
+        {
+          "state": "s14",
+          "elapsed_period": 1,
+          "probability": "1"
+        },
+        {
+          "state": "s15",
+          "elapsed_period": 1,
+          "probability": "0"
+        },
+        {
+          "state": "s16",
+          "elapsed_period": 2,
+          "probability": "0"
+        }
+      ],
+      "reachable_state_count": 6,
+      "solved_state_count": 17,
+      "periods": [
+        {
+          "elapsed_period": 0,
+          "edges": [
+            {
+              "source": "s0",
+              "policy": "RX",
+              "application": "AS",
+              "successor": "s14",
+              "probability": "1"
+            }
+          ],
+          "expected_accounts": {
+            "applications": [
+              "1",
+              "0"
+            ],
+            "admissions": [
+              "1",
+              "0"
+            ],
+            "rejections": [
+              "0",
+              "0"
+            ],
+            "moving_costs": [
+              "0",
+              "0"
+            ],
+            "resident_net_utilities": [
+              "5",
+              "3"
+            ],
+            "resident_discounted_values": [
+              "5",
+              "3"
+            ],
+            "owner_payoffs": [
+              "7",
+              "1"
+            ]
+          }
+        },
+        {
+          "elapsed_period": 1,
+          "edges": [
+            {
+              "source": "s14",
+              "policy": "RX",
+              "application": "SS",
+              "successor": "s9",
+              "probability": "1"
+            }
+          ],
+          "expected_accounts": {
+            "applications": [
+              "0",
+              "0"
+            ],
+            "admissions": [
+              "0",
+              "0"
+            ],
+            "rejections": [
+              "0",
+              "0"
+            ],
+            "moving_costs": [
+              "0",
+              "0"
+            ],
+            "resident_net_utilities": [
+              "5",
+              "3"
+            ],
+            "resident_discounted_values": [
+              "5",
+              "3"
+            ],
+            "owner_payoffs": [
+              "7",
+              "1"
+            ]
+          }
+        },
+        {
+          "elapsed_period": 2,
+          "edges": [
+            {
+              "source": "s9",
+              "policy": "RR",
+              "application": "SA",
+              "successor": "s6",
+              "probability": "2/5"
+            },
+            {
+              "source": "s9",
+              "policy": "RX",
+              "application": "SS",
+              "successor": "s5",
+              "probability": "1/5"
+            },
+            {
+              "source": "s9",
+              "policy": "XR",
+              "application": "AS",
+              "successor": "s3",
+              "probability": "4/15"
+            },
+            {
+              "source": "s9",
+              "policy": "XX",
+              "application": "SS",
+              "successor": "s5",
+              "probability": "2/15"
+            }
+          ],
+          "expected_accounts": {
+            "applications": [
+              "4/15",
+              "2/5"
+            ],
+            "admissions": [
+              "4/15",
+              "2/5"
+            ],
+            "rejections": [
+              "0",
+              "0"
+            ],
+            "moving_costs": [
+              "0",
+              "4/5"
+            ],
+            "resident_net_utilities": [
+              "53/15",
+              "11/5"
+            ],
+            "resident_discounted_values": [
+              "53/15",
+              "11/5"
+            ],
+            "owner_payoffs": [
+              "17/3",
+              "1"
+            ]
+          }
+        }
+      ],
+      "terminal_states": [
+        {
+          "state": "s3",
+          "probability": "4/15",
+          "jurisdictions": [
+            1,
+            0
+          ],
+          "liquid_resources": [
+            "4",
+            "4"
+          ],
+          "moving_expenditure": [
+            "0",
+            "0"
+          ],
+          "can_pay_one_more_move": [
+            true,
+            true
+          ]
+        },
+        {
+          "state": "s5",
+          "probability": "1/3",
+          "jurisdictions": [
+            0,
+            0
+          ],
+          "liquid_resources": [
+            "4",
+            "4"
+          ],
+          "moving_expenditure": [
+            "0",
+            "0"
+          ],
+          "can_pay_one_more_move": [
+            true,
+            true
+          ]
+        },
+        {
+          "state": "s6",
+          "probability": "2/5",
+          "jurisdictions": [
+            0,
+            1
+          ],
+          "liquid_resources": [
+            "4",
+            "2"
+          ],
+          "moving_expenditure": [
+            "0",
+            "2"
+          ],
+          "can_pay_one_more_move": [
+            true,
+            true
+          ]
+        }
+      ],
+      "terminal_location_probabilities": {
+        "00": "1/3",
+        "01": "2/5",
+        "10": "4/15",
+        "11": "0"
+      },
+      "terminal_affordability_probabilities": {
+        "00": "0",
+        "01": "0",
+        "10": "0",
+        "11": "1"
+      },
+      "terminal_same_jurisdiction_probability": "1/3",
+      "terminal_jurisdiction_one_marginals": [
+        "4/15",
+        "2/5"
+      ],
+      "terminal_jurisdiction_one_covariance": "-8/75",
+      "expected_terminal_funds": [
+        "4",
+        "16/5"
+      ],
+      "expected_accounts": {
+        "applications": [
+          "19/15",
+          "2/5"
+        ],
+        "admissions": [
+          "19/15",
+          "2/5"
+        ],
+        "rejections": [
+          "0",
+          "0"
+        ],
+        "moving_costs": [
+          "0",
+          "4/5"
+        ],
+        "resident_net_utilities": [
+          "203/15",
+          "41/5"
+        ],
+        "resident_discounted_values": [
+          "203/15",
+          "41/5"
+        ],
+        "owner_payoffs": [
+          "59/3",
+          "3"
+        ]
+      },
+      "moving_expenditure_variances": [
+        "0",
+        "24/25"
+      ],
+      "moving_expenditure_covariance": "0",
+      "reconciliation": {
+        "resident_objectives": true,
+        "owner_objectives": true,
+        "resident_undiscounted_utilities": true,
+        "moving_costs": true,
+        "final_funds": true,
+        "location_marginals": true,
+        "funds_conserved": true,
+        "applications_resolved": true,
+        "expenditure_from_admissions": true
+      },
+      "interpretation": "Exact forward probability law conditional on one selected finite-horizon equilibrium. State probabilities are unconditional at their own elapsed period, not a distribution pooled across periods.",
+      "limitations": [
+        "Two residents, two jurisdictions, at most four periods, stipulated priorities and quotas, and the existing ordered-pure/otherwise-mixed equilibrium selectors.",
+        "Policy and application probabilities are multiplied conditionally at each public state; terminal resident locations and spending are not presumed independent.",
+        "Terminal affordability means funds cover the stipulated cost of one additional move. It ignores permission, quotas and demand, and does not predict a move beyond the terminal horizon.",
+        "Applications, admissions and rejections are expected event counts, not probabilities of ever experiencing an event. Returns and repeated rejected applications remain possible.",
+        "Location covariance and expenditure risk do not aggregate interpersonal utility or establish fairness, welfare dominance, causality or institutional superiority.",
+        "No empirical data, calibrated uncertainty, full equilibrium correspondence, new Lean theorem or whole-society validation."
+      ],
+      "joint_terminal_distribution": true,
+      "empirical_data_used": false,
+      "complete_dynamic_equilibrium_set": false,
+      "whole_society_validated": false
+    },
+    "correlated_moving_expenditure": {
+      "schema": "institutional-lab/bilateral-joint-distribution/v1",
+      "inputs": {
+        "residents": [
+          {
+            "id": "a",
+            "origin": 0,
+            "utility": [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "2",
+                "-1"
+              ]
+            ],
+            "owner_net_receipts": [
+              "4",
+              "0"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "3",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 0
+          },
+          {
+            "id": "b",
+            "origin": 0,
+            "utility": [
+              [
+                "5",
+                "2"
+              ],
+              [
+                "3",
+                "-2"
+              ]
+            ],
+            "owner_net_receipts": [
+              "2",
+              "4"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "3",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 1
+          }
+        ],
+        "admission_slots": [
+          1,
+          1
+        ],
+        "extraction_gains": [
+          "1",
+          "1"
+        ],
+        "exposures": [
+          "1",
+          "1"
+        ],
+        "policy_biases": [
+          "0",
+          "0"
+        ],
+        "owner_discounts": [
+          "1",
+          "1"
+        ],
+        "horizon": 2,
+        "resident_discount": "1",
+        "application_order": [
+          "SS",
+          "SA",
+          "AS",
+          "AA"
+        ],
+        "equilibrium_order": [
+          "RR",
+          "RX",
+          "XR",
+          "XX"
+        ]
+      },
+      "equilibrium_input_sha256": "9227c5ddebaa239a1e786890f08d829f995b249d767d638bf0fbab29dffcc636",
+      "resident_order": [
+        "a",
+        "b"
+      ],
+      "root": "s0",
+      "horizon": 2,
+      "state_probabilities": [
+        {
+          "state": "s0",
+          "elapsed_period": 0,
+          "probability": "1"
+        },
+        {
+          "state": "s1",
+          "elapsed_period": 1,
+          "probability": "19/20"
+        },
+        {
+          "state": "s2",
+          "elapsed_period": 2,
+          "probability": "19/20"
+        },
+        {
+          "state": "s3",
+          "elapsed_period": 2,
+          "probability": "0"
+        },
+        {
+          "state": "s4",
+          "elapsed_period": 2,
+          "probability": "0"
+        },
+        {
+          "state": "s5",
+          "elapsed_period": 1,
+          "probability": "1/20"
+        },
+        {
+          "state": "s6",
+          "elapsed_period": 2,
+          "probability": "1/40"
+        },
+        {
+          "state": "s7",
+          "elapsed_period": 2,
+          "probability": "1/160"
+        },
+        {
+          "state": "s8",
+          "elapsed_period": 2,
+          "probability": "3/160"
+        },
+        {
+          "state": "s9",
+          "elapsed_period": 1,
+          "probability": "0"
+        },
+        {
+          "state": "s10",
+          "elapsed_period": 2,
+          "probability": "0"
+        },
+        {
+          "state": "s11",
+          "elapsed_period": 2,
+          "probability": "0"
+        }
+      ],
+      "reachable_state_count": 7,
+      "solved_state_count": 12,
+      "periods": [
+        {
+          "elapsed_period": 0,
+          "edges": [
+            {
+              "source": "s0",
+              "policy": "RR",
+              "application": "SS",
+              "successor": "s1",
+              "probability": "3/20"
+            },
+            {
+              "source": "s0",
+              "policy": "RX",
+              "application": "SS",
+              "successor": "s1",
+              "probability": "3/5"
+            },
+            {
+              "source": "s0",
+              "policy": "XR",
+              "application": "SA",
+              "successor": "s5",
+              "probability": "1/20"
+            },
+            {
+              "source": "s0",
+              "policy": "XX",
+              "application": "SS",
+              "successor": "s1",
+              "probability": "1/5"
+            }
+          ],
+          "expected_accounts": {
+            "applications": [
+              "0",
+              "1/20"
+            ],
+            "admissions": [
+              "0",
+              "1/20"
+            ],
+            "rejections": [
+              "0",
+              "0"
+            ],
+            "moving_costs": [
+              "0",
+              "1/20"
+            ],
+            "resident_net_utilities": [
+              "0",
+              "17/4"
+            ],
+            "resident_discounted_values": [
+              "0",
+              "17/4"
+            ],
+            "owner_payoffs": [
+              "123/20",
+              "1"
+            ]
+          }
+        },
+        {
+          "elapsed_period": 1,
+          "edges": [
+            {
+              "source": "s1",
+              "policy": "XX",
+              "application": "SS",
+              "successor": "s2",
+              "probability": "19/20"
+            },
+            {
+              "source": "s5",
+              "policy": "RR",
+              "application": "AA",
+              "successor": "s8",
+              "probability": "3/160"
+            },
+            {
+              "source": "s5",
+              "policy": "RX",
+              "application": "SA",
+              "successor": "s6",
+              "probability": "3/160"
+            },
+            {
+              "source": "s5",
+              "policy": "XR",
+              "application": "AS",
+              "successor": "s7",
+              "probability": "1/160"
+            },
+            {
+              "source": "s5",
+              "policy": "XX",
+              "application": "SA",
+              "successor": "s6",
+              "probability": "1/160"
+            }
+          ],
+          "expected_accounts": {
+            "applications": [
+              "1/40",
+              "7/160"
+            ],
+            "admissions": [
+              "1/40",
+              "7/160"
+            ],
+            "rejections": [
+              "0",
+              "0"
+            ],
+            "moving_costs": [
+              "1/40",
+              "7/160"
+            ],
+            "resident_net_utilities": [
+              "1/40",
+              "83/40"
+            ],
+            "resident_discounted_values": [
+              "1/40",
+              "83/40"
+            ],
+            "owner_payoffs": [
+              "137/20",
+              "1"
+            ]
+          }
+        }
+      ],
+      "terminal_states": [
+        {
+          "state": "s2",
+          "probability": "19/20",
+          "jurisdictions": [
+            0,
+            0
+          ],
+          "liquid_resources": [
+            "3",
+            "3"
+          ],
+          "moving_expenditure": [
+            "0",
+            "0"
+          ],
+          "can_pay_one_more_move": [
+            true,
+            true
+          ]
+        },
+        {
+          "state": "s6",
+          "probability": "1/40",
+          "jurisdictions": [
+            0,
+            0
+          ],
+          "liquid_resources": [
+            "3",
+            "1"
+          ],
+          "moving_expenditure": [
+            "0",
+            "2"
+          ],
+          "can_pay_one_more_move": [
+            true,
+            true
+          ]
+        },
+        {
+          "state": "s7",
+          "probability": "1/160",
+          "jurisdictions": [
+            1,
+            1
+          ],
+          "liquid_resources": [
+            "2",
+            "2"
+          ],
+          "moving_expenditure": [
+            "1",
+            "1"
+          ],
+          "can_pay_one_more_move": [
+            true,
+            true
+          ]
+        },
+        {
+          "state": "s8",
+          "probability": "3/160",
+          "jurisdictions": [
+            1,
+            0
+          ],
+          "liquid_resources": [
+            "2",
+            "1"
+          ],
+          "moving_expenditure": [
+            "1",
+            "2"
+          ],
+          "can_pay_one_more_move": [
+            true,
+            true
+          ]
+        }
+      ],
+      "terminal_location_probabilities": {
+        "00": "39/40",
+        "01": "0",
+        "10": "3/160",
+        "11": "1/160"
+      },
+      "terminal_affordability_probabilities": {
+        "00": "0",
+        "01": "0",
+        "10": "0",
+        "11": "1"
+      },
+      "terminal_same_jurisdiction_probability": "157/160",
+      "terminal_jurisdiction_one_marginals": [
+        "1/40",
+        "1/160"
+      ],
+      "terminal_jurisdiction_one_covariance": "39/6400",
+      "expected_terminal_funds": [
+        "119/40",
+        "93/32"
+      ],
+      "expected_accounts": {
+        "applications": [
+          "1/40",
+          "3/32"
+        ],
+        "admissions": [
+          "1/40",
+          "3/32"
+        ],
+        "rejections": [
+          "0",
+          "0"
+        ],
+        "moving_costs": [
+          "1/40",
+          "3/32"
+        ],
+        "resident_net_utilities": [
+          "1/40",
+          "253/40"
+        ],
+        "resident_discounted_values": [
+          "1/40",
+          "253/40"
+        ],
+        "owner_payoffs": [
+          "13",
+          "2"
+        ]
+      },
+      "moving_expenditure_variances": [
+        "39/1600",
+        "883/5120"
+      ],
+      "moving_expenditure_covariance": "53/1280",
+      "reconciliation": {
+        "resident_objectives": true,
+        "owner_objectives": true,
+        "resident_undiscounted_utilities": true,
+        "moving_costs": true,
+        "final_funds": true,
+        "location_marginals": true,
+        "funds_conserved": true,
+        "applications_resolved": true,
+        "expenditure_from_admissions": true
+      },
+      "interpretation": "Exact forward probability law conditional on one selected finite-horizon equilibrium. State probabilities are unconditional at their own elapsed period, not a distribution pooled across periods.",
+      "limitations": [
+        "Two residents, two jurisdictions, at most four periods, stipulated priorities and quotas, and the existing ordered-pure/otherwise-mixed equilibrium selectors.",
+        "Policy and application probabilities are multiplied conditionally at each public state; terminal resident locations and spending are not presumed independent.",
+        "Terminal affordability means funds cover the stipulated cost of one additional move. It ignores permission, quotas and demand, and does not predict a move beyond the terminal horizon.",
+        "Applications, admissions and rejections are expected event counts, not probabilities of ever experiencing an event. Returns and repeated rejected applications remain possible.",
+        "Location covariance and expenditure risk do not aggregate interpersonal utility or establish fairness, welfare dominance, causality or institutional superiority.",
+        "No empirical data, calibrated uncertainty, full equilibrium correspondence, new Lean theorem or whole-society validation."
+      ],
+      "joint_terminal_distribution": true,
+      "empirical_data_used": false,
+      "complete_dynamic_equilibrium_set": false,
+      "whole_society_validated": false
+    },
+    "reachable_resident_mixing": {
+      "schema": "institutional-lab/bilateral-joint-distribution/v1",
+      "inputs": {
+        "residents": [
+          {
+            "id": "a",
+            "origin": 0,
+            "utility": [
+              [
+                "3",
+                "0"
+              ],
+              [
+                "3",
+                "-2"
+              ]
+            ],
+            "owner_net_receipts": [
+              "2",
+              "1"
+            ],
+            "moving_cost": "2",
+            "liquid_resources": "4",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 0
+          },
+          {
+            "id": "b",
+            "origin": 1,
+            "utility": [
+              [
+                "5",
+                "3"
+              ],
+              [
+                "4",
+                "-1"
+              ]
+            ],
+            "owner_net_receipts": [
+              "-2",
+              "-3"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "4",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 1
+          }
+        ],
+        "admission_slots": [
+          1,
+          1
+        ],
+        "extraction_gains": [
+          "1",
+          "0"
+        ],
+        "exposures": [
+          "1",
+          "1"
+        ],
+        "policy_biases": [
+          "0",
+          "0"
+        ],
+        "owner_discounts": [
+          "1",
+          "1"
+        ],
+        "horizon": 3,
+        "resident_discount": "1",
+        "application_order": [
+          "SS",
+          "SA",
+          "AS",
+          "AA"
+        ],
+        "equilibrium_order": [
+          "RR",
+          "RX",
+          "XR",
+          "XX"
+        ]
+      },
+      "equilibrium_input_sha256": "90d879d7c1e6bb8cb4d134bbf3ae063b9d380b4ef5c169f08e531c452f800b4d",
+      "resident_order": [
+        "a",
+        "b"
+      ],
+      "root": "s0",
+      "horizon": 3,
+      "state_probabilities": [
+        {
+          "state": "s0",
+          "elapsed_period": 0,
+          "probability": "1"
+        },
+        {
+          "state": "s1",
+          "elapsed_period": 1,
+          "probability": "1/4"
+        },
+        {
+          "state": "s2",
+          "elapsed_period": 2,
+          "probability": "0"
+        },
+        {
+          "state": "s3",
+          "elapsed_period": 3,
+          "probability": "0"
+        },
+        {
+          "state": "s4",
+          "elapsed_period": 3,
+          "probability": "1/2"
+        },
+        {
+          "state": "s5",
+          "elapsed_period": 3,
+          "probability": "0"
+        },
+        {
+          "state": "s6",
+          "elapsed_period": 3,
+          "probability": "1/2"
+        },
+        {
+          "state": "s7",
+          "elapsed_period": 2,
+          "probability": "1/2"
+        },
+        {
+          "state": "s8",
+          "elapsed_period": 3,
+          "probability": "0"
+        },
+        {
+          "state": "s9",
+          "elapsed_period": 2,
+          "probability": "0"
+        },
+        {
+          "state": "s10",
+          "elapsed_period": 3,
+          "probability": "0"
+        },
+        {
+          "state": "s11",
+          "elapsed_period": 2,
+          "probability": "1/2"
+        },
+        {
+          "state": "s12",
+          "elapsed_period": 3,
+          "probability": "0"
+        },
+        {
+          "state": "s13",
+          "elapsed_period": 3,
+          "probability": "0"
+        },
+        {
+          "state": "s14",
+          "elapsed_period": 3,
+          "probability": "0"
+        },
+        {
+          "state": "s15",
+          "elapsed_period": 1,
+          "probability": "1/4"
+        },
+        {
+          "state": "s16",
+          "elapsed_period": 2,
+          "probability": "0"
+        },
+        {
+          "state": "s17",
+          "elapsed_period": 3,
+          "probability": "0"
+        },
+        {
+          "state": "s18",
+          "elapsed_period": 3,
+          "probability": "0"
+        },
+        {
+          "state": "s19",
+          "elapsed_period": 1,
+          "probability": "1/4"
+        },
+        {
+          "state": "s20",
+          "elapsed_period": 2,
+          "probability": "0"
+        },
+        {
+          "state": "s21",
+          "elapsed_period": 1,
+          "probability": "1/4"
+        },
+        {
+          "state": "s22",
+          "elapsed_period": 2,
+          "probability": "0"
+        },
+        {
+          "state": "s23",
+          "elapsed_period": 2,
+          "probability": "0"
+        },
+        {
+          "state": "s24",
+          "elapsed_period": 2,
+          "probability": "0"
+        },
+        {
+          "state": "s25",
+          "elapsed_period": 3,
+          "probability": "0"
+        }
+      ],
+      "reachable_state_count": 9,
+      "solved_state_count": 26,
+      "periods": [
+        {
+          "elapsed_period": 0,
+          "edges": [
+            {
+              "source": "s0",
+              "policy": "XR",
+              "application": "SS",
+              "successor": "s1",
+              "probability": "1/4"
+            },
+            {
+              "source": "s0",
+              "policy": "XR",
+              "application": "SA",
+              "successor": "s15",
+              "probability": "1/4"
+            },
+            {
+              "source": "s0",
+              "policy": "XR",
+              "application": "AS",
+              "successor": "s19",
+              "probability": "1/4"
+            },
+            {
+              "source": "s0",
+              "policy": "XR",
+              "application": "AA",
+              "successor": "s21",
+              "probability": "1/4"
+            }
+          ],
+          "expected_accounts": {
+            "applications": [
+              "1/2",
+              "1/2"
+            ],
+            "admissions": [
+              "1/2",
+              "1/2"
+            ],
+            "rejections": [
+              "0",
+              "0"
+            ],
+            "moving_costs": [
+              "1",
+              "1/2"
+            ],
+            "resident_net_utilities": [
+              "1/2",
+              "3"
+            ],
+            "resident_discounted_values": [
+              "1/2",
+              "3"
+            ],
+            "owner_payoffs": [
+              "1",
+              "-1"
+            ]
+          }
+        },
+        {
+          "elapsed_period": 1,
+          "edges": [
+            {
+              "source": "s1",
+              "policy": "XX",
+              "application": "SA",
+              "successor": "s7",
+              "probability": "1/4"
+            },
+            {
+              "source": "s15",
+              "policy": "RR",
+              "application": "SS",
+              "successor": "s7",
+              "probability": "1/4"
+            },
+            {
+              "source": "s19",
+              "policy": "XX",
+              "application": "SA",
+              "successor": "s11",
+              "probability": "1/4"
+            },
+            {
+              "source": "s21",
+              "policy": "XR",
+              "application": "SS",
+              "successor": "s11",
+              "probability": "1/4"
+            }
+          ],
+          "expected_accounts": {
+            "applications": [
+              "0",
+              "1/2"
+            ],
+            "admissions": [
+              "0",
+              "1/2"
+            ],
+            "rejections": [
+              "0",
+              "0"
+            ],
+            "moving_costs": [
+              "0",
+              "1/2"
+            ],
+            "resident_net_utilities": [
+              "1",
+              "3"
+            ],
+            "resident_discounted_values": [
+              "1",
+              "3"
+            ],
+            "owner_payoffs": [
+              "-1/4",
+              "1/2"
+            ]
+          }
+        },
+        {
+          "elapsed_period": 2,
+          "edges": [
+            {
+              "source": "s7",
+              "policy": "RR",
+              "application": "SS",
+              "successor": "s4",
+              "probability": "1/2"
+            },
+            {
+              "source": "s11",
+              "policy": "XR",
+              "application": "SS",
+              "successor": "s6",
+              "probability": "1/2"
+            }
+          ],
+          "expected_accounts": {
+            "applications": [
+              "0",
+              "0"
+            ],
+            "admissions": [
+              "0",
+              "0"
+            ],
+            "rejections": [
+              "0",
+              "0"
+            ],
+            "moving_costs": [
+              "0",
+              "0"
+            ],
+            "resident_net_utilities": [
+              "3",
+              "4"
+            ],
+            "resident_discounted_values": [
+              "3",
+              "4"
+            ],
+            "owner_payoffs": [
+              "-1/2",
+              "1/2"
+            ]
+          }
+        }
+      ],
+      "terminal_states": [
+        {
+          "state": "s4",
+          "probability": "1/2",
+          "jurisdictions": [
+            0,
+            0
+          ],
+          "liquid_resources": [
+            "4",
+            "3"
+          ],
+          "moving_expenditure": [
+            "0",
+            "1"
+          ],
+          "can_pay_one_more_move": [
+            true,
+            true
+          ]
+        },
+        {
+          "state": "s6",
+          "probability": "1/2",
+          "jurisdictions": [
+            1,
+            0
+          ],
+          "liquid_resources": [
+            "2",
+            "3"
+          ],
+          "moving_expenditure": [
+            "2",
+            "1"
+          ],
+          "can_pay_one_more_move": [
+            true,
+            true
+          ]
+        }
+      ],
+      "terminal_location_probabilities": {
+        "00": "1/2",
+        "01": "0",
+        "10": "1/2",
+        "11": "0"
+      },
+      "terminal_affordability_probabilities": {
+        "00": "0",
+        "01": "0",
+        "10": "0",
+        "11": "1"
+      },
+      "terminal_same_jurisdiction_probability": "1/2",
+      "terminal_jurisdiction_one_marginals": [
+        "1/2",
+        "0"
+      ],
+      "terminal_jurisdiction_one_covariance": "0",
+      "expected_terminal_funds": [
+        "3",
+        "3"
+      ],
+      "expected_accounts": {
+        "applications": [
+          "1/2",
+          "1"
+        ],
+        "admissions": [
+          "1/2",
+          "1"
+        ],
+        "rejections": [
+          "0",
+          "0"
+        ],
+        "moving_costs": [
+          "1",
+          "1"
+        ],
+        "resident_net_utilities": [
+          "9/2",
+          "10"
+        ],
+        "resident_discounted_values": [
+          "9/2",
+          "10"
+        ],
+        "owner_payoffs": [
+          "1/4",
+          "0"
+        ]
+      },
+      "moving_expenditure_variances": [
+        "1",
+        "0"
+      ],
+      "moving_expenditure_covariance": "0",
+      "reconciliation": {
+        "resident_objectives": true,
+        "owner_objectives": true,
+        "resident_undiscounted_utilities": true,
+        "moving_costs": true,
+        "final_funds": true,
+        "location_marginals": true,
+        "funds_conserved": true,
+        "applications_resolved": true,
+        "expenditure_from_admissions": true
+      },
+      "interpretation": "Exact forward probability law conditional on one selected finite-horizon equilibrium. State probabilities are unconditional at their own elapsed period, not a distribution pooled across periods.",
+      "limitations": [
+        "Two residents, two jurisdictions, at most four periods, stipulated priorities and quotas, and the existing ordered-pure/otherwise-mixed equilibrium selectors.",
+        "Policy and application probabilities are multiplied conditionally at each public state; terminal resident locations and spending are not presumed independent.",
+        "Terminal affordability means funds cover the stipulated cost of one additional move. It ignores permission, quotas and demand, and does not predict a move beyond the terminal horizon.",
+        "Applications, admissions and rejections are expected event counts, not probabilities of ever experiencing an event. Returns and repeated rejected applications remain possible.",
+        "Location covariance and expenditure risk do not aggregate interpersonal utility or establish fairness, welfare dominance, causality or institutional superiority.",
+        "No empirical data, calibrated uncertainty, full equilibrium correspondence, new Lean theorem or whole-society validation."
+      ],
+      "joint_terminal_distribution": true,
+      "empirical_data_used": false,
+      "complete_dynamic_equilibrium_set": false,
+      "whole_society_validated": false
+    }
+  },
+  "empirical_data_used": false,
+  "causal_institutional_ranking_established": false,
+  "complete_dynamic_equilibrium_set": false,
+  "whole_society_validated": false
+}

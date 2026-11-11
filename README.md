@@ -217,6 +217,15 @@ policy equilibrium. This is one selected, bounded four-player equilibrium with
 stipulated priorities, not empirical calibration, a full equilibrium
 correspondence, endogenous admission policy or a new Lean proof.
 
+The opt-in [joint terminal distribution audit](docs/BILATERAL_JOINT_DISTRIBUTION.md)
+now follows that selected equilibrium forward, retaining joint locations and
+moving funds rather than assuming independent resident outcomes. In one
+constructed mixed-policy case, both residents finish together with probability
+one despite each having a nontrivial location marginal. Exact per-person
+application, rejection, spending and payoff accounts reconcile with backward
+induction. These are conditional model risks, not measured migration uncertainty
+or a fairness ranking.
+
 ## Ruler-preference frontier (0.24)
 
 The [exact preference model](docs/RULER_PREFERENCE_FRONTIER.md) extends exit discipline with the decision-maker's financial exposure, separate private/social/competitive benefits and governance penalties. A [Lean module](docs/BIASED_RULER_FORMAL_SCOPE.md) proves conditional thresholds, bounded-preference guarantees, finite-deterrence limits and exit-feedback reversal. These are two-action incentive results, not a proof that every monarchy fails or a full repeated-game equilibrium analysis.
