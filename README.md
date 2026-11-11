@@ -200,6 +200,14 @@ gain later. It retains tied optima and an exact same-person myopic-regret
 comparison. Owners' policies are exogenous here: this does not combine the two
 solvers into a joint owner-resident equilibrium or add empirical calibration.
 
+The bounded [joint policy and migration game](docs/BILATERAL_JOINT_POLICY.md)
+now solves one selected finite-horizon equilibrium of two owners and **exactly
+one** optimizing resident. Resident migration changes future owner incentives;
+all policy and feasible resident deviations are evaluated. This is a constructed
+three-player game, not a multi-household equilibrium, empirical calibration,
+causal ranking or new Lean proof. Explicit resident and owner tie selectors
+remain substantive assumptions.
+
 ## Ruler-preference frontier (0.24)
 
 The [exact preference model](docs/RULER_PREFERENCE_FRONTIER.md) extends exit discipline with the decision-maker's financial exposure, separate private/social/competitive benefits and governance penalties. A [Lean module](docs/BIASED_RULER_FORMAL_SCOPE.md) proves conditional thresholds, bounded-preference guarantees, finite-deterrence limits and exit-feedback reversal. These are two-action incentive results, not a proof that every monarchy fails or a full repeated-game equilibrium analysis.
