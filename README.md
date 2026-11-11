@@ -208,6 +208,15 @@ three-player game, not a multi-household equilibrium, empirical calibration,
 causal ranking or new Lean proof. Explicit resident and owner tie selectors
 remain substantive assumptions.
 
+The [two-resident joint admission game](docs/BILATERAL_JOINT_RESIDENTS.md) now
+allows simultaneous strategic applications under binding quotas. Both owners and
+both residents anticipate future equilibrium behavior. A retained two-period
+example shows a rejected application changing the other resident's incentive to
+accept a current utility loss; removing the quota changes the initial owner
+policy equilibrium. This is one selected, bounded four-player equilibrium with
+stipulated priorities, not empirical calibration, a full equilibrium
+correspondence, endogenous admission policy or a new Lean proof.
+
 ## Ruler-preference frontier (0.24)
 
 The [exact preference model](docs/RULER_PREFERENCE_FRONTIER.md) extends exit discipline with the decision-maker's financial exposure, separate private/social/competitive benefits and governance penalties. A [Lean module](docs/BIASED_RULER_FORMAL_SCOPE.md) proves conditional thresholds, bounded-preference guarantees, finite-deterrence limits and exit-feedback reversal. These are two-action incentive results, not a proof that every monarchy fails or a full repeated-game equilibrium analysis.
