@@ -1,0 +1,5773 @@
+{
+  "schema": "institutional-lab/bilateral-resident-planning-examples/v1",
+  "evaluation_role": "synthetic_conditional_model_examples_no_empirical_inputs",
+  "scenarios": {
+    "preserve_liquidity": {
+      "schema": "institutional-lab/bilateral-resident-planning/v1",
+      "inputs": {
+        "residents": [
+          {
+            "id": "resident_0",
+            "origin": 0,
+            "utility": [
+              [
+                "4",
+                "0"
+              ],
+              [
+                "4",
+                "0"
+              ]
+            ],
+            "owner_net_receipts": [
+              "4",
+              "1"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "1",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 0
+          }
+        ],
+        "policies": [
+          "XR",
+          "RX",
+          "RX"
+        ],
+        "admission_slots": [
+          2,
+          2
+        ],
+        "extraction_gains": [
+          "3",
+          "3"
+        ],
+        "exposures": [
+          "1",
+          "1"
+        ],
+        "policy_biases": [
+          "0",
+          "0"
+        ],
+        "owner_discounts": [
+          "1",
+          "1"
+        ],
+        "resident_discounts": {
+          "resident_0": "1"
+        },
+        "tie_break": "stay"
+      },
+      "input_sha256": "7e3a718627610aaea0f0ff2c7a515d1414fedd873dfe9cf1456b4bd2fcdebf4d",
+      "resident_plans": {
+        "resident_0": {
+          "root": "s0",
+          "nodes": [
+            {
+              "id": "s0",
+              "period": 0,
+              "jurisdiction": 0,
+              "liquid_resources": "1",
+              "actions": {
+                "stay": {
+                  "successor": "s1",
+                  "moving_cost": "0",
+                  "current_net_utility": "0",
+                  "continuation_value": "8",
+                  "value": "8"
+                },
+                "move": {
+                  "successor": "s6",
+                  "moving_cost": "1",
+                  "current_net_utility": "3",
+                  "continuation_value": "0",
+                  "value": "3"
+                }
+              },
+              "optimal_actions": [
+                "stay"
+              ],
+              "selected_action": "stay",
+              "myopic_action": "move",
+              "optimal_value": "8",
+              "myopic_value": "3",
+              "myopic_action_loss": "5"
+            },
+            {
+              "id": "s1",
+              "period": 1,
+              "jurisdiction": 0,
+              "liquid_resources": "1",
+              "actions": {
+                "stay": {
+                  "successor": "s2",
+                  "moving_cost": "0",
+                  "current_net_utility": "4",
+                  "continuation_value": "4",
+                  "value": "8"
+                },
+                "move": {
+                  "successor": "s5",
+                  "moving_cost": "1",
+                  "current_net_utility": "-1",
+                  "continuation_value": "0",
+                  "value": "-1"
+                }
+              },
+              "optimal_actions": [
+                "stay"
+              ],
+              "selected_action": "stay",
+              "myopic_action": "stay",
+              "optimal_value": "8",
+              "myopic_value": "8",
+              "myopic_action_loss": "0"
+            },
+            {
+              "id": "s2",
+              "period": 2,
+              "jurisdiction": 0,
+              "liquid_resources": "1",
+              "actions": {
+                "stay": {
+                  "successor": "s3",
+                  "moving_cost": "0",
+                  "current_net_utility": "4",
+                  "continuation_value": "0",
+                  "value": "4"
+                },
+                "move": {
+                  "successor": "s4",
+                  "moving_cost": "1",
+                  "current_net_utility": "-1",
+                  "continuation_value": "0",
+                  "value": "-1"
+                }
+              },
+              "optimal_actions": [
+                "stay"
+              ],
+              "selected_action": "stay",
+              "myopic_action": "stay",
+              "optimal_value": "4",
+              "myopic_value": "4",
+              "myopic_action_loss": "0"
+            },
+            {
+              "id": "s3",
+              "period": 3,
+              "jurisdiction": 0,
+              "liquid_resources": "1",
+              "optimal_value": "0",
+              "myopic_value": "0"
+            },
+            {
+              "id": "s4",
+              "period": 3,
+              "jurisdiction": 1,
+              "liquid_resources": "0",
+              "optimal_value": "0",
+              "myopic_value": "0"
+            },
+            {
+              "id": "s5",
+              "period": 2,
+              "jurisdiction": 1,
+              "liquid_resources": "0",
+              "actions": {
+                "stay": {
+                  "successor": "s4",
+                  "moving_cost": "0",
+                  "current_net_utility": "0",
+                  "continuation_value": "0",
+                  "value": "0"
+                }
+              },
+              "optimal_actions": [
+                "stay"
+              ],
+              "selected_action": "stay",
+              "myopic_action": "stay",
+              "optimal_value": "0",
+              "myopic_value": "0",
+              "myopic_action_loss": "0"
+            },
+            {
+              "id": "s6",
+              "period": 1,
+              "jurisdiction": 1,
+              "liquid_resources": "0",
+              "actions": {
+                "stay": {
+                  "successor": "s5",
+                  "moving_cost": "0",
+                  "current_net_utility": "0",
+                  "continuation_value": "0",
+                  "value": "0"
+                }
+              },
+              "optimal_actions": [
+                "stay"
+              ],
+              "selected_action": "stay",
+              "myopic_action": "stay",
+              "optimal_value": "0",
+              "myopic_value": "0",
+              "myopic_action_loss": "0"
+            }
+          ],
+          "state_count": 7,
+          "optimal_value": "8",
+          "myopic_value": "3",
+          "myopic_regret": "5"
+        }
+      },
+      "optimal": {
+        "history": [
+          {
+            "period": 1,
+            "policy": "XR",
+            "actions": {
+              "resident_0": "stay"
+            },
+            "final_jurisdiction": {
+              "resident_0": 0
+            },
+            "remaining_liquid_resources": {
+              "resident_0": "1"
+            },
+            "resident_moving_costs": {
+              "resident_0": "0"
+            },
+            "resident_net_utilities": {
+              "resident_0": "0"
+            },
+            "bellman_action_losses": {
+              "resident_0": "0"
+            },
+            "resident_discount_factors": {
+              "resident_0": "1"
+            },
+            "owner_net_receipts": [
+              "4",
+              "0"
+            ],
+            "owner_payoffs": [
+              "7",
+              "0"
+            ],
+            "owner_discount_factors": [
+              "1",
+              "1"
+            ]
+          },
+          {
+            "period": 2,
+            "policy": "RX",
+            "actions": {
+              "resident_0": "stay"
+            },
+            "final_jurisdiction": {
+              "resident_0": 0
+            },
+            "remaining_liquid_resources": {
+              "resident_0": "1"
+            },
+            "resident_moving_costs": {
+              "resident_0": "0"
+            },
+            "resident_net_utilities": {
+              "resident_0": "4"
+            },
+            "bellman_action_losses": {
+              "resident_0": "0"
+            },
+            "resident_discount_factors": {
+              "resident_0": "1"
+            },
+            "owner_net_receipts": [
+              "4",
+              "0"
+            ],
+            "owner_payoffs": [
+              "4",
+              "3"
+            ],
+            "owner_discount_factors": [
+              "1",
+              "1"
+            ]
+          },
+          {
+            "period": 3,
+            "policy": "RX",
+            "actions": {
+              "resident_0": "stay"
+            },
+            "final_jurisdiction": {
+              "resident_0": 0
+            },
+            "remaining_liquid_resources": {
+              "resident_0": "1"
+            },
+            "resident_moving_costs": {
+              "resident_0": "0"
+            },
+            "resident_net_utilities": {
+              "resident_0": "4"
+            },
+            "bellman_action_losses": {
+              "resident_0": "0"
+            },
+            "resident_discount_factors": {
+              "resident_0": "1"
+            },
+            "owner_net_receipts": [
+              "4",
+              "0"
+            ],
+            "owner_payoffs": [
+              "4",
+              "3"
+            ],
+            "owner_discount_factors": [
+              "1",
+              "1"
+            ]
+          }
+        ],
+        "final_jurisdiction": {
+          "resident_0": 0
+        },
+        "final_population": [
+          1,
+          0
+        ],
+        "remaining_liquid_resources": {
+          "resident_0": "1"
+        },
+        "cumulative_moving_costs": {
+          "resident_0": "0"
+        },
+        "cumulative_resident_net_utilities": {
+          "resident_0": "8"
+        },
+        "discounted_resident_net_utilities": {
+          "resident_0": "8"
+        },
+        "discounted_bellman_losses": {
+          "resident_0": "0"
+        },
+        "cumulative_owner_payoffs": [
+          "15",
+          "6"
+        ],
+        "cumulative_discounted_owner_payoffs": [
+          "15",
+          "6"
+        ]
+      },
+      "myopic": {
+        "history": [
+          {
+            "period": 1,
+            "policy": "XR",
+            "actions": {
+              "resident_0": "move"
+            },
+            "final_jurisdiction": {
+              "resident_0": 1
+            },
+            "remaining_liquid_resources": {
+              "resident_0": "0"
+            },
+            "resident_moving_costs": {
+              "resident_0": "1"
+            },
+            "resident_net_utilities": {
+              "resident_0": "3"
+            },
+            "bellman_action_losses": {
+              "resident_0": "5"
+            },
+            "resident_discount_factors": {
+              "resident_0": "1"
+            },
+            "owner_net_receipts": [
+              "0",
+              "1"
+            ],
+            "owner_payoffs": [
+              "3",
+              "1"
+            ],
+            "owner_discount_factors": [
+              "1",
+              "1"
+            ]
+          },
+          {
+            "period": 2,
+            "policy": "RX",
+            "actions": {
+              "resident_0": "stay"
+            },
+            "final_jurisdiction": {
+              "resident_0": 1
+            },
+            "remaining_liquid_resources": {
+              "resident_0": "0"
+            },
+            "resident_moving_costs": {
+              "resident_0": "0"
+            },
+            "resident_net_utilities": {
+              "resident_0": "0"
+            },
+            "bellman_action_losses": {
+              "resident_0": "0"
+            },
+            "resident_discount_factors": {
+              "resident_0": "1"
+            },
+            "owner_net_receipts": [
+              "0",
+              "1"
+            ],
+            "owner_payoffs": [
+              "0",
+              "4"
+            ],
+            "owner_discount_factors": [
+              "1",
+              "1"
+            ]
+          },
+          {
+            "period": 3,
+            "policy": "RX",
+            "actions": {
+              "resident_0": "stay"
+            },
+            "final_jurisdiction": {
+              "resident_0": 1
+            },
+            "remaining_liquid_resources": {
+              "resident_0": "0"
+            },
+            "resident_moving_costs": {
+              "resident_0": "0"
+            },
+            "resident_net_utilities": {
+              "resident_0": "0"
+            },
+            "bellman_action_losses": {
+              "resident_0": "0"
+            },
+            "resident_discount_factors": {
+              "resident_0": "1"
+            },
+            "owner_net_receipts": [
+              "0",
+              "1"
+            ],
+            "owner_payoffs": [
+              "0",
+              "4"
+            ],
+            "owner_discount_factors": [
+              "1",
+              "1"
+            ]
+          }
+        ],
+        "final_jurisdiction": {
+          "resident_0": 1
+        },
+        "final_population": [
+          0,
+          1
+        ],
+        "remaining_liquid_resources": {
+          "resident_0": "0"
+        },
+        "cumulative_moving_costs": {
+          "resident_0": "1"
+        },
+        "cumulative_resident_net_utilities": {
+          "resident_0": "3"
+        },
+        "discounted_resident_net_utilities": {
+          "resident_0": "3"
+        },
+        "discounted_bellman_losses": {
+          "resident_0": "5"
+        },
+        "cumulative_owner_payoffs": [
+          "3",
+          "9"
+        ],
+        "cumulative_discounted_owner_payoffs": [
+          "3",
+          "9"
+        ]
+      },
+      "solution_concept": "Independent finite-horizon Bellman-optimal resident migration plans under a known exogenous policy schedule.",
+      "assumptions": [
+        "The entire deterministic policy schedule and horizon are known. Owner policies do not react to migration; no credible commitment mechanism is modeled.",
+        "Each destination is closed or its inbound quota is at least total population. Hence admission never rations feasible applicants on any path, and individual problems separate.",
+        "Each resident maximizes their own discounted net utility. Period utility and moving cost are stipulated in comparable units; no interpersonal sum is used.",
+        "Locations and funds persist, each move including a return pays the same cost, and terminal utility and terminal value of unused liquidity are zero.",
+        "Fixed identities and preferences, no income, borrowing, replenishment, household formation, birth or death. Owners receive stipulated per-period receipts.",
+        "All feasible continuation states and actions are evaluated, including moves that reduce current utility. Tied optimal actions are retained; the explicit tie rule selects one trajectory."
+      ],
+      "limitations": [
+        "This is not a joint strategic owner-resident equilibrium, rationed application game, endogenous saving/income model or infinite-horizon solution.",
+        "At zero discount the selected policy remains Bellman-optimal at every state; later decisions need not be unique among root-optimal full paths.",
+        "Regret is a same-person conditional model comparison, not measured mistakes, interpersonal welfare, empirical uncertainty or a policy recommendation.",
+        "No empirical data, preference estimation, calendar calibration, new Lean theorem, integrated-engine change or whole-society validation."
+      ],
+      "forward_looking_residents": true,
+      "joint_owner_resident_equilibrium_solved": false,
+      "admission_competition_modeled": false,
+      "empirical_data_used": false,
+      "calendar_time_calibrated": false,
+      "whole_society_validated": false
+    },
+    "investment_move": {
+      "schema": "institutional-lab/bilateral-resident-planning/v1",
+      "inputs": {
+        "residents": [
+          {
+            "id": "resident_0",
+            "origin": 0,
+            "utility": [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "2",
+                "2"
+              ]
+            ],
+            "owner_net_receipts": [
+              "4",
+              "1"
+            ],
+            "moving_cost": "3",
+            "liquid_resources": "3",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 0
+          }
+        ],
+        "policies": [
+          "RR",
+          "RR",
+          "RR"
+        ],
+        "admission_slots": [
+          2,
+          2
+        ],
+        "extraction_gains": [
+          "3",
+          "3"
+        ],
+        "exposures": [
+          "1",
+          "1"
+        ],
+        "policy_biases": [
+          "0",
+          "0"
+        ],
+        "owner_discounts": [
+          "1",
+          "1"
+        ],
+        "resident_discounts": {
+          "resident_0": "1"
+        },
+        "tie_break": "stay"
+      },
+      "input_sha256": "94be356858eb7bd95ef2a03263b323fce19b85660aff5255b11a2366738eb346",
+      "resident_plans": {
+        "resident_0": {
+          "root": "s0",
+          "nodes": [
+            {
+              "id": "s0",
+              "period": 0,
+              "jurisdiction": 0,
+              "liquid_resources": "3",
+              "actions": {
+                "stay": {
+                  "successor": "s1",
+                  "moving_cost": "0",
+                  "current_net_utility": "0",
+                  "continuation_value": "1",
+                  "value": "1"
+                },
+                "move": {
+                  "successor": "s6",
+                  "moving_cost": "3",
+                  "current_net_utility": "-1",
+                  "continuation_value": "4",
+                  "value": "3"
+                }
+              },
+              "optimal_actions": [
+                "move"
+              ],
+              "selected_action": "move",
+              "myopic_action": "stay",
+              "optimal_value": "3",
+              "myopic_value": "0",
+              "myopic_action_loss": "2"
+            },
+            {
+              "id": "s1",
+              "period": 1,
+              "jurisdiction": 0,
+              "liquid_resources": "3",
+              "actions": {
+                "stay": {
+                  "successor": "s2",
+                  "moving_cost": "0",
+                  "current_net_utility": "0",
+                  "continuation_value": "0",
+                  "value": "0"
+                },
+                "move": {
+                  "successor": "s5",
+                  "moving_cost": "3",
+                  "current_net_utility": "-1",
+                  "continuation_value": "2",
+                  "value": "1"
+                }
+              },
+              "optimal_actions": [
+                "move"
+              ],
+              "selected_action": "move",
+              "myopic_action": "stay",
+              "optimal_value": "1",
+              "myopic_value": "0",
+              "myopic_action_loss": "1"
+            },
+            {
+              "id": "s2",
+              "period": 2,
+              "jurisdiction": 0,
+              "liquid_resources": "3",
+              "actions": {
+                "stay": {
+                  "successor": "s3",
+                  "moving_cost": "0",
+                  "current_net_utility": "0",
+                  "continuation_value": "0",
+                  "value": "0"
+                },
+                "move": {
+                  "successor": "s4",
+                  "moving_cost": "3",
+                  "current_net_utility": "-1",
+                  "continuation_value": "0",
+                  "value": "-1"
+                }
+              },
+              "optimal_actions": [
+                "stay"
+              ],
+              "selected_action": "stay",
+              "myopic_action": "stay",
+              "optimal_value": "0",
+              "myopic_value": "0",
+              "myopic_action_loss": "0"
+            },
+            {
+              "id": "s3",
+              "period": 3,
+              "jurisdiction": 0,
+              "liquid_resources": "3",
+              "optimal_value": "0",
+              "myopic_value": "0"
+            },
+            {
+              "id": "s4",
+              "period": 3,
+              "jurisdiction": 1,
+              "liquid_resources": "0",
+              "optimal_value": "0",
+              "myopic_value": "0"
+            },
+            {
+              "id": "s5",
+              "period": 2,
+              "jurisdiction": 1,
+              "liquid_resources": "0",
+              "actions": {
+                "stay": {
+                  "successor": "s4",
+                  "moving_cost": "0",
+                  "current_net_utility": "2",
+                  "continuation_value": "0",
+                  "value": "2"
+                }
+              },
+              "optimal_actions": [
+                "stay"
+              ],
+              "selected_action": "stay",
+              "myopic_action": "stay",
+              "optimal_value": "2",
+              "myopic_value": "2",
+              "myopic_action_loss": "0"
+            },
+            {
+              "id": "s6",
+              "period": 1,
+              "jurisdiction": 1,
+              "liquid_resources": "0",
+              "actions": {
+                "stay": {
+                  "successor": "s5",
+                  "moving_cost": "0",
+                  "current_net_utility": "2",
+                  "continuation_value": "2",
+                  "value": "4"
+                }
+              },
+              "optimal_actions": [
+                "stay"
+              ],
+              "selected_action": "stay",
+              "myopic_action": "stay",
+              "optimal_value": "4",
+              "myopic_value": "4",
+              "myopic_action_loss": "0"
+            }
+          ],
+          "state_count": 7,
+          "optimal_value": "3",
+          "myopic_value": "0",
+          "myopic_regret": "3"
+        }
+      },
+      "optimal": {
+        "history": [
+          {
+            "period": 1,
+            "policy": "RR",
+            "actions": {
+              "resident_0": "move"
+            },
+            "final_jurisdiction": {
+              "resident_0": 1
+            },
+            "remaining_liquid_resources": {
+              "resident_0": "0"
+            },
+            "resident_moving_costs": {
+              "resident_0": "3"
+            },
+            "resident_net_utilities": {
+              "resident_0": "-1"
+            },
+            "bellman_action_losses": {
+              "resident_0": "0"
+            },
+            "resident_discount_factors": {
+              "resident_0": "1"
+            },
+            "owner_net_receipts": [
+              "0",
+              "1"
+            ],
+            "owner_payoffs": [
+              "0",
+              "1"
+            ],
+            "owner_discount_factors": [
+              "1",
+              "1"
+            ]
+          },
+          {
+            "period": 2,
+            "policy": "RR",
+            "actions": {
+              "resident_0": "stay"
+            },
+            "final_jurisdiction": {
+              "resident_0": 1
+            },
+            "remaining_liquid_resources": {
+              "resident_0": "0"
+            },
+            "resident_moving_costs": {
+              "resident_0": "0"
+            },
+            "resident_net_utilities": {
+              "resident_0": "2"
+            },
+            "bellman_action_losses": {
+              "resident_0": "0"
+            },
+            "resident_discount_factors": {
+              "resident_0": "1"
+            },
+            "owner_net_receipts": [
+              "0",
+              "1"
+            ],
+            "owner_payoffs": [
+              "0",
+              "1"
+            ],
+            "owner_discount_factors": [
+              "1",
+              "1"
+            ]
+          },
+          {
+            "period": 3,
+            "policy": "RR",
+            "actions": {
+              "resident_0": "stay"
+            },
+            "final_jurisdiction": {
+              "resident_0": 1
+            },
+            "remaining_liquid_resources": {
+              "resident_0": "0"
+            },
+            "resident_moving_costs": {
+              "resident_0": "0"
+            },
+            "resident_net_utilities": {
+              "resident_0": "2"
+            },
+            "bellman_action_losses": {
+              "resident_0": "0"
+            },
+            "resident_discount_factors": {
+              "resident_0": "1"
+            },
+            "owner_net_receipts": [
+              "0",
+              "1"
+            ],
+            "owner_payoffs": [
+              "0",
+              "1"
+            ],
+            "owner_discount_factors": [
+              "1",
+              "1"
+            ]
+          }
+        ],
+        "final_jurisdiction": {
+          "resident_0": 1
+        },
+        "final_population": [
+          0,
+          1
+        ],
+        "remaining_liquid_resources": {
+          "resident_0": "0"
+        },
+        "cumulative_moving_costs": {
+          "resident_0": "3"
+        },
+        "cumulative_resident_net_utilities": {
+          "resident_0": "3"
+        },
+        "discounted_resident_net_utilities": {
+          "resident_0": "3"
+        },
+        "discounted_bellman_losses": {
+          "resident_0": "0"
+        },
+        "cumulative_owner_payoffs": [
+          "0",
+          "3"
+        ],
+        "cumulative_discounted_owner_payoffs": [
+          "0",
+          "3"
+        ]
+      },
+      "myopic": {
+        "history": [
+          {
+            "period": 1,
+            "policy": "RR",
+            "actions": {
+              "resident_0": "stay"
+            },
+            "final_jurisdiction": {
+              "resident_0": 0
+            },
+            "remaining_liquid_resources": {
+              "resident_0": "3"
+            },
+            "resident_moving_costs": {
+              "resident_0": "0"
+            },
+            "resident_net_utilities": {
+              "resident_0": "0"
+            },
+            "bellman_action_losses": {
+              "resident_0": "2"
+            },
+            "resident_discount_factors": {
+              "resident_0": "1"
+            },
+            "owner_net_receipts": [
+              "4",
+              "0"
+            ],
+            "owner_payoffs": [
+              "4",
+              "0"
+            ],
+            "owner_discount_factors": [
+              "1",
+              "1"
+            ]
+          },
+          {
+            "period": 2,
+            "policy": "RR",
+            "actions": {
+              "resident_0": "stay"
+            },
+            "final_jurisdiction": {
+              "resident_0": 0
+            },
+            "remaining_liquid_resources": {
+              "resident_0": "3"
+            },
+            "resident_moving_costs": {
+              "resident_0": "0"
+            },
+            "resident_net_utilities": {
+              "resident_0": "0"
+            },
+            "bellman_action_losses": {
+              "resident_0": "1"
+            },
+            "resident_discount_factors": {
+              "resident_0": "1"
+            },
+            "owner_net_receipts": [
+              "4",
+              "0"
+            ],
+            "owner_payoffs": [
+              "4",
+              "0"
+            ],
+            "owner_discount_factors": [
+              "1",
+              "1"
+            ]
+          },
+          {
+            "period": 3,
+            "policy": "RR",
+            "actions": {
+              "resident_0": "stay"
+            },
+            "final_jurisdiction": {
+              "resident_0": 0
+            },
+            "remaining_liquid_resources": {
+              "resident_0": "3"
+            },
+            "resident_moving_costs": {
+              "resident_0": "0"
+            },
+            "resident_net_utilities": {
+              "resident_0": "0"
+            },
+            "bellman_action_losses": {
+              "resident_0": "0"
+            },
+            "resident_discount_factors": {
+              "resident_0": "1"
+            },
+            "owner_net_receipts": [
+              "4",
+              "0"
+            ],
+            "owner_payoffs": [
+              "4",
+              "0"
+            ],
+            "owner_discount_factors": [
+              "1",
+              "1"
+            ]
+          }
+        ],
+        "final_jurisdiction": {
+          "resident_0": 0
+        },
+        "final_population": [
+          1,
+          0
+        ],
+        "remaining_liquid_resources": {
+          "resident_0": "3"
+        },
+        "cumulative_moving_costs": {
+          "resident_0": "0"
+        },
+        "cumulative_resident_net_utilities": {
+          "resident_0": "0"
+        },
+        "discounted_resident_net_utilities": {
+          "resident_0": "0"
+        },
+        "discounted_bellman_losses": {
+          "resident_0": "3"
+        },
+        "cumulative_owner_payoffs": [
+          "12",
+          "0"
+        ],
+        "cumulative_discounted_owner_payoffs": [
+          "12",
+          "0"
+        ]
+      },
+      "solution_concept": "Independent finite-horizon Bellman-optimal resident migration plans under a known exogenous policy schedule.",
+      "assumptions": [
+        "The entire deterministic policy schedule and horizon are known. Owner policies do not react to migration; no credible commitment mechanism is modeled.",
+        "Each destination is closed or its inbound quota is at least total population. Hence admission never rations feasible applicants on any path, and individual problems separate.",
+        "Each resident maximizes their own discounted net utility. Period utility and moving cost are stipulated in comparable units; no interpersonal sum is used.",
+        "Locations and funds persist, each move including a return pays the same cost, and terminal utility and terminal value of unused liquidity are zero.",
+        "Fixed identities and preferences, no income, borrowing, replenishment, household formation, birth or death. Owners receive stipulated per-period receipts.",
+        "All feasible continuation states and actions are evaluated, including moves that reduce current utility. Tied optimal actions are retained; the explicit tie rule selects one trajectory."
+      ],
+      "limitations": [
+        "This is not a joint strategic owner-resident equilibrium, rationed application game, endogenous saving/income model or infinite-horizon solution.",
+        "At zero discount the selected policy remains Bellman-optimal at every state; later decisions need not be unique among root-optimal full paths.",
+        "Regret is a same-person conditional model comparison, not measured mistakes, interpersonal welfare, empirical uncertainty or a policy recommendation.",
+        "No empirical data, preference estimation, calendar calibration, new Lean theorem, integrated-engine change or whole-society validation."
+      ],
+      "forward_looking_residents": true,
+      "joint_owner_resident_equilibrium_solved": false,
+      "admission_competition_modeled": false,
+      "empirical_data_used": false,
+      "calendar_time_calibrated": false,
+      "whole_society_validated": false
+    },
+    "discounted_investment": {
+      "schema": "institutional-lab/bilateral-resident-planning/v1",
+      "inputs": {
+        "residents": [
+          {
+            "id": "resident_0",
+            "origin": 0,
+            "utility": [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "2",
+                "2"
+              ]
+            ],
+            "owner_net_receipts": [
+              "4",
+              "1"
+            ],
+            "moving_cost": "3",
+            "liquid_resources": "3",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 0
+          }
+        ],
+        "policies": [
+          "RR",
+          "RR",
+          "RR"
+        ],
+        "admission_slots": [
+          2,
+          2
+        ],
+        "extraction_gains": [
+          "3",
+          "3"
+        ],
+        "exposures": [
+          "1",
+          "1"
+        ],
+        "policy_biases": [
+          "0",
+          "0"
+        ],
+        "owner_discounts": [
+          "1",
+          "1"
+        ],
+        "resident_discounts": {
+          "resident_0": "1/4"
+        },
+        "tie_break": "stay"
+      },
+      "input_sha256": "d92285df34510963c0e225c82f515e5ec608eb53a2846d80899bebb593a7a3a1",
+      "resident_plans": {
+        "resident_0": {
+          "root": "s0",
+          "nodes": [
+            {
+              "id": "s0",
+              "period": 0,
+              "jurisdiction": 0,
+              "liquid_resources": "3",
+              "actions": {
+                "stay": {
+                  "successor": "s1",
+                  "moving_cost": "0",
+                  "current_net_utility": "0",
+                  "continuation_value": "0",
+                  "value": "0"
+                },
+                "move": {
+                  "successor": "s6",
+                  "moving_cost": "3",
+                  "current_net_utility": "-1",
+                  "continuation_value": "5/2",
+                  "value": "-3/8"
+                }
+              },
+              "optimal_actions": [
+                "stay"
+              ],
+              "selected_action": "stay",
+              "myopic_action": "stay",
+              "optimal_value": "0",
+              "myopic_value": "0",
+              "myopic_action_loss": "0"
+            },
+            {
+              "id": "s1",
+              "period": 1,
+              "jurisdiction": 0,
+              "liquid_resources": "3",
+              "actions": {
+                "stay": {
+                  "successor": "s2",
+                  "moving_cost": "0",
+                  "current_net_utility": "0",
+                  "continuation_value": "0",
+                  "value": "0"
+                },
+                "move": {
+                  "successor": "s5",
+                  "moving_cost": "3",
+                  "current_net_utility": "-1",
+                  "continuation_value": "2",
+                  "value": "-1/2"
+                }
+              },
+              "optimal_actions": [
+                "stay"
+              ],
+              "selected_action": "stay",
+              "myopic_action": "stay",
+              "optimal_value": "0",
+              "myopic_value": "0",
+              "myopic_action_loss": "0"
+            },
+            {
+              "id": "s2",
+              "period": 2,
+              "jurisdiction": 0,
+              "liquid_resources": "3",
+              "actions": {
+                "stay": {
+                  "successor": "s3",
+                  "moving_cost": "0",
+                  "current_net_utility": "0",
+                  "continuation_value": "0",
+                  "value": "0"
+                },
+                "move": {
+                  "successor": "s4",
+                  "moving_cost": "3",
+                  "current_net_utility": "-1",
+                  "continuation_value": "0",
+                  "value": "-1"
+                }
+              },
+              "optimal_actions": [
+                "stay"
+              ],
+              "selected_action": "stay",
+              "myopic_action": "stay",
+              "optimal_value": "0",
+              "myopic_value": "0",
+              "myopic_action_loss": "0"
+            },
+            {
+              "id": "s3",
+              "period": 3,
+              "jurisdiction": 0,
+              "liquid_resources": "3",
+              "optimal_value": "0",
+              "myopic_value": "0"
+            },
+            {
+              "id": "s4",
+              "period": 3,
+              "jurisdiction": 1,
+              "liquid_resources": "0",
+              "optimal_value": "0",
+              "myopic_value": "0"
+            },
+            {
+              "id": "s5",
+              "period": 2,
+              "jurisdiction": 1,
+              "liquid_resources": "0",
+              "actions": {
+                "stay": {
+                  "successor": "s4",
+                  "moving_cost": "0",
+                  "current_net_utility": "2",
+                  "continuation_value": "0",
+                  "value": "2"
+                }
+              },
+              "optimal_actions": [
+                "stay"
+              ],
+              "selected_action": "stay",
+              "myopic_action": "stay",
+              "optimal_value": "2",
+              "myopic_value": "2",
+              "myopic_action_loss": "0"
+            },
+            {
+              "id": "s6",
+              "period": 1,
+              "jurisdiction": 1,
+              "liquid_resources": "0",
+              "actions": {
+                "stay": {
+                  "successor": "s5",
+                  "moving_cost": "0",
+                  "current_net_utility": "2",
+                  "continuation_value": "2",
+                  "value": "5/2"
+                }
+              },
+              "optimal_actions": [
+                "stay"
+              ],
+              "selected_action": "stay",
+              "myopic_action": "stay",
+              "optimal_value": "5/2",
+              "myopic_value": "5/2",
+              "myopic_action_loss": "0"
+            }
+          ],
+          "state_count": 7,
+          "optimal_value": "0",
+          "myopic_value": "0",
+          "myopic_regret": "0"
+        }
+      },
+      "optimal": {
+        "history": [
+          {
+            "period": 1,
+            "policy": "RR",
+            "actions": {
+              "resident_0": "stay"
+            },
+            "final_jurisdiction": {
+              "resident_0": 0
+            },
+            "remaining_liquid_resources": {
+              "resident_0": "3"
+            },
+            "resident_moving_costs": {
+              "resident_0": "0"
+            },
+            "resident_net_utilities": {
+              "resident_0": "0"
+            },
+            "bellman_action_losses": {
+              "resident_0": "0"
+            },
+            "resident_discount_factors": {
+              "resident_0": "1"
+            },
+            "owner_net_receipts": [
+              "4",
+              "0"
+            ],
+            "owner_payoffs": [
+              "4",
+              "0"
+            ],
+            "owner_discount_factors": [
+              "1",
+              "1"
+            ]
+          },
+          {
+            "period": 2,
+            "policy": "RR",
+            "actions": {
+              "resident_0": "stay"
+            },
+            "final_jurisdiction": {
+              "resident_0": 0
+            },
+            "remaining_liquid_resources": {
+              "resident_0": "3"
+            },
+            "resident_moving_costs": {
+              "resident_0": "0"
+            },
+            "resident_net_utilities": {
+              "resident_0": "0"
+            },
+            "bellman_action_losses": {
+              "resident_0": "0"
+            },
+            "resident_discount_factors": {
+              "resident_0": "1/4"
+            },
+            "owner_net_receipts": [
+              "4",
+              "0"
+            ],
+            "owner_payoffs": [
+              "4",
+              "0"
+            ],
+            "owner_discount_factors": [
+              "1",
+              "1"
+            ]
+          },
+          {
+            "period": 3,
+            "policy": "RR",
+            "actions": {
+              "resident_0": "stay"
+            },
+            "final_jurisdiction": {
+              "resident_0": 0
+            },
+            "remaining_liquid_resources": {
+              "resident_0": "3"
+            },
+            "resident_moving_costs": {
+              "resident_0": "0"
+            },
+            "resident_net_utilities": {
+              "resident_0": "0"
+            },
+            "bellman_action_losses": {
+              "resident_0": "0"
+            },
+            "resident_discount_factors": {
+              "resident_0": "1/16"
+            },
+            "owner_net_receipts": [
+              "4",
+              "0"
+            ],
+            "owner_payoffs": [
+              "4",
+              "0"
+            ],
+            "owner_discount_factors": [
+              "1",
+              "1"
+            ]
+          }
+        ],
+        "final_jurisdiction": {
+          "resident_0": 0
+        },
+        "final_population": [
+          1,
+          0
+        ],
+        "remaining_liquid_resources": {
+          "resident_0": "3"
+        },
+        "cumulative_moving_costs": {
+          "resident_0": "0"
+        },
+        "cumulative_resident_net_utilities": {
+          "resident_0": "0"
+        },
+        "discounted_resident_net_utilities": {
+          "resident_0": "0"
+        },
+        "discounted_bellman_losses": {
+          "resident_0": "0"
+        },
+        "cumulative_owner_payoffs": [
+          "12",
+          "0"
+        ],
+        "cumulative_discounted_owner_payoffs": [
+          "12",
+          "0"
+        ]
+      },
+      "myopic": {
+        "history": [
+          {
+            "period": 1,
+            "policy": "RR",
+            "actions": {
+              "resident_0": "stay"
+            },
+            "final_jurisdiction": {
+              "resident_0": 0
+            },
+            "remaining_liquid_resources": {
+              "resident_0": "3"
+            },
+            "resident_moving_costs": {
+              "resident_0": "0"
+            },
+            "resident_net_utilities": {
+              "resident_0": "0"
+            },
+            "bellman_action_losses": {
+              "resident_0": "0"
+            },
+            "resident_discount_factors": {
+              "resident_0": "1"
+            },
+            "owner_net_receipts": [
+              "4",
+              "0"
+            ],
+            "owner_payoffs": [
+              "4",
+              "0"
+            ],
+            "owner_discount_factors": [
+              "1",
+              "1"
+            ]
+          },
+          {
+            "period": 2,
+            "policy": "RR",
+            "actions": {
+              "resident_0": "stay"
+            },
+            "final_jurisdiction": {
+              "resident_0": 0
+            },
+            "remaining_liquid_resources": {
+              "resident_0": "3"
+            },
+            "resident_moving_costs": {
+              "resident_0": "0"
+            },
+            "resident_net_utilities": {
+              "resident_0": "0"
+            },
+            "bellman_action_losses": {
+              "resident_0": "0"
+            },
+            "resident_discount_factors": {
+              "resident_0": "1/4"
+            },
+            "owner_net_receipts": [
+              "4",
+              "0"
+            ],
+            "owner_payoffs": [
+              "4",
+              "0"
+            ],
+            "owner_discount_factors": [
+              "1",
+              "1"
+            ]
+          },
+          {
+            "period": 3,
+            "policy": "RR",
+            "actions": {
+              "resident_0": "stay"
+            },
+            "final_jurisdiction": {
+              "resident_0": 0
+            },
+            "remaining_liquid_resources": {
+              "resident_0": "3"
+            },
+            "resident_moving_costs": {
+              "resident_0": "0"
+            },
+            "resident_net_utilities": {
+              "resident_0": "0"
+            },
+            "bellman_action_losses": {
+              "resident_0": "0"
+            },
+            "resident_discount_factors": {
+              "resident_0": "1/16"
+            },
+            "owner_net_receipts": [
+              "4",
+              "0"
+            ],
+            "owner_payoffs": [
+              "4",
+              "0"
+            ],
+            "owner_discount_factors": [
+              "1",
+              "1"
+            ]
+          }
+        ],
+        "final_jurisdiction": {
+          "resident_0": 0
+        },
+        "final_population": [
+          1,
+          0
+        ],
+        "remaining_liquid_resources": {
+          "resident_0": "3"
+        },
+        "cumulative_moving_costs": {
+          "resident_0": "0"
+        },
+        "cumulative_resident_net_utilities": {
+          "resident_0": "0"
+        },
+        "discounted_resident_net_utilities": {
+          "resident_0": "0"
+        },
+        "discounted_bellman_losses": {
+          "resident_0": "0"
+        },
+        "cumulative_owner_payoffs": [
+          "12",
+          "0"
+        ],
+        "cumulative_discounted_owner_payoffs": [
+          "12",
+          "0"
+        ]
+      },
+      "solution_concept": "Independent finite-horizon Bellman-optimal resident migration plans under a known exogenous policy schedule.",
+      "assumptions": [
+        "The entire deterministic policy schedule and horizon are known. Owner policies do not react to migration; no credible commitment mechanism is modeled.",
+        "Each destination is closed or its inbound quota is at least total population. Hence admission never rations feasible applicants on any path, and individual problems separate.",
+        "Each resident maximizes their own discounted net utility. Period utility and moving cost are stipulated in comparable units; no interpersonal sum is used.",
+        "Locations and funds persist, each move including a return pays the same cost, and terminal utility and terminal value of unused liquidity are zero.",
+        "Fixed identities and preferences, no income, borrowing, replenishment, household formation, birth or death. Owners receive stipulated per-period receipts.",
+        "All feasible continuation states and actions are evaluated, including moves that reduce current utility. Tied optimal actions are retained; the explicit tie rule selects one trajectory."
+      ],
+      "limitations": [
+        "This is not a joint strategic owner-resident equilibrium, rationed application game, endogenous saving/income model or infinite-horizon solution.",
+        "At zero discount the selected policy remains Bellman-optimal at every state; later decisions need not be unique among root-optimal full paths.",
+        "Regret is a same-person conditional model comparison, not measured mistakes, interpersonal welfare, empirical uncertainty or a policy recommendation.",
+        "No empirical data, preference estimation, calendar calibration, new Lean theorem, integrated-engine change or whole-society validation."
+      ],
+      "forward_looking_residents": true,
+      "joint_owner_resident_equilibrium_solved": false,
+      "admission_competition_modeled": false,
+      "empirical_data_used": false,
+      "calendar_time_calibrated": false,
+      "whole_society_validated": false
+    },
+    "zero_discount": {
+      "schema": "institutional-lab/bilateral-resident-planning/v1",
+      "inputs": {
+        "residents": [
+          {
+            "id": "resident_0",
+            "origin": 0,
+            "utility": [
+              [
+                "4",
+                "0"
+              ],
+              [
+                "4",
+                "0"
+              ]
+            ],
+            "owner_net_receipts": [
+              "4",
+              "1"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "1",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 0
+          }
+        ],
+        "policies": [
+          "XR",
+          "RX",
+          "RX"
+        ],
+        "admission_slots": [
+          2,
+          2
+        ],
+        "extraction_gains": [
+          "3",
+          "3"
+        ],
+        "exposures": [
+          "1",
+          "1"
+        ],
+        "policy_biases": [
+          "0",
+          "0"
+        ],
+        "owner_discounts": [
+          "1",
+          "1"
+        ],
+        "resident_discounts": {
+          "resident_0": "0"
+        },
+        "tie_break": "stay"
+      },
+      "input_sha256": "44d17e338bc674094d06494c6bf44afb05566163a83cf2b81479786837e8e0a1",
+      "resident_plans": {
+        "resident_0": {
+          "root": "s0",
+          "nodes": [
+            {
+              "id": "s0",
+              "period": 0,
+              "jurisdiction": 0,
+              "liquid_resources": "1",
+              "actions": {
+                "stay": {
+                  "successor": "s1",
+                  "moving_cost": "0",
+                  "current_net_utility": "0",
+                  "continuation_value": "4",
+                  "value": "0"
+                },
+                "move": {
+                  "successor": "s6",
+                  "moving_cost": "1",
+                  "current_net_utility": "3",
+                  "continuation_value": "0",
+                  "value": "3"
+                }
+              },
+              "optimal_actions": [
+                "move"
+              ],
+              "selected_action": "move",
+              "myopic_action": "move",
+              "optimal_value": "3",
+              "myopic_value": "3",
+              "myopic_action_loss": "0"
+            },
+            {
+              "id": "s1",
+              "period": 1,
+              "jurisdiction": 0,
+              "liquid_resources": "1",
+              "actions": {
+                "stay": {
+                  "successor": "s2",
+                  "moving_cost": "0",
+                  "current_net_utility": "4",
+                  "continuation_value": "4",
+                  "value": "4"
+                },
+                "move": {
+                  "successor": "s5",
+                  "moving_cost": "1",
+                  "current_net_utility": "-1",
+                  "continuation_value": "0",
+                  "value": "-1"
+                }
+              },
+              "optimal_actions": [
+                "stay"
+              ],
+              "selected_action": "stay",
+              "myopic_action": "stay",
+              "optimal_value": "4",
+              "myopic_value": "4",
+              "myopic_action_loss": "0"
+            },
+            {
+              "id": "s2",
+              "period": 2,
+              "jurisdiction": 0,
+              "liquid_resources": "1",
+              "actions": {
+                "stay": {
+                  "successor": "s3",
+                  "moving_cost": "0",
+                  "current_net_utility": "4",
+                  "continuation_value": "0",
+                  "value": "4"
+                },
+                "move": {
+                  "successor": "s4",
+                  "moving_cost": "1",
+                  "current_net_utility": "-1",
+                  "continuation_value": "0",
+                  "value": "-1"
+                }
+              },
+              "optimal_actions": [
+                "stay"
+              ],
+              "selected_action": "stay",
+              "myopic_action": "stay",
+              "optimal_value": "4",
+              "myopic_value": "4",
+              "myopic_action_loss": "0"
+            },
+            {
+              "id": "s3",
+              "period": 3,
+              "jurisdiction": 0,
+              "liquid_resources": "1",
+              "optimal_value": "0",
+              "myopic_value": "0"
+            },
+            {
+              "id": "s4",
+              "period": 3,
+              "jurisdiction": 1,
+              "liquid_resources": "0",
+              "optimal_value": "0",
+              "myopic_value": "0"
+            },
+            {
+              "id": "s5",
+              "period": 2,
+              "jurisdiction": 1,
+              "liquid_resources": "0",
+              "actions": {
+                "stay": {
+                  "successor": "s4",
+                  "moving_cost": "0",
+                  "current_net_utility": "0",
+                  "continuation_value": "0",
+                  "value": "0"
+                }
+              },
+              "optimal_actions": [
+                "stay"
+              ],
+              "selected_action": "stay",
+              "myopic_action": "stay",
+              "optimal_value": "0",
+              "myopic_value": "0",
+              "myopic_action_loss": "0"
+            },
+            {
+              "id": "s6",
+              "period": 1,
+              "jurisdiction": 1,
+              "liquid_resources": "0",
+              "actions": {
+                "stay": {
+                  "successor": "s5",
+                  "moving_cost": "0",
+                  "current_net_utility": "0",
+                  "continuation_value": "0",
+                  "value": "0"
+                }
+              },
+              "optimal_actions": [
+                "stay"
+              ],
+              "selected_action": "stay",
+              "myopic_action": "stay",
+              "optimal_value": "0",
+              "myopic_value": "0",
+              "myopic_action_loss": "0"
+            }
+          ],
+          "state_count": 7,
+          "optimal_value": "3",
+          "myopic_value": "3",
+          "myopic_regret": "0"
+        }
+      },
+      "optimal": {
+        "history": [
+          {
+            "period": 1,
+            "policy": "XR",
+            "actions": {
+              "resident_0": "move"
+            },
+            "final_jurisdiction": {
+              "resident_0": 1
+            },
+            "remaining_liquid_resources": {
+              "resident_0": "0"
+            },
+            "resident_moving_costs": {
+              "resident_0": "1"
+            },
+            "resident_net_utilities": {
+              "resident_0": "3"
+            },
+            "bellman_action_losses": {
+              "resident_0": "0"
+            },
+            "resident_discount_factors": {
+              "resident_0": "1"
+            },
+            "owner_net_receipts": [
+              "0",
+              "1"
+            ],
+            "owner_payoffs": [
+              "3",
+              "1"
+            ],
+            "owner_discount_factors": [
+              "1",
+              "1"
+            ]
+          },
+          {
+            "period": 2,
+            "policy": "RX",
+            "actions": {
+              "resident_0": "stay"
+            },
+            "final_jurisdiction": {
+              "resident_0": 1
+            },
+            "remaining_liquid_resources": {
+              "resident_0": "0"
+            },
+            "resident_moving_costs": {
+              "resident_0": "0"
+            },
+            "resident_net_utilities": {
+              "resident_0": "0"
+            },
+            "bellman_action_losses": {
+              "resident_0": "0"
+            },
+            "resident_discount_factors": {
+              "resident_0": "0"
+            },
+            "owner_net_receipts": [
+              "0",
+              "1"
+            ],
+            "owner_payoffs": [
+              "0",
+              "4"
+            ],
+            "owner_discount_factors": [
+              "1",
+              "1"
+            ]
+          },
+          {
+            "period": 3,
+            "policy": "RX",
+            "actions": {
+              "resident_0": "stay"
+            },
+            "final_jurisdiction": {
+              "resident_0": 1
+            },
+            "remaining_liquid_resources": {
+              "resident_0": "0"
+            },
+            "resident_moving_costs": {
+              "resident_0": "0"
+            },
+            "resident_net_utilities": {
+              "resident_0": "0"
+            },
+            "bellman_action_losses": {
+              "resident_0": "0"
+            },
+            "resident_discount_factors": {
+              "resident_0": "0"
+            },
+            "owner_net_receipts": [
+              "0",
+              "1"
+            ],
+            "owner_payoffs": [
+              "0",
+              "4"
+            ],
+            "owner_discount_factors": [
+              "1",
+              "1"
+            ]
+          }
+        ],
+        "final_jurisdiction": {
+          "resident_0": 1
+        },
+        "final_population": [
+          0,
+          1
+        ],
+        "remaining_liquid_resources": {
+          "resident_0": "0"
+        },
+        "cumulative_moving_costs": {
+          "resident_0": "1"
+        },
+        "cumulative_resident_net_utilities": {
+          "resident_0": "3"
+        },
+        "discounted_resident_net_utilities": {
+          "resident_0": "3"
+        },
+        "discounted_bellman_losses": {
+          "resident_0": "0"
+        },
+        "cumulative_owner_payoffs": [
+          "3",
+          "9"
+        ],
+        "cumulative_discounted_owner_payoffs": [
+          "3",
+          "9"
+        ]
+      },
+      "myopic": {
+        "history": [
+          {
+            "period": 1,
+            "policy": "XR",
+            "actions": {
+              "resident_0": "move"
+            },
+            "final_jurisdiction": {
+              "resident_0": 1
+            },
+            "remaining_liquid_resources": {
+              "resident_0": "0"
+            },
+            "resident_moving_costs": {
+              "resident_0": "1"
+            },
+            "resident_net_utilities": {
+              "resident_0": "3"
+            },
+            "bellman_action_losses": {
+              "resident_0": "0"
+            },
+            "resident_discount_factors": {
+              "resident_0": "1"
+            },
+            "owner_net_receipts": [
+              "0",
+              "1"
+            ],
+            "owner_payoffs": [
+              "3",
+              "1"
+            ],
+            "owner_discount_factors": [
+              "1",
+              "1"
+            ]
+          },
+          {
+            "period": 2,
+            "policy": "RX",
+            "actions": {
+              "resident_0": "stay"
+            },
+            "final_jurisdiction": {
+              "resident_0": 1
+            },
+            "remaining_liquid_resources": {
+              "resident_0": "0"
+            },
+            "resident_moving_costs": {
+              "resident_0": "0"
+            },
+            "resident_net_utilities": {
+              "resident_0": "0"
+            },
+            "bellman_action_losses": {
+              "resident_0": "0"
+            },
+            "resident_discount_factors": {
+              "resident_0": "0"
+            },
+            "owner_net_receipts": [
+              "0",
+              "1"
+            ],
+            "owner_payoffs": [
+              "0",
+              "4"
+            ],
+            "owner_discount_factors": [
+              "1",
+              "1"
+            ]
+          },
+          {
+            "period": 3,
+            "policy": "RX",
+            "actions": {
+              "resident_0": "stay"
+            },
+            "final_jurisdiction": {
+              "resident_0": 1
+            },
+            "remaining_liquid_resources": {
+              "resident_0": "0"
+            },
+            "resident_moving_costs": {
+              "resident_0": "0"
+            },
+            "resident_net_utilities": {
+              "resident_0": "0"
+            },
+            "bellman_action_losses": {
+              "resident_0": "0"
+            },
+            "resident_discount_factors": {
+              "resident_0": "0"
+            },
+            "owner_net_receipts": [
+              "0",
+              "1"
+            ],
+            "owner_payoffs": [
+              "0",
+              "4"
+            ],
+            "owner_discount_factors": [
+              "1",
+              "1"
+            ]
+          }
+        ],
+        "final_jurisdiction": {
+          "resident_0": 1
+        },
+        "final_population": [
+          0,
+          1
+        ],
+        "remaining_liquid_resources": {
+          "resident_0": "0"
+        },
+        "cumulative_moving_costs": {
+          "resident_0": "1"
+        },
+        "cumulative_resident_net_utilities": {
+          "resident_0": "3"
+        },
+        "discounted_resident_net_utilities": {
+          "resident_0": "3"
+        },
+        "discounted_bellman_losses": {
+          "resident_0": "0"
+        },
+        "cumulative_owner_payoffs": [
+          "3",
+          "9"
+        ],
+        "cumulative_discounted_owner_payoffs": [
+          "3",
+          "9"
+        ]
+      },
+      "solution_concept": "Independent finite-horizon Bellman-optimal resident migration plans under a known exogenous policy schedule.",
+      "assumptions": [
+        "The entire deterministic policy schedule and horizon are known. Owner policies do not react to migration; no credible commitment mechanism is modeled.",
+        "Each destination is closed or its inbound quota is at least total population. Hence admission never rations feasible applicants on any path, and individual problems separate.",
+        "Each resident maximizes their own discounted net utility. Period utility and moving cost are stipulated in comparable units; no interpersonal sum is used.",
+        "Locations and funds persist, each move including a return pays the same cost, and terminal utility and terminal value of unused liquidity are zero.",
+        "Fixed identities and preferences, no income, borrowing, replenishment, household formation, birth or death. Owners receive stipulated per-period receipts.",
+        "All feasible continuation states and actions are evaluated, including moves that reduce current utility. Tied optimal actions are retained; the explicit tie rule selects one trajectory."
+      ],
+      "limitations": [
+        "This is not a joint strategic owner-resident equilibrium, rationed application game, endogenous saving/income model or infinite-horizon solution.",
+        "At zero discount the selected policy remains Bellman-optimal at every state; later decisions need not be unique among root-optimal full paths.",
+        "Regret is a same-person conditional model comparison, not measured mistakes, interpersonal welfare, empirical uncertainty or a policy recommendation.",
+        "No empirical data, preference estimation, calendar calibration, new Lean theorem, integrated-engine change or whole-society validation."
+      ],
+      "forward_looking_residents": true,
+      "joint_owner_resident_equilibrium_solved": false,
+      "admission_competition_modeled": false,
+      "empirical_data_used": false,
+      "calendar_time_calibrated": false,
+      "whole_society_validated": false
+    },
+    "future_tie_stay": {
+      "schema": "institutional-lab/bilateral-resident-planning/v1",
+      "inputs": {
+        "residents": [
+          {
+            "id": "resident_0",
+            "origin": 0,
+            "utility": [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "2",
+                "2"
+              ]
+            ],
+            "owner_net_receipts": [
+              "4",
+              "1"
+            ],
+            "moving_cost": "4",
+            "liquid_resources": "4",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 0
+          }
+        ],
+        "policies": [
+          "RR",
+          "RR"
+        ],
+        "admission_slots": [
+          2,
+          2
+        ],
+        "extraction_gains": [
+          "3",
+          "3"
+        ],
+        "exposures": [
+          "1",
+          "1"
+        ],
+        "policy_biases": [
+          "0",
+          "0"
+        ],
+        "owner_discounts": [
+          "1",
+          "1"
+        ],
+        "resident_discounts": {
+          "resident_0": "1"
+        },
+        "tie_break": "stay"
+      },
+      "input_sha256": "3fd5d26a94bf16b0ecba18c2d5927c460a70970f09ddfeb7998354f17a351447",
+      "resident_plans": {
+        "resident_0": {
+          "root": "s0",
+          "nodes": [
+            {
+              "id": "s0",
+              "period": 0,
+              "jurisdiction": 0,
+              "liquid_resources": "4",
+              "actions": {
+                "stay": {
+                  "successor": "s1",
+                  "moving_cost": "0",
+                  "current_net_utility": "0",
+                  "continuation_value": "0",
+                  "value": "0"
+                },
+                "move": {
+                  "successor": "s4",
+                  "moving_cost": "4",
+                  "current_net_utility": "-2",
+                  "continuation_value": "2",
+                  "value": "0"
+                }
+              },
+              "optimal_actions": [
+                "stay",
+                "move"
+              ],
+              "selected_action": "stay",
+              "myopic_action": "stay",
+              "optimal_value": "0",
+              "myopic_value": "0",
+              "myopic_action_loss": "0"
+            },
+            {
+              "id": "s1",
+              "period": 1,
+              "jurisdiction": 0,
+              "liquid_resources": "4",
+              "actions": {
+                "stay": {
+                  "successor": "s2",
+                  "moving_cost": "0",
+                  "current_net_utility": "0",
+                  "continuation_value": "0",
+                  "value": "0"
+                },
+                "move": {
+                  "successor": "s3",
+                  "moving_cost": "4",
+                  "current_net_utility": "-2",
+                  "continuation_value": "0",
+                  "value": "-2"
+                }
+              },
+              "optimal_actions": [
+                "stay"
+              ],
+              "selected_action": "stay",
+              "myopic_action": "stay",
+              "optimal_value": "0",
+              "myopic_value": "0",
+              "myopic_action_loss": "0"
+            },
+            {
+              "id": "s2",
+              "period": 2,
+              "jurisdiction": 0,
+              "liquid_resources": "4",
+              "optimal_value": "0",
+              "myopic_value": "0"
+            },
+            {
+              "id": "s3",
+              "period": 2,
+              "jurisdiction": 1,
+              "liquid_resources": "0",
+              "optimal_value": "0",
+              "myopic_value": "0"
+            },
+            {
+              "id": "s4",
+              "period": 1,
+              "jurisdiction": 1,
+              "liquid_resources": "0",
+              "actions": {
+                "stay": {
+                  "successor": "s3",
+                  "moving_cost": "0",
+                  "current_net_utility": "2",
+                  "continuation_value": "0",
+                  "value": "2"
+                }
+              },
+              "optimal_actions": [
+                "stay"
+              ],
+              "selected_action": "stay",
+              "myopic_action": "stay",
+              "optimal_value": "2",
+              "myopic_value": "2",
+              "myopic_action_loss": "0"
+            }
+          ],
+          "state_count": 5,
+          "optimal_value": "0",
+          "myopic_value": "0",
+          "myopic_regret": "0"
+        }
+      },
+      "optimal": {
+        "history": [
+          {
+            "period": 1,
+            "policy": "RR",
+            "actions": {
+              "resident_0": "stay"
+            },
+            "final_jurisdiction": {
+              "resident_0": 0
+            },
+            "remaining_liquid_resources": {
+              "resident_0": "4"
+            },
+            "resident_moving_costs": {
+              "resident_0": "0"
+            },
+            "resident_net_utilities": {
+              "resident_0": "0"
+            },
+            "bellman_action_losses": {
+              "resident_0": "0"
+            },
+            "resident_discount_factors": {
+              "resident_0": "1"
+            },
+            "owner_net_receipts": [
+              "4",
+              "0"
+            ],
+            "owner_payoffs": [
+              "4",
+              "0"
+            ],
+            "owner_discount_factors": [
+              "1",
+              "1"
+            ]
+          },
+          {
+            "period": 2,
+            "policy": "RR",
+            "actions": {
+              "resident_0": "stay"
+            },
+            "final_jurisdiction": {
+              "resident_0": 0
+            },
+            "remaining_liquid_resources": {
+              "resident_0": "4"
+            },
+            "resident_moving_costs": {
+              "resident_0": "0"
+            },
+            "resident_net_utilities": {
+              "resident_0": "0"
+            },
+            "bellman_action_losses": {
+              "resident_0": "0"
+            },
+            "resident_discount_factors": {
+              "resident_0": "1"
+            },
+            "owner_net_receipts": [
+              "4",
+              "0"
+            ],
+            "owner_payoffs": [
+              "4",
+              "0"
+            ],
+            "owner_discount_factors": [
+              "1",
+              "1"
+            ]
+          }
+        ],
+        "final_jurisdiction": {
+          "resident_0": 0
+        },
+        "final_population": [
+          1,
+          0
+        ],
+        "remaining_liquid_resources": {
+          "resident_0": "4"
+        },
+        "cumulative_moving_costs": {
+          "resident_0": "0"
+        },
+        "cumulative_resident_net_utilities": {
+          "resident_0": "0"
+        },
+        "discounted_resident_net_utilities": {
+          "resident_0": "0"
+        },
+        "discounted_bellman_losses": {
+          "resident_0": "0"
+        },
+        "cumulative_owner_payoffs": [
+          "8",
+          "0"
+        ],
+        "cumulative_discounted_owner_payoffs": [
+          "8",
+          "0"
+        ]
+      },
+      "myopic": {
+        "history": [
+          {
+            "period": 1,
+            "policy": "RR",
+            "actions": {
+              "resident_0": "stay"
+            },
+            "final_jurisdiction": {
+              "resident_0": 0
+            },
+            "remaining_liquid_resources": {
+              "resident_0": "4"
+            },
+            "resident_moving_costs": {
+              "resident_0": "0"
+            },
+            "resident_net_utilities": {
+              "resident_0": "0"
+            },
+            "bellman_action_losses": {
+              "resident_0": "0"
+            },
+            "resident_discount_factors": {
+              "resident_0": "1"
+            },
+            "owner_net_receipts": [
+              "4",
+              "0"
+            ],
+            "owner_payoffs": [
+              "4",
+              "0"
+            ],
+            "owner_discount_factors": [
+              "1",
+              "1"
+            ]
+          },
+          {
+            "period": 2,
+            "policy": "RR",
+            "actions": {
+              "resident_0": "stay"
+            },
+            "final_jurisdiction": {
+              "resident_0": 0
+            },
+            "remaining_liquid_resources": {
+              "resident_0": "4"
+            },
+            "resident_moving_costs": {
+              "resident_0": "0"
+            },
+            "resident_net_utilities": {
+              "resident_0": "0"
+            },
+            "bellman_action_losses": {
+              "resident_0": "0"
+            },
+            "resident_discount_factors": {
+              "resident_0": "1"
+            },
+            "owner_net_receipts": [
+              "4",
+              "0"
+            ],
+            "owner_payoffs": [
+              "4",
+              "0"
+            ],
+            "owner_discount_factors": [
+              "1",
+              "1"
+            ]
+          }
+        ],
+        "final_jurisdiction": {
+          "resident_0": 0
+        },
+        "final_population": [
+          1,
+          0
+        ],
+        "remaining_liquid_resources": {
+          "resident_0": "4"
+        },
+        "cumulative_moving_costs": {
+          "resident_0": "0"
+        },
+        "cumulative_resident_net_utilities": {
+          "resident_0": "0"
+        },
+        "discounted_resident_net_utilities": {
+          "resident_0": "0"
+        },
+        "discounted_bellman_losses": {
+          "resident_0": "0"
+        },
+        "cumulative_owner_payoffs": [
+          "8",
+          "0"
+        ],
+        "cumulative_discounted_owner_payoffs": [
+          "8",
+          "0"
+        ]
+      },
+      "solution_concept": "Independent finite-horizon Bellman-optimal resident migration plans under a known exogenous policy schedule.",
+      "assumptions": [
+        "The entire deterministic policy schedule and horizon are known. Owner policies do not react to migration; no credible commitment mechanism is modeled.",
+        "Each destination is closed or its inbound quota is at least total population. Hence admission never rations feasible applicants on any path, and individual problems separate.",
+        "Each resident maximizes their own discounted net utility. Period utility and moving cost are stipulated in comparable units; no interpersonal sum is used.",
+        "Locations and funds persist, each move including a return pays the same cost, and terminal utility and terminal value of unused liquidity are zero.",
+        "Fixed identities and preferences, no income, borrowing, replenishment, household formation, birth or death. Owners receive stipulated per-period receipts.",
+        "All feasible continuation states and actions are evaluated, including moves that reduce current utility. Tied optimal actions are retained; the explicit tie rule selects one trajectory."
+      ],
+      "limitations": [
+        "This is not a joint strategic owner-resident equilibrium, rationed application game, endogenous saving/income model or infinite-horizon solution.",
+        "At zero discount the selected policy remains Bellman-optimal at every state; later decisions need not be unique among root-optimal full paths.",
+        "Regret is a same-person conditional model comparison, not measured mistakes, interpersonal welfare, empirical uncertainty or a policy recommendation.",
+        "No empirical data, preference estimation, calendar calibration, new Lean theorem, integrated-engine change or whole-society validation."
+      ],
+      "forward_looking_residents": true,
+      "joint_owner_resident_equilibrium_solved": false,
+      "admission_competition_modeled": false,
+      "empirical_data_used": false,
+      "calendar_time_calibrated": false,
+      "whole_society_validated": false
+    },
+    "future_tie_move": {
+      "schema": "institutional-lab/bilateral-resident-planning/v1",
+      "inputs": {
+        "residents": [
+          {
+            "id": "resident_0",
+            "origin": 0,
+            "utility": [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "2",
+                "2"
+              ]
+            ],
+            "owner_net_receipts": [
+              "4",
+              "1"
+            ],
+            "moving_cost": "4",
+            "liquid_resources": "4",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 0
+          }
+        ],
+        "policies": [
+          "RR",
+          "RR"
+        ],
+        "admission_slots": [
+          2,
+          2
+        ],
+        "extraction_gains": [
+          "3",
+          "3"
+        ],
+        "exposures": [
+          "1",
+          "1"
+        ],
+        "policy_biases": [
+          "0",
+          "0"
+        ],
+        "owner_discounts": [
+          "1",
+          "1"
+        ],
+        "resident_discounts": {
+          "resident_0": "1"
+        },
+        "tie_break": "move"
+      },
+      "input_sha256": "615b469afbbf61c7f0641f6a0de68f784c8eb520e99c2fdf7ac9d7f2d5b50490",
+      "resident_plans": {
+        "resident_0": {
+          "root": "s0",
+          "nodes": [
+            {
+              "id": "s0",
+              "period": 0,
+              "jurisdiction": 0,
+              "liquid_resources": "4",
+              "actions": {
+                "stay": {
+                  "successor": "s1",
+                  "moving_cost": "0",
+                  "current_net_utility": "0",
+                  "continuation_value": "0",
+                  "value": "0"
+                },
+                "move": {
+                  "successor": "s4",
+                  "moving_cost": "4",
+                  "current_net_utility": "-2",
+                  "continuation_value": "2",
+                  "value": "0"
+                }
+              },
+              "optimal_actions": [
+                "stay",
+                "move"
+              ],
+              "selected_action": "move",
+              "myopic_action": "stay",
+              "optimal_value": "0",
+              "myopic_value": "0",
+              "myopic_action_loss": "0"
+            },
+            {
+              "id": "s1",
+              "period": 1,
+              "jurisdiction": 0,
+              "liquid_resources": "4",
+              "actions": {
+                "stay": {
+                  "successor": "s2",
+                  "moving_cost": "0",
+                  "current_net_utility": "0",
+                  "continuation_value": "0",
+                  "value": "0"
+                },
+                "move": {
+                  "successor": "s3",
+                  "moving_cost": "4",
+                  "current_net_utility": "-2",
+                  "continuation_value": "0",
+                  "value": "-2"
+                }
+              },
+              "optimal_actions": [
+                "stay"
+              ],
+              "selected_action": "stay",
+              "myopic_action": "stay",
+              "optimal_value": "0",
+              "myopic_value": "0",
+              "myopic_action_loss": "0"
+            },
+            {
+              "id": "s2",
+              "period": 2,
+              "jurisdiction": 0,
+              "liquid_resources": "4",
+              "optimal_value": "0",
+              "myopic_value": "0"
+            },
+            {
+              "id": "s3",
+              "period": 2,
+              "jurisdiction": 1,
+              "liquid_resources": "0",
+              "optimal_value": "0",
+              "myopic_value": "0"
+            },
+            {
+              "id": "s4",
+              "period": 1,
+              "jurisdiction": 1,
+              "liquid_resources": "0",
+              "actions": {
+                "stay": {
+                  "successor": "s3",
+                  "moving_cost": "0",
+                  "current_net_utility": "2",
+                  "continuation_value": "0",
+                  "value": "2"
+                }
+              },
+              "optimal_actions": [
+                "stay"
+              ],
+              "selected_action": "stay",
+              "myopic_action": "stay",
+              "optimal_value": "2",
+              "myopic_value": "2",
+              "myopic_action_loss": "0"
+            }
+          ],
+          "state_count": 5,
+          "optimal_value": "0",
+          "myopic_value": "0",
+          "myopic_regret": "0"
+        }
+      },
+      "optimal": {
+        "history": [
+          {
+            "period": 1,
+            "policy": "RR",
+            "actions": {
+              "resident_0": "move"
+            },
+            "final_jurisdiction": {
+              "resident_0": 1
+            },
+            "remaining_liquid_resources": {
+              "resident_0": "0"
+            },
+            "resident_moving_costs": {
+              "resident_0": "4"
+            },
+            "resident_net_utilities": {
+              "resident_0": "-2"
+            },
+            "bellman_action_losses": {
+              "resident_0": "0"
+            },
+            "resident_discount_factors": {
+              "resident_0": "1"
+            },
+            "owner_net_receipts": [
+              "0",
+              "1"
+            ],
+            "owner_payoffs": [
+              "0",
+              "1"
+            ],
+            "owner_discount_factors": [
+              "1",
+              "1"
+            ]
+          },
+          {
+            "period": 2,
+            "policy": "RR",
+            "actions": {
+              "resident_0": "stay"
+            },
+            "final_jurisdiction": {
+              "resident_0": 1
+            },
+            "remaining_liquid_resources": {
+              "resident_0": "0"
+            },
+            "resident_moving_costs": {
+              "resident_0": "0"
+            },
+            "resident_net_utilities": {
+              "resident_0": "2"
+            },
+            "bellman_action_losses": {
+              "resident_0": "0"
+            },
+            "resident_discount_factors": {
+              "resident_0": "1"
+            },
+            "owner_net_receipts": [
+              "0",
+              "1"
+            ],
+            "owner_payoffs": [
+              "0",
+              "1"
+            ],
+            "owner_discount_factors": [
+              "1",
+              "1"
+            ]
+          }
+        ],
+        "final_jurisdiction": {
+          "resident_0": 1
+        },
+        "final_population": [
+          0,
+          1
+        ],
+        "remaining_liquid_resources": {
+          "resident_0": "0"
+        },
+        "cumulative_moving_costs": {
+          "resident_0": "4"
+        },
+        "cumulative_resident_net_utilities": {
+          "resident_0": "0"
+        },
+        "discounted_resident_net_utilities": {
+          "resident_0": "0"
+        },
+        "discounted_bellman_losses": {
+          "resident_0": "0"
+        },
+        "cumulative_owner_payoffs": [
+          "0",
+          "2"
+        ],
+        "cumulative_discounted_owner_payoffs": [
+          "0",
+          "2"
+        ]
+      },
+      "myopic": {
+        "history": [
+          {
+            "period": 1,
+            "policy": "RR",
+            "actions": {
+              "resident_0": "stay"
+            },
+            "final_jurisdiction": {
+              "resident_0": 0
+            },
+            "remaining_liquid_resources": {
+              "resident_0": "4"
+            },
+            "resident_moving_costs": {
+              "resident_0": "0"
+            },
+            "resident_net_utilities": {
+              "resident_0": "0"
+            },
+            "bellman_action_losses": {
+              "resident_0": "0"
+            },
+            "resident_discount_factors": {
+              "resident_0": "1"
+            },
+            "owner_net_receipts": [
+              "4",
+              "0"
+            ],
+            "owner_payoffs": [
+              "4",
+              "0"
+            ],
+            "owner_discount_factors": [
+              "1",
+              "1"
+            ]
+          },
+          {
+            "period": 2,
+            "policy": "RR",
+            "actions": {
+              "resident_0": "stay"
+            },
+            "final_jurisdiction": {
+              "resident_0": 0
+            },
+            "remaining_liquid_resources": {
+              "resident_0": "4"
+            },
+            "resident_moving_costs": {
+              "resident_0": "0"
+            },
+            "resident_net_utilities": {
+              "resident_0": "0"
+            },
+            "bellman_action_losses": {
+              "resident_0": "0"
+            },
+            "resident_discount_factors": {
+              "resident_0": "1"
+            },
+            "owner_net_receipts": [
+              "4",
+              "0"
+            ],
+            "owner_payoffs": [
+              "4",
+              "0"
+            ],
+            "owner_discount_factors": [
+              "1",
+              "1"
+            ]
+          }
+        ],
+        "final_jurisdiction": {
+          "resident_0": 0
+        },
+        "final_population": [
+          1,
+          0
+        ],
+        "remaining_liquid_resources": {
+          "resident_0": "4"
+        },
+        "cumulative_moving_costs": {
+          "resident_0": "0"
+        },
+        "cumulative_resident_net_utilities": {
+          "resident_0": "0"
+        },
+        "discounted_resident_net_utilities": {
+          "resident_0": "0"
+        },
+        "discounted_bellman_losses": {
+          "resident_0": "0"
+        },
+        "cumulative_owner_payoffs": [
+          "8",
+          "0"
+        ],
+        "cumulative_discounted_owner_payoffs": [
+          "8",
+          "0"
+        ]
+      },
+      "solution_concept": "Independent finite-horizon Bellman-optimal resident migration plans under a known exogenous policy schedule.",
+      "assumptions": [
+        "The entire deterministic policy schedule and horizon are known. Owner policies do not react to migration; no credible commitment mechanism is modeled.",
+        "Each destination is closed or its inbound quota is at least total population. Hence admission never rations feasible applicants on any path, and individual problems separate.",
+        "Each resident maximizes their own discounted net utility. Period utility and moving cost are stipulated in comparable units; no interpersonal sum is used.",
+        "Locations and funds persist, each move including a return pays the same cost, and terminal utility and terminal value of unused liquidity are zero.",
+        "Fixed identities and preferences, no income, borrowing, replenishment, household formation, birth or death. Owners receive stipulated per-period receipts.",
+        "All feasible continuation states and actions are evaluated, including moves that reduce current utility. Tied optimal actions are retained; the explicit tie rule selects one trajectory."
+      ],
+      "limitations": [
+        "This is not a joint strategic owner-resident equilibrium, rationed application game, endogenous saving/income model or infinite-horizon solution.",
+        "At zero discount the selected policy remains Bellman-optimal at every state; later decisions need not be unique among root-optimal full paths.",
+        "Regret is a same-person conditional model comparison, not measured mistakes, interpersonal welfare, empirical uncertainty or a policy recommendation.",
+        "No empirical data, preference estimation, calendar calibration, new Lean theorem, integrated-engine change or whole-society validation."
+      ],
+      "forward_looking_residents": true,
+      "joint_owner_resident_equilibrium_solved": false,
+      "admission_competition_modeled": false,
+      "empirical_data_used": false,
+      "calendar_time_calibrated": false,
+      "whole_society_validated": false
+    },
+    "two_residents": {
+      "schema": "institutional-lab/bilateral-resident-planning/v1",
+      "inputs": {
+        "residents": [
+          {
+            "id": "resident_0",
+            "origin": 0,
+            "utility": [
+              [
+                "4",
+                "0"
+              ],
+              [
+                "4",
+                "0"
+              ]
+            ],
+            "owner_net_receipts": [
+              "4",
+              "1"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "1",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 0
+          },
+          {
+            "id": "resident_1",
+            "origin": 1,
+            "utility": [
+              [
+                "4",
+                "0"
+              ],
+              [
+                "4",
+                "0"
+              ]
+            ],
+            "owner_net_receipts": [
+              "1",
+              "4"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "1",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 1
+          }
+        ],
+        "policies": [
+          "XR",
+          "RX",
+          "RX"
+        ],
+        "admission_slots": [
+          2,
+          2
+        ],
+        "extraction_gains": [
+          "3",
+          "3"
+        ],
+        "exposures": [
+          "1",
+          "1"
+        ],
+        "policy_biases": [
+          "0",
+          "0"
+        ],
+        "owner_discounts": [
+          "1",
+          "1"
+        ],
+        "resident_discounts": {
+          "resident_0": "1",
+          "resident_1": "1"
+        },
+        "tie_break": "stay"
+      },
+      "input_sha256": "cc5601d18f9ea3bfe1840a7be50b0928784ac45075b765e705fef22a01589d9e",
+      "resident_plans": {
+        "resident_0": {
+          "root": "s0",
+          "nodes": [
+            {
+              "id": "s0",
+              "period": 0,
+              "jurisdiction": 0,
+              "liquid_resources": "1",
+              "actions": {
+                "stay": {
+                  "successor": "s1",
+                  "moving_cost": "0",
+                  "current_net_utility": "0",
+                  "continuation_value": "8",
+                  "value": "8"
+                },
+                "move": {
+                  "successor": "s6",
+                  "moving_cost": "1",
+                  "current_net_utility": "3",
+                  "continuation_value": "0",
+                  "value": "3"
+                }
+              },
+              "optimal_actions": [
+                "stay"
+              ],
+              "selected_action": "stay",
+              "myopic_action": "move",
+              "optimal_value": "8",
+              "myopic_value": "3",
+              "myopic_action_loss": "5"
+            },
+            {
+              "id": "s1",
+              "period": 1,
+              "jurisdiction": 0,
+              "liquid_resources": "1",
+              "actions": {
+                "stay": {
+                  "successor": "s2",
+                  "moving_cost": "0",
+                  "current_net_utility": "4",
+                  "continuation_value": "4",
+                  "value": "8"
+                },
+                "move": {
+                  "successor": "s5",
+                  "moving_cost": "1",
+                  "current_net_utility": "-1",
+                  "continuation_value": "0",
+                  "value": "-1"
+                }
+              },
+              "optimal_actions": [
+                "stay"
+              ],
+              "selected_action": "stay",
+              "myopic_action": "stay",
+              "optimal_value": "8",
+              "myopic_value": "8",
+              "myopic_action_loss": "0"
+            },
+            {
+              "id": "s2",
+              "period": 2,
+              "jurisdiction": 0,
+              "liquid_resources": "1",
+              "actions": {
+                "stay": {
+                  "successor": "s3",
+                  "moving_cost": "0",
+                  "current_net_utility": "4",
+                  "continuation_value": "0",
+                  "value": "4"
+                },
+                "move": {
+                  "successor": "s4",
+                  "moving_cost": "1",
+                  "current_net_utility": "-1",
+                  "continuation_value": "0",
+                  "value": "-1"
+                }
+              },
+              "optimal_actions": [
+                "stay"
+              ],
+              "selected_action": "stay",
+              "myopic_action": "stay",
+              "optimal_value": "4",
+              "myopic_value": "4",
+              "myopic_action_loss": "0"
+            },
+            {
+              "id": "s3",
+              "period": 3,
+              "jurisdiction": 0,
+              "liquid_resources": "1",
+              "optimal_value": "0",
+              "myopic_value": "0"
+            },
+            {
+              "id": "s4",
+              "period": 3,
+              "jurisdiction": 1,
+              "liquid_resources": "0",
+              "optimal_value": "0",
+              "myopic_value": "0"
+            },
+            {
+              "id": "s5",
+              "period": 2,
+              "jurisdiction": 1,
+              "liquid_resources": "0",
+              "actions": {
+                "stay": {
+                  "successor": "s4",
+                  "moving_cost": "0",
+                  "current_net_utility": "0",
+                  "continuation_value": "0",
+                  "value": "0"
+                }
+              },
+              "optimal_actions": [
+                "stay"
+              ],
+              "selected_action": "stay",
+              "myopic_action": "stay",
+              "optimal_value": "0",
+              "myopic_value": "0",
+              "myopic_action_loss": "0"
+            },
+            {
+              "id": "s6",
+              "period": 1,
+              "jurisdiction": 1,
+              "liquid_resources": "0",
+              "actions": {
+                "stay": {
+                  "successor": "s5",
+                  "moving_cost": "0",
+                  "current_net_utility": "0",
+                  "continuation_value": "0",
+                  "value": "0"
+                }
+              },
+              "optimal_actions": [
+                "stay"
+              ],
+              "selected_action": "stay",
+              "myopic_action": "stay",
+              "optimal_value": "0",
+              "myopic_value": "0",
+              "myopic_action_loss": "0"
+            }
+          ],
+          "state_count": 7,
+          "optimal_value": "8",
+          "myopic_value": "3",
+          "myopic_regret": "5"
+        },
+        "resident_1": {
+          "root": "s0",
+          "nodes": [
+            {
+              "id": "s0",
+              "period": 0,
+              "jurisdiction": 1,
+              "liquid_resources": "1",
+              "actions": {
+                "stay": {
+                  "successor": "s1",
+                  "moving_cost": "0",
+                  "current_net_utility": "4",
+                  "continuation_value": "7",
+                  "value": "11"
+                },
+                "move": {
+                  "successor": "s6",
+                  "moving_cost": "1",
+                  "current_net_utility": "-1",
+                  "continuation_value": "8",
+                  "value": "7"
+                }
+              },
+              "optimal_actions": [
+                "stay"
+              ],
+              "selected_action": "stay",
+              "myopic_action": "stay",
+              "optimal_value": "11",
+              "myopic_value": "11",
+              "myopic_action_loss": "0"
+            },
+            {
+              "id": "s1",
+              "period": 1,
+              "jurisdiction": 1,
+              "liquid_resources": "1",
+              "actions": {
+                "stay": {
+                  "successor": "s2",
+                  "moving_cost": "0",
+                  "current_net_utility": "0",
+                  "continuation_value": "3",
+                  "value": "3"
+                },
+                "move": {
+                  "successor": "s5",
+                  "moving_cost": "1",
+                  "current_net_utility": "3",
+                  "continuation_value": "4",
+                  "value": "7"
+                }
+              },
+              "optimal_actions": [
+                "move"
+              ],
+              "selected_action": "move",
+              "myopic_action": "move",
+              "optimal_value": "7",
+              "myopic_value": "7",
+              "myopic_action_loss": "0"
+            },
+            {
+              "id": "s2",
+              "period": 2,
+              "jurisdiction": 1,
+              "liquid_resources": "1",
+              "actions": {
+                "stay": {
+                  "successor": "s3",
+                  "moving_cost": "0",
+                  "current_net_utility": "0",
+                  "continuation_value": "0",
+                  "value": "0"
+                },
+                "move": {
+                  "successor": "s4",
+                  "moving_cost": "1",
+                  "current_net_utility": "3",
+                  "continuation_value": "0",
+                  "value": "3"
+                }
+              },
+              "optimal_actions": [
+                "move"
+              ],
+              "selected_action": "move",
+              "myopic_action": "move",
+              "optimal_value": "3",
+              "myopic_value": "3",
+              "myopic_action_loss": "0"
+            },
+            {
+              "id": "s3",
+              "period": 3,
+              "jurisdiction": 1,
+              "liquid_resources": "1",
+              "optimal_value": "0",
+              "myopic_value": "0"
+            },
+            {
+              "id": "s4",
+              "period": 3,
+              "jurisdiction": 0,
+              "liquid_resources": "0",
+              "optimal_value": "0",
+              "myopic_value": "0"
+            },
+            {
+              "id": "s5",
+              "period": 2,
+              "jurisdiction": 0,
+              "liquid_resources": "0",
+              "actions": {
+                "stay": {
+                  "successor": "s4",
+                  "moving_cost": "0",
+                  "current_net_utility": "4",
+                  "continuation_value": "0",
+                  "value": "4"
+                }
+              },
+              "optimal_actions": [
+                "stay"
+              ],
+              "selected_action": "stay",
+              "myopic_action": "stay",
+              "optimal_value": "4",
+              "myopic_value": "4",
+              "myopic_action_loss": "0"
+            },
+            {
+              "id": "s6",
+              "period": 1,
+              "jurisdiction": 0,
+              "liquid_resources": "0",
+              "actions": {
+                "stay": {
+                  "successor": "s5",
+                  "moving_cost": "0",
+                  "current_net_utility": "4",
+                  "continuation_value": "4",
+                  "value": "8"
+                }
+              },
+              "optimal_actions": [
+                "stay"
+              ],
+              "selected_action": "stay",
+              "myopic_action": "stay",
+              "optimal_value": "8",
+              "myopic_value": "8",
+              "myopic_action_loss": "0"
+            }
+          ],
+          "state_count": 7,
+          "optimal_value": "11",
+          "myopic_value": "11",
+          "myopic_regret": "0"
+        }
+      },
+      "optimal": {
+        "history": [
+          {
+            "period": 1,
+            "policy": "XR",
+            "actions": {
+              "resident_0": "stay",
+              "resident_1": "stay"
+            },
+            "final_jurisdiction": {
+              "resident_0": 0,
+              "resident_1": 1
+            },
+            "remaining_liquid_resources": {
+              "resident_0": "1",
+              "resident_1": "1"
+            },
+            "resident_moving_costs": {
+              "resident_0": "0",
+              "resident_1": "0"
+            },
+            "resident_net_utilities": {
+              "resident_0": "0",
+              "resident_1": "4"
+            },
+            "bellman_action_losses": {
+              "resident_0": "0",
+              "resident_1": "0"
+            },
+            "resident_discount_factors": {
+              "resident_0": "1",
+              "resident_1": "1"
+            },
+            "owner_net_receipts": [
+              "4",
+              "4"
+            ],
+            "owner_payoffs": [
+              "7",
+              "4"
+            ],
+            "owner_discount_factors": [
+              "1",
+              "1"
+            ]
+          },
+          {
+            "period": 2,
+            "policy": "RX",
+            "actions": {
+              "resident_0": "stay",
+              "resident_1": "move"
+            },
+            "final_jurisdiction": {
+              "resident_0": 0,
+              "resident_1": 0
+            },
+            "remaining_liquid_resources": {
+              "resident_0": "1",
+              "resident_1": "0"
+            },
+            "resident_moving_costs": {
+              "resident_0": "0",
+              "resident_1": "1"
+            },
+            "resident_net_utilities": {
+              "resident_0": "4",
+              "resident_1": "3"
+            },
+            "bellman_action_losses": {
+              "resident_0": "0",
+              "resident_1": "0"
+            },
+            "resident_discount_factors": {
+              "resident_0": "1",
+              "resident_1": "1"
+            },
+            "owner_net_receipts": [
+              "5",
+              "0"
+            ],
+            "owner_payoffs": [
+              "5",
+              "3"
+            ],
+            "owner_discount_factors": [
+              "1",
+              "1"
+            ]
+          },
+          {
+            "period": 3,
+            "policy": "RX",
+            "actions": {
+              "resident_0": "stay",
+              "resident_1": "stay"
+            },
+            "final_jurisdiction": {
+              "resident_0": 0,
+              "resident_1": 0
+            },
+            "remaining_liquid_resources": {
+              "resident_0": "1",
+              "resident_1": "0"
+            },
+            "resident_moving_costs": {
+              "resident_0": "0",
+              "resident_1": "0"
+            },
+            "resident_net_utilities": {
+              "resident_0": "4",
+              "resident_1": "4"
+            },
+            "bellman_action_losses": {
+              "resident_0": "0",
+              "resident_1": "0"
+            },
+            "resident_discount_factors": {
+              "resident_0": "1",
+              "resident_1": "1"
+            },
+            "owner_net_receipts": [
+              "5",
+              "0"
+            ],
+            "owner_payoffs": [
+              "5",
+              "3"
+            ],
+            "owner_discount_factors": [
+              "1",
+              "1"
+            ]
+          }
+        ],
+        "final_jurisdiction": {
+          "resident_0": 0,
+          "resident_1": 0
+        },
+        "final_population": [
+          2,
+          0
+        ],
+        "remaining_liquid_resources": {
+          "resident_0": "1",
+          "resident_1": "0"
+        },
+        "cumulative_moving_costs": {
+          "resident_0": "0",
+          "resident_1": "1"
+        },
+        "cumulative_resident_net_utilities": {
+          "resident_0": "8",
+          "resident_1": "11"
+        },
+        "discounted_resident_net_utilities": {
+          "resident_0": "8",
+          "resident_1": "11"
+        },
+        "discounted_bellman_losses": {
+          "resident_0": "0",
+          "resident_1": "0"
+        },
+        "cumulative_owner_payoffs": [
+          "17",
+          "10"
+        ],
+        "cumulative_discounted_owner_payoffs": [
+          "17",
+          "10"
+        ]
+      },
+      "myopic": {
+        "history": [
+          {
+            "period": 1,
+            "policy": "XR",
+            "actions": {
+              "resident_0": "move",
+              "resident_1": "stay"
+            },
+            "final_jurisdiction": {
+              "resident_0": 1,
+              "resident_1": 1
+            },
+            "remaining_liquid_resources": {
+              "resident_0": "0",
+              "resident_1": "1"
+            },
+            "resident_moving_costs": {
+              "resident_0": "1",
+              "resident_1": "0"
+            },
+            "resident_net_utilities": {
+              "resident_0": "3",
+              "resident_1": "4"
+            },
+            "bellman_action_losses": {
+              "resident_0": "5",
+              "resident_1": "0"
+            },
+            "resident_discount_factors": {
+              "resident_0": "1",
+              "resident_1": "1"
+            },
+            "owner_net_receipts": [
+              "0",
+              "5"
+            ],
+            "owner_payoffs": [
+              "3",
+              "5"
+            ],
+            "owner_discount_factors": [
+              "1",
+              "1"
+            ]
+          },
+          {
+            "period": 2,
+            "policy": "RX",
+            "actions": {
+              "resident_0": "stay",
+              "resident_1": "move"
+            },
+            "final_jurisdiction": {
+              "resident_0": 1,
+              "resident_1": 0
+            },
+            "remaining_liquid_resources": {
+              "resident_0": "0",
+              "resident_1": "0"
+            },
+            "resident_moving_costs": {
+              "resident_0": "0",
+              "resident_1": "1"
+            },
+            "resident_net_utilities": {
+              "resident_0": "0",
+              "resident_1": "3"
+            },
+            "bellman_action_losses": {
+              "resident_0": "0",
+              "resident_1": "0"
+            },
+            "resident_discount_factors": {
+              "resident_0": "1",
+              "resident_1": "1"
+            },
+            "owner_net_receipts": [
+              "1",
+              "1"
+            ],
+            "owner_payoffs": [
+              "1",
+              "4"
+            ],
+            "owner_discount_factors": [
+              "1",
+              "1"
+            ]
+          },
+          {
+            "period": 3,
+            "policy": "RX",
+            "actions": {
+              "resident_0": "stay",
+              "resident_1": "stay"
+            },
+            "final_jurisdiction": {
+              "resident_0": 1,
+              "resident_1": 0
+            },
+            "remaining_liquid_resources": {
+              "resident_0": "0",
+              "resident_1": "0"
+            },
+            "resident_moving_costs": {
+              "resident_0": "0",
+              "resident_1": "0"
+            },
+            "resident_net_utilities": {
+              "resident_0": "0",
+              "resident_1": "4"
+            },
+            "bellman_action_losses": {
+              "resident_0": "0",
+              "resident_1": "0"
+            },
+            "resident_discount_factors": {
+              "resident_0": "1",
+              "resident_1": "1"
+            },
+            "owner_net_receipts": [
+              "1",
+              "1"
+            ],
+            "owner_payoffs": [
+              "1",
+              "4"
+            ],
+            "owner_discount_factors": [
+              "1",
+              "1"
+            ]
+          }
+        ],
+        "final_jurisdiction": {
+          "resident_0": 1,
+          "resident_1": 0
+        },
+        "final_population": [
+          1,
+          1
+        ],
+        "remaining_liquid_resources": {
+          "resident_0": "0",
+          "resident_1": "0"
+        },
+        "cumulative_moving_costs": {
+          "resident_0": "1",
+          "resident_1": "1"
+        },
+        "cumulative_resident_net_utilities": {
+          "resident_0": "3",
+          "resident_1": "11"
+        },
+        "discounted_resident_net_utilities": {
+          "resident_0": "3",
+          "resident_1": "11"
+        },
+        "discounted_bellman_losses": {
+          "resident_0": "5",
+          "resident_1": "0"
+        },
+        "cumulative_owner_payoffs": [
+          "5",
+          "13"
+        ],
+        "cumulative_discounted_owner_payoffs": [
+          "5",
+          "13"
+        ]
+      },
+      "solution_concept": "Independent finite-horizon Bellman-optimal resident migration plans under a known exogenous policy schedule.",
+      "assumptions": [
+        "The entire deterministic policy schedule and horizon are known. Owner policies do not react to migration; no credible commitment mechanism is modeled.",
+        "Each destination is closed or its inbound quota is at least total population. Hence admission never rations feasible applicants on any path, and individual problems separate.",
+        "Each resident maximizes their own discounted net utility. Period utility and moving cost are stipulated in comparable units; no interpersonal sum is used.",
+        "Locations and funds persist, each move including a return pays the same cost, and terminal utility and terminal value of unused liquidity are zero.",
+        "Fixed identities and preferences, no income, borrowing, replenishment, household formation, birth or death. Owners receive stipulated per-period receipts.",
+        "All feasible continuation states and actions are evaluated, including moves that reduce current utility. Tied optimal actions are retained; the explicit tie rule selects one trajectory."
+      ],
+      "limitations": [
+        "This is not a joint strategic owner-resident equilibrium, rationed application game, endogenous saving/income model or infinite-horizon solution.",
+        "At zero discount the selected policy remains Bellman-optimal at every state; later decisions need not be unique among root-optimal full paths.",
+        "Regret is a same-person conditional model comparison, not measured mistakes, interpersonal welfare, empirical uncertainty or a policy recommendation.",
+        "No empirical data, preference estimation, calendar calibration, new Lean theorem, integrated-engine change or whole-society validation."
+      ],
+      "forward_looking_residents": true,
+      "joint_owner_resident_equilibrium_solved": false,
+      "admission_competition_modeled": false,
+      "empirical_data_used": false,
+      "calendar_time_calibrated": false,
+      "whole_society_validated": false
+    },
+    "closed_destination": {
+      "schema": "institutional-lab/bilateral-resident-planning/v1",
+      "inputs": {
+        "residents": [
+          {
+            "id": "resident_0",
+            "origin": 0,
+            "utility": [
+              [
+                "4",
+                "0"
+              ],
+              [
+                "4",
+                "0"
+              ]
+            ],
+            "owner_net_receipts": [
+              "4",
+              "1"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "1",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 0
+          }
+        ],
+        "policies": [
+          "XR",
+          "RX",
+          "RX"
+        ],
+        "admission_slots": [
+          2,
+          0
+        ],
+        "extraction_gains": [
+          "3",
+          "3"
+        ],
+        "exposures": [
+          "1",
+          "1"
+        ],
+        "policy_biases": [
+          "0",
+          "0"
+        ],
+        "owner_discounts": [
+          "1",
+          "1"
+        ],
+        "resident_discounts": {
+          "resident_0": "1"
+        },
+        "tie_break": "stay"
+      },
+      "input_sha256": "8f430c4cd4e4017b80b4837547abcb2e0295fc1a361acbc69d95f2ba24510513",
+      "resident_plans": {
+        "resident_0": {
+          "root": "s0",
+          "nodes": [
+            {
+              "id": "s0",
+              "period": 0,
+              "jurisdiction": 0,
+              "liquid_resources": "1",
+              "actions": {
+                "stay": {
+                  "successor": "s1",
+                  "moving_cost": "0",
+                  "current_net_utility": "0",
+                  "continuation_value": "8",
+                  "value": "8"
+                }
+              },
+              "optimal_actions": [
+                "stay"
+              ],
+              "selected_action": "stay",
+              "myopic_action": "stay",
+              "optimal_value": "8",
+              "myopic_value": "8",
+              "myopic_action_loss": "0"
+            },
+            {
+              "id": "s1",
+              "period": 1,
+              "jurisdiction": 0,
+              "liquid_resources": "1",
+              "actions": {
+                "stay": {
+                  "successor": "s2",
+                  "moving_cost": "0",
+                  "current_net_utility": "4",
+                  "continuation_value": "4",
+                  "value": "8"
+                }
+              },
+              "optimal_actions": [
+                "stay"
+              ],
+              "selected_action": "stay",
+              "myopic_action": "stay",
+              "optimal_value": "8",
+              "myopic_value": "8",
+              "myopic_action_loss": "0"
+            },
+            {
+              "id": "s2",
+              "period": 2,
+              "jurisdiction": 0,
+              "liquid_resources": "1",
+              "actions": {
+                "stay": {
+                  "successor": "s3",
+                  "moving_cost": "0",
+                  "current_net_utility": "4",
+                  "continuation_value": "0",
+                  "value": "4"
+                }
+              },
+              "optimal_actions": [
+                "stay"
+              ],
+              "selected_action": "stay",
+              "myopic_action": "stay",
+              "optimal_value": "4",
+              "myopic_value": "4",
+              "myopic_action_loss": "0"
+            },
+            {
+              "id": "s3",
+              "period": 3,
+              "jurisdiction": 0,
+              "liquid_resources": "1",
+              "optimal_value": "0",
+              "myopic_value": "0"
+            }
+          ],
+          "state_count": 4,
+          "optimal_value": "8",
+          "myopic_value": "8",
+          "myopic_regret": "0"
+        }
+      },
+      "optimal": {
+        "history": [
+          {
+            "period": 1,
+            "policy": "XR",
+            "actions": {
+              "resident_0": "stay"
+            },
+            "final_jurisdiction": {
+              "resident_0": 0
+            },
+            "remaining_liquid_resources": {
+              "resident_0": "1"
+            },
+            "resident_moving_costs": {
+              "resident_0": "0"
+            },
+            "resident_net_utilities": {
+              "resident_0": "0"
+            },
+            "bellman_action_losses": {
+              "resident_0": "0"
+            },
+            "resident_discount_factors": {
+              "resident_0": "1"
+            },
+            "owner_net_receipts": [
+              "4",
+              "0"
+            ],
+            "owner_payoffs": [
+              "7",
+              "0"
+            ],
+            "owner_discount_factors": [
+              "1",
+              "1"
+            ]
+          },
+          {
+            "period": 2,
+            "policy": "RX",
+            "actions": {
+              "resident_0": "stay"
+            },
+            "final_jurisdiction": {
+              "resident_0": 0
+            },
+            "remaining_liquid_resources": {
+              "resident_0": "1"
+            },
+            "resident_moving_costs": {
+              "resident_0": "0"
+            },
+            "resident_net_utilities": {
+              "resident_0": "4"
+            },
+            "bellman_action_losses": {
+              "resident_0": "0"
+            },
+            "resident_discount_factors": {
+              "resident_0": "1"
+            },
+            "owner_net_receipts": [
+              "4",
+              "0"
+            ],
+            "owner_payoffs": [
+              "4",
+              "3"
+            ],
+            "owner_discount_factors": [
+              "1",
+              "1"
+            ]
+          },
+          {
+            "period": 3,
+            "policy": "RX",
+            "actions": {
+              "resident_0": "stay"
+            },
+            "final_jurisdiction": {
+              "resident_0": 0
+            },
+            "remaining_liquid_resources": {
+              "resident_0": "1"
+            },
+            "resident_moving_costs": {
+              "resident_0": "0"
+            },
+            "resident_net_utilities": {
+              "resident_0": "4"
+            },
+            "bellman_action_losses": {
+              "resident_0": "0"
+            },
+            "resident_discount_factors": {
+              "resident_0": "1"
+            },
+            "owner_net_receipts": [
+              "4",
+              "0"
+            ],
+            "owner_payoffs": [
+              "4",
+              "3"
+            ],
+            "owner_discount_factors": [
+              "1",
+              "1"
+            ]
+          }
+        ],
+        "final_jurisdiction": {
+          "resident_0": 0
+        },
+        "final_population": [
+          1,
+          0
+        ],
+        "remaining_liquid_resources": {
+          "resident_0": "1"
+        },
+        "cumulative_moving_costs": {
+          "resident_0": "0"
+        },
+        "cumulative_resident_net_utilities": {
+          "resident_0": "8"
+        },
+        "discounted_resident_net_utilities": {
+          "resident_0": "8"
+        },
+        "discounted_bellman_losses": {
+          "resident_0": "0"
+        },
+        "cumulative_owner_payoffs": [
+          "15",
+          "6"
+        ],
+        "cumulative_discounted_owner_payoffs": [
+          "15",
+          "6"
+        ]
+      },
+      "myopic": {
+        "history": [
+          {
+            "period": 1,
+            "policy": "XR",
+            "actions": {
+              "resident_0": "stay"
+            },
+            "final_jurisdiction": {
+              "resident_0": 0
+            },
+            "remaining_liquid_resources": {
+              "resident_0": "1"
+            },
+            "resident_moving_costs": {
+              "resident_0": "0"
+            },
+            "resident_net_utilities": {
+              "resident_0": "0"
+            },
+            "bellman_action_losses": {
+              "resident_0": "0"
+            },
+            "resident_discount_factors": {
+              "resident_0": "1"
+            },
+            "owner_net_receipts": [
+              "4",
+              "0"
+            ],
+            "owner_payoffs": [
+              "7",
+              "0"
+            ],
+            "owner_discount_factors": [
+              "1",
+              "1"
+            ]
+          },
+          {
+            "period": 2,
+            "policy": "RX",
+            "actions": {
+              "resident_0": "stay"
+            },
+            "final_jurisdiction": {
+              "resident_0": 0
+            },
+            "remaining_liquid_resources": {
+              "resident_0": "1"
+            },
+            "resident_moving_costs": {
+              "resident_0": "0"
+            },
+            "resident_net_utilities": {
+              "resident_0": "4"
+            },
+            "bellman_action_losses": {
+              "resident_0": "0"
+            },
+            "resident_discount_factors": {
+              "resident_0": "1"
+            },
+            "owner_net_receipts": [
+              "4",
+              "0"
+            ],
+            "owner_payoffs": [
+              "4",
+              "3"
+            ],
+            "owner_discount_factors": [
+              "1",
+              "1"
+            ]
+          },
+          {
+            "period": 3,
+            "policy": "RX",
+            "actions": {
+              "resident_0": "stay"
+            },
+            "final_jurisdiction": {
+              "resident_0": 0
+            },
+            "remaining_liquid_resources": {
+              "resident_0": "1"
+            },
+            "resident_moving_costs": {
+              "resident_0": "0"
+            },
+            "resident_net_utilities": {
+              "resident_0": "4"
+            },
+            "bellman_action_losses": {
+              "resident_0": "0"
+            },
+            "resident_discount_factors": {
+              "resident_0": "1"
+            },
+            "owner_net_receipts": [
+              "4",
+              "0"
+            ],
+            "owner_payoffs": [
+              "4",
+              "3"
+            ],
+            "owner_discount_factors": [
+              "1",
+              "1"
+            ]
+          }
+        ],
+        "final_jurisdiction": {
+          "resident_0": 0
+        },
+        "final_population": [
+          1,
+          0
+        ],
+        "remaining_liquid_resources": {
+          "resident_0": "1"
+        },
+        "cumulative_moving_costs": {
+          "resident_0": "0"
+        },
+        "cumulative_resident_net_utilities": {
+          "resident_0": "8"
+        },
+        "discounted_resident_net_utilities": {
+          "resident_0": "8"
+        },
+        "discounted_bellman_losses": {
+          "resident_0": "0"
+        },
+        "cumulative_owner_payoffs": [
+          "15",
+          "6"
+        ],
+        "cumulative_discounted_owner_payoffs": [
+          "15",
+          "6"
+        ]
+      },
+      "solution_concept": "Independent finite-horizon Bellman-optimal resident migration plans under a known exogenous policy schedule.",
+      "assumptions": [
+        "The entire deterministic policy schedule and horizon are known. Owner policies do not react to migration; no credible commitment mechanism is modeled.",
+        "Each destination is closed or its inbound quota is at least total population. Hence admission never rations feasible applicants on any path, and individual problems separate.",
+        "Each resident maximizes their own discounted net utility. Period utility and moving cost are stipulated in comparable units; no interpersonal sum is used.",
+        "Locations and funds persist, each move including a return pays the same cost, and terminal utility and terminal value of unused liquidity are zero.",
+        "Fixed identities and preferences, no income, borrowing, replenishment, household formation, birth or death. Owners receive stipulated per-period receipts.",
+        "All feasible continuation states and actions are evaluated, including moves that reduce current utility. Tied optimal actions are retained; the explicit tie rule selects one trajectory."
+      ],
+      "limitations": [
+        "This is not a joint strategic owner-resident equilibrium, rationed application game, endogenous saving/income model or infinite-horizon solution.",
+        "At zero discount the selected policy remains Bellman-optimal at every state; later decisions need not be unique among root-optimal full paths.",
+        "Regret is a same-person conditional model comparison, not measured mistakes, interpersonal welfare, empirical uncertainty or a policy recommendation.",
+        "No empirical data, preference estimation, calendar calibration, new Lean theorem, integrated-engine change or whole-society validation."
+      ],
+      "forward_looking_residents": true,
+      "joint_owner_resident_equilibrium_solved": false,
+      "admission_competition_modeled": false,
+      "empirical_data_used": false,
+      "calendar_time_calibrated": false,
+      "whole_society_validated": false
+    },
+    "free_moves": {
+      "schema": "institutional-lab/bilateral-resident-planning/v1",
+      "inputs": {
+        "residents": [
+          {
+            "id": "resident_0",
+            "origin": 0,
+            "utility": [
+              [
+                "4",
+                "0"
+              ],
+              [
+                "4",
+                "0"
+              ]
+            ],
+            "owner_net_receipts": [
+              "4",
+              "1"
+            ],
+            "moving_cost": "0",
+            "liquid_resources": "0",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 0
+          }
+        ],
+        "policies": [
+          "XR",
+          "RX",
+          "RX"
+        ],
+        "admission_slots": [
+          2,
+          2
+        ],
+        "extraction_gains": [
+          "3",
+          "3"
+        ],
+        "exposures": [
+          "1",
+          "1"
+        ],
+        "policy_biases": [
+          "0",
+          "0"
+        ],
+        "owner_discounts": [
+          "1",
+          "1"
+        ],
+        "resident_discounts": {
+          "resident_0": "1"
+        },
+        "tie_break": "stay"
+      },
+      "input_sha256": "18939b10d669b9d97064beba045e2f960bd0b63546ac2b4af67e3e8122f8f3df",
+      "resident_plans": {
+        "resident_0": {
+          "root": "s0",
+          "nodes": [
+            {
+              "id": "s0",
+              "period": 0,
+              "jurisdiction": 0,
+              "liquid_resources": "0",
+              "actions": {
+                "stay": {
+                  "successor": "s1",
+                  "moving_cost": "0",
+                  "current_net_utility": "0",
+                  "continuation_value": "8",
+                  "value": "8"
+                },
+                "move": {
+                  "successor": "s6",
+                  "moving_cost": "0",
+                  "current_net_utility": "4",
+                  "continuation_value": "8",
+                  "value": "12"
+                }
+              },
+              "optimal_actions": [
+                "move"
+              ],
+              "selected_action": "move",
+              "myopic_action": "move",
+              "optimal_value": "12",
+              "myopic_value": "12",
+              "myopic_action_loss": "0"
+            },
+            {
+              "id": "s1",
+              "period": 1,
+              "jurisdiction": 0,
+              "liquid_resources": "0",
+              "actions": {
+                "stay": {
+                  "successor": "s2",
+                  "moving_cost": "0",
+                  "current_net_utility": "4",
+                  "continuation_value": "4",
+                  "value": "8"
+                },
+                "move": {
+                  "successor": "s5",
+                  "moving_cost": "0",
+                  "current_net_utility": "0",
+                  "continuation_value": "4",
+                  "value": "4"
+                }
+              },
+              "optimal_actions": [
+                "stay"
+              ],
+              "selected_action": "stay",
+              "myopic_action": "stay",
+              "optimal_value": "8",
+              "myopic_value": "8",
+              "myopic_action_loss": "0"
+            },
+            {
+              "id": "s2",
+              "period": 2,
+              "jurisdiction": 0,
+              "liquid_resources": "0",
+              "actions": {
+                "stay": {
+                  "successor": "s3",
+                  "moving_cost": "0",
+                  "current_net_utility": "4",
+                  "continuation_value": "0",
+                  "value": "4"
+                },
+                "move": {
+                  "successor": "s4",
+                  "moving_cost": "0",
+                  "current_net_utility": "0",
+                  "continuation_value": "0",
+                  "value": "0"
+                }
+              },
+              "optimal_actions": [
+                "stay"
+              ],
+              "selected_action": "stay",
+              "myopic_action": "stay",
+              "optimal_value": "4",
+              "myopic_value": "4",
+              "myopic_action_loss": "0"
+            },
+            {
+              "id": "s3",
+              "period": 3,
+              "jurisdiction": 0,
+              "liquid_resources": "0",
+              "optimal_value": "0",
+              "myopic_value": "0"
+            },
+            {
+              "id": "s4",
+              "period": 3,
+              "jurisdiction": 1,
+              "liquid_resources": "0",
+              "optimal_value": "0",
+              "myopic_value": "0"
+            },
+            {
+              "id": "s5",
+              "period": 2,
+              "jurisdiction": 1,
+              "liquid_resources": "0",
+              "actions": {
+                "stay": {
+                  "successor": "s4",
+                  "moving_cost": "0",
+                  "current_net_utility": "0",
+                  "continuation_value": "0",
+                  "value": "0"
+                },
+                "move": {
+                  "successor": "s3",
+                  "moving_cost": "0",
+                  "current_net_utility": "4",
+                  "continuation_value": "0",
+                  "value": "4"
+                }
+              },
+              "optimal_actions": [
+                "move"
+              ],
+              "selected_action": "move",
+              "myopic_action": "move",
+              "optimal_value": "4",
+              "myopic_value": "4",
+              "myopic_action_loss": "0"
+            },
+            {
+              "id": "s6",
+              "period": 1,
+              "jurisdiction": 1,
+              "liquid_resources": "0",
+              "actions": {
+                "stay": {
+                  "successor": "s5",
+                  "moving_cost": "0",
+                  "current_net_utility": "0",
+                  "continuation_value": "4",
+                  "value": "4"
+                },
+                "move": {
+                  "successor": "s2",
+                  "moving_cost": "0",
+                  "current_net_utility": "4",
+                  "continuation_value": "4",
+                  "value": "8"
+                }
+              },
+              "optimal_actions": [
+                "move"
+              ],
+              "selected_action": "move",
+              "myopic_action": "move",
+              "optimal_value": "8",
+              "myopic_value": "8",
+              "myopic_action_loss": "0"
+            }
+          ],
+          "state_count": 7,
+          "optimal_value": "12",
+          "myopic_value": "12",
+          "myopic_regret": "0"
+        }
+      },
+      "optimal": {
+        "history": [
+          {
+            "period": 1,
+            "policy": "XR",
+            "actions": {
+              "resident_0": "move"
+            },
+            "final_jurisdiction": {
+              "resident_0": 1
+            },
+            "remaining_liquid_resources": {
+              "resident_0": "0"
+            },
+            "resident_moving_costs": {
+              "resident_0": "0"
+            },
+            "resident_net_utilities": {
+              "resident_0": "4"
+            },
+            "bellman_action_losses": {
+              "resident_0": "0"
+            },
+            "resident_discount_factors": {
+              "resident_0": "1"
+            },
+            "owner_net_receipts": [
+              "0",
+              "1"
+            ],
+            "owner_payoffs": [
+              "3",
+              "1"
+            ],
+            "owner_discount_factors": [
+              "1",
+              "1"
+            ]
+          },
+          {
+            "period": 2,
+            "policy": "RX",
+            "actions": {
+              "resident_0": "move"
+            },
+            "final_jurisdiction": {
+              "resident_0": 0
+            },
+            "remaining_liquid_resources": {
+              "resident_0": "0"
+            },
+            "resident_moving_costs": {
+              "resident_0": "0"
+            },
+            "resident_net_utilities": {
+              "resident_0": "4"
+            },
+            "bellman_action_losses": {
+              "resident_0": "0"
+            },
+            "resident_discount_factors": {
+              "resident_0": "1"
+            },
+            "owner_net_receipts": [
+              "4",
+              "0"
+            ],
+            "owner_payoffs": [
+              "4",
+              "3"
+            ],
+            "owner_discount_factors": [
+              "1",
+              "1"
+            ]
+          },
+          {
+            "period": 3,
+            "policy": "RX",
+            "actions": {
+              "resident_0": "stay"
+            },
+            "final_jurisdiction": {
+              "resident_0": 0
+            },
+            "remaining_liquid_resources": {
+              "resident_0": "0"
+            },
+            "resident_moving_costs": {
+              "resident_0": "0"
+            },
+            "resident_net_utilities": {
+              "resident_0": "4"
+            },
+            "bellman_action_losses": {
+              "resident_0": "0"
+            },
+            "resident_discount_factors": {
+              "resident_0": "1"
+            },
+            "owner_net_receipts": [
+              "4",
+              "0"
+            ],
+            "owner_payoffs": [
+              "4",
+              "3"
+            ],
+            "owner_discount_factors": [
+              "1",
+              "1"
+            ]
+          }
+        ],
+        "final_jurisdiction": {
+          "resident_0": 0
+        },
+        "final_population": [
+          1,
+          0
+        ],
+        "remaining_liquid_resources": {
+          "resident_0": "0"
+        },
+        "cumulative_moving_costs": {
+          "resident_0": "0"
+        },
+        "cumulative_resident_net_utilities": {
+          "resident_0": "12"
+        },
+        "discounted_resident_net_utilities": {
+          "resident_0": "12"
+        },
+        "discounted_bellman_losses": {
+          "resident_0": "0"
+        },
+        "cumulative_owner_payoffs": [
+          "11",
+          "7"
+        ],
+        "cumulative_discounted_owner_payoffs": [
+          "11",
+          "7"
+        ]
+      },
+      "myopic": {
+        "history": [
+          {
+            "period": 1,
+            "policy": "XR",
+            "actions": {
+              "resident_0": "move"
+            },
+            "final_jurisdiction": {
+              "resident_0": 1
+            },
+            "remaining_liquid_resources": {
+              "resident_0": "0"
+            },
+            "resident_moving_costs": {
+              "resident_0": "0"
+            },
+            "resident_net_utilities": {
+              "resident_0": "4"
+            },
+            "bellman_action_losses": {
+              "resident_0": "0"
+            },
+            "resident_discount_factors": {
+              "resident_0": "1"
+            },
+            "owner_net_receipts": [
+              "0",
+              "1"
+            ],
+            "owner_payoffs": [
+              "3",
+              "1"
+            ],
+            "owner_discount_factors": [
+              "1",
+              "1"
+            ]
+          },
+          {
+            "period": 2,
+            "policy": "RX",
+            "actions": {
+              "resident_0": "move"
+            },
+            "final_jurisdiction": {
+              "resident_0": 0
+            },
+            "remaining_liquid_resources": {
+              "resident_0": "0"
+            },
+            "resident_moving_costs": {
+              "resident_0": "0"
+            },
+            "resident_net_utilities": {
+              "resident_0": "4"
+            },
+            "bellman_action_losses": {
+              "resident_0": "0"
+            },
+            "resident_discount_factors": {
+              "resident_0": "1"
+            },
+            "owner_net_receipts": [
+              "4",
+              "0"
+            ],
+            "owner_payoffs": [
+              "4",
+              "3"
+            ],
+            "owner_discount_factors": [
+              "1",
+              "1"
+            ]
+          },
+          {
+            "period": 3,
+            "policy": "RX",
+            "actions": {
+              "resident_0": "stay"
+            },
+            "final_jurisdiction": {
+              "resident_0": 0
+            },
+            "remaining_liquid_resources": {
+              "resident_0": "0"
+            },
+            "resident_moving_costs": {
+              "resident_0": "0"
+            },
+            "resident_net_utilities": {
+              "resident_0": "4"
+            },
+            "bellman_action_losses": {
+              "resident_0": "0"
+            },
+            "resident_discount_factors": {
+              "resident_0": "1"
+            },
+            "owner_net_receipts": [
+              "4",
+              "0"
+            ],
+            "owner_payoffs": [
+              "4",
+              "3"
+            ],
+            "owner_discount_factors": [
+              "1",
+              "1"
+            ]
+          }
+        ],
+        "final_jurisdiction": {
+          "resident_0": 0
+        },
+        "final_population": [
+          1,
+          0
+        ],
+        "remaining_liquid_resources": {
+          "resident_0": "0"
+        },
+        "cumulative_moving_costs": {
+          "resident_0": "0"
+        },
+        "cumulative_resident_net_utilities": {
+          "resident_0": "12"
+        },
+        "discounted_resident_net_utilities": {
+          "resident_0": "12"
+        },
+        "discounted_bellman_losses": {
+          "resident_0": "0"
+        },
+        "cumulative_owner_payoffs": [
+          "11",
+          "7"
+        ],
+        "cumulative_discounted_owner_payoffs": [
+          "11",
+          "7"
+        ]
+      },
+      "solution_concept": "Independent finite-horizon Bellman-optimal resident migration plans under a known exogenous policy schedule.",
+      "assumptions": [
+        "The entire deterministic policy schedule and horizon are known. Owner policies do not react to migration; no credible commitment mechanism is modeled.",
+        "Each destination is closed or its inbound quota is at least total population. Hence admission never rations feasible applicants on any path, and individual problems separate.",
+        "Each resident maximizes their own discounted net utility. Period utility and moving cost are stipulated in comparable units; no interpersonal sum is used.",
+        "Locations and funds persist, each move including a return pays the same cost, and terminal utility and terminal value of unused liquidity are zero.",
+        "Fixed identities and preferences, no income, borrowing, replenishment, household formation, birth or death. Owners receive stipulated per-period receipts.",
+        "All feasible continuation states and actions are evaluated, including moves that reduce current utility. Tied optimal actions are retained; the explicit tie rule selects one trajectory."
+      ],
+      "limitations": [
+        "This is not a joint strategic owner-resident equilibrium, rationed application game, endogenous saving/income model or infinite-horizon solution.",
+        "At zero discount the selected policy remains Bellman-optimal at every state; later decisions need not be unique among root-optimal full paths.",
+        "Regret is a same-person conditional model comparison, not measured mistakes, interpersonal welfare, empirical uncertainty or a policy recommendation.",
+        "No empirical data, preference estimation, calendar calibration, new Lean theorem, integrated-engine change or whole-society validation."
+      ],
+      "forward_looking_residents": true,
+      "joint_owner_resident_equilibrium_solved": false,
+      "admission_competition_modeled": false,
+      "empirical_data_used": false,
+      "calendar_time_calibrated": false,
+      "whole_society_validated": false
+    },
+    "signed_accounts": {
+      "schema": "institutional-lab/bilateral-resident-planning/v1",
+      "inputs": {
+        "residents": [
+          {
+            "id": "resident_0",
+            "origin": 0,
+            "utility": [
+              [
+                "4",
+                "0"
+              ],
+              [
+                "4",
+                "0"
+              ]
+            ],
+            "owner_net_receipts": [
+              "-2",
+              "3"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "2",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 0
+          },
+          {
+            "id": "resident_1",
+            "origin": 1,
+            "utility": [
+              [
+                "4",
+                "0"
+              ],
+              [
+                "4",
+                "0"
+              ]
+            ],
+            "owner_net_receipts": [
+              "-2",
+              "3"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "2",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 1
+          }
+        ],
+        "policies": [
+          "XR",
+          "RX",
+          "RX"
+        ],
+        "admission_slots": [
+          2,
+          2
+        ],
+        "extraction_gains": [
+          "3",
+          "3"
+        ],
+        "exposures": [
+          "1/2",
+          "0"
+        ],
+        "policy_biases": [
+          "-1",
+          "2"
+        ],
+        "owner_discounts": [
+          "1/2",
+          "0"
+        ],
+        "resident_discounts": {
+          "resident_0": "2/3",
+          "resident_1": "1"
+        },
+        "tie_break": "stay"
+      },
+      "input_sha256": "ed6797fe0e486f01f9427b204033eec3000626fb6c862824bb2f7a1eb189165d",
+      "resident_plans": {
+        "resident_0": {
+          "root": "s0",
+          "nodes": [
+            {
+              "id": "s0",
+              "period": 0,
+              "jurisdiction": 0,
+              "liquid_resources": "2",
+              "actions": {
+                "stay": {
+                  "successor": "s1",
+                  "moving_cost": "0",
+                  "current_net_utility": "0",
+                  "continuation_value": "20/3",
+                  "value": "40/9"
+                },
+                "move": {
+                  "successor": "s7",
+                  "moving_cost": "1",
+                  "current_net_utility": "3",
+                  "continuation_value": "17/3",
+                  "value": "61/9"
+                }
+              },
+              "optimal_actions": [
+                "move"
+              ],
+              "selected_action": "move",
+              "myopic_action": "move",
+              "optimal_value": "61/9",
+              "myopic_value": "61/9",
+              "myopic_action_loss": "0"
+            },
+            {
+              "id": "s1",
+              "period": 1,
+              "jurisdiction": 0,
+              "liquid_resources": "2",
+              "actions": {
+                "stay": {
+                  "successor": "s2",
+                  "moving_cost": "0",
+                  "current_net_utility": "4",
+                  "continuation_value": "4",
+                  "value": "20/3"
+                },
+                "move": {
+                  "successor": "s5",
+                  "moving_cost": "1",
+                  "current_net_utility": "-1",
+                  "continuation_value": "3",
+                  "value": "1"
+                }
+              },
+              "optimal_actions": [
+                "stay"
+              ],
+              "selected_action": "stay",
+              "myopic_action": "stay",
+              "optimal_value": "20/3",
+              "myopic_value": "20/3",
+              "myopic_action_loss": "0"
+            },
+            {
+              "id": "s2",
+              "period": 2,
+              "jurisdiction": 0,
+              "liquid_resources": "2",
+              "actions": {
+                "stay": {
+                  "successor": "s3",
+                  "moving_cost": "0",
+                  "current_net_utility": "4",
+                  "continuation_value": "0",
+                  "value": "4"
+                },
+                "move": {
+                  "successor": "s4",
+                  "moving_cost": "1",
+                  "current_net_utility": "-1",
+                  "continuation_value": "0",
+                  "value": "-1"
+                }
+              },
+              "optimal_actions": [
+                "stay"
+              ],
+              "selected_action": "stay",
+              "myopic_action": "stay",
+              "optimal_value": "4",
+              "myopic_value": "4",
+              "myopic_action_loss": "0"
+            },
+            {
+              "id": "s3",
+              "period": 3,
+              "jurisdiction": 0,
+              "liquid_resources": "2",
+              "optimal_value": "0",
+              "myopic_value": "0"
+            },
+            {
+              "id": "s4",
+              "period": 3,
+              "jurisdiction": 1,
+              "liquid_resources": "1",
+              "optimal_value": "0",
+              "myopic_value": "0"
+            },
+            {
+              "id": "s5",
+              "period": 2,
+              "jurisdiction": 1,
+              "liquid_resources": "1",
+              "actions": {
+                "stay": {
+                  "successor": "s4",
+                  "moving_cost": "0",
+                  "current_net_utility": "0",
+                  "continuation_value": "0",
+                  "value": "0"
+                },
+                "move": {
+                  "successor": "s6",
+                  "moving_cost": "1",
+                  "current_net_utility": "3",
+                  "continuation_value": "0",
+                  "value": "3"
+                }
+              },
+              "optimal_actions": [
+                "move"
+              ],
+              "selected_action": "move",
+              "myopic_action": "move",
+              "optimal_value": "3",
+              "myopic_value": "3",
+              "myopic_action_loss": "0"
+            },
+            {
+              "id": "s6",
+              "period": 3,
+              "jurisdiction": 0,
+              "liquid_resources": "0",
+              "optimal_value": "0",
+              "myopic_value": "0"
+            },
+            {
+              "id": "s7",
+              "period": 1,
+              "jurisdiction": 1,
+              "liquid_resources": "1",
+              "actions": {
+                "stay": {
+                  "successor": "s5",
+                  "moving_cost": "0",
+                  "current_net_utility": "0",
+                  "continuation_value": "3",
+                  "value": "2"
+                },
+                "move": {
+                  "successor": "s8",
+                  "moving_cost": "1",
+                  "current_net_utility": "3",
+                  "continuation_value": "4",
+                  "value": "17/3"
+                }
+              },
+              "optimal_actions": [
+                "move"
+              ],
+              "selected_action": "move",
+              "myopic_action": "move",
+              "optimal_value": "17/3",
+              "myopic_value": "17/3",
+              "myopic_action_loss": "0"
+            },
+            {
+              "id": "s8",
+              "period": 2,
+              "jurisdiction": 0,
+              "liquid_resources": "0",
+              "actions": {
+                "stay": {
+                  "successor": "s6",
+                  "moving_cost": "0",
+                  "current_net_utility": "4",
+                  "continuation_value": "0",
+                  "value": "4"
+                }
+              },
+              "optimal_actions": [
+                "stay"
+              ],
+              "selected_action": "stay",
+              "myopic_action": "stay",
+              "optimal_value": "4",
+              "myopic_value": "4",
+              "myopic_action_loss": "0"
+            }
+          ],
+          "state_count": 9,
+          "optimal_value": "61/9",
+          "myopic_value": "61/9",
+          "myopic_regret": "0"
+        },
+        "resident_1": {
+          "root": "s0",
+          "nodes": [
+            {
+              "id": "s0",
+              "period": 0,
+              "jurisdiction": 1,
+              "liquid_resources": "2",
+              "actions": {
+                "stay": {
+                  "successor": "s1",
+                  "moving_cost": "0",
+                  "current_net_utility": "4",
+                  "continuation_value": "7",
+                  "value": "11"
+                },
+                "move": {
+                  "successor": "s7",
+                  "moving_cost": "1",
+                  "current_net_utility": "-1",
+                  "continuation_value": "8",
+                  "value": "7"
+                }
+              },
+              "optimal_actions": [
+                "stay"
+              ],
+              "selected_action": "stay",
+              "myopic_action": "stay",
+              "optimal_value": "11",
+              "myopic_value": "11",
+              "myopic_action_loss": "0"
+            },
+            {
+              "id": "s1",
+              "period": 1,
+              "jurisdiction": 1,
+              "liquid_resources": "2",
+              "actions": {
+                "stay": {
+                  "successor": "s2",
+                  "moving_cost": "0",
+                  "current_net_utility": "0",
+                  "continuation_value": "3",
+                  "value": "3"
+                },
+                "move": {
+                  "successor": "s5",
+                  "moving_cost": "1",
+                  "current_net_utility": "3",
+                  "continuation_value": "4",
+                  "value": "7"
+                }
+              },
+              "optimal_actions": [
+                "move"
+              ],
+              "selected_action": "move",
+              "myopic_action": "move",
+              "optimal_value": "7",
+              "myopic_value": "7",
+              "myopic_action_loss": "0"
+            },
+            {
+              "id": "s2",
+              "period": 2,
+              "jurisdiction": 1,
+              "liquid_resources": "2",
+              "actions": {
+                "stay": {
+                  "successor": "s3",
+                  "moving_cost": "0",
+                  "current_net_utility": "0",
+                  "continuation_value": "0",
+                  "value": "0"
+                },
+                "move": {
+                  "successor": "s4",
+                  "moving_cost": "1",
+                  "current_net_utility": "3",
+                  "continuation_value": "0",
+                  "value": "3"
+                }
+              },
+              "optimal_actions": [
+                "move"
+              ],
+              "selected_action": "move",
+              "myopic_action": "move",
+              "optimal_value": "3",
+              "myopic_value": "3",
+              "myopic_action_loss": "0"
+            },
+            {
+              "id": "s3",
+              "period": 3,
+              "jurisdiction": 1,
+              "liquid_resources": "2",
+              "optimal_value": "0",
+              "myopic_value": "0"
+            },
+            {
+              "id": "s4",
+              "period": 3,
+              "jurisdiction": 0,
+              "liquid_resources": "1",
+              "optimal_value": "0",
+              "myopic_value": "0"
+            },
+            {
+              "id": "s5",
+              "period": 2,
+              "jurisdiction": 0,
+              "liquid_resources": "1",
+              "actions": {
+                "stay": {
+                  "successor": "s4",
+                  "moving_cost": "0",
+                  "current_net_utility": "4",
+                  "continuation_value": "0",
+                  "value": "4"
+                },
+                "move": {
+                  "successor": "s6",
+                  "moving_cost": "1",
+                  "current_net_utility": "-1",
+                  "continuation_value": "0",
+                  "value": "-1"
+                }
+              },
+              "optimal_actions": [
+                "stay"
+              ],
+              "selected_action": "stay",
+              "myopic_action": "stay",
+              "optimal_value": "4",
+              "myopic_value": "4",
+              "myopic_action_loss": "0"
+            },
+            {
+              "id": "s6",
+              "period": 3,
+              "jurisdiction": 1,
+              "liquid_resources": "0",
+              "optimal_value": "0",
+              "myopic_value": "0"
+            },
+            {
+              "id": "s7",
+              "period": 1,
+              "jurisdiction": 0,
+              "liquid_resources": "1",
+              "actions": {
+                "stay": {
+                  "successor": "s5",
+                  "moving_cost": "0",
+                  "current_net_utility": "4",
+                  "continuation_value": "4",
+                  "value": "8"
+                },
+                "move": {
+                  "successor": "s8",
+                  "moving_cost": "1",
+                  "current_net_utility": "-1",
+                  "continuation_value": "0",
+                  "value": "-1"
+                }
+              },
+              "optimal_actions": [
+                "stay"
+              ],
+              "selected_action": "stay",
+              "myopic_action": "stay",
+              "optimal_value": "8",
+              "myopic_value": "8",
+              "myopic_action_loss": "0"
+            },
+            {
+              "id": "s8",
+              "period": 2,
+              "jurisdiction": 1,
+              "liquid_resources": "0",
+              "actions": {
+                "stay": {
+                  "successor": "s6",
+                  "moving_cost": "0",
+                  "current_net_utility": "0",
+                  "continuation_value": "0",
+                  "value": "0"
+                }
+              },
+              "optimal_actions": [
+                "stay"
+              ],
+              "selected_action": "stay",
+              "myopic_action": "stay",
+              "optimal_value": "0",
+              "myopic_value": "0",
+              "myopic_action_loss": "0"
+            }
+          ],
+          "state_count": 9,
+          "optimal_value": "11",
+          "myopic_value": "11",
+          "myopic_regret": "0"
+        }
+      },
+      "optimal": {
+        "history": [
+          {
+            "period": 1,
+            "policy": "XR",
+            "actions": {
+              "resident_0": "move",
+              "resident_1": "stay"
+            },
+            "final_jurisdiction": {
+              "resident_0": 1,
+              "resident_1": 1
+            },
+            "remaining_liquid_resources": {
+              "resident_0": "1",
+              "resident_1": "2"
+            },
+            "resident_moving_costs": {
+              "resident_0": "1",
+              "resident_1": "0"
+            },
+            "resident_net_utilities": {
+              "resident_0": "3",
+              "resident_1": "4"
+            },
+            "bellman_action_losses": {
+              "resident_0": "0",
+              "resident_1": "0"
+            },
+            "resident_discount_factors": {
+              "resident_0": "1",
+              "resident_1": "1"
+            },
+            "owner_net_receipts": [
+              "0",
+              "6"
+            ],
+            "owner_payoffs": [
+              "1/2",
+              "0"
+            ],
+            "owner_discount_factors": [
+              "1",
+              "1"
+            ]
+          },
+          {
+            "period": 2,
+            "policy": "RX",
+            "actions": {
+              "resident_0": "move",
+              "resident_1": "move"
+            },
+            "final_jurisdiction": {
+              "resident_0": 0,
+              "resident_1": 0
+            },
+            "remaining_liquid_resources": {
+              "resident_0": "0",
+              "resident_1": "1"
+            },
+            "resident_moving_costs": {
+              "resident_0": "1",
+              "resident_1": "1"
+            },
+            "resident_net_utilities": {
+              "resident_0": "3",
+              "resident_1": "3"
+            },
+            "bellman_action_losses": {
+              "resident_0": "0",
+              "resident_1": "0"
+            },
+            "resident_discount_factors": {
+              "resident_0": "2/3",
+              "resident_1": "1"
+            },
+            "owner_net_receipts": [
+              "-4",
+              "0"
+            ],
+            "owner_payoffs": [
+              "-2",
+              "2"
+            ],
+            "owner_discount_factors": [
+              "1/2",
+              "0"
+            ]
+          },
+          {
+            "period": 3,
+            "policy": "RX",
+            "actions": {
+              "resident_0": "stay",
+              "resident_1": "stay"
+            },
+            "final_jurisdiction": {
+              "resident_0": 0,
+              "resident_1": 0
+            },
+            "remaining_liquid_resources": {
+              "resident_0": "0",
+              "resident_1": "1"
+            },
+            "resident_moving_costs": {
+              "resident_0": "0",
+              "resident_1": "0"
+            },
+            "resident_net_utilities": {
+              "resident_0": "4",
+              "resident_1": "4"
+            },
+            "bellman_action_losses": {
+              "resident_0": "0",
+              "resident_1": "0"
+            },
+            "resident_discount_factors": {
+              "resident_0": "4/9",
+              "resident_1": "1"
+            },
+            "owner_net_receipts": [
+              "-4",
+              "0"
+            ],
+            "owner_payoffs": [
+              "-2",
+              "2"
+            ],
+            "owner_discount_factors": [
+              "1/4",
+              "0"
+            ]
+          }
+        ],
+        "final_jurisdiction": {
+          "resident_0": 0,
+          "resident_1": 0
+        },
+        "final_population": [
+          2,
+          0
+        ],
+        "remaining_liquid_resources": {
+          "resident_0": "0",
+          "resident_1": "1"
+        },
+        "cumulative_moving_costs": {
+          "resident_0": "2",
+          "resident_1": "1"
+        },
+        "cumulative_resident_net_utilities": {
+          "resident_0": "10",
+          "resident_1": "11"
+        },
+        "discounted_resident_net_utilities": {
+          "resident_0": "61/9",
+          "resident_1": "11"
+        },
+        "discounted_bellman_losses": {
+          "resident_0": "0",
+          "resident_1": "0"
+        },
+        "cumulative_owner_payoffs": [
+          "-7/2",
+          "4"
+        ],
+        "cumulative_discounted_owner_payoffs": [
+          "-1",
+          "0"
+        ]
+      },
+      "myopic": {
+        "history": [
+          {
+            "period": 1,
+            "policy": "XR",
+            "actions": {
+              "resident_0": "move",
+              "resident_1": "stay"
+            },
+            "final_jurisdiction": {
+              "resident_0": 1,
+              "resident_1": 1
+            },
+            "remaining_liquid_resources": {
+              "resident_0": "1",
+              "resident_1": "2"
+            },
+            "resident_moving_costs": {
+              "resident_0": "1",
+              "resident_1": "0"
+            },
+            "resident_net_utilities": {
+              "resident_0": "3",
+              "resident_1": "4"
+            },
+            "bellman_action_losses": {
+              "resident_0": "0",
+              "resident_1": "0"
+            },
+            "resident_discount_factors": {
+              "resident_0": "1",
+              "resident_1": "1"
+            },
+            "owner_net_receipts": [
+              "0",
+              "6"
+            ],
+            "owner_payoffs": [
+              "1/2",
+              "0"
+            ],
+            "owner_discount_factors": [
+              "1",
+              "1"
+            ]
+          },
+          {
+            "period": 2,
+            "policy": "RX",
+            "actions": {
+              "resident_0": "move",
+              "resident_1": "move"
+            },
+            "final_jurisdiction": {
+              "resident_0": 0,
+              "resident_1": 0
+            },
+            "remaining_liquid_resources": {
+              "resident_0": "0",
+              "resident_1": "1"
+            },
+            "resident_moving_costs": {
+              "resident_0": "1",
+              "resident_1": "1"
+            },
+            "resident_net_utilities": {
+              "resident_0": "3",
+              "resident_1": "3"
+            },
+            "bellman_action_losses": {
+              "resident_0": "0",
+              "resident_1": "0"
+            },
+            "resident_discount_factors": {
+              "resident_0": "2/3",
+              "resident_1": "1"
+            },
+            "owner_net_receipts": [
+              "-4",
+              "0"
+            ],
+            "owner_payoffs": [
+              "-2",
+              "2"
+            ],
+            "owner_discount_factors": [
+              "1/2",
+              "0"
+            ]
+          },
+          {
+            "period": 3,
+            "policy": "RX",
+            "actions": {
+              "resident_0": "stay",
+              "resident_1": "stay"
+            },
+            "final_jurisdiction": {
+              "resident_0": 0,
+              "resident_1": 0
+            },
+            "remaining_liquid_resources": {
+              "resident_0": "0",
+              "resident_1": "1"
+            },
+            "resident_moving_costs": {
+              "resident_0": "0",
+              "resident_1": "0"
+            },
+            "resident_net_utilities": {
+              "resident_0": "4",
+              "resident_1": "4"
+            },
+            "bellman_action_losses": {
+              "resident_0": "0",
+              "resident_1": "0"
+            },
+            "resident_discount_factors": {
+              "resident_0": "4/9",
+              "resident_1": "1"
+            },
+            "owner_net_receipts": [
+              "-4",
+              "0"
+            ],
+            "owner_payoffs": [
+              "-2",
+              "2"
+            ],
+            "owner_discount_factors": [
+              "1/4",
+              "0"
+            ]
+          }
+        ],
+        "final_jurisdiction": {
+          "resident_0": 0,
+          "resident_1": 0
+        },
+        "final_population": [
+          2,
+          0
+        ],
+        "remaining_liquid_resources": {
+          "resident_0": "0",
+          "resident_1": "1"
+        },
+        "cumulative_moving_costs": {
+          "resident_0": "2",
+          "resident_1": "1"
+        },
+        "cumulative_resident_net_utilities": {
+          "resident_0": "10",
+          "resident_1": "11"
+        },
+        "discounted_resident_net_utilities": {
+          "resident_0": "61/9",
+          "resident_1": "11"
+        },
+        "discounted_bellman_losses": {
+          "resident_0": "0",
+          "resident_1": "0"
+        },
+        "cumulative_owner_payoffs": [
+          "-7/2",
+          "4"
+        ],
+        "cumulative_discounted_owner_payoffs": [
+          "-1",
+          "0"
+        ]
+      },
+      "solution_concept": "Independent finite-horizon Bellman-optimal resident migration plans under a known exogenous policy schedule.",
+      "assumptions": [
+        "The entire deterministic policy schedule and horizon are known. Owner policies do not react to migration; no credible commitment mechanism is modeled.",
+        "Each destination is closed or its inbound quota is at least total population. Hence admission never rations feasible applicants on any path, and individual problems separate.",
+        "Each resident maximizes their own discounted net utility. Period utility and moving cost are stipulated in comparable units; no interpersonal sum is used.",
+        "Locations and funds persist, each move including a return pays the same cost, and terminal utility and terminal value of unused liquidity are zero.",
+        "Fixed identities and preferences, no income, borrowing, replenishment, household formation, birth or death. Owners receive stipulated per-period receipts.",
+        "All feasible continuation states and actions are evaluated, including moves that reduce current utility. Tied optimal actions are retained; the explicit tie rule selects one trajectory."
+      ],
+      "limitations": [
+        "This is not a joint strategic owner-resident equilibrium, rationed application game, endogenous saving/income model or infinite-horizon solution.",
+        "At zero discount the selected policy remains Bellman-optimal at every state; later decisions need not be unique among root-optimal full paths.",
+        "Regret is a same-person conditional model comparison, not measured mistakes, interpersonal welfare, empirical uncertainty or a policy recommendation.",
+        "No empirical data, preference estimation, calendar calibration, new Lean theorem, integrated-engine change or whole-society validation."
+      ],
+      "forward_looking_residents": true,
+      "joint_owner_resident_equilibrium_solved": false,
+      "admission_competition_modeled": false,
+      "empirical_data_used": false,
+      "calendar_time_calibrated": false,
+      "whole_society_validated": false
+    },
+    "zero_horizon": {
+      "schema": "institutional-lab/bilateral-resident-planning/v1",
+      "inputs": {
+        "residents": [
+          {
+            "id": "resident_0",
+            "origin": 0,
+            "utility": [
+              [
+                "4",
+                "0"
+              ],
+              [
+                "4",
+                "0"
+              ]
+            ],
+            "owner_net_receipts": [
+              "4",
+              "1"
+            ],
+            "moving_cost": "1",
+            "liquid_resources": "1",
+            "departure_allowed": true,
+            "admissible": true,
+            "priority": 0
+          }
+        ],
+        "policies": [],
+        "admission_slots": [
+          2,
+          2
+        ],
+        "extraction_gains": [
+          "3",
+          "3"
+        ],
+        "exposures": [
+          "1",
+          "1"
+        ],
+        "policy_biases": [
+          "0",
+          "0"
+        ],
+        "owner_discounts": [
+          "1",
+          "1"
+        ],
+        "resident_discounts": {
+          "resident_0": "1"
+        },
+        "tie_break": "stay"
+      },
+      "input_sha256": "215e5e977fae6842c1a1d3392effce5482e13f6e33725f275708ab7584b53737",
+      "resident_plans": {
+        "resident_0": {
+          "root": "s0",
+          "nodes": [
+            {
+              "id": "s0",
+              "period": 0,
+              "jurisdiction": 0,
+              "liquid_resources": "1",
+              "optimal_value": "0",
+              "myopic_value": "0"
+            }
+          ],
+          "state_count": 1,
+          "optimal_value": "0",
+          "myopic_value": "0",
+          "myopic_regret": "0"
+        }
+      },
+      "optimal": {
+        "history": [],
+        "final_jurisdiction": {
+          "resident_0": 0
+        },
+        "final_population": [
+          1,
+          0
+        ],
+        "remaining_liquid_resources": {
+          "resident_0": "1"
+        },
+        "cumulative_moving_costs": {
+          "resident_0": "0"
+        },
+        "cumulative_resident_net_utilities": {
+          "resident_0": "0"
+        },
+        "discounted_resident_net_utilities": {
+          "resident_0": "0"
+        },
+        "discounted_bellman_losses": {
+          "resident_0": "0"
+        },
+        "cumulative_owner_payoffs": [
+          "0",
+          "0"
+        ],
+        "cumulative_discounted_owner_payoffs": [
+          "0",
+          "0"
+        ]
+      },
+      "myopic": {
+        "history": [],
+        "final_jurisdiction": {
+          "resident_0": 0
+        },
+        "final_population": [
+          1,
+          0
+        ],
+        "remaining_liquid_resources": {
+          "resident_0": "1"
+        },
+        "cumulative_moving_costs": {
+          "resident_0": "0"
+        },
+        "cumulative_resident_net_utilities": {
+          "resident_0": "0"
+        },
+        "discounted_resident_net_utilities": {
+          "resident_0": "0"
+        },
+        "discounted_bellman_losses": {
+          "resident_0": "0"
+        },
+        "cumulative_owner_payoffs": [
+          "0",
+          "0"
+        ],
+        "cumulative_discounted_owner_payoffs": [
+          "0",
+          "0"
+        ]
+      },
+      "solution_concept": "Independent finite-horizon Bellman-optimal resident migration plans under a known exogenous policy schedule.",
+      "assumptions": [
+        "The entire deterministic policy schedule and horizon are known. Owner policies do not react to migration; no credible commitment mechanism is modeled.",
+        "Each destination is closed or its inbound quota is at least total population. Hence admission never rations feasible applicants on any path, and individual problems separate.",
+        "Each resident maximizes their own discounted net utility. Period utility and moving cost are stipulated in comparable units; no interpersonal sum is used.",
+        "Locations and funds persist, each move including a return pays the same cost, and terminal utility and terminal value of unused liquidity are zero.",
+        "Fixed identities and preferences, no income, borrowing, replenishment, household formation, birth or death. Owners receive stipulated per-period receipts.",
+        "All feasible continuation states and actions are evaluated, including moves that reduce current utility. Tied optimal actions are retained; the explicit tie rule selects one trajectory."
+      ],
+      "limitations": [
+        "This is not a joint strategic owner-resident equilibrium, rationed application game, endogenous saving/income model or infinite-horizon solution.",
+        "At zero discount the selected policy remains Bellman-optimal at every state; later decisions need not be unique among root-optimal full paths.",
+        "Regret is a same-person conditional model comparison, not measured mistakes, interpersonal welfare, empirical uncertainty or a policy recommendation.",
+        "No empirical data, preference estimation, calendar calibration, new Lean theorem, integrated-engine change or whole-society validation."
+      ],
+      "forward_looking_residents": true,
+      "joint_owner_resident_equilibrium_solved": false,
+      "admission_competition_modeled": false,
+      "empirical_data_used": false,
+      "calendar_time_calibrated": false,
+      "whole_society_validated": false
+    }
+  },
+  "forward_looking_residents": true,
+  "joint_owner_resident_equilibrium_solved": false,
+  "admission_competition_modeled": false,
+  "empirical_data_used": false,
+  "preferences_estimated": false,
+  "causal_institutional_ranking_established": false,
+  "whole_society_validated": false,
+  "limitations": [
+    "Every policy schedule, utility, discount and budget is stipulated, with admission competition explicitly excluded.",
+    "Foresight may preserve liquidity by foregoing an immediate exit, or justify moving despite a current utility loss. These are conditional examples, not measured behavior.",
+    "No joint owner-household equilibrium, credible policy commitment, empirical calibration, causal ranking or new Lean theorem is established."
+  ]
+}

@@ -192,6 +192,14 @@ extraction at a three-period horizon; changing continuation selection changes
 that result. Residents remain myopic. This is one selected owner-game equilibrium,
 not the full dynamic equilibrium set, empirical evidence or a new Lean theorem.
 
+The separate [forward-looking resident planner](docs/BILATERAL_RESIDENT_PLANNING.md)
+optimizes each person's migration under a known supplied policy path, persistent
+moving funds and explicitly nonbinding admission. Constructed cases show both
+foregoing an immediately beneficial exit and paying a current utility loss to
+gain later. It retains tied optima and an exact same-person myopic-regret
+comparison. Owners' policies are exogenous here: this does not combine the two
+solvers into a joint owner-resident equilibrium or add empirical calibration.
+
 ## Ruler-preference frontier (0.24)
 
 The [exact preference model](docs/RULER_PREFERENCE_FRONTIER.md) extends exit discipline with the decision-maker's financial exposure, separate private/social/competitive benefits and governance penalties. A [Lean module](docs/BIASED_RULER_FORMAL_SCOPE.md) proves conditional thresholds, bounded-preference guarantees, finite-deterrence limits and exit-feedback reversal. These are two-action incentive results, not a proof that every monarchy fails or a full repeated-game equilibrium analysis.
