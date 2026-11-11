@@ -54,6 +54,14 @@ the pooled national metric slightly favors the age-blind baseline. Both results
 and all count MOEs are retained. This is retrospective aggregate evidence, not a
 calibrated migration hazard, policy effect, demographic fairness finding or holdout.
 
+The [all-state mobility comparison](docs/RESIDENTIAL_MOBILITY_GEOGRAPHIC.md)
+tests the same prior-year approach across all 50 states plus DC and 15 ages.
+State-specific age profiles reduce population-weighted within-cell TV from
+2.117% to 1.065%, but national age profiles win in eight states under each
+reported loss, with different losing-state sets. National pooling reverses the
+apparent advantage. This is retrospective endpoint-composition evidence, not
+an institutional ranking, a geographic holdout or a migration-hazard estimate.
+
 The v0.20 starter target is **provisional U.S. national**, not a universal human model. Default empirical table forcing initializes July 2024 population estimates and holds 2024 period rates fixed, with no migration. Projection counts are calculated expected masses, **not observed calendar-year totals or official forecasts**. A three-coefficient fertility curve is available only through an explicitly selected fitted profile. In already-inspected 2025 retrospective assessment, it **fails to beat 2024 age-profile persistence** (weighted RMSE 4.055 versus 2.414 births per 1,000 female-years). Table forcing remains default.
 
 See the [CLI/profile guide](docs/EMPIRICAL_DEMOGRAPHY.md), [source manifest](empirical/v20/source_manifest.json), [calibration scope](empirical/v20/CALIBRATION_SCOPE.md), [parameter registry](empirical/v20/PARAMETER_REGISTRY.json), and [bounded numerical acceptance report](validation/empirical_demography/acceptance.json). Economic, political, mating, cultural and inherited behavioral mechanisms remain empirically unidentified. Numerical convergence is not empirical uncertainty or whole-society validation.

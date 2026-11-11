@@ -28,17 +28,18 @@ def serialize(obj):
     return (json.dumps(obj, indent=2, sort_keys=True) + '\n').encode()
 
 
-def extract(data, metadata):
+def extract(data, metadata, *, geography=GEO_ID):
+    """Extract one explicitly selected geography; national scope remains default."""
     reader = csv.DictReader(io.StringIO(data.decode('utf-8-sig')), delimiter='|')
     expected = ['GEO_ID'] + [f'B07001_{kind}{i:03}' for i in range(1, 97) for kind in ('E', 'M')]
     if reader.fieldnames != expected:
         raise ValueError('Unexpected columns/order')
-    selected = [r for r in reader if r['GEO_ID'] == GEO_ID]
+    selected = [r for r in reader if r['GEO_ID'] == geography]
     if len(selected) != 1:
-        raise ValueError('Require exactly one national row')
+        raise ValueError('Require exactly one selected geography row')
     source = selected[0]
     if None in source or any(v is None for v in source.values()):
-        raise ValueError('Malformed national row')
+        raise ValueError('Malformed selected geography row')
     variables = json.loads(metadata)['variables']
     rows = []
     for i in range(1, 97):

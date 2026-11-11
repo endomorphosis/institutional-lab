@@ -102,3 +102,17 @@ comparisons. It does not modify this 2024 snapshot or fit a policy-exit mechanis
 ```sh
 python3 -m empirical.residential_mobility.temporal --output runs/mobility-temporal.json
 ```
+
+## State-specific prior-year references
+
+The [geographic comparison](../../docs/RESIDENTIAL_MOBILITY_GEOGRAPHIC.md) retains
+all 51 state/DC geographies and crosses state/national fitting with age-specific/
+pooled fitting. It preserves every state-age score, exact prior-only probability,
+source count/MOE, local failures and the unfavorable national pooled ordering.
+National averages can conceal substantial state-age discrepancy. This is
+retrospective observed composition evidence, not institutional performance or
+a geographic holdout; the national prior includes each state's prior data.
+
+```sh
+python3 -m empirical.residential_mobility.geographic --output runs/mobility-geographic.json
+```
