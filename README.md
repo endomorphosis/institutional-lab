@@ -183,6 +183,15 @@ population even under the same final restraint policy. Owner accounts use
 explicit per-period receipts, not repeated future PV. These are stipulated,
 myopic path simulations, not solved dynamic equilibria or empirical calibration.
 
+The opt-in [finite-horizon policy solver](docs/BILATERAL_DYNAMIC_POLICY.md)
+lets both owners anticipate those persistent locations and moving funds. Exact
+backward induction solves every reachable public state, selecting pure policies
+by a disclosed order or the unique interior mixed equilibrium when no pure one
+exists. A retained example switches from restraint at a one-period horizon to
+extraction at a three-period horizon; changing continuation selection changes
+that result. Residents remain myopic. This is one selected owner-game equilibrium,
+not the full dynamic equilibrium set, empirical evidence or a new Lean theorem.
+
 ## Ruler-preference frontier (0.24)
 
 The [exact preference model](docs/RULER_PREFERENCE_FRONTIER.md) extends exit discipline with the decision-maker's financial exposure, separate private/social/competitive benefits and governance penalties. A [Lean module](docs/BIASED_RULER_FORMAL_SCOPE.md) proves conditional thresholds, bounded-preference guarantees, finite-deterrence limits and exit-feedback reversal. These are two-action incentive results, not a proof that every monarchy fails or a full repeated-game equilibrium analysis.
