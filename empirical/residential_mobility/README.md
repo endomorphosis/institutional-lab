@@ -116,3 +116,16 @@ a geographic holdout; the national prior includes each state's prior data.
 ```sh
 python3 -m empirical.residential_mobility.geographic --output runs/mobility-geographic.json
 ```
+
+## Prior-transition-calibrated state/national blend
+
+The opt-in [shrinkage workflow](../../docs/RESIDENTIAL_MOBILITY_SHRINKAGE.md)
+adds verified official 2022 state/national observations and fits one Brier weight
+on 2022→2023. It transfers that weight unchanged to 2023→2024, with all previous
+baselines and a fixed half blend retained. This improves observed within-cell
+aggregate scores but loses in some states and after national pooling. It is not
+an untouched holdout, uncertainty model or calibration of institutional exit.
+
+```sh
+python3 -m empirical.residential_mobility.shrinkage --output runs/mobility-shrinkage.json
+```

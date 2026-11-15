@@ -1,0 +1,130 @@
+{
+  "complete_table_download": {
+    "bytes": 3475502,
+    "retrieved_at_utc": "2026-11-11T08:34:44.305398+00:00",
+    "sha256": "ab84c9fe7bd3792e1e06ee672cb9803c9c97eb4923abdd27fdf733dae77f175e",
+    "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2022/table-based-SF/data/1YRData/acsdt1y2022-b07001.dat"
+  },
+  "definition_sources": {
+    "2022": {
+      "bytes": 1136140,
+      "retrieved_at_utc": null,
+      "section": "Residence 1 Year Ago",
+      "sha256": "3ba434d7c72ae71c6c8fe4903493cc063a92eca488b89e2e1e490124378caeed",
+      "url": "https://www2.census.gov/programs-surveys/acs/tech_docs/subject_definitions/2022_ACSSubjectDefinitions.pdf"
+    },
+    "2023": {
+      "bytes": 1102515,
+      "retrieved_at_utc": "2026-11-11T08:35:50.202709+00:00",
+      "section": "Residence 1 Year Ago",
+      "sha256": "6edcfa27b10eaea093867256523cdc6f256a6c7991f4b02823d9034de2e31033",
+      "url": "https://www2.census.gov/programs-surveys/acs/tech_docs/subject_definitions/2023_ACSSubjectDefinitions.pdf"
+    },
+    "2024": {
+      "bytes": 1170567,
+      "retrieved_at_utc": "2026-11-11T08:35:53.162091+00:00",
+      "section": "Residence 1 Year Ago",
+      "sha256": "6e0c5b1a5d3ebf7e300e583ac6424cbd5f09de50d69e7ef03aa6d070d9c4a7a8",
+      "url": "https://www2.census.gov/programs-surveys/acs/tech_docs/subject_definitions/2024_ACSSubjectDefinitions.pdf"
+    }
+  },
+  "extraction": "Unmodified header and exactly one national and each of 50 states/DC rows, preserving source order and original line endings.",
+  "geographies": [
+    "0100000US",
+    "0400000US01",
+    "0400000US02",
+    "0400000US04",
+    "0400000US05",
+    "0400000US06",
+    "0400000US08",
+    "0400000US09",
+    "0400000US10",
+    "0400000US11",
+    "0400000US12",
+    "0400000US13",
+    "0400000US15",
+    "0400000US16",
+    "0400000US17",
+    "0400000US18",
+    "0400000US19",
+    "0400000US20",
+    "0400000US21",
+    "0400000US22",
+    "0400000US23",
+    "0400000US24",
+    "0400000US25",
+    "0400000US26",
+    "0400000US27",
+    "0400000US28",
+    "0400000US29",
+    "0400000US30",
+    "0400000US31",
+    "0400000US32",
+    "0400000US33",
+    "0400000US34",
+    "0400000US35",
+    "0400000US36",
+    "0400000US37",
+    "0400000US38",
+    "0400000US39",
+    "0400000US40",
+    "0400000US41",
+    "0400000US42",
+    "0400000US44",
+    "0400000US45",
+    "0400000US46",
+    "0400000US47",
+    "0400000US48",
+    "0400000US49",
+    "0400000US50",
+    "0400000US51",
+    "0400000US53",
+    "0400000US54",
+    "0400000US55",
+    "0400000US56"
+  ],
+  "license_provenance": {
+    "policy_check_result": "HTTP 403 Forbidden; no retry or bypass attempted.",
+    "policy_url": "https://www.census.gov/about/policies/copyright.html",
+    "status": "US federal Census Bureau statistics; numeric facts and federal government-produced material are generally public domain. Specific Census copyright policy page could not be verified in this run."
+  },
+  "retention": "Complete official table retained externally; byte-exact national/state excerpt and full metadata available for bundling. Hashes establish byte consistency, not independent source authentication.",
+  "retrieved_at_utc": "2026-11-11T08:34:44.305398+00:00",
+  "schema": "institutional-lab/acs-mobility-state-calibration-source/v1",
+  "sources": {
+    "B07001.json": {
+      "bytes": 383824,
+      "retrieved_at_utc": "2026-11-11T08:34:47.783299+00:00",
+      "sha256": "42ac7f4396c09cb001c491e5add9416274b9d7595ff88aaf2f14de03385efbe6",
+      "url": "https://api.census.gov/data/2022/acs/acs1/groups/B07001.json"
+    },
+    "acsdt1y2022-b07001-us-states.dat": {
+      "bytes": 56189,
+      "sha256": "e92435c1c5c88f4817fd762b4f3ca18f79b1cdb32dabea7d24295b8e2ad48244",
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2022/table-based-SF/data/1YRData/acsdt1y2022-b07001.dat"
+    }
+  },
+  "verification": {
+    "byte_exact_excerpt": true,
+    "count_moe_pairs_per_geography": 96,
+    "count_moe_pairs_total": 4992,
+    "definition_comparability": "2022/2023/2024 share the current-resident age-1+ universe and five mutually exclusive mobility categories. All 192 estimate/MOE labels and concepts match exactly. Subject-definition prose is not identical: 2023 changes missing-response family allocation wording to householder or certain family members; 2024 revises geographic/response wording and says generally allocated. These do not establish identical survey operations. Treat cross-year use as descriptive aggregate endpoint transfer, not institutional causal effects or a clean holdout.",
+    "geography_rows": 52,
+    "metadata_comparisons": {
+      "2023": {
+        "comparison_metadata_sha256": "48246026caaaa702418610f596ff4dc24682d931c438a20e1e7ad847db5fa9d6",
+        "concept_equality": true,
+        "label_equality": true
+      },
+      "2024": {
+        "comparison_metadata_sha256": "1c1ab461b33387583f1174366405b500049cc496d3f0571251dbfff24a8e5bad",
+        "concept_equality": true,
+        "label_equality": true
+      }
+    },
+    "national_population_age_1_and_over": 329820603,
+    "state_to_national_sum_checks": 96,
+    "within_geography_sum_checks": 1144
+  },
+  "year": 2022
+}
