@@ -1,0 +1,49 @@
+{
+  "schema": "institutional-lab/mobility-weighting-audit/v1",
+  "transition": [
+    2022,
+    2023
+  ],
+  "results": {
+    "population": {
+      "state_weight_decimal": "0.89105133502928821307121607810823266966414653586460",
+      "calibration_losses": {
+        "population": "0.00024536430519140234291859073145399068787808160389329",
+        "equal_state": "0.00025299591982964594890334401157842518696083861119968",
+        "equal_state_age": "0.00024975269794351687393202978061503740271799590774582"
+      },
+      "calibration_regrets": {
+        "population": "0",
+        "equal_state": "0.0000076316146382436059847532801244344990827570073063829",
+        "equal_state_age": "0.0000043883927521145310134390491610467148399143038525268"
+      }
+    },
+    "equal_state": {
+      "state_weight_decimal": "0.79974755709895935042825812485332510356806721184695",
+      "calibration_losses": {
+        "population": "0.00056306555562588530647086708666100159438873134146567",
+        "equal_state": "0.00054616168940199493382562404465242302331519364777606",
+        "equal_state_age": "0.00054714914496147427890208975368352986061278369206304"
+      },
+      "calibration_regrets": {
+        "population": "0.000016903866223890372645243042008578571073537693689607",
+        "equal_state": "0",
+        "equal_state_age": "9.8745555947934507646570903110683729759004428698093E-7"
+      }
+    },
+    "equal_state_age": {
+      "state_weight_decimal": "0.82181512665122283756569477716618163075849828191302",
+      "calibration_losses": {
+        "population": "0.00064331152457369433404732669799330947877451036225509",
+        "equal_state": "0.00063190775529519782236234663885882353714465422555272",
+        "equal_state_age": "0.00063061827313384423458974101343679320451232087226797"
+      },
+      "calibration_regrets": {
+        "population": "0.000012693251439850099457585684556516274262189489987123",
+        "equal_state": "0.0000012894821613535877726056254220303326323333532847537",
+        "equal_state_age": "0"
+      }
+    }
+  },
+  "scope": "All fits use only 2022 profiles and 2023 observations. No 2024 outcomes used. Weights express different descriptive objectives, not a fairness verdict, sampling uncertainty or holdout. No default changed."
+}

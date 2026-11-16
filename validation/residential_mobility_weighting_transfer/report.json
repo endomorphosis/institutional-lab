@@ -1,0 +1,180 @@
+{
+  "schema": "institutional-lab/mobility-weighting-transfer/v1",
+  "calibration_years": [
+    2022,
+    2023
+  ],
+  "prediction_input_year": 2023,
+  "evaluation_year": 2024,
+  "results": {
+    "population": {
+      "state_weight": "4455256675146441065356080390541163348320732679323/5000000000000000000000000000000000000000000000000",
+      "score_summaries": {
+        "target_state_and_age": {
+          "total_variation": 0.010470250286407422,
+          "expected_categorical_brier": 0.21002916617090422,
+          "excess_brier": 0.00023788755901183538
+        },
+        "equal_state_target_age": {
+          "total_variation": 0.015884390906170723,
+          "expected_categorical_brier": 0.21394725683804286,
+          "excess_brier": 0.0005728885866204775
+        }
+      },
+      "national_pooled": {
+        "probabilities": {
+          "same_house": 0.879029889413491,
+          "within_county": 0.06030652573642097,
+          "different_county_same_state": 0.03047782842777112,
+          "different_state": 0.022841753174995233,
+          "from_abroad": 0.00734400324732163
+        },
+        "scores": {
+          "total_variation": 0.003579322390148467,
+          "expected_categorical_brier": 0.21654715935414176,
+          "observed_distribution_term": 0.216531411431541,
+          "excess_brier": 1.5747922600751493e-05
+        }
+      },
+      "versus_state_age": {
+        "total_variation": {
+          "cells": {
+            "blend_lower": 500,
+            "state_age_lower": 265,
+            "equal": 0
+          },
+          "states": {
+            "blend_lower": 42,
+            "state_age_lower": 9,
+            "equal": 0
+          }
+        },
+        "excess_brier": {
+          "cells": {
+            "blend_lower": 498,
+            "state_age_lower": 267,
+            "equal": 0
+          },
+          "states": {
+            "blend_lower": 39,
+            "state_age_lower": 12,
+            "equal": 0
+          }
+        }
+      }
+    },
+    "equal_state": {
+      "state_weight": "15994951141979187008565162497066502071361344236939/20000000000000000000000000000000000000000000000000",
+      "score_summaries": {
+        "target_state_and_age": {
+          "total_variation": 0.010701896031006262,
+          "expected_categorical_brier": 0.2100306770621656,
+          "excess_brier": 0.0002393984502732214
+        },
+        "equal_state_target_age": {
+          "total_variation": 0.015649616044491322,
+          "expected_categorical_brier": 0.21391622870924326,
+          "excess_brier": 0.0005418604578208724
+        }
+      },
+      "national_pooled": {
+        "probabilities": {
+          "same_house": 0.8790345589645463,
+          "within_county": 0.06030421806420545,
+          "different_county_same_state": 0.030478213548157496,
+          "different_state": 0.022840716310617314,
+          "from_abroad": 0.007342293112473394
+        },
+        "scores": {
+          "total_variation": 0.0035763629739414093,
+          "expected_categorical_brier": 0.2165471212208923,
+          "observed_distribution_term": 0.216531411431541,
+          "excess_brier": 1.5709789351288165e-05
+        }
+      },
+      "versus_state_age": {
+        "total_variation": {
+          "cells": {
+            "blend_lower": 476,
+            "state_age_lower": 289,
+            "equal": 0
+          },
+          "states": {
+            "blend_lower": 34,
+            "state_age_lower": 17,
+            "equal": 0
+          }
+        },
+        "excess_brier": {
+          "cells": {
+            "blend_lower": 467,
+            "state_age_lower": 298,
+            "equal": 0
+          },
+          "states": {
+            "blend_lower": 36,
+            "state_age_lower": 15,
+            "equal": 0
+          }
+        }
+      }
+    },
+    "equal_state_age": {
+      "state_weight": "41090756332561141878284738858309081537924914095651/50000000000000000000000000000000000000000000000000",
+      "score_summaries": {
+        "target_state_and_age": {
+          "total_variation": 0.010616732889999243,
+          "expected_categorical_brier": 0.21002887239771942,
+          "excess_brier": 0.00023759378582702083
+        },
+        "equal_state_target_age": {
+          "total_variation": 0.01567552936927301,
+          "expected_categorical_brier": 0.21392089769259662,
+          "excess_brier": 0.0005465294411742367
+        }
+      },
+      "national_pooled": {
+        "probabilities": {
+          "same_house": 0.8790334303623677,
+          "within_county": 0.06030477581458856,
+          "different_county_same_state": 0.030478120466895086,
+          "different_state": 0.02284096691445096,
+          "from_abroad": 0.00734270644169769
+        },
+        "scores": {
+          "total_variation": 0.0035770782468957573,
+          "expected_categorical_brier": 0.21654713043173493,
+          "observed_distribution_term": 0.216531411431541,
+          "excess_brier": 1.5719000193908976e-05
+        }
+      },
+      "versus_state_age": {
+        "total_variation": {
+          "cells": {
+            "blend_lower": 480,
+            "state_age_lower": 285,
+            "equal": 0
+          },
+          "states": {
+            "blend_lower": 36,
+            "state_age_lower": 15,
+            "equal": 0
+          }
+        },
+        "excess_brier": {
+          "cells": {
+            "blend_lower": 475,
+            "state_age_lower": 290,
+            "equal": 0
+          },
+          "states": {
+            "blend_lower": 37,
+            "state_age_lower": 14,
+            "equal": 0
+          }
+        }
+      }
+    }
+  },
+  "scope": "Retrospective comparison of all three previously specified calibration objectives. 2024 was already inspected during model development; this is not held-out validation. No target refitting, default selection, uncertainty, fairness, causal effect or institutional ranking. Weights use the prior audit 50-digit decimal output, not exact symbolic minimizers. Target population weights standardize evaluation; population totals are not forecast."
+}
