@@ -95,3 +95,8 @@ An opt-in [stable-dwelling consistency diagnostic](RESIDENTIAL_MOBILITY_DWELLING
 compares these envelopes before and after reusing geography already supplied
 for identical dwelling IDs. It keeps original snapshots and these reports
 unchanged and does not provide prospective evidence or automatic export.
+
+[Lean count-envelope proofs](ROSTER_ENVELOPE_FORMAL_BRIDGE.md) now establish
+the lower/upper cross-multiplied inequalities under the stated count constraints,
+including the positive-denominator implication needed for ratio interpretation.
+They do not formally verify the Python roster partition or empirical inputs.
