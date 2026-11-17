@@ -98,3 +98,7 @@ cross-year covariance or justify adding marginal variances into total uncertaint
 The [formal Brier algebra bridge](PUMS_BRIER_FORMAL_BRIDGE.md) proves the
 integer score identities underlying this comparison, without claiming a
 formal refinement of its Python implementation or empirical inputs.
+
+A separate [age-composition/rate decomposition](PUMS_MOBILITY_DECOMPOSITION.md)
+explains the arithmetic of the pooled 2023-to-2024 share change, without
+causal attribution or cross-year uncertainty claims.
