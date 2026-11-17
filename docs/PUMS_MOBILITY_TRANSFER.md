@@ -90,3 +90,7 @@ age-blind pooled comparator is deliberately simple.
 A favorable point ordering or target-only interval cannot establish
 generalization, causal benefit, effective institutional design or a calibrated
 society model. No simulator default, earlier result or Lean theorem is changed.
+
+A separate [prior-only refit variability audit](PUMS_MOBILITY_TRAINING_VARIABILITY.md)
+now varies the 2023 fits with the 2024 estimates fixed. It does not supply
+cross-year covariance or justify adding marginal variances into total uncertainty.
