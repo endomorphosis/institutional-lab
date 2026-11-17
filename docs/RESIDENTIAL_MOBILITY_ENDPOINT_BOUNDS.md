@@ -90,3 +90,10 @@ A separate [roster-membership envelope](RESIDENTIAL_MOBILITY_ROSTER_BOUNDS.md)
 now extends pooled sensitivity to residents whose unknown region or age may
 change cohort membership. It preserves this diagnostic's conditional results
 and does not convert them into benchmark-eligible observations.
+
+## Joint category-count diagnostics
+
+[Joint endpoint bounds](RESIDENTIAL_MOBILITY_JOINT_BOUNDS.md) check a complete
+integer histogram against all category-subset constraints in the independent
+candidate-set relaxation. This can reject combinations that pass every marginal
+interval, without claiming globally consistent residence-history completion.
