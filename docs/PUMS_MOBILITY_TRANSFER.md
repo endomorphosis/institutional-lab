@@ -117,3 +117,7 @@ transaction**. Manifest hashes authenticate matching bytes relative to the loade
 manifest, not an independently trusted signature. The in-memory loader results
 are intended for immediate read-only use; they are not immutable security
 objects. No new claim about survey accuracy or empirical calibration follows.
+
+A separate [logarithmic-score sensitivity audit](PUMS_MOBILITY_LOG_SCORE.md)
+checks the same fixed predictions under expected log loss, with target-only
+replication. It preserves the retrospective and uncertainty limitations above.
