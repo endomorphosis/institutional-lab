@@ -94,3 +94,7 @@ society model. No simulator default, earlier result or Lean theorem is changed.
 A separate [prior-only refit variability audit](PUMS_MOBILITY_TRAINING_VARIABILITY.md)
 now varies the 2023 fits with the 2024 estimates fixed. It does not supply
 cross-year covariance or justify adding marginal variances into total uncertainty.
+
+The [formal Brier algebra bridge](PUMS_BRIER_FORMAL_BRIDGE.md) proves the
+integer score identities underlying this comparison, without claiming a
+formal refinement of its Python implementation or empirical inputs.
