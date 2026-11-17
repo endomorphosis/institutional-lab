@@ -62,3 +62,39 @@ causal effect. This retrospective, one-state comparison is not untouched
 forecast validation, institutional evidence, or calibration of a society model.
 No simulator default, earlier report or Lean theorem changes. The exact Python
 identity checks are executable tests, not a new formal proof.
+
+## Reference-order sensitivity
+
+A separate exact audit tests the two endpoint-reference arithmetic paths. First
+change weights holding 2023 rates fixed, then rates at 2024 weights; alternatively
+change rates at 2023 weights, then weights at 2024 rates. Neither describes an
+observed temporal sequence or intervention.
+
+| Allocation | Composition (percentage points) | Within-age rate (percentage points) |
+|---|---:|---:|
+| Composition first | +0.02405 | −1.02902 |
+| Rates first | −0.00750 | −0.99748 |
+| Symmetric midpoint | +0.00828 | −1.01325 |
+
+Both paths total −1.00497 percentage points. **Even the sign of the small
+composition contribution depends on the reference order**; the negative
+within-age-rate term persists under these two endpoint allocations. Thus the
+positive symmetric composition term above must not be presented as a
+reference-independent finding.
+
+For each bin the interaction is `(w1-w0)*(r1-r0)`. Its pooled value is
+−0.03155 percentage points. Allocating that interaction to composition rather
+than rates moves between the two paths. The symmetric split gives each term
+half the interaction and is exactly their midpoint. The audit retains per-bin
+and pooled exact rationals and checks both paths and midpoint identities.
+The range between paths is allocation sensitivity, not a statistical interval
+or bounds on possible causal effects. All existing reports remain unchanged.
+
+```sh
+python3 -m empirical.pums_mobility.decomposition_order
+python3 -m unittest empirical.tests.test_pums_decomposition_order -v
+```
+
+Output: `validation/pums_mobility_decomposition_order/report.json`. This reuses
+one validated decomposition evaluation and its provenance without rereading
+inputs. All scope and uncertainty limitations above continue to apply.

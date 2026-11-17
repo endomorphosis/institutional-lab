@@ -1,0 +1,436 @@
+{
+  "schema": "institutional-lab/pums-dc-decomposition-order/v1",
+  "prior_year": 2023,
+  "target_year": 2024,
+  "prior_verification": {
+    "all_persons": {
+      "computed": {
+        "estimate": 678972.0,
+        "variance_exact": "0",
+        "standard_error": 0.0,
+        "moe_90": 0.0
+      },
+      "published_estimate": 678972,
+      "published_se": 0,
+      "published_moe_90": 0
+    },
+    "age_0_4": {
+      "computed": {
+        "estimate": 38438.0,
+        "variance_exact": "1536767/20",
+        "standard_error": 277.19731239678356,
+        "moe_90": 455.98957889270895
+      },
+      "published_estimate": 38438,
+      "published_se": 277,
+      "published_moe_90": 456
+    },
+    "age_20_24": {
+      "computed": {
+        "estimate": 51249.0,
+        "variance_exact": "37172067/20",
+        "standard_error": 1363.3060368090505,
+        "moe_90": 2242.638430550888
+      },
+      "published_estimate": 51249,
+      "published_se": 1363,
+      "published_moe_90": 2243
+    }
+  },
+  "prior_source_sha256": {
+    "csv_pdc_2023.zip": "5f52789ae639383853384bce41d118050d15dd98bf59ff7040f105732ab77f5c",
+    "verification_dc.csv": "1db84144ef1a47064c129992b18e0bae3262e11f7875773883c66b6de72f4429"
+  },
+  "prior_aggregate_sha256": {
+    "aggregates.json": "05236b9b10200ac6a61e8623c59e2c766dee22adbd087cdcbfd4cc8fa83c3f69",
+    "age_aggregates.json": "0938c7119fc1ff9b55d06c9df52be7bab59431036961b0e699c2dd811e5222c3"
+  },
+  "target_archive_sha256": "8e7e51aae5f3ddb7b63aae56eaadcfcdfb3fe2b15bcbdc0f1b8c78a6a76b8631",
+  "target_aggregate_sha256": "d35e9681014f3435cc5b1675fad2201f1cfcb1cd2efd69af35b59623334cd590",
+  "evaluation": {
+    "age_order": [
+      "1 to 4 years",
+      "5 to 17 years",
+      "18 and 19 years",
+      "20 to 24 years",
+      "25 to 29 years",
+      "30 to 34 years",
+      "35 to 39 years",
+      "40 to 44 years",
+      "45 to 49 years",
+      "50 to 54 years",
+      "55 to 59 years",
+      "60 to 64 years",
+      "65 to 69 years",
+      "70 to 74 years",
+      "75 years and over"
+    ],
+    "by_age": {
+      "1 to 4 years": {
+        "composition_first": {
+          "exact": "141524413781/494198840207436",
+          "value": 0.00028637140006560163
+        },
+        "rate_after_composition": {
+          "exact": "-138001/1474718574",
+          "value": -9.357785440084923e-05
+        },
+        "rate_first": {
+          "exact": "-966007/10756489172",
+          "value": -8.980690488812961e-05
+        },
+        "composition_after_rate": {
+          "exact": "264193354363/934865297794571",
+          "value": 0.00028260045055288204
+        },
+        "interaction": {
+          "exact": "-29908898355577/7931397186489140364",
+          "value": -3.770949512719621e-06
+        }
+      },
+      "5 to 17 years": {
+        "composition_first": {
+          "exact": "-12613254675/121286894849444",
+          "value": -0.0001039951982500426
+        },
+        "rate_after_composition": {
+          "exact": "-503233319/61165708474",
+          "value": -0.008227376606189591
+        },
+        "rate_first": {
+          "exact": "-503233319/60890213800",
+          "value": -0.008264600953002401
+        },
+        "composition_after_rate": {
+          "exact": "-108725032689/1628330781302200",
+          "value": -6.677085143723132e-05
+        },
+        "interaction": {
+          "exact": "410171891017287/11018914397071987400",
+          "value": 3.7224346812811286e-05
+        }
+      },
+      "18 and 19 years": {
+        "composition_first": {
+          "exact": "-376583362421/1460228256284772",
+          "value": -0.0002578934908293948
+        },
+        "rate_after_composition": {
+          "exact": "-2992051/2178703749",
+          "value": -0.0013733170475211773
+        },
+        "rate_first": {
+          "exact": "-8976153/6440555966",
+          "value": -0.0013936922600138151
+        },
+        "composition_after_rate": {
+          "exact": "-1063625832811/4478079919824004",
+          "value": -0.00023751827833675695
+        },
+        "interaction": {
+          "exact": "285906274071331/14032063428768516534",
+          "value": 2.0375212492637852e-05
+        }
+      },
+      "20 to 24 years": {
+        "composition_first": {
+          "exact": "-3330591324091/11941158114941484",
+          "value": -0.00027891694356877887
+        },
+        "rate_after_composition": {
+          "exact": "47569831/17816561103",
+          "value": 0.0026699782704974456
+        },
+        "rate_first": {
+          "exact": "47569831/17664194054",
+          "value": 0.002693008854781459
+        },
+        "composition_after_rate": {
+          "exact": "-3708461605611/12281808140581876",
+          "value": -0.0003019475278527925
+        },
+        "interaction": {
+          "exact": "-7248074770898719/314715192698340281562",
+          "value": -2.3030584284013636e-05
+        }
+      },
+      "25 to 29 years": {
+        "composition_first": {
+          "exact": "16104962009115/16084413077962996",
+          "value": 0.001001277567981648
+        },
+        "rate_after_composition": {
+          "exact": "-390986219/47996840114",
+          "value": -0.008146082493583881
+        },
+        "rate_first": {
+          "exact": "-30075863/3776786336",
+          "value": -0.007963347757674159
+        },
+        "composition_after_rate": {
+          "exact": "13971584583117/17068849711568096",
+          "value": 0.0008185428320719244
+        },
+        "interaction": {
+          "exact": "-16562510890967601/90636904956865941152",
+          "value": -0.00018273473590972345
+        }
+      },
+      "30 to 34 years": {
+        "composition_first": {
+          "exact": "-383364903068/2189119119971199",
+          "value": -0.0001751229065474718
+        },
+        "rate_after_composition": {
+          "exact": "55774187/52259687628",
+          "value": 0.001067250676984854
+        },
+        "rate_first": {
+          "exact": "55774187/51907147916",
+          "value": 0.0010744991632030704
+        },
+        "composition_after_rate": {
+          "exact": "-822739552880/4511341062888413",
+          "value": -0.00018237139276568818
+        },
+        "interaction": {
+          "exact": "-1228913488875884/169540708484409448953",
+          "value": -7.248486218216387e-06
+        }
+      },
+      "35 to 39 years": {
+        "composition_first": {
+          "exact": "-859564876941/1660610624308532",
+          "value": -0.0005176197624888239
+        },
+        "rate_after_composition": {
+          "exact": "4573663/4955360338",
+          "value": 0.0009229728391146517
+        },
+        "rate_first": {
+          "exact": "4573663/4822290460",
+          "value": 0.000948442039719026
+        },
+        "composition_after_rate": {
+          "exact": "-227616026319/419113702886905",
+          "value": -0.0005430889630931982
+        },
+        "interaction": {
+          "exact": "-304308388711557/11948093441899887740",
+          "value": -2.546920060437428e-05
+        }
+      },
+      "40 to 44 years": {
+        "composition_first": {
+          "exact": "764226477845/976048534478524",
+          "value": 0.0007829799962286765
+        },
+        "rate_after_composition": {
+          "exact": "-15615099/5825173132",
+          "value": -0.002680624016858835
+        },
+        "rate_first": {
+          "exact": "-46845297/18787496182",
+          "value": -0.0024934294887512328
+        },
+        "composition_after_rate": {
+          "exact": "1945661573638/3265708342591877",
+          "value": 0.0005957854681210746
+        },
+        "interaction": {
+          "exact": "-10243323699545907/54720208988469491012",
+          "value": -0.00018719452810760198
+        }
+      },
+      "45 to 49 years": {
+        "composition_first": {
+          "exact": "1571318724351/8750418408293380",
+          "value": 0.00017957069605514542
+        },
+        "rate_after_composition": {
+          "exact": "31069321/26111766170",
+          "value": 0.0011898590389376178
+        },
+        "rate_first": {
+          "exact": "31069321/26970644948",
+          "value": 0.0011519680400636446
+        },
+        "composition_after_rate": {
+          "exact": "509744554743/2344065951059339",
+          "value": 0.0002174616949291185
+        },
+        "interaction": {
+          "exact": "13342390226884869/352125587168133904580",
+          "value": 3.7890998873973076e-05
+        }
+      },
+      "50 to 54 years": {
+        "composition_first": {
+          "exact": "-11928032099/123899214182133",
+          "value": -9.627205610413058e-05
+        },
+        "rate_after_composition": {
+          "exact": "2249738/739445169",
+          "value": 0.0030424676423844482
+        },
+        "rate_first": {
+          "exact": "1124869/362258234",
+          "value": 0.0031051578526714732
+        },
+        "composition_after_rate": {
+          "exact": "-20019388041/125937988275398",
+          "value": -0.00015896226639115522
+        },
+        "interaction": {
+          "exact": "-16792832965169/267870101061771546",
+          "value": -6.269021028702463e-05
+        }
+      },
+      "55 to 59 years": {
+        "composition_first": {
+          "exact": "-6600675/815509637306",
+          "value": -8.093926421035363e-06
+        },
+        "rate_after_composition": {
+          "exact": "8503/4867058",
+          "value": 0.0017470512987517305
+        },
+        "rate_first": {
+          "exact": "8503/4859153",
+          "value": 0.001749893448508413
+        },
+        "composition_after_rate": {
+          "exact": "-18473985/1689269962991",
+          "value": -1.0936076177717737e-05
+        },
+        "interaction": {
+          "exact": "-67216215/23649779481874",
+          "value": -2.8421497566823743e-06
+        }
+      },
+      "60 to 64 years": {
+        "composition_first": {
+          "exact": "-242583595238/893507309045481",
+          "value": -0.000271495927097841
+        },
+        "rate_after_composition": {
+          "exact": "-10199632/5332557333",
+          "value": -0.0019127092993225959
+        },
+        "rate_first": {
+          "exact": "-10199632/5061059185",
+          "value": -0.0020153156932504832
+        },
+        "composition_after_rate": {
+          "exact": "-297154722986/1759462042487695",
+          "value": -0.00016888953316995366
+        },
+        "interaction": {
+          "exact": "2769181198281536/26988388269718753605",
+          "value": 0.00010260639392788733
+        }
+      },
+      "65 to 69 years": {
+        "composition_first": {
+          "exact": "-11659223851/1994270567343444",
+          "value": -5.846360088707112e-06
+        },
+        "rate_after_composition": {
+          "exact": "4216357/2975510673",
+          "value": 0.0014170196189378615
+        },
+        "rate_first": {
+          "exact": "4216357/2970115382",
+          "value": 0.0014195936715296269
+        },
+        "composition_after_rate": {
+          "exact": "-17389022893/2065103404412308",
+          "value": -8.420412680472342e-06
+        },
+        "interaction": {
+          "exact": "-22748472974887/8837610019182472086",
+          "value": -2.574052591765229e-06
+        }
+      },
+      "70 to 74 years": {
+        "composition_first": {
+          "exact": "-2039142386245/5953453355087316",
+          "value": -0.0003425142122769001
+        },
+        "rate_after_composition": {
+          "exact": "1152079/8882728497",
+          "value": 0.0001296987744688016
+        },
+        "rate_first": {
+          "exact": "1152079/7940861344",
+          "value": 0.00014508237206162708
+        },
+        "composition_after_rate": {
+          "exact": "-988018643497/2760616623657568",
+          "value": -0.00035789780986972557
+        },
+        "interaction": {
+          "exact": "-1085105367761087/70536515351074519968",
+          "value": -1.5383597592825473e-05
+        }
+      },
+      "75 years and over": {
+        "composition_first": {
+          "exact": "107633437101/2239156461288760",
+          "value": 4.806874327980231e-05
+        },
+        "rate_after_composition": {
+          "exact": "-572463/13363550680",
+          "value": -4.2837642009077184e-05
+        },
+        "rate_first": {
+          "exact": "-572463/13556701756",
+          "value": -4.222730648674455e-05
+        },
+        "composition_after_rate": {
+          "exact": "55917236502/1178236673842033",
+          "value": 4.745840775746967e-05
+        },
+        "interaction": {
+          "exact": "-27642961105047/45291417742487748520",
+          "value": -6.103355223326387e-07
+        }
+      }
+    },
+    "summary": {
+      "composition_first": {
+        "exact": "2221317055835661535686640628841167151626498754805267059929/9236336960052433724966208012978686715073606093362856725680280",
+        "value": 0.00024049761993774762
+      },
+      "rate_after_composition": {
+        "exact": "-7374040043323314972394758233441775110427658278134474231/716606172709475810766250912637030546595826370809438802520",
+        "value": -0.010290226799808596
+      },
+      "rate_first": {
+        "exact": "-7100162078228969032510266324864989184780468600216396408525253/711811758569573370191209197489381604592582548868732218470032600",
+        "value": -0.009974774921528625
+      },
+      "composition_after_rate": {
+        "exact": "-18548122487291398748673492779054778514091489946920111408694499759/247459222431436473426863303879591046691797545366568149554451423292200",
+        "value": -7.495425834222253e-05
+      },
+      "interaction": {
+        "exact": "-69287797764219636988706453713093251172053092535951471301623523725936545359753971220735207004782093439157791747/219646172791925054690981539522805214861593820844342547460842472519211189762634312813922210065538799747058206556100",
+        "value": -0.00031545187827997014
+      },
+      "pooled_change": {
+        "exact": "-2341614571/233002753516",
+        "value": -0.010049729179870848
+      },
+      "symmetric_composition": {
+        "exact": "413192793245077680186887147661432907201157599386274807823176740920025221556687201260081994151413621168858626/4991958472543751242976853170972845792308950473735057896837328920891163403696234382134595683307699994251322876275",
+        "value": 8.277168079776255e-05
+      },
+      "symmetric_within_age_rate": {
+        "exact": "-202324094077886085646438934485358849841423962214409435772198810405325997443762050220393089111518177971156271979/19967833890175004971907412683891383169235801894940231587349315683564653614784937528538382733230799977005291505100",
+        "value": -0.01013250086066861
+      }
+    }
+  },
+  "scope": "Exact reference-order sensitivity of the descriptive 2023-to-2024 DC PUMS age-composition/rate decomposition. Composition-first changes weights at prior rates then rates at target weights; rate-first reverses that arithmetic path. Neither order is an observed temporal sequence or causal intervention. Their midpoint is the retained symmetric decomposition. Full estimates only; no uncertainty interval, significance test, paired cross-year replicates, individual transitions, institutional finding, simulator calibration/default change or new Lean proof."
+}
