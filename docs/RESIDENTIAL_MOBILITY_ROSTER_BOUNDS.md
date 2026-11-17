@@ -90,3 +90,8 @@ coverage stays household-only; repeated observations remain repeated people.
 No sampling confidence interval, ACS comparison, empirical calibration,
 individual exit hazard, causal institutional finding or simulator change is
 claimed. All previous empirical reports and observation behavior remain intact.
+
+An opt-in [stable-dwelling consistency diagnostic](RESIDENTIAL_MOBILITY_DWELLING_CONSISTENCY.md)
+compares these envelopes before and after reusing geography already supplied
+for identical dwelling IDs. It keeps original snapshots and these reports
+unchanged and does not provide prospective evidence or automatic export.
