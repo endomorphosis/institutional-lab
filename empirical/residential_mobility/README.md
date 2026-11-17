@@ -129,3 +129,10 @@ an untouched holdout, uncertainty model or calibration of institutional exit.
 ```sh
 python3 -m empirical.residential_mobility.shrinkage --output runs/mobility-shrinkage.json
 ```
+
+## Sampling-uncertainty source readiness
+
+The [replicate-source audit](../../docs/RESIDENTIAL_MOBILITY_UNCERTAINTY_SOURCES.md)
+documents why the inspected public VRE package cannot supply covariance for this
+one-year B07001 benchmark: it is a five-year package and omits B07001. A separate
+PUMS design is a possible next step, not a drop-in uncertainty correction.
