@@ -1,0 +1,41 @@
+{
+  "schema": "institutional-lab/pums-dc-transfer-prior/v1",
+  "year": 2023,
+  "state": "11",
+  "retrieved_utc": "2026-11-17",
+  "sources": {
+    "csv_pdc_2023.zip": {
+      "bytes": 1422449,
+      "sha256": "5f52789ae639383853384bce41d118050d15dd98bf59ff7040f105732ab77f5c",
+      "url": "https://www2.census.gov/programs-surveys/acs/data/pums/2023/1-Year/csv_pdc.zip"
+    },
+    "verification_dc.csv": {
+      "bytes": 1982,
+      "sha256": "1db84144ef1a47064c129992b18e0bae3262e11f7875773883c66b6de72f4429",
+      "url": "https://www2.census.gov/programs-surveys/acs/tech_docs/pums/estimates/pums_estimates_23.csv"
+    }
+  },
+  "normalized": {
+    "aggregates.json": {
+      "bytes": 9489,
+      "sha256": "05236b9b10200ac6a61e8623c59e2c766dee22adbd087cdcbfd4cc8fa83c3f69"
+    },
+    "age_aggregates.json": {
+      "bytes": 39389,
+      "sha256": "0938c7119fc1ff9b55d06c9df52be7bab59431036961b0e699c2dd811e5222c3"
+    }
+  },
+  "external_sources": {
+    "pums_estimates_23.csv": {
+      "bytes": 85545,
+      "sha256": "b57db8faaa85887695bc07c437337e3827f83c54515014c7264c22e4af7cae88",
+      "url": "https://www2.census.gov/programs-surveys/acs/tech_docs/pums/estimates/pums_estimates_23.csv"
+    },
+    "PUMS_Data_Dictionary_2023.txt": {
+      "bytes": 303015,
+      "sha256": "0e58d8edd725d44035c32ee2697acb3963eb39c36caf4096e0ce494c64bb6dc6",
+      "url": "https://www2.census.gov/programs-surveys/acs/tech_docs/pums/data_dict/PUMS_Data_Dictionary_2023.txt"
+    }
+  },
+  "mapping": "AGEP,STATE,MIG,PWGTP and PWGTP1..80 retain the documented 2023 meanings used in the 2024 pilot. MIG blank for age0;1 samehouse;2 outside US/PR;3 different house US/PR. All DC verification lines retained unchanged. No person rows retained."
+}

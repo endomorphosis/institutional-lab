@@ -90,3 +90,10 @@ This is one-state descriptive sampling uncertainty. No temporal forecast,
 geographic generalization, simulator calibration, policy response, institutional
 comparison or governance conclusion is established. Existing baseline reports
 and defaults are unchanged.
+
+## Retrospective prior-year transfer
+
+The [2023-to-2024 transfer audit](PUMS_MOBILITY_TRANSFER.md) compares prior age
+and pooled profiles, retaining target-only SDR variability with predictions
+fixed. It does not assume cross-year replicate correspondence or estimate
+total training-plus-target forecast uncertainty.
