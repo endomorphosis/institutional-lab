@@ -1,0 +1,38 @@
+{
+  "schema": "institutional-lab/pums-dc-source/v1",
+  "year": 2024,
+  "state": "11",
+  "retrieved_utc": "2026-11-17",
+  "sources": {
+    "csv_pdc.zip": {
+      "url": "https://www2.census.gov/programs-surveys/acs/data/pums/2024/1-Year/csv_pdc.zip",
+      "sha256": "8e7e51aae5f3ddb7b63aae56eaadcfcdfb3fe2b15bcbdc0f1b8c78a6a76b8631",
+      "bytes": 1267545
+    },
+    "verification_dc.csv": {
+      "url": "https://www2.census.gov/programs-surveys/acs/tech_docs/pums/estimates/pums_estimates_24.csv",
+      "sha256": "8b240b36ee8d5df9585583bc025c65cf52fdea8f71b4b65a7997c91ee8429035",
+      "bytes": 1990
+    }
+  },
+  "external_sources": {
+    "pums_estimates_24.csv": {
+      "url": "https://www2.census.gov/programs-surveys/acs/tech_docs/pums/estimates/pums_estimates_24.csv",
+      "sha256": "cc27cc9a250802b173a4b3d0c53da6504881291779d9ccb1409b37f6a0922ae9",
+      "bytes": 85596
+    },
+    "PUMS_Data_Dictionary_2024.txt": {
+      "url": "https://www2.census.gov/programs-surveys/acs/tech_docs/pums/data_dict/PUMS_Data_Dictionary_2024.txt",
+      "sha256": "9a98282277aa7f2dafb12b0bdf38b258689d3a1a9c2abbd9b5e2c1ddde6f7b32",
+      "bytes": 306867
+    }
+  },
+  "normalized": {
+    "aggregates.json": {
+      "sha256": "f5ad757557fcd3a48b227be95e6b9172d767cca5be0221b5d0805c386590c169",
+      "bytes": 9488
+    }
+  },
+  "extraction": "verification_dc.csv is original header plus all original lines beginning 11,; archive aggregation is implemented in pilot.py; no microdata records retained in repository.",
+  "limitations": "Public disclosure-protected microdata; source hashes are integrity anchors, not authentication. Pilot universe and estimator differ from B07001. Only public aggregate results retained."
+}

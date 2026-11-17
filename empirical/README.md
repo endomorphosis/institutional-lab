@@ -92,3 +92,10 @@ Institution labels are not harmonized and changes in membership do not establish
 regime transitions. No rows are added, imputed, dropped or reweighted; existing
 group means are unchanged. Only synthetic fixtures test this feature. It adds no
 historical evidence, simulator calibration, causal identification or Lean result.
+
+## Separate PUMS sampling-uncertainty pilot
+
+[DC 2024 mobility pilot](../docs/PUMS_MOBILITY_DC_PILOT.md) verifies three
+published PUMS statistics before computing a replicate-weight ratio standard
+error. This is a separate estimator and coarse mobility definition, not an
+uncertainty correction for the B07001 state-age model.
