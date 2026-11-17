@@ -94,3 +94,9 @@ the Git repository. The audit bundle preserves it separately. Hashes protect byt
 identity relative to the retained manifest; they do not establish authenticity
 against a coordinated rewrite. Extending the pilot requires a separately
 specified universe, mappings and validation, not extrapolation from one state.
+
+## Age-specific extension
+
+The [age-profile extension](PUMS_MOBILITY_DC_AGE.md) retains all 15 age bins and
+their joint SDR sampling covariance, with exact reconciliation to this pooled
+pilot. It does not assume independent age estimates or change this report.
