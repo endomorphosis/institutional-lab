@@ -147,3 +147,8 @@ retains known-domestic, known-age eligible residents with missing prior history
 in a conditional denominator and reports conservative category-share bounds.
 It does not impute observations or relax this layer's benchmark-export gates.
 Unknown current region/age and household-only coverage remain explicit limits.
+
+The [multi-wave bounds aggregator](../../docs/RESIDENTIAL_MOBILITY_WAVE_BOUNDS.md)
+pools count bounds and uncertain eligible denominators across waves, rather
+than averaging percentages. It retains global history validation and existing
+export blockers; repeated person-observations are not independent samples.
