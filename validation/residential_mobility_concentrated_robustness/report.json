@@ -1,0 +1,92 @@
+{
+  "schema": "institutional-lab/concentrated-outcome-robustness/v1",
+  "state_weight": "4455256675146441/5000000000000000",
+  "calibration_years": [
+    2022,
+    2023
+  ],
+  "prediction_year": 2023,
+  "evaluation_year": 2024,
+  "cell_count": 765,
+  "baseline_blend_minus_local_brier": -1.8752286801109608e-05,
+  "minimum_population_weighted_tv_to_tie": 0.00017901839716320892,
+  "minimum_budget_decimal_50": "0.00017901839716320893355217849820362069959790488120391",
+  "maximum_cell_total_variation": 0.657772397094431,
+  "minimum_changed_cell_total_variation": 0.3887351388995019,
+  "transfers": [
+    {
+      "state": "0400000US11",
+      "age": "18 and 19 years",
+      "source_category": "same_house",
+      "destination_category": "different_state",
+      "population_weighted_mass_decimal_50": "0.000024403179040008226322051358975166053607715489695549",
+      "conditional_mass_decimal_50": "0.41883348628530641378607117365147343734067502804120",
+      "gain_per_population_weighted_mass": 0.18058196919694738
+    },
+    {
+      "state": "0400000US11",
+      "age": "18 and 19 years",
+      "source_category": "within_county",
+      "destination_category": "different_state",
+      "population_weighted_mass_decimal_50": "0.0000061015374008736332155195972410214332453131607832815",
+      "conditional_mass_decimal_50": "0.10472111756908330784133781992454369328030998266544",
+      "gain_per_population_weighted_mass": 0.1043714778318644
+    },
+    {
+      "state": "0400000US11",
+      "age": "18 and 19 years",
+      "source_category": "from_abroad",
+      "destination_category": "different_state",
+      "population_weighted_mass_decimal_50": "0.0000019991892262843014381911825429442183905042634893615",
+      "conditional_mass_decimal_50": "0.034312225961048230855511369429998980320179463648414",
+      "gain_per_population_weighted_mass": 0.09597845780770091
+    },
+    {
+      "state": "0400000US11",
+      "age": "20 to 24 years",
+      "source_category": "same_house",
+      "destination_category": "different_state",
+      "population_weighted_mass_decimal_50": "0.000059176954435144189241707655216995732988523749032578",
+      "conditional_mass_decimal_50": "0.38873513889950191111602980409809969801209302986468",
+      "gain_per_population_weighted_mass": 0.07505485214039063
+    },
+    {
+      "state": "0400000US38",
+      "age": "18 and 19 years",
+      "source_category": "same_house",
+      "destination_category": "different_state",
+      "population_weighted_mass_decimal_50": "0.000046988373226396850147560364731488330610693075593937",
+      "conditional_mass_decimal_50": "0.61486433957863639897380082406903521728990126720050",
+      "gain_per_population_weighted_mass": 0.12404205454986049
+    },
+    {
+      "state": "0400000US50",
+      "age": "18 and 19 years",
+      "source_category": "same_house",
+      "destination_category": "different_state",
+      "population_weighted_mass_decimal_50": "0.000040349163834501733187148339496004930755155142609208",
+      "conditional_mass_decimal_50": "0.65777239709443099273607748184019370460048426150121",
+      "gain_per_population_weighted_mass": 0.08046647990352158
+    }
+  ],
+  "changed_cells": 4,
+  "available_transfer_segments": 3026,
+  "used_transfer_segments": 6,
+  "dual_shadow_price": 0.07505485214039063,
+  "exact_tie_and_dual_bound_verified": true,
+  "source_sha256": {
+    "2022": {
+      "acsdt1y2022-b07001-us-states.dat": "e92435c1c5c88f4817fd762b4f3ca18f79b1cdb32dabea7d24295b8e2ad48244",
+      "B07001.json": "42ac7f4396c09cb001c491e5add9416274b9d7595ff88aaf2f14de03385efbe6"
+    },
+    "2023": {
+      "state_table": "c1d8c419c74554af5eaba59e2f9d99d9822d5c3c66a99cb21bae86de068cf146",
+      "metadata": "48246026caaaa702418610f596ff4dc24682d931c438a20e1e7ad847db5fa9d6"
+    },
+    "2024": {
+      "acsdt1y2024-b07001.dat": "d78fd11345a5942fd67fe13c43240dbe5115d0fcd35c1a882c546b628ee43281",
+      "B07001.json": "1c1ab461b33387583f1174366405b500049cc496d3f0571251dbfff24a8e5bad"
+    }
+  },
+  "scope": "Fixed predictions and population weights. Outcome mass can concentrate in selected cells without per-cell caps beyond the simplex. Budget is sum of population weight times cell TV, not a common per-cell radius. Exact arithmetic fractional-knapsack optimum for this unconstrained scenario, not measured error, confidence, likely survey revision, causal effect or institution ranking. Structural zeros, covariance and fixed national category margins are not enforced. Decimal output is rounded; no parser refinement or new Lean theorem."
+}
