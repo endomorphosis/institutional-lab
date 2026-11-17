@@ -6,6 +6,7 @@ import json
 import math
 from collections import defaultdict
 from pathlib import Path
+from statistics import mean
 from urllib.parse import urlparse
 
 FIELDS = ('country', 'year', 'institution', 'executive_constraints', 'gdp_per_capita',
@@ -124,7 +125,7 @@ def summarize(rows, manifest):
         for field in NUMERIC:
             values = [r[field] for r in group if r[field] is not None]
             metrics[field] = {'n_observed': len(values), 'n_missing': len(group) - len(values),
-                              'mean': sum(values) / len(values) if values else None}
+                              'mean': mean(values) if values else None}
         output[label] = {'country_years': len(group),
                          'distinct_countries': len({r['country'] for r in group}),
                          'metrics': metrics}

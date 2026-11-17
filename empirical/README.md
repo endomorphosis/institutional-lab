@@ -51,6 +51,8 @@ The URL is recorded, not fetched. A matching hash provides byte integrity, **not
 
 ## Output and limitations
 
+Means use the standard-library arithmetic mean implementation to avoid overflowing intermediate sums of valid finite values. This is still an unweighted arithmetic mean, not a change in estimand; last-bit rounding may differ from naive summation.
+
 JSON reports source/version/hash, data kind, country-year counts, distinct-country counts, nonmissing sample sizes, missingness and unweighted arithmetic means by alphabetically sorted institution label. Groups may have different country composition and durations. These summaries intentionally have no significance tests, causal language or winner selection.
 
 Before substantive empirical estimation:
