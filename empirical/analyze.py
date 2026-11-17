@@ -79,6 +79,41 @@ def ingest(csv_path, manifest_path):
     return rows, manifest
 
 
+
+def coverage(rows):
+    """Describe support in validated rows, not historical existence or missingness."""
+    countries, years = defaultdict(list), defaultdict(lambda: defaultdict(list))
+    for row in rows:
+        countries[row['country']].append(row['year'])
+        years[row['year']][row['institution']].append(row['country'])
+    by_country = {}
+    for country, observed in sorted(countries.items()):
+        observed = sorted(observed)
+        gaps = [{'first_year': a + 1, 'last_year': b - 1, 'count': b - a - 1}
+                for a, b in zip(observed, observed[1:]) if b > a + 1]
+        by_country[country] = {
+            'first_observed_year': observed[0], 'last_observed_year': observed[-1],
+            'observed_year_count': len(observed),
+            'interior_unobserved_year_count': sum(g['count'] for g in gaps),
+            'interior_unobserved_year_ranges': gaps,
+        }
+    return {
+        'scope': 'Observed support only. Interior gaps need not be missing observations: '
+                 'country existence, boundaries and source inclusion require external metadata. '
+                 'No expected country roster or observation window is assumed; absence before '
+                 'first or after last observation and wholly absent countries are not diagnosed. '
+                 'Observed rows with missing numeric cells still count as present.',
+        'distinct_countries': len(countries),
+        'distinct_observed_years': len(years),
+        'by_country': by_country,
+        'by_observed_year': [
+            {'year': year, 'observed_country_count': sum(len(v) for v in groups.values()),
+             'countries_by_institution': {label: sorted(names)
+                                          for label, names in sorted(groups.items())}}
+            for year, groups in sorted(years.items())
+        ],
+    }
+
 def summarize(rows, manifest):
     groups = defaultdict(list)
     for row in rows:
@@ -97,7 +132,7 @@ def summarize(rows, manifest):
             'synthetic_data_warning': ('TEST DATA ONLY, NOT HISTORICAL EVIDENCE'
                                       if manifest['data_kind'] == 'synthetic_test_fixture' else None),
             'source_url': manifest['source_url'], 'dataset_version': manifest['dataset_version'],
-            'sha256': manifest['sha256'], 'total_country_years': len(rows),
+            'sha256': manifest['sha256'], 'total_country_years': len(rows), 'coverage': coverage(rows),
             'groups_sorted_alphabetically_not_ranked': output}
 
 

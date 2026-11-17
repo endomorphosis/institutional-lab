@@ -25,7 +25,7 @@ country,year,institution,executive_constraints,gdp_per_capita,life_expectancy,le
 - `life_expectancy`: nonnegative years, with measurement population documented.
 - `leader_transition`: 0 or 1, indicating whether the **documented definition** of transition occurred that year, not a claim that all transitions are comparable.
 
-Blank numeric cells are missing, retained and counted, never converted to zero. Blank identifying columns, duplicate rows, malformed column counts, nonfinite numbers and invalid ranges are rejected. The loader does not detect omitted countries or missing country-years; establish sample coverage separately.
+Blank numeric cells are missing, retained and counted, never converted to zero. Blank identifying columns, duplicate rows, malformed column counts, nonfinite numbers and invalid ranges are rejected. The coverage diagnostic identifies unobserved interior years between each country’s first and last retained rows. It cannot determine whether those years should exist in the sample, or detect wholly omitted countries; establish expected sample coverage separately.
 
 A provenance JSON must contain:
 
@@ -72,3 +72,21 @@ period-life-table sources, deterministic extraction and a retrospective temporal
 age-profile benchmark. It fits no simulator parameters and does not establish a
 causal government effect or an ESS. Run `python empirical/v11/benchmark.py` from
 the project root. Its 13 tests run with the existing empirical test discovery.
+
+## Observed-support diagnostic
+
+The report's additive `coverage` field lists each country's first/last observed
+year, observed-year count, and compact inclusive ranges of interior unobserved
+years. Its sorted `by_observed_year` list retains the countries represented under
+each institution label, exposing changes in sample composition behind the means.
+A row with every numeric field missing still counts as an observed row, not a gap.
+
+These are **support diagnostics, not missing-data estimates**. No expected roster
+or calendar is invented: country creation/dissolution, boundary changes, source
+scope and intentional sampling can explain gaps. No pre-entry or post-exit years
+are flagged; wholly omitted countries and absent years outside a country's observed
+span remain invisible. Countries observed once have no diagnosable interior gaps.
+Institution labels are not harmonized and changes in membership do not establish
+regime transitions. No rows are added, imputed, dropped or reweighted; existing
+group means are unchanged. Only synthetic fixtures test this feature. It adds no
+historical evidence, simulator calibration, causal identification or Lean result.
