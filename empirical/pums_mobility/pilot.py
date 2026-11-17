@@ -112,7 +112,8 @@ def verified(raw, anchor):
         raise ValueError('Source integrity mismatch')
     return raw
 
-def evaluate(root=ROOT, source_zip=None):
+def load_inputs(root=ROOT, source_zip=None):
+    """Read each file once; validate the objects later used for the report."""
     root=Path(root)
     manifest=json.loads((root/'manifest.json').read_text())
     if (manifest['schema']!='institutional-lab/pums-dc-source/v1' or manifest['year']!=2024
@@ -142,6 +143,11 @@ def evaluate(root=ROOT, source_zip=None):
                        'published_estimate':int(published['PUMS_EST_24']),
                        'published_se':int(published['PUMS_SE_24']),
                        'published_moe_90':int(published['PUMS_MOE_24'])}
+    return data, manifest, checks
+
+def report_from_inputs(inputs):
+    data, manifest, checks = inputs
+    groups = data['groups']
     rate=ratio_sdr(groups['changed_residence']['weighted_sums'],groups['age_1plus']['weighted_sums'])
     return {'schema':'institutional-lab/pums-dc-mobility-pilot/v1','year':2024,'state':'11',
             'sample_records':groups['all_persons']['sample_records'],
@@ -156,6 +162,9 @@ def evaluate(root=ROOT, source_zip=None):
                     'No B07001 covariance, fitted forecast, temporal validation, policy effect or institutional '
                     'ranking. PUMS additional sampling/disclosure processing and nonsampling error remain. '
                     'MOE uses the conventional 90% normal approximation; no confidence claim for all error.'}
+
+def evaluate(root=ROOT, source_zip=None):
+    return report_from_inputs(load_inputs(root, source_zip))
 
 if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)

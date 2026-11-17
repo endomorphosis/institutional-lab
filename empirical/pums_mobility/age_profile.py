@@ -70,22 +70,27 @@ def covariance(vectors):
     deviations = [[F(x)-v[0] for x in v[1:]] for v in vectors]
     return [[F(4,80)*sum(x*y for x,y in zip(a,b)) for b in deviations] for a in deviations]
 
-def evaluate(root=pilot.ROOT, source_zip=None):
+def load_inputs(root=pilot.ROOT, source_zip=None):
+    """Reuse one validated pooled snapshot; read each age input once."""
     root=Path(root)
-    pooled_report=pilot.evaluate(root)  # Preserve official verification checks.
-    source_manifest=json.loads((root/'manifest.json').read_text())
+    pooled_inputs = pilot.load_inputs(root)  # Includes official verification checks.
+    pooled, source_manifest, _ = pooled_inputs
+    pooled_report = pilot.report_from_inputs(pooled_inputs)
     manifest=json.loads((root/'age_manifest.json').read_text())
     if (manifest['schema']!='institutional-lab/pums-dc-age-source/v1'
             or manifest['source_archive'] != source_manifest['sources']['csv_pdc.zip']):
         raise ValueError('Age source identity mismatch')
     raw=pilot.verified((root/'age_aggregates.json').read_bytes(),manifest['normalized']['age_aggregates.json'])
     data=json.loads(raw)
-    pooled=json.loads(pilot.verified((root/'aggregates.json').read_bytes(),source_manifest['normalized']['aggregates.json']))
     groups=validate_aggregates(data,pooled)
     if source_zip is not None:
         source=pilot.verified(Path(source_zip).read_bytes(),manifest['source_archive'])
         if extract_archive(source)!=data:
             raise ValueError('Age source aggregation mismatch')
+    return groups, manifest, pooled_report
+
+def report_from_inputs(inputs):
+    groups, manifest, pooled_report = inputs
     vectors=[[F(n,d) for n,d in zip(groups[a]['numerator'],groups[a]['denominator'])] for a in AGES]
     cov=covariance(vectors)
     by_age={}
@@ -110,6 +115,9 @@ def evaluate(root=pilot.ROOT, source_zip=None):
                     'full-sample weights on age ratios. Sampling error only, not all nonsampling error. '
                     'MOEs are marginal normal approximations, not simultaneous intervals, B07001 '
                     'covariance, causal effects, forecast validation or a new Lean result.'}
+
+def evaluate(root=pilot.ROOT, source_zip=None):
+    return report_from_inputs(load_inputs(root, source_zip))
 
 if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)

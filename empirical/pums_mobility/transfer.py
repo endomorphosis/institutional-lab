@@ -114,11 +114,9 @@ def score(models,groups):
 def evaluate(prior_root=PRIOR,target_root=pilot.ROOT,source_zip=None):
     prior,checks,manifest=load_prior(prior_root,source_zip)
     models=fit(prior)  # No target read before both predictions are fixed.
-    target_report=age_profile.evaluate(target_root)
-    target_root=Path(target_root)
-    target_manifest=json.loads((target_root/'age_manifest.json').read_text())
-    raw=pilot.verified((target_root/'age_aggregates.json').read_bytes(),target_manifest['normalized']['age_aggregates.json'])
-    target=json.loads(raw)['groups']
+    target_inputs = age_profile.load_inputs(target_root)
+    target, _, _ = target_inputs
+    target_report = age_profile.report_from_inputs(target_inputs)
     return {'schema':'institutional-lab/pums-dc-transfer/v1','fit_year':2023,'target_year':2024,
             'predictions':{m:{a:str(p) for a,p in values.items()} for m,values in models.items()},
             'prior_verification':checks,'evaluation':score(models,target),

@@ -33,7 +33,7 @@ class TransferTests(unittest.TestCase):
             events.append('fit');return original(groups)
         def target(*args):
             self.assertEqual(events,['fit']);raise RuntimeError('target reached')
-        with patch.object(t,'fit',fit),patch.object(t.age_profile,'evaluate',target):
+        with patch.object(t,'fit',fit),patch.object(t.age_profile,'load_inputs',target):
             with self.assertRaisesRegex(RuntimeError,'target reached'):t.evaluate()
 
     def test_composition_reweighted_in_each_replicate(self):

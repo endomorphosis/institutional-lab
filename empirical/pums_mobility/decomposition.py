@@ -1,7 +1,6 @@
 """Exact descriptive age-composition/rate decomposition, not causal attribution."""
 from fractions import Fraction as F
 import json
-from pathlib import Path
 from . import transfer, pilot, age_profile
 
 AGES = transfer.AGES
@@ -56,11 +55,9 @@ def decompose(prior, target):
 
 def evaluate(prior_root=transfer.PRIOR, target_root=pilot.ROOT):
     prior, checks, manifest = transfer.load_prior(prior_root)
-    target_report = age_profile.evaluate(target_root)
-    target_root = Path(target_root)
-    tm = json.loads((target_root/'age_manifest.json').read_text())
-    target = json.loads(pilot.verified((target_root/'age_aggregates.json').read_bytes(),
-                                      tm['normalized']['age_aggregates.json']))['groups']
+    target_inputs = age_profile.load_inputs(target_root)
+    target, _, _ = target_inputs
+    target_report = age_profile.report_from_inputs(target_inputs)
     return {'schema': 'institutional-lab/pums-dc-age-decomposition/v1',
             'prior_year': 2023, 'target_year': 2024, 'evaluation': decompose(prior, target),
             'prior_verification': checks,

@@ -102,3 +102,18 @@ formal refinement of its Python implementation or empirical inputs.
 A separate [age-composition/rate decomposition](PUMS_MOBILITY_DECOMPOSITION.md)
 explains the arithmetic of the pooled 2023-to-2024 share change, without
 causal attribution or cross-year uncertainty claims.
+
+## Read-once input consistency
+
+The pooled and age-profile loaders now read each target file once per evaluation.
+Hash verification, structural checks, official verification, age-to-pooled
+reconciliation, report provenance and downstream scoring use the same loaded
+objects. Transfer, prior-only variability and decomposition do not reopen the
+target manifests or aggregates after validation. All retained report values and
+schemas remain unchanged.
+
+This is per-file read-once consistency, **not an atomic multi-file filesystem
+transaction**. Manifest hashes authenticate matching bytes relative to the loaded
+manifest, not an independently trusted signature. The in-memory loader results
+are intended for immediate read-only use; they are not immutable security
+objects. No new claim about survey accuracy or empirical calibration follows.
