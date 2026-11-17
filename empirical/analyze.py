@@ -2,6 +2,7 @@
 import argparse
 import csv
 import hashlib
+import io
 import json
 import math
 from collections import defaultdict
@@ -38,7 +39,8 @@ def ingest(csv_path, manifest_path):
         not manifest['variable_mapping'].get(k) for k in FIELDS
     ):
         raise ValueError('variable_mapping must document every normalized field')
-    with Path(csv_path).open(newline='', encoding='utf-8-sig') as handle:
+    # Parse the exact bytes whose hash was verified, never reopen a mutable path.
+    with io.StringIO(raw.decode('utf-8-sig'), newline='') as handle:
         reader = csv.DictReader(handle)
         if reader.fieldnames != list(FIELDS):
             raise ValueError('CSV must have exactly the ordered documented schema')

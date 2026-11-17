@@ -47,7 +47,7 @@ A provenance JSON must contain:
 }
 ```
 
-The URL is recorded, not fetched. A matching hash provides byte integrity, **not** authentication or evidence that a label marked `observed` is true. Review the source and mapping. For merged datasets, retain all component sources, versions and merge code in a supplemental provenance record; do not overwrite them with a misleading single-source claim.
+The URL is recorded, not fetched. The importer reads the CSV once and parses those same verified bytes; replacing the path during ingestion cannot substitute unhashed content. This is a CSV snapshot, not an atomic snapshot of the CSV and its separate manifest. A matching hash provides byte integrity, **not** authentication or evidence that a label marked `observed` is true. Review the source and mapping. For merged datasets, retain all component sources, versions and merge code in a supplemental provenance record; do not overwrite them with a misleading single-source claim.
 
 ## Output and limitations
 
