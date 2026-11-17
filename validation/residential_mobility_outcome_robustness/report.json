@@ -1,0 +1,70 @@
+{
+  "schema": "institutional-lab/mobility-outcome-robustness/v1",
+  "state_weight": "4455256675146441/5000000000000000",
+  "calibration_years": [
+    2022,
+    2023
+  ],
+  "prediction_year": 2023,
+  "evaluation_year": 2024,
+  "cell_count": 765,
+  "results": [
+    {
+      "per_cell_total_variation_radius": "0",
+      "minimum_blend_minus_local_brier": -1.8752286801109608e-05,
+      "maximum_blend_minus_local_brier": -1.8752286801109608e-05,
+      "blend_strictly_better_for_all_allowed_outcomes": true,
+      "local_strictly_better_for_some_allowed_outcomes": false
+    },
+    {
+      "per_cell_total_variation_radius": "1/10000",
+      "minimum_blend_minus_local_brier": -1.9402623907593867e-05,
+      "maximum_blend_minus_local_brier": -1.8102090178832694e-05,
+      "blend_strictly_better_for_all_allowed_outcomes": true,
+      "local_strictly_better_for_some_allowed_outcomes": false
+    },
+    {
+      "per_cell_total_variation_radius": "1/1000",
+      "minimum_blend_minus_local_brier": -2.525563002109986e-05,
+      "maximum_blend_minus_local_brier": -1.2250335315073713e-05,
+      "blend_strictly_better_for_all_allowed_outcomes": true,
+      "local_strictly_better_for_some_allowed_outcomes": false
+    },
+    {
+      "per_cell_total_variation_radius": "1/100",
+      "minimum_blend_minus_local_brier": -8.377847209085543e-05,
+      "maximum_blend_minus_local_brier": 4.567361733168287e-05,
+      "blend_strictly_better_for_all_allowed_outcomes": false,
+      "local_strictly_better_for_some_allowed_outcomes": true
+    },
+    {
+      "per_cell_total_variation_radius": "1/10",
+      "minimum_blend_minus_local_brier": -0.0006166516695389741,
+      "maximum_blend_minus_local_brier": 0.0005269308940534197,
+      "blend_strictly_better_for_all_allowed_outcomes": false,
+      "local_strictly_better_for_some_allowed_outcomes": true
+    },
+    {
+      "per_cell_total_variation_radius": "1",
+      "minimum_blend_minus_local_brier": -0.0033956206993782725,
+      "maximum_blend_minus_local_brier": 0.0031077503654643275,
+      "blend_strictly_better_for_all_allowed_outcomes": false,
+      "local_strictly_better_for_some_allowed_outcomes": true
+    }
+  ],
+  "source_sha256": {
+    "2022": {
+      "acsdt1y2022-b07001-us-states.dat": "e92435c1c5c88f4817fd762b4f3ca18f79b1cdb32dabea7d24295b8e2ad48244",
+      "B07001.json": "42ac7f4396c09cb001c491e5add9416274b9d7595ff88aaf2f14de03385efbe6"
+    },
+    "2023": {
+      "state_table": "c1d8c419c74554af5eaba59e2f9d99d9822d5c3c66a99cb21bae86de068cf146",
+      "metadata": "48246026caaaa702418610f596ff4dc24682d931c438a20e1e7ad847db5fa9d6"
+    },
+    "2024": {
+      "acsdt1y2024-b07001.dat": "d78fd11345a5942fd67fe13c43240dbe5115d0fcd35c1a882c546b628ee43281",
+      "B07001.json": "1c1ab461b33387583f1174366405b500049cc496d3f0571251dbfff24a8e5bad"
+    }
+  },
+  "scope": "Fixed predictions and target population weights. Each state-age conditional outcome distribution can independently vary in a declared TV ball. These are assumed adversarial scenarios, not estimated error or confidence intervals. No MOE/covariance calibration, count reconciliation across cells, structural-zero constraint, untouched validation, causal effect or institutional conclusion. All categories allowed; bounds need not correspond to feasible survey revisions. No model/default or Lean theorem change."
+}
