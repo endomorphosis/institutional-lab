@@ -98,3 +98,8 @@ python3 -m unittest empirical.tests.test_pums_decomposition_order -v
 Output: `validation/pums_mobility_decomposition_order/report.json`. This reuses
 one validated decomposition evaluation and its provenance without rereading
 inputs. All scope and uncertainty limitations above continue to apply.
+
+[Seven Lean integer identities](DECOMPOSITION_ORDER_FORMAL_BRIDGE.md) now verify
+the denominator-cleared path, interaction and midpoint algebra. Executable
+bridge tests compare the polynomials with every retained cell, without claiming
+formal refinement of Python or validation of the survey data.

@@ -1,0 +1,8 @@
+import DecompositionOrder
+#print axioms DecompositionOrder.composition_first_path
+#print axioms DecompositionOrder.rate_first_path
+#print axioms DecompositionOrder.composition_order_gap
+#print axioms DecompositionOrder.rate_order_gap
+#print axioms DecompositionOrder.composition_midpoint
+#print axioms DecompositionOrder.rate_midpoint
+#print axioms DecompositionOrder.symmetric_identity
