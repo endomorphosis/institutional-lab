@@ -85,3 +85,8 @@ intervals, ACS uncertainty, calibrated migration hazards, causal institutional
 effects or empirical validation. Monthly repeated observations remain repeated
 persons, not independent samples. No earlier empirical report, estimator,
 simulation parameter or Lean theorem changes.
+
+A separate [roster-membership envelope](RESIDENTIAL_MOBILITY_ROSTER_BOUNDS.md)
+now extends pooled sensitivity to residents whose unknown region or age may
+change cohort membership. It preserves this diagnostic's conditional results
+and does not convert them into benchmark-eligible observations.
