@@ -139,3 +139,11 @@ before attempting a step and set only after successful final audit. Exceptions
 in opening, settlement or audit leave capture disabled, even when the tick
 number has not advanced. This does not roll back a failed simulation step or
 repair its state; resume from a known valid world instead.
+
+## Incomplete-endpoint sensitivity
+
+An opt-in [endpoint-bounds diagnostic](../../docs/RESIDENTIAL_MOBILITY_ENDPOINT_BOUNDS.md)
+retains known-domestic, known-age eligible residents with missing prior history
+in a conditional denominator and reports conservative category-share bounds.
+It does not impute observations or relax this layer's benchmark-export gates.
+Unknown current region/age and household-only coverage remain explicit limits.
