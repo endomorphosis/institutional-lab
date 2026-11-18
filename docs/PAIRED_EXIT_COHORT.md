@@ -126,3 +126,7 @@ initial regime placements.
 [Institutional boundary audit](INSTITUTIONAL_BOUNDARY_AUDIT.md) makes opening
 versus closing site/rule labels explicit before attributing completed nutrition
 rows to an institution.
+
+[Delayed exit intervention](DELAYED_EXIT_INTERVENTION.md) clones a common
+developed no-exit history and measures a pre-intervention cohort over equal
+follow-up, distinguishing assigned permission from realized movement.
