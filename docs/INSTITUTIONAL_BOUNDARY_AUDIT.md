@@ -79,3 +79,6 @@ causal attribution, institutional ranking, welfare scalar or evolutionary
 stability proof. Initial regime placement remains distinct from later current
 labels. Stateful RNG alignment and the small development grid retain earlier
 assay limitations.
+
+[Meal-phase observer](MEAL_PHASE_OBSERVER.md) measures consumption-loop labels
+directly and keeps people who never reached that phase explicitly unlabelled.

@@ -14,6 +14,7 @@ from .multilevel import REGIMES
 from .tick_randomization import prepare_tick
 from .entry_cohorts import EntryCohortLedger
 from .institutional_boundaries import BoundaryAudit
+from .meal_phase_observer import MealPhaseWorld, MealAttributionAudit
 
 
 def cohort_summary(founders, observations, living, ticks):
@@ -56,7 +57,7 @@ def _rng_states(world):
     return {name:rng.getstate() for name,rng in sorted(vars(world).items()) if isinstance(rng,Random)}
 
 
-def run_pair(*,seed=0,ticks=12,config_overrides=None,enabled_arms=(False,True),regimes=None,randomization='continuous',track_entry_cohorts=False,site_actions=None,track_institutional_boundaries=False):
+def run_pair(*,seed=0,ticks=12,config_overrides=None,enabled_arms=(False,True),regimes=None,randomization='continuous',track_entry_cohorts=False,site_actions=None,track_institutional_boundaries=False,track_meal_phase=False):
     """Clone one initialized world before toggling exit.
 
     Default continuous mode never re-seeds; opt-in keyed mode resets each named
@@ -65,6 +66,7 @@ def run_pair(*,seed=0,ticks=12,config_overrides=None,enabled_arms=(False,True),r
     Equal initial RNG state is not invariant common shocks after paths diverge.
     The same-toggle option is an identity diagnostic, not another treatment.
     """
+    if type(track_meal_phase) is not bool:raise ValueError('Require boolean meal phase flag')
     if type(track_institutional_boundaries) is not bool:raise ValueError('Require boolean boundary audit flag')
     if type(track_entry_cohorts) is not bool:raise ValueError('Require boolean entry-cohort flag')
     if type(seed) is not int or type(ticks) is not int or not 1<=ticks<=120:
@@ -78,7 +80,8 @@ def run_pair(*,seed=0,ticks=12,config_overrides=None,enabled_arms=(False,True),r
         raise ValueError('Scenario settings must exclude assigned exit_enabled and horizon')
     if regimes is not None and (not isinstance(regimes,(list,tuple)) or len(regimes)!=3 or any(r not in REGIMES for r in regimes)):
         raise ValueError('Require three supported initial regimes')
-    base=IntegratedSocietyWorld(seed=seed,config=IntegratedConfig(**settings,horizon=ticks,exit_enabled=True),
+    world_class=MealPhaseWorld if track_meal_phase else IntegratedSocietyWorld
+    base=world_class(seed=seed,config=IntegratedConfig(**settings,horizon=ticks,exit_enabled=True),
                                 regimes=REGIMES if regimes is None else tuple(regimes))
     founders=tuple(sorted(p.pid for p in base.living()))
     origin={p.pid:p.group for p in base.living()}
@@ -94,6 +97,7 @@ def run_pair(*,seed=0,ticks=12,config_overrides=None,enabled_arms=(False,True),r
         if site_actions is not None:world.set_actions(deepcopy(site_actions))
         world.check()
     ledgers=[EntryCohortLedger(founders) for _ in worlds] if track_entry_cohorts else None
+    meal_audits=[MealAttributionAudit() for _ in worlds] if track_meal_phase else None
     boundary_audits=[BoundaryAudit() for _ in worlds] if track_institutional_boundaries else None
     history=[[],[]];rng_divergence=None
     stream_divergence={name:None for name in initial_rng}
@@ -106,16 +110,20 @@ def run_pair(*,seed=0,ticks=12,config_overrides=None,enabled_arms=(False,True),r
             randomization_trace.append(records[0])
         for i,world in enumerate(worlds):
             opening={p.pid for p in world.living()}
-            if boundary_audits is not None:
+            if boundary_audits is not None or meal_audits is not None:
                 opening_labels={p.pid:dict(site=p.group,regime=world.societies[p.society]['regime'],alive=True) for p in world.living()}
+            phase_start=len(world.meal_phase_rows) if meal_audits is not None else None
             start=len(world.observations)
             world.step();world.check()
             rows=world.observations[start:]
             if len(rows)!=len(opening) or {r['pid'] for r in rows}!=opening or any(r['tick']!=tick or r['scope']!='final_after_migration' for r in rows):
                 raise ArithmeticError('Completed observations must cover exactly opening living people')
-            if boundary_audits is not None:
+            if boundary_audits is not None or meal_audits is not None:
                 closing_labels={p.pid:dict(site=p.group,regime=world.societies[p.society]['regime'],alive=p.alive) for p in world.people.values()}
+            if boundary_audits is not None:
                 boundary_audits[i].advance(tick,opening_labels,closing_labels,rows,founders)
+            if meal_audits is not None:
+                meal_audits[i].advance(tick,opening_labels,closing_labels,rows,world.meal_phase_rows[phase_start:],founders)
             if ledgers is not None:
                 ledgers[i].advance(tick,world.people,{p.pid for p in world.living()},rows)
             summary=cohort_summary(founders,world.observations,{p.pid for p in world.living()},tick)
@@ -137,6 +145,7 @@ def run_pair(*,seed=0,ticks=12,config_overrides=None,enabled_arms=(False,True),r
                    [r for r in world.observations if r['pid'] in origin and origin[r['pid']]==site],
                    living & {p for p in founders if origin[p]==site},ticks) for site in range(3)}
         arms.append({'exit_enabled':world.config.exit_enabled,'configuration':json.loads(json.dumps(asdict(world.config))),
+                     **({'meal_phase_audit':meal_audits[arm_index].summary(),'meal_phase_sha256':_digest(world.meal_phase_rows)} if meal_audits is not None else {}),
                      **({'institutional_boundaries':boundary_audits[arm_index].summary()} if boundary_audits is not None else {}),
                      **({'entry_cohorts':ledgers[arm_index].summary()} if ledgers is not None else {}),
                      **({'barrier_accounting':{
