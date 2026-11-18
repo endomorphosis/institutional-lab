@@ -168,3 +168,11 @@ hostile concurrent filesystem changes. Tests independently parse every source
 cell and enumerate one-hot Brier outcomes, check exact fitted probabilities,
 target-input isolation, corruption rejection, unfavorable results, output guards
 and retained-report reproduction. `make check` includes them.
+
+## Prior-only trend competitor
+
+[Categorical trend forecasts](RESIDENTIAL_MOBILITY_TREND.md) extrapolate the
+2022–2023 state-age profile change with fixed half/full strengths and exact
+probability-simplex projection. Both worsen retrospective 2024 state-level scores
+relative to persistence in all 51 jurisdictions; cell-level exceptions and all
+weighting sensitivities are retained rather than suppressing the negative result.

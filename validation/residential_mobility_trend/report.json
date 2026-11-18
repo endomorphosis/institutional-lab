@@ -1,0 +1,2655 @@
+{
+  "schema": "institutional-lab/residential-mobility-trend/v1",
+  "input_years": [
+    2022,
+    2023
+  ],
+  "evaluation_year": 2024,
+  "trend_strengths": {
+    "state_age": "0",
+    "half_trend": "1/2",
+    "full_trend": "1"
+  },
+  "state_count": 51,
+  "age_cell_count": 765,
+  "forecast_sha256": {
+    "state_age": "98f707961b390bc7a47da88a72d3bfb59581801ebddde8c999820c9305e268cd",
+    "half_trend": "09737253f82281dbf8fc5ac4b6685be718fe18d4402c12020f1187884351b90b",
+    "full_trend": "493973a9e1ce4901b25aee3d602f60d3d80cbd87b45761b19dec96a347f2d22a"
+  },
+  "projection_adjustments": {
+    "state_age": [],
+    "half_trend": [
+      {
+        "state": "0400000US02",
+        "age": "1 to 4 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "203093/114218395"
+      },
+      {
+        "state": "0400000US02",
+        "age": "18 and 19 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "different_county_same_state"
+        ],
+        "l1_projection_adjustment_exact": "767155/84062818"
+      },
+      {
+        "state": "0400000US02",
+        "age": "55 to 59 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "5572754/1738858413"
+      },
+      {
+        "state": "0400000US02",
+        "age": "65 to 69 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "41/41853"
+      },
+      {
+        "state": "0400000US02",
+        "age": "70 to 74 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "18/27043"
+      },
+      {
+        "state": "0400000US02",
+        "age": "75 years and over",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "54883/98711340"
+      },
+      {
+        "state": "0400000US05",
+        "age": "35 to 39 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "34623203/36670347674"
+      },
+      {
+        "state": "0400000US08",
+        "age": "70 to 74 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "546296/711575147"
+      },
+      {
+        "state": "0400000US10",
+        "age": "18 and 19 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "2055038/236499615"
+      },
+      {
+        "state": "0400000US10",
+        "age": "25 to 29 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "11893/13200790"
+      },
+      {
+        "state": "0400000US10",
+        "age": "70 to 74 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "450237/726093682"
+      },
+      {
+        "state": "0400000US10",
+        "age": "75 years and over",
+        "projected": true,
+        "negative_raw_categories": [
+          "different_county_same_state"
+        ],
+        "l1_projection_adjustment_exact": "206399/224800576"
+      },
+      {
+        "state": "0400000US11",
+        "age": "50 to 54 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "3981452/608397911"
+      },
+      {
+        "state": "0400000US11",
+        "age": "65 to 69 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "3582949/388754760"
+      },
+      {
+        "state": "0400000US11",
+        "age": "70 to 74 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "193838/169301595"
+      },
+      {
+        "state": "0400000US11",
+        "age": "75 years and over",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "19172899/1412857950"
+      },
+      {
+        "state": "0400000US15",
+        "age": "70 to 74 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "179239/96657886"
+      },
+      {
+        "state": "0400000US16",
+        "age": "55 to 59 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "1643623/1415970200"
+      },
+      {
+        "state": "0400000US22",
+        "age": "75 years and over",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "910755/997100258"
+      },
+      {
+        "state": "0400000US23",
+        "age": "1 to 4 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "703559/396660550"
+      },
+      {
+        "state": "0400000US23",
+        "age": "40 to 44 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "491021/272094634"
+      },
+      {
+        "state": "0400000US23",
+        "age": "55 to 59 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "7921278/9652531363"
+      },
+      {
+        "state": "0400000US28",
+        "age": "30 to 34 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "80380656/16215994751"
+      },
+      {
+        "state": "0400000US28",
+        "age": "55 to 59 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "2374483/9450919036"
+      },
+      {
+        "state": "0400000US28",
+        "age": "70 to 74 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "1764317/890730830"
+      },
+      {
+        "state": "0400000US30",
+        "age": "5 to 17 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "52022615/31923694442"
+      },
+      {
+        "state": "0400000US30",
+        "age": "40 to 44 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "2/3719"
+      },
+      {
+        "state": "0400000US30",
+        "age": "55 to 59 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "190971/702065248"
+      },
+      {
+        "state": "0400000US30",
+        "age": "65 to 69 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "155/73939"
+      },
+      {
+        "state": "0400000US33",
+        "age": "30 to 34 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "5720212/4394298007"
+      },
+      {
+        "state": "0400000US33",
+        "age": "45 to 49 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "615245/988139852"
+      },
+      {
+        "state": "0400000US33",
+        "age": "55 to 59 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "different_county_same_state",
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "25373737/5083019622"
+      },
+      {
+        "state": "0400000US33",
+        "age": "60 to 64 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "6275004/13434148111"
+      },
+      {
+        "state": "0400000US35",
+        "age": "75 years and over",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "9563209/28122427417"
+      },
+      {
+        "state": "0400000US38",
+        "age": "40 to 44 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "different_county_same_state"
+        ],
+        "l1_projection_adjustment_exact": "21918907/1302759964"
+      },
+      {
+        "state": "0400000US38",
+        "age": "55 to 59 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "145/42226"
+      },
+      {
+        "state": "0400000US38",
+        "age": "75 years and over",
+        "projected": true,
+        "negative_raw_categories": [
+          "different_state"
+        ],
+        "l1_projection_adjustment_exact": "2607849/1022829964"
+      },
+      {
+        "state": "0400000US40",
+        "age": "55 to 59 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "116253831/48771636428"
+      },
+      {
+        "state": "0400000US44",
+        "age": "20 to 24 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "6799742/903070875"
+      },
+      {
+        "state": "0400000US44",
+        "age": "65 to 69 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "different_county_same_state"
+        ],
+        "l1_projection_adjustment_exact": "3637030/547085427"
+      },
+      {
+        "state": "0400000US46",
+        "age": "5 to 17 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "10550111/26511762935"
+      },
+      {
+        "state": "0400000US46",
+        "age": "18 and 19 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "198406/222591937"
+      },
+      {
+        "state": "0400000US46",
+        "age": "25 to 29 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "36754801/3182363004"
+      },
+      {
+        "state": "0400000US46",
+        "age": "60 to 64 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "48317/69495666"
+      },
+      {
+        "state": "0400000US46",
+        "age": "65 to 69 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "1142201/3140381220"
+      },
+      {
+        "state": "0400000US46",
+        "age": "70 to 74 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "16/22563"
+      },
+      {
+        "state": "0400000US47",
+        "age": "55 to 59 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "10002812/97639673655"
+      },
+      {
+        "state": "0400000US49",
+        "age": "60 to 64 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "3999716/5024214575"
+      },
+      {
+        "state": "0400000US50",
+        "age": "1 to 4 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "212/22533"
+      },
+      {
+        "state": "0400000US50",
+        "age": "30 to 34 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "120123/20744780"
+      },
+      {
+        "state": "0400000US50",
+        "age": "35 to 39 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "29/41236"
+      },
+      {
+        "state": "0400000US50",
+        "age": "40 to 44 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "253401/87249628"
+      },
+      {
+        "state": "0400000US54",
+        "age": "45 to 49 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "90/52759"
+      },
+      {
+        "state": "0400000US56",
+        "age": "1 to 4 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "13/6192"
+      },
+      {
+        "state": "0400000US56",
+        "age": "18 and 19 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "38/3775"
+      },
+      {
+        "state": "0400000US56",
+        "age": "40 to 44 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "23/19608"
+      },
+      {
+        "state": "0400000US56",
+        "age": "55 to 59 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "3889003/1099749142"
+      },
+      {
+        "state": "0400000US56",
+        "age": "60 to 64 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "7937/91988400"
+      },
+      {
+        "state": "0400000US56",
+        "age": "65 to 69 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "different_county_same_state"
+        ],
+        "l1_projection_adjustment_exact": "3164851/246300429"
+      }
+    ],
+    "full_trend": [
+      {
+        "state": "0400000US02",
+        "age": "1 to 4 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "different_state",
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "4824474/114218395"
+      },
+      {
+        "state": "0400000US02",
+        "age": "18 and 19 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "different_county_same_state"
+        ],
+        "l1_projection_adjustment_exact": "7422458/126094227"
+      },
+      {
+        "state": "0400000US02",
+        "age": "50 to 54 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "6974304/1710266317"
+      },
+      {
+        "state": "0400000US02",
+        "age": "55 to 59 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "15930838/1738858413"
+      },
+      {
+        "state": "0400000US02",
+        "age": "65 to 69 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "82/41853"
+      },
+      {
+        "state": "0400000US02",
+        "age": "70 to 74 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "36/27043"
+      },
+      {
+        "state": "0400000US02",
+        "age": "75 years and over",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "188203/74033505"
+      },
+      {
+        "state": "0400000US05",
+        "age": "35 to 39 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "120584533/18335173837"
+      },
+      {
+        "state": "0400000US05",
+        "age": "45 to 49 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "52011542/31482266347"
+      },
+      {
+        "state": "0400000US05",
+        "age": "60 to 64 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "8640276/20007099145"
+      },
+      {
+        "state": "0400000US05",
+        "age": "70 to 74 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "1139428/1668803109"
+      },
+      {
+        "state": "0400000US08",
+        "age": "45 to 49 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "37723401/12558294097"
+      },
+      {
+        "state": "0400000US08",
+        "age": "70 to 74 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "73024/22954037"
+      },
+      {
+        "state": "0400000US09",
+        "age": "45 to 49 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "different_county_same_state"
+        ],
+        "l1_projection_adjustment_exact": "11721901/1238492581"
+      },
+      {
+        "state": "0400000US09",
+        "age": "50 to 54 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "different_state"
+        ],
+        "l1_projection_adjustment_exact": "39124606/9386036985"
+      },
+      {
+        "state": "0400000US09",
+        "age": "55 to 59 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "1200473/2394465920"
+      },
+      {
+        "state": "0400000US10",
+        "age": "18 and 19 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "12905462/709498845"
+      },
+      {
+        "state": "0400000US10",
+        "age": "25 to 29 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "118309/11880711"
+      },
+      {
+        "state": "0400000US10",
+        "age": "40 to 44 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "590101/418343830"
+      },
+      {
+        "state": "0400000US10",
+        "age": "55 to 59 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "different_state",
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "38040932/2135382711"
+      },
+      {
+        "state": "0400000US10",
+        "age": "70 to 74 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "1546271/363046841"
+      },
+      {
+        "state": "0400000US10",
+        "age": "75 years and over",
+        "projected": true,
+        "negative_raw_categories": [
+          "different_county_same_state"
+        ],
+        "l1_projection_adjustment_exact": "1471037/337200864"
+      },
+      {
+        "state": "0400000US11",
+        "age": "50 to 54 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "12073582/608397911"
+      },
+      {
+        "state": "0400000US11",
+        "age": "65 to 69 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "different_state",
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "2182889/64792460"
+      },
+      {
+        "state": "0400000US11",
+        "age": "70 to 74 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "1231496/169301595"
+      },
+      {
+        "state": "0400000US11",
+        "age": "75 years and over",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "20961091/706428975"
+      },
+      {
+        "state": "0400000US15",
+        "age": "65 to 69 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "different_county_same_state",
+          "different_state"
+        ],
+        "l1_projection_adjustment_exact": "4704977/488766114"
+      },
+      {
+        "state": "0400000US15",
+        "age": "70 to 74 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "341830/48328943"
+      },
+      {
+        "state": "0400000US16",
+        "age": "18 and 19 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "6498774/1049428801"
+      },
+      {
+        "state": "0400000US16",
+        "age": "40 to 44 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "different_county_same_state"
+        ],
+        "l1_projection_adjustment_exact": "461203/406068311"
+      },
+      {
+        "state": "0400000US16",
+        "age": "50 to 54 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "different_county_same_state",
+          "different_state",
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "91405626/2424578863"
+      },
+      {
+        "state": "0400000US16",
+        "age": "55 to 59 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "4107357/707985100"
+      },
+      {
+        "state": "0400000US18",
+        "age": "65 to 69 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "14750303/12019464628"
+      },
+      {
+        "state": "0400000US19",
+        "age": "45 to 49 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "1914958/4612571159"
+      },
+      {
+        "state": "0400000US19",
+        "age": "50 to 54 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "12356284/33502898419"
+      },
+      {
+        "state": "0400000US20",
+        "age": "65 to 69 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "different_state"
+        ],
+        "l1_projection_adjustment_exact": "104265514/9044807343"
+      },
+      {
+        "state": "0400000US22",
+        "age": "60 to 64 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "362725/220649871"
+      },
+      {
+        "state": "0400000US22",
+        "age": "75 years and over",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "15973477/5982601548"
+      },
+      {
+        "state": "0400000US23",
+        "age": "1 to 4 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "974709/198330275"
+      },
+      {
+        "state": "0400000US23",
+        "age": "40 to 44 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "798585/136047317"
+      },
+      {
+        "state": "0400000US23",
+        "age": "55 to 59 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "40018834/9652531363"
+      },
+      {
+        "state": "0400000US23",
+        "age": "60 to 64 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "558981/1550058488"
+      },
+      {
+        "state": "0400000US27",
+        "age": "50 to 54 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "different_state"
+        ],
+        "l1_projection_adjustment_exact": "29827136/22807909667"
+      },
+      {
+        "state": "0400000US28",
+        "age": "20 to 24 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "28894587/10087231384"
+      },
+      {
+        "state": "0400000US28",
+        "age": "30 to 34 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "261279918/16215994751"
+      },
+      {
+        "state": "0400000US28",
+        "age": "55 to 59 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "20989921/7088189277"
+      },
+      {
+        "state": "0400000US28",
+        "age": "70 to 74 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "218798/40487765"
+      },
+      {
+        "state": "0400000US30",
+        "age": "5 to 17 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "78950631/15961847221"
+      },
+      {
+        "state": "0400000US30",
+        "age": "40 to 44 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "4/3719"
+      },
+      {
+        "state": "0400000US30",
+        "age": "50 to 54 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "different_state",
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "276207/641233901"
+      },
+      {
+        "state": "0400000US30",
+        "age": "55 to 59 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "613419/351032624"
+      },
+      {
+        "state": "0400000US30",
+        "age": "65 to 69 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "310/73939"
+      },
+      {
+        "state": "0400000US30",
+        "age": "70 to 74 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "different_state"
+        ],
+        "l1_projection_adjustment_exact": "782206/158087257"
+      },
+      {
+        "state": "0400000US31",
+        "age": "35 to 39 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "3175337/1106300296"
+      },
+      {
+        "state": "0400000US31",
+        "age": "65 to 69 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "different_state"
+        ],
+        "l1_projection_adjustment_exact": "1941606/1434260105"
+      },
+      {
+        "state": "0400000US32",
+        "age": "45 to 49 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "different_county_same_state"
+        ],
+        "l1_projection_adjustment_exact": "1097420/1891379429"
+      },
+      {
+        "state": "0400000US33",
+        "age": "5 to 17 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "5955109/4440622284"
+      },
+      {
+        "state": "0400000US33",
+        "age": "30 to 34 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "54437376/4394298007"
+      },
+      {
+        "state": "0400000US33",
+        "age": "45 to 49 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "314046/247034963"
+      },
+      {
+        "state": "0400000US33",
+        "age": "55 to 59 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "different_county_same_state",
+          "different_state",
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "88824217/2541509811"
+      },
+      {
+        "state": "0400000US33",
+        "age": "60 to 64 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "20242372/13434148111"
+      },
+      {
+        "state": "0400000US33",
+        "age": "70 to 74 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "different_county_same_state"
+        ],
+        "l1_projection_adjustment_exact": "2386323/1005342635"
+      },
+      {
+        "state": "0400000US35",
+        "age": "20 to 24 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "14305435/2545462968"
+      },
+      {
+        "state": "0400000US35",
+        "age": "55 to 59 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "35760518/13865653069"
+      },
+      {
+        "state": "0400000US35",
+        "age": "75 years and over",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "57547926/28122427417"
+      },
+      {
+        "state": "0400000US37",
+        "age": "65 to 69 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "18097767/31423836280"
+      },
+      {
+        "state": "0400000US38",
+        "age": "5 to 17 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "different_county_same_state"
+        ],
+        "l1_projection_adjustment_exact": "17031622/2215000319"
+      },
+      {
+        "state": "0400000US38",
+        "age": "40 to 44 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "different_county_same_state"
+        ],
+        "l1_projection_adjustment_exact": "32175421/651379982"
+      },
+      {
+        "state": "0400000US38",
+        "age": "50 to 54 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "different_state"
+        ],
+        "l1_projection_adjustment_exact": "455634/180119105"
+      },
+      {
+        "state": "0400000US38",
+        "age": "55 to 59 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "145/21113"
+      },
+      {
+        "state": "0400000US38",
+        "age": "65 to 69 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "within_county",
+          "different_state"
+        ],
+        "l1_projection_adjustment_exact": "2044974/187781453"
+      },
+      {
+        "state": "0400000US38",
+        "age": "75 years and over",
+        "projected": true,
+        "negative_raw_categories": [
+          "different_state"
+        ],
+        "l1_projection_adjustment_exact": "3347187/255707491"
+      },
+      {
+        "state": "0400000US40",
+        "age": "1 to 4 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "124715096/38285728897"
+      },
+      {
+        "state": "0400000US40",
+        "age": "5 to 17 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "33078116/22517984179"
+      },
+      {
+        "state": "0400000US40",
+        "age": "55 to 59 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "154198511/24385818214"
+      },
+      {
+        "state": "0400000US44",
+        "age": "20 to 24 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "22582234/903070875"
+      },
+      {
+        "state": "0400000US44",
+        "age": "40 to 44 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "different_state"
+        ],
+        "l1_projection_adjustment_exact": "2653669/130997769"
+      },
+      {
+        "state": "0400000US44",
+        "age": "45 to 49 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "3567542/908057731"
+      },
+      {
+        "state": "0400000US44",
+        "age": "60 to 64 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "5768937/3117075475"
+      },
+      {
+        "state": "0400000US44",
+        "age": "65 to 69 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "different_county_same_state"
+        ],
+        "l1_projection_adjustment_exact": "30360262/1641256281"
+      },
+      {
+        "state": "0400000US44",
+        "age": "70 to 74 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "different_state"
+        ],
+        "l1_projection_adjustment_exact": "2123098/671175715"
+      },
+      {
+        "state": "0400000US46",
+        "age": "5 to 17 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "within_county",
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "85777008/5302352587"
+      },
+      {
+        "state": "0400000US46",
+        "age": "18 and 19 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "within_county",
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "13373582/667775811"
+      },
+      {
+        "state": "0400000US46",
+        "age": "25 to 29 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "45536125/1591181502"
+      },
+      {
+        "state": "0400000US46",
+        "age": "45 to 49 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "within_county"
+        ],
+        "l1_projection_adjustment_exact": "54576/84908015"
+      },
+      {
+        "state": "0400000US46",
+        "age": "60 to 64 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "80186/34747833"
+      },
+      {
+        "state": "0400000US46",
+        "age": "65 to 69 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "4415489/1570190610"
+      },
+      {
+        "state": "0400000US46",
+        "age": "70 to 74 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "32/22563"
+      },
+      {
+        "state": "0400000US47",
+        "age": "5 to 17 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "469355889/163186641638"
+      },
+      {
+        "state": "0400000US47",
+        "age": "45 to 49 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "15182328/44019843125"
+      },
+      {
+        "state": "0400000US47",
+        "age": "55 to 59 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "161169034/97639673655"
+      },
+      {
+        "state": "0400000US47",
+        "age": "60 to 64 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "146847426/214795356647"
+      },
+      {
+        "state": "0400000US49",
+        "age": "60 to 64 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "27399308/5024214575"
+      },
+      {
+        "state": "0400000US49",
+        "age": "70 to 74 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "different_state"
+        ],
+        "l1_projection_adjustment_exact": "8444077/6290603033"
+      },
+      {
+        "state": "0400000US50",
+        "age": "1 to 4 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "424/22533"
+      },
+      {
+        "state": "0400000US50",
+        "age": "20 to 24 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "22821822/1782819695"
+      },
+      {
+        "state": "0400000US50",
+        "age": "30 to 34 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "169823/10372390"
+      },
+      {
+        "state": "0400000US50",
+        "age": "35 to 39 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "different_county_same_state",
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "560923/26772473"
+      },
+      {
+        "state": "0400000US50",
+        "age": "40 to 44 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "306271/21812407"
+      },
+      {
+        "state": "0400000US50",
+        "age": "50 to 54 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "within_county"
+        ],
+        "l1_projection_adjustment_exact": "10695742/1653479533"
+      },
+      {
+        "state": "0400000US50",
+        "age": "65 to 69 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "70938/267479227"
+      },
+      {
+        "state": "0400000US50",
+        "age": "70 to 74 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "different_county_same_state",
+          "different_state"
+        ],
+        "l1_projection_adjustment_exact": "3391688/245839941"
+      },
+      {
+        "state": "0400000US50",
+        "age": "75 years and over",
+        "projected": true,
+        "negative_raw_categories": [
+          "different_state"
+        ],
+        "l1_projection_adjustment_exact": "63972148/3241598137"
+      },
+      {
+        "state": "0400000US51",
+        "age": "50 to 54 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "168639271/149612869021"
+      },
+      {
+        "state": "0400000US54",
+        "age": "35 to 39 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "different_state",
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "34784964/10279500439"
+      },
+      {
+        "state": "0400000US54",
+        "age": "45 to 49 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "180/52759"
+      },
+      {
+        "state": "0400000US56",
+        "age": "1 to 4 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "13/3096"
+      },
+      {
+        "state": "0400000US56",
+        "age": "18 and 19 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "76/3775"
+      },
+      {
+        "state": "0400000US56",
+        "age": "40 to 44 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "different_state",
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "959104/49586181"
+      },
+      {
+        "state": "0400000US56",
+        "age": "55 to 59 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "4590083/549874571"
+      },
+      {
+        "state": "0400000US56",
+        "age": "60 to 64 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "different_county_same_state",
+          "from_abroad"
+        ],
+        "l1_projection_adjustment_exact": "10915607/781901400"
+      },
+      {
+        "state": "0400000US56",
+        "age": "65 to 69 years",
+        "projected": true,
+        "negative_raw_categories": [
+          "different_county_same_state"
+        ],
+        "l1_projection_adjustment_exact": "20826148/738901287"
+      },
+      {
+        "state": "0400000US56",
+        "age": "75 years and over",
+        "projected": true,
+        "negative_raw_categories": [
+          "different_county_same_state",
+          "different_state"
+        ],
+        "l1_projection_adjustment_exact": "9450872/552375395"
+      }
+    ]
+  },
+  "summaries": {
+    "target_population": {
+      "state_age": {
+        "total_variation": 0.01064814842506516,
+        "excess_brier": 0.000256639845812945
+      },
+      "half_trend": {
+        "total_variation": 0.013274079765489414,
+        "excess_brier": 0.00039481141016029685
+      },
+      "full_trend": {
+        "total_variation": 0.01740717000277425,
+        "excess_brier": 0.0006561015263849037
+      }
+    },
+    "equal_state_target_age": {
+      "state_age": {
+        "total_variation": 0.016596670705840404,
+        "excess_brier": 0.0006503286088370251
+      },
+      "half_trend": {
+        "total_variation": 0.021238851865749364,
+        "excess_brier": 0.001046268666394856
+      },
+      "full_trend": {
+        "total_variation": 0.027377611896483724,
+        "excess_brier": 0.0017254424756651195
+      }
+    },
+    "equal_state_age_cell": {
+      "state_age": {
+        "total_variation": 0.01796109488907303,
+        "excess_brier": 0.0007997239084771874
+      },
+      "half_trend": {
+        "total_variation": 0.022834487311303872,
+        "excess_brier": 0.001254888879353986
+      },
+      "full_trend": {
+        "total_variation": 0.029257931212994106,
+        "excess_brier": 0.002033726240150259
+      }
+    }
+  },
+  "comparisons_to_persistence": {
+    "half_trend": {
+      "total_variation": {
+        "improved_cells": 157,
+        "tied_cells": 0,
+        "worsened_cells": 608,
+        "improved_states": 0,
+        "tied_states": 0,
+        "worsened_states": 51,
+        "largest_cell_losses": [
+          {
+            "state": "0400000US11",
+            "age": "20 to 24 years",
+            "difference_exact": "115856343/1631155936",
+            "difference": 0.07102714120889543
+          },
+          {
+            "state": "0400000US30",
+            "age": "18 and 19 years",
+            "difference_exact": "87794935/1466009034",
+            "difference": 0.05988703545738177
+          },
+          {
+            "state": "0400000US50",
+            "age": "18 and 19 years",
+            "difference_exact": "890993/16164546",
+            "difference": 0.05512019947853778
+          },
+          {
+            "state": "0400000US38",
+            "age": "25 to 29 years",
+            "difference_exact": "301012321/6881034578",
+            "difference": 0.04374521266938473
+          },
+          {
+            "state": "0400000US46",
+            "age": "20 to 24 years",
+            "difference_exact": "60312351/1400307074",
+            "difference": 0.04307080362574816
+          },
+          {
+            "state": "0400000US56",
+            "age": "40 to 44 years",
+            "difference_exact": "21180596273/569646047328",
+            "difference": 0.03718202973995937
+          },
+          {
+            "state": "0400000US02",
+            "age": "1 to 4 years",
+            "difference_exact": "396442891/11011427640",
+            "difference": 0.03600286029759534
+          },
+          {
+            "state": "0400000US11",
+            "age": "25 to 29 years",
+            "difference_exact": "43736471/1222824072",
+            "difference": 0.03576677299823388
+          },
+          {
+            "state": "0400000US09",
+            "age": "18 and 19 years",
+            "difference_exact": "781563513/21933997036",
+            "difference": 0.03563251657767754
+          },
+          {
+            "state": "0400000US54",
+            "age": "18 and 19 years",
+            "difference_exact": "37071409/1102639200",
+            "difference": 0.03362061588233032
+          }
+        ]
+      },
+      "excess_brier": {
+        "improved_cells": 167,
+        "tied_cells": 0,
+        "worsened_cells": 598,
+        "improved_states": 0,
+        "tied_states": 0,
+        "worsened_states": 51,
+        "largest_cell_losses": [
+          {
+            "state": "0400000US50",
+            "age": "18 and 19 years",
+            "difference_exact": "1038608983030403131/50359783632884090400",
+            "difference": 0.02062377770726181
+          },
+          {
+            "state": "0400000US30",
+            "age": "18 and 19 years",
+            "difference_exact": "607434771584574614969/31864854154916169457434",
+            "difference": 0.019062844870760483
+          },
+          {
+            "state": "0400000US11",
+            "age": "20 to 24 years",
+            "difference_exact": "1320125884620448936177/102261509106064993331712",
+            "difference": 0.012909313544857066
+          },
+          {
+            "state": "0400000US38",
+            "age": "25 to 29 years",
+            "difference_exact": "4149715237409789967929/337927221295739001005508",
+            "difference": 0.012279908145600801
+          },
+          {
+            "state": "0400000US46",
+            "age": "18 and 19 years",
+            "difference_exact": "43107566724983008091/3781440046256881474080",
+            "difference": 0.011399775270178809
+          },
+          {
+            "state": "0400000US46",
+            "age": "20 to 24 years",
+            "difference_exact": "2174316492005985952527/238563117765567486073850",
+            "difference": 0.009114218963815921
+          },
+          {
+            "state": "0400000US11",
+            "age": "25 to 29 years",
+            "difference_exact": "189843407950704070163/27474618517065336594816",
+            "difference": 0.00690977411871202
+          },
+          {
+            "state": "0400000US54",
+            "age": "18 and 19 years",
+            "difference_exact": "142936896933137716639/21980443777363199232000",
+            "difference": 0.006502912242397164
+          },
+          {
+            "state": "0400000US09",
+            "age": "18 and 19 years",
+            "difference_exact": "90843734395261986179/16276797804870323313166",
+            "difference": 0.005581179755644555
+          },
+          {
+            "state": "0400000US02",
+            "age": "1 to 4 years",
+            "difference_exact": "822082764156695149/148409495820533660400",
+            "difference": 0.005539286819967441
+          }
+        ]
+      }
+    },
+    "full_trend": {
+      "total_variation": {
+        "improved_cells": 101,
+        "tied_cells": 0,
+        "worsened_cells": 664,
+        "improved_states": 0,
+        "tied_states": 0,
+        "worsened_states": 51,
+        "largest_cell_losses": [
+          {
+            "state": "0400000US11",
+            "age": "20 to 24 years",
+            "difference_exact": "115856343/815577968",
+            "difference": 0.14205428241779086
+          },
+          {
+            "state": "0400000US30",
+            "age": "18 and 19 years",
+            "difference_exact": "87794935/733004517",
+            "difference": 0.11977407091476354
+          },
+          {
+            "state": "0400000US50",
+            "age": "18 and 19 years",
+            "difference_exact": "890993/8082273",
+            "difference": 0.11024039895707556
+          },
+          {
+            "state": "0400000US38",
+            "age": "25 to 29 years",
+            "difference_exact": "301012321/3440517289",
+            "difference": 0.08749042533876945
+          },
+          {
+            "state": "0400000US46",
+            "age": "20 to 24 years",
+            "difference_exact": "60312351/700153537",
+            "difference": 0.08614160725149632
+          },
+          {
+            "state": "0400000US46",
+            "age": "18 and 19 years",
+            "difference_exact": "1394010760861/16988216631840",
+            "difference": 0.08205751027734652
+          },
+          {
+            "state": "0400000US11",
+            "age": "25 to 29 years",
+            "difference_exact": "43736471/611412036",
+            "difference": 0.07153354599646776
+          },
+          {
+            "state": "0400000US09",
+            "age": "18 and 19 years",
+            "difference_exact": "781563513/10966998518",
+            "difference": 0.07126503315535508
+          },
+          {
+            "state": "0400000US02",
+            "age": "1 to 4 years",
+            "difference_exact": "5652994183/81209278845",
+            "difference": 0.06961020050171338
+          },
+          {
+            "state": "0400000US56",
+            "age": "40 to 44 years",
+            "difference_exact": "3682908451/53404316937",
+            "difference": 0.06896274799927977
+          }
+        ]
+      },
+      "excess_brier": {
+        "improved_cells": 117,
+        "tied_cells": 0,
+        "worsened_cells": 648,
+        "improved_states": 0,
+        "tied_states": 0,
+        "worsened_states": 51,
+        "largest_cell_losses": [
+          {
+            "state": "0400000US50",
+            "age": "18 and 19 years",
+            "difference_exact": "622589109498634403/12589945908221022600",
+            "difference": 0.04945129343979899
+          },
+          {
+            "state": "0400000US30",
+            "age": "18 and 19 years",
+            "difference_exact": "249028085547455860768/5310809025819361576239",
+            "difference": 0.04689080031625414
+          },
+          {
+            "state": "0400000US11",
+            "age": "20 to 24 years",
+            "difference_exact": "1021595745871925194271/25565377276516248332928",
+            "difference": 0.03996012790354316
+          },
+          {
+            "state": "0400000US46",
+            "age": "18 and 19 years",
+            "difference_exact": "162177693123911814293/5672160069385322211120",
+            "difference": 0.028591875253881297
+          },
+          {
+            "state": "0400000US38",
+            "age": "25 to 29 years",
+            "difference_exact": "4817506513247671677755/168963610647869500502754",
+            "difference": 0.028512094969890586
+          },
+          {
+            "state": "0400000US46",
+            "age": "20 to 24 years",
+            "difference_exact": "2729884778945628300464/119281558882783743036925",
+            "difference": 0.022886058872086393
+          },
+          {
+            "state": "0400000US11",
+            "age": "25 to 29 years",
+            "difference_exact": "61322872750491926941/3434327314633167074352",
+            "difference": 0.01785586146352566
+          },
+          {
+            "state": "0400000US54",
+            "age": "18 and 19 years",
+            "difference_exact": "453471994961317597037/27475554721703999040000",
+            "difference": 0.01650456194804695
+          },
+          {
+            "state": "0400000US09",
+            "age": "18 and 19 years",
+            "difference_exact": "121937715082530986028/8138398902435161656583",
+            "difference": 0.014983010361662776
+          },
+          {
+            "state": "0400000US02",
+            "age": "1 to 4 years",
+            "difference_exact": "67811978118627808/5153107493768529875",
+            "difference": 0.01315943403094743
+          }
+        ]
+      }
+    }
+  },
+  "by_state": {
+    "0400000US01": {
+      "state_age": {
+        "total_variation": 0.015762275754085814,
+        "excess_brier": 0.0004341715965325242
+      },
+      "half_trend": {
+        "total_variation": 0.02135055105120595,
+        "excess_brier": 0.0007563371928338067
+      },
+      "full_trend": {
+        "total_variation": 0.028588427908275187,
+        "excess_brier": 0.0013132614711459025
+      }
+    },
+    "0400000US02": {
+      "state_age": {
+        "total_variation": 0.03251600670787697,
+        "excess_brier": 0.0018593229393635018
+      },
+      "half_trend": {
+        "total_variation": 0.040029794610103836,
+        "excess_brier": 0.0026879014141810297
+      },
+      "full_trend": {
+        "total_variation": 0.048435368183382885,
+        "excess_brier": 0.003969986823450934
+      }
+    },
+    "0400000US04": {
+      "state_age": {
+        "total_variation": 0.013647259729175389,
+        "excess_brier": 0.0003109071387860202
+      },
+      "half_trend": {
+        "total_variation": 0.014685563050797556,
+        "excess_brier": 0.000394448399329094
+      },
+      "full_trend": {
+        "total_variation": 0.01814327425482982,
+        "excess_brier": 0.0005678718623972573
+      }
+    },
+    "0400000US05": {
+      "state_age": {
+        "total_variation": 0.014471810290639328,
+        "excess_brier": 0.00033871099855745714
+      },
+      "half_trend": {
+        "total_variation": 0.018776563215692075,
+        "excess_brier": 0.0005213735956889617
+      },
+      "full_trend": {
+        "total_variation": 0.024428034884006907,
+        "excess_brier": 0.0008994523341187645
+      }
+    },
+    "0400000US06": {
+      "state_age": {
+        "total_variation": 0.005333744400226344,
+        "excess_brier": 7.290310760942279e-05
+      },
+      "half_trend": {
+        "total_variation": 0.006683897414989271,
+        "excess_brier": 9.82092846183432e-05
+      },
+      "full_trend": {
+        "total_variation": 0.009074825999096977,
+        "excess_brier": 0.0001579219761428679
+      }
+    },
+    "0400000US08": {
+      "state_age": {
+        "total_variation": 0.02008895229403978,
+        "excess_brier": 0.0007993211517206983
+      },
+      "half_trend": {
+        "total_variation": 0.02083649442602688,
+        "excess_brier": 0.0008855889711070347
+      },
+      "full_trend": {
+        "total_variation": 0.023036749328742438,
+        "excess_brier": 0.0010909876282358022
+      }
+    },
+    "0400000US09": {
+      "state_age": {
+        "total_variation": 0.015285528850644185,
+        "excess_brier": 0.0003613241092317214
+      },
+      "half_trend": {
+        "total_variation": 0.02094295318103809,
+        "excess_brier": 0.0007496300136034757
+      },
+      "full_trend": {
+        "total_variation": 0.029047309589112263,
+        "excess_brier": 0.0016152248601803462
+      }
+    },
+    "0400000US10": {
+      "state_age": {
+        "total_variation": 0.030619146912226773,
+        "excess_brier": 0.001541504996703542
+      },
+      "half_trend": {
+        "total_variation": 0.03988489620211131,
+        "excess_brier": 0.00239203482540527
+      },
+      "full_trend": {
+        "total_variation": 0.05092308035791278,
+        "excess_brier": 0.003992085277830235
+      }
+    },
+    "0400000US11": {
+      "state_age": {
+        "total_variation": 0.03565390096010544,
+        "excess_brier": 0.0024724054992552075
+      },
+      "half_trend": {
+        "total_variation": 0.051939600242608845,
+        "excess_brier": 0.005128515133409247
+      },
+      "full_trend": {
+        "total_variation": 0.07186221465236783,
+        "excess_brier": 0.010002851384933077
+      }
+    },
+    "0400000US12": {
+      "state_age": {
+        "total_variation": 0.007540306507952326,
+        "excess_brier": 9.845793421442875e-05
+      },
+      "half_trend": {
+        "total_variation": 0.008996286173044965,
+        "excess_brier": 0.00011618756632405719
+      },
+      "full_trend": {
+        "total_variation": 0.012004444493420311,
+        "excess_brier": 0.00018425092411725966
+      }
+    },
+    "0400000US13": {
+      "state_age": {
+        "total_variation": 0.012349881143022436,
+        "excess_brier": 0.00021599123261225548
+      },
+      "half_trend": {
+        "total_variation": 0.015639894297716898,
+        "excess_brier": 0.00034477990731843254
+      },
+      "full_trend": {
+        "total_variation": 0.01934241003950681,
+        "excess_brier": 0.0005540419867964408
+      }
+    },
+    "0400000US15": {
+      "state_age": {
+        "total_variation": 0.020351783909887657,
+        "excess_brier": 0.0008450479658264484
+      },
+      "half_trend": {
+        "total_variation": 0.02806821592096738,
+        "excess_brier": 0.0016726306254821674
+      },
+      "full_trend": {
+        "total_variation": 0.03820654652245742,
+        "excess_brier": 0.0030193340583583093
+      }
+    },
+    "0400000US16": {
+      "state_age": {
+        "total_variation": 0.015415332959012611,
+        "excess_brier": 0.000365766879088129
+      },
+      "half_trend": {
+        "total_variation": 0.018811725756192457,
+        "excess_brier": 0.0005437900247507363
+      },
+      "full_trend": {
+        "total_variation": 0.023583632123984052,
+        "excess_brier": 0.0008596767981642486
+      }
+    },
+    "0400000US17": {
+      "state_age": {
+        "total_variation": 0.010348672615977546,
+        "excess_brier": 0.00018457003408419974
+      },
+      "half_trend": {
+        "total_variation": 0.012919557517046732,
+        "excess_brier": 0.00028213740194844573
+      },
+      "full_trend": {
+        "total_variation": 0.0185404619615085,
+        "excess_brier": 0.0005442498069390947
+      }
+    },
+    "0400000US18": {
+      "state_age": {
+        "total_variation": 0.011351494962918146,
+        "excess_brier": 0.00020051926881865643
+      },
+      "half_trend": {
+        "total_variation": 0.014690693042543114,
+        "excess_brier": 0.0003044046224572764
+      },
+      "full_trend": {
+        "total_variation": 0.019079272619380364,
+        "excess_brier": 0.0005177792833595815
+      }
+    },
+    "0400000US19": {
+      "state_age": {
+        "total_variation": 0.015167975495973225,
+        "excess_brier": 0.0004095320388732421
+      },
+      "half_trend": {
+        "total_variation": 0.020024508230105893,
+        "excess_brier": 0.0007044284851841941
+      },
+      "full_trend": {
+        "total_variation": 0.02561827363859065,
+        "excess_brier": 0.0011787513339330613
+      }
+    },
+    "0400000US20": {
+      "state_age": {
+        "total_variation": 0.017507784885227206,
+        "excess_brier": 0.0005066200513855144
+      },
+      "half_trend": {
+        "total_variation": 0.02250000264334057,
+        "excess_brier": 0.0007787515259664147
+      },
+      "full_trend": {
+        "total_variation": 0.028386473474647997,
+        "excess_brier": 0.0012544922845932345
+      }
+    },
+    "0400000US21": {
+      "state_age": {
+        "total_variation": 0.014045043583635008,
+        "excess_brier": 0.00039153742678948696
+      },
+      "half_trend": {
+        "total_variation": 0.019282340895627144,
+        "excess_brier": 0.0007194463561605633
+      },
+      "full_trend": {
+        "total_variation": 0.025724057869660037,
+        "excess_brier": 0.0012640375523612164
+      }
+    },
+    "0400000US22": {
+      "state_age": {
+        "total_variation": 0.012264033713579162,
+        "excess_brier": 0.0002571546711530267
+      },
+      "half_trend": {
+        "total_variation": 0.015928564134630525,
+        "excess_brier": 0.00037719507000895294
+      },
+      "full_trend": {
+        "total_variation": 0.021035085609297087,
+        "excess_brier": 0.0006484237978649512
+      }
+    },
+    "0400000US23": {
+      "state_age": {
+        "total_variation": 0.021125847384061616,
+        "excess_brier": 0.0008562697943960163
+      },
+      "half_trend": {
+        "total_variation": 0.025364500277149312,
+        "excess_brier": 0.0010494159504337883
+      },
+      "full_trend": {
+        "total_variation": 0.030687914518546234,
+        "excess_brier": 0.0014529227867415573
+      }
+    },
+    "0400000US24": {
+      "state_age": {
+        "total_variation": 0.011385578437742834,
+        "excess_brier": 0.0002702809793439781
+      },
+      "half_trend": {
+        "total_variation": 0.013999915266758658,
+        "excess_brier": 0.00039918939630424787
+      },
+      "full_trend": {
+        "total_variation": 0.018857011777513654,
+        "excess_brier": 0.0006339789844964899
+      }
+    },
+    "0400000US25": {
+      "state_age": {
+        "total_variation": 0.014380862601940327,
+        "excess_brier": 0.00045824260163254064
+      },
+      "half_trend": {
+        "total_variation": 0.01533893229170518,
+        "excess_brier": 0.0004889643278523999
+      },
+      "full_trend": {
+        "total_variation": 0.018271370087588588,
+        "excess_brier": 0.0006548418074641839
+      }
+    },
+    "0400000US26": {
+      "state_age": {
+        "total_variation": 0.007377611873111164,
+        "excess_brier": 9.808380013003654e-05
+      },
+      "half_trend": {
+        "total_variation": 0.009274097534948037,
+        "excess_brier": 0.0001459595211699083
+      },
+      "full_trend": {
+        "total_variation": 0.01296961124801503,
+        "excess_brier": 0.0002581561661325794
+      }
+    },
+    "0400000US27": {
+      "state_age": {
+        "total_variation": 0.013700226145388654,
+        "excess_brier": 0.0005131418150935406
+      },
+      "half_trend": {
+        "total_variation": 0.01829699261067387,
+        "excess_brier": 0.0008231673766386994
+      },
+      "full_trend": {
+        "total_variation": 0.025447387972654365,
+        "excess_brier": 0.0013366377012027943
+      }
+    },
+    "0400000US28": {
+      "state_age": {
+        "total_variation": 0.016407773094768364,
+        "excess_brier": 0.0005228950466058018
+      },
+      "half_trend": {
+        "total_variation": 0.022974487561617806,
+        "excess_brier": 0.0010376946426830234
+      },
+      "full_trend": {
+        "total_variation": 0.0299872485809794,
+        "excess_brier": 0.0018641374611732364
+      }
+    },
+    "0400000US29": {
+      "state_age": {
+        "total_variation": 0.010768944747815454,
+        "excess_brier": 0.00021570613529871196
+      },
+      "half_trend": {
+        "total_variation": 0.014675714834420891,
+        "excess_brier": 0.00038065685027428755
+      },
+      "full_trend": {
+        "total_variation": 0.01967070360634373,
+        "excess_brier": 0.0006812813801134448
+      }
+    },
+    "0400000US30": {
+      "state_age": {
+        "total_variation": 0.02354136786735972,
+        "excess_brier": 0.0011382238168600725
+      },
+      "half_trend": {
+        "total_variation": 0.02498078521382508,
+        "excess_brier": 0.0015413778797151105
+      },
+      "full_trend": {
+        "total_variation": 0.029325544839046917,
+        "excess_brier": 0.0024938541514084147
+      }
+    },
+    "0400000US31": {
+      "state_age": {
+        "total_variation": 0.01724043406851108,
+        "excess_brier": 0.0004350883053828862
+      },
+      "half_trend": {
+        "total_variation": 0.020397656813683253,
+        "excess_brier": 0.0006400760815450055
+      },
+      "full_trend": {
+        "total_variation": 0.025957001963817217,
+        "excess_brier": 0.0010176859078758363
+      }
+    },
+    "0400000US32": {
+      "state_age": {
+        "total_variation": 0.018523946598077084,
+        "excess_brier": 0.0005953314508722536
+      },
+      "half_trend": {
+        "total_variation": 0.028357498270953865,
+        "excess_brier": 0.0013240841468557202
+      },
+      "full_trend": {
+        "total_variation": 0.039362001118778495,
+        "excess_brier": 0.00252944813261894
+      }
+    },
+    "0400000US33": {
+      "state_age": {
+        "total_variation": 0.018589093116932014,
+        "excess_brier": 0.000507390237839314
+      },
+      "half_trend": {
+        "total_variation": 0.026093103261308516,
+        "excess_brier": 0.0009511789022236091
+      },
+      "full_trend": {
+        "total_variation": 0.03394865258225156,
+        "excess_brier": 0.0015989738301897527
+      }
+    },
+    "0400000US34": {
+      "state_age": {
+        "total_variation": 0.010295626968006597,
+        "excess_brier": 0.00014870924716197428
+      },
+      "half_trend": {
+        "total_variation": 0.012350239666473355,
+        "excess_brier": 0.00021038796103542475
+      },
+      "full_trend": {
+        "total_variation": 0.015522891337210114,
+        "excess_brier": 0.00033957012199442365
+      }
+    },
+    "0400000US35": {
+      "state_age": {
+        "total_variation": 0.01469942827584345,
+        "excess_brier": 0.0003354155883043336
+      },
+      "half_trend": {
+        "total_variation": 0.020633522239647747,
+        "excess_brier": 0.0005827355299956951
+      },
+      "full_trend": {
+        "total_variation": 0.027546280140308056,
+        "excess_brier": 0.0010591121255414157
+      }
+    },
+    "0400000US36": {
+      "state_age": {
+        "total_variation": 0.005791308396055461,
+        "excess_brier": 6.371756250930513e-05
+      },
+      "half_trend": {
+        "total_variation": 0.0066975196270179695,
+        "excess_brier": 6.807374862397452e-05
+      },
+      "full_trend": {
+        "total_variation": 0.009882396002198396,
+        "excess_brier": 0.00015091635854290168
+      }
+    },
+    "0400000US37": {
+      "state_age": {
+        "total_variation": 0.012494458525083622,
+        "excess_brier": 0.000322570522333884
+      },
+      "half_trend": {
+        "total_variation": 0.013999227623861297,
+        "excess_brier": 0.0005000994615991719
+      },
+      "full_trend": {
+        "total_variation": 0.016543499406067808,
+        "excess_brier": 0.0007441062999749565
+      }
+    },
+    "0400000US38": {
+      "state_age": {
+        "total_variation": 0.042426931071030655,
+        "excess_brier": 0.004605041191254728
+      },
+      "half_trend": {
+        "total_variation": 0.05534174863353261,
+        "excess_brier": 0.006118099306873694
+      },
+      "full_trend": {
+        "total_variation": 0.06768987036178525,
+        "excess_brier": 0.008345998955866721
+      }
+    },
+    "0400000US39": {
+      "state_age": {
+        "total_variation": 0.007312256514936569,
+        "excess_brier": 8.46638714505738e-05
+      },
+      "half_trend": {
+        "total_variation": 0.010499764076972614,
+        "excess_brier": 0.00017907667689739373
+      },
+      "full_trend": {
+        "total_variation": 0.01501137895201387,
+        "excess_brier": 0.00035180345797966833
+      }
+    },
+    "0400000US40": {
+      "state_age": {
+        "total_variation": 0.011282121914463237,
+        "excess_brier": 0.00024167524169291718
+      },
+      "half_trend": {
+        "total_variation": 0.015720941018891165,
+        "excess_brier": 0.0005110406033888495
+      },
+      "full_trend": {
+        "total_variation": 0.02071023747957825,
+        "excess_brier": 0.00092953732948956
+      }
+    },
+    "0400000US41": {
+      "state_age": {
+        "total_variation": 0.014378864430315393,
+        "excess_brier": 0.000342558283284216
+      },
+      "half_trend": {
+        "total_variation": 0.019097294287312213,
+        "excess_brier": 0.0005315320018926064
+      },
+      "full_trend": {
+        "total_variation": 0.025258903365077388,
+        "excess_brier": 0.0009578669280547438
+      }
+    },
+    "0400000US42": {
+      "state_age": {
+        "total_variation": 0.007081026394694676,
+        "excess_brier": 0.00010902972430477468
+      },
+      "half_trend": {
+        "total_variation": 0.008615650488702178,
+        "excess_brier": 0.00016669014538323848
+      },
+      "full_trend": {
+        "total_variation": 0.011595572028947676,
+        "excess_brier": 0.0002715195872439521
+      }
+    },
+    "0400000US44": {
+      "state_age": {
+        "total_variation": 0.025037665575975858,
+        "excess_brier": 0.0009035314829649144
+      },
+      "half_trend": {
+        "total_variation": 0.03192487724529863,
+        "excess_brier": 0.0015227174965570937
+      },
+      "full_trend": {
+        "total_variation": 0.04083782412604526,
+        "excess_brier": 0.0025419283243696402
+      }
+    },
+    "0400000US45": {
+      "state_age": {
+        "total_variation": 0.010375832880207407,
+        "excess_brier": 0.00019906639744843844
+      },
+      "half_trend": {
+        "total_variation": 0.014149951482920066,
+        "excess_brier": 0.00037818382881889604
+      },
+      "full_trend": {
+        "total_variation": 0.022194226775365918,
+        "excess_brier": 0.0007919512534230298
+      }
+    },
+    "0400000US46": {
+      "state_age": {
+        "total_variation": 0.032421382058248384,
+        "excess_brier": 0.0016819900683386218
+      },
+      "half_trend": {
+        "total_variation": 0.0412100827743055,
+        "excess_brier": 0.0032909041246423003
+      },
+      "full_trend": {
+        "total_variation": 0.05067090439451455,
+        "excess_brier": 0.005530724216670077
+      }
+    },
+    "0400000US47": {
+      "state_age": {
+        "total_variation": 0.011263605910784335,
+        "excess_brier": 0.00019679260286333293
+      },
+      "half_trend": {
+        "total_variation": 0.015685743225037584,
+        "excess_brier": 0.0003920298768051616
+      },
+      "full_trend": {
+        "total_variation": 0.021742743350779022,
+        "excess_brier": 0.00074162130819774
+      }
+    },
+    "0400000US48": {
+      "state_age": {
+        "total_variation": 0.0061632598556750386,
+        "excess_brier": 5.493455095993728e-05
+      },
+      "half_trend": {
+        "total_variation": 0.006982616634467356,
+        "excess_brier": 6.84701518968436e-05
+      },
+      "full_trend": {
+        "total_variation": 0.00893994640715758,
+        "excess_brier": 0.00011046097471117201
+      }
+    },
+    "0400000US49": {
+      "state_age": {
+        "total_variation": 0.016372139177374477,
+        "excess_brier": 0.0004067346883613294
+      },
+      "half_trend": {
+        "total_variation": 0.018775551854500458,
+        "excess_brier": 0.0005624538550589578
+      },
+      "full_trend": {
+        "total_variation": 0.023249867083287842,
+        "excess_brier": 0.0008817550906704709
+      }
+    },
+    "0400000US50": {
+      "state_age": {
+        "total_variation": 0.03016767638746051,
+        "excess_brier": 0.0017958302630972645
+      },
+      "half_trend": {
+        "total_variation": 0.04098035142305133,
+        "excess_brier": 0.0035952958090250714
+      },
+      "full_trend": {
+        "total_variation": 0.05119269470539103,
+        "excess_brier": 0.006194466084839309
+      }
+    },
+    "0400000US51": {
+      "state_age": {
+        "total_variation": 0.011364561344172186,
+        "excess_brier": 0.0002334951095163188
+      },
+      "half_trend": {
+        "total_variation": 0.013319864190028164,
+        "excess_brier": 0.00034219850835310955
+      },
+      "full_trend": {
+        "total_variation": 0.01640577096062901,
+        "excess_brier": 0.0005252491590189125
+      }
+    },
+    "0400000US53": {
+      "state_age": {
+        "total_variation": 0.013744219989636824,
+        "excess_brier": 0.0003725619069682056
+      },
+      "half_trend": {
+        "total_variation": 0.016533678928021982,
+        "excess_brier": 0.00045674048854404915
+      },
+      "full_trend": {
+        "total_variation": 0.020000735879054633,
+        "excess_brier": 0.000615717876526914
+      }
+    },
+    "0400000US54": {
+      "state_age": {
+        "total_variation": 0.01892556133283987,
+        "excess_brier": 0.0006035631440374265
+      },
+      "half_trend": {
+        "total_variation": 0.025229178756736335,
+        "excess_brier": 0.001133884474110329
+      },
+      "full_trend": {
+        "total_variation": 0.032445167195880205,
+        "excess_brier": 0.0019208564785622307
+      }
+    },
+    "0400000US55": {
+      "state_age": {
+        "total_variation": 0.01003008866225188,
+        "excess_brier": 0.0001908438407574931
+      },
+      "half_trend": {
+        "total_variation": 0.01229252846183939,
+        "excess_brier": 0.0002714682416888162
+      },
+      "full_trend": {
+        "total_variation": 0.016834965310206323,
+        "excess_brier": 0.0005081042914917662
+      }
+    },
+    "0400000US56": {
+      "state_age": {
+        "total_variation": 0.04203956872089059,
+        "excess_brier": 0.002997610739017654
+      },
+      "half_trend": {
+        "total_variation": 0.05139532657176562,
+        "excess_brier": 0.004238064203473674
+      },
+      "full_trend": {
+        "total_variation": 0.06243793965345618,
+        "excess_brier": 0.006327700281411679
+      }
+    }
+  },
+  "source_sha256": {
+    "2022": {
+      "acsdt1y2022-b07001-us-states.dat": "e92435c1c5c88f4817fd762b4f3ca18f79b1cdb32dabea7d24295b8e2ad48244",
+      "B07001.json": "42ac7f4396c09cb001c491e5add9416274b9d7595ff88aaf2f14de03385efbe6"
+    },
+    "2023": {
+      "state_table": "c1d8c419c74554af5eaba59e2f9d99d9822d5c3c66a99cb21bae86de068cf146",
+      "metadata": "48246026caaaa702418610f596ff4dc24682d931c438a20e1e7ad847db5fa9d6"
+    },
+    "2024": {
+      "acsdt1y2024-b07001.dat": "d78fd11345a5942fd67fe13c43240dbe5115d0fcd35c1a882c546b628ee43281",
+      "B07001.json": "1c1ab461b33387583f1174366405b500049cc496d3f0571251dbfff24a8e5bad"
+    }
+  },
+  "scope": "Fixed prior-only category-share trend scenarios with Euclidean simplex projection. 2024 has already been inspected: retrospective model development, not an untouched holdout. Strengths 0, 1/2 and 1 are sensitivity scenarios, not fitted or selected on 2024. Exact rational cell forecasts/scores; binary64 aggregated summaries. No sampling uncertainty, independent-state trials, migration hazards, institutional/causal conclusion or simulator default change. Cross-sectional age bins are not tracked birth cohorts; state structural-zero limitations remain."
+}
