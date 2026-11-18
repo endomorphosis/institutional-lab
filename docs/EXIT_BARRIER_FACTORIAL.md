@@ -89,3 +89,7 @@ preservation, funded cost identities, action validation, complete placement
 balance, disabled-exit zero movement, no-request zero barriers and full report
 reproduction. Independent reconstruction audits direct engine outcomes and
 barrier events. All ordinary engine conservation checks remain enabled.
+
+[Decision-focused exit diagnostic](EXIT_DECISION_DIAGNOSTIC.md) tests how
+origin-only labor-transition forecast errors affect a stipulated one-period
+retain/extract choice, without treating labor transitions as institutional exits.
