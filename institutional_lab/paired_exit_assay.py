@@ -11,6 +11,7 @@ import json
 from random import Random
 from .integrated_society import IntegratedConfig, IntegratedSocietyWorld
 from .multilevel import REGIMES
+from .tick_randomization import prepare_tick
 
 
 def cohort_summary(founders, observations, living, ticks):
@@ -53,8 +54,11 @@ def _rng_states(world):
     return {name:rng.getstate() for name,rng in sorted(vars(world).items()) if isinstance(rng,Random)}
 
 
-def run_pair(*,seed=0,ticks=12,config_overrides=None,enabled_arms=(False,True),regimes=None):
-    """Clone one initialized world before toggling exit; never re-seed mid-run.
+def run_pair(*,seed=0,ticks=12,config_overrides=None,enabled_arms=(False,True),regimes=None,randomization='continuous'):
+    """Clone one initialized world before toggling exit.
+
+    Default continuous mode never re-seeds; opt-in keyed mode resets each named
+    stream at each tick boundary and retains the declared seed schedule.
 
     Equal initial RNG state is not invariant common shocks after paths diverge.
     The same-toggle option is an identity diagnostic, not another treatment.
@@ -63,6 +67,8 @@ def run_pair(*,seed=0,ticks=12,config_overrides=None,enabled_arms=(False,True),r
         raise ValueError('Require integer seed and ticks in [1,120]')
     if not isinstance(enabled_arms,(tuple,list)) or len(enabled_arms)!=2 or any(type(x) is not bool for x in enabled_arms):
         raise ValueError('Require two boolean exit-arm settings')
+    if randomization not in ('continuous','tick_stream_keyed'):
+        raise ValueError('Unknown randomization protocol')
     settings={} if config_overrides is None else deepcopy(config_overrides)
     if type(settings) is not dict or 'exit_enabled' in settings or 'horizon' in settings:
         raise ValueError('Scenario settings must exclude assigned exit_enabled and horizon')
@@ -84,7 +90,13 @@ def run_pair(*,seed=0,ticks=12,config_overrides=None,enabled_arms=(False,True),r
         world.check()
     history=[[],[]];rng_divergence=None
     stream_divergence={name:None for name in initial_rng}
+    randomization_trace=[]
     for tick in range(1,ticks+1):
+        if randomization=='tick_stream_keyed':
+            records=[prepare_tick(w,namespace='paired-exit/v1') for w in worlds]
+            if records[0]!=records[1] or _rng_states(worlds[0])!=_rng_states(worlds[1]):
+                raise ArithmeticError('Keyed stream openings must match between arms')
+            randomization_trace.append(records[0])
         for i,world in enumerate(worlds):
             opening={p.pid for p in world.living()}
             start=len(world.observations)
@@ -123,6 +135,10 @@ def run_pair(*,seed=0,ticks=12,config_overrides=None,enabled_arms=(False,True),r
     left,right=[a['cohort'] for a in arms]
     return {'schema':'institutional-lab/paired-exit-cohort/v1','seed':seed,'ticks':ticks,
             **({'initial_regimes':list(regimes)} if regimes is not None else {}),
+            **({'randomization_protocol':'tick_stream_keyed',
+                'randomization_trace':randomization_trace,
+                'randomization_scope':'Each tick opens with matching named RNG states; within-tick person/event alignment is not guaranteed. This opt-in protocol is not the default continuous-stream process.'}
+               if randomization=='tick_stream_keyed' else {}),
             'common_pre_intervention_initial_state_sha256':base.initial_integrated_state_hash,
             'common_initial_rng_sha256':_digest(initial_rng),
             'rng_streams':list(initial_rng),'first_closing_rng_divergence_by_stream':stream_divergence,

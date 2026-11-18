@@ -1,0 +1,2715 @@
+{
+  "schema": "institutional-lab/exit-randomization-sensitivity/v1",
+  "ticks": 12,
+  "settings": {
+    "founders_per_group": 10,
+    "group_capacity": 32,
+    "initial_food": 24,
+    "maximum_age": 18,
+    "maturity": 2,
+    "trace": true,
+    "genetic_strength": 0.4,
+    "genetic_mutation": 0.0,
+    "trait_mutation": 0.0,
+    "social_mutation": 0.0,
+    "reproductive_mutation": 0.0,
+    "fertility_probability_low": 0.5,
+    "fertility_probability_high": 1.0,
+    "status_threshold": 100,
+    "partnership_limit": 2,
+    "investment_endowment": 2,
+    "bond_maintenance_cost": 1,
+    "conflict_enabled": true,
+    "resistance_enabled": true,
+    "social_genetics_enabled": true,
+    "institutional_learning": 0.0,
+    "institutional_mutation": 0.0,
+    "monitoring_cost": 0,
+    "private_tax_per_adult": 1,
+    "distribution_cash_limit": 8
+  },
+  "namespace": "paired-exit/v1",
+  "cases": [
+    {
+      "environment": "abundant",
+      "seed": 0,
+      "protocols": {
+        "continuous": {
+          "common_pre_intervention_initial_state_sha256": "ada54e02939f47518ea6ba9829e518b583127fa8487055fe069dcf800e285788",
+          "common_initial_rng_sha256": "73dba2ceca32fcc720b1329d1014a1ac8d66df4febd093d2138340de1c14f695",
+          "right_minus_left": {
+            "surviving_initial_people": 3,
+            "initial_cohort_meals": 37,
+            "meals_per_initial_person_tick_exact": "37/360"
+          },
+          "first_closing_rng_divergence_by_stream": {
+            "attitude_rng": 2,
+            "conflict_rng": 2,
+            "reproductive_rng": 2,
+            "reproductive_role_rng": 3,
+            "reproductive_trait_rng": 3,
+            "resistance_rng": 2,
+            "rng": 2,
+            "social_trait_rng": 3,
+            "strategic_rng": 5,
+            "trait_rng": 3
+          },
+          "randomization_trace": [],
+          "arms": [
+            {
+              "exit_enabled": false,
+              "cohort": {
+                "initial_people": 30,
+                "surviving_initial_people": 19,
+                "dead_initial_people": 11,
+                "initial_person_ticks": 360,
+                "observed_initial_person_ticks": 329,
+                "initial_cohort_meals": 589,
+                "meals_per_initial_person_tick_exact": "589/360",
+                "meals_per_observed_initial_person_tick_exact": "589/329",
+                "survivor_selected_meals": 439,
+                "meals_per_survivor_selected_person_tick_exact": "439/228",
+                "entrant_meals": 392,
+                "entrant_observed_person_ticks": 237,
+                "living_entrants": 21
+              },
+              "committed_person_moves": 0,
+              "migration_food_cost": 0,
+              "observation_sha256": "0be266099ddce9bb21f5178f53cf6e6b7db555a492c318731e3f29e8d649f9d1"
+            },
+            {
+              "exit_enabled": true,
+              "cohort": {
+                "initial_people": 30,
+                "surviving_initial_people": 22,
+                "dead_initial_people": 8,
+                "initial_person_ticks": 360,
+                "observed_initial_person_ticks": 343,
+                "initial_cohort_meals": 626,
+                "meals_per_initial_person_tick_exact": "313/180",
+                "meals_per_observed_initial_person_tick_exact": "626/343",
+                "survivor_selected_meals": 509,
+                "meals_per_survivor_selected_person_tick_exact": "509/264",
+                "entrant_meals": 312,
+                "entrant_observed_person_ticks": 184,
+                "living_entrants": 15
+              },
+              "committed_person_moves": 24,
+              "migration_food_cost": 18,
+              "observation_sha256": "2a0493b544f459c66071d0a4f933da1eadc69bdf438f4a3c8f76567b1b3b0daf"
+            }
+          ]
+        },
+        "tick_stream_keyed": {
+          "common_pre_intervention_initial_state_sha256": "ada54e02939f47518ea6ba9829e518b583127fa8487055fe069dcf800e285788",
+          "common_initial_rng_sha256": "73dba2ceca32fcc720b1329d1014a1ac8d66df4febd093d2138340de1c14f695",
+          "right_minus_left": {
+            "surviving_initial_people": 1,
+            "initial_cohort_meals": 49,
+            "meals_per_initial_person_tick_exact": "49/360"
+          },
+          "first_closing_rng_divergence_by_stream": {
+            "attitude_rng": 2,
+            "conflict_rng": 2,
+            "reproductive_rng": 2,
+            "reproductive_role_rng": 3,
+            "reproductive_trait_rng": 3,
+            "resistance_rng": 2,
+            "rng": 2,
+            "social_trait_rng": 3,
+            "strategic_rng": 3,
+            "trait_rng": 3
+          },
+          "randomization_trace": [
+            {
+              "tick": 1,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "f2079f79fecf3cc32fb6ab6a5c1056de9f28db37780a68c51ce8b95df40c33f1",
+                "conflict_rng": "537548b7845e89ccb7ac8c44b2f598ea46ffab8a0516e3f4cbe3830d7fcc4d4b",
+                "reproductive_rng": "cc9469624b3f895ad4437e4977331a8899e1f06fd60c61f7cd708167d3c90689",
+                "reproductive_role_rng": "93b72193735011fd747a8b1ddaf2420a1a4f2a419046affa93ab8c9b3ad9e917",
+                "reproductive_trait_rng": "4890f08f5053566b2d1e930410dd51d998bd059ef474255325f676e36276a28f",
+                "resistance_rng": "68a59b0dfd009cce7e270e4480258babe7399b497e574594ac3c5ab2b97efe1f",
+                "rng": "b8f5b9e7c876249984842f3b14e89480e032a17b6e827116fafef1f5d527fcb4",
+                "social_trait_rng": "62ff877c151a3306cc3d45e51fee296668620e4428d774acddcc5b44b941dcbc",
+                "strategic_rng": "9457f1e944175a780e362b417af81abbc4bf2de1c5748074ba92be8979b6e817",
+                "trait_rng": "533dcc0d9c6b526277b3ec1218effd0e5eb26337e2fff70a77b6ff2895cf138f"
+              }
+            },
+            {
+              "tick": 2,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "a52519adb3d233325b7180b753a7c6c74ac27343ee287b745ed30fd575bcb224",
+                "conflict_rng": "847676015a1086b8a57154fbd69f15eedf7d5da8ea648f2bbdaae20dabdf81d8",
+                "reproductive_rng": "7b6cd23cc08f32f1b9c5bd83bf2d4365ad892837fa10b6a13a0c638a2d54f952",
+                "reproductive_role_rng": "819d3591d2a052ec691c86a1294a8b6a384d14a5be5333b60f0990cb00391d0e",
+                "reproductive_trait_rng": "13da410b0d21586118b175e705f82dd0c4aafa052662b4d281f79cd22e294cb1",
+                "resistance_rng": "f65b2fb6b58d217699ee6d341a77d789cc3cfc3aa6a86f784cb7d27d6567f442",
+                "rng": "52d55a9d27ae4ccb1ad2ff8370728492efb6d475889cd4e5787e89bbfbb85150",
+                "social_trait_rng": "8a90554aa6a61caefe40695a41ddf9cf4df1cb9ecd0a1384be510772bb1410ac",
+                "strategic_rng": "178d310a2924215a491a14afbebf92864e44358dc258d95ebb56ebac024c5071",
+                "trait_rng": "2d848fb411fc45c05efc5d22cc5df780d19c2902818459b21726e54d26b16b1b"
+              }
+            },
+            {
+              "tick": 3,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "3131557f90ad8070327fb0accf3654f9066be6f790d5ebcf872d6d066b6225cb",
+                "conflict_rng": "ada2d7167029aaae73440cf93a9bf70d2bcc9d2dd93ac06b8e44c3c1c2ac7498",
+                "reproductive_rng": "81c7b6269805060638ea06d2a403c7467c5e86a12f4891a22c03c7f9ba0fcd8e",
+                "reproductive_role_rng": "b56ee7180f4894bac048a7ae3954ed658b7f3eb9f713b8cdb858ef78f408d034",
+                "reproductive_trait_rng": "0da35da30706ed1336f01feb83aa0facce07b95499c271ef9e6be428b604e4e3",
+                "resistance_rng": "79e40f0a09a9794d18eb54848ee5ed9798af4153112730b5a0717a2fc6581bff",
+                "rng": "e54c4e65a34df96840af7589518f6e279f7a026cd4eb1d75224c25b7c7c86fb2",
+                "social_trait_rng": "ae223630195485d612da725c293f517514dcf7afaf05231381ee234bcd7341e2",
+                "strategic_rng": "2c781fc4de32f61f68d88e1288d45537be98201f9faeeb909a7b00c570c1e210",
+                "trait_rng": "67267fc4bf6eb14025259fef82ba69f92097cb818ebbda9d3c806fcfb974dbbe"
+              }
+            },
+            {
+              "tick": 4,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "b53153f46c367a8c428954e9af5010f1228f28167e8aaac8fb4f2c96f9000fc4",
+                "conflict_rng": "587fc06c5829e233e025bc5d6ad48a3dbca95e3477b091c3b2cdb2a036711b37",
+                "reproductive_rng": "0e4bc03255e175e07a102eb98417a86d9a63285a0a7592e8ebd58d5de2ea2c32",
+                "reproductive_role_rng": "b148e1dc597857171595db56cc1a36a954bebe1cfe263d3a1e500724c253e24d",
+                "reproductive_trait_rng": "e118ae32199f9c23255d504edbcd6da3bb70a9d48d62a53f2e060fac5f758596",
+                "resistance_rng": "562a672a27c9042f445fc0b264ca0049f60177c200bdfc133d38eb9952d4f613",
+                "rng": "79be0beb8130146fda5c8d4500a17de212c591872fcc6892660d1571e9441367",
+                "social_trait_rng": "daef88f07bf42987382b3a4ce04b5676a2cffb7377b2cb1dc669e73513e85be1",
+                "strategic_rng": "cd4c2754fbded65c15316ccaaf3140cfc0516a4e87014724dd109851899e624b",
+                "trait_rng": "d91158e32391a3c1c8896506155856015903e1fdb4f3091b1d0c36cf30b9a888"
+              }
+            },
+            {
+              "tick": 5,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "76e9d6ad39afab912fb19329b7936a433f11cec6238e7e2aff9a5084f42336e3",
+                "conflict_rng": "fbd33ffe602998c994aaba05eeb97aaea4b0f121d55bbc8c73cf329ff8ae8a73",
+                "reproductive_rng": "dd048b843c270635988f96dc263de8b267d584eeeb90d7c304ed53cb957f4834",
+                "reproductive_role_rng": "4f3eab4cae11fc7b93da636aaacea815db123df30a4cc35b5290010dfc68deb7",
+                "reproductive_trait_rng": "5880377bf5a27b130553755fb7c97611f18d012bca61f3265ba7e9f2373d7e84",
+                "resistance_rng": "2ae0129de980db6c60217e8a2af8cdd9080de590e80097e0e8eef11ecbead7ee",
+                "rng": "cf018233068c37ef064671b2dabbe29981cb174992d56e829847f2438de0ef80",
+                "social_trait_rng": "286c33c3c7b1cdeac649382cc6f59d11ae51084792a0f2718584d7cd22dd5362",
+                "strategic_rng": "21a6550ce6a69e01032159cbb6f37e818c7c4364bde3f2af944d9139350ce5d4",
+                "trait_rng": "f4ffbae765ede9cd6b23b45d87e12e6bc1ae5da7da021bfb791589d42af9c1a3"
+              }
+            },
+            {
+              "tick": 6,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "afa9a1b3140f25744865df03f403816cda0abb543e6cdbc0abf9d08630c9af7b",
+                "conflict_rng": "5d74af146ddbbedab1104421d0ba0216fe338b3db88606b6822d6ba77e2d1c40",
+                "reproductive_rng": "dbbb0f0526ef7e2a67d17f019747aa9a02aa51e3b84a5e65265f416cc606fc5f",
+                "reproductive_role_rng": "3287a5c70f2dc8697fd89bcedd1e6db3c743d83a73eb94b8890c0a560e46fb79",
+                "reproductive_trait_rng": "6138303a5973e40f116e9606892824e8a6d3cecfc1793195b7cb723fdba2a222",
+                "resistance_rng": "eb5df7db8e5900d6931cb2641fe0c7e41321fb80b9d8c8ceb92f0d16156ef112",
+                "rng": "ce21974243756a693a86e0f62e6c12ca9d8a41ed42f8f497e70f34d50d594f07",
+                "social_trait_rng": "edc9ed88616b0eb152e1a85ec4dc32a4b00359b7cc387e1c9878cf197f0d7c82",
+                "strategic_rng": "2865554ffafaefe933614edab07b2dcb5cfa7518a21ac62397d7f59b186e8f44",
+                "trait_rng": "de00faa9fbbebbcc19549bd86d82866e63275d0fb5e002a70e6362e0148fe376"
+              }
+            },
+            {
+              "tick": 7,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "8b7b706f0b90cabdd32fc6d4a1f26bca0523d792836244f3a7297e192b96556d",
+                "conflict_rng": "9cea37c5fd1875068308851b738f02f1dba22823a6e8d25fb0754eb4e95e4ac1",
+                "reproductive_rng": "1790eb9fe4f75c43741c7c14d3cb97b92cd0453d19052c9c844acf7e61cb36d4",
+                "reproductive_role_rng": "d4ccde4db43e771e70a10154b8942a12722e8b63660f0d962c8a2b443cac8513",
+                "reproductive_trait_rng": "80f85df682573995b182a5b3941223e4f1a75ee21da1ba1235b6ee13482ba78e",
+                "resistance_rng": "54cba785be0c4d3c3ce391d412de4cebd32928aa85ad55719c0a58fa8c17378e",
+                "rng": "625da3c584db95739ac433ba0f77d173c039ea5f99632b7da9f3a6f81a5b9c55",
+                "social_trait_rng": "844da349e88ab20702379b62b1363f31bfc33958ebbc85660b4037eacbd004e1",
+                "strategic_rng": "66c55e4d09fbaa55d5a0623ac1082eb87a1c3b8ecfaf1fce69852e8c8c872b4e",
+                "trait_rng": "c2b235ac2346243f8fe851dbc33a56d2e237b1aa95dd3f84e4ec6e947b9656dd"
+              }
+            },
+            {
+              "tick": 8,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "82305938f46330d967babbe04ff4fc44723af13c70bfd482552f8d92977c11c6",
+                "conflict_rng": "cbb5da9886b450fc7bb38d4f69b5b0259e53756a26e909f7820b9961d15458ae",
+                "reproductive_rng": "b079be0365be145905fa06ae20ed1b544b5d28d4e1d9e93fad1673d876819759",
+                "reproductive_role_rng": "981a4f5b3b01ffed148259827d9e51a9e64cbad1cd45cc7d5de302fd8bc97cf5",
+                "reproductive_trait_rng": "84042848f6a83640295c289a7fecf11718251734af53d887181ed1935ada7eb5",
+                "resistance_rng": "5654291447b4bf3668722da049362e43635ce79a4b9dc7cb12769978d75feaf3",
+                "rng": "12d02e9e294a99a32e7fd74ceed8b5f6b507be35e49b2b648d0ab309f35d0990",
+                "social_trait_rng": "d3445ddb6efc44b067d8d42535bbf7cdd40334baaa24d26f66b6ab3d618dc865",
+                "strategic_rng": "9f3f14e5788c244893d975aac26e5d0ecd3cdb74cd5460001f1905842c45e724",
+                "trait_rng": "0eb364133797bc7bb7f71faf034d410b6af24720ed9f2fb3986936df1225d24b"
+              }
+            },
+            {
+              "tick": 9,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "d5229da9aaac86352eea015918a242c91eab35c1d9738c496b842f471cd3d893",
+                "conflict_rng": "257f6742277986d7b8ac343ffad295a5834aecc8a1e0f39ae04b5b845aeea62d",
+                "reproductive_rng": "d7fc5ca43d5ede32be840919bbe0c7f968821190264daba02c9010899705ec6f",
+                "reproductive_role_rng": "2d9ccd63ab07ddd896406f56af069e144052258c6cea8fb8e26011fb32093fe9",
+                "reproductive_trait_rng": "1a9e52263af1b2af7d2177b58d05379a513c304c4f1eee175c6babd2a5d8b2e0",
+                "resistance_rng": "9e2b5a22951144ec6cbe867c76eb79e5f7e33a626a8f0219ada21109bec4a6b8",
+                "rng": "99633eec8a920b2d49a99178551f5f1340374bb57784769c7761ed58d1df62a7",
+                "social_trait_rng": "11dfd304f0830da8dcc36797a5729eed234d83f0ac050fd64caac229233a6947",
+                "strategic_rng": "3e025d584836d0b9f39a9e07b3f6b1847d054d29be5a0887ba85b780bddda627",
+                "trait_rng": "2fea837f4f84dbf63bf0b928972fef2082562b4d272e8fe516399ee6e584def6"
+              }
+            },
+            {
+              "tick": 10,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "4ffe523962c66832e4e4da37de14a1801bb2cde87aaf69426e8b216a5d0651b2",
+                "conflict_rng": "55b27c4364ba9d23fa4d259dc1147ccd8a29438042575ff3a509f0a62fa91f58",
+                "reproductive_rng": "b7e2e667dde9948a52dca3a77781b1ef60129bfddc6b45c61337b1b723872a0b",
+                "reproductive_role_rng": "a8c5d593675da683d34138136acac246f369ea148923d7d0b213f954ed968683",
+                "reproductive_trait_rng": "e243d020583e1a98b917bd1598fe14307cadedc5f5a60f56881395fb1e0c4cfb",
+                "resistance_rng": "2a6e04b9ef7a627938a7929392f9cbe897a852578daa344d1566ddee3a0a9c7b",
+                "rng": "818be02dd31886c496cb3c9b228d93a270d05366a1e5cac916e8bb03287be8f4",
+                "social_trait_rng": "53bfd96fcc1050de8cbb5f1a85c8a5bf0f0ea1e24a23a41ab2209dad43578c4c",
+                "strategic_rng": "39cfcaf6db264b788f4a7c836c360b12c17b39b446cf5051a73a3b6fa952cbbb",
+                "trait_rng": "1df2187fda1462f57d84a2f96583002008c9b39beb43498811cd67ef5c9c93c1"
+              }
+            },
+            {
+              "tick": 11,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "596f9048bd3dc2d849ea7264110d6774602f9fe44984c7d79d4d6ba30231b785",
+                "conflict_rng": "375b172c0255980e2469df70a76d0d59db8f5103c52c0c0a74d8a92e3ce18142",
+                "reproductive_rng": "2f138b2296a94f71c510f077d36b46920c4cca65ad35e75f181c622c8e249331",
+                "reproductive_role_rng": "1a0bb94f8eefffef6bd256b50239cf5084a9f345069b5072b47e34cb599bc84b",
+                "reproductive_trait_rng": "9639863577344bc429ce055e1015f79f49c758b10b923d2079d1e5868c19e633",
+                "resistance_rng": "13b91a54144163abcd2131319a5dce4e53a1bd90e5d763aed606ce78f9a5b138",
+                "rng": "69e74c8e175adb2f236bad676f0857f6cf965fd83d4d1b3b95d99204606094f2",
+                "social_trait_rng": "df4d21bb0a465266c30ff16004b408b3ff0de08e65d1fb32f230d243dd14aa9d",
+                "strategic_rng": "e9ae78233a55b0a75f74441543ce3bcd11986278adb469970b3cdbbb2d67cd29",
+                "trait_rng": "f47e40ef67ec762d1f8dfe099521b5c4af4075fe4882e5ea5c1ae69e0636c042"
+              }
+            },
+            {
+              "tick": 12,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "6190dd9411d3de1c242e7b6e25b868c1c84ffc0ec30edab7895d300de899b507",
+                "conflict_rng": "4981235e5ead2cd0821296638bf36599b48e47a6e4d30bdc481ff9661df31923",
+                "reproductive_rng": "02d64028330ade7213018b5e564b55ce1c07ed6ce9b712f5252173e7d8112d4b",
+                "reproductive_role_rng": "df76aa0d49a5d863dae4d1d2601aba5d9e703c0ea723853ed52f3f8f150c7168",
+                "reproductive_trait_rng": "5a4376bfad24650f181f3e99d1d3a6f7f627e4c368b33cde14ce6b6d0d895bb8",
+                "resistance_rng": "31cec676ab870f40fddd2ac6e323124ae24da9713960e53c3a4599af621e3e83",
+                "rng": "f437483e0a8d40a423550e76340a2d0835acc0fcf7e4cda092c2bfbed7954ce3",
+                "social_trait_rng": "df1c19d4a018874ffe609ea47ba54f2bff51c9899e02325b17f1f54a2f69faaa",
+                "strategic_rng": "ae7cc983d13c86dd7d3b6761cacf604c159579ae66da1a4cb20fb6efd81725d0",
+                "trait_rng": "c21f7c35a4f5402a475032ac7658f5a22735f90036a5ebc0666d8414e994401e"
+              }
+            }
+          ],
+          "arms": [
+            {
+              "exit_enabled": false,
+              "cohort": {
+                "initial_people": 30,
+                "surviving_initial_people": 18,
+                "dead_initial_people": 12,
+                "initial_person_ticks": 360,
+                "observed_initial_person_ticks": 323,
+                "initial_cohort_meals": 564,
+                "meals_per_initial_person_tick_exact": "47/30",
+                "meals_per_observed_initial_person_tick_exact": "564/323",
+                "survivor_selected_meals": 398,
+                "meals_per_survivor_selected_person_tick_exact": "199/108",
+                "entrant_meals": 387,
+                "entrant_observed_person_ticks": 226,
+                "living_entrants": 20
+              },
+              "committed_person_moves": 0,
+              "migration_food_cost": 0,
+              "observation_sha256": "8bbb26d11edcdf89d2fabd53ae24003af962088dc275fbc3964c4c04f18b622b"
+            },
+            {
+              "exit_enabled": true,
+              "cohort": {
+                "initial_people": 30,
+                "surviving_initial_people": 19,
+                "dead_initial_people": 11,
+                "initial_person_ticks": 360,
+                "observed_initial_person_ticks": 339,
+                "initial_cohort_meals": 613,
+                "meals_per_initial_person_tick_exact": "613/360",
+                "meals_per_observed_initial_person_tick_exact": "613/339",
+                "survivor_selected_meals": 441,
+                "meals_per_survivor_selected_person_tick_exact": "147/76",
+                "entrant_meals": 285,
+                "entrant_observed_person_ticks": 164,
+                "living_entrants": 12
+              },
+              "committed_person_moves": 22,
+              "migration_food_cost": 17,
+              "observation_sha256": "aa75667a729512fdfab2d343d12ff59eb759f2900fb03b3a64bad1ad4bf29839"
+            }
+          ]
+        }
+      },
+      "keyed_minus_continuous_exit_effect": {
+        "surviving_initial_people": -2,
+        "initial_cohort_meals": 12
+      }
+    },
+    {
+      "environment": "abundant",
+      "seed": 1,
+      "protocols": {
+        "continuous": {
+          "common_pre_intervention_initial_state_sha256": "2d69a3726a51c4e667d0d0f5c03abf122caa16affc5b8fe046f1c913b1ba5448",
+          "common_initial_rng_sha256": "1cebfb554f95174f412f8d2ad7b326ad4c28f191a7d80b0c22b5886dc76f6635",
+          "right_minus_left": {
+            "surviving_initial_people": 0,
+            "initial_cohort_meals": 18,
+            "meals_per_initial_person_tick_exact": "1/20"
+          },
+          "first_closing_rng_divergence_by_stream": {
+            "attitude_rng": 2,
+            "conflict_rng": 2,
+            "reproductive_rng": 2,
+            "reproductive_role_rng": 2,
+            "reproductive_trait_rng": 2,
+            "resistance_rng": 2,
+            "rng": 2,
+            "social_trait_rng": 2,
+            "strategic_rng": 2,
+            "trait_rng": 2
+          },
+          "randomization_trace": [],
+          "arms": [
+            {
+              "exit_enabled": false,
+              "cohort": {
+                "initial_people": 30,
+                "surviving_initial_people": 13,
+                "dead_initial_people": 17,
+                "initial_person_ticks": 360,
+                "observed_initial_person_ticks": 310,
+                "initial_cohort_meals": 527,
+                "meals_per_initial_person_tick_exact": "527/360",
+                "meals_per_observed_initial_person_tick_exact": "17/10",
+                "survivor_selected_meals": 292,
+                "meals_per_survivor_selected_person_tick_exact": "73/39",
+                "entrant_meals": 350,
+                "entrant_observed_person_ticks": 214,
+                "living_entrants": 14
+              },
+              "committed_person_moves": 0,
+              "migration_food_cost": 0,
+              "observation_sha256": "da35df5fe41538425b5483339427a08fcdda3236d5ecf5b33ea45d58d5f1758e"
+            },
+            {
+              "exit_enabled": true,
+              "cohort": {
+                "initial_people": 30,
+                "surviving_initial_people": 13,
+                "dead_initial_people": 17,
+                "initial_person_ticks": 360,
+                "observed_initial_person_ticks": 324,
+                "initial_cohort_meals": 545,
+                "meals_per_initial_person_tick_exact": "109/72",
+                "meals_per_observed_initial_person_tick_exact": "545/324",
+                "survivor_selected_meals": 288,
+                "meals_per_survivor_selected_person_tick_exact": "24/13",
+                "entrant_meals": 337,
+                "entrant_observed_person_ticks": 220,
+                "living_entrants": 10
+              },
+              "committed_person_moves": 13,
+              "migration_food_cost": 11,
+              "observation_sha256": "ea2a88fd238a09f667c6b04768249d20995dd0dc8d1865df9ce767660ce662bb"
+            }
+          ]
+        },
+        "tick_stream_keyed": {
+          "common_pre_intervention_initial_state_sha256": "2d69a3726a51c4e667d0d0f5c03abf122caa16affc5b8fe046f1c913b1ba5448",
+          "common_initial_rng_sha256": "1cebfb554f95174f412f8d2ad7b326ad4c28f191a7d80b0c22b5886dc76f6635",
+          "right_minus_left": {
+            "surviving_initial_people": -5,
+            "initial_cohort_meals": -33,
+            "meals_per_initial_person_tick_exact": "-11/120"
+          },
+          "first_closing_rng_divergence_by_stream": {
+            "attitude_rng": 2,
+            "conflict_rng": 2,
+            "reproductive_rng": 2,
+            "reproductive_role_rng": 2,
+            "reproductive_trait_rng": 2,
+            "resistance_rng": 2,
+            "rng": 2,
+            "social_trait_rng": 2,
+            "strategic_rng": 5,
+            "trait_rng": 2
+          },
+          "randomization_trace": [
+            {
+              "tick": 1,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "1cbe1d67523f275eba3d75b000885f6dacd30ad5a45dbe0ab5980c5495820d32",
+                "conflict_rng": "ab3254af6d636636065b46889b7071f2cd0fb4fba8b97f2049efa59056c0778e",
+                "reproductive_rng": "45720f4fe8597ff99d3002804272538b10b6287c55c0c3ef379634f931c7be78",
+                "reproductive_role_rng": "538786e9d52e39ed36883617b4b9f0b3f9fc5786b59b9651c50d158855c27306",
+                "reproductive_trait_rng": "1ec78a19b8bcbb89a3a577f7e8e4d4f8215c2cbf66c57ef76cb903cf68cc2e70",
+                "resistance_rng": "507cf37d15a5a2e42ded503a37a3b41d9ce1d037b6f7b856fa148702ced52149",
+                "rng": "2d2c1d954de222f73ff90582bb48fa34187e30a5e0ab8b724d5ab7df3d0f4307",
+                "social_trait_rng": "1c9bb650d2af47b5a9c2c4d3597d8f5112bbeb21bdf4ee29bd4091e66129e139",
+                "strategic_rng": "b523b71f548c5ccfb3f5dee2153f5d89ec09915d9271dc47f1ea09e6241c3688",
+                "trait_rng": "ca7fd6c7093dbec0fb6fc670300e0a2001248d417918cdd7e1915e14f023b8f3"
+              }
+            },
+            {
+              "tick": 2,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "22b721862d48f50cc9866ed5dae2cb929ea0758e56fe917698479b498bf7144e",
+                "conflict_rng": "d8214c013169081d9232121aa1d92c1c7671781dc301c6aa9093b668c9740fd4",
+                "reproductive_rng": "ad017e812e96c4c09dbebd91207e341a7c0f060312829b1ae481dd14ef47f816",
+                "reproductive_role_rng": "763df60a1c66e8a0101586b4585c7aeb05844acf9645bb7984cb92a790371910",
+                "reproductive_trait_rng": "ad6fbe0f874370a9170a74b347d92f97862cc528d5e8347717548f0248a4db6f",
+                "resistance_rng": "73f6529a9041373b8e8498afcb6eceebdfbaf50dac0757647555c56e7fbabbcb",
+                "rng": "9e22b61a4bd473b1aee7e7ac4b09ad8eea2683c04f0e7e0a03351e6bb9c8a30f",
+                "social_trait_rng": "71baf9a57a6bf81192a4453977153014342820be38fa918b66534a9ed2bde246",
+                "strategic_rng": "547bed235f2483260fe759a17cb568ec7a48b64cdba66f44987b649cca9192d9",
+                "trait_rng": "cb707a9500ae27e0dd52a6e241ef8ec7fa72cafd9b0dbca5b9e9f756c8a0bb63"
+              }
+            },
+            {
+              "tick": 3,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "47c002bb75b3ceebce555bc61fef839cd76106fc77411278998d631e54dc04f5",
+                "conflict_rng": "95b343dc2b467abc333bfb7e499c101747edd75a48f571186e50e981275a8083",
+                "reproductive_rng": "fa395acb6cf58726a94c21c2b482df2ef6494b4c54113ce7fd43940bb36bdfdd",
+                "reproductive_role_rng": "f656776562fd70a80c2ec1168942fc2e1d891599f7cd2fe229da713ff4939c14",
+                "reproductive_trait_rng": "34ddfd536d6009d441d7b73698601defcc0e8da32f0052ce66f7f592920e91fe",
+                "resistance_rng": "1426690d5f22b3da403ec8bdfa91865723105ba916495299a6249d9ade53f1d1",
+                "rng": "f600182417cdb65ef0fc28e1ad87052304ac98a3a63a95e3ea9f9363c3242010",
+                "social_trait_rng": "6c0110d6dd064cf8b14e515be013fcc69955e18898400578b19b41615be85671",
+                "strategic_rng": "5b00ed2d1b61af347dc630c2691d8e190d12ec8a09974a59cf6ad6d6493b30b1",
+                "trait_rng": "48fca8ea7317310ca9f1ff58d5963f4abf7f6b88d515aa81ef5ed2f6259c396a"
+              }
+            },
+            {
+              "tick": 4,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "a124fbfc4696399cc86c98d2374fd2a749839ed29d171f80510ac244e5e6b9d1",
+                "conflict_rng": "af83d9c8d0ada01832023c9ebd779711e61dfd875c3ac5f9be0c3e08e094ba1a",
+                "reproductive_rng": "435379a3e25b63d0ba5db4d1838eeb6b7e1313ab7f3ebda993939843c54ef177",
+                "reproductive_role_rng": "9d31b26ee1aa74a3242fd4d5c64461aaee649d49034a8daab323b3d5ccefafb0",
+                "reproductive_trait_rng": "e67e10056629dee6a7a1fba083a6e038ecfc47d2524840ac387644d256421284",
+                "resistance_rng": "27f5b5f182cdf996e13ee02b36cd4e4015f7224dfcc13bcbe04356ffe20133fb",
+                "rng": "ccf04947ec503bececd2269472d2a0ab763ff6003d30e26be8fb7f7ea7f4654a",
+                "social_trait_rng": "bbee6e30428d36afe0d25a3438122e4d12c8a4e3697dfe60d3f451c8457e38df",
+                "strategic_rng": "db90735c90f2c5e250697097ea5c8427ecf6e50753aab67a012471bae270aaa7",
+                "trait_rng": "411e576e866a6c765c50ca773c74dde507da3fd5e0d3571e6a549cf85a6d9706"
+              }
+            },
+            {
+              "tick": 5,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "e26c51ce5728f2f74d51b499f6c729303ed064818848b85f7f393d460e827d1b",
+                "conflict_rng": "8cff0a279be517b364f9783d274a7d47b260086e3ed581a14fe832ad581a5354",
+                "reproductive_rng": "a8e119483f4d249cd4708c98524eb4e94a00c39f7b0d5115865f83d97bc1f361",
+                "reproductive_role_rng": "752c9389431419f34f74ac188d3183170cbc13661a65560e40200f4991532792",
+                "reproductive_trait_rng": "a5c6f33816fb36fafcbdc629dff7178d16ab77af9ef435c2e4f19a03b41c98c2",
+                "resistance_rng": "a25ee016beca8ad3940a69d23f45cd095bc024518170237ba276c8206b053eec",
+                "rng": "ae07d6385574be27b858fc555c8258e16750fc01b40df691075514e3b3651fd1",
+                "social_trait_rng": "f21f77cae8dc84e07947911c1e78ce71b82c47f0e330f86db4e67cce95e2da77",
+                "strategic_rng": "d8c60e0f83462e56666c8f20ecd412f0a108f2d4a37e45cf70f54852c412ffb8",
+                "trait_rng": "8a13dc578c01b8f55d75a91080954e23180272aad2af6059a339fb519b2af94f"
+              }
+            },
+            {
+              "tick": 6,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "17dfdd0bc078749d55659285bcbafad4302f13814306ddb724a606b723cd107e",
+                "conflict_rng": "cc44c9b9c3a2bc83732a34f1abf152e56114bd131af84e8590ef34f94a67cdb1",
+                "reproductive_rng": "1c985d9241569f41f6838759baf9529e36611bc7a3aa2cea802045d11c6e62ba",
+                "reproductive_role_rng": "f0abc683867919f0caf1f53757e41329c2b8284d468ff812ec23628dcdb9a195",
+                "reproductive_trait_rng": "6ffa2d5f6e9c3018aac5efde2c2d428bf9441762100023e19a88ec793abd6e77",
+                "resistance_rng": "01c04eeb197f1a1d44d2e314f29abe474ed26a5dcffc5e466ebb95597fddec3d",
+                "rng": "a077c345879049cbd96c4ca64dfb8ead561c4093724659d12aafd7a39011e9a7",
+                "social_trait_rng": "093be4ed3721caa9986426582a00aa8257dde1e2b51b296f43098a13b24be8b0",
+                "strategic_rng": "0f47fcb5c8f97ae008e0b51a07f90ab652cb2def3c6b6e0fd65ba1eba0e8dd03",
+                "trait_rng": "d009a0fdc0412189f31ab82a2782630130c0e3425ea5a1c4e3a55563836d27fa"
+              }
+            },
+            {
+              "tick": 7,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "070916e698556a3e29e0a0380bd95a2fc81d6f6c02243701fe1dc1984a0251af",
+                "conflict_rng": "a3545ae0cbd7e80fa8bd1ec6a11747b08481c43fca8b46a897687057e4d926bc",
+                "reproductive_rng": "990799a8a2356cd9cdd3d718a814b2f7b2398a6c0859d33aa6b0612420044083",
+                "reproductive_role_rng": "d0035798c5c87e1748571a096b4333d4c8051908860713cb1d244fbaf64b188f",
+                "reproductive_trait_rng": "2ebe2bcc3b77653bffe0c25d916479e8afd4cf90c3311260f1862b747fea6794",
+                "resistance_rng": "9412c245f0453820ae6a5c56e2a4c93027b41eb79747d52dbd4eeef94cc6cc7e",
+                "rng": "a87f493886c536d4daedec22491a174bfa4777f43773c7405e18302531469ef8",
+                "social_trait_rng": "02d78c04f438548a40bf339daa6f0d2166fd5f24c79c6f495f0ed541a86e55ad",
+                "strategic_rng": "8bfa072aabcc76f38fb5e19d7dcb5188afad4402a513588fc9c1ce1c12133553",
+                "trait_rng": "088af15dc2c326dba596abd02ba050dcdbab645adad956549721cff96617f76e"
+              }
+            },
+            {
+              "tick": 8,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "6f0feca0205f1b8b2f31e693f1a8f9ff7c14631e01f233f133d2681f1bdaf4f6",
+                "conflict_rng": "43c5cc869881693c948d90f6b71e84ff39568806643116561830dfd565e25ea3",
+                "reproductive_rng": "16ce2a8be2297b337305bc85ff52ce13fd860189bf498edbb999ad073354bb65",
+                "reproductive_role_rng": "3a2131a97d6393861296b1aff714917b3ff0422c539fce2f952cb587f4b0d2f6",
+                "reproductive_trait_rng": "604452d51431d9051ca04abc4b17fde150fc5236a02163f401bef2016dc01162",
+                "resistance_rng": "a7115c832c297987a24663ebcacda4140f3214564726cff17cd8ce87e6c26b51",
+                "rng": "24df6b04eef8775c94220798b4b77e4a7b92e0d008bbd5713dc488403cb5508e",
+                "social_trait_rng": "5e46cd86f4396cd06b11243e0a5ac6780169b76138129b63becd7ba807bcabca",
+                "strategic_rng": "f539c5aaf5b04fcb5d3475895ac2955aa8a7a3ec32d4a6f80da30bb4715db2cc",
+                "trait_rng": "5162dcd0b9baf9c4eea7b36ece624febc1caeb8a51388b67c6431ffd0c78fcc1"
+              }
+            },
+            {
+              "tick": 9,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "d9c27cd8d760671e7143df1a1eafa07d0a7b4602942fb55941639e1cb01137cb",
+                "conflict_rng": "cd82669fe78075c14bd17c50e232e2e9573f0b929b516b37aa37ea7adabedb4f",
+                "reproductive_rng": "4182f69b13088fba68aa01d8cc01dfb1c0aa429ef8ebcd92a2844b4bf128d970",
+                "reproductive_role_rng": "f030c616fec54a0daced0973364cb752ccedd8765e1bfc03ca7d4518d33b72c4",
+                "reproductive_trait_rng": "edb5712a09f8dd49f0995c1d01e04cef7644e08c9d91e45bb18aee2ff5719d08",
+                "resistance_rng": "a7245a25dd153596968b1cff209e180889359d3feabd81a258eb5a668baca09d",
+                "rng": "34116e84441ae9840c6c620e36484c0bca8662667d3f2d0127514dd106476fc1",
+                "social_trait_rng": "c381223dea1ed41bd4a734292b3bd34f6a457000266b55a521bf0d50b9508be4",
+                "strategic_rng": "22e7b18a0c73c1e8d6e1727d76d75d24bf0a3b9ea19b1b54b28a76035c6077d5",
+                "trait_rng": "3d37e78b02b80d178ec44ac272675aaef56fc73a329c9dd6ed835d9c185353e8"
+              }
+            },
+            {
+              "tick": 10,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "738ae65e0e2707abc4a5a8b85da6a5fd2648393440135976d340d107801e6120",
+                "conflict_rng": "51d55f94fba3da9a022d4df4669acb18f5227240d55793b2b4fb215477c7d615",
+                "reproductive_rng": "6edca4fff743a36ac3adda3786c710668442ec8167e2bb8f78139402ed94b0dc",
+                "reproductive_role_rng": "1ba4bb04d8abb37567dec1ab99868480a7a564e71a0c0c861488989e4c849189",
+                "reproductive_trait_rng": "5fe62071b5acebee21a0ef43c9e278a1049f603538ac3b84b00b3f6d1729bfa5",
+                "resistance_rng": "e383065c3bb50fa32b32cf0fc07f4ac0c23e91a01dd99548082eae915932ac77",
+                "rng": "6d39a081f318659802bac8517d4259a9a0efaecf3e15081bd6be0814ad2aeab2",
+                "social_trait_rng": "4d6b0d723c112af915c4e5015149eb19c7a7e9b3a9fd2e0b0d0cc6d0fc000697",
+                "strategic_rng": "3dc62a24758c56cf96f1fc865a9eb181454636d277c689b0ec998ea407140285",
+                "trait_rng": "99e02e980c264f413c73e9354866857a1a83f0e3f8f41da46f979bef05e01cf3"
+              }
+            },
+            {
+              "tick": 11,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "544c3739b7c6d32dc2ffaabef70e0ddb3cf36ab73e53e067189687bfedf6440e",
+                "conflict_rng": "5370b7f6d5f7feb704178a00f141f8a184be03f5307406edf1f5b33c8a2ca5a8",
+                "reproductive_rng": "aae299b62e60d66424ed7af0e6432e5ef3d3af1e68f516d350b99e66a719cd74",
+                "reproductive_role_rng": "cde492914cd663cbef90a98310ba085b5748fe8fc5d18dca92b7bf6da6028228",
+                "reproductive_trait_rng": "4de8d78de128c693c3f00f8f3c098e697336ebfa52b8470315250570d5df7682",
+                "resistance_rng": "d19a420514ed41cf2867124d81e9ab8c37e3fdf6a5d076e0e813e1dfac46778d",
+                "rng": "f56a86a28d333db19802f7d0a8fa28598913de60ac6f650af17f97fbeb3b9e46",
+                "social_trait_rng": "60c6dc1e2919a0508cea1923a4a618547a661a5a2ac35a0f8601cce8eec1e80f",
+                "strategic_rng": "895a34dafd95e05741687f35c99ffda4c6aa90493df1b770fc77383f4e880687",
+                "trait_rng": "3d40ef99628b75825a0d42aa08efe08e78d9d0f1d86aa7f29e286139f85e185e"
+              }
+            },
+            {
+              "tick": 12,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "432c3a47753e50ed9ebe3d36b9a521ecf2e086be3f9d550a588801476d7abf0f",
+                "conflict_rng": "29e015594e028076bd3f068c69335906f1fd0fe10ecb35691b867c6fbe375115",
+                "reproductive_rng": "257422c2177b4b2725c76d4180ea750c0d833ad7b2fd743af32d53f3d9271296",
+                "reproductive_role_rng": "d52ff19500012b7ef558fbdcdfe61fc1d0232667873b4e71a9fbdbfee68b5f50",
+                "reproductive_trait_rng": "f8fd19d40c6c9abe7e260d194df23bca9665eb70c4be6772797951eb5b50821d",
+                "resistance_rng": "05cf56b26a33dc17bafe74c2532d31e973c347e239885372da051c4aebf4ed4d",
+                "rng": "18adf449086d421b8336e667a1cfe795af8c0692c5977d7aaf11690885a3104c",
+                "social_trait_rng": "8938b1bdba108f7d0e86189f17a02c3c430e02e65c7bf9fb562d878a34c1ffbc",
+                "strategic_rng": "adfaa6d102aee73b482e5930a2c328fce9b543164942c275b3d1a79a4db7ac51",
+                "trait_rng": "38ac9ce5b1dafc3dd4e744c0fbbf47f68a06875880fc532132da0dfc6ebc5afb"
+              }
+            }
+          ],
+          "arms": [
+            {
+              "exit_enabled": false,
+              "cohort": {
+                "initial_people": 30,
+                "surviving_initial_people": 17,
+                "dead_initial_people": 13,
+                "initial_person_ticks": 360,
+                "observed_initial_person_ticks": 314,
+                "initial_cohort_meals": 526,
+                "meals_per_initial_person_tick_exact": "263/180",
+                "meals_per_observed_initial_person_tick_exact": "263/157",
+                "survivor_selected_meals": 375,
+                "meals_per_survivor_selected_person_tick_exact": "125/68",
+                "entrant_meals": 327,
+                "entrant_observed_person_ticks": 232,
+                "living_entrants": 15
+              },
+              "committed_person_moves": 0,
+              "migration_food_cost": 0,
+              "observation_sha256": "c5cf7dd6457e87deedb797f63457bcadb1400919bc638bc3fdfdce0645abf680"
+            },
+            {
+              "exit_enabled": true,
+              "cohort": {
+                "initial_people": 30,
+                "surviving_initial_people": 12,
+                "dead_initial_people": 18,
+                "initial_person_ticks": 360,
+                "observed_initial_person_ticks": 299,
+                "initial_cohort_meals": 493,
+                "meals_per_initial_person_tick_exact": "493/360",
+                "meals_per_observed_initial_person_tick_exact": "493/299",
+                "survivor_selected_meals": 266,
+                "meals_per_survivor_selected_person_tick_exact": "133/72",
+                "entrant_meals": 216,
+                "entrant_observed_person_ticks": 152,
+                "living_entrants": 10
+              },
+              "committed_person_moves": 15,
+              "migration_food_cost": 13,
+              "observation_sha256": "00534f5ec2ba5e2eee2756206c94aab3520379adc481708e158e3b2df3f71ed2"
+            }
+          ]
+        }
+      },
+      "keyed_minus_continuous_exit_effect": {
+        "surviving_initial_people": -5,
+        "initial_cohort_meals": -51
+      }
+    },
+    {
+      "environment": "abundant",
+      "seed": 2,
+      "protocols": {
+        "continuous": {
+          "common_pre_intervention_initial_state_sha256": "a1b423526cbe50c662950a90dcf7674a3be44dbe3581e418681a53b2b940c22b",
+          "common_initial_rng_sha256": "a926026643a396742c6bbbc66e7890071fa47a88dabf212ae530235ee9c64216",
+          "right_minus_left": {
+            "surviving_initial_people": -5,
+            "initial_cohort_meals": -92,
+            "meals_per_initial_person_tick_exact": "-23/90"
+          },
+          "first_closing_rng_divergence_by_stream": {
+            "attitude_rng": 2,
+            "conflict_rng": 2,
+            "reproductive_rng": 2,
+            "reproductive_role_rng": 2,
+            "reproductive_trait_rng": 2,
+            "resistance_rng": 2,
+            "rng": 2,
+            "social_trait_rng": 2,
+            "strategic_rng": 2,
+            "trait_rng": 2
+          },
+          "randomization_trace": [],
+          "arms": [
+            {
+              "exit_enabled": false,
+              "cohort": {
+                "initial_people": 30,
+                "surviving_initial_people": 18,
+                "dead_initial_people": 12,
+                "initial_person_ticks": 360,
+                "observed_initial_person_ticks": 331,
+                "initial_cohort_meals": 585,
+                "meals_per_initial_person_tick_exact": "13/8",
+                "meals_per_observed_initial_person_tick_exact": "585/331",
+                "survivor_selected_meals": 414,
+                "meals_per_survivor_selected_person_tick_exact": "23/12",
+                "entrant_meals": 457,
+                "entrant_observed_person_ticks": 243,
+                "living_entrants": 25
+              },
+              "committed_person_moves": 0,
+              "migration_food_cost": 0,
+              "observation_sha256": "27132980bd4cf7acc2bc9b8884a656b2ca2e34e20512a9b7b63f6a7d98344c36"
+            },
+            {
+              "exit_enabled": true,
+              "cohort": {
+                "initial_people": 30,
+                "surviving_initial_people": 13,
+                "dead_initial_people": 17,
+                "initial_person_ticks": 360,
+                "observed_initial_person_ticks": 309,
+                "initial_cohort_meals": 493,
+                "meals_per_initial_person_tick_exact": "493/360",
+                "meals_per_observed_initial_person_tick_exact": "493/309",
+                "survivor_selected_meals": 280,
+                "meals_per_survivor_selected_person_tick_exact": "70/39",
+                "entrant_meals": 194,
+                "entrant_observed_person_ticks": 140,
+                "living_entrants": 9
+              },
+              "committed_person_moves": 16,
+              "migration_food_cost": 12,
+              "observation_sha256": "d5a16c73126be7d4b83473a9401f646a043a58a8cdba1a8dd88e763bad65f9f1"
+            }
+          ]
+        },
+        "tick_stream_keyed": {
+          "common_pre_intervention_initial_state_sha256": "a1b423526cbe50c662950a90dcf7674a3be44dbe3581e418681a53b2b940c22b",
+          "common_initial_rng_sha256": "a926026643a396742c6bbbc66e7890071fa47a88dabf212ae530235ee9c64216",
+          "right_minus_left": {
+            "surviving_initial_people": 2,
+            "initial_cohort_meals": -36,
+            "meals_per_initial_person_tick_exact": "-1/10"
+          },
+          "first_closing_rng_divergence_by_stream": {
+            "attitude_rng": 2,
+            "conflict_rng": 2,
+            "reproductive_rng": 2,
+            "reproductive_role_rng": 4,
+            "reproductive_trait_rng": 4,
+            "resistance_rng": 2,
+            "rng": 2,
+            "social_trait_rng": 4,
+            "strategic_rng": 2,
+            "trait_rng": 4
+          },
+          "randomization_trace": [
+            {
+              "tick": 1,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "0bdae8b6cca1da77a5fcf6ecff89915dfa656ecb1dfb7e8aa7f21d008eb7cbc3",
+                "conflict_rng": "a3f321a7ef7643937cb33fbde09fb03c462a2c4a18bebd6ece1fabc7ea6a8287",
+                "reproductive_rng": "6daf7e9ad84ebe13eb7e18b154d128dd514d7d381d8d58452958b9f139374af1",
+                "reproductive_role_rng": "6906d38c2a371dfc90f84266d62b3de125b438b5d2b4a72b1b10bf7f31ceeed6",
+                "reproductive_trait_rng": "5b8a96899b68fc0ab37269f431989fc1f9c16c46e1cd895effbb772d60af9378",
+                "resistance_rng": "d8d25f819bf6e5b124cc9a9b269df293d7fbd62e60bdef1f6eaaf1e026c80d16",
+                "rng": "22d10a60e39a37d4b8af14962f7980b0a4ba01bd447e05e6dfbfb15e9faba3d1",
+                "social_trait_rng": "861eb355feb92200ffa811f0f39a0997c87b6e1b41fafeb7ae93cebcc122aa6d",
+                "strategic_rng": "d582ca90b9d846475fac3e1606452c4ac1c9e279bb94c2d38235891439ac4270",
+                "trait_rng": "c0f8ac3700fd79e9981909518d389dc1ccc7fa4ed5a068471e3c4d4acb47f350"
+              }
+            },
+            {
+              "tick": 2,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "ba9d4f925bfc6ce1a46f5a3c97fca5723f17f616b772a760d58b261373281a05",
+                "conflict_rng": "7a302e94c6a934a31cf7ee7deb67c5a94188e7088dfe99ede48bb947d04c9cc1",
+                "reproductive_rng": "4e390b31b230064bd39fed8d740b2ee5ee4aee339b22b1e52b0bd70d72a4fd21",
+                "reproductive_role_rng": "69f4524a16481de4cea183fb8d80eef4b3ccb735c70e81b77fe67f6defd20c28",
+                "reproductive_trait_rng": "2416c816e2a4f21a150be52e7cda88cc6d92414107b57dcc3aa47e21006fb07d",
+                "resistance_rng": "8101a7ae0ea0b4ce89336b67b65d7237215513ef3df56fc0f06962209dcb84bd",
+                "rng": "c771deb82dbc36f250068b7a4bfb657760a217c2a6deb5183bb9fdd3c101b622",
+                "social_trait_rng": "e1322cd2ba654197f2aec5232c5968a454b8295e1f9aa1cab99743cb4636c2ca",
+                "strategic_rng": "56d16d78fcc569d3abcd7d885063c11be13965c1a59309eda10e38e81f99e93c",
+                "trait_rng": "05e254fa4dd55f53d682db963faec98635c7a0b44167ea5d53e20d5e37a2cf49"
+              }
+            },
+            {
+              "tick": 3,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "58d35df14a4164b87a9b423410eb579f91aa5694051ca7aa685a5915470e791a",
+                "conflict_rng": "f67016c11f00e99a7d6ea84b38cf503a59052f0b6ddf43d78b373847c393a729",
+                "reproductive_rng": "07c8b93fa8de701b044abf3f1f344c184565b7e67e95b2512f6f383f47952ccd",
+                "reproductive_role_rng": "6bbbe45e8a38106997020fc1e0a3f714ee81a9d8e45159214c82c895bda67803",
+                "reproductive_trait_rng": "f151541f3289f76ee6445f363c4a593d30f0af1b82ad1613a4d58c7a825348ab",
+                "resistance_rng": "2c94da85e6938376e89ea1a447744a57955ad96c3856beb0c056b018f258cf95",
+                "rng": "dc19badcb2eb177fbcb3e568c7c440688d868b9d18555a484e1b04e3f258aec9",
+                "social_trait_rng": "b96b2c40df4ef5ac47438f888607f486825062eb1316ab77f1d015c2b41e78b9",
+                "strategic_rng": "4c49154b8f3a3ac2c279b7dafa4f9af70e47ec2a8fcdfb776ccff315d2878e99",
+                "trait_rng": "1e33faf4701f1aae4053b35b57ecb13b23455b8f92ae082ac53246e8481293a1"
+              }
+            },
+            {
+              "tick": 4,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "736cc7d17014c37b52a7e5c855165bc140ce29b0e4b9e9c4ee152d002719baae",
+                "conflict_rng": "a6581fc1d0dc66bd25ad076fade8253fd64c1e34aa926117cf45a9aa43a0b878",
+                "reproductive_rng": "8977f8cac8f0c6d09a79f3271ae88bbce7fc3f64f40e4b86a66be0c121a69639",
+                "reproductive_role_rng": "0fd4f3ce265380df4c33a6c283e0463a687edaebf4aa2cca8c653494069e5528",
+                "reproductive_trait_rng": "441d9ae1ca52f4a4e108b02cbaf5e95074a35092dfacc175c23a2e583df01f21",
+                "resistance_rng": "e98094dbb70529e25f16c1bc2635aa26dd5c46f59fb2c0f6d8e90d223ffceefc",
+                "rng": "a48ddae680eb8bd29d3e553daab0d78424cc0fac136fa8450c912f89dca37d31",
+                "social_trait_rng": "eee88571cfe64ce73c536eb27bc62195dd62b60c78731c6daffa2116d60957e8",
+                "strategic_rng": "c21e1d9abe7cafecae886c92dd424f6b67814ced36b7fc008edcb8465d0c4a50",
+                "trait_rng": "119575684f9d5c164aab766bfbd2092b971867d8e71b2f5c743c13bfe5f17226"
+              }
+            },
+            {
+              "tick": 5,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "a56aa597cbe9ff5baa789c9e73dda683542a787ef2baeb0b73800fc7642c578e",
+                "conflict_rng": "9ed5decfa2ebcea8beb2792c7cd6ac69cdc93e7ba41cfb5af04bf28ab37b104c",
+                "reproductive_rng": "5b96ce791517f6152a66b60166b8e8cc441d3378ccd2c9a12387e047e6638859",
+                "reproductive_role_rng": "bf194b19a1fc6ebf3e47713170dbdb776a80778a3a05c85a3dd29db1883ad681",
+                "reproductive_trait_rng": "7c6b1d5a55f62768c9144b5d0d744843701ea57bd56c72edc2d29f3601de4190",
+                "resistance_rng": "0c808ef925430e3f3aeaffc36a472facc78163d595de8b85f3718c0025f8e1a2",
+                "rng": "e07e0292e91fd1834d3cecdccf3bf323da8de4f266d53607c2005ae5481c4004",
+                "social_trait_rng": "73f3d8bf0fd2863ffcefbefe2348944f9653fe9dcfd71874064564b689de7909",
+                "strategic_rng": "fa4d8b1f447481abcf238b4a390d0e271566de2390417a386dddfec0b1837c6f",
+                "trait_rng": "e136c068e39763fe6b6ba62360c79005f9e3e2171b79d110f2663276c76489d7"
+              }
+            },
+            {
+              "tick": 6,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "a5e99f8c6fc007cf58599b65b7985775c84d1adbbe42fbef19f894d25250d05c",
+                "conflict_rng": "d2d62496d909ad99b64267ae29e55ca6e98b9ad71e9dd4ea8f1dca48ea0b4a37",
+                "reproductive_rng": "6bf131f3d2306d0bda276c35eef495c268151a28843424ca69520e54acd17431",
+                "reproductive_role_rng": "e834e421d2a52151216171f5f21422f55db4c629142d2858f9701078c4032428",
+                "reproductive_trait_rng": "8edc57228096f2d5918ca906160aee23f560a1a10894ee7870fbe49d21434861",
+                "resistance_rng": "29ad8cbe557b833507a5700401dd4bbc5bb752336342482dc66a84e15c65bcb8",
+                "rng": "fed962828aa19c6805819b7ba313d30e6c28b21fb23898564803d21cce102b81",
+                "social_trait_rng": "ad57dfc02fdacfdf917f3f32f40c2ba071afed733490b9eb381f49a6ba02f9ca",
+                "strategic_rng": "ead74ffcb0ead54ba5f0dab2448f0c67cc942d0a167c9f438292fd49a7d2bf1b",
+                "trait_rng": "0ea3857977d3fce7a0b6e53586f1f5c01615af4bc6299d5b42298542c519ae75"
+              }
+            },
+            {
+              "tick": 7,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "a531c54df3a1275ff7d418aee07a9dcfd917fc97136a398645b1a1160c935186",
+                "conflict_rng": "1e4ea58892d920d4a8816039f13c405b81446e3decad7451f8d466d7433ef314",
+                "reproductive_rng": "ef8ff7220e380d2012dfaecce568eaa064174100b083f5d3dc6e47839af88975",
+                "reproductive_role_rng": "7723d53a570287b8dc3334bb1d42aaff800947c4a155cb5ce18f41af5890ca96",
+                "reproductive_trait_rng": "aae9ce67d32d3933a999509b80aec047d7ad2bb53b83e612ee6ae1d93273346b",
+                "resistance_rng": "da07951cc7356a9b7d24ef43f7b5d264bea248672f765dcaca12f39928f2a630",
+                "rng": "5a184ef985a58b2ae5956b7ec0194a393548aca87524c986d8a8ec9e463a7a77",
+                "social_trait_rng": "b74f975cf797979873409bb148d6b1f70cf8a1897b57eb4b140b2657641e2b03",
+                "strategic_rng": "b9fa5a72db0ed941abfd71ae025f3b519fec1d77031f9df3739c1c98349e58c6",
+                "trait_rng": "77856a63f62e0b5cf7a7b0161e74d80309a9181fe9897fa1a86330ec3cca9fb0"
+              }
+            },
+            {
+              "tick": 8,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "c2d6242b3376314153fe9e9a1444f01801b5013fbdb2f063a4356958273c4906",
+                "conflict_rng": "0ca276184cb2a5e0c17313eff65bd14ccaee17617826633af0b19c0d52d13e13",
+                "reproductive_rng": "550830733b6ea066ca89efca5e11c6769a902482a59f7d6c23653ac2be9e908a",
+                "reproductive_role_rng": "f1f451bf08d14b751e5cb403c47600afaf7164254e6e9ce0ac994a9667516d0b",
+                "reproductive_trait_rng": "fcd703f61c1fc6e7b4de54b033a5259ae6dc67fa891d38147840e77d4b713837",
+                "resistance_rng": "f2ba5cc6db377d0a3ed7e780533b130cc0b6600c75ed42aa812566e55d5746c2",
+                "rng": "1421f6aa366ed0372ea63f343474218e8b58046110ec879fb9dead6d13a84154",
+                "social_trait_rng": "dd83bfa697bb48806bba441f04ad1a3819d0e2ee3a2373f05473e51b947fb7ce",
+                "strategic_rng": "dcf3c34b31f439c55d8d62e5252de93069ffda6ad97f35900a7977e8a0da4230",
+                "trait_rng": "db85b068de1fbf888e983abfab34a95ce9ba31338fd79fe9e6449051737f864a"
+              }
+            },
+            {
+              "tick": 9,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "076b674b45bce86b1a0eb4e8eb9c3d7873e4906c28fc1a6b6b672d6c9c981479",
+                "conflict_rng": "4f784d6ffe09e4e97e7603d3812ee0e5712fad5fc6987a2d422ad57cb8e00626",
+                "reproductive_rng": "c40ee1bb16bef5cf04484f972ef10377f37a39f71499881abac68473639472fb",
+                "reproductive_role_rng": "2810266193f79a4806f62de4878c5cec5cee406bd5b6dd3238158052be88d24e",
+                "reproductive_trait_rng": "45ca5168f203e5f532874ba285471e0c1d78fa578540248ca43ad85a910050e9",
+                "resistance_rng": "e2c76ad751feea42240a8feb74efd1fa51c908570353b7d7ed12923b74d22c82",
+                "rng": "76ffd8f3c1386a3ba7ba032e00569e6c0d2a3072441120aa386d8824a7c1bec3",
+                "social_trait_rng": "355ca9ca224918d4f1b2db02baadcd3c285c341a102ae03c521df99e794c7589",
+                "strategic_rng": "00735b1b83bedda864d1d23563b915499bd8bc01a7a3c3d42addf3fb12a36363",
+                "trait_rng": "d2a2b62cabbec49f7c544c53f026c858b3c26999edc4bb6ce9c8ff6227ff36ac"
+              }
+            },
+            {
+              "tick": 10,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "3b27f124a5c2a31f177c6f70687315ca04122e06c6fcddd606888ca9078125d8",
+                "conflict_rng": "9e5994e6a9f2c8be7419481b86900153b9f6a07b4bb48bc8f7bf1b84f6d7e8a3",
+                "reproductive_rng": "1ad6436228a1dabb55069bda085ac217ba6f357c89145f6c10b62f5763bc5d81",
+                "reproductive_role_rng": "8e0c292370218677a4216c73e8efa4db0b6cedab3ffdd81ede144c53eeb85fc7",
+                "reproductive_trait_rng": "50200749be31558a51258493321679d62d8d68909dfd3a90d2e21ef738dc0ff5",
+                "resistance_rng": "3712581eb0ebb20d1f68bb2821183a86a371ae0c267374802e50238607c7b3bc",
+                "rng": "1199236bff3f57c6dfbd12ca9889297f6e3035e2d6b70f2cebe92947dc30f169",
+                "social_trait_rng": "15904b165b731cd64ae68d2e9be5baca5049b6e177a0c09cbac79c39f87bb3bf",
+                "strategic_rng": "3f3e46d3159ee3ef3779e99601b5517af797a93b43bb93b22687a3438f6ec1cc",
+                "trait_rng": "9af951065b680298cb2efaed2a9aec6e6ea027b3f3c6009061478aa568a3d182"
+              }
+            },
+            {
+              "tick": 11,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "a9e70631b5221bd5a34bce5da5bfe6cd2c1d1033c3f14ad117349bdd961c16c4",
+                "conflict_rng": "58ff10116f062dc54f3487eb0de965113064593348c249684a044ba79c6db5ec",
+                "reproductive_rng": "5e469f3bebb6d7a07bb0f87fb1bc26e5c1f54598f843fdb3344402b0adff5693",
+                "reproductive_role_rng": "ae5107e84e4b17bacb6d0fb86f2846113edb9ed0178ee9f70165da9d91cbb590",
+                "reproductive_trait_rng": "b91dc6e8f9d955937de440129665502ab3fe8de8f4410cd2a525e9b893a27718",
+                "resistance_rng": "2f6fa8abc522e6b27ec370f8579aca8c68177d4767ded027b73d6d36baa36f31",
+                "rng": "73ecbe6613dedd9f141d6b3cada69a706bfeca44b369fec9b7b09e7227e6f366",
+                "social_trait_rng": "c6c46a856f5b7bcd8b4eb7ba5cf408a69e60da752c07270c8789364023eaed89",
+                "strategic_rng": "6aafbaf29137e2f97cbfb81c574d9c3c4a09411aa76ef4106a95af1fd55db7a8",
+                "trait_rng": "535635a18455006080649966a58a2580448e7f2ac2f9654ac62057f757775142"
+              }
+            },
+            {
+              "tick": 12,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "bdf9d71d271fac926956fd560aa63b28b06f20313525fb89e0cb966887fb17c3",
+                "conflict_rng": "10be819553d62d58ce42b067732a5af78db5b20da555cb2d064ec79a4860ecd7",
+                "reproductive_rng": "d4727d436efe270603aad753f3b76d4ca4c1096932d5408a4182d6fcc0afe082",
+                "reproductive_role_rng": "a2da9023ad8110ba585b61af60124ce754e95807dea1cc6a1e479b6c1fab10e8",
+                "reproductive_trait_rng": "6baa745afa11b091f4dcf6b4e94816c098fd326374f524626890eac6b2ff71f4",
+                "resistance_rng": "e0deac0129e9c50cd276e133b2df3233056c4107895e93bb7ae83a0222892d99",
+                "rng": "beb5143e5d8545c92cbdcdc2ff2bb70f2b526f62acea67a828f6cda07bed659d",
+                "social_trait_rng": "7d21361afb6d968c4b33c0c1b1112482ca2aed82ef05159a37d10ac1fd91b5b5",
+                "strategic_rng": "060e203f27ddfa5d96bdd54798f16b96fbbbf0f208118614496a6ba5d8bc3f10",
+                "trait_rng": "42b400d289b725cd01b073d42d9655c6530a0c7264bb4ed8b0b3faf08c15c85b"
+              }
+            }
+          ],
+          "arms": [
+            {
+              "exit_enabled": false,
+              "cohort": {
+                "initial_people": 30,
+                "surviving_initial_people": 20,
+                "dead_initial_people": 10,
+                "initial_person_ticks": 360,
+                "observed_initial_person_ticks": 336,
+                "initial_cohort_meals": 596,
+                "meals_per_initial_person_tick_exact": "149/90",
+                "meals_per_observed_initial_person_tick_exact": "149/84",
+                "survivor_selected_meals": 453,
+                "meals_per_survivor_selected_person_tick_exact": "151/80",
+                "entrant_meals": 408,
+                "entrant_observed_person_ticks": 232,
+                "living_entrants": 22
+              },
+              "committed_person_moves": 0,
+              "migration_food_cost": 0,
+              "observation_sha256": "517ddd22d998ab25584b86263f20132a4222bd8ff3459153507167d0ea27f3c7"
+            },
+            {
+              "exit_enabled": true,
+              "cohort": {
+                "initial_people": 30,
+                "surviving_initial_people": 22,
+                "dead_initial_people": 8,
+                "initial_person_ticks": 360,
+                "observed_initial_person_ticks": 326,
+                "initial_cohort_meals": 560,
+                "meals_per_initial_person_tick_exact": "14/9",
+                "meals_per_observed_initial_person_tick_exact": "280/163",
+                "survivor_selected_meals": 472,
+                "meals_per_survivor_selected_person_tick_exact": "59/33",
+                "entrant_meals": 280,
+                "entrant_observed_person_ticks": 195,
+                "living_entrants": 10
+              },
+              "committed_person_moves": 10,
+              "migration_food_cost": 10,
+              "observation_sha256": "f26081cbfe6e5797a1fa8eb6fc2b25c57247b81be27d83eac5dc0a0440b78380"
+            }
+          ]
+        }
+      },
+      "keyed_minus_continuous_exit_effect": {
+        "surviving_initial_people": 7,
+        "initial_cohort_meals": 56
+      }
+    },
+    {
+      "environment": "abundant",
+      "seed": 3,
+      "protocols": {
+        "continuous": {
+          "common_pre_intervention_initial_state_sha256": "b1e4c2cac1a1334c0b7c04659ce8729b552679d49460c9a5193a137aaa802318",
+          "common_initial_rng_sha256": "59fb895d3d132f3808fad150e1632d61acb9f801805b80899244084da06207cf",
+          "right_minus_left": {
+            "surviving_initial_people": 4,
+            "initial_cohort_meals": 120,
+            "meals_per_initial_person_tick_exact": "1/3"
+          },
+          "first_closing_rng_divergence_by_stream": {
+            "attitude_rng": 2,
+            "conflict_rng": 2,
+            "reproductive_rng": 2,
+            "reproductive_role_rng": 2,
+            "reproductive_trait_rng": 2,
+            "resistance_rng": 2,
+            "rng": 2,
+            "social_trait_rng": 2,
+            "strategic_rng": 2,
+            "trait_rng": 2
+          },
+          "randomization_trace": [],
+          "arms": [
+            {
+              "exit_enabled": false,
+              "cohort": {
+                "initial_people": 30,
+                "surviving_initial_people": 18,
+                "dead_initial_people": 12,
+                "initial_person_ticks": 360,
+                "observed_initial_person_ticks": 299,
+                "initial_cohort_meals": 528,
+                "meals_per_initial_person_tick_exact": "22/15",
+                "meals_per_observed_initial_person_tick_exact": "528/299",
+                "survivor_selected_meals": 416,
+                "meals_per_survivor_selected_person_tick_exact": "52/27",
+                "entrant_meals": 245,
+                "entrant_observed_person_ticks": 153,
+                "living_entrants": 8
+              },
+              "committed_person_moves": 0,
+              "migration_food_cost": 0,
+              "observation_sha256": "b712a19e30c27f77292fda717c43c9d39cf155ab5174b2d8d5261c939ad9e03f"
+            },
+            {
+              "exit_enabled": true,
+              "cohort": {
+                "initial_people": 30,
+                "surviving_initial_people": 22,
+                "dead_initial_people": 8,
+                "initial_person_ticks": 360,
+                "observed_initial_person_ticks": 353,
+                "initial_cohort_meals": 648,
+                "meals_per_initial_person_tick_exact": "9/5",
+                "meals_per_observed_initial_person_tick_exact": "648/353",
+                "survivor_selected_meals": 510,
+                "meals_per_survivor_selected_person_tick_exact": "85/44",
+                "entrant_meals": 274,
+                "entrant_observed_person_ticks": 156,
+                "living_entrants": 11
+              },
+              "committed_person_moves": 25,
+              "migration_food_cost": 18,
+              "observation_sha256": "32ec4f5ef22b2611e633c62130395c724173a14a3a6a449e0fc43955aaf5e26b"
+            }
+          ]
+        },
+        "tick_stream_keyed": {
+          "common_pre_intervention_initial_state_sha256": "b1e4c2cac1a1334c0b7c04659ce8729b552679d49460c9a5193a137aaa802318",
+          "common_initial_rng_sha256": "59fb895d3d132f3808fad150e1632d61acb9f801805b80899244084da06207cf",
+          "right_minus_left": {
+            "surviving_initial_people": 1,
+            "initial_cohort_meals": 16,
+            "meals_per_initial_person_tick_exact": "2/45"
+          },
+          "first_closing_rng_divergence_by_stream": {
+            "attitude_rng": 2,
+            "conflict_rng": 2,
+            "reproductive_rng": 2,
+            "reproductive_role_rng": 2,
+            "reproductive_trait_rng": 2,
+            "resistance_rng": 2,
+            "rng": 2,
+            "social_trait_rng": 2,
+            "strategic_rng": 3,
+            "trait_rng": 2
+          },
+          "randomization_trace": [
+            {
+              "tick": 1,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "37fb83768a1476a0d4c5f4a6b448c9132ff2896de9b5d576a39e1eb1c3fd764e",
+                "conflict_rng": "ffb903a9e85109171922d7ff0a26bf733fcb4383bf4c4b7dd5fb69437def4ecf",
+                "reproductive_rng": "b44a0e8bfe96568c79f4ff7ebd7c792eca4e4945446d4599e638cb7526069afe",
+                "reproductive_role_rng": "a247166f01baedef8465ec0de5d2200d67c81226e2b219cd251178a7a4179d8f",
+                "reproductive_trait_rng": "8971f1205f6006b682dcbe98e9af51a53ca56a7b05c186446c99b931b0c461d3",
+                "resistance_rng": "c52ef84b7b5edcb653ccacfb94dda92675ba5c71aba2eedff84408fa48edb777",
+                "rng": "049fbe33895e2198eec52fa4bd0dfd3d328e2d6b6886266ba5eeb939f297de88",
+                "social_trait_rng": "a8f938b3ed0ed844eee99b2e47c5e657a077c478edbaf38f3829cead1b0119fc",
+                "strategic_rng": "ab5097a0458b172f81fb8dfc4517337fd6e8258232d6a6280cd58d568b951854",
+                "trait_rng": "994c3b31bfb2bad9a90cb3c94e0cb7e10e89bb582d457f37e6c0d21dc5e7e9fb"
+              }
+            },
+            {
+              "tick": 2,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "16bafaf7116ca009aac9a432a0dded5fe9cd207c6e1e867edd8d8b58d941d6d1",
+                "conflict_rng": "d43b424871ed9296557d50fed199fe9299a6c98665badd8a5bc9c38c5ff9da2a",
+                "reproductive_rng": "b08c67b5e6a3a0b9dae5f546f3208d653750df1f5de9c7d94e05ef473b4d9b94",
+                "reproductive_role_rng": "c1b6c53cb2be0f092b96afdb6f14f7567eef201dbdea9559722709032b37ef8c",
+                "reproductive_trait_rng": "f9634b5e6cc6c2e62c7eb5f5e13710acb8e07fe363fadb8a04cb20dc5fb76719",
+                "resistance_rng": "f359db02f35f5e7c58dae379be83e5f8e629486c9a694aeb28943b7b9ca378f3",
+                "rng": "c71ba253b0ce28d9b8ddfb9d8d95cf32d1072977add31881abcd2ef9216788e2",
+                "social_trait_rng": "31df287bc532bf657538eafa7b4ba91523193b5546d74ff43db29b944e24f8b9",
+                "strategic_rng": "d5b88859e78b4c31b298aeeacb1da4a91da3d650d7fb85de4482383b1db6d3b8",
+                "trait_rng": "5c87a6d943ca8f92eeb8ef552dda2538d6fec6d7aaaafb8228b069314506dbd3"
+              }
+            },
+            {
+              "tick": 3,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "b6300f1f359f2e762c66ada00930f5f95eb4ecc15c8608f9fe59c3c741e4eb1b",
+                "conflict_rng": "0963d7c0cec5511c8d25082c5410a53cd81d1f10a88dd5813771aea2ce3b93ba",
+                "reproductive_rng": "0812598113ffa0998e975309a90508f22ac3a862cf77f96d5b9c113c17cf10cb",
+                "reproductive_role_rng": "3f8941b79ac76b20fbf202460b443fecb75b5d36ed52b404c08c58cc14fd78d6",
+                "reproductive_trait_rng": "aacea4f28c54b814c1f07b4d9a258ffead1cfe146371cbe003180f791cbd93da",
+                "resistance_rng": "e63f2a413f88cacdcb0e59c864eb23b00d94baaa71289d5f603aff62fcf908a8",
+                "rng": "03060d7588b1b0fd41773d6491e7155b3773933f674bab4da98338419b48dbd6",
+                "social_trait_rng": "c76cc447d02a27ededbb1f2a78c7296d4b7c40ee4cf1aba73ac1499a9c26c746",
+                "strategic_rng": "0056fc47df7fcad27c5b6bc0c6e61c0fcddab62357208eedae0ce9cbc24acf2f",
+                "trait_rng": "e8de4936fc602f461272dab69f38a0ff0f12bf797c9457ce73804da7055ced93"
+              }
+            },
+            {
+              "tick": 4,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "6cc3a4c328273f2593518e7785a3177f12382b17dff50c7460deddc8e650f85b",
+                "conflict_rng": "37905bf4cfe859a6a36b4e9d13683482db13ecea661e969d2c7d96650af5a9cb",
+                "reproductive_rng": "535763bf25de0be3d6d3e35d4e7efd4a122862efe53a3fbd300abac8691be1a4",
+                "reproductive_role_rng": "b13be7cd0e49da9612d23ea564bfbe32f1b8bdb3973bf4c9e9e85b9e6dbbf4dd",
+                "reproductive_trait_rng": "2df2fcf963b84d83cce17f4641ea99f6906624b00b2549ccfdac4e56c63c495a",
+                "resistance_rng": "19d16ade3b33faa30444be5ac5cdb950d09c9ed0d89218854f3eeebeaa0bf2ed",
+                "rng": "d66942182ee9fde98a26298fbf40a2fc2152427c4f95e8a327d7ca99bfbe6166",
+                "social_trait_rng": "6f2516507f87d59c8052719bba9e5b044886c30f4120eb1216549027f40627da",
+                "strategic_rng": "65241945c722609da5a4a1084095c0be4380534fbb079336fe587b5052fcc9df",
+                "trait_rng": "751f6abee8359bcae5af4638e02f8c9a70c8b619f399ae1604986a8b6ff39bcc"
+              }
+            },
+            {
+              "tick": 5,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "e0b621431d8bcc01c19c856511085e063905f0132cd0e6bfdc00f47aebd95ba4",
+                "conflict_rng": "01ec2ff79edcc2d2acd4c70b28e4258ff96fc34e281c8f427d2088def40cb13f",
+                "reproductive_rng": "538945452a9ac9966cccf480e7b46af54b5ed873ea8c17632508c563d770a45a",
+                "reproductive_role_rng": "1e27a5cf2eed53a7b227d11e0b8b6c030ce66e80b10d915d97f6d58a4e74e28d",
+                "reproductive_trait_rng": "39407380bd97d3147bb776624255c3c678245b92d2ad28077c5bf3a6c9b7a257",
+                "resistance_rng": "df793b2b00ce184bfd9c76c51fc6bc2e11c05f40b0ff83d5df563af2633ae45f",
+                "rng": "6d44b3eeffd8b0f3a98eb531ab6d812a7b04ce3440c42ccfd5eb837effd446ca",
+                "social_trait_rng": "012ad3ca046696f9285331f21f309d769945e6b2b7b21d63b7f56d1ea921856b",
+                "strategic_rng": "60771078ef6917d61a9903a5e546b63c191cf199958f7ab9716ec24bbbfba32e",
+                "trait_rng": "0bba7315a0331717907340d9a0fbb6f4418780ea5b6cbe6b518690b4d3c33689"
+              }
+            },
+            {
+              "tick": 6,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "ceb51fdc217ed18d6924387a4bb63b8a39cf4a60c130424bb89ef7ddd4c5c5d0",
+                "conflict_rng": "94a625cc36b9faba2fabeb266e3792e03a2448f2d80dcf2c90e501f8ede072a0",
+                "reproductive_rng": "681dbc3a6e1329cc8e0746809288c45ac3d40bab8f0616b2030296da21203711",
+                "reproductive_role_rng": "0ba093fc9269f334c22dbff8ab5bf7bcececd11dc4cfcd70dd00758e61c7684c",
+                "reproductive_trait_rng": "06dee43389a06ae99db4465a6410c3818b40cc419d07a1e86efed2526857008a",
+                "resistance_rng": "07f4a5a7f5c87e5d0826baae29c9a09a7e18161e64ef13f719d6d1d1e32de763",
+                "rng": "488088201245f9d2aed12e50c71b803ebbfe089e0c51315386bab8d96c207775",
+                "social_trait_rng": "4e90fc9f13016ccfcbaa6659ec8ba03e453922fb182804509f2bb901bc4b72d0",
+                "strategic_rng": "1ae971f00a5b5978ce0f404b2edb477a47f09ab782a1bf22ad3953676f0d6664",
+                "trait_rng": "a6fc498915b83646e62a450eb96f0e8c3f0aaa23a4024a829f357450dab4e61c"
+              }
+            },
+            {
+              "tick": 7,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "059869a73e0a64e41b668f7b00064b3247af800f78e9bb8189822894b5315be1",
+                "conflict_rng": "bf2a9f81ff77df657163e650a1ddde55f3658b5dd52de1ec45a403fc42d68b4f",
+                "reproductive_rng": "891812a46d787b916e1e626cdf61cd798afe3cc2e41bf8dfc2524adf1a98a246",
+                "reproductive_role_rng": "105516304eb7f8b32aa3da97146caa13c5e795caa2f06aa8b2b5c3aba401fdfc",
+                "reproductive_trait_rng": "1c73434d7811715d7aa421b2574337be8252945782e1d88a2fe4999a6d1a39ee",
+                "resistance_rng": "d8af100dc40209c81a878e334875394753388c0c9a4c37d7c60c438f4b1a3980",
+                "rng": "ec5c7ee87552835e1f14a9d49d819030c823a96d32eefd9007d73950047e46eb",
+                "social_trait_rng": "b8992f2f3c9b00704a6c52b78a696e311387812536ac7fcf14adb0bb2b9ae02a",
+                "strategic_rng": "6bd41598c8d1c398216c92bc70044138ec644a804b2393e14ce81fdae3327774",
+                "trait_rng": "ae8cc729133af9673716fdff7b3766e22f50f53de19c97969baceabd74b24dcb"
+              }
+            },
+            {
+              "tick": 8,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "a73c5e1a62814a02a8e30e44ef7925fc791bedc4a68c7037ba2dc4aa506c80de",
+                "conflict_rng": "b06003918e2ee12a28b05875bb4c7dea79a70abb9b5ebbafeb74b876cd58e28e",
+                "reproductive_rng": "33102123bd902c10dd667833b36e19b6b5df0e95fdf4f792cb09db4d8c60f283",
+                "reproductive_role_rng": "72b52215b74e3dfd724e0c90cb00cba962313ae19ec43683e1f5bc3224a10775",
+                "reproductive_trait_rng": "809d2d4076d0e8b6b1949013e40642aa8847a40faa5c445eabf85df8f8fa9edc",
+                "resistance_rng": "fa8ee387d39912977eef10256ff3166e8f167b42b8f3726801b7c16e25bf8c1d",
+                "rng": "67e602ab218586a3d58afdeb4323267169f37856e1e56d4696530e11eb3974dd",
+                "social_trait_rng": "243cf376aafdbc773b0f8e7649126addf6690933383e0a80957696dbf76f28bf",
+                "strategic_rng": "6458b3a02352b7ece56b8773a7553f40eb9dc5d240ba06071c65d01493b1dc24",
+                "trait_rng": "659c8405f58b2f4e03e90692eaf804ee1bf40091bbdcc9bd370e77bcd6aec6af"
+              }
+            },
+            {
+              "tick": 9,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "77d28f6677a8e3ed6ba17690df5d5195957ca8c9a5460ad3e74060a739914d01",
+                "conflict_rng": "dd39fff4d104e7d2c15168be29e8e81c882dd0414217eb266361229fc1cd51ed",
+                "reproductive_rng": "71400c144045f7aefcb7f0005559c51e56117db99e442bc1d22c86ce63100a57",
+                "reproductive_role_rng": "78378548c0fb635727ffa978ae78b1dadd7ac659413f9686175b257bec937180",
+                "reproductive_trait_rng": "4cd5e5100e2fde05bcd65ae6cf81781d19966117f478055ed07c0870f6da5c46",
+                "resistance_rng": "3a2a8ce6d084de9a45bb865b14a4627491af7fa9fde09a2964bf2c8076f3afdf",
+                "rng": "f0fc14e518c9d5082a87effaf9d49fa78732a2dc2a31ca188ee5e4878e6aec50",
+                "social_trait_rng": "836728cafdbcc8da690865e9856a3d464bf065c339c7252ea0369d6d9014ceca",
+                "strategic_rng": "d092844aeaf9c727826aadb5cb7d6542b5ef8384b3112711d12986bf24cdfe4f",
+                "trait_rng": "517e08839dd3c4676df2470494a9d2eb1076318ae9be76444ae1e1bc9d78a3c9"
+              }
+            },
+            {
+              "tick": 10,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "8949c94b785ee02b1d34068316325d97be44bedc7a99aafa4f70fc5df7b0dbd8",
+                "conflict_rng": "ad62e0bc5056711043f8f337d0954887a7c8062c426d5f032d086d0caebc11d2",
+                "reproductive_rng": "92e863915518309816f873773831012bb6f9102d3e8f244884ed646e9bdd3e91",
+                "reproductive_role_rng": "925791d3b537fff8361b3545b4ae428b8ebb8613b4501c8152c7664a038667f8",
+                "reproductive_trait_rng": "f478ecc621062148d0594631420fdc15bb65540c37b1bf0d5743716a00966bb2",
+                "resistance_rng": "b359364b97805dee761af3338f279bcb0297fd539efb301c2dec726847659f31",
+                "rng": "03155f37be8dc3f838b298e2c155c7d8fa9c785a8ae36732789c41deeb5dd2ce",
+                "social_trait_rng": "7eeee4c5c39ce1fa3349aeebd1e91c9861648ffe55c3948f62ec50d35fcf917f",
+                "strategic_rng": "49aa390e1ee391d8587c2f403e620a4c5d2b28e8d02a1ccfbb8a37f76d515e1b",
+                "trait_rng": "edaa390ef0abf172d5fe181740beaf6cfef551bd6a206b2b2d87ac2d03947a8d"
+              }
+            },
+            {
+              "tick": 11,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "1512f82a3b4e943d92bf14dcfeff0fed7d81b436d3244c899af98f813b2a6b24",
+                "conflict_rng": "5634a8cfaa7ee0422cb2406e695b7829752cd8eea84fd1818d5dfbebaf3d354c",
+                "reproductive_rng": "a458ddad8148b03b26b943f4eec6750d7fb843aab1228397b1b97bb2ff429ff2",
+                "reproductive_role_rng": "4863bd1be0a70acd4f17cb95900b86bba5150c934437115c00d7ec55ca6e3bd9",
+                "reproductive_trait_rng": "7c1b98adcc507e9c30eee6c4a7ffa95dfd0c48f13f4945c794d5c2ccde3df616",
+                "resistance_rng": "b5b3be932b82a134cfc92774538678ca729d422f9b6e3e87315944132766b6aa",
+                "rng": "1e30bf027bf5f733b0aff226d9b610551f65c9f63e673c655dc3e23e470702bf",
+                "social_trait_rng": "4fdb304b0442ab52296bcb0621896dc5edffbfa5aba966c0a022a90b7ba7de74",
+                "strategic_rng": "403b34ee35bd13e410f0d76f218ab10331f92d34c5f6fe3a8c98b967fb1be93a",
+                "trait_rng": "a00c03411ddab429db4c08d6a26d839054d27822ff35146185deeb0484af0531"
+              }
+            },
+            {
+              "tick": 12,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "b8f226889d2675c728234054e8ae61f60ddfdc790fb0f0a1d284466271cf18db",
+                "conflict_rng": "44141a693cbfcecaa3b181a79dbaae2960cae6cbfefac1654120f89951619699",
+                "reproductive_rng": "1ca08f91e9e4a6e1703052f09f784e2c6ef4be03c0a16444dafd836887f51772",
+                "reproductive_role_rng": "7a137d8c22161f944114ecadd8c3c73904f1005b969fd09bbcf5afdae79a6beb",
+                "reproductive_trait_rng": "aeb32e583641e57714646431c47b1a669932077aab16e97601c9f90c48249c6a",
+                "resistance_rng": "5fc56a4d7d1cf2ed577ce764f006e5c957c6e085b07a20153bdbeed08143ac99",
+                "rng": "f8e9d94c8df7e626724ea12c8f668b192716c115b722f2c9c38a39f89376f6ab",
+                "social_trait_rng": "c9338a582c19a8921a31b3952541c5fbb9bd184f5447156756fdff1cd4c97f2f",
+                "strategic_rng": "b164ff9a9b3e57548e2d31f19ad91348e153ddb7cea616eea727cb74d4fd3a95",
+                "trait_rng": "628a303f6e7f020d7703f6c2a222ef53ae8012182c3d43fcda9ca7982ca7dd6e"
+              }
+            }
+          ],
+          "arms": [
+            {
+              "exit_enabled": false,
+              "cohort": {
+                "initial_people": 30,
+                "surviving_initial_people": 19,
+                "dead_initial_people": 11,
+                "initial_person_ticks": 360,
+                "observed_initial_person_ticks": 311,
+                "initial_cohort_meals": 553,
+                "meals_per_initial_person_tick_exact": "553/360",
+                "meals_per_observed_initial_person_tick_exact": "553/311",
+                "survivor_selected_meals": 434,
+                "meals_per_survivor_selected_person_tick_exact": "217/114",
+                "entrant_meals": 241,
+                "entrant_observed_person_ticks": 155,
+                "living_entrants": 7
+              },
+              "committed_person_moves": 0,
+              "migration_food_cost": 0,
+              "observation_sha256": "a32b0e0b4c0c693bc400156f28130694ceaadcdf1746e4df9f77eebaf0bc02fb"
+            },
+            {
+              "exit_enabled": true,
+              "cohort": {
+                "initial_people": 30,
+                "surviving_initial_people": 20,
+                "dead_initial_people": 10,
+                "initial_person_ticks": 360,
+                "observed_initial_person_ticks": 315,
+                "initial_cohort_meals": 569,
+                "meals_per_initial_person_tick_exact": "569/360",
+                "meals_per_observed_initial_person_tick_exact": "569/315",
+                "survivor_selected_meals": 459,
+                "meals_per_survivor_selected_person_tick_exact": "153/80",
+                "entrant_meals": 244,
+                "entrant_observed_person_ticks": 135,
+                "living_entrants": 13
+              },
+              "committed_person_moves": 30,
+              "migration_food_cost": 22,
+              "observation_sha256": "1ec8f7e6904a0f13d9fa563df3a0957e228d94f99bea12f198f4c0866a740afa"
+            }
+          ]
+        }
+      },
+      "keyed_minus_continuous_exit_effect": {
+        "surviving_initial_people": -3,
+        "initial_cohort_meals": -104
+      }
+    },
+    {
+      "environment": "constrained",
+      "seed": 0,
+      "protocols": {
+        "continuous": {
+          "common_pre_intervention_initial_state_sha256": "e53387da252201112c3004eb3ea50b5accee7fef516ed8385886fa16dbee54c6",
+          "common_initial_rng_sha256": "73dba2ceca32fcc720b1329d1014a1ac8d66df4febd093d2138340de1c14f695",
+          "right_minus_left": {
+            "surviving_initial_people": 2,
+            "initial_cohort_meals": -25,
+            "meals_per_initial_person_tick_exact": "-5/72"
+          },
+          "first_closing_rng_divergence_by_stream": {
+            "attitude_rng": 2,
+            "conflict_rng": 2,
+            "reproductive_rng": 2,
+            "reproductive_role_rng": 2,
+            "reproductive_trait_rng": 2,
+            "resistance_rng": 2,
+            "rng": 4,
+            "social_trait_rng": 2,
+            "strategic_rng": 4,
+            "trait_rng": 2
+          },
+          "randomization_trace": [],
+          "arms": [
+            {
+              "exit_enabled": false,
+              "cohort": {
+                "initial_people": 30,
+                "surviving_initial_people": 0,
+                "dead_initial_people": 30,
+                "initial_person_ticks": 360,
+                "observed_initial_person_ticks": 281,
+                "initial_cohort_meals": 387,
+                "meals_per_initial_person_tick_exact": "43/40",
+                "meals_per_observed_initial_person_tick_exact": "387/281",
+                "survivor_selected_meals": 0,
+                "meals_per_survivor_selected_person_tick_exact": null,
+                "entrant_meals": 152,
+                "entrant_observed_person_ticks": 148,
+                "living_entrants": 0
+              },
+              "committed_person_moves": 0,
+              "migration_food_cost": 0,
+              "observation_sha256": "d31e67ba708737421a3c97d458c7a90bcf88d5b59ac9f11e6291851ccedc6dd8"
+            },
+            {
+              "exit_enabled": true,
+              "cohort": {
+                "initial_people": 30,
+                "surviving_initial_people": 2,
+                "dead_initial_people": 28,
+                "initial_person_ticks": 360,
+                "observed_initial_person_ticks": 266,
+                "initial_cohort_meals": 362,
+                "meals_per_initial_person_tick_exact": "181/180",
+                "meals_per_observed_initial_person_tick_exact": "181/133",
+                "survivor_selected_meals": 36,
+                "meals_per_survivor_selected_person_tick_exact": "3/2",
+                "entrant_meals": 137,
+                "entrant_observed_person_ticks": 122,
+                "living_entrants": 3
+              },
+              "committed_person_moves": 20,
+              "migration_food_cost": 15,
+              "observation_sha256": "cb7ccdf6870aef45982b3f16ec4f50855ee4d211ba8067b84beca398d2afa213"
+            }
+          ]
+        },
+        "tick_stream_keyed": {
+          "common_pre_intervention_initial_state_sha256": "e53387da252201112c3004eb3ea50b5accee7fef516ed8385886fa16dbee54c6",
+          "common_initial_rng_sha256": "73dba2ceca32fcc720b1329d1014a1ac8d66df4febd093d2138340de1c14f695",
+          "right_minus_left": {
+            "surviving_initial_people": -2,
+            "initial_cohort_meals": -32,
+            "meals_per_initial_person_tick_exact": "-4/45"
+          },
+          "first_closing_rng_divergence_by_stream": {
+            "attitude_rng": 2,
+            "conflict_rng": 2,
+            "reproductive_rng": 2,
+            "reproductive_role_rng": 3,
+            "reproductive_trait_rng": 3,
+            "resistance_rng": 2,
+            "rng": 2,
+            "social_trait_rng": 3,
+            "strategic_rng": 3,
+            "trait_rng": 3
+          },
+          "randomization_trace": [
+            {
+              "tick": 1,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "f2079f79fecf3cc32fb6ab6a5c1056de9f28db37780a68c51ce8b95df40c33f1",
+                "conflict_rng": "537548b7845e89ccb7ac8c44b2f598ea46ffab8a0516e3f4cbe3830d7fcc4d4b",
+                "reproductive_rng": "cc9469624b3f895ad4437e4977331a8899e1f06fd60c61f7cd708167d3c90689",
+                "reproductive_role_rng": "93b72193735011fd747a8b1ddaf2420a1a4f2a419046affa93ab8c9b3ad9e917",
+                "reproductive_trait_rng": "4890f08f5053566b2d1e930410dd51d998bd059ef474255325f676e36276a28f",
+                "resistance_rng": "68a59b0dfd009cce7e270e4480258babe7399b497e574594ac3c5ab2b97efe1f",
+                "rng": "b8f5b9e7c876249984842f3b14e89480e032a17b6e827116fafef1f5d527fcb4",
+                "social_trait_rng": "62ff877c151a3306cc3d45e51fee296668620e4428d774acddcc5b44b941dcbc",
+                "strategic_rng": "9457f1e944175a780e362b417af81abbc4bf2de1c5748074ba92be8979b6e817",
+                "trait_rng": "533dcc0d9c6b526277b3ec1218effd0e5eb26337e2fff70a77b6ff2895cf138f"
+              }
+            },
+            {
+              "tick": 2,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "a52519adb3d233325b7180b753a7c6c74ac27343ee287b745ed30fd575bcb224",
+                "conflict_rng": "847676015a1086b8a57154fbd69f15eedf7d5da8ea648f2bbdaae20dabdf81d8",
+                "reproductive_rng": "7b6cd23cc08f32f1b9c5bd83bf2d4365ad892837fa10b6a13a0c638a2d54f952",
+                "reproductive_role_rng": "819d3591d2a052ec691c86a1294a8b6a384d14a5be5333b60f0990cb00391d0e",
+                "reproductive_trait_rng": "13da410b0d21586118b175e705f82dd0c4aafa052662b4d281f79cd22e294cb1",
+                "resistance_rng": "f65b2fb6b58d217699ee6d341a77d789cc3cfc3aa6a86f784cb7d27d6567f442",
+                "rng": "52d55a9d27ae4ccb1ad2ff8370728492efb6d475889cd4e5787e89bbfbb85150",
+                "social_trait_rng": "8a90554aa6a61caefe40695a41ddf9cf4df1cb9ecd0a1384be510772bb1410ac",
+                "strategic_rng": "178d310a2924215a491a14afbebf92864e44358dc258d95ebb56ebac024c5071",
+                "trait_rng": "2d848fb411fc45c05efc5d22cc5df780d19c2902818459b21726e54d26b16b1b"
+              }
+            },
+            {
+              "tick": 3,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "3131557f90ad8070327fb0accf3654f9066be6f790d5ebcf872d6d066b6225cb",
+                "conflict_rng": "ada2d7167029aaae73440cf93a9bf70d2bcc9d2dd93ac06b8e44c3c1c2ac7498",
+                "reproductive_rng": "81c7b6269805060638ea06d2a403c7467c5e86a12f4891a22c03c7f9ba0fcd8e",
+                "reproductive_role_rng": "b56ee7180f4894bac048a7ae3954ed658b7f3eb9f713b8cdb858ef78f408d034",
+                "reproductive_trait_rng": "0da35da30706ed1336f01feb83aa0facce07b95499c271ef9e6be428b604e4e3",
+                "resistance_rng": "79e40f0a09a9794d18eb54848ee5ed9798af4153112730b5a0717a2fc6581bff",
+                "rng": "e54c4e65a34df96840af7589518f6e279f7a026cd4eb1d75224c25b7c7c86fb2",
+                "social_trait_rng": "ae223630195485d612da725c293f517514dcf7afaf05231381ee234bcd7341e2",
+                "strategic_rng": "2c781fc4de32f61f68d88e1288d45537be98201f9faeeb909a7b00c570c1e210",
+                "trait_rng": "67267fc4bf6eb14025259fef82ba69f92097cb818ebbda9d3c806fcfb974dbbe"
+              }
+            },
+            {
+              "tick": 4,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "b53153f46c367a8c428954e9af5010f1228f28167e8aaac8fb4f2c96f9000fc4",
+                "conflict_rng": "587fc06c5829e233e025bc5d6ad48a3dbca95e3477b091c3b2cdb2a036711b37",
+                "reproductive_rng": "0e4bc03255e175e07a102eb98417a86d9a63285a0a7592e8ebd58d5de2ea2c32",
+                "reproductive_role_rng": "b148e1dc597857171595db56cc1a36a954bebe1cfe263d3a1e500724c253e24d",
+                "reproductive_trait_rng": "e118ae32199f9c23255d504edbcd6da3bb70a9d48d62a53f2e060fac5f758596",
+                "resistance_rng": "562a672a27c9042f445fc0b264ca0049f60177c200bdfc133d38eb9952d4f613",
+                "rng": "79be0beb8130146fda5c8d4500a17de212c591872fcc6892660d1571e9441367",
+                "social_trait_rng": "daef88f07bf42987382b3a4ce04b5676a2cffb7377b2cb1dc669e73513e85be1",
+                "strategic_rng": "cd4c2754fbded65c15316ccaaf3140cfc0516a4e87014724dd109851899e624b",
+                "trait_rng": "d91158e32391a3c1c8896506155856015903e1fdb4f3091b1d0c36cf30b9a888"
+              }
+            },
+            {
+              "tick": 5,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "76e9d6ad39afab912fb19329b7936a433f11cec6238e7e2aff9a5084f42336e3",
+                "conflict_rng": "fbd33ffe602998c994aaba05eeb97aaea4b0f121d55bbc8c73cf329ff8ae8a73",
+                "reproductive_rng": "dd048b843c270635988f96dc263de8b267d584eeeb90d7c304ed53cb957f4834",
+                "reproductive_role_rng": "4f3eab4cae11fc7b93da636aaacea815db123df30a4cc35b5290010dfc68deb7",
+                "reproductive_trait_rng": "5880377bf5a27b130553755fb7c97611f18d012bca61f3265ba7e9f2373d7e84",
+                "resistance_rng": "2ae0129de980db6c60217e8a2af8cdd9080de590e80097e0e8eef11ecbead7ee",
+                "rng": "cf018233068c37ef064671b2dabbe29981cb174992d56e829847f2438de0ef80",
+                "social_trait_rng": "286c33c3c7b1cdeac649382cc6f59d11ae51084792a0f2718584d7cd22dd5362",
+                "strategic_rng": "21a6550ce6a69e01032159cbb6f37e818c7c4364bde3f2af944d9139350ce5d4",
+                "trait_rng": "f4ffbae765ede9cd6b23b45d87e12e6bc1ae5da7da021bfb791589d42af9c1a3"
+              }
+            },
+            {
+              "tick": 6,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "afa9a1b3140f25744865df03f403816cda0abb543e6cdbc0abf9d08630c9af7b",
+                "conflict_rng": "5d74af146ddbbedab1104421d0ba0216fe338b3db88606b6822d6ba77e2d1c40",
+                "reproductive_rng": "dbbb0f0526ef7e2a67d17f019747aa9a02aa51e3b84a5e65265f416cc606fc5f",
+                "reproductive_role_rng": "3287a5c70f2dc8697fd89bcedd1e6db3c743d83a73eb94b8890c0a560e46fb79",
+                "reproductive_trait_rng": "6138303a5973e40f116e9606892824e8a6d3cecfc1793195b7cb723fdba2a222",
+                "resistance_rng": "eb5df7db8e5900d6931cb2641fe0c7e41321fb80b9d8c8ceb92f0d16156ef112",
+                "rng": "ce21974243756a693a86e0f62e6c12ca9d8a41ed42f8f497e70f34d50d594f07",
+                "social_trait_rng": "edc9ed88616b0eb152e1a85ec4dc32a4b00359b7cc387e1c9878cf197f0d7c82",
+                "strategic_rng": "2865554ffafaefe933614edab07b2dcb5cfa7518a21ac62397d7f59b186e8f44",
+                "trait_rng": "de00faa9fbbebbcc19549bd86d82866e63275d0fb5e002a70e6362e0148fe376"
+              }
+            },
+            {
+              "tick": 7,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "8b7b706f0b90cabdd32fc6d4a1f26bca0523d792836244f3a7297e192b96556d",
+                "conflict_rng": "9cea37c5fd1875068308851b738f02f1dba22823a6e8d25fb0754eb4e95e4ac1",
+                "reproductive_rng": "1790eb9fe4f75c43741c7c14d3cb97b92cd0453d19052c9c844acf7e61cb36d4",
+                "reproductive_role_rng": "d4ccde4db43e771e70a10154b8942a12722e8b63660f0d962c8a2b443cac8513",
+                "reproductive_trait_rng": "80f85df682573995b182a5b3941223e4f1a75ee21da1ba1235b6ee13482ba78e",
+                "resistance_rng": "54cba785be0c4d3c3ce391d412de4cebd32928aa85ad55719c0a58fa8c17378e",
+                "rng": "625da3c584db95739ac433ba0f77d173c039ea5f99632b7da9f3a6f81a5b9c55",
+                "social_trait_rng": "844da349e88ab20702379b62b1363f31bfc33958ebbc85660b4037eacbd004e1",
+                "strategic_rng": "66c55e4d09fbaa55d5a0623ac1082eb87a1c3b8ecfaf1fce69852e8c8c872b4e",
+                "trait_rng": "c2b235ac2346243f8fe851dbc33a56d2e237b1aa95dd3f84e4ec6e947b9656dd"
+              }
+            },
+            {
+              "tick": 8,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "82305938f46330d967babbe04ff4fc44723af13c70bfd482552f8d92977c11c6",
+                "conflict_rng": "cbb5da9886b450fc7bb38d4f69b5b0259e53756a26e909f7820b9961d15458ae",
+                "reproductive_rng": "b079be0365be145905fa06ae20ed1b544b5d28d4e1d9e93fad1673d876819759",
+                "reproductive_role_rng": "981a4f5b3b01ffed148259827d9e51a9e64cbad1cd45cc7d5de302fd8bc97cf5",
+                "reproductive_trait_rng": "84042848f6a83640295c289a7fecf11718251734af53d887181ed1935ada7eb5",
+                "resistance_rng": "5654291447b4bf3668722da049362e43635ce79a4b9dc7cb12769978d75feaf3",
+                "rng": "12d02e9e294a99a32e7fd74ceed8b5f6b507be35e49b2b648d0ab309f35d0990",
+                "social_trait_rng": "d3445ddb6efc44b067d8d42535bbf7cdd40334baaa24d26f66b6ab3d618dc865",
+                "strategic_rng": "9f3f14e5788c244893d975aac26e5d0ecd3cdb74cd5460001f1905842c45e724",
+                "trait_rng": "0eb364133797bc7bb7f71faf034d410b6af24720ed9f2fb3986936df1225d24b"
+              }
+            },
+            {
+              "tick": 9,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "d5229da9aaac86352eea015918a242c91eab35c1d9738c496b842f471cd3d893",
+                "conflict_rng": "257f6742277986d7b8ac343ffad295a5834aecc8a1e0f39ae04b5b845aeea62d",
+                "reproductive_rng": "d7fc5ca43d5ede32be840919bbe0c7f968821190264daba02c9010899705ec6f",
+                "reproductive_role_rng": "2d9ccd63ab07ddd896406f56af069e144052258c6cea8fb8e26011fb32093fe9",
+                "reproductive_trait_rng": "1a9e52263af1b2af7d2177b58d05379a513c304c4f1eee175c6babd2a5d8b2e0",
+                "resistance_rng": "9e2b5a22951144ec6cbe867c76eb79e5f7e33a626a8f0219ada21109bec4a6b8",
+                "rng": "99633eec8a920b2d49a99178551f5f1340374bb57784769c7761ed58d1df62a7",
+                "social_trait_rng": "11dfd304f0830da8dcc36797a5729eed234d83f0ac050fd64caac229233a6947",
+                "strategic_rng": "3e025d584836d0b9f39a9e07b3f6b1847d054d29be5a0887ba85b780bddda627",
+                "trait_rng": "2fea837f4f84dbf63bf0b928972fef2082562b4d272e8fe516399ee6e584def6"
+              }
+            },
+            {
+              "tick": 10,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "4ffe523962c66832e4e4da37de14a1801bb2cde87aaf69426e8b216a5d0651b2",
+                "conflict_rng": "55b27c4364ba9d23fa4d259dc1147ccd8a29438042575ff3a509f0a62fa91f58",
+                "reproductive_rng": "b7e2e667dde9948a52dca3a77781b1ef60129bfddc6b45c61337b1b723872a0b",
+                "reproductive_role_rng": "a8c5d593675da683d34138136acac246f369ea148923d7d0b213f954ed968683",
+                "reproductive_trait_rng": "e243d020583e1a98b917bd1598fe14307cadedc5f5a60f56881395fb1e0c4cfb",
+                "resistance_rng": "2a6e04b9ef7a627938a7929392f9cbe897a852578daa344d1566ddee3a0a9c7b",
+                "rng": "818be02dd31886c496cb3c9b228d93a270d05366a1e5cac916e8bb03287be8f4",
+                "social_trait_rng": "53bfd96fcc1050de8cbb5f1a85c8a5bf0f0ea1e24a23a41ab2209dad43578c4c",
+                "strategic_rng": "39cfcaf6db264b788f4a7c836c360b12c17b39b446cf5051a73a3b6fa952cbbb",
+                "trait_rng": "1df2187fda1462f57d84a2f96583002008c9b39beb43498811cd67ef5c9c93c1"
+              }
+            },
+            {
+              "tick": 11,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "596f9048bd3dc2d849ea7264110d6774602f9fe44984c7d79d4d6ba30231b785",
+                "conflict_rng": "375b172c0255980e2469df70a76d0d59db8f5103c52c0c0a74d8a92e3ce18142",
+                "reproductive_rng": "2f138b2296a94f71c510f077d36b46920c4cca65ad35e75f181c622c8e249331",
+                "reproductive_role_rng": "1a0bb94f8eefffef6bd256b50239cf5084a9f345069b5072b47e34cb599bc84b",
+                "reproductive_trait_rng": "9639863577344bc429ce055e1015f79f49c758b10b923d2079d1e5868c19e633",
+                "resistance_rng": "13b91a54144163abcd2131319a5dce4e53a1bd90e5d763aed606ce78f9a5b138",
+                "rng": "69e74c8e175adb2f236bad676f0857f6cf965fd83d4d1b3b95d99204606094f2",
+                "social_trait_rng": "df4d21bb0a465266c30ff16004b408b3ff0de08e65d1fb32f230d243dd14aa9d",
+                "strategic_rng": "e9ae78233a55b0a75f74441543ce3bcd11986278adb469970b3cdbbb2d67cd29",
+                "trait_rng": "f47e40ef67ec762d1f8dfe099521b5c4af4075fe4882e5ea5c1ae69e0636c042"
+              }
+            },
+            {
+              "tick": 12,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "6190dd9411d3de1c242e7b6e25b868c1c84ffc0ec30edab7895d300de899b507",
+                "conflict_rng": "4981235e5ead2cd0821296638bf36599b48e47a6e4d30bdc481ff9661df31923",
+                "reproductive_rng": "02d64028330ade7213018b5e564b55ce1c07ed6ce9b712f5252173e7d8112d4b",
+                "reproductive_role_rng": "df76aa0d49a5d863dae4d1d2601aba5d9e703c0ea723853ed52f3f8f150c7168",
+                "reproductive_trait_rng": "5a4376bfad24650f181f3e99d1d3a6f7f627e4c368b33cde14ce6b6d0d895bb8",
+                "resistance_rng": "31cec676ab870f40fddd2ac6e323124ae24da9713960e53c3a4599af621e3e83",
+                "rng": "f437483e0a8d40a423550e76340a2d0835acc0fcf7e4cda092c2bfbed7954ce3",
+                "social_trait_rng": "df1c19d4a018874ffe609ea47ba54f2bff51c9899e02325b17f1f54a2f69faaa",
+                "strategic_rng": "ae7cc983d13c86dd7d3b6761cacf604c159579ae66da1a4cb20fb6efd81725d0",
+                "trait_rng": "c21f7c35a4f5402a475032ac7658f5a22735f90036a5ebc0666d8414e994401e"
+              }
+            }
+          ],
+          "arms": [
+            {
+              "exit_enabled": false,
+              "cohort": {
+                "initial_people": 30,
+                "surviving_initial_people": 3,
+                "dead_initial_people": 27,
+                "initial_person_ticks": 360,
+                "observed_initial_person_ticks": 271,
+                "initial_cohort_meals": 377,
+                "meals_per_initial_person_tick_exact": "377/360",
+                "meals_per_observed_initial_person_tick_exact": "377/271",
+                "survivor_selected_meals": 57,
+                "meals_per_survivor_selected_person_tick_exact": "19/12",
+                "entrant_meals": 148,
+                "entrant_observed_person_ticks": 132,
+                "living_entrants": 0
+              },
+              "committed_person_moves": 0,
+              "migration_food_cost": 0,
+              "observation_sha256": "3214e9dde91759c8c1f70f153f96bee308e3fc31a15424b9f4ab5939560f5a25"
+            },
+            {
+              "exit_enabled": true,
+              "cohort": {
+                "initial_people": 30,
+                "surviving_initial_people": 1,
+                "dead_initial_people": 29,
+                "initial_person_ticks": 360,
+                "observed_initial_person_ticks": 260,
+                "initial_cohort_meals": 345,
+                "meals_per_initial_person_tick_exact": "23/24",
+                "meals_per_observed_initial_person_tick_exact": "69/52",
+                "survivor_selected_meals": 15,
+                "meals_per_survivor_selected_person_tick_exact": "5/4",
+                "entrant_meals": 130,
+                "entrant_observed_person_ticks": 115,
+                "living_entrants": 1
+              },
+              "committed_person_moves": 22,
+              "migration_food_cost": 17,
+              "observation_sha256": "72e4a95bc2a30637740b789e15fe5e3585aadcabf63615f6c37996fcbe751518"
+            }
+          ]
+        }
+      },
+      "keyed_minus_continuous_exit_effect": {
+        "surviving_initial_people": -4,
+        "initial_cohort_meals": -7
+      }
+    },
+    {
+      "environment": "constrained",
+      "seed": 1,
+      "protocols": {
+        "continuous": {
+          "common_pre_intervention_initial_state_sha256": "f59bd05963e3eaf9fb61fbeffebe49628eeb980cc026d44f3682eae859a412d1",
+          "common_initial_rng_sha256": "1cebfb554f95174f412f8d2ad7b326ad4c28f191a7d80b0c22b5886dc76f6635",
+          "right_minus_left": {
+            "surviving_initial_people": 1,
+            "initial_cohort_meals": -12,
+            "meals_per_initial_person_tick_exact": "-1/30"
+          },
+          "first_closing_rng_divergence_by_stream": {
+            "attitude_rng": 2,
+            "conflict_rng": 2,
+            "reproductive_rng": 2,
+            "reproductive_role_rng": 3,
+            "reproductive_trait_rng": 3,
+            "resistance_rng": 2,
+            "rng": 2,
+            "social_trait_rng": 3,
+            "strategic_rng": 2,
+            "trait_rng": 3
+          },
+          "randomization_trace": [],
+          "arms": [
+            {
+              "exit_enabled": false,
+              "cohort": {
+                "initial_people": 30,
+                "surviving_initial_people": 1,
+                "dead_initial_people": 29,
+                "initial_person_ticks": 360,
+                "observed_initial_person_ticks": 265,
+                "initial_cohort_meals": 368,
+                "meals_per_initial_person_tick_exact": "46/45",
+                "meals_per_observed_initial_person_tick_exact": "368/265",
+                "survivor_selected_meals": 17,
+                "meals_per_survivor_selected_person_tick_exact": "17/12",
+                "entrant_meals": 185,
+                "entrant_observed_person_ticks": 153,
+                "living_entrants": 1
+              },
+              "committed_person_moves": 0,
+              "migration_food_cost": 0,
+              "observation_sha256": "bc3ee56cb5ca6b847de6eef75862575e27ab286845dfbceeed8a8332dea8708e"
+            },
+            {
+              "exit_enabled": true,
+              "cohort": {
+                "initial_people": 30,
+                "surviving_initial_people": 2,
+                "dead_initial_people": 28,
+                "initial_person_ticks": 360,
+                "observed_initial_person_ticks": 260,
+                "initial_cohort_meals": 356,
+                "meals_per_initial_person_tick_exact": "89/90",
+                "meals_per_observed_initial_person_tick_exact": "89/65",
+                "survivor_selected_meals": 37,
+                "meals_per_survivor_selected_person_tick_exact": "37/24",
+                "entrant_meals": 138,
+                "entrant_observed_person_ticks": 131,
+                "living_entrants": 1
+              },
+              "committed_person_moves": 26,
+              "migration_food_cost": 19,
+              "observation_sha256": "43f92924d413d7672a77902e1e49ee5c01e1b2d8cdbf5938dad20ad0d19e1fa8"
+            }
+          ]
+        },
+        "tick_stream_keyed": {
+          "common_pre_intervention_initial_state_sha256": "f59bd05963e3eaf9fb61fbeffebe49628eeb980cc026d44f3682eae859a412d1",
+          "common_initial_rng_sha256": "1cebfb554f95174f412f8d2ad7b326ad4c28f191a7d80b0c22b5886dc76f6635",
+          "right_minus_left": {
+            "surviving_initial_people": 2,
+            "initial_cohort_meals": -8,
+            "meals_per_initial_person_tick_exact": "-1/45"
+          },
+          "first_closing_rng_divergence_by_stream": {
+            "attitude_rng": 2,
+            "conflict_rng": 2,
+            "reproductive_rng": 2,
+            "reproductive_role_rng": 2,
+            "reproductive_trait_rng": 2,
+            "resistance_rng": 2,
+            "rng": 2,
+            "social_trait_rng": 2,
+            "strategic_rng": 5,
+            "trait_rng": 2
+          },
+          "randomization_trace": [
+            {
+              "tick": 1,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "1cbe1d67523f275eba3d75b000885f6dacd30ad5a45dbe0ab5980c5495820d32",
+                "conflict_rng": "ab3254af6d636636065b46889b7071f2cd0fb4fba8b97f2049efa59056c0778e",
+                "reproductive_rng": "45720f4fe8597ff99d3002804272538b10b6287c55c0c3ef379634f931c7be78",
+                "reproductive_role_rng": "538786e9d52e39ed36883617b4b9f0b3f9fc5786b59b9651c50d158855c27306",
+                "reproductive_trait_rng": "1ec78a19b8bcbb89a3a577f7e8e4d4f8215c2cbf66c57ef76cb903cf68cc2e70",
+                "resistance_rng": "507cf37d15a5a2e42ded503a37a3b41d9ce1d037b6f7b856fa148702ced52149",
+                "rng": "2d2c1d954de222f73ff90582bb48fa34187e30a5e0ab8b724d5ab7df3d0f4307",
+                "social_trait_rng": "1c9bb650d2af47b5a9c2c4d3597d8f5112bbeb21bdf4ee29bd4091e66129e139",
+                "strategic_rng": "b523b71f548c5ccfb3f5dee2153f5d89ec09915d9271dc47f1ea09e6241c3688",
+                "trait_rng": "ca7fd6c7093dbec0fb6fc670300e0a2001248d417918cdd7e1915e14f023b8f3"
+              }
+            },
+            {
+              "tick": 2,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "22b721862d48f50cc9866ed5dae2cb929ea0758e56fe917698479b498bf7144e",
+                "conflict_rng": "d8214c013169081d9232121aa1d92c1c7671781dc301c6aa9093b668c9740fd4",
+                "reproductive_rng": "ad017e812e96c4c09dbebd91207e341a7c0f060312829b1ae481dd14ef47f816",
+                "reproductive_role_rng": "763df60a1c66e8a0101586b4585c7aeb05844acf9645bb7984cb92a790371910",
+                "reproductive_trait_rng": "ad6fbe0f874370a9170a74b347d92f97862cc528d5e8347717548f0248a4db6f",
+                "resistance_rng": "73f6529a9041373b8e8498afcb6eceebdfbaf50dac0757647555c56e7fbabbcb",
+                "rng": "9e22b61a4bd473b1aee7e7ac4b09ad8eea2683c04f0e7e0a03351e6bb9c8a30f",
+                "social_trait_rng": "71baf9a57a6bf81192a4453977153014342820be38fa918b66534a9ed2bde246",
+                "strategic_rng": "547bed235f2483260fe759a17cb568ec7a48b64cdba66f44987b649cca9192d9",
+                "trait_rng": "cb707a9500ae27e0dd52a6e241ef8ec7fa72cafd9b0dbca5b9e9f756c8a0bb63"
+              }
+            },
+            {
+              "tick": 3,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "47c002bb75b3ceebce555bc61fef839cd76106fc77411278998d631e54dc04f5",
+                "conflict_rng": "95b343dc2b467abc333bfb7e499c101747edd75a48f571186e50e981275a8083",
+                "reproductive_rng": "fa395acb6cf58726a94c21c2b482df2ef6494b4c54113ce7fd43940bb36bdfdd",
+                "reproductive_role_rng": "f656776562fd70a80c2ec1168942fc2e1d891599f7cd2fe229da713ff4939c14",
+                "reproductive_trait_rng": "34ddfd536d6009d441d7b73698601defcc0e8da32f0052ce66f7f592920e91fe",
+                "resistance_rng": "1426690d5f22b3da403ec8bdfa91865723105ba916495299a6249d9ade53f1d1",
+                "rng": "f600182417cdb65ef0fc28e1ad87052304ac98a3a63a95e3ea9f9363c3242010",
+                "social_trait_rng": "6c0110d6dd064cf8b14e515be013fcc69955e18898400578b19b41615be85671",
+                "strategic_rng": "5b00ed2d1b61af347dc630c2691d8e190d12ec8a09974a59cf6ad6d6493b30b1",
+                "trait_rng": "48fca8ea7317310ca9f1ff58d5963f4abf7f6b88d515aa81ef5ed2f6259c396a"
+              }
+            },
+            {
+              "tick": 4,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "a124fbfc4696399cc86c98d2374fd2a749839ed29d171f80510ac244e5e6b9d1",
+                "conflict_rng": "af83d9c8d0ada01832023c9ebd779711e61dfd875c3ac5f9be0c3e08e094ba1a",
+                "reproductive_rng": "435379a3e25b63d0ba5db4d1838eeb6b7e1313ab7f3ebda993939843c54ef177",
+                "reproductive_role_rng": "9d31b26ee1aa74a3242fd4d5c64461aaee649d49034a8daab323b3d5ccefafb0",
+                "reproductive_trait_rng": "e67e10056629dee6a7a1fba083a6e038ecfc47d2524840ac387644d256421284",
+                "resistance_rng": "27f5b5f182cdf996e13ee02b36cd4e4015f7224dfcc13bcbe04356ffe20133fb",
+                "rng": "ccf04947ec503bececd2269472d2a0ab763ff6003d30e26be8fb7f7ea7f4654a",
+                "social_trait_rng": "bbee6e30428d36afe0d25a3438122e4d12c8a4e3697dfe60d3f451c8457e38df",
+                "strategic_rng": "db90735c90f2c5e250697097ea5c8427ecf6e50753aab67a012471bae270aaa7",
+                "trait_rng": "411e576e866a6c765c50ca773c74dde507da3fd5e0d3571e6a549cf85a6d9706"
+              }
+            },
+            {
+              "tick": 5,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "e26c51ce5728f2f74d51b499f6c729303ed064818848b85f7f393d460e827d1b",
+                "conflict_rng": "8cff0a279be517b364f9783d274a7d47b260086e3ed581a14fe832ad581a5354",
+                "reproductive_rng": "a8e119483f4d249cd4708c98524eb4e94a00c39f7b0d5115865f83d97bc1f361",
+                "reproductive_role_rng": "752c9389431419f34f74ac188d3183170cbc13661a65560e40200f4991532792",
+                "reproductive_trait_rng": "a5c6f33816fb36fafcbdc629dff7178d16ab77af9ef435c2e4f19a03b41c98c2",
+                "resistance_rng": "a25ee016beca8ad3940a69d23f45cd095bc024518170237ba276c8206b053eec",
+                "rng": "ae07d6385574be27b858fc555c8258e16750fc01b40df691075514e3b3651fd1",
+                "social_trait_rng": "f21f77cae8dc84e07947911c1e78ce71b82c47f0e330f86db4e67cce95e2da77",
+                "strategic_rng": "d8c60e0f83462e56666c8f20ecd412f0a108f2d4a37e45cf70f54852c412ffb8",
+                "trait_rng": "8a13dc578c01b8f55d75a91080954e23180272aad2af6059a339fb519b2af94f"
+              }
+            },
+            {
+              "tick": 6,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "17dfdd0bc078749d55659285bcbafad4302f13814306ddb724a606b723cd107e",
+                "conflict_rng": "cc44c9b9c3a2bc83732a34f1abf152e56114bd131af84e8590ef34f94a67cdb1",
+                "reproductive_rng": "1c985d9241569f41f6838759baf9529e36611bc7a3aa2cea802045d11c6e62ba",
+                "reproductive_role_rng": "f0abc683867919f0caf1f53757e41329c2b8284d468ff812ec23628dcdb9a195",
+                "reproductive_trait_rng": "6ffa2d5f6e9c3018aac5efde2c2d428bf9441762100023e19a88ec793abd6e77",
+                "resistance_rng": "01c04eeb197f1a1d44d2e314f29abe474ed26a5dcffc5e466ebb95597fddec3d",
+                "rng": "a077c345879049cbd96c4ca64dfb8ead561c4093724659d12aafd7a39011e9a7",
+                "social_trait_rng": "093be4ed3721caa9986426582a00aa8257dde1e2b51b296f43098a13b24be8b0",
+                "strategic_rng": "0f47fcb5c8f97ae008e0b51a07f90ab652cb2def3c6b6e0fd65ba1eba0e8dd03",
+                "trait_rng": "d009a0fdc0412189f31ab82a2782630130c0e3425ea5a1c4e3a55563836d27fa"
+              }
+            },
+            {
+              "tick": 7,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "070916e698556a3e29e0a0380bd95a2fc81d6f6c02243701fe1dc1984a0251af",
+                "conflict_rng": "a3545ae0cbd7e80fa8bd1ec6a11747b08481c43fca8b46a897687057e4d926bc",
+                "reproductive_rng": "990799a8a2356cd9cdd3d718a814b2f7b2398a6c0859d33aa6b0612420044083",
+                "reproductive_role_rng": "d0035798c5c87e1748571a096b4333d4c8051908860713cb1d244fbaf64b188f",
+                "reproductive_trait_rng": "2ebe2bcc3b77653bffe0c25d916479e8afd4cf90c3311260f1862b747fea6794",
+                "resistance_rng": "9412c245f0453820ae6a5c56e2a4c93027b41eb79747d52dbd4eeef94cc6cc7e",
+                "rng": "a87f493886c536d4daedec22491a174bfa4777f43773c7405e18302531469ef8",
+                "social_trait_rng": "02d78c04f438548a40bf339daa6f0d2166fd5f24c79c6f495f0ed541a86e55ad",
+                "strategic_rng": "8bfa072aabcc76f38fb5e19d7dcb5188afad4402a513588fc9c1ce1c12133553",
+                "trait_rng": "088af15dc2c326dba596abd02ba050dcdbab645adad956549721cff96617f76e"
+              }
+            },
+            {
+              "tick": 8,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "6f0feca0205f1b8b2f31e693f1a8f9ff7c14631e01f233f133d2681f1bdaf4f6",
+                "conflict_rng": "43c5cc869881693c948d90f6b71e84ff39568806643116561830dfd565e25ea3",
+                "reproductive_rng": "16ce2a8be2297b337305bc85ff52ce13fd860189bf498edbb999ad073354bb65",
+                "reproductive_role_rng": "3a2131a97d6393861296b1aff714917b3ff0422c539fce2f952cb587f4b0d2f6",
+                "reproductive_trait_rng": "604452d51431d9051ca04abc4b17fde150fc5236a02163f401bef2016dc01162",
+                "resistance_rng": "a7115c832c297987a24663ebcacda4140f3214564726cff17cd8ce87e6c26b51",
+                "rng": "24df6b04eef8775c94220798b4b77e4a7b92e0d008bbd5713dc488403cb5508e",
+                "social_trait_rng": "5e46cd86f4396cd06b11243e0a5ac6780169b76138129b63becd7ba807bcabca",
+                "strategic_rng": "f539c5aaf5b04fcb5d3475895ac2955aa8a7a3ec32d4a6f80da30bb4715db2cc",
+                "trait_rng": "5162dcd0b9baf9c4eea7b36ece624febc1caeb8a51388b67c6431ffd0c78fcc1"
+              }
+            },
+            {
+              "tick": 9,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "d9c27cd8d760671e7143df1a1eafa07d0a7b4602942fb55941639e1cb01137cb",
+                "conflict_rng": "cd82669fe78075c14bd17c50e232e2e9573f0b929b516b37aa37ea7adabedb4f",
+                "reproductive_rng": "4182f69b13088fba68aa01d8cc01dfb1c0aa429ef8ebcd92a2844b4bf128d970",
+                "reproductive_role_rng": "f030c616fec54a0daced0973364cb752ccedd8765e1bfc03ca7d4518d33b72c4",
+                "reproductive_trait_rng": "edb5712a09f8dd49f0995c1d01e04cef7644e08c9d91e45bb18aee2ff5719d08",
+                "resistance_rng": "a7245a25dd153596968b1cff209e180889359d3feabd81a258eb5a668baca09d",
+                "rng": "34116e84441ae9840c6c620e36484c0bca8662667d3f2d0127514dd106476fc1",
+                "social_trait_rng": "c381223dea1ed41bd4a734292b3bd34f6a457000266b55a521bf0d50b9508be4",
+                "strategic_rng": "22e7b18a0c73c1e8d6e1727d76d75d24bf0a3b9ea19b1b54b28a76035c6077d5",
+                "trait_rng": "3d37e78b02b80d178ec44ac272675aaef56fc73a329c9dd6ed835d9c185353e8"
+              }
+            },
+            {
+              "tick": 10,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "738ae65e0e2707abc4a5a8b85da6a5fd2648393440135976d340d107801e6120",
+                "conflict_rng": "51d55f94fba3da9a022d4df4669acb18f5227240d55793b2b4fb215477c7d615",
+                "reproductive_rng": "6edca4fff743a36ac3adda3786c710668442ec8167e2bb8f78139402ed94b0dc",
+                "reproductive_role_rng": "1ba4bb04d8abb37567dec1ab99868480a7a564e71a0c0c861488989e4c849189",
+                "reproductive_trait_rng": "5fe62071b5acebee21a0ef43c9e278a1049f603538ac3b84b00b3f6d1729bfa5",
+                "resistance_rng": "e383065c3bb50fa32b32cf0fc07f4ac0c23e91a01dd99548082eae915932ac77",
+                "rng": "6d39a081f318659802bac8517d4259a9a0efaecf3e15081bd6be0814ad2aeab2",
+                "social_trait_rng": "4d6b0d723c112af915c4e5015149eb19c7a7e9b3a9fd2e0b0d0cc6d0fc000697",
+                "strategic_rng": "3dc62a24758c56cf96f1fc865a9eb181454636d277c689b0ec998ea407140285",
+                "trait_rng": "99e02e980c264f413c73e9354866857a1a83f0e3f8f41da46f979bef05e01cf3"
+              }
+            },
+            {
+              "tick": 11,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "544c3739b7c6d32dc2ffaabef70e0ddb3cf36ab73e53e067189687bfedf6440e",
+                "conflict_rng": "5370b7f6d5f7feb704178a00f141f8a184be03f5307406edf1f5b33c8a2ca5a8",
+                "reproductive_rng": "aae299b62e60d66424ed7af0e6432e5ef3d3af1e68f516d350b99e66a719cd74",
+                "reproductive_role_rng": "cde492914cd663cbef90a98310ba085b5748fe8fc5d18dca92b7bf6da6028228",
+                "reproductive_trait_rng": "4de8d78de128c693c3f00f8f3c098e697336ebfa52b8470315250570d5df7682",
+                "resistance_rng": "d19a420514ed41cf2867124d81e9ab8c37e3fdf6a5d076e0e813e1dfac46778d",
+                "rng": "f56a86a28d333db19802f7d0a8fa28598913de60ac6f650af17f97fbeb3b9e46",
+                "social_trait_rng": "60c6dc1e2919a0508cea1923a4a618547a661a5a2ac35a0f8601cce8eec1e80f",
+                "strategic_rng": "895a34dafd95e05741687f35c99ffda4c6aa90493df1b770fc77383f4e880687",
+                "trait_rng": "3d40ef99628b75825a0d42aa08efe08e78d9d0f1d86aa7f29e286139f85e185e"
+              }
+            },
+            {
+              "tick": 12,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "432c3a47753e50ed9ebe3d36b9a521ecf2e086be3f9d550a588801476d7abf0f",
+                "conflict_rng": "29e015594e028076bd3f068c69335906f1fd0fe10ecb35691b867c6fbe375115",
+                "reproductive_rng": "257422c2177b4b2725c76d4180ea750c0d833ad7b2fd743af32d53f3d9271296",
+                "reproductive_role_rng": "d52ff19500012b7ef558fbdcdfe61fc1d0232667873b4e71a9fbdbfee68b5f50",
+                "reproductive_trait_rng": "f8fd19d40c6c9abe7e260d194df23bca9665eb70c4be6772797951eb5b50821d",
+                "resistance_rng": "05cf56b26a33dc17bafe74c2532d31e973c347e239885372da051c4aebf4ed4d",
+                "rng": "18adf449086d421b8336e667a1cfe795af8c0692c5977d7aaf11690885a3104c",
+                "social_trait_rng": "8938b1bdba108f7d0e86189f17a02c3c430e02e65c7bf9fb562d878a34c1ffbc",
+                "strategic_rng": "adfaa6d102aee73b482e5930a2c328fce9b543164942c275b3d1a79a4db7ac51",
+                "trait_rng": "38ac9ce5b1dafc3dd4e744c0fbbf47f68a06875880fc532132da0dfc6ebc5afb"
+              }
+            }
+          ],
+          "arms": [
+            {
+              "exit_enabled": false,
+              "cohort": {
+                "initial_people": 30,
+                "surviving_initial_people": 1,
+                "dead_initial_people": 29,
+                "initial_person_ticks": 360,
+                "observed_initial_person_ticks": 277,
+                "initial_cohort_meals": 387,
+                "meals_per_initial_person_tick_exact": "43/40",
+                "meals_per_observed_initial_person_tick_exact": "387/277",
+                "survivor_selected_meals": 20,
+                "meals_per_survivor_selected_person_tick_exact": "5/3",
+                "entrant_meals": 171,
+                "entrant_observed_person_ticks": 152,
+                "living_entrants": 0
+              },
+              "committed_person_moves": 0,
+              "migration_food_cost": 0,
+              "observation_sha256": "88787a5c539f05b9172ea8b6081d09f9abaadce4e600609d59be7d30c14c2c5b"
+            },
+            {
+              "exit_enabled": true,
+              "cohort": {
+                "initial_people": 30,
+                "surviving_initial_people": 3,
+                "dead_initial_people": 27,
+                "initial_person_ticks": 360,
+                "observed_initial_person_ticks": 269,
+                "initial_cohort_meals": 379,
+                "meals_per_initial_person_tick_exact": "379/360",
+                "meals_per_observed_initial_person_tick_exact": "379/269",
+                "survivor_selected_meals": 63,
+                "meals_per_survivor_selected_person_tick_exact": "7/4",
+                "entrant_meals": 165,
+                "entrant_observed_person_ticks": 134,
+                "living_entrants": 5
+              },
+              "committed_person_moves": 15,
+              "migration_food_cost": 13,
+              "observation_sha256": "e7b26f1df3f410133ed4da218a3a345b876e2890a3b5bbba3ab690cbf39f7c52"
+            }
+          ]
+        }
+      },
+      "keyed_minus_continuous_exit_effect": {
+        "surviving_initial_people": 1,
+        "initial_cohort_meals": 4
+      }
+    },
+    {
+      "environment": "constrained",
+      "seed": 2,
+      "protocols": {
+        "continuous": {
+          "common_pre_intervention_initial_state_sha256": "10e90bc9dea348ff64b2f4e37a81d6d6c2c1ce0953f4047bb52545a6568dd10d",
+          "common_initial_rng_sha256": "a926026643a396742c6bbbc66e7890071fa47a88dabf212ae530235ee9c64216",
+          "right_minus_left": {
+            "surviving_initial_people": 5,
+            "initial_cohort_meals": 11,
+            "meals_per_initial_person_tick_exact": "11/360"
+          },
+          "first_closing_rng_divergence_by_stream": {
+            "attitude_rng": 2,
+            "conflict_rng": 2,
+            "reproductive_rng": 2,
+            "reproductive_role_rng": 2,
+            "reproductive_trait_rng": 2,
+            "resistance_rng": 2,
+            "rng": 2,
+            "social_trait_rng": 2,
+            "strategic_rng": 2,
+            "trait_rng": 2
+          },
+          "randomization_trace": [],
+          "arms": [
+            {
+              "exit_enabled": false,
+              "cohort": {
+                "initial_people": 30,
+                "surviving_initial_people": 1,
+                "dead_initial_people": 29,
+                "initial_person_ticks": 360,
+                "observed_initial_person_ticks": 274,
+                "initial_cohort_meals": 379,
+                "meals_per_initial_person_tick_exact": "379/360",
+                "meals_per_observed_initial_person_tick_exact": "379/274",
+                "survivor_selected_meals": 18,
+                "meals_per_survivor_selected_person_tick_exact": "3/2",
+                "entrant_meals": 192,
+                "entrant_observed_person_ticks": 166,
+                "living_entrants": 0
+              },
+              "committed_person_moves": 0,
+              "migration_food_cost": 0,
+              "observation_sha256": "a11b5de3900b62dc6636780464c442ba82220a61abfa052abce7a993c0bb95e5"
+            },
+            {
+              "exit_enabled": true,
+              "cohort": {
+                "initial_people": 30,
+                "surviving_initial_people": 6,
+                "dead_initial_people": 24,
+                "initial_person_ticks": 360,
+                "observed_initial_person_ticks": 277,
+                "initial_cohort_meals": 390,
+                "meals_per_initial_person_tick_exact": "13/12",
+                "meals_per_observed_initial_person_tick_exact": "390/277",
+                "survivor_selected_meals": 124,
+                "meals_per_survivor_selected_person_tick_exact": "31/18",
+                "entrant_meals": 123,
+                "entrant_observed_person_ticks": 118,
+                "living_entrants": 1
+              },
+              "committed_person_moves": 16,
+              "migration_food_cost": 12,
+              "observation_sha256": "3d88de34da5b10efabb30ddd056dcfab53b92f1169f3a5c0907f9e9eb0b86686"
+            }
+          ]
+        },
+        "tick_stream_keyed": {
+          "common_pre_intervention_initial_state_sha256": "10e90bc9dea348ff64b2f4e37a81d6d6c2c1ce0953f4047bb52545a6568dd10d",
+          "common_initial_rng_sha256": "a926026643a396742c6bbbc66e7890071fa47a88dabf212ae530235ee9c64216",
+          "right_minus_left": {
+            "surviving_initial_people": 4,
+            "initial_cohort_meals": 24,
+            "meals_per_initial_person_tick_exact": "1/15"
+          },
+          "first_closing_rng_divergence_by_stream": {
+            "attitude_rng": 2,
+            "conflict_rng": 2,
+            "reproductive_rng": 2,
+            "reproductive_role_rng": 3,
+            "reproductive_trait_rng": 3,
+            "resistance_rng": 2,
+            "rng": 2,
+            "social_trait_rng": 3,
+            "strategic_rng": 2,
+            "trait_rng": 3
+          },
+          "randomization_trace": [
+            {
+              "tick": 1,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "0bdae8b6cca1da77a5fcf6ecff89915dfa656ecb1dfb7e8aa7f21d008eb7cbc3",
+                "conflict_rng": "a3f321a7ef7643937cb33fbde09fb03c462a2c4a18bebd6ece1fabc7ea6a8287",
+                "reproductive_rng": "6daf7e9ad84ebe13eb7e18b154d128dd514d7d381d8d58452958b9f139374af1",
+                "reproductive_role_rng": "6906d38c2a371dfc90f84266d62b3de125b438b5d2b4a72b1b10bf7f31ceeed6",
+                "reproductive_trait_rng": "5b8a96899b68fc0ab37269f431989fc1f9c16c46e1cd895effbb772d60af9378",
+                "resistance_rng": "d8d25f819bf6e5b124cc9a9b269df293d7fbd62e60bdef1f6eaaf1e026c80d16",
+                "rng": "22d10a60e39a37d4b8af14962f7980b0a4ba01bd447e05e6dfbfb15e9faba3d1",
+                "social_trait_rng": "861eb355feb92200ffa811f0f39a0997c87b6e1b41fafeb7ae93cebcc122aa6d",
+                "strategic_rng": "d582ca90b9d846475fac3e1606452c4ac1c9e279bb94c2d38235891439ac4270",
+                "trait_rng": "c0f8ac3700fd79e9981909518d389dc1ccc7fa4ed5a068471e3c4d4acb47f350"
+              }
+            },
+            {
+              "tick": 2,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "ba9d4f925bfc6ce1a46f5a3c97fca5723f17f616b772a760d58b261373281a05",
+                "conflict_rng": "7a302e94c6a934a31cf7ee7deb67c5a94188e7088dfe99ede48bb947d04c9cc1",
+                "reproductive_rng": "4e390b31b230064bd39fed8d740b2ee5ee4aee339b22b1e52b0bd70d72a4fd21",
+                "reproductive_role_rng": "69f4524a16481de4cea183fb8d80eef4b3ccb735c70e81b77fe67f6defd20c28",
+                "reproductive_trait_rng": "2416c816e2a4f21a150be52e7cda88cc6d92414107b57dcc3aa47e21006fb07d",
+                "resistance_rng": "8101a7ae0ea0b4ce89336b67b65d7237215513ef3df56fc0f06962209dcb84bd",
+                "rng": "c771deb82dbc36f250068b7a4bfb657760a217c2a6deb5183bb9fdd3c101b622",
+                "social_trait_rng": "e1322cd2ba654197f2aec5232c5968a454b8295e1f9aa1cab99743cb4636c2ca",
+                "strategic_rng": "56d16d78fcc569d3abcd7d885063c11be13965c1a59309eda10e38e81f99e93c",
+                "trait_rng": "05e254fa4dd55f53d682db963faec98635c7a0b44167ea5d53e20d5e37a2cf49"
+              }
+            },
+            {
+              "tick": 3,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "58d35df14a4164b87a9b423410eb579f91aa5694051ca7aa685a5915470e791a",
+                "conflict_rng": "f67016c11f00e99a7d6ea84b38cf503a59052f0b6ddf43d78b373847c393a729",
+                "reproductive_rng": "07c8b93fa8de701b044abf3f1f344c184565b7e67e95b2512f6f383f47952ccd",
+                "reproductive_role_rng": "6bbbe45e8a38106997020fc1e0a3f714ee81a9d8e45159214c82c895bda67803",
+                "reproductive_trait_rng": "f151541f3289f76ee6445f363c4a593d30f0af1b82ad1613a4d58c7a825348ab",
+                "resistance_rng": "2c94da85e6938376e89ea1a447744a57955ad96c3856beb0c056b018f258cf95",
+                "rng": "dc19badcb2eb177fbcb3e568c7c440688d868b9d18555a484e1b04e3f258aec9",
+                "social_trait_rng": "b96b2c40df4ef5ac47438f888607f486825062eb1316ab77f1d015c2b41e78b9",
+                "strategic_rng": "4c49154b8f3a3ac2c279b7dafa4f9af70e47ec2a8fcdfb776ccff315d2878e99",
+                "trait_rng": "1e33faf4701f1aae4053b35b57ecb13b23455b8f92ae082ac53246e8481293a1"
+              }
+            },
+            {
+              "tick": 4,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "736cc7d17014c37b52a7e5c855165bc140ce29b0e4b9e9c4ee152d002719baae",
+                "conflict_rng": "a6581fc1d0dc66bd25ad076fade8253fd64c1e34aa926117cf45a9aa43a0b878",
+                "reproductive_rng": "8977f8cac8f0c6d09a79f3271ae88bbce7fc3f64f40e4b86a66be0c121a69639",
+                "reproductive_role_rng": "0fd4f3ce265380df4c33a6c283e0463a687edaebf4aa2cca8c653494069e5528",
+                "reproductive_trait_rng": "441d9ae1ca52f4a4e108b02cbaf5e95074a35092dfacc175c23a2e583df01f21",
+                "resistance_rng": "e98094dbb70529e25f16c1bc2635aa26dd5c46f59fb2c0f6d8e90d223ffceefc",
+                "rng": "a48ddae680eb8bd29d3e553daab0d78424cc0fac136fa8450c912f89dca37d31",
+                "social_trait_rng": "eee88571cfe64ce73c536eb27bc62195dd62b60c78731c6daffa2116d60957e8",
+                "strategic_rng": "c21e1d9abe7cafecae886c92dd424f6b67814ced36b7fc008edcb8465d0c4a50",
+                "trait_rng": "119575684f9d5c164aab766bfbd2092b971867d8e71b2f5c743c13bfe5f17226"
+              }
+            },
+            {
+              "tick": 5,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "a56aa597cbe9ff5baa789c9e73dda683542a787ef2baeb0b73800fc7642c578e",
+                "conflict_rng": "9ed5decfa2ebcea8beb2792c7cd6ac69cdc93e7ba41cfb5af04bf28ab37b104c",
+                "reproductive_rng": "5b96ce791517f6152a66b60166b8e8cc441d3378ccd2c9a12387e047e6638859",
+                "reproductive_role_rng": "bf194b19a1fc6ebf3e47713170dbdb776a80778a3a05c85a3dd29db1883ad681",
+                "reproductive_trait_rng": "7c6b1d5a55f62768c9144b5d0d744843701ea57bd56c72edc2d29f3601de4190",
+                "resistance_rng": "0c808ef925430e3f3aeaffc36a472facc78163d595de8b85f3718c0025f8e1a2",
+                "rng": "e07e0292e91fd1834d3cecdccf3bf323da8de4f266d53607c2005ae5481c4004",
+                "social_trait_rng": "73f3d8bf0fd2863ffcefbefe2348944f9653fe9dcfd71874064564b689de7909",
+                "strategic_rng": "fa4d8b1f447481abcf238b4a390d0e271566de2390417a386dddfec0b1837c6f",
+                "trait_rng": "e136c068e39763fe6b6ba62360c79005f9e3e2171b79d110f2663276c76489d7"
+              }
+            },
+            {
+              "tick": 6,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "a5e99f8c6fc007cf58599b65b7985775c84d1adbbe42fbef19f894d25250d05c",
+                "conflict_rng": "d2d62496d909ad99b64267ae29e55ca6e98b9ad71e9dd4ea8f1dca48ea0b4a37",
+                "reproductive_rng": "6bf131f3d2306d0bda276c35eef495c268151a28843424ca69520e54acd17431",
+                "reproductive_role_rng": "e834e421d2a52151216171f5f21422f55db4c629142d2858f9701078c4032428",
+                "reproductive_trait_rng": "8edc57228096f2d5918ca906160aee23f560a1a10894ee7870fbe49d21434861",
+                "resistance_rng": "29ad8cbe557b833507a5700401dd4bbc5bb752336342482dc66a84e15c65bcb8",
+                "rng": "fed962828aa19c6805819b7ba313d30e6c28b21fb23898564803d21cce102b81",
+                "social_trait_rng": "ad57dfc02fdacfdf917f3f32f40c2ba071afed733490b9eb381f49a6ba02f9ca",
+                "strategic_rng": "ead74ffcb0ead54ba5f0dab2448f0c67cc942d0a167c9f438292fd49a7d2bf1b",
+                "trait_rng": "0ea3857977d3fce7a0b6e53586f1f5c01615af4bc6299d5b42298542c519ae75"
+              }
+            },
+            {
+              "tick": 7,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "a531c54df3a1275ff7d418aee07a9dcfd917fc97136a398645b1a1160c935186",
+                "conflict_rng": "1e4ea58892d920d4a8816039f13c405b81446e3decad7451f8d466d7433ef314",
+                "reproductive_rng": "ef8ff7220e380d2012dfaecce568eaa064174100b083f5d3dc6e47839af88975",
+                "reproductive_role_rng": "7723d53a570287b8dc3334bb1d42aaff800947c4a155cb5ce18f41af5890ca96",
+                "reproductive_trait_rng": "aae9ce67d32d3933a999509b80aec047d7ad2bb53b83e612ee6ae1d93273346b",
+                "resistance_rng": "da07951cc7356a9b7d24ef43f7b5d264bea248672f765dcaca12f39928f2a630",
+                "rng": "5a184ef985a58b2ae5956b7ec0194a393548aca87524c986d8a8ec9e463a7a77",
+                "social_trait_rng": "b74f975cf797979873409bb148d6b1f70cf8a1897b57eb4b140b2657641e2b03",
+                "strategic_rng": "b9fa5a72db0ed941abfd71ae025f3b519fec1d77031f9df3739c1c98349e58c6",
+                "trait_rng": "77856a63f62e0b5cf7a7b0161e74d80309a9181fe9897fa1a86330ec3cca9fb0"
+              }
+            },
+            {
+              "tick": 8,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "c2d6242b3376314153fe9e9a1444f01801b5013fbdb2f063a4356958273c4906",
+                "conflict_rng": "0ca276184cb2a5e0c17313eff65bd14ccaee17617826633af0b19c0d52d13e13",
+                "reproductive_rng": "550830733b6ea066ca89efca5e11c6769a902482a59f7d6c23653ac2be9e908a",
+                "reproductive_role_rng": "f1f451bf08d14b751e5cb403c47600afaf7164254e6e9ce0ac994a9667516d0b",
+                "reproductive_trait_rng": "fcd703f61c1fc6e7b4de54b033a5259ae6dc67fa891d38147840e77d4b713837",
+                "resistance_rng": "f2ba5cc6db377d0a3ed7e780533b130cc0b6600c75ed42aa812566e55d5746c2",
+                "rng": "1421f6aa366ed0372ea63f343474218e8b58046110ec879fb9dead6d13a84154",
+                "social_trait_rng": "dd83bfa697bb48806bba441f04ad1a3819d0e2ee3a2373f05473e51b947fb7ce",
+                "strategic_rng": "dcf3c34b31f439c55d8d62e5252de93069ffda6ad97f35900a7977e8a0da4230",
+                "trait_rng": "db85b068de1fbf888e983abfab34a95ce9ba31338fd79fe9e6449051737f864a"
+              }
+            },
+            {
+              "tick": 9,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "076b674b45bce86b1a0eb4e8eb9c3d7873e4906c28fc1a6b6b672d6c9c981479",
+                "conflict_rng": "4f784d6ffe09e4e97e7603d3812ee0e5712fad5fc6987a2d422ad57cb8e00626",
+                "reproductive_rng": "c40ee1bb16bef5cf04484f972ef10377f37a39f71499881abac68473639472fb",
+                "reproductive_role_rng": "2810266193f79a4806f62de4878c5cec5cee406bd5b6dd3238158052be88d24e",
+                "reproductive_trait_rng": "45ca5168f203e5f532874ba285471e0c1d78fa578540248ca43ad85a910050e9",
+                "resistance_rng": "e2c76ad751feea42240a8feb74efd1fa51c908570353b7d7ed12923b74d22c82",
+                "rng": "76ffd8f3c1386a3ba7ba032e00569e6c0d2a3072441120aa386d8824a7c1bec3",
+                "social_trait_rng": "355ca9ca224918d4f1b2db02baadcd3c285c341a102ae03c521df99e794c7589",
+                "strategic_rng": "00735b1b83bedda864d1d23563b915499bd8bc01a7a3c3d42addf3fb12a36363",
+                "trait_rng": "d2a2b62cabbec49f7c544c53f026c858b3c26999edc4bb6ce9c8ff6227ff36ac"
+              }
+            },
+            {
+              "tick": 10,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "3b27f124a5c2a31f177c6f70687315ca04122e06c6fcddd606888ca9078125d8",
+                "conflict_rng": "9e5994e6a9f2c8be7419481b86900153b9f6a07b4bb48bc8f7bf1b84f6d7e8a3",
+                "reproductive_rng": "1ad6436228a1dabb55069bda085ac217ba6f357c89145f6c10b62f5763bc5d81",
+                "reproductive_role_rng": "8e0c292370218677a4216c73e8efa4db0b6cedab3ffdd81ede144c53eeb85fc7",
+                "reproductive_trait_rng": "50200749be31558a51258493321679d62d8d68909dfd3a90d2e21ef738dc0ff5",
+                "resistance_rng": "3712581eb0ebb20d1f68bb2821183a86a371ae0c267374802e50238607c7b3bc",
+                "rng": "1199236bff3f57c6dfbd12ca9889297f6e3035e2d6b70f2cebe92947dc30f169",
+                "social_trait_rng": "15904b165b731cd64ae68d2e9be5baca5049b6e177a0c09cbac79c39f87bb3bf",
+                "strategic_rng": "3f3e46d3159ee3ef3779e99601b5517af797a93b43bb93b22687a3438f6ec1cc",
+                "trait_rng": "9af951065b680298cb2efaed2a9aec6e6ea027b3f3c6009061478aa568a3d182"
+              }
+            },
+            {
+              "tick": 11,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "a9e70631b5221bd5a34bce5da5bfe6cd2c1d1033c3f14ad117349bdd961c16c4",
+                "conflict_rng": "58ff10116f062dc54f3487eb0de965113064593348c249684a044ba79c6db5ec",
+                "reproductive_rng": "5e469f3bebb6d7a07bb0f87fb1bc26e5c1f54598f843fdb3344402b0adff5693",
+                "reproductive_role_rng": "ae5107e84e4b17bacb6d0fb86f2846113edb9ed0178ee9f70165da9d91cbb590",
+                "reproductive_trait_rng": "b91dc6e8f9d955937de440129665502ab3fe8de8f4410cd2a525e9b893a27718",
+                "resistance_rng": "2f6fa8abc522e6b27ec370f8579aca8c68177d4767ded027b73d6d36baa36f31",
+                "rng": "73ecbe6613dedd9f141d6b3cada69a706bfeca44b369fec9b7b09e7227e6f366",
+                "social_trait_rng": "c6c46a856f5b7bcd8b4eb7ba5cf408a69e60da752c07270c8789364023eaed89",
+                "strategic_rng": "6aafbaf29137e2f97cbfb81c574d9c3c4a09411aa76ef4106a95af1fd55db7a8",
+                "trait_rng": "535635a18455006080649966a58a2580448e7f2ac2f9654ac62057f757775142"
+              }
+            },
+            {
+              "tick": 12,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "bdf9d71d271fac926956fd560aa63b28b06f20313525fb89e0cb966887fb17c3",
+                "conflict_rng": "10be819553d62d58ce42b067732a5af78db5b20da555cb2d064ec79a4860ecd7",
+                "reproductive_rng": "d4727d436efe270603aad753f3b76d4ca4c1096932d5408a4182d6fcc0afe082",
+                "reproductive_role_rng": "a2da9023ad8110ba585b61af60124ce754e95807dea1cc6a1e479b6c1fab10e8",
+                "reproductive_trait_rng": "6baa745afa11b091f4dcf6b4e94816c098fd326374f524626890eac6b2ff71f4",
+                "resistance_rng": "e0deac0129e9c50cd276e133b2df3233056c4107895e93bb7ae83a0222892d99",
+                "rng": "beb5143e5d8545c92cbdcdc2ff2bb70f2b526f62acea67a828f6cda07bed659d",
+                "social_trait_rng": "7d21361afb6d968c4b33c0c1b1112482ca2aed82ef05159a37d10ac1fd91b5b5",
+                "strategic_rng": "060e203f27ddfa5d96bdd54798f16b96fbbbf0f208118614496a6ba5d8bc3f10",
+                "trait_rng": "42b400d289b725cd01b073d42d9655c6530a0c7264bb4ed8b0b3faf08c15c85b"
+              }
+            }
+          ],
+          "arms": [
+            {
+              "exit_enabled": false,
+              "cohort": {
+                "initial_people": 30,
+                "surviving_initial_people": 1,
+                "dead_initial_people": 29,
+                "initial_person_ticks": 360,
+                "observed_initial_person_ticks": 264,
+                "initial_cohort_meals": 367,
+                "meals_per_initial_person_tick_exact": "367/360",
+                "meals_per_observed_initial_person_tick_exact": "367/264",
+                "survivor_selected_meals": 20,
+                "meals_per_survivor_selected_person_tick_exact": "5/3",
+                "entrant_meals": 153,
+                "entrant_observed_person_ticks": 138,
+                "living_entrants": 0
+              },
+              "committed_person_moves": 0,
+              "migration_food_cost": 0,
+              "observation_sha256": "c9b61209c755b711ae902e7ad3f9833237fa57cae4b06c7c2c1b356f53dd9c09"
+            },
+            {
+              "exit_enabled": true,
+              "cohort": {
+                "initial_people": 30,
+                "surviving_initial_people": 5,
+                "dead_initial_people": 25,
+                "initial_person_ticks": 360,
+                "observed_initial_person_ticks": 266,
+                "initial_cohort_meals": 391,
+                "meals_per_initial_person_tick_exact": "391/360",
+                "meals_per_observed_initial_person_tick_exact": "391/266",
+                "survivor_selected_meals": 114,
+                "meals_per_survivor_selected_person_tick_exact": "19/10",
+                "entrant_meals": 172,
+                "entrant_observed_person_ticks": 152,
+                "living_entrants": 5
+              },
+              "committed_person_moves": 10,
+              "migration_food_cost": 10,
+              "observation_sha256": "67d83f4bad158c42eaf23391a633ef46270d13dfd3df8daad90e866ce1d7ef72"
+            }
+          ]
+        }
+      },
+      "keyed_minus_continuous_exit_effect": {
+        "surviving_initial_people": -1,
+        "initial_cohort_meals": 13
+      }
+    },
+    {
+      "environment": "constrained",
+      "seed": 3,
+      "protocols": {
+        "continuous": {
+          "common_pre_intervention_initial_state_sha256": "53c2b3383138ea3186eff90d15626300052dc55aab6bdeafdccb25680289107b",
+          "common_initial_rng_sha256": "59fb895d3d132f3808fad150e1632d61acb9f801805b80899244084da06207cf",
+          "right_minus_left": {
+            "surviving_initial_people": -3,
+            "initial_cohort_meals": -66,
+            "meals_per_initial_person_tick_exact": "-11/60"
+          },
+          "first_closing_rng_divergence_by_stream": {
+            "attitude_rng": 2,
+            "conflict_rng": 2,
+            "reproductive_rng": 2,
+            "reproductive_role_rng": 4,
+            "reproductive_trait_rng": 4,
+            "resistance_rng": 2,
+            "rng": 2,
+            "social_trait_rng": 4,
+            "strategic_rng": 3,
+            "trait_rng": 4
+          },
+          "randomization_trace": [],
+          "arms": [
+            {
+              "exit_enabled": false,
+              "cohort": {
+                "initial_people": 30,
+                "surviving_initial_people": 4,
+                "dead_initial_people": 26,
+                "initial_person_ticks": 360,
+                "observed_initial_person_ticks": 276,
+                "initial_cohort_meals": 402,
+                "meals_per_initial_person_tick_exact": "67/60",
+                "meals_per_observed_initial_person_tick_exact": "67/46",
+                "survivor_selected_meals": 83,
+                "meals_per_survivor_selected_person_tick_exact": "83/48",
+                "entrant_meals": 173,
+                "entrant_observed_person_ticks": 128,
+                "living_entrants": 1
+              },
+              "committed_person_moves": 0,
+              "migration_food_cost": 0,
+              "observation_sha256": "266e59c180b74eb80a4ac6383b57cab91a2b9293284a86df7faa8de4e8906b99"
+            },
+            {
+              "exit_enabled": true,
+              "cohort": {
+                "initial_people": 30,
+                "surviving_initial_people": 1,
+                "dead_initial_people": 29,
+                "initial_person_ticks": 360,
+                "observed_initial_person_ticks": 254,
+                "initial_cohort_meals": 336,
+                "meals_per_initial_person_tick_exact": "14/15",
+                "meals_per_observed_initial_person_tick_exact": "168/127",
+                "survivor_selected_meals": 19,
+                "meals_per_survivor_selected_person_tick_exact": "19/12",
+                "entrant_meals": 114,
+                "entrant_observed_person_ticks": 108,
+                "living_entrants": 0
+              },
+              "committed_person_moves": 32,
+              "migration_food_cost": 23,
+              "observation_sha256": "21da1bf080d60db49d9f268b8c89d37f767af6f78165a34da77208f2a50f752e"
+            }
+          ]
+        },
+        "tick_stream_keyed": {
+          "common_pre_intervention_initial_state_sha256": "53c2b3383138ea3186eff90d15626300052dc55aab6bdeafdccb25680289107b",
+          "common_initial_rng_sha256": "59fb895d3d132f3808fad150e1632d61acb9f801805b80899244084da06207cf",
+          "right_minus_left": {
+            "surviving_initial_people": -1,
+            "initial_cohort_meals": -37,
+            "meals_per_initial_person_tick_exact": "-37/360"
+          },
+          "first_closing_rng_divergence_by_stream": {
+            "attitude_rng": 2,
+            "conflict_rng": 2,
+            "reproductive_rng": 2,
+            "reproductive_role_rng": 2,
+            "reproductive_trait_rng": 2,
+            "resistance_rng": 2,
+            "rng": 2,
+            "social_trait_rng": 2,
+            "strategic_rng": 3,
+            "trait_rng": 2
+          },
+          "randomization_trace": [
+            {
+              "tick": 1,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "37fb83768a1476a0d4c5f4a6b448c9132ff2896de9b5d576a39e1eb1c3fd764e",
+                "conflict_rng": "ffb903a9e85109171922d7ff0a26bf733fcb4383bf4c4b7dd5fb69437def4ecf",
+                "reproductive_rng": "b44a0e8bfe96568c79f4ff7ebd7c792eca4e4945446d4599e638cb7526069afe",
+                "reproductive_role_rng": "a247166f01baedef8465ec0de5d2200d67c81226e2b219cd251178a7a4179d8f",
+                "reproductive_trait_rng": "8971f1205f6006b682dcbe98e9af51a53ca56a7b05c186446c99b931b0c461d3",
+                "resistance_rng": "c52ef84b7b5edcb653ccacfb94dda92675ba5c71aba2eedff84408fa48edb777",
+                "rng": "049fbe33895e2198eec52fa4bd0dfd3d328e2d6b6886266ba5eeb939f297de88",
+                "social_trait_rng": "a8f938b3ed0ed844eee99b2e47c5e657a077c478edbaf38f3829cead1b0119fc",
+                "strategic_rng": "ab5097a0458b172f81fb8dfc4517337fd6e8258232d6a6280cd58d568b951854",
+                "trait_rng": "994c3b31bfb2bad9a90cb3c94e0cb7e10e89bb582d457f37e6c0d21dc5e7e9fb"
+              }
+            },
+            {
+              "tick": 2,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "16bafaf7116ca009aac9a432a0dded5fe9cd207c6e1e867edd8d8b58d941d6d1",
+                "conflict_rng": "d43b424871ed9296557d50fed199fe9299a6c98665badd8a5bc9c38c5ff9da2a",
+                "reproductive_rng": "b08c67b5e6a3a0b9dae5f546f3208d653750df1f5de9c7d94e05ef473b4d9b94",
+                "reproductive_role_rng": "c1b6c53cb2be0f092b96afdb6f14f7567eef201dbdea9559722709032b37ef8c",
+                "reproductive_trait_rng": "f9634b5e6cc6c2e62c7eb5f5e13710acb8e07fe363fadb8a04cb20dc5fb76719",
+                "resistance_rng": "f359db02f35f5e7c58dae379be83e5f8e629486c9a694aeb28943b7b9ca378f3",
+                "rng": "c71ba253b0ce28d9b8ddfb9d8d95cf32d1072977add31881abcd2ef9216788e2",
+                "social_trait_rng": "31df287bc532bf657538eafa7b4ba91523193b5546d74ff43db29b944e24f8b9",
+                "strategic_rng": "d5b88859e78b4c31b298aeeacb1da4a91da3d650d7fb85de4482383b1db6d3b8",
+                "trait_rng": "5c87a6d943ca8f92eeb8ef552dda2538d6fec6d7aaaafb8228b069314506dbd3"
+              }
+            },
+            {
+              "tick": 3,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "b6300f1f359f2e762c66ada00930f5f95eb4ecc15c8608f9fe59c3c741e4eb1b",
+                "conflict_rng": "0963d7c0cec5511c8d25082c5410a53cd81d1f10a88dd5813771aea2ce3b93ba",
+                "reproductive_rng": "0812598113ffa0998e975309a90508f22ac3a862cf77f96d5b9c113c17cf10cb",
+                "reproductive_role_rng": "3f8941b79ac76b20fbf202460b443fecb75b5d36ed52b404c08c58cc14fd78d6",
+                "reproductive_trait_rng": "aacea4f28c54b814c1f07b4d9a258ffead1cfe146371cbe003180f791cbd93da",
+                "resistance_rng": "e63f2a413f88cacdcb0e59c864eb23b00d94baaa71289d5f603aff62fcf908a8",
+                "rng": "03060d7588b1b0fd41773d6491e7155b3773933f674bab4da98338419b48dbd6",
+                "social_trait_rng": "c76cc447d02a27ededbb1f2a78c7296d4b7c40ee4cf1aba73ac1499a9c26c746",
+                "strategic_rng": "0056fc47df7fcad27c5b6bc0c6e61c0fcddab62357208eedae0ce9cbc24acf2f",
+                "trait_rng": "e8de4936fc602f461272dab69f38a0ff0f12bf797c9457ce73804da7055ced93"
+              }
+            },
+            {
+              "tick": 4,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "6cc3a4c328273f2593518e7785a3177f12382b17dff50c7460deddc8e650f85b",
+                "conflict_rng": "37905bf4cfe859a6a36b4e9d13683482db13ecea661e969d2c7d96650af5a9cb",
+                "reproductive_rng": "535763bf25de0be3d6d3e35d4e7efd4a122862efe53a3fbd300abac8691be1a4",
+                "reproductive_role_rng": "b13be7cd0e49da9612d23ea564bfbe32f1b8bdb3973bf4c9e9e85b9e6dbbf4dd",
+                "reproductive_trait_rng": "2df2fcf963b84d83cce17f4641ea99f6906624b00b2549ccfdac4e56c63c495a",
+                "resistance_rng": "19d16ade3b33faa30444be5ac5cdb950d09c9ed0d89218854f3eeebeaa0bf2ed",
+                "rng": "d66942182ee9fde98a26298fbf40a2fc2152427c4f95e8a327d7ca99bfbe6166",
+                "social_trait_rng": "6f2516507f87d59c8052719bba9e5b044886c30f4120eb1216549027f40627da",
+                "strategic_rng": "65241945c722609da5a4a1084095c0be4380534fbb079336fe587b5052fcc9df",
+                "trait_rng": "751f6abee8359bcae5af4638e02f8c9a70c8b619f399ae1604986a8b6ff39bcc"
+              }
+            },
+            {
+              "tick": 5,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "e0b621431d8bcc01c19c856511085e063905f0132cd0e6bfdc00f47aebd95ba4",
+                "conflict_rng": "01ec2ff79edcc2d2acd4c70b28e4258ff96fc34e281c8f427d2088def40cb13f",
+                "reproductive_rng": "538945452a9ac9966cccf480e7b46af54b5ed873ea8c17632508c563d770a45a",
+                "reproductive_role_rng": "1e27a5cf2eed53a7b227d11e0b8b6c030ce66e80b10d915d97f6d58a4e74e28d",
+                "reproductive_trait_rng": "39407380bd97d3147bb776624255c3c678245b92d2ad28077c5bf3a6c9b7a257",
+                "resistance_rng": "df793b2b00ce184bfd9c76c51fc6bc2e11c05f40b0ff83d5df563af2633ae45f",
+                "rng": "6d44b3eeffd8b0f3a98eb531ab6d812a7b04ce3440c42ccfd5eb837effd446ca",
+                "social_trait_rng": "012ad3ca046696f9285331f21f309d769945e6b2b7b21d63b7f56d1ea921856b",
+                "strategic_rng": "60771078ef6917d61a9903a5e546b63c191cf199958f7ab9716ec24bbbfba32e",
+                "trait_rng": "0bba7315a0331717907340d9a0fbb6f4418780ea5b6cbe6b518690b4d3c33689"
+              }
+            },
+            {
+              "tick": 6,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "ceb51fdc217ed18d6924387a4bb63b8a39cf4a60c130424bb89ef7ddd4c5c5d0",
+                "conflict_rng": "94a625cc36b9faba2fabeb266e3792e03a2448f2d80dcf2c90e501f8ede072a0",
+                "reproductive_rng": "681dbc3a6e1329cc8e0746809288c45ac3d40bab8f0616b2030296da21203711",
+                "reproductive_role_rng": "0ba093fc9269f334c22dbff8ab5bf7bcececd11dc4cfcd70dd00758e61c7684c",
+                "reproductive_trait_rng": "06dee43389a06ae99db4465a6410c3818b40cc419d07a1e86efed2526857008a",
+                "resistance_rng": "07f4a5a7f5c87e5d0826baae29c9a09a7e18161e64ef13f719d6d1d1e32de763",
+                "rng": "488088201245f9d2aed12e50c71b803ebbfe089e0c51315386bab8d96c207775",
+                "social_trait_rng": "4e90fc9f13016ccfcbaa6659ec8ba03e453922fb182804509f2bb901bc4b72d0",
+                "strategic_rng": "1ae971f00a5b5978ce0f404b2edb477a47f09ab782a1bf22ad3953676f0d6664",
+                "trait_rng": "a6fc498915b83646e62a450eb96f0e8c3f0aaa23a4024a829f357450dab4e61c"
+              }
+            },
+            {
+              "tick": 7,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "059869a73e0a64e41b668f7b00064b3247af800f78e9bb8189822894b5315be1",
+                "conflict_rng": "bf2a9f81ff77df657163e650a1ddde55f3658b5dd52de1ec45a403fc42d68b4f",
+                "reproductive_rng": "891812a46d787b916e1e626cdf61cd798afe3cc2e41bf8dfc2524adf1a98a246",
+                "reproductive_role_rng": "105516304eb7f8b32aa3da97146caa13c5e795caa2f06aa8b2b5c3aba401fdfc",
+                "reproductive_trait_rng": "1c73434d7811715d7aa421b2574337be8252945782e1d88a2fe4999a6d1a39ee",
+                "resistance_rng": "d8af100dc40209c81a878e334875394753388c0c9a4c37d7c60c438f4b1a3980",
+                "rng": "ec5c7ee87552835e1f14a9d49d819030c823a96d32eefd9007d73950047e46eb",
+                "social_trait_rng": "b8992f2f3c9b00704a6c52b78a696e311387812536ac7fcf14adb0bb2b9ae02a",
+                "strategic_rng": "6bd41598c8d1c398216c92bc70044138ec644a804b2393e14ce81fdae3327774",
+                "trait_rng": "ae8cc729133af9673716fdff7b3766e22f50f53de19c97969baceabd74b24dcb"
+              }
+            },
+            {
+              "tick": 8,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "a73c5e1a62814a02a8e30e44ef7925fc791bedc4a68c7037ba2dc4aa506c80de",
+                "conflict_rng": "b06003918e2ee12a28b05875bb4c7dea79a70abb9b5ebbafeb74b876cd58e28e",
+                "reproductive_rng": "33102123bd902c10dd667833b36e19b6b5df0e95fdf4f792cb09db4d8c60f283",
+                "reproductive_role_rng": "72b52215b74e3dfd724e0c90cb00cba962313ae19ec43683e1f5bc3224a10775",
+                "reproductive_trait_rng": "809d2d4076d0e8b6b1949013e40642aa8847a40faa5c445eabf85df8f8fa9edc",
+                "resistance_rng": "fa8ee387d39912977eef10256ff3166e8f167b42b8f3726801b7c16e25bf8c1d",
+                "rng": "67e602ab218586a3d58afdeb4323267169f37856e1e56d4696530e11eb3974dd",
+                "social_trait_rng": "243cf376aafdbc773b0f8e7649126addf6690933383e0a80957696dbf76f28bf",
+                "strategic_rng": "6458b3a02352b7ece56b8773a7553f40eb9dc5d240ba06071c65d01493b1dc24",
+                "trait_rng": "659c8405f58b2f4e03e90692eaf804ee1bf40091bbdcc9bd370e77bcd6aec6af"
+              }
+            },
+            {
+              "tick": 9,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "77d28f6677a8e3ed6ba17690df5d5195957ca8c9a5460ad3e74060a739914d01",
+                "conflict_rng": "dd39fff4d104e7d2c15168be29e8e81c882dd0414217eb266361229fc1cd51ed",
+                "reproductive_rng": "71400c144045f7aefcb7f0005559c51e56117db99e442bc1d22c86ce63100a57",
+                "reproductive_role_rng": "78378548c0fb635727ffa978ae78b1dadd7ac659413f9686175b257bec937180",
+                "reproductive_trait_rng": "4cd5e5100e2fde05bcd65ae6cf81781d19966117f478055ed07c0870f6da5c46",
+                "resistance_rng": "3a2a8ce6d084de9a45bb865b14a4627491af7fa9fde09a2964bf2c8076f3afdf",
+                "rng": "f0fc14e518c9d5082a87effaf9d49fa78732a2dc2a31ca188ee5e4878e6aec50",
+                "social_trait_rng": "836728cafdbcc8da690865e9856a3d464bf065c339c7252ea0369d6d9014ceca",
+                "strategic_rng": "d092844aeaf9c727826aadb5cb7d6542b5ef8384b3112711d12986bf24cdfe4f",
+                "trait_rng": "517e08839dd3c4676df2470494a9d2eb1076318ae9be76444ae1e1bc9d78a3c9"
+              }
+            },
+            {
+              "tick": 10,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "8949c94b785ee02b1d34068316325d97be44bedc7a99aafa4f70fc5df7b0dbd8",
+                "conflict_rng": "ad62e0bc5056711043f8f337d0954887a7c8062c426d5f032d086d0caebc11d2",
+                "reproductive_rng": "92e863915518309816f873773831012bb6f9102d3e8f244884ed646e9bdd3e91",
+                "reproductive_role_rng": "925791d3b537fff8361b3545b4ae428b8ebb8613b4501c8152c7664a038667f8",
+                "reproductive_trait_rng": "f478ecc621062148d0594631420fdc15bb65540c37b1bf0d5743716a00966bb2",
+                "resistance_rng": "b359364b97805dee761af3338f279bcb0297fd539efb301c2dec726847659f31",
+                "rng": "03155f37be8dc3f838b298e2c155c7d8fa9c785a8ae36732789c41deeb5dd2ce",
+                "social_trait_rng": "7eeee4c5c39ce1fa3349aeebd1e91c9861648ffe55c3948f62ec50d35fcf917f",
+                "strategic_rng": "49aa390e1ee391d8587c2f403e620a4c5d2b28e8d02a1ccfbb8a37f76d515e1b",
+                "trait_rng": "edaa390ef0abf172d5fe181740beaf6cfef551bd6a206b2b2d87ac2d03947a8d"
+              }
+            },
+            {
+              "tick": 11,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "1512f82a3b4e943d92bf14dcfeff0fed7d81b436d3244c899af98f813b2a6b24",
+                "conflict_rng": "5634a8cfaa7ee0422cb2406e695b7829752cd8eea84fd1818d5dfbebaf3d354c",
+                "reproductive_rng": "a458ddad8148b03b26b943f4eec6750d7fb843aab1228397b1b97bb2ff429ff2",
+                "reproductive_role_rng": "4863bd1be0a70acd4f17cb95900b86bba5150c934437115c00d7ec55ca6e3bd9",
+                "reproductive_trait_rng": "7c1b98adcc507e9c30eee6c4a7ffa95dfd0c48f13f4945c794d5c2ccde3df616",
+                "resistance_rng": "b5b3be932b82a134cfc92774538678ca729d422f9b6e3e87315944132766b6aa",
+                "rng": "1e30bf027bf5f733b0aff226d9b610551f65c9f63e673c655dc3e23e470702bf",
+                "social_trait_rng": "4fdb304b0442ab52296bcb0621896dc5edffbfa5aba966c0a022a90b7ba7de74",
+                "strategic_rng": "403b34ee35bd13e410f0d76f218ab10331f92d34c5f6fe3a8c98b967fb1be93a",
+                "trait_rng": "a00c03411ddab429db4c08d6a26d839054d27822ff35146185deeb0484af0531"
+              }
+            },
+            {
+              "tick": 12,
+              "namespace": "paired-exit/v1",
+              "stream_seed_sha256": {
+                "attitude_rng": "b8f226889d2675c728234054e8ae61f60ddfdc790fb0f0a1d284466271cf18db",
+                "conflict_rng": "44141a693cbfcecaa3b181a79dbaae2960cae6cbfefac1654120f89951619699",
+                "reproductive_rng": "1ca08f91e9e4a6e1703052f09f784e2c6ef4be03c0a16444dafd836887f51772",
+                "reproductive_role_rng": "7a137d8c22161f944114ecadd8c3c73904f1005b969fd09bbcf5afdae79a6beb",
+                "reproductive_trait_rng": "aeb32e583641e57714646431c47b1a669932077aab16e97601c9f90c48249c6a",
+                "resistance_rng": "5fc56a4d7d1cf2ed577ce764f006e5c957c6e085b07a20153bdbeed08143ac99",
+                "rng": "f8e9d94c8df7e626724ea12c8f668b192716c115b722f2c9c38a39f89376f6ab",
+                "social_trait_rng": "c9338a582c19a8921a31b3952541c5fbb9bd184f5447156756fdff1cd4c97f2f",
+                "strategic_rng": "b164ff9a9b3e57548e2d31f19ad91348e153ddb7cea616eea727cb74d4fd3a95",
+                "trait_rng": "628a303f6e7f020d7703f6c2a222ef53ae8012182c3d43fcda9ca7982ca7dd6e"
+              }
+            }
+          ],
+          "arms": [
+            {
+              "exit_enabled": false,
+              "cohort": {
+                "initial_people": 30,
+                "surviving_initial_people": 5,
+                "dead_initial_people": 25,
+                "initial_person_ticks": 360,
+                "observed_initial_person_ticks": 285,
+                "initial_cohort_meals": 429,
+                "meals_per_initial_person_tick_exact": "143/120",
+                "meals_per_observed_initial_person_tick_exact": "143/95",
+                "survivor_selected_meals": 99,
+                "meals_per_survivor_selected_person_tick_exact": "33/20",
+                "entrant_meals": 168,
+                "entrant_observed_person_ticks": 132,
+                "living_entrants": 0
+              },
+              "committed_person_moves": 0,
+              "migration_food_cost": 0,
+              "observation_sha256": "5d270b5da9d246657a8bcd75ae4cb304689d4332fc8961e9d917bf8416fd6d4b"
+            },
+            {
+              "exit_enabled": true,
+              "cohort": {
+                "initial_people": 30,
+                "surviving_initial_people": 4,
+                "dead_initial_people": 26,
+                "initial_person_ticks": 360,
+                "observed_initial_person_ticks": 276,
+                "initial_cohort_meals": 392,
+                "meals_per_initial_person_tick_exact": "49/45",
+                "meals_per_observed_initial_person_tick_exact": "98/69",
+                "survivor_selected_meals": 83,
+                "meals_per_survivor_selected_person_tick_exact": "83/48",
+                "entrant_meals": 130,
+                "entrant_observed_person_ticks": 101,
+                "living_entrants": 2
+              },
+              "committed_person_moves": 30,
+              "migration_food_cost": 22,
+              "observation_sha256": "3ddbbf3dc6ea7cc270915066ad1a0c231c1eb1d81dca843e58e385b335741b4c"
+            }
+          ]
+        }
+      },
+      "keyed_minus_continuous_exit_effect": {
+        "surviving_initial_people": 2,
+        "initial_cohort_meals": 29
+      }
+    }
+  ],
+  "scope": "Eight fixed initialization scenarios, each with two randomization protocols and two exit arms. Keyed substreams rejoin at each tick boundary, not at person/event boundaries. Continuous versus keyed outcomes compare distinct deterministic pseudorandom schedules; differences are not estimates of bias or which protocol is correct. No independent empirical observations, uncertainty estimate, welfare or institutional ranking."
+}

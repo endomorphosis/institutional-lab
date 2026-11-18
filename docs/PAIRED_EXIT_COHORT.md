@@ -108,3 +108,10 @@ prove evolutionary stability, or validate a high-fidelity human society model.
 retains all original seed/environment cases while varying the initial rule-to-site
 assignment. Within-seed survival effects can change sign. This tests a previously
 fixed design choice without turning origin labels into causal regime effects.
+
+## Optional randomization protocol
+
+[Tick/stream randomization](TICK_STREAM_RANDOMIZATION.md) optionally resets all
+named RNG streams to matching seeds at each tick boundary. It preserves default
+continuous behavior, does not promise within-tick person/event alignment, and
+retains a fixed comparison showing sensitivity of some exit-effect signs.
