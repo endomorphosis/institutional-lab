@@ -13,6 +13,7 @@ from .integrated_society import IntegratedConfig, IntegratedSocietyWorld
 from .multilevel import REGIMES
 from .tick_randomization import prepare_tick
 from .entry_cohorts import EntryCohortLedger
+from .institutional_boundaries import BoundaryAudit
 
 
 def cohort_summary(founders, observations, living, ticks):
@@ -55,7 +56,7 @@ def _rng_states(world):
     return {name:rng.getstate() for name,rng in sorted(vars(world).items()) if isinstance(rng,Random)}
 
 
-def run_pair(*,seed=0,ticks=12,config_overrides=None,enabled_arms=(False,True),regimes=None,randomization='continuous',track_entry_cohorts=False,site_actions=None):
+def run_pair(*,seed=0,ticks=12,config_overrides=None,enabled_arms=(False,True),regimes=None,randomization='continuous',track_entry_cohorts=False,site_actions=None,track_institutional_boundaries=False):
     """Clone one initialized world before toggling exit.
 
     Default continuous mode never re-seeds; opt-in keyed mode resets each named
@@ -64,6 +65,7 @@ def run_pair(*,seed=0,ticks=12,config_overrides=None,enabled_arms=(False,True),r
     Equal initial RNG state is not invariant common shocks after paths diverge.
     The same-toggle option is an identity diagnostic, not another treatment.
     """
+    if type(track_institutional_boundaries) is not bool:raise ValueError('Require boolean boundary audit flag')
     if type(track_entry_cohorts) is not bool:raise ValueError('Require boolean entry-cohort flag')
     if type(seed) is not int or type(ticks) is not int or not 1<=ticks<=120:
         raise ValueError('Require integer seed and ticks in [1,120]')
@@ -92,6 +94,7 @@ def run_pair(*,seed=0,ticks=12,config_overrides=None,enabled_arms=(False,True),r
         if site_actions is not None:world.set_actions(deepcopy(site_actions))
         world.check()
     ledgers=[EntryCohortLedger(founders) for _ in worlds] if track_entry_cohorts else None
+    boundary_audits=[BoundaryAudit() for _ in worlds] if track_institutional_boundaries else None
     history=[[],[]];rng_divergence=None
     stream_divergence={name:None for name in initial_rng}
     randomization_trace=[]
@@ -103,11 +106,16 @@ def run_pair(*,seed=0,ticks=12,config_overrides=None,enabled_arms=(False,True),r
             randomization_trace.append(records[0])
         for i,world in enumerate(worlds):
             opening={p.pid for p in world.living()}
+            if boundary_audits is not None:
+                opening_labels={p.pid:dict(site=p.group,regime=world.societies[p.society]['regime'],alive=True) for p in world.living()}
             start=len(world.observations)
             world.step();world.check()
             rows=world.observations[start:]
             if len(rows)!=len(opening) or {r['pid'] for r in rows}!=opening or any(r['tick']!=tick or r['scope']!='final_after_migration' for r in rows):
                 raise ArithmeticError('Completed observations must cover exactly opening living people')
+            if boundary_audits is not None:
+                closing_labels={p.pid:dict(site=p.group,regime=world.societies[p.society]['regime'],alive=p.alive) for p in world.people.values()}
+                boundary_audits[i].advance(tick,opening_labels,closing_labels,rows,founders)
             if ledgers is not None:
                 ledgers[i].advance(tick,world.people,{p.pid for p in world.living()},rows)
             summary=cohort_summary(founders,world.observations,{p.pid for p in world.living()},tick)
@@ -129,6 +137,7 @@ def run_pair(*,seed=0,ticks=12,config_overrides=None,enabled_arms=(False,True),r
                    [r for r in world.observations if r['pid'] in origin and origin[r['pid']]==site],
                    living & {p for p in founders if origin[p]==site},ticks) for site in range(3)}
         arms.append({'exit_enabled':world.config.exit_enabled,'configuration':json.loads(json.dumps(asdict(world.config))),
+                     **({'institutional_boundaries':boundary_audits[arm_index].summary()} if boundary_audits is not None else {}),
                      **({'entry_cohorts':ledgers[arm_index].summary()} if ledgers is not None else {}),
                      **({'barrier_accounting':{
                          'committed_site_ticks':sum(e['event']=='exit_barrier_committed' for e in world.mechanism_events),

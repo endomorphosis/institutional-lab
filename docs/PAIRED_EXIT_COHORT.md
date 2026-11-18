@@ -122,3 +122,7 @@ founder survival-time and meal contrasts beyond the 12-tick endpoint.
 [Exit/barrier factorial](EXIT_BARRIER_FACTORIAL.md) separates permission from
 persistent costly barrier requests using all four configurations and balanced
 initial regime placements.
+
+[Institutional boundary audit](INSTITUTIONAL_BOUNDARY_AUDIT.md) makes opening
+versus closing site/rule labels explicit before attributing completed nutrition
+rows to an institution.
