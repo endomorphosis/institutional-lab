@@ -87,3 +87,7 @@ evolutionary stability result.
 Tests exhaust small rational simplexes against enumeration, check witnesses,
 ties and degenerate rewards, reproduce the entire report, verify nested bounds
 and conditional regret guarantees, and check target non-leakage.
+
+[Finite-horizon stopping](STOPPING_EXIT.md) lets retention preserve later exit
+options. Its rectangular maximin-payoff objective is distinct from this
+one-period pure-action minimax-regret objective.
