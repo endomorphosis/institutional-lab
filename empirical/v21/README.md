@@ -59,3 +59,10 @@ ACS income is for the 12 months preceding each interview, inflation-adjusted to 
 Every source URL and exact cell/field label is in `manifest.json` or the fixture `tables` objects. PEP fields are `POPESTIMATE2023/2024`, `BIRTHS2024`, `DEATHS2024`, `INTERNATIONALMIG2024`, `DOMESTICMIG2024`, `RESIDUAL2024` for the `SUMLEV=010,STATE=00` row. Dates are defined in the retained file-layout PDF.
 
 These agency-produced statistical tables are US federal government works/public-domain data in the United States (17 USC 105). This is not a blanket license to agency logos or third-party images, and no agency endorsement is claimed. Attribute Census/CDC, release/table, year/vintage and exact URL. Reuse has no credential requirement for these retained public downloads. No private microdata or personal identifiers were acquired.
+
+## Integer household-composition templates
+
+[Finite household templates](../../docs/INTEGER_HOUSEHOLD_TEMPLATES.md) apportion
+the validated type × reported-size × income joint into an exact requested number
+of whole household descriptors. They retain finite-size and marginal errors,
+without inventing individual attributes or changing the integrated engine.
