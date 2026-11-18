@@ -12,6 +12,7 @@ from random import Random
 from .integrated_society import IntegratedConfig, IntegratedSocietyWorld
 from .multilevel import REGIMES
 from .tick_randomization import prepare_tick
+from .entry_cohorts import EntryCohortLedger
 
 
 def cohort_summary(founders, observations, living, ticks):
@@ -54,7 +55,7 @@ def _rng_states(world):
     return {name:rng.getstate() for name,rng in sorted(vars(world).items()) if isinstance(rng,Random)}
 
 
-def run_pair(*,seed=0,ticks=12,config_overrides=None,enabled_arms=(False,True),regimes=None,randomization='continuous'):
+def run_pair(*,seed=0,ticks=12,config_overrides=None,enabled_arms=(False,True),regimes=None,randomization='continuous',track_entry_cohorts=False):
     """Clone one initialized world before toggling exit.
 
     Default continuous mode never re-seeds; opt-in keyed mode resets each named
@@ -63,6 +64,7 @@ def run_pair(*,seed=0,ticks=12,config_overrides=None,enabled_arms=(False,True),r
     Equal initial RNG state is not invariant common shocks after paths diverge.
     The same-toggle option is an identity diagnostic, not another treatment.
     """
+    if type(track_entry_cohorts) is not bool:raise ValueError('Require boolean entry-cohort flag')
     if type(seed) is not int or type(ticks) is not int or not 1<=ticks<=120:
         raise ValueError('Require integer seed and ticks in [1,120]')
     if not isinstance(enabled_arms,(tuple,list)) or len(enabled_arms)!=2 or any(type(x) is not bool for x in enabled_arms):
@@ -88,6 +90,7 @@ def run_pair(*,seed=0,ticks=12,config_overrides=None,enabled_arms=(False,True),r
         world.config=replace(world.config,exit_enabled=enabled)
         world.mechanism_config=world.config
         world.check()
+    ledgers=[EntryCohortLedger(founders) for _ in worlds] if track_entry_cohorts else None
     history=[[],[]];rng_divergence=None
     stream_divergence={name:None for name in initial_rng}
     randomization_trace=[]
@@ -104,6 +107,8 @@ def run_pair(*,seed=0,ticks=12,config_overrides=None,enabled_arms=(False,True),r
             rows=world.observations[start:]
             if len(rows)!=len(opening) or {r['pid'] for r in rows}!=opening or any(r['tick']!=tick or r['scope']!='final_after_migration' for r in rows):
                 raise ArithmeticError('Completed observations must cover exactly opening living people')
+            if ledgers is not None:
+                ledgers[i].advance(tick,world.people,{p.pid for p in world.living()},rows)
             summary=cohort_summary(founders,world.observations,{p.pid for p in world.living()},tick)
             history[i].append({'tick':tick,'population':len(world.living()),'inventory':world.inventory(),
                                'surviving_initial_people':summary['surviving_initial_people'],
@@ -115,7 +120,7 @@ def run_pair(*,seed=0,ticks=12,config_overrides=None,enabled_arms=(False,True),r
             if stream_divergence[name] is None and left_rng[name]!=right_rng[name]:stream_divergence[name]=tick
         if rng_divergence is None and left_rng!=right_rng:rng_divergence=tick
     arms=[]
-    for world,trace in zip(worlds,history):
+    for arm_index,(world,trace) in enumerate(zip(worlds,history)):
         living={p.pid for p in world.living()}
         moves=[e for e in world.mechanism_events if e['event']=='migration_committed']
         rejection=Counter(e['reason'] for e in world.mechanism_events if e['event']=='migration_rejected')
@@ -123,6 +128,7 @@ def run_pair(*,seed=0,ticks=12,config_overrides=None,enabled_arms=(False,True),r
                    [r for r in world.observations if r['pid'] in origin and origin[r['pid']]==site],
                    living & {p for p in founders if origin[p]==site},ticks) for site in range(3)}
         arms.append({'exit_enabled':world.config.exit_enabled,'configuration':json.loads(json.dumps(asdict(world.config))),
+                     **({'entry_cohorts':ledgers[arm_index].summary()} if ledgers is not None else {}),
                      'cohort':cohort_summary(founders,world.observations,living,ticks),
                      'by_initial_site':by_origin,'trajectory':trace,
                      'committed_household_moves':len(moves),

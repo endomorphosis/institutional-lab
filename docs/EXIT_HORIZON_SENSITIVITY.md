@@ -69,3 +69,6 @@ with nonzero path effects, strict sign reversal, malformed trajectories and
 controls, independently run short-versus-long path prefixes under both protocols,
 and full retained report reproduction. Discrete accounting identities are tested
 in Python; this addition contains no new Lean theorem or pipeline refinement proof.
+
+[Whole-population entry cohorts](EXIT_POPULATION_COHORTS.md) extend accounting
+to policy-dependent entrants without treating them as matched people across arms.

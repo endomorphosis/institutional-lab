@@ -1,0 +1,3986 @@
+{
+  "schema": "institutional-lab/exit-population-cohorts/v1",
+  "ticks": 24,
+  "settings": {
+    "founders_per_group": 10,
+    "group_capacity": 32,
+    "initial_food": 24,
+    "maximum_age": 18,
+    "maturity": 2,
+    "trace": true,
+    "genetic_strength": 0.4,
+    "genetic_mutation": 0.0,
+    "trait_mutation": 0.0,
+    "social_mutation": 0.0,
+    "reproductive_mutation": 0.0,
+    "fertility_probability_low": 0.5,
+    "fertility_probability_high": 1.0,
+    "status_threshold": 100,
+    "partnership_limit": 2,
+    "investment_endowment": 2,
+    "bond_maintenance_cost": 1,
+    "conflict_enabled": true,
+    "resistance_enabled": true,
+    "social_genetics_enabled": true,
+    "institutional_learning": 0.0,
+    "institutional_mutation": 0.0,
+    "monitoring_cost": 0,
+    "private_tax_per_adult": 1,
+    "distribution_cash_limit": 8
+  },
+  "cases": [
+    {
+      "environment": "abundant",
+      "seed": 0,
+      "protocol": "continuous",
+      "initial_state_sha256": "d2eeeb2a62423093b28402a96c6c861d20e049919d648852edc20a0289db6699",
+      "initial_rng_sha256": "73dba2ceca32fcc720b1329d1014a1ac8d66df4febd093d2138340de1c14f695",
+      "arms": [
+        {
+          "exit_enabled": false,
+          "entry_cohorts": {
+            "completed_ticks": 24,
+            "cohorts": [
+              {
+                "entry_tick": 0,
+                "registered_people": 30,
+                "living_people": 0,
+                "dead_people": 30,
+                "realized_meals": 692,
+                "opening_alive_person_ticks": 389,
+                "closing_alive_person_ticks": 359,
+                "potential_post_entry_person_ticks": 720,
+                "meals_per_potential_post_entry_person_tick_exact": "173/180",
+                "meals_per_opening_alive_person_tick_exact": "692/389"
+              },
+              {
+                "entry_tick": 1,
+                "registered_people": 10,
+                "living_people": 0,
+                "dead_people": 10,
+                "realized_meals": 195,
+                "opening_alive_person_ticks": 132,
+                "closing_alive_person_ticks": 132,
+                "potential_post_entry_person_ticks": 230,
+                "meals_per_potential_post_entry_person_tick_exact": "39/46",
+                "meals_per_opening_alive_person_tick_exact": "65/44"
+              },
+              {
+                "entry_tick": 2,
+                "registered_people": 6,
+                "living_people": 0,
+                "dead_people": 6,
+                "realized_meals": 140,
+                "opening_alive_person_ticks": 92,
+                "closing_alive_person_ticks": 92,
+                "potential_post_entry_person_ticks": 132,
+                "meals_per_potential_post_entry_person_tick_exact": "35/33",
+                "meals_per_opening_alive_person_tick_exact": "35/23"
+              },
+              {
+                "entry_tick": 3,
+                "registered_people": 4,
+                "living_people": 0,
+                "dead_people": 4,
+                "realized_meals": 93,
+                "opening_alive_person_ticks": 63,
+                "closing_alive_person_ticks": 63,
+                "potential_post_entry_person_ticks": 84,
+                "meals_per_potential_post_entry_person_tick_exact": "31/28",
+                "meals_per_opening_alive_person_tick_exact": "31/21"
+              },
+              {
+                "entry_tick": 4,
+                "registered_people": 3,
+                "living_people": 0,
+                "dead_people": 3,
+                "realized_meals": 60,
+                "opening_alive_person_ticks": 40,
+                "closing_alive_person_ticks": 40,
+                "potential_post_entry_person_ticks": 60,
+                "meals_per_potential_post_entry_person_tick_exact": "1",
+                "meals_per_opening_alive_person_tick_exact": "3/2"
+              },
+              {
+                "entry_tick": 6,
+                "registered_people": 1,
+                "living_people": 0,
+                "dead_people": 1,
+                "realized_meals": 23,
+                "opening_alive_person_ticks": 15,
+                "closing_alive_person_ticks": 15,
+                "potential_post_entry_person_ticks": 18,
+                "meals_per_potential_post_entry_person_tick_exact": "23/18",
+                "meals_per_opening_alive_person_tick_exact": "23/15"
+              },
+              {
+                "entry_tick": 7,
+                "registered_people": 1,
+                "living_people": 0,
+                "dead_people": 1,
+                "realized_meals": 9,
+                "opening_alive_person_ticks": 7,
+                "closing_alive_person_ticks": 7,
+                "potential_post_entry_person_ticks": 17,
+                "meals_per_potential_post_entry_person_tick_exact": "9/17",
+                "meals_per_opening_alive_person_tick_exact": "9/7"
+              }
+            ],
+            "total": {
+              "registered_people": 55,
+              "living_people": 0,
+              "dead_people": 55,
+              "realized_meals": 1212,
+              "opening_alive_person_ticks": 738,
+              "closing_alive_person_ticks": 708,
+              "potential_post_entry_person_ticks": 1261
+            },
+            "scope": "Cohort zero is initial people; positive entry tick is first appearance at a completed tick. End-tick entrants have no opening exposure in their entry tick. Entry cohorts are arm-specific realized populations, not matched individuals across policies. Post-death potential slots have zero meals; this is not a utility-of-death judgment."
+          },
+          "entrants": {
+            "registered_people": 25,
+            "living_people": 0,
+            "dead_people": 25,
+            "realized_meals": 520,
+            "opening_alive_person_ticks": 349,
+            "closing_alive_person_ticks": 349,
+            "potential_post_entry_person_ticks": 541
+          },
+          "observation_sha256": "6f1d98fcecd783e00af8657a3cb5df7eb17ec68dbd90a2900936eea650efd717"
+        },
+        {
+          "exit_enabled": true,
+          "entry_cohorts": {
+            "completed_ticks": 24,
+            "cohorts": [
+              {
+                "entry_tick": 0,
+                "registered_people": 30,
+                "living_people": 0,
+                "dead_people": 30,
+                "realized_meals": 730,
+                "opening_alive_person_ticks": 405,
+                "closing_alive_person_ticks": 375,
+                "potential_post_entry_person_ticks": 720,
+                "meals_per_potential_post_entry_person_tick_exact": "73/72",
+                "meals_per_opening_alive_person_tick_exact": "146/81"
+              },
+              {
+                "entry_tick": 1,
+                "registered_people": 10,
+                "living_people": 0,
+                "dead_people": 10,
+                "realized_meals": 241,
+                "opening_alive_person_ticks": 139,
+                "closing_alive_person_ticks": 139,
+                "potential_post_entry_person_ticks": 230,
+                "meals_per_potential_post_entry_person_tick_exact": "241/230",
+                "meals_per_opening_alive_person_tick_exact": "241/139"
+              },
+              {
+                "entry_tick": 2,
+                "registered_people": 6,
+                "living_people": 0,
+                "dead_people": 6,
+                "realized_meals": 165,
+                "opening_alive_person_ticks": 99,
+                "closing_alive_person_ticks": 99,
+                "potential_post_entry_person_ticks": 132,
+                "meals_per_potential_post_entry_person_tick_exact": "5/4",
+                "meals_per_opening_alive_person_tick_exact": "5/3"
+              },
+              {
+                "entry_tick": 3,
+                "registered_people": 2,
+                "living_people": 0,
+                "dead_people": 2,
+                "realized_meals": 26,
+                "opening_alive_person_ticks": 21,
+                "closing_alive_person_ticks": 21,
+                "potential_post_entry_person_ticks": 42,
+                "meals_per_potential_post_entry_person_tick_exact": "13/21",
+                "meals_per_opening_alive_person_tick_exact": "26/21"
+              },
+              {
+                "entry_tick": 4,
+                "registered_people": 2,
+                "living_people": 0,
+                "dead_people": 2,
+                "realized_meals": 14,
+                "opening_alive_person_ticks": 12,
+                "closing_alive_person_ticks": 12,
+                "potential_post_entry_person_ticks": 40,
+                "meals_per_potential_post_entry_person_tick_exact": "7/20",
+                "meals_per_opening_alive_person_tick_exact": "7/6"
+              },
+              {
+                "entry_tick": 9,
+                "registered_people": 1,
+                "living_people": 0,
+                "dead_people": 1,
+                "realized_meals": 24,
+                "opening_alive_person_ticks": 15,
+                "closing_alive_person_ticks": 15,
+                "potential_post_entry_person_ticks": 15,
+                "meals_per_potential_post_entry_person_tick_exact": "8/5",
+                "meals_per_opening_alive_person_tick_exact": "8/5"
+              },
+              {
+                "entry_tick": 14,
+                "registered_people": 1,
+                "living_people": 1,
+                "dead_people": 0,
+                "realized_meals": 17,
+                "opening_alive_person_ticks": 10,
+                "closing_alive_person_ticks": 11,
+                "potential_post_entry_person_ticks": 10,
+                "meals_per_potential_post_entry_person_tick_exact": "17/10",
+                "meals_per_opening_alive_person_tick_exact": "17/10"
+              }
+            ],
+            "total": {
+              "registered_people": 52,
+              "living_people": 1,
+              "dead_people": 51,
+              "realized_meals": 1217,
+              "opening_alive_person_ticks": 701,
+              "closing_alive_person_ticks": 672,
+              "potential_post_entry_person_ticks": 1189
+            },
+            "scope": "Cohort zero is initial people; positive entry tick is first appearance at a completed tick. End-tick entrants have no opening exposure in their entry tick. Entry cohorts are arm-specific realized populations, not matched individuals across policies. Post-death potential slots have zero meals; this is not a utility-of-death judgment."
+          },
+          "entrants": {
+            "registered_people": 22,
+            "living_people": 1,
+            "dead_people": 21,
+            "realized_meals": 487,
+            "opening_alive_person_ticks": 296,
+            "closing_alive_person_ticks": 297,
+            "potential_post_entry_person_ticks": 469
+          },
+          "observation_sha256": "c3c4bc5f69465f28059d860ca8a7533e3cef926c0aa20f1bfbb360176a12249d"
+        }
+      ],
+      "enabled_minus_disabled": {
+        "total": {
+          "registered_people": -3,
+          "living_people": 1,
+          "dead_people": -4,
+          "realized_meals": 5,
+          "opening_alive_person_ticks": -37,
+          "closing_alive_person_ticks": -36,
+          "potential_post_entry_person_ticks": -72
+        },
+        "entrants": {
+          "registered_people": -3,
+          "living_people": 1,
+          "dead_people": -4,
+          "realized_meals": -33,
+          "opening_alive_person_ticks": -53,
+          "closing_alive_person_ticks": -52,
+          "potential_post_entry_person_ticks": -72
+        },
+        "founders": {
+          "registered_people": 0,
+          "living_people": 0,
+          "dead_people": 0,
+          "realized_meals": 38,
+          "opening_alive_person_ticks": 16,
+          "closing_alive_person_ticks": 16,
+          "potential_post_entry_person_ticks": 0
+        }
+      }
+    },
+    {
+      "environment": "abundant",
+      "seed": 0,
+      "protocol": "tick_stream_keyed",
+      "initial_state_sha256": "d2eeeb2a62423093b28402a96c6c861d20e049919d648852edc20a0289db6699",
+      "initial_rng_sha256": "73dba2ceca32fcc720b1329d1014a1ac8d66df4febd093d2138340de1c14f695",
+      "arms": [
+        {
+          "exit_enabled": false,
+          "entry_cohorts": {
+            "completed_ticks": 24,
+            "cohorts": [
+              {
+                "entry_tick": 0,
+                "registered_people": 30,
+                "living_people": 0,
+                "dead_people": 30,
+                "realized_meals": 643,
+                "opening_alive_person_ticks": 374,
+                "closing_alive_person_ticks": 344,
+                "potential_post_entry_person_ticks": 720,
+                "meals_per_potential_post_entry_person_tick_exact": "643/720",
+                "meals_per_opening_alive_person_tick_exact": "643/374"
+              },
+              {
+                "entry_tick": 1,
+                "registered_people": 11,
+                "living_people": 0,
+                "dead_people": 11,
+                "realized_meals": 262,
+                "opening_alive_person_ticks": 164,
+                "closing_alive_person_ticks": 164,
+                "potential_post_entry_person_ticks": 253,
+                "meals_per_potential_post_entry_person_tick_exact": "262/253",
+                "meals_per_opening_alive_person_tick_exact": "131/82"
+              },
+              {
+                "entry_tick": 2,
+                "registered_people": 4,
+                "living_people": 0,
+                "dead_people": 4,
+                "realized_meals": 94,
+                "opening_alive_person_ticks": 60,
+                "closing_alive_person_ticks": 60,
+                "potential_post_entry_person_ticks": 88,
+                "meals_per_potential_post_entry_person_tick_exact": "47/44",
+                "meals_per_opening_alive_person_tick_exact": "47/30"
+              },
+              {
+                "entry_tick": 3,
+                "registered_people": 3,
+                "living_people": 0,
+                "dead_people": 3,
+                "realized_meals": 49,
+                "opening_alive_person_ticks": 35,
+                "closing_alive_person_ticks": 35,
+                "potential_post_entry_person_ticks": 63,
+                "meals_per_potential_post_entry_person_tick_exact": "7/9",
+                "meals_per_opening_alive_person_tick_exact": "7/5"
+              },
+              {
+                "entry_tick": 4,
+                "registered_people": 3,
+                "living_people": 0,
+                "dead_people": 3,
+                "realized_meals": 37,
+                "opening_alive_person_ticks": 28,
+                "closing_alive_person_ticks": 28,
+                "potential_post_entry_person_ticks": 60,
+                "meals_per_potential_post_entry_person_tick_exact": "37/60",
+                "meals_per_opening_alive_person_tick_exact": "37/28"
+              },
+              {
+                "entry_tick": 5,
+                "registered_people": 1,
+                "living_people": 0,
+                "dead_people": 1,
+                "realized_meals": 28,
+                "opening_alive_person_ticks": 18,
+                "closing_alive_person_ticks": 18,
+                "potential_post_entry_person_ticks": 19,
+                "meals_per_potential_post_entry_person_tick_exact": "28/19",
+                "meals_per_opening_alive_person_tick_exact": "14/9"
+              },
+              {
+                "entry_tick": 6,
+                "registered_people": 2,
+                "living_people": 0,
+                "dead_people": 2,
+                "realized_meals": 46,
+                "opening_alive_person_ticks": 30,
+                "closing_alive_person_ticks": 30,
+                "potential_post_entry_person_ticks": 36,
+                "meals_per_potential_post_entry_person_tick_exact": "23/18",
+                "meals_per_opening_alive_person_tick_exact": "23/15"
+              },
+              {
+                "entry_tick": 11,
+                "registered_people": 1,
+                "living_people": 0,
+                "dead_people": 1,
+                "realized_meals": 8,
+                "opening_alive_person_ticks": 6,
+                "closing_alive_person_ticks": 6,
+                "potential_post_entry_person_ticks": 13,
+                "meals_per_potential_post_entry_person_tick_exact": "8/13",
+                "meals_per_opening_alive_person_tick_exact": "4/3"
+              },
+              {
+                "entry_tick": 15,
+                "registered_people": 1,
+                "living_people": 0,
+                "dead_people": 1,
+                "realized_meals": 4,
+                "opening_alive_person_ticks": 5,
+                "closing_alive_person_ticks": 5,
+                "potential_post_entry_person_ticks": 9,
+                "meals_per_potential_post_entry_person_tick_exact": "4/9",
+                "meals_per_opening_alive_person_tick_exact": "4/5"
+              }
+            ],
+            "total": {
+              "registered_people": 56,
+              "living_people": 0,
+              "dead_people": 56,
+              "realized_meals": 1171,
+              "opening_alive_person_ticks": 720,
+              "closing_alive_person_ticks": 690,
+              "potential_post_entry_person_ticks": 1261
+            },
+            "scope": "Cohort zero is initial people; positive entry tick is first appearance at a completed tick. End-tick entrants have no opening exposure in their entry tick. Entry cohorts are arm-specific realized populations, not matched individuals across policies. Post-death potential slots have zero meals; this is not a utility-of-death judgment."
+          },
+          "entrants": {
+            "registered_people": 26,
+            "living_people": 0,
+            "dead_people": 26,
+            "realized_meals": 528,
+            "opening_alive_person_ticks": 346,
+            "closing_alive_person_ticks": 346,
+            "potential_post_entry_person_ticks": 541
+          },
+          "observation_sha256": "47e1f3e6142a237efc750392442b9bb74833185bc768e63570ce55d1c3859dae"
+        },
+        {
+          "exit_enabled": true,
+          "entry_cohorts": {
+            "completed_ticks": 24,
+            "cohorts": [
+              {
+                "entry_tick": 0,
+                "registered_people": 30,
+                "living_people": 0,
+                "dead_people": 30,
+                "realized_meals": 695,
+                "opening_alive_person_ticks": 395,
+                "closing_alive_person_ticks": 365,
+                "potential_post_entry_person_ticks": 720,
+                "meals_per_potential_post_entry_person_tick_exact": "139/144",
+                "meals_per_opening_alive_person_tick_exact": "139/79"
+              },
+              {
+                "entry_tick": 1,
+                "registered_people": 11,
+                "living_people": 0,
+                "dead_people": 11,
+                "realized_meals": 281,
+                "opening_alive_person_ticks": 162,
+                "closing_alive_person_ticks": 162,
+                "potential_post_entry_person_ticks": 253,
+                "meals_per_potential_post_entry_person_tick_exact": "281/253",
+                "meals_per_opening_alive_person_tick_exact": "281/162"
+              },
+              {
+                "entry_tick": 2,
+                "registered_people": 4,
+                "living_people": 0,
+                "dead_people": 4,
+                "realized_meals": 89,
+                "opening_alive_person_ticks": 54,
+                "closing_alive_person_ticks": 54,
+                "potential_post_entry_person_ticks": 88,
+                "meals_per_potential_post_entry_person_tick_exact": "89/88",
+                "meals_per_opening_alive_person_tick_exact": "89/54"
+              },
+              {
+                "entry_tick": 3,
+                "registered_people": 2,
+                "living_people": 0,
+                "dead_people": 2,
+                "realized_meals": 23,
+                "opening_alive_person_ticks": 18,
+                "closing_alive_person_ticks": 18,
+                "potential_post_entry_person_ticks": 42,
+                "meals_per_potential_post_entry_person_tick_exact": "23/42",
+                "meals_per_opening_alive_person_tick_exact": "23/18"
+              }
+            ],
+            "total": {
+              "registered_people": 47,
+              "living_people": 0,
+              "dead_people": 47,
+              "realized_meals": 1088,
+              "opening_alive_person_ticks": 629,
+              "closing_alive_person_ticks": 599,
+              "potential_post_entry_person_ticks": 1103
+            },
+            "scope": "Cohort zero is initial people; positive entry tick is first appearance at a completed tick. End-tick entrants have no opening exposure in their entry tick. Entry cohorts are arm-specific realized populations, not matched individuals across policies. Post-death potential slots have zero meals; this is not a utility-of-death judgment."
+          },
+          "entrants": {
+            "registered_people": 17,
+            "living_people": 0,
+            "dead_people": 17,
+            "realized_meals": 393,
+            "opening_alive_person_ticks": 234,
+            "closing_alive_person_ticks": 234,
+            "potential_post_entry_person_ticks": 383
+          },
+          "observation_sha256": "5697f6ffbdffb3e026d52d26f0338f699557e3c428b3bc4909338e91f09ce2ee"
+        }
+      ],
+      "enabled_minus_disabled": {
+        "total": {
+          "registered_people": -9,
+          "living_people": 0,
+          "dead_people": -9,
+          "realized_meals": -83,
+          "opening_alive_person_ticks": -91,
+          "closing_alive_person_ticks": -91,
+          "potential_post_entry_person_ticks": -158
+        },
+        "entrants": {
+          "registered_people": -9,
+          "living_people": 0,
+          "dead_people": -9,
+          "realized_meals": -135,
+          "opening_alive_person_ticks": -112,
+          "closing_alive_person_ticks": -112,
+          "potential_post_entry_person_ticks": -158
+        },
+        "founders": {
+          "registered_people": 0,
+          "living_people": 0,
+          "dead_people": 0,
+          "realized_meals": 52,
+          "opening_alive_person_ticks": 21,
+          "closing_alive_person_ticks": 21,
+          "potential_post_entry_person_ticks": 0
+        }
+      }
+    },
+    {
+      "environment": "abundant",
+      "seed": 1,
+      "protocol": "continuous",
+      "initial_state_sha256": "52409d3501b8f3222184757cb2bc86262182f592a00dff8a633300265e997f69",
+      "initial_rng_sha256": "1cebfb554f95174f412f8d2ad7b326ad4c28f191a7d80b0c22b5886dc76f6635",
+      "arms": [
+        {
+          "exit_enabled": false,
+          "entry_cohorts": {
+            "completed_ticks": 24,
+            "cohorts": [
+              {
+                "entry_tick": 0,
+                "registered_people": 30,
+                "living_people": 0,
+                "dead_people": 30,
+                "realized_meals": 583,
+                "opening_alive_person_ticks": 346,
+                "closing_alive_person_ticks": 316,
+                "potential_post_entry_person_ticks": 720,
+                "meals_per_potential_post_entry_person_tick_exact": "583/720",
+                "meals_per_opening_alive_person_tick_exact": "583/346"
+              },
+              {
+                "entry_tick": 1,
+                "registered_people": 9,
+                "living_people": 0,
+                "dead_people": 9,
+                "realized_meals": 189,
+                "opening_alive_person_ticks": 119,
+                "closing_alive_person_ticks": 119,
+                "potential_post_entry_person_ticks": 207,
+                "meals_per_potential_post_entry_person_tick_exact": "21/23",
+                "meals_per_opening_alive_person_tick_exact": "27/17"
+              },
+              {
+                "entry_tick": 2,
+                "registered_people": 7,
+                "living_people": 0,
+                "dead_people": 7,
+                "realized_meals": 128,
+                "opening_alive_person_ticks": 88,
+                "closing_alive_person_ticks": 88,
+                "potential_post_entry_person_ticks": 154,
+                "meals_per_potential_post_entry_person_tick_exact": "64/77",
+                "meals_per_opening_alive_person_tick_exact": "16/11"
+              },
+              {
+                "entry_tick": 3,
+                "registered_people": 5,
+                "living_people": 0,
+                "dead_people": 5,
+                "realized_meals": 82,
+                "opening_alive_person_ticks": 56,
+                "closing_alive_person_ticks": 56,
+                "potential_post_entry_person_ticks": 105,
+                "meals_per_potential_post_entry_person_tick_exact": "82/105",
+                "meals_per_opening_alive_person_tick_exact": "41/28"
+              },
+              {
+                "entry_tick": 4,
+                "registered_people": 2,
+                "living_people": 0,
+                "dead_people": 2,
+                "realized_meals": 47,
+                "opening_alive_person_ticks": 29,
+                "closing_alive_person_ticks": 29,
+                "potential_post_entry_person_ticks": 40,
+                "meals_per_potential_post_entry_person_tick_exact": "47/40",
+                "meals_per_opening_alive_person_tick_exact": "47/29"
+              }
+            ],
+            "total": {
+              "registered_people": 53,
+              "living_people": 0,
+              "dead_people": 53,
+              "realized_meals": 1029,
+              "opening_alive_person_ticks": 638,
+              "closing_alive_person_ticks": 608,
+              "potential_post_entry_person_ticks": 1226
+            },
+            "scope": "Cohort zero is initial people; positive entry tick is first appearance at a completed tick. End-tick entrants have no opening exposure in their entry tick. Entry cohorts are arm-specific realized populations, not matched individuals across policies. Post-death potential slots have zero meals; this is not a utility-of-death judgment."
+          },
+          "entrants": {
+            "registered_people": 23,
+            "living_people": 0,
+            "dead_people": 23,
+            "realized_meals": 446,
+            "opening_alive_person_ticks": 292,
+            "closing_alive_person_ticks": 292,
+            "potential_post_entry_person_ticks": 506
+          },
+          "observation_sha256": "e7c380638c413a66be6efd983ed578d3a8086520725445c4f69854e2d151f12e"
+        },
+        {
+          "exit_enabled": true,
+          "entry_cohorts": {
+            "completed_ticks": 24,
+            "cohorts": [
+              {
+                "entry_tick": 0,
+                "registered_people": 30,
+                "living_people": 0,
+                "dead_people": 30,
+                "realized_meals": 573,
+                "opening_alive_person_ticks": 354,
+                "closing_alive_person_ticks": 324,
+                "potential_post_entry_person_ticks": 720,
+                "meals_per_potential_post_entry_person_tick_exact": "191/240",
+                "meals_per_opening_alive_person_tick_exact": "191/118"
+              },
+              {
+                "entry_tick": 1,
+                "registered_people": 9,
+                "living_people": 0,
+                "dead_people": 9,
+                "realized_meals": 169,
+                "opening_alive_person_ticks": 109,
+                "closing_alive_person_ticks": 109,
+                "potential_post_entry_person_ticks": 207,
+                "meals_per_potential_post_entry_person_tick_exact": "169/207",
+                "meals_per_opening_alive_person_tick_exact": "169/109"
+              },
+              {
+                "entry_tick": 2,
+                "registered_people": 8,
+                "living_people": 0,
+                "dead_people": 8,
+                "realized_meals": 146,
+                "opening_alive_person_ticks": 96,
+                "closing_alive_person_ticks": 96,
+                "potential_post_entry_person_ticks": 176,
+                "meals_per_potential_post_entry_person_tick_exact": "73/88",
+                "meals_per_opening_alive_person_tick_exact": "73/48"
+              },
+              {
+                "entry_tick": 3,
+                "registered_people": 4,
+                "living_people": 0,
+                "dead_people": 4,
+                "realized_meals": 41,
+                "opening_alive_person_ticks": 32,
+                "closing_alive_person_ticks": 32,
+                "potential_post_entry_person_ticks": 84,
+                "meals_per_potential_post_entry_person_tick_exact": "41/84",
+                "meals_per_opening_alive_person_tick_exact": "41/32"
+              },
+              {
+                "entry_tick": 4,
+                "registered_people": 4,
+                "living_people": 0,
+                "dead_people": 4,
+                "realized_meals": 30,
+                "opening_alive_person_ticks": 27,
+                "closing_alive_person_ticks": 27,
+                "potential_post_entry_person_ticks": 80,
+                "meals_per_potential_post_entry_person_tick_exact": "3/8",
+                "meals_per_opening_alive_person_tick_exact": "10/9"
+              },
+              {
+                "entry_tick": 7,
+                "registered_people": 1,
+                "living_people": 0,
+                "dead_people": 1,
+                "realized_meals": 15,
+                "opening_alive_person_ticks": 11,
+                "closing_alive_person_ticks": 11,
+                "potential_post_entry_person_ticks": 17,
+                "meals_per_potential_post_entry_person_tick_exact": "15/17",
+                "meals_per_opening_alive_person_tick_exact": "15/11"
+              }
+            ],
+            "total": {
+              "registered_people": 56,
+              "living_people": 0,
+              "dead_people": 56,
+              "realized_meals": 974,
+              "opening_alive_person_ticks": 629,
+              "closing_alive_person_ticks": 599,
+              "potential_post_entry_person_ticks": 1284
+            },
+            "scope": "Cohort zero is initial people; positive entry tick is first appearance at a completed tick. End-tick entrants have no opening exposure in their entry tick. Entry cohorts are arm-specific realized populations, not matched individuals across policies. Post-death potential slots have zero meals; this is not a utility-of-death judgment."
+          },
+          "entrants": {
+            "registered_people": 26,
+            "living_people": 0,
+            "dead_people": 26,
+            "realized_meals": 401,
+            "opening_alive_person_ticks": 275,
+            "closing_alive_person_ticks": 275,
+            "potential_post_entry_person_ticks": 564
+          },
+          "observation_sha256": "dd563b367369ed99734e2b8f17b337be46108ca82b63056deea6e2f89f22af81"
+        }
+      ],
+      "enabled_minus_disabled": {
+        "total": {
+          "registered_people": 3,
+          "living_people": 0,
+          "dead_people": 3,
+          "realized_meals": -55,
+          "opening_alive_person_ticks": -9,
+          "closing_alive_person_ticks": -9,
+          "potential_post_entry_person_ticks": 58
+        },
+        "entrants": {
+          "registered_people": 3,
+          "living_people": 0,
+          "dead_people": 3,
+          "realized_meals": -45,
+          "opening_alive_person_ticks": -17,
+          "closing_alive_person_ticks": -17,
+          "potential_post_entry_person_ticks": 58
+        },
+        "founders": {
+          "registered_people": 0,
+          "living_people": 0,
+          "dead_people": 0,
+          "realized_meals": -10,
+          "opening_alive_person_ticks": 8,
+          "closing_alive_person_ticks": 8,
+          "potential_post_entry_person_ticks": 0
+        }
+      }
+    },
+    {
+      "environment": "abundant",
+      "seed": 1,
+      "protocol": "tick_stream_keyed",
+      "initial_state_sha256": "52409d3501b8f3222184757cb2bc86262182f592a00dff8a633300265e997f69",
+      "initial_rng_sha256": "1cebfb554f95174f412f8d2ad7b326ad4c28f191a7d80b0c22b5886dc76f6635",
+      "arms": [
+        {
+          "exit_enabled": false,
+          "entry_cohorts": {
+            "completed_ticks": 24,
+            "cohorts": [
+              {
+                "entry_tick": 0,
+                "registered_people": 30,
+                "living_people": 0,
+                "dead_people": 30,
+                "realized_meals": 556,
+                "opening_alive_person_ticks": 353,
+                "closing_alive_person_ticks": 323,
+                "potential_post_entry_person_ticks": 720,
+                "meals_per_potential_post_entry_person_tick_exact": "139/180",
+                "meals_per_opening_alive_person_tick_exact": "556/353"
+              },
+              {
+                "entry_tick": 1,
+                "registered_people": 9,
+                "living_people": 0,
+                "dead_people": 9,
+                "realized_meals": 127,
+                "opening_alive_person_ticks": 95,
+                "closing_alive_person_ticks": 95,
+                "potential_post_entry_person_ticks": 207,
+                "meals_per_potential_post_entry_person_tick_exact": "127/207",
+                "meals_per_opening_alive_person_tick_exact": "127/95"
+              },
+              {
+                "entry_tick": 2,
+                "registered_people": 5,
+                "living_people": 0,
+                "dead_people": 5,
+                "realized_meals": 74,
+                "opening_alive_person_ticks": 56,
+                "closing_alive_person_ticks": 56,
+                "potential_post_entry_person_ticks": 110,
+                "meals_per_potential_post_entry_person_tick_exact": "37/55",
+                "meals_per_opening_alive_person_tick_exact": "37/28"
+              },
+              {
+                "entry_tick": 3,
+                "registered_people": 4,
+                "living_people": 0,
+                "dead_people": 4,
+                "realized_meals": 50,
+                "opening_alive_person_ticks": 36,
+                "closing_alive_person_ticks": 36,
+                "potential_post_entry_person_ticks": 84,
+                "meals_per_potential_post_entry_person_tick_exact": "25/42",
+                "meals_per_opening_alive_person_tick_exact": "25/18"
+              },
+              {
+                "entry_tick": 4,
+                "registered_people": 5,
+                "living_people": 0,
+                "dead_people": 5,
+                "realized_meals": 51,
+                "opening_alive_person_ticks": 38,
+                "closing_alive_person_ticks": 38,
+                "potential_post_entry_person_ticks": 100,
+                "meals_per_potential_post_entry_person_tick_exact": "51/100",
+                "meals_per_opening_alive_person_tick_exact": "51/38"
+              },
+              {
+                "entry_tick": 6,
+                "registered_people": 1,
+                "living_people": 0,
+                "dead_people": 1,
+                "realized_meals": 9,
+                "opening_alive_person_ticks": 7,
+                "closing_alive_person_ticks": 7,
+                "potential_post_entry_person_ticks": 18,
+                "meals_per_potential_post_entry_person_tick_exact": "1/2",
+                "meals_per_opening_alive_person_tick_exact": "9/7"
+              },
+              {
+                "entry_tick": 7,
+                "registered_people": 2,
+                "living_people": 0,
+                "dead_people": 2,
+                "realized_meals": 15,
+                "opening_alive_person_ticks": 12,
+                "closing_alive_person_ticks": 12,
+                "potential_post_entry_person_ticks": 34,
+                "meals_per_potential_post_entry_person_tick_exact": "15/34",
+                "meals_per_opening_alive_person_tick_exact": "5/4"
+              },
+              {
+                "entry_tick": 8,
+                "registered_people": 1,
+                "living_people": 0,
+                "dead_people": 1,
+                "realized_meals": 11,
+                "opening_alive_person_ticks": 9,
+                "closing_alive_person_ticks": 9,
+                "potential_post_entry_person_ticks": 16,
+                "meals_per_potential_post_entry_person_tick_exact": "11/16",
+                "meals_per_opening_alive_person_tick_exact": "11/9"
+              },
+              {
+                "entry_tick": 9,
+                "registered_people": 1,
+                "living_people": 0,
+                "dead_people": 1,
+                "realized_meals": 9,
+                "opening_alive_person_ticks": 8,
+                "closing_alive_person_ticks": 8,
+                "potential_post_entry_person_ticks": 15,
+                "meals_per_potential_post_entry_person_tick_exact": "3/5",
+                "meals_per_opening_alive_person_tick_exact": "9/8"
+              },
+              {
+                "entry_tick": 10,
+                "registered_people": 1,
+                "living_people": 0,
+                "dead_people": 1,
+                "realized_meals": 0,
+                "opening_alive_person_ticks": 3,
+                "closing_alive_person_ticks": 3,
+                "potential_post_entry_person_ticks": 14,
+                "meals_per_potential_post_entry_person_tick_exact": "0",
+                "meals_per_opening_alive_person_tick_exact": "0"
+              },
+              {
+                "entry_tick": 11,
+                "registered_people": 1,
+                "living_people": 0,
+                "dead_people": 1,
+                "realized_meals": 0,
+                "opening_alive_person_ticks": 3,
+                "closing_alive_person_ticks": 3,
+                "potential_post_entry_person_ticks": 13,
+                "meals_per_potential_post_entry_person_tick_exact": "0",
+                "meals_per_opening_alive_person_tick_exact": "0"
+              }
+            ],
+            "total": {
+              "registered_people": 60,
+              "living_people": 0,
+              "dead_people": 60,
+              "realized_meals": 902,
+              "opening_alive_person_ticks": 620,
+              "closing_alive_person_ticks": 590,
+              "potential_post_entry_person_ticks": 1331
+            },
+            "scope": "Cohort zero is initial people; positive entry tick is first appearance at a completed tick. End-tick entrants have no opening exposure in their entry tick. Entry cohorts are arm-specific realized populations, not matched individuals across policies. Post-death potential slots have zero meals; this is not a utility-of-death judgment."
+          },
+          "entrants": {
+            "registered_people": 30,
+            "living_people": 0,
+            "dead_people": 30,
+            "realized_meals": 346,
+            "opening_alive_person_ticks": 267,
+            "closing_alive_person_ticks": 267,
+            "potential_post_entry_person_ticks": 611
+          },
+          "observation_sha256": "fafe7b6b3c4caecf4dd5dc9d74209eee2223ee797c1a8360d6ee7c5e269ef4a3"
+        },
+        {
+          "exit_enabled": true,
+          "entry_cohorts": {
+            "completed_ticks": 24,
+            "cohorts": [
+              {
+                "entry_tick": 0,
+                "registered_people": 30,
+                "living_people": 0,
+                "dead_people": 30,
+                "realized_meals": 542,
+                "opening_alive_person_ticks": 334,
+                "closing_alive_person_ticks": 304,
+                "potential_post_entry_person_ticks": 720,
+                "meals_per_potential_post_entry_person_tick_exact": "271/360",
+                "meals_per_opening_alive_person_tick_exact": "271/167"
+              },
+              {
+                "entry_tick": 1,
+                "registered_people": 9,
+                "living_people": 0,
+                "dead_people": 9,
+                "realized_meals": 126,
+                "opening_alive_person_ticks": 92,
+                "closing_alive_person_ticks": 92,
+                "potential_post_entry_person_ticks": 207,
+                "meals_per_potential_post_entry_person_tick_exact": "14/23",
+                "meals_per_opening_alive_person_tick_exact": "63/46"
+              },
+              {
+                "entry_tick": 2,
+                "registered_people": 6,
+                "living_people": 0,
+                "dead_people": 6,
+                "realized_meals": 67,
+                "opening_alive_person_ticks": 50,
+                "closing_alive_person_ticks": 50,
+                "potential_post_entry_person_ticks": 132,
+                "meals_per_potential_post_entry_person_tick_exact": "67/132",
+                "meals_per_opening_alive_person_tick_exact": "67/50"
+              },
+              {
+                "entry_tick": 3,
+                "registered_people": 2,
+                "living_people": 0,
+                "dead_people": 2,
+                "realized_meals": 22,
+                "opening_alive_person_ticks": 19,
+                "closing_alive_person_ticks": 19,
+                "potential_post_entry_person_ticks": 42,
+                "meals_per_potential_post_entry_person_tick_exact": "11/21",
+                "meals_per_opening_alive_person_tick_exact": "22/19"
+              },
+              {
+                "entry_tick": 6,
+                "registered_people": 1,
+                "living_people": 0,
+                "dead_people": 1,
+                "realized_meals": 12,
+                "opening_alive_person_ticks": 12,
+                "closing_alive_person_ticks": 12,
+                "potential_post_entry_person_ticks": 18,
+                "meals_per_potential_post_entry_person_tick_exact": "2/3",
+                "meals_per_opening_alive_person_tick_exact": "1"
+              },
+              {
+                "entry_tick": 7,
+                "registered_people": 1,
+                "living_people": 0,
+                "dead_people": 1,
+                "realized_meals": 13,
+                "opening_alive_person_ticks": 8,
+                "closing_alive_person_ticks": 8,
+                "potential_post_entry_person_ticks": 17,
+                "meals_per_potential_post_entry_person_tick_exact": "13/17",
+                "meals_per_opening_alive_person_tick_exact": "13/8"
+              },
+              {
+                "entry_tick": 8,
+                "registered_people": 1,
+                "living_people": 0,
+                "dead_people": 1,
+                "realized_meals": 9,
+                "opening_alive_person_ticks": 7,
+                "closing_alive_person_ticks": 7,
+                "potential_post_entry_person_ticks": 16,
+                "meals_per_potential_post_entry_person_tick_exact": "9/16",
+                "meals_per_opening_alive_person_tick_exact": "9/7"
+              },
+              {
+                "entry_tick": 10,
+                "registered_people": 1,
+                "living_people": 0,
+                "dead_people": 1,
+                "realized_meals": 6,
+                "opening_alive_person_ticks": 6,
+                "closing_alive_person_ticks": 6,
+                "potential_post_entry_person_ticks": 14,
+                "meals_per_potential_post_entry_person_tick_exact": "3/7",
+                "meals_per_opening_alive_person_tick_exact": "1"
+              },
+              {
+                "entry_tick": 13,
+                "registered_people": 1,
+                "living_people": 0,
+                "dead_people": 1,
+                "realized_meals": 10,
+                "opening_alive_person_ticks": 8,
+                "closing_alive_person_ticks": 8,
+                "potential_post_entry_person_ticks": 11,
+                "meals_per_potential_post_entry_person_tick_exact": "10/11",
+                "meals_per_opening_alive_person_tick_exact": "5/4"
+              }
+            ],
+            "total": {
+              "registered_people": 52,
+              "living_people": 0,
+              "dead_people": 52,
+              "realized_meals": 807,
+              "opening_alive_person_ticks": 536,
+              "closing_alive_person_ticks": 506,
+              "potential_post_entry_person_ticks": 1177
+            },
+            "scope": "Cohort zero is initial people; positive entry tick is first appearance at a completed tick. End-tick entrants have no opening exposure in their entry tick. Entry cohorts are arm-specific realized populations, not matched individuals across policies. Post-death potential slots have zero meals; this is not a utility-of-death judgment."
+          },
+          "entrants": {
+            "registered_people": 22,
+            "living_people": 0,
+            "dead_people": 22,
+            "realized_meals": 265,
+            "opening_alive_person_ticks": 202,
+            "closing_alive_person_ticks": 202,
+            "potential_post_entry_person_ticks": 457
+          },
+          "observation_sha256": "b3ca07c91e6e02b080d0b6bf9658e897d918c1c9ce5f412c846ff9858e44e391"
+        }
+      ],
+      "enabled_minus_disabled": {
+        "total": {
+          "registered_people": -8,
+          "living_people": 0,
+          "dead_people": -8,
+          "realized_meals": -95,
+          "opening_alive_person_ticks": -84,
+          "closing_alive_person_ticks": -84,
+          "potential_post_entry_person_ticks": -154
+        },
+        "entrants": {
+          "registered_people": -8,
+          "living_people": 0,
+          "dead_people": -8,
+          "realized_meals": -81,
+          "opening_alive_person_ticks": -65,
+          "closing_alive_person_ticks": -65,
+          "potential_post_entry_person_ticks": -154
+        },
+        "founders": {
+          "registered_people": 0,
+          "living_people": 0,
+          "dead_people": 0,
+          "realized_meals": -14,
+          "opening_alive_person_ticks": -19,
+          "closing_alive_person_ticks": -19,
+          "potential_post_entry_person_ticks": 0
+        }
+      }
+    },
+    {
+      "environment": "abundant",
+      "seed": 2,
+      "protocol": "continuous",
+      "initial_state_sha256": "a9011bd954ba80c1cf808cc621e118743d6f2221a6ec3eb07312b25277e306da",
+      "initial_rng_sha256": "a926026643a396742c6bbbc66e7890071fa47a88dabf212ae530235ee9c64216",
+      "arms": [
+        {
+          "exit_enabled": false,
+          "entry_cohorts": {
+            "completed_ticks": 24,
+            "cohorts": [
+              {
+                "entry_tick": 0,
+                "registered_people": 30,
+                "living_people": 0,
+                "dead_people": 30,
+                "realized_meals": 689,
+                "opening_alive_person_ticks": 386,
+                "closing_alive_person_ticks": 356,
+                "potential_post_entry_person_ticks": 720,
+                "meals_per_potential_post_entry_person_tick_exact": "689/720",
+                "meals_per_opening_alive_person_tick_exact": "689/386"
+              },
+              {
+                "entry_tick": 1,
+                "registered_people": 11,
+                "living_people": 0,
+                "dead_people": 11,
+                "realized_meals": 321,
+                "opening_alive_person_ticks": 184,
+                "closing_alive_person_ticks": 184,
+                "potential_post_entry_person_ticks": 253,
+                "meals_per_potential_post_entry_person_tick_exact": "321/253",
+                "meals_per_opening_alive_person_tick_exact": "321/184"
+              },
+              {
+                "entry_tick": 2,
+                "registered_people": 7,
+                "living_people": 0,
+                "dead_people": 7,
+                "realized_meals": 194,
+                "opening_alive_person_ticks": 117,
+                "closing_alive_person_ticks": 117,
+                "potential_post_entry_person_ticks": 154,
+                "meals_per_potential_post_entry_person_tick_exact": "97/77",
+                "meals_per_opening_alive_person_tick_exact": "194/117"
+              },
+              {
+                "entry_tick": 3,
+                "registered_people": 4,
+                "living_people": 0,
+                "dead_people": 4,
+                "realized_meals": 117,
+                "opening_alive_person_ticks": 70,
+                "closing_alive_person_ticks": 70,
+                "potential_post_entry_person_ticks": 84,
+                "meals_per_potential_post_entry_person_tick_exact": "39/28",
+                "meals_per_opening_alive_person_tick_exact": "117/70"
+              },
+              {
+                "entry_tick": 5,
+                "registered_people": 1,
+                "living_people": 0,
+                "dead_people": 1,
+                "realized_meals": 29,
+                "opening_alive_person_ticks": 18,
+                "closing_alive_person_ticks": 18,
+                "potential_post_entry_person_ticks": 19,
+                "meals_per_potential_post_entry_person_tick_exact": "29/19",
+                "meals_per_opening_alive_person_tick_exact": "29/18"
+              },
+              {
+                "entry_tick": 6,
+                "registered_people": 2,
+                "living_people": 0,
+                "dead_people": 2,
+                "realized_meals": 44,
+                "opening_alive_person_ticks": 29,
+                "closing_alive_person_ticks": 29,
+                "potential_post_entry_person_ticks": 36,
+                "meals_per_potential_post_entry_person_tick_exact": "11/9",
+                "meals_per_opening_alive_person_tick_exact": "44/29"
+              },
+              {
+                "entry_tick": 12,
+                "registered_people": 1,
+                "living_people": 1,
+                "dead_people": 0,
+                "realized_meals": 22,
+                "opening_alive_person_ticks": 12,
+                "closing_alive_person_ticks": 13,
+                "potential_post_entry_person_ticks": 12,
+                "meals_per_potential_post_entry_person_tick_exact": "11/6",
+                "meals_per_opening_alive_person_tick_exact": "11/6"
+              }
+            ],
+            "total": {
+              "registered_people": 56,
+              "living_people": 1,
+              "dead_people": 55,
+              "realized_meals": 1416,
+              "opening_alive_person_ticks": 816,
+              "closing_alive_person_ticks": 787,
+              "potential_post_entry_person_ticks": 1278
+            },
+            "scope": "Cohort zero is initial people; positive entry tick is first appearance at a completed tick. End-tick entrants have no opening exposure in their entry tick. Entry cohorts are arm-specific realized populations, not matched individuals across policies. Post-death potential slots have zero meals; this is not a utility-of-death judgment."
+          },
+          "entrants": {
+            "registered_people": 26,
+            "living_people": 1,
+            "dead_people": 25,
+            "realized_meals": 727,
+            "opening_alive_person_ticks": 430,
+            "closing_alive_person_ticks": 431,
+            "potential_post_entry_person_ticks": 558
+          },
+          "observation_sha256": "d31e8c98c8e749c27f48229b6da975113baec89304ca7398cd7a1a87c8750a4b"
+        },
+        {
+          "exit_enabled": true,
+          "entry_cohorts": {
+            "completed_ticks": 24,
+            "cohorts": [
+              {
+                "entry_tick": 0,
+                "registered_people": 30,
+                "living_people": 0,
+                "dead_people": 30,
+                "realized_meals": 540,
+                "opening_alive_person_ticks": 344,
+                "closing_alive_person_ticks": 314,
+                "potential_post_entry_person_ticks": 720,
+                "meals_per_potential_post_entry_person_tick_exact": "3/4",
+                "meals_per_opening_alive_person_tick_exact": "135/86"
+              },
+              {
+                "entry_tick": 1,
+                "registered_people": 11,
+                "living_people": 0,
+                "dead_people": 11,
+                "realized_meals": 143,
+                "opening_alive_person_ticks": 109,
+                "closing_alive_person_ticks": 109,
+                "potential_post_entry_person_ticks": 253,
+                "meals_per_potential_post_entry_person_tick_exact": "13/23",
+                "meals_per_opening_alive_person_tick_exact": "143/109"
+              },
+              {
+                "entry_tick": 2,
+                "registered_people": 4,
+                "living_people": 0,
+                "dead_people": 4,
+                "realized_meals": 30,
+                "opening_alive_person_ticks": 26,
+                "closing_alive_person_ticks": 26,
+                "potential_post_entry_person_ticks": 88,
+                "meals_per_potential_post_entry_person_tick_exact": "15/44",
+                "meals_per_opening_alive_person_tick_exact": "15/13"
+              },
+              {
+                "entry_tick": 3,
+                "registered_people": 1,
+                "living_people": 0,
+                "dead_people": 1,
+                "realized_meals": 32,
+                "opening_alive_person_ticks": 18,
+                "closing_alive_person_ticks": 18,
+                "potential_post_entry_person_ticks": 21,
+                "meals_per_potential_post_entry_person_tick_exact": "32/21",
+                "meals_per_opening_alive_person_tick_exact": "16/9"
+              },
+              {
+                "entry_tick": 4,
+                "registered_people": 1,
+                "living_people": 0,
+                "dead_people": 1,
+                "realized_meals": 24,
+                "opening_alive_person_ticks": 18,
+                "closing_alive_person_ticks": 18,
+                "potential_post_entry_person_ticks": 20,
+                "meals_per_potential_post_entry_person_tick_exact": "6/5",
+                "meals_per_opening_alive_person_tick_exact": "4/3"
+              },
+              {
+                "entry_tick": 8,
+                "registered_people": 1,
+                "living_people": 0,
+                "dead_people": 1,
+                "realized_meals": 7,
+                "opening_alive_person_ticks": 6,
+                "closing_alive_person_ticks": 6,
+                "potential_post_entry_person_ticks": 16,
+                "meals_per_potential_post_entry_person_tick_exact": "7/16",
+                "meals_per_opening_alive_person_tick_exact": "7/6"
+              },
+              {
+                "entry_tick": 9,
+                "registered_people": 1,
+                "living_people": 1,
+                "dead_people": 0,
+                "realized_meals": 26,
+                "opening_alive_person_ticks": 15,
+                "closing_alive_person_ticks": 16,
+                "potential_post_entry_person_ticks": 15,
+                "meals_per_potential_post_entry_person_tick_exact": "26/15",
+                "meals_per_opening_alive_person_tick_exact": "26/15"
+              },
+              {
+                "entry_tick": 12,
+                "registered_people": 1,
+                "living_people": 1,
+                "dead_people": 0,
+                "realized_meals": 22,
+                "opening_alive_person_ticks": 12,
+                "closing_alive_person_ticks": 13,
+                "potential_post_entry_person_ticks": 12,
+                "meals_per_potential_post_entry_person_tick_exact": "11/6",
+                "meals_per_opening_alive_person_tick_exact": "11/6"
+              },
+              {
+                "entry_tick": 13,
+                "registered_people": 2,
+                "living_people": 1,
+                "dead_people": 1,
+                "realized_meals": 29,
+                "opening_alive_person_ticks": 18,
+                "closing_alive_person_ticks": 19,
+                "potential_post_entry_person_ticks": 22,
+                "meals_per_potential_post_entry_person_tick_exact": "29/22",
+                "meals_per_opening_alive_person_tick_exact": "29/18"
+              },
+              {
+                "entry_tick": 16,
+                "registered_people": 1,
+                "living_people": 0,
+                "dead_people": 1,
+                "realized_meals": 4,
+                "opening_alive_person_ticks": 6,
+                "closing_alive_person_ticks": 6,
+                "potential_post_entry_person_ticks": 8,
+                "meals_per_potential_post_entry_person_tick_exact": "1/2",
+                "meals_per_opening_alive_person_tick_exact": "2/3"
+              },
+              {
+                "entry_tick": 17,
+                "registered_people": 1,
+                "living_people": 0,
+                "dead_people": 1,
+                "realized_meals": 7,
+                "opening_alive_person_ticks": 6,
+                "closing_alive_person_ticks": 6,
+                "potential_post_entry_person_ticks": 7,
+                "meals_per_potential_post_entry_person_tick_exact": "1",
+                "meals_per_opening_alive_person_tick_exact": "7/6"
+              }
+            ],
+            "total": {
+              "registered_people": 54,
+              "living_people": 3,
+              "dead_people": 51,
+              "realized_meals": 864,
+              "opening_alive_person_ticks": 578,
+              "closing_alive_person_ticks": 551,
+              "potential_post_entry_person_ticks": 1182
+            },
+            "scope": "Cohort zero is initial people; positive entry tick is first appearance at a completed tick. End-tick entrants have no opening exposure in their entry tick. Entry cohorts are arm-specific realized populations, not matched individuals across policies. Post-death potential slots have zero meals; this is not a utility-of-death judgment."
+          },
+          "entrants": {
+            "registered_people": 24,
+            "living_people": 3,
+            "dead_people": 21,
+            "realized_meals": 324,
+            "opening_alive_person_ticks": 234,
+            "closing_alive_person_ticks": 237,
+            "potential_post_entry_person_ticks": 462
+          },
+          "observation_sha256": "422dd29805a1d209566e5ba131c64d9dbe131deec2bebaf345249f9de46395ef"
+        }
+      ],
+      "enabled_minus_disabled": {
+        "total": {
+          "registered_people": -2,
+          "living_people": 2,
+          "dead_people": -4,
+          "realized_meals": -552,
+          "opening_alive_person_ticks": -238,
+          "closing_alive_person_ticks": -236,
+          "potential_post_entry_person_ticks": -96
+        },
+        "entrants": {
+          "registered_people": -2,
+          "living_people": 2,
+          "dead_people": -4,
+          "realized_meals": -403,
+          "opening_alive_person_ticks": -196,
+          "closing_alive_person_ticks": -194,
+          "potential_post_entry_person_ticks": -96
+        },
+        "founders": {
+          "registered_people": 0,
+          "living_people": 0,
+          "dead_people": 0,
+          "realized_meals": -149,
+          "opening_alive_person_ticks": -42,
+          "closing_alive_person_ticks": -42,
+          "potential_post_entry_person_ticks": 0
+        }
+      }
+    },
+    {
+      "environment": "abundant",
+      "seed": 2,
+      "protocol": "tick_stream_keyed",
+      "initial_state_sha256": "a9011bd954ba80c1cf808cc621e118743d6f2221a6ec3eb07312b25277e306da",
+      "initial_rng_sha256": "a926026643a396742c6bbbc66e7890071fa47a88dabf212ae530235ee9c64216",
+      "arms": [
+        {
+          "exit_enabled": false,
+          "entry_cohorts": {
+            "completed_ticks": 24,
+            "cohorts": [
+              {
+                "entry_tick": 0,
+                "registered_people": 30,
+                "living_people": 0,
+                "dead_people": 30,
+                "realized_meals": 684,
+                "opening_alive_person_ticks": 391,
+                "closing_alive_person_ticks": 361,
+                "potential_post_entry_person_ticks": 720,
+                "meals_per_potential_post_entry_person_tick_exact": "19/20",
+                "meals_per_opening_alive_person_tick_exact": "684/391"
+              },
+              {
+                "entry_tick": 1,
+                "registered_people": 8,
+                "living_people": 0,
+                "dead_people": 8,
+                "realized_meals": 208,
+                "opening_alive_person_ticks": 119,
+                "closing_alive_person_ticks": 119,
+                "potential_post_entry_person_ticks": 184,
+                "meals_per_potential_post_entry_person_tick_exact": "26/23",
+                "meals_per_opening_alive_person_tick_exact": "208/119"
+              },
+              {
+                "entry_tick": 2,
+                "registered_people": 8,
+                "living_people": 0,
+                "dead_people": 8,
+                "realized_meals": 182,
+                "opening_alive_person_ticks": 107,
+                "closing_alive_person_ticks": 107,
+                "potential_post_entry_person_ticks": 176,
+                "meals_per_potential_post_entry_person_tick_exact": "91/88",
+                "meals_per_opening_alive_person_tick_exact": "182/107"
+              },
+              {
+                "entry_tick": 3,
+                "registered_people": 4,
+                "living_people": 0,
+                "dead_people": 4,
+                "realized_meals": 94,
+                "opening_alive_person_ticks": 61,
+                "closing_alive_person_ticks": 61,
+                "potential_post_entry_person_ticks": 84,
+                "meals_per_potential_post_entry_person_tick_exact": "47/42",
+                "meals_per_opening_alive_person_tick_exact": "94/61"
+              },
+              {
+                "entry_tick": 4,
+                "registered_people": 2,
+                "living_people": 0,
+                "dead_people": 2,
+                "realized_meals": 48,
+                "opening_alive_person_ticks": 30,
+                "closing_alive_person_ticks": 30,
+                "potential_post_entry_person_ticks": 40,
+                "meals_per_potential_post_entry_person_tick_exact": "6/5",
+                "meals_per_opening_alive_person_tick_exact": "8/5"
+              },
+              {
+                "entry_tick": 5,
+                "registered_people": 1,
+                "living_people": 0,
+                "dead_people": 1,
+                "realized_meals": 15,
+                "opening_alive_person_ticks": 12,
+                "closing_alive_person_ticks": 12,
+                "potential_post_entry_person_ticks": 19,
+                "meals_per_potential_post_entry_person_tick_exact": "15/19",
+                "meals_per_opening_alive_person_tick_exact": "5/4"
+              },
+              {
+                "entry_tick": 6,
+                "registered_people": 1,
+                "living_people": 0,
+                "dead_people": 1,
+                "realized_meals": 17,
+                "opening_alive_person_ticks": 11,
+                "closing_alive_person_ticks": 11,
+                "potential_post_entry_person_ticks": 18,
+                "meals_per_potential_post_entry_person_tick_exact": "17/18",
+                "meals_per_opening_alive_person_tick_exact": "17/11"
+              },
+              {
+                "entry_tick": 7,
+                "registered_people": 2,
+                "living_people": 1,
+                "dead_people": 1,
+                "realized_meals": 42,
+                "opening_alive_person_ticks": 28,
+                "closing_alive_person_ticks": 29,
+                "potential_post_entry_person_ticks": 34,
+                "meals_per_potential_post_entry_person_tick_exact": "21/17",
+                "meals_per_opening_alive_person_tick_exact": "3/2"
+              },
+              {
+                "entry_tick": 10,
+                "registered_people": 1,
+                "living_people": 1,
+                "dead_people": 0,
+                "realized_meals": 19,
+                "opening_alive_person_ticks": 14,
+                "closing_alive_person_ticks": 15,
+                "potential_post_entry_person_ticks": 14,
+                "meals_per_potential_post_entry_person_tick_exact": "19/14",
+                "meals_per_opening_alive_person_tick_exact": "19/14"
+              }
+            ],
+            "total": {
+              "registered_people": 57,
+              "living_people": 2,
+              "dead_people": 55,
+              "realized_meals": 1309,
+              "opening_alive_person_ticks": 773,
+              "closing_alive_person_ticks": 745,
+              "potential_post_entry_person_ticks": 1289
+            },
+            "scope": "Cohort zero is initial people; positive entry tick is first appearance at a completed tick. End-tick entrants have no opening exposure in their entry tick. Entry cohorts are arm-specific realized populations, not matched individuals across policies. Post-death potential slots have zero meals; this is not a utility-of-death judgment."
+          },
+          "entrants": {
+            "registered_people": 27,
+            "living_people": 2,
+            "dead_people": 25,
+            "realized_meals": 625,
+            "opening_alive_person_ticks": 382,
+            "closing_alive_person_ticks": 384,
+            "potential_post_entry_person_ticks": 569
+          },
+          "observation_sha256": "44b92cc07f4b9c7c0af9148856b3e65cbd927e1f362355b69cadca8876377af7"
+        },
+        {
+          "exit_enabled": true,
+          "entry_cohorts": {
+            "completed_ticks": 24,
+            "cohorts": [
+              {
+                "entry_tick": 0,
+                "registered_people": 30,
+                "living_people": 0,
+                "dead_people": 30,
+                "realized_meals": 612,
+                "opening_alive_person_ticks": 378,
+                "closing_alive_person_ticks": 348,
+                "potential_post_entry_person_ticks": 720,
+                "meals_per_potential_post_entry_person_tick_exact": "17/20",
+                "meals_per_opening_alive_person_tick_exact": "34/21"
+              },
+              {
+                "entry_tick": 1,
+                "registered_people": 8,
+                "living_people": 0,
+                "dead_people": 8,
+                "realized_meals": 104,
+                "opening_alive_person_ticks": 73,
+                "closing_alive_person_ticks": 73,
+                "potential_post_entry_person_ticks": 184,
+                "meals_per_potential_post_entry_person_tick_exact": "13/23",
+                "meals_per_opening_alive_person_tick_exact": "104/73"
+              },
+              {
+                "entry_tick": 2,
+                "registered_people": 8,
+                "living_people": 0,
+                "dead_people": 8,
+                "realized_meals": 92,
+                "opening_alive_person_ticks": 64,
+                "closing_alive_person_ticks": 64,
+                "potential_post_entry_person_ticks": 176,
+                "meals_per_potential_post_entry_person_tick_exact": "23/44",
+                "meals_per_opening_alive_person_tick_exact": "23/16"
+              },
+              {
+                "entry_tick": 3,
+                "registered_people": 4,
+                "living_people": 0,
+                "dead_people": 4,
+                "realized_meals": 59,
+                "opening_alive_person_ticks": 45,
+                "closing_alive_person_ticks": 45,
+                "potential_post_entry_person_ticks": 84,
+                "meals_per_potential_post_entry_person_tick_exact": "59/84",
+                "meals_per_opening_alive_person_tick_exact": "59/45"
+              },
+              {
+                "entry_tick": 4,
+                "registered_people": 3,
+                "living_people": 0,
+                "dead_people": 3,
+                "realized_meals": 48,
+                "opening_alive_person_ticks": 37,
+                "closing_alive_person_ticks": 37,
+                "potential_post_entry_person_ticks": 60,
+                "meals_per_potential_post_entry_person_tick_exact": "4/5",
+                "meals_per_opening_alive_person_tick_exact": "48/37"
+              },
+              {
+                "entry_tick": 5,
+                "registered_people": 1,
+                "living_people": 0,
+                "dead_people": 1,
+                "realized_meals": 7,
+                "opening_alive_person_ticks": 5,
+                "closing_alive_person_ticks": 5,
+                "potential_post_entry_person_ticks": 19,
+                "meals_per_potential_post_entry_person_tick_exact": "7/19",
+                "meals_per_opening_alive_person_tick_exact": "7/5"
+              },
+              {
+                "entry_tick": 7,
+                "registered_people": 1,
+                "living_people": 1,
+                "dead_people": 0,
+                "realized_meals": 29,
+                "opening_alive_person_ticks": 17,
+                "closing_alive_person_ticks": 18,
+                "potential_post_entry_person_ticks": 17,
+                "meals_per_potential_post_entry_person_tick_exact": "29/17",
+                "meals_per_opening_alive_person_tick_exact": "29/17"
+              },
+              {
+                "entry_tick": 8,
+                "registered_people": 2,
+                "living_people": 0,
+                "dead_people": 2,
+                "realized_meals": 26,
+                "opening_alive_person_ticks": 17,
+                "closing_alive_person_ticks": 17,
+                "potential_post_entry_person_ticks": 32,
+                "meals_per_potential_post_entry_person_tick_exact": "13/16",
+                "meals_per_opening_alive_person_tick_exact": "26/17"
+              },
+              {
+                "entry_tick": 13,
+                "registered_people": 1,
+                "living_people": 0,
+                "dead_people": 1,
+                "realized_meals": 8,
+                "opening_alive_person_ticks": 7,
+                "closing_alive_person_ticks": 7,
+                "potential_post_entry_person_ticks": 11,
+                "meals_per_potential_post_entry_person_tick_exact": "8/11",
+                "meals_per_opening_alive_person_tick_exact": "8/7"
+              }
+            ],
+            "total": {
+              "registered_people": 58,
+              "living_people": 1,
+              "dead_people": 57,
+              "realized_meals": 985,
+              "opening_alive_person_ticks": 643,
+              "closing_alive_person_ticks": 614,
+              "potential_post_entry_person_ticks": 1303
+            },
+            "scope": "Cohort zero is initial people; positive entry tick is first appearance at a completed tick. End-tick entrants have no opening exposure in their entry tick. Entry cohorts are arm-specific realized populations, not matched individuals across policies. Post-death potential slots have zero meals; this is not a utility-of-death judgment."
+          },
+          "entrants": {
+            "registered_people": 28,
+            "living_people": 1,
+            "dead_people": 27,
+            "realized_meals": 373,
+            "opening_alive_person_ticks": 265,
+            "closing_alive_person_ticks": 266,
+            "potential_post_entry_person_ticks": 583
+          },
+          "observation_sha256": "99f28e2e94e61157282a455fd96240eee9c9c101811946dc097c2d5ad12ac8c2"
+        }
+      ],
+      "enabled_minus_disabled": {
+        "total": {
+          "registered_people": 1,
+          "living_people": -1,
+          "dead_people": 2,
+          "realized_meals": -324,
+          "opening_alive_person_ticks": -130,
+          "closing_alive_person_ticks": -131,
+          "potential_post_entry_person_ticks": 14
+        },
+        "entrants": {
+          "registered_people": 1,
+          "living_people": -1,
+          "dead_people": 2,
+          "realized_meals": -252,
+          "opening_alive_person_ticks": -117,
+          "closing_alive_person_ticks": -118,
+          "potential_post_entry_person_ticks": 14
+        },
+        "founders": {
+          "registered_people": 0,
+          "living_people": 0,
+          "dead_people": 0,
+          "realized_meals": -72,
+          "opening_alive_person_ticks": -13,
+          "closing_alive_person_ticks": -13,
+          "potential_post_entry_person_ticks": 0
+        }
+      }
+    },
+    {
+      "environment": "abundant",
+      "seed": 3,
+      "protocol": "continuous",
+      "initial_state_sha256": "7419ee9239883b34df6034f1b41e0567da8522394543b7ecbcfb74a2365020ae",
+      "initial_rng_sha256": "59fb895d3d132f3808fad150e1632d61acb9f801805b80899244084da06207cf",
+      "arms": [
+        {
+          "exit_enabled": false,
+          "entry_cohorts": {
+            "completed_ticks": 24,
+            "cohorts": [
+              {
+                "entry_tick": 0,
+                "registered_people": 30,
+                "living_people": 0,
+                "dead_people": 30,
+                "realized_meals": 594,
+                "opening_alive_person_ticks": 352,
+                "closing_alive_person_ticks": 322,
+                "potential_post_entry_person_ticks": 720,
+                "meals_per_potential_post_entry_person_tick_exact": "33/40",
+                "meals_per_opening_alive_person_tick_exact": "27/16"
+              },
+              {
+                "entry_tick": 1,
+                "registered_people": 11,
+                "living_people": 0,
+                "dead_people": 11,
+                "realized_meals": 209,
+                "opening_alive_person_ticks": 139,
+                "closing_alive_person_ticks": 139,
+                "potential_post_entry_person_ticks": 253,
+                "meals_per_potential_post_entry_person_tick_exact": "19/23",
+                "meals_per_opening_alive_person_tick_exact": "209/139"
+              },
+              {
+                "entry_tick": 2,
+                "registered_people": 2,
+                "living_people": 0,
+                "dead_people": 2,
+                "realized_meals": 26,
+                "opening_alive_person_ticks": 19,
+                "closing_alive_person_ticks": 19,
+                "potential_post_entry_person_ticks": 44,
+                "meals_per_potential_post_entry_person_tick_exact": "13/22",
+                "meals_per_opening_alive_person_tick_exact": "26/19"
+              },
+              {
+                "entry_tick": 3,
+                "registered_people": 1,
+                "living_people": 0,
+                "dead_people": 1,
+                "realized_meals": 11,
+                "opening_alive_person_ticks": 8,
+                "closing_alive_person_ticks": 8,
+                "potential_post_entry_person_ticks": 21,
+                "meals_per_potential_post_entry_person_tick_exact": "11/21",
+                "meals_per_opening_alive_person_tick_exact": "11/8"
+              },
+              {
+                "entry_tick": 4,
+                "registered_people": 1,
+                "living_people": 0,
+                "dead_people": 1,
+                "realized_meals": 18,
+                "opening_alive_person_ticks": 11,
+                "closing_alive_person_ticks": 11,
+                "potential_post_entry_person_ticks": 20,
+                "meals_per_potential_post_entry_person_tick_exact": "9/10",
+                "meals_per_opening_alive_person_tick_exact": "18/11"
+              },
+              {
+                "entry_tick": 6,
+                "registered_people": 1,
+                "living_people": 0,
+                "dead_people": 1,
+                "realized_meals": 10,
+                "opening_alive_person_ticks": 7,
+                "closing_alive_person_ticks": 7,
+                "potential_post_entry_person_ticks": 18,
+                "meals_per_potential_post_entry_person_tick_exact": "5/9",
+                "meals_per_opening_alive_person_tick_exact": "10/7"
+              }
+            ],
+            "total": {
+              "registered_people": 46,
+              "living_people": 0,
+              "dead_people": 46,
+              "realized_meals": 868,
+              "opening_alive_person_ticks": 536,
+              "closing_alive_person_ticks": 506,
+              "potential_post_entry_person_ticks": 1076
+            },
+            "scope": "Cohort zero is initial people; positive entry tick is first appearance at a completed tick. End-tick entrants have no opening exposure in their entry tick. Entry cohorts are arm-specific realized populations, not matched individuals across policies. Post-death potential slots have zero meals; this is not a utility-of-death judgment."
+          },
+          "entrants": {
+            "registered_people": 16,
+            "living_people": 0,
+            "dead_people": 16,
+            "realized_meals": 274,
+            "opening_alive_person_ticks": 184,
+            "closing_alive_person_ticks": 184,
+            "potential_post_entry_person_ticks": 356
+          },
+          "observation_sha256": "7b37cc35a8d3d5f0be2a88061b31e20f4fcc31730468e36c664099b61a3086dc"
+        },
+        {
+          "exit_enabled": true,
+          "entry_cohorts": {
+            "completed_ticks": 24,
+            "cohorts": [
+              {
+                "entry_tick": 0,
+                "registered_people": 30,
+                "living_people": 0,
+                "dead_people": 30,
+                "realized_meals": 745,
+                "opening_alive_person_ticks": 416,
+                "closing_alive_person_ticks": 386,
+                "potential_post_entry_person_ticks": 720,
+                "meals_per_potential_post_entry_person_tick_exact": "149/144",
+                "meals_per_opening_alive_person_tick_exact": "745/416"
+              },
+              {
+                "entry_tick": 1,
+                "registered_people": 11,
+                "living_people": 0,
+                "dead_people": 11,
+                "realized_meals": 322,
+                "opening_alive_person_ticks": 175,
+                "closing_alive_person_ticks": 175,
+                "potential_post_entry_person_ticks": 253,
+                "meals_per_potential_post_entry_person_tick_exact": "14/11",
+                "meals_per_opening_alive_person_tick_exact": "46/25"
+              },
+              {
+                "entry_tick": 2,
+                "registered_people": 3,
+                "living_people": 0,
+                "dead_people": 3,
+                "realized_meals": 50,
+                "opening_alive_person_ticks": 34,
+                "closing_alive_person_ticks": 34,
+                "potential_post_entry_person_ticks": 66,
+                "meals_per_potential_post_entry_person_tick_exact": "25/33",
+                "meals_per_opening_alive_person_tick_exact": "25/17"
+              },
+              {
+                "entry_tick": 3,
+                "registered_people": 2,
+                "living_people": 0,
+                "dead_people": 2,
+                "realized_meals": 36,
+                "opening_alive_person_ticks": 24,
+                "closing_alive_person_ticks": 24,
+                "potential_post_entry_person_ticks": 42,
+                "meals_per_potential_post_entry_person_tick_exact": "6/7",
+                "meals_per_opening_alive_person_tick_exact": "3/2"
+              }
+            ],
+            "total": {
+              "registered_people": 46,
+              "living_people": 0,
+              "dead_people": 46,
+              "realized_meals": 1153,
+              "opening_alive_person_ticks": 649,
+              "closing_alive_person_ticks": 619,
+              "potential_post_entry_person_ticks": 1081
+            },
+            "scope": "Cohort zero is initial people; positive entry tick is first appearance at a completed tick. End-tick entrants have no opening exposure in their entry tick. Entry cohorts are arm-specific realized populations, not matched individuals across policies. Post-death potential slots have zero meals; this is not a utility-of-death judgment."
+          },
+          "entrants": {
+            "registered_people": 16,
+            "living_people": 0,
+            "dead_people": 16,
+            "realized_meals": 408,
+            "opening_alive_person_ticks": 233,
+            "closing_alive_person_ticks": 233,
+            "potential_post_entry_person_ticks": 361
+          },
+          "observation_sha256": "1c5069f1c96598b586194c1f7cc31c3ab59ad74acdc7b2525e3e879bf6e2a9ef"
+        }
+      ],
+      "enabled_minus_disabled": {
+        "total": {
+          "registered_people": 0,
+          "living_people": 0,
+          "dead_people": 0,
+          "realized_meals": 285,
+          "opening_alive_person_ticks": 113,
+          "closing_alive_person_ticks": 113,
+          "potential_post_entry_person_ticks": 5
+        },
+        "entrants": {
+          "registered_people": 0,
+          "living_people": 0,
+          "dead_people": 0,
+          "realized_meals": 134,
+          "opening_alive_person_ticks": 49,
+          "closing_alive_person_ticks": 49,
+          "potential_post_entry_person_ticks": 5
+        },
+        "founders": {
+          "registered_people": 0,
+          "living_people": 0,
+          "dead_people": 0,
+          "realized_meals": 151,
+          "opening_alive_person_ticks": 64,
+          "closing_alive_person_ticks": 64,
+          "potential_post_entry_person_ticks": 0
+        }
+      }
+    },
+    {
+      "environment": "abundant",
+      "seed": 3,
+      "protocol": "tick_stream_keyed",
+      "initial_state_sha256": "7419ee9239883b34df6034f1b41e0567da8522394543b7ecbcfb74a2365020ae",
+      "initial_rng_sha256": "59fb895d3d132f3808fad150e1632d61acb9f801805b80899244084da06207cf",
+      "arms": [
+        {
+          "exit_enabled": false,
+          "entry_cohorts": {
+            "completed_ticks": 24,
+            "cohorts": [
+              {
+                "entry_tick": 0,
+                "registered_people": 30,
+                "living_people": 0,
+                "dead_people": 30,
+                "realized_meals": 620,
+                "opening_alive_person_ticks": 364,
+                "closing_alive_person_ticks": 334,
+                "potential_post_entry_person_ticks": 720,
+                "meals_per_potential_post_entry_person_tick_exact": "31/36",
+                "meals_per_opening_alive_person_tick_exact": "155/91"
+              },
+              {
+                "entry_tick": 1,
+                "registered_people": 8,
+                "living_people": 0,
+                "dead_people": 8,
+                "realized_meals": 145,
+                "opening_alive_person_ticks": 94,
+                "closing_alive_person_ticks": 94,
+                "potential_post_entry_person_ticks": 184,
+                "meals_per_potential_post_entry_person_tick_exact": "145/184",
+                "meals_per_opening_alive_person_tick_exact": "145/94"
+              },
+              {
+                "entry_tick": 2,
+                "registered_people": 6,
+                "living_people": 0,
+                "dead_people": 6,
+                "realized_meals": 105,
+                "opening_alive_person_ticks": 71,
+                "closing_alive_person_ticks": 71,
+                "potential_post_entry_person_ticks": 132,
+                "meals_per_potential_post_entry_person_tick_exact": "35/44",
+                "meals_per_opening_alive_person_tick_exact": "105/71"
+              },
+              {
+                "entry_tick": 3,
+                "registered_people": 1,
+                "living_people": 0,
+                "dead_people": 1,
+                "realized_meals": 9,
+                "opening_alive_person_ticks": 6,
+                "closing_alive_person_ticks": 6,
+                "potential_post_entry_person_ticks": 21,
+                "meals_per_potential_post_entry_person_tick_exact": "3/7",
+                "meals_per_opening_alive_person_tick_exact": "3/2"
+              },
+              {
+                "entry_tick": 5,
+                "registered_people": 2,
+                "living_people": 0,
+                "dead_people": 2,
+                "realized_meals": 18,
+                "opening_alive_person_ticks": 19,
+                "closing_alive_person_ticks": 19,
+                "potential_post_entry_person_ticks": 38,
+                "meals_per_potential_post_entry_person_tick_exact": "9/19",
+                "meals_per_opening_alive_person_tick_exact": "18/19"
+              }
+            ],
+            "total": {
+              "registered_people": 47,
+              "living_people": 0,
+              "dead_people": 47,
+              "realized_meals": 897,
+              "opening_alive_person_ticks": 554,
+              "closing_alive_person_ticks": 524,
+              "potential_post_entry_person_ticks": 1095
+            },
+            "scope": "Cohort zero is initial people; positive entry tick is first appearance at a completed tick. End-tick entrants have no opening exposure in their entry tick. Entry cohorts are arm-specific realized populations, not matched individuals across policies. Post-death potential slots have zero meals; this is not a utility-of-death judgment."
+          },
+          "entrants": {
+            "registered_people": 17,
+            "living_people": 0,
+            "dead_people": 17,
+            "realized_meals": 277,
+            "opening_alive_person_ticks": 190,
+            "closing_alive_person_ticks": 190,
+            "potential_post_entry_person_ticks": 375
+          },
+          "observation_sha256": "399a2a2bd385644a99f1db17946b3c07f58f8e6bebfb2db1de86a5e7ddfd15e1"
+        },
+        {
+          "exit_enabled": true,
+          "entry_cohorts": {
+            "completed_ticks": 24,
+            "cohorts": [
+              {
+                "entry_tick": 0,
+                "registered_people": 30,
+                "living_people": 0,
+                "dead_people": 30,
+                "realized_meals": 645,
+                "opening_alive_person_ticks": 370,
+                "closing_alive_person_ticks": 340,
+                "potential_post_entry_person_ticks": 720,
+                "meals_per_potential_post_entry_person_tick_exact": "43/48",
+                "meals_per_opening_alive_person_tick_exact": "129/74"
+              },
+              {
+                "entry_tick": 1,
+                "registered_people": 8,
+                "living_people": 0,
+                "dead_people": 8,
+                "realized_meals": 177,
+                "opening_alive_person_ticks": 114,
+                "closing_alive_person_ticks": 114,
+                "potential_post_entry_person_ticks": 184,
+                "meals_per_potential_post_entry_person_tick_exact": "177/184",
+                "meals_per_opening_alive_person_tick_exact": "59/38"
+              },
+              {
+                "entry_tick": 2,
+                "registered_people": 2,
+                "living_people": 0,
+                "dead_people": 2,
+                "realized_meals": 67,
+                "opening_alive_person_ticks": 36,
+                "closing_alive_person_ticks": 36,
+                "potential_post_entry_person_ticks": 44,
+                "meals_per_potential_post_entry_person_tick_exact": "67/44",
+                "meals_per_opening_alive_person_tick_exact": "67/36"
+              },
+              {
+                "entry_tick": 4,
+                "registered_people": 1,
+                "living_people": 0,
+                "dead_people": 1,
+                "realized_meals": 15,
+                "opening_alive_person_ticks": 12,
+                "closing_alive_person_ticks": 12,
+                "potential_post_entry_person_ticks": 20,
+                "meals_per_potential_post_entry_person_tick_exact": "3/4",
+                "meals_per_opening_alive_person_tick_exact": "5/4"
+              },
+              {
+                "entry_tick": 5,
+                "registered_people": 3,
+                "living_people": 0,
+                "dead_people": 3,
+                "realized_meals": 60,
+                "opening_alive_person_ticks": 37,
+                "closing_alive_person_ticks": 37,
+                "potential_post_entry_person_ticks": 57,
+                "meals_per_potential_post_entry_person_tick_exact": "20/19",
+                "meals_per_opening_alive_person_tick_exact": "60/37"
+              },
+              {
+                "entry_tick": 9,
+                "registered_people": 1,
+                "living_people": 0,
+                "dead_people": 1,
+                "realized_meals": 5,
+                "opening_alive_person_ticks": 4,
+                "closing_alive_person_ticks": 4,
+                "potential_post_entry_person_ticks": 15,
+                "meals_per_potential_post_entry_person_tick_exact": "1/3",
+                "meals_per_opening_alive_person_tick_exact": "5/4"
+              }
+            ],
+            "total": {
+              "registered_people": 45,
+              "living_people": 0,
+              "dead_people": 45,
+              "realized_meals": 969,
+              "opening_alive_person_ticks": 573,
+              "closing_alive_person_ticks": 543,
+              "potential_post_entry_person_ticks": 1040
+            },
+            "scope": "Cohort zero is initial people; positive entry tick is first appearance at a completed tick. End-tick entrants have no opening exposure in their entry tick. Entry cohorts are arm-specific realized populations, not matched individuals across policies. Post-death potential slots have zero meals; this is not a utility-of-death judgment."
+          },
+          "entrants": {
+            "registered_people": 15,
+            "living_people": 0,
+            "dead_people": 15,
+            "realized_meals": 324,
+            "opening_alive_person_ticks": 203,
+            "closing_alive_person_ticks": 203,
+            "potential_post_entry_person_ticks": 320
+          },
+          "observation_sha256": "98a7409d51e653b15f38ba740cc7bbbff7071e06e3662ff5c0fdda88228b4d27"
+        }
+      ],
+      "enabled_minus_disabled": {
+        "total": {
+          "registered_people": -2,
+          "living_people": 0,
+          "dead_people": -2,
+          "realized_meals": 72,
+          "opening_alive_person_ticks": 19,
+          "closing_alive_person_ticks": 19,
+          "potential_post_entry_person_ticks": -55
+        },
+        "entrants": {
+          "registered_people": -2,
+          "living_people": 0,
+          "dead_people": -2,
+          "realized_meals": 47,
+          "opening_alive_person_ticks": 13,
+          "closing_alive_person_ticks": 13,
+          "potential_post_entry_person_ticks": -55
+        },
+        "founders": {
+          "registered_people": 0,
+          "living_people": 0,
+          "dead_people": 0,
+          "realized_meals": 25,
+          "opening_alive_person_ticks": 6,
+          "closing_alive_person_ticks": 6,
+          "potential_post_entry_person_ticks": 0
+        }
+      }
+    },
+    {
+      "environment": "constrained",
+      "seed": 0,
+      "protocol": "continuous",
+      "initial_state_sha256": "e46b723b34e74d51c9879194cc3f8c726304852c31ec8cd5b6ff073d79e509c1",
+      "initial_rng_sha256": "73dba2ceca32fcc720b1329d1014a1ac8d66df4febd093d2138340de1c14f695",
+      "arms": [
+        {
+          "exit_enabled": false,
+          "entry_cohorts": {
+            "completed_ticks": 24,
+            "cohorts": [
+              {
+                "entry_tick": 0,
+                "registered_people": 30,
+                "living_people": 0,
+                "dead_people": 30,
+                "realized_meals": 387,
+                "opening_alive_person_ticks": 281,
+                "closing_alive_person_ticks": 251,
+                "potential_post_entry_person_ticks": 720,
+                "meals_per_potential_post_entry_person_tick_exact": "43/80",
+                "meals_per_opening_alive_person_tick_exact": "387/281"
+              },
+              {
+                "entry_tick": 1,
+                "registered_people": 10,
+                "living_people": 0,
+                "dead_people": 10,
+                "realized_meals": 83,
+                "opening_alive_person_ticks": 70,
+                "closing_alive_person_ticks": 70,
+                "potential_post_entry_person_ticks": 230,
+                "meals_per_potential_post_entry_person_tick_exact": "83/230",
+                "meals_per_opening_alive_person_tick_exact": "83/70"
+              },
+              {
+                "entry_tick": 2,
+                "registered_people": 6,
+                "living_people": 0,
+                "dead_people": 6,
+                "realized_meals": 43,
+                "opening_alive_person_ticks": 42,
+                "closing_alive_person_ticks": 42,
+                "potential_post_entry_person_ticks": 132,
+                "meals_per_potential_post_entry_person_tick_exact": "43/132",
+                "meals_per_opening_alive_person_tick_exact": "43/42"
+              },
+              {
+                "entry_tick": 3,
+                "registered_people": 4,
+                "living_people": 0,
+                "dead_people": 4,
+                "realized_meals": 20,
+                "opening_alive_person_ticks": 24,
+                "closing_alive_person_ticks": 24,
+                "potential_post_entry_person_ticks": 84,
+                "meals_per_potential_post_entry_person_tick_exact": "5/21",
+                "meals_per_opening_alive_person_tick_exact": "5/6"
+              },
+              {
+                "entry_tick": 4,
+                "registered_people": 2,
+                "living_people": 0,
+                "dead_people": 2,
+                "realized_meals": 5,
+                "opening_alive_person_ticks": 9,
+                "closing_alive_person_ticks": 9,
+                "potential_post_entry_person_ticks": 40,
+                "meals_per_potential_post_entry_person_tick_exact": "1/8",
+                "meals_per_opening_alive_person_tick_exact": "5/9"
+              },
+              {
+                "entry_tick": 5,
+                "registered_people": 1,
+                "living_people": 0,
+                "dead_people": 1,
+                "realized_meals": 1,
+                "opening_alive_person_ticks": 3,
+                "closing_alive_person_ticks": 3,
+                "potential_post_entry_person_ticks": 19,
+                "meals_per_potential_post_entry_person_tick_exact": "1/19",
+                "meals_per_opening_alive_person_tick_exact": "1/3"
+              }
+            ],
+            "total": {
+              "registered_people": 53,
+              "living_people": 0,
+              "dead_people": 53,
+              "realized_meals": 539,
+              "opening_alive_person_ticks": 429,
+              "closing_alive_person_ticks": 399,
+              "potential_post_entry_person_ticks": 1225
+            },
+            "scope": "Cohort zero is initial people; positive entry tick is first appearance at a completed tick. End-tick entrants have no opening exposure in their entry tick. Entry cohorts are arm-specific realized populations, not matched individuals across policies. Post-death potential slots have zero meals; this is not a utility-of-death judgment."
+          },
+          "entrants": {
+            "registered_people": 23,
+            "living_people": 0,
+            "dead_people": 23,
+            "realized_meals": 152,
+            "opening_alive_person_ticks": 148,
+            "closing_alive_person_ticks": 148,
+            "potential_post_entry_person_ticks": 505
+          },
+          "observation_sha256": "d31e67ba708737421a3c97d458c7a90bcf88d5b59ac9f11e6291851ccedc6dd8"
+        },
+        {
+          "exit_enabled": true,
+          "entry_cohorts": {
+            "completed_ticks": 24,
+            "cohorts": [
+              {
+                "entry_tick": 0,
+                "registered_people": 30,
+                "living_people": 0,
+                "dead_people": 30,
+                "realized_meals": 362,
+                "opening_alive_person_ticks": 269,
+                "closing_alive_person_ticks": 239,
+                "potential_post_entry_person_ticks": 720,
+                "meals_per_potential_post_entry_person_tick_exact": "181/360",
+                "meals_per_opening_alive_person_tick_exact": "362/269"
+              },
+              {
+                "entry_tick": 1,
+                "registered_people": 10,
+                "living_people": 0,
+                "dead_people": 10,
+                "realized_meals": 75,
+                "opening_alive_person_ticks": 71,
+                "closing_alive_person_ticks": 71,
+                "potential_post_entry_person_ticks": 230,
+                "meals_per_potential_post_entry_person_tick_exact": "15/46",
+                "meals_per_opening_alive_person_tick_exact": "75/71"
+              },
+              {
+                "entry_tick": 2,
+                "registered_people": 5,
+                "living_people": 0,
+                "dead_people": 5,
+                "realized_meals": 41,
+                "opening_alive_person_ticks": 37,
+                "closing_alive_person_ticks": 37,
+                "potential_post_entry_person_ticks": 110,
+                "meals_per_potential_post_entry_person_tick_exact": "41/110",
+                "meals_per_opening_alive_person_tick_exact": "41/37"
+              },
+              {
+                "entry_tick": 3,
+                "registered_people": 2,
+                "living_people": 0,
+                "dead_people": 2,
+                "realized_meals": 16,
+                "opening_alive_person_ticks": 15,
+                "closing_alive_person_ticks": 15,
+                "potential_post_entry_person_ticks": 42,
+                "meals_per_potential_post_entry_person_tick_exact": "8/21",
+                "meals_per_opening_alive_person_tick_exact": "16/15"
+              },
+              {
+                "entry_tick": 4,
+                "registered_people": 1,
+                "living_people": 0,
+                "dead_people": 1,
+                "realized_meals": 7,
+                "opening_alive_person_ticks": 6,
+                "closing_alive_person_ticks": 6,
+                "potential_post_entry_person_ticks": 20,
+                "meals_per_potential_post_entry_person_tick_exact": "7/20",
+                "meals_per_opening_alive_person_tick_exact": "7/6"
+              }
+            ],
+            "total": {
+              "registered_people": 48,
+              "living_people": 0,
+              "dead_people": 48,
+              "realized_meals": 501,
+              "opening_alive_person_ticks": 398,
+              "closing_alive_person_ticks": 368,
+              "potential_post_entry_person_ticks": 1122
+            },
+            "scope": "Cohort zero is initial people; positive entry tick is first appearance at a completed tick. End-tick entrants have no opening exposure in their entry tick. Entry cohorts are arm-specific realized populations, not matched individuals across policies. Post-death potential slots have zero meals; this is not a utility-of-death judgment."
+          },
+          "entrants": {
+            "registered_people": 18,
+            "living_people": 0,
+            "dead_people": 18,
+            "realized_meals": 139,
+            "opening_alive_person_ticks": 129,
+            "closing_alive_person_ticks": 129,
+            "potential_post_entry_person_ticks": 402
+          },
+          "observation_sha256": "eeb50f3f4cfd66658f43dfd9f447f1ca85ba232bb483e91d4b98cb7cc236896a"
+        }
+      ],
+      "enabled_minus_disabled": {
+        "total": {
+          "registered_people": -5,
+          "living_people": 0,
+          "dead_people": -5,
+          "realized_meals": -38,
+          "opening_alive_person_ticks": -31,
+          "closing_alive_person_ticks": -31,
+          "potential_post_entry_person_ticks": -103
+        },
+        "entrants": {
+          "registered_people": -5,
+          "living_people": 0,
+          "dead_people": -5,
+          "realized_meals": -13,
+          "opening_alive_person_ticks": -19,
+          "closing_alive_person_ticks": -19,
+          "potential_post_entry_person_ticks": -103
+        },
+        "founders": {
+          "registered_people": 0,
+          "living_people": 0,
+          "dead_people": 0,
+          "realized_meals": -25,
+          "opening_alive_person_ticks": -12,
+          "closing_alive_person_ticks": -12,
+          "potential_post_entry_person_ticks": 0
+        }
+      }
+    },
+    {
+      "environment": "constrained",
+      "seed": 0,
+      "protocol": "tick_stream_keyed",
+      "initial_state_sha256": "e46b723b34e74d51c9879194cc3f8c726304852c31ec8cd5b6ff073d79e509c1",
+      "initial_rng_sha256": "73dba2ceca32fcc720b1329d1014a1ac8d66df4febd093d2138340de1c14f695",
+      "arms": [
+        {
+          "exit_enabled": false,
+          "entry_cohorts": {
+            "completed_ticks": 24,
+            "cohorts": [
+              {
+                "entry_tick": 0,
+                "registered_people": 30,
+                "living_people": 0,
+                "dead_people": 30,
+                "realized_meals": 377,
+                "opening_alive_person_ticks": 276,
+                "closing_alive_person_ticks": 246,
+                "potential_post_entry_person_ticks": 720,
+                "meals_per_potential_post_entry_person_tick_exact": "377/720",
+                "meals_per_opening_alive_person_tick_exact": "377/276"
+              },
+              {
+                "entry_tick": 1,
+                "registered_people": 11,
+                "living_people": 0,
+                "dead_people": 11,
+                "realized_meals": 91,
+                "opening_alive_person_ticks": 76,
+                "closing_alive_person_ticks": 76,
+                "potential_post_entry_person_ticks": 253,
+                "meals_per_potential_post_entry_person_tick_exact": "91/253",
+                "meals_per_opening_alive_person_tick_exact": "91/76"
+              },
+              {
+                "entry_tick": 2,
+                "registered_people": 4,
+                "living_people": 0,
+                "dead_people": 4,
+                "realized_meals": 29,
+                "opening_alive_person_ticks": 26,
+                "closing_alive_person_ticks": 26,
+                "potential_post_entry_person_ticks": 88,
+                "meals_per_potential_post_entry_person_tick_exact": "29/88",
+                "meals_per_opening_alive_person_tick_exact": "29/26"
+              },
+              {
+                "entry_tick": 3,
+                "registered_people": 3,
+                "living_people": 0,
+                "dead_people": 3,
+                "realized_meals": 22,
+                "opening_alive_person_ticks": 20,
+                "closing_alive_person_ticks": 20,
+                "potential_post_entry_person_ticks": 63,
+                "meals_per_potential_post_entry_person_tick_exact": "22/63",
+                "meals_per_opening_alive_person_tick_exact": "11/10"
+              },
+              {
+                "entry_tick": 4,
+                "registered_people": 2,
+                "living_people": 0,
+                "dead_people": 2,
+                "realized_meals": 3,
+                "opening_alive_person_ticks": 6,
+                "closing_alive_person_ticks": 6,
+                "potential_post_entry_person_ticks": 40,
+                "meals_per_potential_post_entry_person_tick_exact": "3/40",
+                "meals_per_opening_alive_person_tick_exact": "1/2"
+              },
+              {
+                "entry_tick": 5,
+                "registered_people": 1,
+                "living_people": 0,
+                "dead_people": 1,
+                "realized_meals": 3,
+                "opening_alive_person_ticks": 4,
+                "closing_alive_person_ticks": 4,
+                "potential_post_entry_person_ticks": 19,
+                "meals_per_potential_post_entry_person_tick_exact": "3/19",
+                "meals_per_opening_alive_person_tick_exact": "3/4"
+              }
+            ],
+            "total": {
+              "registered_people": 51,
+              "living_people": 0,
+              "dead_people": 51,
+              "realized_meals": 525,
+              "opening_alive_person_ticks": 408,
+              "closing_alive_person_ticks": 378,
+              "potential_post_entry_person_ticks": 1183
+            },
+            "scope": "Cohort zero is initial people; positive entry tick is first appearance at a completed tick. End-tick entrants have no opening exposure in their entry tick. Entry cohorts are arm-specific realized populations, not matched individuals across policies. Post-death potential slots have zero meals; this is not a utility-of-death judgment."
+          },
+          "entrants": {
+            "registered_people": 21,
+            "living_people": 0,
+            "dead_people": 21,
+            "realized_meals": 148,
+            "opening_alive_person_ticks": 132,
+            "closing_alive_person_ticks": 132,
+            "potential_post_entry_person_ticks": 463
+          },
+          "observation_sha256": "ef5be573a5c7021e9f0d1082fbbbe9dfa6a2afa277cc4812e444de070d7c4d0c"
+        },
+        {
+          "exit_enabled": true,
+          "entry_cohorts": {
+            "completed_ticks": 24,
+            "cohorts": [
+              {
+                "entry_tick": 0,
+                "registered_people": 30,
+                "living_people": 0,
+                "dead_people": 30,
+                "realized_meals": 345,
+                "opening_alive_person_ticks": 261,
+                "closing_alive_person_ticks": 231,
+                "potential_post_entry_person_ticks": 720,
+                "meals_per_potential_post_entry_person_tick_exact": "23/48",
+                "meals_per_opening_alive_person_tick_exact": "115/87"
+              },
+              {
+                "entry_tick": 1,
+                "registered_people": 11,
+                "living_people": 0,
+                "dead_people": 11,
+                "realized_meals": 82,
+                "opening_alive_person_ticks": 72,
+                "closing_alive_person_ticks": 72,
+                "potential_post_entry_person_ticks": 253,
+                "meals_per_potential_post_entry_person_tick_exact": "82/253",
+                "meals_per_opening_alive_person_tick_exact": "41/36"
+              },
+              {
+                "entry_tick": 2,
+                "registered_people": 4,
+                "living_people": 0,
+                "dead_people": 4,
+                "realized_meals": 37,
+                "opening_alive_person_ticks": 31,
+                "closing_alive_person_ticks": 31,
+                "potential_post_entry_person_ticks": 88,
+                "meals_per_potential_post_entry_person_tick_exact": "37/88",
+                "meals_per_opening_alive_person_tick_exact": "37/31"
+              },
+              {
+                "entry_tick": 3,
+                "registered_people": 2,
+                "living_people": 0,
+                "dead_people": 2,
+                "realized_meals": 7,
+                "opening_alive_person_ticks": 8,
+                "closing_alive_person_ticks": 8,
+                "potential_post_entry_person_ticks": 42,
+                "meals_per_potential_post_entry_person_tick_exact": "1/6",
+                "meals_per_opening_alive_person_tick_exact": "7/8"
+              },
+              {
+                "entry_tick": 4,
+                "registered_people": 1,
+                "living_people": 0,
+                "dead_people": 1,
+                "realized_meals": 4,
+                "opening_alive_person_ticks": 5,
+                "closing_alive_person_ticks": 5,
+                "potential_post_entry_person_ticks": 20,
+                "meals_per_potential_post_entry_person_tick_exact": "1/5",
+                "meals_per_opening_alive_person_tick_exact": "4/5"
+              }
+            ],
+            "total": {
+              "registered_people": 48,
+              "living_people": 0,
+              "dead_people": 48,
+              "realized_meals": 475,
+              "opening_alive_person_ticks": 377,
+              "closing_alive_person_ticks": 347,
+              "potential_post_entry_person_ticks": 1123
+            },
+            "scope": "Cohort zero is initial people; positive entry tick is first appearance at a completed tick. End-tick entrants have no opening exposure in their entry tick. Entry cohorts are arm-specific realized populations, not matched individuals across policies. Post-death potential slots have zero meals; this is not a utility-of-death judgment."
+          },
+          "entrants": {
+            "registered_people": 18,
+            "living_people": 0,
+            "dead_people": 18,
+            "realized_meals": 130,
+            "opening_alive_person_ticks": 116,
+            "closing_alive_person_ticks": 116,
+            "potential_post_entry_person_ticks": 403
+          },
+          "observation_sha256": "82450e9a11ea133488d87b4e60d904119bdfbb982f3f0011f06c6f1b3542e2b3"
+        }
+      ],
+      "enabled_minus_disabled": {
+        "total": {
+          "registered_people": -3,
+          "living_people": 0,
+          "dead_people": -3,
+          "realized_meals": -50,
+          "opening_alive_person_ticks": -31,
+          "closing_alive_person_ticks": -31,
+          "potential_post_entry_person_ticks": -60
+        },
+        "entrants": {
+          "registered_people": -3,
+          "living_people": 0,
+          "dead_people": -3,
+          "realized_meals": -18,
+          "opening_alive_person_ticks": -16,
+          "closing_alive_person_ticks": -16,
+          "potential_post_entry_person_ticks": -60
+        },
+        "founders": {
+          "registered_people": 0,
+          "living_people": 0,
+          "dead_people": 0,
+          "realized_meals": -32,
+          "opening_alive_person_ticks": -15,
+          "closing_alive_person_ticks": -15,
+          "potential_post_entry_person_ticks": 0
+        }
+      }
+    },
+    {
+      "environment": "constrained",
+      "seed": 1,
+      "protocol": "continuous",
+      "initial_state_sha256": "232fa1b8eac1cfa6703c3c5295df88b77ee2d40090e7249a10f29266ff69b623",
+      "initial_rng_sha256": "1cebfb554f95174f412f8d2ad7b326ad4c28f191a7d80b0c22b5886dc76f6635",
+      "arms": [
+        {
+          "exit_enabled": false,
+          "entry_cohorts": {
+            "completed_ticks": 24,
+            "cohorts": [
+              {
+                "entry_tick": 0,
+                "registered_people": 30,
+                "living_people": 0,
+                "dead_people": 30,
+                "realized_meals": 368,
+                "opening_alive_person_ticks": 266,
+                "closing_alive_person_ticks": 236,
+                "potential_post_entry_person_ticks": 720,
+                "meals_per_potential_post_entry_person_tick_exact": "23/45",
+                "meals_per_opening_alive_person_tick_exact": "184/133"
+              },
+              {
+                "entry_tick": 1,
+                "registered_people": 9,
+                "living_people": 0,
+                "dead_people": 9,
+                "realized_meals": 89,
+                "opening_alive_person_ticks": 70,
+                "closing_alive_person_ticks": 70,
+                "potential_post_entry_person_ticks": 207,
+                "meals_per_potential_post_entry_person_tick_exact": "89/207",
+                "meals_per_opening_alive_person_tick_exact": "89/70"
+              },
+              {
+                "entry_tick": 2,
+                "registered_people": 7,
+                "living_people": 0,
+                "dead_people": 7,
+                "realized_meals": 63,
+                "opening_alive_person_ticks": 53,
+                "closing_alive_person_ticks": 53,
+                "potential_post_entry_person_ticks": 154,
+                "meals_per_potential_post_entry_person_tick_exact": "9/22",
+                "meals_per_opening_alive_person_tick_exact": "63/53"
+              },
+              {
+                "entry_tick": 3,
+                "registered_people": 3,
+                "living_people": 0,
+                "dead_people": 3,
+                "realized_meals": 20,
+                "opening_alive_person_ticks": 19,
+                "closing_alive_person_ticks": 19,
+                "potential_post_entry_person_ticks": 63,
+                "meals_per_potential_post_entry_person_tick_exact": "20/63",
+                "meals_per_opening_alive_person_tick_exact": "20/19"
+              },
+              {
+                "entry_tick": 4,
+                "registered_people": 1,
+                "living_people": 0,
+                "dead_people": 1,
+                "realized_meals": 12,
+                "opening_alive_person_ticks": 10,
+                "closing_alive_person_ticks": 10,
+                "potential_post_entry_person_ticks": 20,
+                "meals_per_potential_post_entry_person_tick_exact": "3/5",
+                "meals_per_opening_alive_person_tick_exact": "6/5"
+              },
+              {
+                "entry_tick": 5,
+                "registered_people": 1,
+                "living_people": 0,
+                "dead_people": 1,
+                "realized_meals": 1,
+                "opening_alive_person_ticks": 3,
+                "closing_alive_person_ticks": 3,
+                "potential_post_entry_person_ticks": 19,
+                "meals_per_potential_post_entry_person_tick_exact": "1/19",
+                "meals_per_opening_alive_person_tick_exact": "1/3"
+              }
+            ],
+            "total": {
+              "registered_people": 51,
+              "living_people": 0,
+              "dead_people": 51,
+              "realized_meals": 553,
+              "opening_alive_person_ticks": 421,
+              "closing_alive_person_ticks": 391,
+              "potential_post_entry_person_ticks": 1183
+            },
+            "scope": "Cohort zero is initial people; positive entry tick is first appearance at a completed tick. End-tick entrants have no opening exposure in their entry tick. Entry cohorts are arm-specific realized populations, not matched individuals across policies. Post-death potential slots have zero meals; this is not a utility-of-death judgment."
+          },
+          "entrants": {
+            "registered_people": 21,
+            "living_people": 0,
+            "dead_people": 21,
+            "realized_meals": 185,
+            "opening_alive_person_ticks": 155,
+            "closing_alive_person_ticks": 155,
+            "potential_post_entry_person_ticks": 463
+          },
+          "observation_sha256": "aad5003c050e519b367a0ff6dca9bf2d047c4f4e76db22884f012b69fdf75d68"
+        },
+        {
+          "exit_enabled": true,
+          "entry_cohorts": {
+            "completed_ticks": 24,
+            "cohorts": [
+              {
+                "entry_tick": 0,
+                "registered_people": 30,
+                "living_people": 0,
+                "dead_people": 30,
+                "realized_meals": 358,
+                "opening_alive_person_ticks": 264,
+                "closing_alive_person_ticks": 234,
+                "potential_post_entry_person_ticks": 720,
+                "meals_per_potential_post_entry_person_tick_exact": "179/360",
+                "meals_per_opening_alive_person_tick_exact": "179/132"
+              },
+              {
+                "entry_tick": 1,
+                "registered_people": 9,
+                "living_people": 0,
+                "dead_people": 9,
+                "realized_meals": 79,
+                "opening_alive_person_ticks": 66,
+                "closing_alive_person_ticks": 66,
+                "potential_post_entry_person_ticks": 207,
+                "meals_per_potential_post_entry_person_tick_exact": "79/207",
+                "meals_per_opening_alive_person_tick_exact": "79/66"
+              },
+              {
+                "entry_tick": 2,
+                "registered_people": 7,
+                "living_people": 0,
+                "dead_people": 7,
+                "realized_meals": 43,
+                "opening_alive_person_ticks": 42,
+                "closing_alive_person_ticks": 42,
+                "potential_post_entry_person_ticks": 154,
+                "meals_per_potential_post_entry_person_tick_exact": "43/154",
+                "meals_per_opening_alive_person_tick_exact": "43/42"
+              },
+              {
+                "entry_tick": 3,
+                "registered_people": 2,
+                "living_people": 0,
+                "dead_people": 2,
+                "realized_meals": 9,
+                "opening_alive_person_ticks": 11,
+                "closing_alive_person_ticks": 11,
+                "potential_post_entry_person_ticks": 42,
+                "meals_per_potential_post_entry_person_tick_exact": "3/14",
+                "meals_per_opening_alive_person_tick_exact": "9/11"
+              },
+              {
+                "entry_tick": 4,
+                "registered_people": 3,
+                "living_people": 0,
+                "dead_people": 3,
+                "realized_meals": 6,
+                "opening_alive_person_ticks": 11,
+                "closing_alive_person_ticks": 11,
+                "potential_post_entry_person_ticks": 60,
+                "meals_per_potential_post_entry_person_tick_exact": "1/10",
+                "meals_per_opening_alive_person_tick_exact": "6/11"
+              },
+              {
+                "entry_tick": 5,
+                "registered_people": 1,
+                "living_people": 0,
+                "dead_people": 1,
+                "realized_meals": 1,
+                "opening_alive_person_ticks": 3,
+                "closing_alive_person_ticks": 3,
+                "potential_post_entry_person_ticks": 19,
+                "meals_per_potential_post_entry_person_tick_exact": "1/19",
+                "meals_per_opening_alive_person_tick_exact": "1/3"
+              }
+            ],
+            "total": {
+              "registered_people": 52,
+              "living_people": 0,
+              "dead_people": 52,
+              "realized_meals": 496,
+              "opening_alive_person_ticks": 397,
+              "closing_alive_person_ticks": 367,
+              "potential_post_entry_person_ticks": 1202
+            },
+            "scope": "Cohort zero is initial people; positive entry tick is first appearance at a completed tick. End-tick entrants have no opening exposure in their entry tick. Entry cohorts are arm-specific realized populations, not matched individuals across policies. Post-death potential slots have zero meals; this is not a utility-of-death judgment."
+          },
+          "entrants": {
+            "registered_people": 22,
+            "living_people": 0,
+            "dead_people": 22,
+            "realized_meals": 138,
+            "opening_alive_person_ticks": 133,
+            "closing_alive_person_ticks": 133,
+            "potential_post_entry_person_ticks": 482
+          },
+          "observation_sha256": "1ffe752a8dd1a1e0dba5d157fbee04e4f27186f4a0ea757458e0a355da853f96"
+        }
+      ],
+      "enabled_minus_disabled": {
+        "total": {
+          "registered_people": 1,
+          "living_people": 0,
+          "dead_people": 1,
+          "realized_meals": -57,
+          "opening_alive_person_ticks": -24,
+          "closing_alive_person_ticks": -24,
+          "potential_post_entry_person_ticks": 19
+        },
+        "entrants": {
+          "registered_people": 1,
+          "living_people": 0,
+          "dead_people": 1,
+          "realized_meals": -47,
+          "opening_alive_person_ticks": -22,
+          "closing_alive_person_ticks": -22,
+          "potential_post_entry_person_ticks": 19
+        },
+        "founders": {
+          "registered_people": 0,
+          "living_people": 0,
+          "dead_people": 0,
+          "realized_meals": -10,
+          "opening_alive_person_ticks": -2,
+          "closing_alive_person_ticks": -2,
+          "potential_post_entry_person_ticks": 0
+        }
+      }
+    },
+    {
+      "environment": "constrained",
+      "seed": 1,
+      "protocol": "tick_stream_keyed",
+      "initial_state_sha256": "232fa1b8eac1cfa6703c3c5295df88b77ee2d40090e7249a10f29266ff69b623",
+      "initial_rng_sha256": "1cebfb554f95174f412f8d2ad7b326ad4c28f191a7d80b0c22b5886dc76f6635",
+      "arms": [
+        {
+          "exit_enabled": false,
+          "entry_cohorts": {
+            "completed_ticks": 24,
+            "cohorts": [
+              {
+                "entry_tick": 0,
+                "registered_people": 30,
+                "living_people": 0,
+                "dead_people": 30,
+                "realized_meals": 387,
+                "opening_alive_person_ticks": 278,
+                "closing_alive_person_ticks": 248,
+                "potential_post_entry_person_ticks": 720,
+                "meals_per_potential_post_entry_person_tick_exact": "43/80",
+                "meals_per_opening_alive_person_tick_exact": "387/278"
+              },
+              {
+                "entry_tick": 1,
+                "registered_people": 9,
+                "living_people": 0,
+                "dead_people": 9,
+                "realized_meals": 88,
+                "opening_alive_person_ticks": 70,
+                "closing_alive_person_ticks": 70,
+                "potential_post_entry_person_ticks": 207,
+                "meals_per_potential_post_entry_person_tick_exact": "88/207",
+                "meals_per_opening_alive_person_tick_exact": "44/35"
+              },
+              {
+                "entry_tick": 2,
+                "registered_people": 5,
+                "living_people": 0,
+                "dead_people": 5,
+                "realized_meals": 36,
+                "opening_alive_person_ticks": 33,
+                "closing_alive_person_ticks": 33,
+                "potential_post_entry_person_ticks": 110,
+                "meals_per_potential_post_entry_person_tick_exact": "18/55",
+                "meals_per_opening_alive_person_tick_exact": "12/11"
+              },
+              {
+                "entry_tick": 3,
+                "registered_people": 4,
+                "living_people": 0,
+                "dead_people": 4,
+                "realized_meals": 24,
+                "opening_alive_person_ticks": 26,
+                "closing_alive_person_ticks": 26,
+                "potential_post_entry_person_ticks": 84,
+                "meals_per_potential_post_entry_person_tick_exact": "2/7",
+                "meals_per_opening_alive_person_tick_exact": "12/13"
+              },
+              {
+                "entry_tick": 4,
+                "registered_people": 3,
+                "living_people": 0,
+                "dead_people": 3,
+                "realized_meals": 20,
+                "opening_alive_person_ticks": 19,
+                "closing_alive_person_ticks": 19,
+                "potential_post_entry_person_ticks": 60,
+                "meals_per_potential_post_entry_person_tick_exact": "1/3",
+                "meals_per_opening_alive_person_tick_exact": "20/19"
+              },
+              {
+                "entry_tick": 5,
+                "registered_people": 1,
+                "living_people": 0,
+                "dead_people": 1,
+                "realized_meals": 3,
+                "opening_alive_person_ticks": 4,
+                "closing_alive_person_ticks": 4,
+                "potential_post_entry_person_ticks": 19,
+                "meals_per_potential_post_entry_person_tick_exact": "3/19",
+                "meals_per_opening_alive_person_tick_exact": "3/4"
+              }
+            ],
+            "total": {
+              "registered_people": 52,
+              "living_people": 0,
+              "dead_people": 52,
+              "realized_meals": 558,
+              "opening_alive_person_ticks": 430,
+              "closing_alive_person_ticks": 400,
+              "potential_post_entry_person_ticks": 1200
+            },
+            "scope": "Cohort zero is initial people; positive entry tick is first appearance at a completed tick. End-tick entrants have no opening exposure in their entry tick. Entry cohorts are arm-specific realized populations, not matched individuals across policies. Post-death potential slots have zero meals; this is not a utility-of-death judgment."
+          },
+          "entrants": {
+            "registered_people": 22,
+            "living_people": 0,
+            "dead_people": 22,
+            "realized_meals": 171,
+            "opening_alive_person_ticks": 152,
+            "closing_alive_person_ticks": 152,
+            "potential_post_entry_person_ticks": 480
+          },
+          "observation_sha256": "2df000952ab70c63f4414050d21983071c768c5cdc514d6a623fdd40da03958e"
+        },
+        {
+          "exit_enabled": true,
+          "entry_cohorts": {
+            "completed_ticks": 24,
+            "cohorts": [
+              {
+                "entry_tick": 0,
+                "registered_people": 30,
+                "living_people": 0,
+                "dead_people": 30,
+                "realized_meals": 379,
+                "opening_alive_person_ticks": 273,
+                "closing_alive_person_ticks": 243,
+                "potential_post_entry_person_ticks": 720,
+                "meals_per_potential_post_entry_person_tick_exact": "379/720",
+                "meals_per_opening_alive_person_tick_exact": "379/273"
+              },
+              {
+                "entry_tick": 1,
+                "registered_people": 9,
+                "living_people": 0,
+                "dead_people": 9,
+                "realized_meals": 93,
+                "opening_alive_person_ticks": 80,
+                "closing_alive_person_ticks": 80,
+                "potential_post_entry_person_ticks": 207,
+                "meals_per_potential_post_entry_person_tick_exact": "31/69",
+                "meals_per_opening_alive_person_tick_exact": "93/80"
+              },
+              {
+                "entry_tick": 2,
+                "registered_people": 6,
+                "living_people": 0,
+                "dead_people": 6,
+                "realized_meals": 44,
+                "opening_alive_person_ticks": 40,
+                "closing_alive_person_ticks": 40,
+                "potential_post_entry_person_ticks": 132,
+                "meals_per_potential_post_entry_person_tick_exact": "1/3",
+                "meals_per_opening_alive_person_tick_exact": "11/10"
+              },
+              {
+                "entry_tick": 3,
+                "registered_people": 2,
+                "living_people": 0,
+                "dead_people": 2,
+                "realized_meals": 35,
+                "opening_alive_person_ticks": 25,
+                "closing_alive_person_ticks": 25,
+                "potential_post_entry_person_ticks": 42,
+                "meals_per_potential_post_entry_person_tick_exact": "5/6",
+                "meals_per_opening_alive_person_tick_exact": "7/5"
+              },
+              {
+                "entry_tick": 8,
+                "registered_people": 1,
+                "living_people": 0,
+                "dead_people": 1,
+                "realized_meals": 2,
+                "opening_alive_person_ticks": 4,
+                "closing_alive_person_ticks": 4,
+                "potential_post_entry_person_ticks": 16,
+                "meals_per_potential_post_entry_person_tick_exact": "1/8",
+                "meals_per_opening_alive_person_tick_exact": "1/2"
+              }
+            ],
+            "total": {
+              "registered_people": 48,
+              "living_people": 0,
+              "dead_people": 48,
+              "realized_meals": 553,
+              "opening_alive_person_ticks": 422,
+              "closing_alive_person_ticks": 392,
+              "potential_post_entry_person_ticks": 1117
+            },
+            "scope": "Cohort zero is initial people; positive entry tick is first appearance at a completed tick. End-tick entrants have no opening exposure in their entry tick. Entry cohorts are arm-specific realized populations, not matched individuals across policies. Post-death potential slots have zero meals; this is not a utility-of-death judgment."
+          },
+          "entrants": {
+            "registered_people": 18,
+            "living_people": 0,
+            "dead_people": 18,
+            "realized_meals": 174,
+            "opening_alive_person_ticks": 149,
+            "closing_alive_person_ticks": 149,
+            "potential_post_entry_person_ticks": 397
+          },
+          "observation_sha256": "a9d5fc7dc30df6db1f0ed52e5ea7c136152e1766274fb582b64eb666695fc097"
+        }
+      ],
+      "enabled_minus_disabled": {
+        "total": {
+          "registered_people": -4,
+          "living_people": 0,
+          "dead_people": -4,
+          "realized_meals": -5,
+          "opening_alive_person_ticks": -8,
+          "closing_alive_person_ticks": -8,
+          "potential_post_entry_person_ticks": -83
+        },
+        "entrants": {
+          "registered_people": -4,
+          "living_people": 0,
+          "dead_people": -4,
+          "realized_meals": 3,
+          "opening_alive_person_ticks": -3,
+          "closing_alive_person_ticks": -3,
+          "potential_post_entry_person_ticks": -83
+        },
+        "founders": {
+          "registered_people": 0,
+          "living_people": 0,
+          "dead_people": 0,
+          "realized_meals": -8,
+          "opening_alive_person_ticks": -5,
+          "closing_alive_person_ticks": -5,
+          "potential_post_entry_person_ticks": 0
+        }
+      }
+    },
+    {
+      "environment": "constrained",
+      "seed": 2,
+      "protocol": "continuous",
+      "initial_state_sha256": "082fb3bba43a00b84f17503684e15f0ab3be7b5d34d65804313b5a68d884909d",
+      "initial_rng_sha256": "a926026643a396742c6bbbc66e7890071fa47a88dabf212ae530235ee9c64216",
+      "arms": [
+        {
+          "exit_enabled": false,
+          "entry_cohorts": {
+            "completed_ticks": 24,
+            "cohorts": [
+              {
+                "entry_tick": 0,
+                "registered_people": 30,
+                "living_people": 0,
+                "dead_people": 30,
+                "realized_meals": 379,
+                "opening_alive_person_ticks": 275,
+                "closing_alive_person_ticks": 245,
+                "potential_post_entry_person_ticks": 720,
+                "meals_per_potential_post_entry_person_tick_exact": "379/720",
+                "meals_per_opening_alive_person_tick_exact": "379/275"
+              },
+              {
+                "entry_tick": 1,
+                "registered_people": 11,
+                "living_people": 0,
+                "dead_people": 11,
+                "realized_meals": 104,
+                "opening_alive_person_ticks": 84,
+                "closing_alive_person_ticks": 84,
+                "potential_post_entry_person_ticks": 253,
+                "meals_per_potential_post_entry_person_tick_exact": "104/253",
+                "meals_per_opening_alive_person_tick_exact": "26/21"
+              },
+              {
+                "entry_tick": 2,
+                "registered_people": 7,
+                "living_people": 0,
+                "dead_people": 7,
+                "realized_meals": 62,
+                "opening_alive_person_ticks": 52,
+                "closing_alive_person_ticks": 52,
+                "potential_post_entry_person_ticks": 154,
+                "meals_per_potential_post_entry_person_tick_exact": "31/77",
+                "meals_per_opening_alive_person_tick_exact": "31/26"
+              },
+              {
+                "entry_tick": 3,
+                "registered_people": 4,
+                "living_people": 0,
+                "dead_people": 4,
+                "realized_meals": 25,
+                "opening_alive_person_ticks": 24,
+                "closing_alive_person_ticks": 24,
+                "potential_post_entry_person_ticks": 84,
+                "meals_per_potential_post_entry_person_tick_exact": "25/84",
+                "meals_per_opening_alive_person_tick_exact": "25/24"
+              },
+              {
+                "entry_tick": 5,
+                "registered_people": 1,
+                "living_people": 0,
+                "dead_people": 1,
+                "realized_meals": 1,
+                "opening_alive_person_ticks": 3,
+                "closing_alive_person_ticks": 3,
+                "potential_post_entry_person_ticks": 19,
+                "meals_per_potential_post_entry_person_tick_exact": "1/19",
+                "meals_per_opening_alive_person_tick_exact": "1/3"
+              },
+              {
+                "entry_tick": 6,
+                "registered_people": 1,
+                "living_people": 0,
+                "dead_people": 1,
+                "realized_meals": 0,
+                "opening_alive_person_ticks": 3,
+                "closing_alive_person_ticks": 3,
+                "potential_post_entry_person_ticks": 18,
+                "meals_per_potential_post_entry_person_tick_exact": "0",
+                "meals_per_opening_alive_person_tick_exact": "0"
+              }
+            ],
+            "total": {
+              "registered_people": 54,
+              "living_people": 0,
+              "dead_people": 54,
+              "realized_meals": 571,
+              "opening_alive_person_ticks": 441,
+              "closing_alive_person_ticks": 411,
+              "potential_post_entry_person_ticks": 1248
+            },
+            "scope": "Cohort zero is initial people; positive entry tick is first appearance at a completed tick. End-tick entrants have no opening exposure in their entry tick. Entry cohorts are arm-specific realized populations, not matched individuals across policies. Post-death potential slots have zero meals; this is not a utility-of-death judgment."
+          },
+          "entrants": {
+            "registered_people": 24,
+            "living_people": 0,
+            "dead_people": 24,
+            "realized_meals": 192,
+            "opening_alive_person_ticks": 166,
+            "closing_alive_person_ticks": 166,
+            "potential_post_entry_person_ticks": 528
+          },
+          "observation_sha256": "9e32022c2a663867aa2df47a72aa604fe61299d0b0f1ec14fd22154376bf7dce"
+        },
+        {
+          "exit_enabled": true,
+          "entry_cohorts": {
+            "completed_ticks": 24,
+            "cohorts": [
+              {
+                "entry_tick": 0,
+                "registered_people": 30,
+                "living_people": 0,
+                "dead_people": 30,
+                "realized_meals": 398,
+                "opening_alive_person_ticks": 292,
+                "closing_alive_person_ticks": 262,
+                "potential_post_entry_person_ticks": 720,
+                "meals_per_potential_post_entry_person_tick_exact": "199/360",
+                "meals_per_opening_alive_person_tick_exact": "199/146"
+              },
+              {
+                "entry_tick": 1,
+                "registered_people": 11,
+                "living_people": 0,
+                "dead_people": 11,
+                "realized_meals": 78,
+                "opening_alive_person_ticks": 75,
+                "closing_alive_person_ticks": 75,
+                "potential_post_entry_person_ticks": 253,
+                "meals_per_potential_post_entry_person_tick_exact": "78/253",
+                "meals_per_opening_alive_person_tick_exact": "26/25"
+              },
+              {
+                "entry_tick": 2,
+                "registered_people": 4,
+                "living_people": 0,
+                "dead_people": 4,
+                "realized_meals": 27,
+                "opening_alive_person_ticks": 26,
+                "closing_alive_person_ticks": 26,
+                "potential_post_entry_person_ticks": 88,
+                "meals_per_potential_post_entry_person_tick_exact": "27/88",
+                "meals_per_opening_alive_person_tick_exact": "27/26"
+              },
+              {
+                "entry_tick": 3,
+                "registered_people": 1,
+                "living_people": 0,
+                "dead_people": 1,
+                "realized_meals": 6,
+                "opening_alive_person_ticks": 7,
+                "closing_alive_person_ticks": 7,
+                "potential_post_entry_person_ticks": 21,
+                "meals_per_potential_post_entry_person_tick_exact": "2/7",
+                "meals_per_opening_alive_person_tick_exact": "6/7"
+              },
+              {
+                "entry_tick": 4,
+                "registered_people": 1,
+                "living_people": 0,
+                "dead_people": 1,
+                "realized_meals": 6,
+                "opening_alive_person_ticks": 7,
+                "closing_alive_person_ticks": 7,
+                "potential_post_entry_person_ticks": 20,
+                "meals_per_potential_post_entry_person_tick_exact": "3/10",
+                "meals_per_opening_alive_person_tick_exact": "6/7"
+              },
+              {
+                "entry_tick": 9,
+                "registered_people": 1,
+                "living_people": 0,
+                "dead_people": 1,
+                "realized_meals": 6,
+                "opening_alive_person_ticks": 6,
+                "closing_alive_person_ticks": 6,
+                "potential_post_entry_person_ticks": 15,
+                "meals_per_potential_post_entry_person_tick_exact": "2/5",
+                "meals_per_opening_alive_person_tick_exact": "1"
+              }
+            ],
+            "total": {
+              "registered_people": 48,
+              "living_people": 0,
+              "dead_people": 48,
+              "realized_meals": 521,
+              "opening_alive_person_ticks": 413,
+              "closing_alive_person_ticks": 383,
+              "potential_post_entry_person_ticks": 1117
+            },
+            "scope": "Cohort zero is initial people; positive entry tick is first appearance at a completed tick. End-tick entrants have no opening exposure in their entry tick. Entry cohorts are arm-specific realized populations, not matched individuals across policies. Post-death potential slots have zero meals; this is not a utility-of-death judgment."
+          },
+          "entrants": {
+            "registered_people": 18,
+            "living_people": 0,
+            "dead_people": 18,
+            "realized_meals": 123,
+            "opening_alive_person_ticks": 121,
+            "closing_alive_person_ticks": 121,
+            "potential_post_entry_person_ticks": 397
+          },
+          "observation_sha256": "c1e22815393aa399f8c86855f4d44eaa8d0f29103e65bb3e3294cb520e4f99a7"
+        }
+      ],
+      "enabled_minus_disabled": {
+        "total": {
+          "registered_people": -6,
+          "living_people": 0,
+          "dead_people": -6,
+          "realized_meals": -50,
+          "opening_alive_person_ticks": -28,
+          "closing_alive_person_ticks": -28,
+          "potential_post_entry_person_ticks": -131
+        },
+        "entrants": {
+          "registered_people": -6,
+          "living_people": 0,
+          "dead_people": -6,
+          "realized_meals": -69,
+          "opening_alive_person_ticks": -45,
+          "closing_alive_person_ticks": -45,
+          "potential_post_entry_person_ticks": -131
+        },
+        "founders": {
+          "registered_people": 0,
+          "living_people": 0,
+          "dead_people": 0,
+          "realized_meals": 19,
+          "opening_alive_person_ticks": 17,
+          "closing_alive_person_ticks": 17,
+          "potential_post_entry_person_ticks": 0
+        }
+      }
+    },
+    {
+      "environment": "constrained",
+      "seed": 2,
+      "protocol": "tick_stream_keyed",
+      "initial_state_sha256": "082fb3bba43a00b84f17503684e15f0ab3be7b5d34d65804313b5a68d884909d",
+      "initial_rng_sha256": "a926026643a396742c6bbbc66e7890071fa47a88dabf212ae530235ee9c64216",
+      "arms": [
+        {
+          "exit_enabled": false,
+          "entry_cohorts": {
+            "completed_ticks": 24,
+            "cohorts": [
+              {
+                "entry_tick": 0,
+                "registered_people": 30,
+                "living_people": 0,
+                "dead_people": 30,
+                "realized_meals": 367,
+                "opening_alive_person_ticks": 266,
+                "closing_alive_person_ticks": 236,
+                "potential_post_entry_person_ticks": 720,
+                "meals_per_potential_post_entry_person_tick_exact": "367/720",
+                "meals_per_opening_alive_person_tick_exact": "367/266"
+              },
+              {
+                "entry_tick": 1,
+                "registered_people": 8,
+                "living_people": 0,
+                "dead_people": 8,
+                "realized_meals": 70,
+                "opening_alive_person_ticks": 55,
+                "closing_alive_person_ticks": 55,
+                "potential_post_entry_person_ticks": 184,
+                "meals_per_potential_post_entry_person_tick_exact": "35/92",
+                "meals_per_opening_alive_person_tick_exact": "14/11"
+              },
+              {
+                "entry_tick": 2,
+                "registered_people": 8,
+                "living_people": 0,
+                "dead_people": 8,
+                "realized_meals": 54,
+                "opening_alive_person_ticks": 53,
+                "closing_alive_person_ticks": 53,
+                "potential_post_entry_person_ticks": 176,
+                "meals_per_potential_post_entry_person_tick_exact": "27/88",
+                "meals_per_opening_alive_person_tick_exact": "54/53"
+              },
+              {
+                "entry_tick": 3,
+                "registered_people": 4,
+                "living_people": 0,
+                "dead_people": 4,
+                "realized_meals": 27,
+                "opening_alive_person_ticks": 26,
+                "closing_alive_person_ticks": 26,
+                "potential_post_entry_person_ticks": 84,
+                "meals_per_potential_post_entry_person_tick_exact": "9/28",
+                "meals_per_opening_alive_person_tick_exact": "27/26"
+              },
+              {
+                "entry_tick": 5,
+                "registered_people": 1,
+                "living_people": 0,
+                "dead_people": 1,
+                "realized_meals": 2,
+                "opening_alive_person_ticks": 4,
+                "closing_alive_person_ticks": 4,
+                "potential_post_entry_person_ticks": 19,
+                "meals_per_potential_post_entry_person_tick_exact": "2/19",
+                "meals_per_opening_alive_person_tick_exact": "1/2"
+              }
+            ],
+            "total": {
+              "registered_people": 51,
+              "living_people": 0,
+              "dead_people": 51,
+              "realized_meals": 520,
+              "opening_alive_person_ticks": 404,
+              "closing_alive_person_ticks": 374,
+              "potential_post_entry_person_ticks": 1183
+            },
+            "scope": "Cohort zero is initial people; positive entry tick is first appearance at a completed tick. End-tick entrants have no opening exposure in their entry tick. Entry cohorts are arm-specific realized populations, not matched individuals across policies. Post-death potential slots have zero meals; this is not a utility-of-death judgment."
+          },
+          "entrants": {
+            "registered_people": 21,
+            "living_people": 0,
+            "dead_people": 21,
+            "realized_meals": 153,
+            "opening_alive_person_ticks": 138,
+            "closing_alive_person_ticks": 138,
+            "potential_post_entry_person_ticks": 463
+          },
+          "observation_sha256": "d9349f4168f833ae6fd1ccb1e28269faae24e86986dba49fdbf1b6098dbf71f8"
+        },
+        {
+          "exit_enabled": true,
+          "entry_cohorts": {
+            "completed_ticks": 24,
+            "cohorts": [
+              {
+                "entry_tick": 0,
+                "registered_people": 30,
+                "living_people": 0,
+                "dead_people": 30,
+                "realized_meals": 397,
+                "opening_alive_person_ticks": 279,
+                "closing_alive_person_ticks": 249,
+                "potential_post_entry_person_ticks": 720,
+                "meals_per_potential_post_entry_person_tick_exact": "397/720",
+                "meals_per_opening_alive_person_tick_exact": "397/279"
+              },
+              {
+                "entry_tick": 1,
+                "registered_people": 8,
+                "living_people": 0,
+                "dead_people": 8,
+                "realized_meals": 94,
+                "opening_alive_person_ticks": 77,
+                "closing_alive_person_ticks": 77,
+                "potential_post_entry_person_ticks": 184,
+                "meals_per_potential_post_entry_person_tick_exact": "47/92",
+                "meals_per_opening_alive_person_tick_exact": "94/77"
+              },
+              {
+                "entry_tick": 2,
+                "registered_people": 8,
+                "living_people": 0,
+                "dead_people": 8,
+                "realized_meals": 61,
+                "opening_alive_person_ticks": 55,
+                "closing_alive_person_ticks": 55,
+                "potential_post_entry_person_ticks": 176,
+                "meals_per_potential_post_entry_person_tick_exact": "61/176",
+                "meals_per_opening_alive_person_tick_exact": "61/55"
+              },
+              {
+                "entry_tick": 3,
+                "registered_people": 3,
+                "living_people": 0,
+                "dead_people": 3,
+                "realized_meals": 10,
+                "opening_alive_person_ticks": 18,
+                "closing_alive_person_ticks": 18,
+                "potential_post_entry_person_ticks": 63,
+                "meals_per_potential_post_entry_person_tick_exact": "10/63",
+                "meals_per_opening_alive_person_tick_exact": "5/9"
+              },
+              {
+                "entry_tick": 4,
+                "registered_people": 2,
+                "living_people": 0,
+                "dead_people": 2,
+                "realized_meals": 9,
+                "opening_alive_person_ticks": 12,
+                "closing_alive_person_ticks": 12,
+                "potential_post_entry_person_ticks": 40,
+                "meals_per_potential_post_entry_person_tick_exact": "9/40",
+                "meals_per_opening_alive_person_tick_exact": "3/4"
+              }
+            ],
+            "total": {
+              "registered_people": 51,
+              "living_people": 0,
+              "dead_people": 51,
+              "realized_meals": 571,
+              "opening_alive_person_ticks": 441,
+              "closing_alive_person_ticks": 411,
+              "potential_post_entry_person_ticks": 1183
+            },
+            "scope": "Cohort zero is initial people; positive entry tick is first appearance at a completed tick. End-tick entrants have no opening exposure in their entry tick. Entry cohorts are arm-specific realized populations, not matched individuals across policies. Post-death potential slots have zero meals; this is not a utility-of-death judgment."
+          },
+          "entrants": {
+            "registered_people": 21,
+            "living_people": 0,
+            "dead_people": 21,
+            "realized_meals": 174,
+            "opening_alive_person_ticks": 162,
+            "closing_alive_person_ticks": 162,
+            "potential_post_entry_person_ticks": 463
+          },
+          "observation_sha256": "10a7df745a4f911cf5cd27e62fafdc011eccc03fed06d4bf98fcc13b49b4682e"
+        }
+      ],
+      "enabled_minus_disabled": {
+        "total": {
+          "registered_people": 0,
+          "living_people": 0,
+          "dead_people": 0,
+          "realized_meals": 51,
+          "opening_alive_person_ticks": 37,
+          "closing_alive_person_ticks": 37,
+          "potential_post_entry_person_ticks": 0
+        },
+        "entrants": {
+          "registered_people": 0,
+          "living_people": 0,
+          "dead_people": 0,
+          "realized_meals": 21,
+          "opening_alive_person_ticks": 24,
+          "closing_alive_person_ticks": 24,
+          "potential_post_entry_person_ticks": 0
+        },
+        "founders": {
+          "registered_people": 0,
+          "living_people": 0,
+          "dead_people": 0,
+          "realized_meals": 30,
+          "opening_alive_person_ticks": 13,
+          "closing_alive_person_ticks": 13,
+          "potential_post_entry_person_ticks": 0
+        }
+      }
+    },
+    {
+      "environment": "constrained",
+      "seed": 3,
+      "protocol": "continuous",
+      "initial_state_sha256": "39e497864fde8960866f4cbdc6d549828c2e3832b771a6513b99e33dda5df4b7",
+      "initial_rng_sha256": "59fb895d3d132f3808fad150e1632d61acb9f801805b80899244084da06207cf",
+      "arms": [
+        {
+          "exit_enabled": false,
+          "entry_cohorts": {
+            "completed_ticks": 24,
+            "cohorts": [
+              {
+                "entry_tick": 0,
+                "registered_people": 30,
+                "living_people": 0,
+                "dead_people": 30,
+                "realized_meals": 408,
+                "opening_alive_person_ticks": 286,
+                "closing_alive_person_ticks": 256,
+                "potential_post_entry_person_ticks": 720,
+                "meals_per_potential_post_entry_person_tick_exact": "17/30",
+                "meals_per_opening_alive_person_tick_exact": "204/143"
+              },
+              {
+                "entry_tick": 1,
+                "registered_people": 11,
+                "living_people": 0,
+                "dead_people": 11,
+                "realized_meals": 139,
+                "opening_alive_person_ticks": 99,
+                "closing_alive_person_ticks": 99,
+                "potential_post_entry_person_ticks": 253,
+                "meals_per_potential_post_entry_person_tick_exact": "139/253",
+                "meals_per_opening_alive_person_tick_exact": "139/99"
+              },
+              {
+                "entry_tick": 2,
+                "registered_people": 2,
+                "living_people": 0,
+                "dead_people": 2,
+                "realized_meals": 17,
+                "opening_alive_person_ticks": 13,
+                "closing_alive_person_ticks": 13,
+                "potential_post_entry_person_ticks": 44,
+                "meals_per_potential_post_entry_person_tick_exact": "17/44",
+                "meals_per_opening_alive_person_tick_exact": "17/13"
+              },
+              {
+                "entry_tick": 3,
+                "registered_people": 1,
+                "living_people": 0,
+                "dead_people": 1,
+                "realized_meals": 7,
+                "opening_alive_person_ticks": 7,
+                "closing_alive_person_ticks": 7,
+                "potential_post_entry_person_ticks": 21,
+                "meals_per_potential_post_entry_person_tick_exact": "1/3",
+                "meals_per_opening_alive_person_tick_exact": "1"
+              },
+              {
+                "entry_tick": 4,
+                "registered_people": 1,
+                "living_people": 0,
+                "dead_people": 1,
+                "realized_meals": 7,
+                "opening_alive_person_ticks": 6,
+                "closing_alive_person_ticks": 6,
+                "potential_post_entry_person_ticks": 20,
+                "meals_per_potential_post_entry_person_tick_exact": "7/20",
+                "meals_per_opening_alive_person_tick_exact": "7/6"
+              },
+              {
+                "entry_tick": 5,
+                "registered_people": 1,
+                "living_people": 0,
+                "dead_people": 1,
+                "realized_meals": 4,
+                "opening_alive_person_ticks": 5,
+                "closing_alive_person_ticks": 5,
+                "potential_post_entry_person_ticks": 19,
+                "meals_per_potential_post_entry_person_tick_exact": "4/19",
+                "meals_per_opening_alive_person_tick_exact": "4/5"
+              }
+            ],
+            "total": {
+              "registered_people": 46,
+              "living_people": 0,
+              "dead_people": 46,
+              "realized_meals": 582,
+              "opening_alive_person_ticks": 416,
+              "closing_alive_person_ticks": 386,
+              "potential_post_entry_person_ticks": 1077
+            },
+            "scope": "Cohort zero is initial people; positive entry tick is first appearance at a completed tick. End-tick entrants have no opening exposure in their entry tick. Entry cohorts are arm-specific realized populations, not matched individuals across policies. Post-death potential slots have zero meals; this is not a utility-of-death judgment."
+          },
+          "entrants": {
+            "registered_people": 16,
+            "living_people": 0,
+            "dead_people": 16,
+            "realized_meals": 174,
+            "opening_alive_person_ticks": 130,
+            "closing_alive_person_ticks": 130,
+            "potential_post_entry_person_ticks": 357
+          },
+          "observation_sha256": "220b45727b6ba97aceed73c492f265d660468d62af68544e73d77915b70e1a75"
+        },
+        {
+          "exit_enabled": true,
+          "entry_cohorts": {
+            "completed_ticks": 24,
+            "cohorts": [
+              {
+                "entry_tick": 0,
+                "registered_people": 30,
+                "living_people": 0,
+                "dead_people": 30,
+                "realized_meals": 336,
+                "opening_alive_person_ticks": 256,
+                "closing_alive_person_ticks": 226,
+                "potential_post_entry_person_ticks": 720,
+                "meals_per_potential_post_entry_person_tick_exact": "7/15",
+                "meals_per_opening_alive_person_tick_exact": "21/16"
+              },
+              {
+                "entry_tick": 1,
+                "registered_people": 11,
+                "living_people": 0,
+                "dead_people": 11,
+                "realized_meals": 89,
+                "opening_alive_person_ticks": 78,
+                "closing_alive_person_ticks": 78,
+                "potential_post_entry_person_ticks": 253,
+                "meals_per_potential_post_entry_person_tick_exact": "89/253",
+                "meals_per_opening_alive_person_tick_exact": "89/78"
+              },
+              {
+                "entry_tick": 2,
+                "registered_people": 2,
+                "living_people": 0,
+                "dead_people": 2,
+                "realized_meals": 12,
+                "opening_alive_person_ticks": 12,
+                "closing_alive_person_ticks": 12,
+                "potential_post_entry_person_ticks": 44,
+                "meals_per_potential_post_entry_person_tick_exact": "3/11",
+                "meals_per_opening_alive_person_tick_exact": "1"
+              },
+              {
+                "entry_tick": 3,
+                "registered_people": 1,
+                "living_people": 0,
+                "dead_people": 1,
+                "realized_meals": 2,
+                "opening_alive_person_ticks": 4,
+                "closing_alive_person_ticks": 4,
+                "potential_post_entry_person_ticks": 21,
+                "meals_per_potential_post_entry_person_tick_exact": "2/21",
+                "meals_per_opening_alive_person_tick_exact": "1/2"
+              },
+              {
+                "entry_tick": 5,
+                "registered_people": 3,
+                "living_people": 0,
+                "dead_people": 3,
+                "realized_meals": 11,
+                "opening_alive_person_ticks": 14,
+                "closing_alive_person_ticks": 14,
+                "potential_post_entry_person_ticks": 57,
+                "meals_per_potential_post_entry_person_tick_exact": "11/57",
+                "meals_per_opening_alive_person_tick_exact": "11/14"
+              }
+            ],
+            "total": {
+              "registered_people": 47,
+              "living_people": 0,
+              "dead_people": 47,
+              "realized_meals": 450,
+              "opening_alive_person_ticks": 364,
+              "closing_alive_person_ticks": 334,
+              "potential_post_entry_person_ticks": 1095
+            },
+            "scope": "Cohort zero is initial people; positive entry tick is first appearance at a completed tick. End-tick entrants have no opening exposure in their entry tick. Entry cohorts are arm-specific realized populations, not matched individuals across policies. Post-death potential slots have zero meals; this is not a utility-of-death judgment."
+          },
+          "entrants": {
+            "registered_people": 17,
+            "living_people": 0,
+            "dead_people": 17,
+            "realized_meals": 114,
+            "opening_alive_person_ticks": 108,
+            "closing_alive_person_ticks": 108,
+            "potential_post_entry_person_ticks": 375
+          },
+          "observation_sha256": "15fd5d011b714b03cfc5d1bf250f04ad0eac488521a998946ea467a9c928af4a"
+        }
+      ],
+      "enabled_minus_disabled": {
+        "total": {
+          "registered_people": 1,
+          "living_people": 0,
+          "dead_people": 1,
+          "realized_meals": -132,
+          "opening_alive_person_ticks": -52,
+          "closing_alive_person_ticks": -52,
+          "potential_post_entry_person_ticks": 18
+        },
+        "entrants": {
+          "registered_people": 1,
+          "living_people": 0,
+          "dead_people": 1,
+          "realized_meals": -60,
+          "opening_alive_person_ticks": -22,
+          "closing_alive_person_ticks": -22,
+          "potential_post_entry_person_ticks": 18
+        },
+        "founders": {
+          "registered_people": 0,
+          "living_people": 0,
+          "dead_people": 0,
+          "realized_meals": -72,
+          "opening_alive_person_ticks": -30,
+          "closing_alive_person_ticks": -30,
+          "potential_post_entry_person_ticks": 0
+        }
+      }
+    },
+    {
+      "environment": "constrained",
+      "seed": 3,
+      "protocol": "tick_stream_keyed",
+      "initial_state_sha256": "39e497864fde8960866f4cbdc6d549828c2e3832b771a6513b99e33dda5df4b7",
+      "initial_rng_sha256": "59fb895d3d132f3808fad150e1632d61acb9f801805b80899244084da06207cf",
+      "arms": [
+        {
+          "exit_enabled": false,
+          "entry_cohorts": {
+            "completed_ticks": 24,
+            "cohorts": [
+              {
+                "entry_tick": 0,
+                "registered_people": 30,
+                "living_people": 0,
+                "dead_people": 30,
+                "realized_meals": 431,
+                "opening_alive_person_ticks": 295,
+                "closing_alive_person_ticks": 265,
+                "potential_post_entry_person_ticks": 720,
+                "meals_per_potential_post_entry_person_tick_exact": "431/720",
+                "meals_per_opening_alive_person_tick_exact": "431/295"
+              },
+              {
+                "entry_tick": 1,
+                "registered_people": 8,
+                "living_people": 0,
+                "dead_people": 8,
+                "realized_meals": 89,
+                "opening_alive_person_ticks": 67,
+                "closing_alive_person_ticks": 67,
+                "potential_post_entry_person_ticks": 184,
+                "meals_per_potential_post_entry_person_tick_exact": "89/184",
+                "meals_per_opening_alive_person_tick_exact": "89/67"
+              },
+              {
+                "entry_tick": 2,
+                "registered_people": 6,
+                "living_people": 0,
+                "dead_people": 6,
+                "realized_meals": 54,
+                "opening_alive_person_ticks": 44,
+                "closing_alive_person_ticks": 44,
+                "potential_post_entry_person_ticks": 132,
+                "meals_per_potential_post_entry_person_tick_exact": "9/22",
+                "meals_per_opening_alive_person_tick_exact": "27/22"
+              },
+              {
+                "entry_tick": 3,
+                "registered_people": 1,
+                "living_people": 0,
+                "dead_people": 1,
+                "realized_meals": 11,
+                "opening_alive_person_ticks": 8,
+                "closing_alive_person_ticks": 8,
+                "potential_post_entry_person_ticks": 21,
+                "meals_per_potential_post_entry_person_tick_exact": "11/21",
+                "meals_per_opening_alive_person_tick_exact": "11/8"
+              },
+              {
+                "entry_tick": 4,
+                "registered_people": 1,
+                "living_people": 0,
+                "dead_people": 1,
+                "realized_meals": 10,
+                "opening_alive_person_ticks": 8,
+                "closing_alive_person_ticks": 8,
+                "potential_post_entry_person_ticks": 20,
+                "meals_per_potential_post_entry_person_tick_exact": "1/2",
+                "meals_per_opening_alive_person_tick_exact": "5/4"
+              },
+              {
+                "entry_tick": 5,
+                "registered_people": 1,
+                "living_people": 0,
+                "dead_people": 1,
+                "realized_meals": 4,
+                "opening_alive_person_ticks": 5,
+                "closing_alive_person_ticks": 5,
+                "potential_post_entry_person_ticks": 19,
+                "meals_per_potential_post_entry_person_tick_exact": "4/19",
+                "meals_per_opening_alive_person_tick_exact": "4/5"
+              }
+            ],
+            "total": {
+              "registered_people": 47,
+              "living_people": 0,
+              "dead_people": 47,
+              "realized_meals": 599,
+              "opening_alive_person_ticks": 427,
+              "closing_alive_person_ticks": 397,
+              "potential_post_entry_person_ticks": 1096
+            },
+            "scope": "Cohort zero is initial people; positive entry tick is first appearance at a completed tick. End-tick entrants have no opening exposure in their entry tick. Entry cohorts are arm-specific realized populations, not matched individuals across policies. Post-death potential slots have zero meals; this is not a utility-of-death judgment."
+          },
+          "entrants": {
+            "registered_people": 17,
+            "living_people": 0,
+            "dead_people": 17,
+            "realized_meals": 168,
+            "opening_alive_person_ticks": 132,
+            "closing_alive_person_ticks": 132,
+            "potential_post_entry_person_ticks": 376
+          },
+          "observation_sha256": "7084f1f27446661db84aeacb7b2333efd06575c315dc518951d2ed80feab8d75"
+        },
+        {
+          "exit_enabled": true,
+          "entry_cohorts": {
+            "completed_ticks": 24,
+            "cohorts": [
+              {
+                "entry_tick": 0,
+                "registered_people": 30,
+                "living_people": 0,
+                "dead_people": 30,
+                "realized_meals": 392,
+                "opening_alive_person_ticks": 283,
+                "closing_alive_person_ticks": 253,
+                "potential_post_entry_person_ticks": 720,
+                "meals_per_potential_post_entry_person_tick_exact": "49/90",
+                "meals_per_opening_alive_person_tick_exact": "392/283"
+              },
+              {
+                "entry_tick": 1,
+                "registered_people": 8,
+                "living_people": 0,
+                "dead_people": 8,
+                "realized_meals": 98,
+                "opening_alive_person_ticks": 75,
+                "closing_alive_person_ticks": 75,
+                "potential_post_entry_person_ticks": 184,
+                "meals_per_potential_post_entry_person_tick_exact": "49/92",
+                "meals_per_opening_alive_person_tick_exact": "98/75"
+              },
+              {
+                "entry_tick": 2,
+                "registered_people": 2,
+                "living_people": 0,
+                "dead_people": 2,
+                "realized_meals": 18,
+                "opening_alive_person_ticks": 15,
+                "closing_alive_person_ticks": 15,
+                "potential_post_entry_person_ticks": 44,
+                "meals_per_potential_post_entry_person_tick_exact": "9/22",
+                "meals_per_opening_alive_person_tick_exact": "6/5"
+              },
+              {
+                "entry_tick": 4,
+                "registered_people": 2,
+                "living_people": 0,
+                "dead_people": 2,
+                "realized_meals": 12,
+                "opening_alive_person_ticks": 11,
+                "closing_alive_person_ticks": 11,
+                "potential_post_entry_person_ticks": 40,
+                "meals_per_potential_post_entry_person_tick_exact": "3/10",
+                "meals_per_opening_alive_person_tick_exact": "12/11"
+              },
+              {
+                "entry_tick": 5,
+                "registered_people": 1,
+                "living_people": 0,
+                "dead_people": 1,
+                "realized_meals": 5,
+                "opening_alive_person_ticks": 6,
+                "closing_alive_person_ticks": 6,
+                "potential_post_entry_person_ticks": 19,
+                "meals_per_potential_post_entry_person_tick_exact": "5/19",
+                "meals_per_opening_alive_person_tick_exact": "5/6"
+              }
+            ],
+            "total": {
+              "registered_people": 43,
+              "living_people": 0,
+              "dead_people": 43,
+              "realized_meals": 525,
+              "opening_alive_person_ticks": 390,
+              "closing_alive_person_ticks": 360,
+              "potential_post_entry_person_ticks": 1007
+            },
+            "scope": "Cohort zero is initial people; positive entry tick is first appearance at a completed tick. End-tick entrants have no opening exposure in their entry tick. Entry cohorts are arm-specific realized populations, not matched individuals across policies. Post-death potential slots have zero meals; this is not a utility-of-death judgment."
+          },
+          "entrants": {
+            "registered_people": 13,
+            "living_people": 0,
+            "dead_people": 13,
+            "realized_meals": 133,
+            "opening_alive_person_ticks": 107,
+            "closing_alive_person_ticks": 107,
+            "potential_post_entry_person_ticks": 287
+          },
+          "observation_sha256": "a20f737109efadb9b1a9764e7dbb69a595e32337065e059fdcbbf0356054b0ad"
+        }
+      ],
+      "enabled_minus_disabled": {
+        "total": {
+          "registered_people": -4,
+          "living_people": 0,
+          "dead_people": -4,
+          "realized_meals": -74,
+          "opening_alive_person_ticks": -37,
+          "closing_alive_person_ticks": -37,
+          "potential_post_entry_person_ticks": -89
+        },
+        "entrants": {
+          "registered_people": -4,
+          "living_people": 0,
+          "dead_people": -4,
+          "realized_meals": -35,
+          "opening_alive_person_ticks": -25,
+          "closing_alive_person_ticks": -25,
+          "potential_post_entry_person_ticks": -89
+        },
+        "founders": {
+          "registered_people": 0,
+          "living_people": 0,
+          "dead_people": 0,
+          "realized_meals": -39,
+          "opening_alive_person_ticks": -12,
+          "closing_alive_person_ticks": -12,
+          "potential_post_entry_person_ticks": 0
+        }
+      }
+    }
+  ],
+  "scope": "Eight fixed scenarios under two RNG protocols; same initial founders, policy-dependent entrants. Whole-population realized totals decompose exactly into founders and entrants. Entrants sharing entry tick across arms are not matched people or a common counterfactual cohort. More total meals can reflect more people rather than better nutrition. No fertility calibration, human causal inference, welfare scalar, uncertainty interval or ESS claim."
+}
