@@ -77,3 +77,11 @@ Additional targeted tests cover actual successor dividends, dormant escrow depos
 - Empirical calibration, scale/convergence studies, model comparison and preregistered held-out validation remain necessary before describing this as a high-fidelity model of actual human societies.
 
 The integrated model is a better mechanism-testing substrate. More interacting code alone does not confirm or disprove neomonarchism or any other governmental theory.
+
+## Fixed-cohort paired exit assay
+
+[Paired exit/cohort diagnostics](PAIRED_EXIT_COHORT.md) compare cloned integrated
+initial states with household exit disabled/enabled. They retain mortality,
+fixed-initial-person consumption, survivor-selected averages, entrants and actual
+movement separately, with explicit post-divergence RNG limitations. The retained
+synthetic paths show mixed outcomes, not an institutional or welfare ranking.
