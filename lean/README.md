@@ -269,3 +269,11 @@ regressions cover favorable and failure cases. The required behavioral,
 allocation, payoff and empirical-transfer assumptions are explicit in
 [`EXIT_DISCIPLINE_FORMAL_SCOPE.md`](../docs/EXIT_DISCIPLINE_FORMAL_SCOPE.md).
 No savings statistic is treated as an observed exit response or owner loss.
+
+## Signed incremental exit losses
+
+`SignedExitLoss.lean` adds nine conditional theorems allowing negative net
+owner losses, exact-count signed bounds, and the precise sign condition for
+exit-set expansion to strengthen discipline. Checked counterexamples show why
+more feasible departures need not lower extraction incentives.
+See [signed exit-loss scope](../docs/SIGNED_EXIT_LOSS.md).

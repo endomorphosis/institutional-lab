@@ -40,3 +40,8 @@ A normalized expected-mass runtime calculation using exact fractions is not a li
 ## Verification
 
 Using the already installed workspace-only Lean 4.19.0 toolchain, the complete `lean/check.sh` passed on 2026-11-01: source/audit coverage, all library builds, permitted-dependency audit, all regressions, and 11,027 exact arithmetic checks. No network installation or commit was performed.
+
+[Signed incremental losses](SIGNED_EXIT_LOSS.md) separately relaxes the
+nonnegative-owner-loss restriction. It proves expansion monotonicity when newly
+eligible losses are nonnegative and checks a counterexample when they are not.
+The original nonnegative theorems and their assumptions remain unchanged.
