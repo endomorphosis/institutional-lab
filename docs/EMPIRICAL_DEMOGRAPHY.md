@@ -160,3 +160,7 @@ attribution does not imply endorsement; see the manifest's rights notes.
 5. Reserve genuinely future or uninspected validation data and fix comparisons before
    inspecting outcomes. Behavioral and genetic mechanisms remain unidentified; these
    proposed gates do not imply that suitable evidence is already available.
+
+[Fixed-period replacement](DEMOGRAPHIC_REPLACEMENT.md) combines existing female
+mortality and fertility into a separate stationary renewal diagnostic, not an
+actual population-growth forecast.

@@ -1,0 +1,104 @@
+{
+  "schema": "institutional-lab/period-replacement/v1",
+  "source_manifest_sha256": "60c9e5fb80550e4e0a11221d86e4cf300868d748e0bd61d3ed5203697a781424",
+  "frozen_fit_sha256": "0a9025f12608d433d64c765773fcf13829f31c32819c968d4b7311c4d8a3debc",
+  "profile_year": 2024,
+  "female_birth_fraction": 0.4889975550122249,
+  "schedules": {
+    "empirical_table": [
+      {
+        "net_reproduction": 0.7704293803646546,
+        "log_net_reproduction": -0.26080728271883835,
+        "intrinsic_rate_per_year": -0.00863985475309767,
+        "annual_multiplier": 0.9913973615337508,
+        "renewal_residual": 0.0,
+        "root_bracket": [
+          -0.008639854753097672,
+          -0.00863985475309767
+        ],
+        "replacement_fertility_multiplier": 1.2979774986341857,
+        "steps_per_year": 12,
+        "female_fraction": 0.4889975550122249,
+        "scope": "Synthetic newborn female under fixed period female mortality and fertility. No migration, density feedback, institutional dynamics, population momentum or empirical forecast. Rates constant within numerical cells; fitted curve sampled at cell midpoints. The 45+ reporting numerator is assigned to ages45..49 as in the source adapter."
+      },
+      {
+        "net_reproduction": 0.7704293803646546,
+        "log_net_reproduction": -0.26080728271883835,
+        "intrinsic_rate_per_year": -0.008639854753097677,
+        "annual_multiplier": 0.9913973615337508,
+        "renewal_residual": 8.881784197001256e-16,
+        "root_bracket": [
+          -0.008639854753097677,
+          -0.008639854753097675
+        ],
+        "replacement_fertility_multiplier": 1.2979774986341857,
+        "steps_per_year": 24,
+        "female_fraction": 0.4889975550122249,
+        "scope": "Synthetic newborn female under fixed period female mortality and fertility. No migration, density feedback, institutional dynamics, population momentum or empirical forecast. Rates constant within numerical cells; fitted curve sampled at cell midpoints. The 45+ reporting numerator is assigned to ages45..49 as in the source adapter."
+      },
+      {
+        "net_reproduction": 0.7704293803646546,
+        "log_net_reproduction": -0.26080728271883835,
+        "intrinsic_rate_per_year": -0.008639854753097677,
+        "annual_multiplier": 0.9913973615337508,
+        "renewal_residual": 0.0,
+        "root_bracket": [
+          -0.008639854753097679,
+          -0.008639854753097677
+        ],
+        "replacement_fertility_multiplier": 1.2979774986341857,
+        "steps_per_year": 48,
+        "female_fraction": 0.4889975550122249,
+        "scope": "Synthetic newborn female under fixed period female mortality and fertility. No migration, density feedback, institutional dynamics, population momentum or empirical forecast. Rates constant within numerical cells; fitted curve sampled at cell midpoints. The 45+ reporting numerator is assigned to ages45..49 as in the source adapter."
+      }
+    ],
+    "fitted_interior": [
+      {
+        "net_reproduction": 0.7769750173220699,
+        "log_net_reproduction": -0.25234708187004884,
+        "intrinsic_rate_per_year": -0.008353366829209972,
+        "annual_multiplier": 0.9916814255941229,
+        "renewal_residual": 0.0,
+        "root_bracket": [
+          -0.008353366829209974,
+          -0.008353366829209972
+        ],
+        "replacement_fertility_multiplier": 1.2870426689478516,
+        "steps_per_year": 12,
+        "female_fraction": 0.4889975550122249,
+        "scope": "Synthetic newborn female under fixed period female mortality and fertility. No migration, density feedback, institutional dynamics, population momentum or empirical forecast. Rates constant within numerical cells; fitted curve sampled at cell midpoints. The 45+ reporting numerator is assigned to ages45..49 as in the source adapter."
+      },
+      {
+        "net_reproduction": 0.7769745321308554,
+        "log_net_reproduction": -0.2523477063320394,
+        "intrinsic_rate_per_year": -0.00835338786285832,
+        "annual_multiplier": 0.9916814047354447,
+        "renewal_residual": 8.881784197001256e-16,
+        "root_bracket": [
+          -0.00835338786285832,
+          -0.008353387862858318
+        ],
+        "replacement_fertility_multiplier": 1.2870434726573294,
+        "steps_per_year": 24,
+        "female_fraction": 0.4889975550122249,
+        "scope": "Synthetic newborn female under fixed period female mortality and fertility. No migration, density feedback, institutional dynamics, population momentum or empirical forecast. Rates constant within numerical cells; fitted curve sampled at cell midpoints. The 45+ reporting numerator is assigned to ages45..49 as in the source adapter."
+      },
+      {
+        "net_reproduction": 0.7769744108315666,
+        "log_net_reproduction": -0.25234786244950946,
+        "intrinsic_rate_per_year": -0.008353393121335775,
+        "annual_multiplier": 0.9916813995207104,
+        "renewal_residual": 0.0,
+        "root_bracket": [
+          -0.008353393121335777,
+          -0.008353393121335775
+        ],
+        "replacement_fertility_multiplier": 1.287043673587316,
+        "steps_per_year": 48,
+        "female_fraction": 0.4889975550122249,
+        "scope": "Synthetic newborn female under fixed period female mortality and fertility. No migration, density feedback, institutional dynamics, population momentum or empirical forecast. Rates constant within numerical cells; fitted curve sampled at cell midpoints. The 45+ reporting numerator is assigned to ages45..49 as in the source adapter."
+      }
+    ]
+  },
+  "scope": "2024 period fertility and female mortality schedules held stationary indefinitely. No new fit, no 2025 assessment and no initial population weighting. Replacement multiplier uniformly rescales every fertility cell; it is not a feasible policy or a refit. Rounded sex ratio1045 male per1000 female births retained from the existing adapter. Not official cohort NRR, actual population growth, institutional fitness, a human forecast or a formal theorem."
+}
