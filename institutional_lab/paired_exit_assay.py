@@ -10,6 +10,7 @@ import hashlib
 import json
 from random import Random
 from .integrated_society import IntegratedConfig, IntegratedSocietyWorld
+from .multilevel import REGIMES
 
 
 def cohort_summary(founders, observations, living, ticks):
@@ -52,7 +53,7 @@ def _rng_states(world):
     return {name:rng.getstate() for name,rng in sorted(vars(world).items()) if isinstance(rng,Random)}
 
 
-def run_pair(*,seed=0,ticks=12,config_overrides=None,enabled_arms=(False,True)):
+def run_pair(*,seed=0,ticks=12,config_overrides=None,enabled_arms=(False,True),regimes=None):
     """Clone one initialized world before toggling exit; never re-seed mid-run.
 
     Equal initial RNG state is not invariant common shocks after paths diverge.
@@ -65,7 +66,10 @@ def run_pair(*,seed=0,ticks=12,config_overrides=None,enabled_arms=(False,True)):
     settings={} if config_overrides is None else deepcopy(config_overrides)
     if type(settings) is not dict or 'exit_enabled' in settings or 'horizon' in settings:
         raise ValueError('Scenario settings must exclude assigned exit_enabled and horizon')
-    base=IntegratedSocietyWorld(seed=seed,config=IntegratedConfig(**settings,horizon=ticks,exit_enabled=True))
+    if regimes is not None and (not isinstance(regimes,(list,tuple)) or len(regimes)!=3 or any(r not in REGIMES for r in regimes)):
+        raise ValueError('Require three supported initial regimes')
+    base=IntegratedSocietyWorld(seed=seed,config=IntegratedConfig(**settings,horizon=ticks,exit_enabled=True),
+                                regimes=REGIMES if regimes is None else tuple(regimes))
     founders=tuple(sorted(p.pid for p in base.living()))
     origin={p.pid:p.group for p in base.living()}
     # Frozen technology/recipes are immutable; all mutable world state is copied.
@@ -118,6 +122,7 @@ def run_pair(*,seed=0,ticks=12,config_overrides=None,enabled_arms=(False,True)):
                      'observation_sha256':_digest(world.observations)})
     left,right=[a['cohort'] for a in arms]
     return {'schema':'institutional-lab/paired-exit-cohort/v1','seed':seed,'ticks':ticks,
+            **({'initial_regimes':list(regimes)} if regimes is not None else {}),
             'common_pre_intervention_initial_state_sha256':base.initial_integrated_state_hash,
             'common_initial_rng_sha256':_digest(initial_rng),
             'rng_streams':list(initial_rng),'first_closing_rng_divergence_by_stream':stream_divergence,

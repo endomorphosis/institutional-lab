@@ -101,3 +101,10 @@ Abstract time, founder ages, food units, care, conflict, admission heuristics an
 reproduction remain model assumptions. The assay does not compare fixed regimes,
 establish institutional superiority, identify a causal effect in actual people,
 prove evolutionary stability, or validate a high-fidelity human society model.
+
+## Initial institutional placement
+
+[The complete six-permutation sensitivity design](EXIT_PLACEMENT_SENSITIVITY.md)
+retains all original seed/environment cases while varying the initial rule-to-site
+assignment. Within-seed survival effects can change sign. This tests a previously
+fixed design choice without turning origin labels into causal regime effects.
