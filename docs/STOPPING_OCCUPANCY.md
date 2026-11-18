@@ -98,3 +98,7 @@ timing, unreachable errors and ties, all-retain/all-extract policies, zero
 discount, and invalid inputs. They verify the sufficient waiting condition,
 including its equality boundary and an early-extraction case beyond it.
 The retained report reproduces exactly and reconciles every aggregate identity.
+
+[Operating-cost sensitivity](STOPPING_OPERATING_COST.md) explicitly introduces
+signed net continuation receipts. It exercises early stopping without claiming
+the hypothetical costs are empirically identified.

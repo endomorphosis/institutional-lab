@@ -1,4 +1,4 @@
-"""Finite-horizon retain/terminal-exit policies under rectangular TV ambiguity."""
+"""Finite-horizon retain/terminal-exit policies with signed net continuation receipts."""
 from fractions import Fraction as F
 
 
@@ -28,8 +28,8 @@ def _minimum(row,values,radius):
 def solve(matrix,receipts,gain,*,discount=F(19,20),horizon=3,radius=0):
     matrix=_matrix(matrix);receipts=tuple(map(_number,receipts))
     gain,discount,radius=map(_number,(gain,discount,radius))
-    if len(receipts)!=3 or min(receipts)<0 or gain<0 or not 0<=discount<=1 or not 0<=radius<=1:
-        raise ValueError('Nonnegative receipts/gain and unit discount/radius required')
+    if len(receipts)!=3 or gain<0 or not 0<=discount<=1 or not 0<=radius<=1:
+        raise ValueError('Three signed receipts, nonnegative gain and unit discount/radius required')
     if type(horizon) is not int or not 1<=horizon<=6:raise ValueError('Horizon in1..6 required')
     values=(F(0),)*3;layers=[]
     for remaining in range(1,horizon+1):
@@ -47,7 +47,7 @@ def evaluate_policy(path,receipts,gain,policy,*,discount=F(19,20)):
     """Chronological realized-row path; policy layers indexed by remaining time."""
     matrices=tuple(_matrix(m) for m in path);receipts=tuple(map(_number,receipts))
     gain,discount=map(_number,(gain,discount))
-    if not 1<=len(matrices)<=6 or len(receipts)!=3 or min(receipts)<0 or gain<0 or not 0<=discount<=1:
+    if not 1<=len(matrices)<=6 or len(receipts)!=3 or gain<0 or not 0<=discount<=1:
         raise ValueError('Valid bounded path, receipts, gain and discount required')
     actions=tuple(tuple(row) for row in policy)
     if len(actions)!=len(matrices) or any(len(row)!=3 or any(a not in ('retain','extract') for a in row) for row in actions):
