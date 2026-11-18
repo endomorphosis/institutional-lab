@@ -106,3 +106,8 @@ ties and zero salvage, and show rectangular minimizing witnesses attain the
 robust value. Full retained reproduction checks nonnegative regret and the
 conditional lower bound. Perturbing the final target changes evaluation but
 not any forecast, policy or robust planning value.
+
+[Forward stopping occupancy](STOPPING_OCCUPANCY.md) reconciles reached decisions,
+cash flows and regret. It also proves an important scope limitation algebraically:
+the retained gain/receipt bounds force waiting at every preterminal decision,
+so this grid does not exercise genuine early-stopping variation.
