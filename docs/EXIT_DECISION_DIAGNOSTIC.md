@@ -107,3 +107,7 @@ nonnegative unit-sum E/U/N receipt mapping, rather than assuming6/1/2 is identif
 
 [Gain robustness](GAIN_ROBUSTNESS.md) removes uniform-gain averaging as a
 universal ranking assumption, retaining exact threshold jumps and limiting bounds.
+
+[Transition uncertainty and robust decisions](ROBUST_EXIT_DECISION.md) replaces
+a point row with sharp total-variation scenario bounds and distinguishes
+consensus decisions from deterministic minimax-regret choices.
