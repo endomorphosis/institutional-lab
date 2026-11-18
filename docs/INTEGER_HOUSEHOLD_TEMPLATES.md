@@ -89,3 +89,10 @@ original microdata extraction. Housing weights and NP do not provide a linked
 person survey, individual ages or group-quarters coverage. This is a useful finite
 household-composition input, not household formation/dissolution, an empirical
 institutional effect, survey uncertainty or a calibrated whole-society model.
+
+## Optional resident-slot control
+
+[Controlled household templates](CONTROLLED_HOUSEHOLD_TEMPLATES.md) add an exact
+resident-slot total inside declared household-size quota bounds, then allocate
+conditional type/income counts. They expose infeasibility and the extra joint-fit
+distortion rather than treating an additional population control as free.
