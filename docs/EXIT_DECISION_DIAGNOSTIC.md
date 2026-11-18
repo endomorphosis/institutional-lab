@@ -101,3 +101,6 @@ individual treatment effect, welfare ranking, evolutionary stability or
 whole-society validation is established. The analysis deliberately separates an
 empirical forecasting check from assumptions still needed for a fair future test
 of institutional mechanisms.
+
+[Receipt robustness](RECEIPT_ROBUSTNESS.md) bounds forecast ranking over every
+nonnegative unit-sum E/U/N receipt mapping, rather than assuming6/1/2 is identified.
