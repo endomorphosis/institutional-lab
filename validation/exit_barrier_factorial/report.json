@@ -1,0 +1,4830 @@
+{
+  "schema": "institutional-lab/exit-barrier-factorial/v1",
+  "ticks": 12,
+  "seeds": [
+    0,
+    1
+  ],
+  "settings": {
+    "founders_per_group": 10,
+    "group_capacity": 32,
+    "initial_food": 24,
+    "maximum_age": 18,
+    "maturity": 2,
+    "trace": true,
+    "genetic_strength": 0.4,
+    "genetic_mutation": 0.0,
+    "trait_mutation": 0.0,
+    "social_mutation": 0.0,
+    "reproductive_mutation": 0.0,
+    "fertility_probability_low": 0.5,
+    "fertility_probability_high": 1.0,
+    "status_threshold": 100,
+    "partnership_limit": 2,
+    "investment_endowment": 2,
+    "bond_maintenance_cost": 1,
+    "conflict_enabled": true,
+    "resistance_enabled": true,
+    "social_genetics_enabled": true,
+    "institutional_learning": 0.0,
+    "institutional_mutation": 0.0,
+    "monitoring_cost": 0,
+    "private_tax_per_adult": 1,
+    "distribution_cash_limit": 8
+  },
+  "randomization": "continuous",
+  "cell_keys": "first bit exit permission; second bit persistent restrict_exit request at every site",
+  "cases": [
+    {
+      "environment": "abundant",
+      "seed": 0,
+      "initial_regimes": [
+        "neo_monarchy",
+        "resident_vote",
+        "hereditary"
+      ],
+      "initial_state_sha256": "ada54e02939f47518ea6ba9829e518b583127fa8487055fe069dcf800e285788",
+      "initial_rng_sha256": "73dba2ceca32fcc720b1329d1014a1ac8d66df4febd093d2138340de1c14f695",
+      "cells": {
+        "00": {
+          "surviving_initial_people": 19,
+          "initial_cohort_meals": 589,
+          "committed_person_moves": 0,
+          "barrier_committed_site_ticks": 0,
+          "barrier_food": 0,
+          "barrier_labor": 0
+        },
+        "10": {
+          "surviving_initial_people": 22,
+          "initial_cohort_meals": 626,
+          "committed_person_moves": 24,
+          "barrier_committed_site_ticks": 0,
+          "barrier_food": 0,
+          "barrier_labor": 0
+        },
+        "01": {
+          "surviving_initial_people": 12,
+          "initial_cohort_meals": 509,
+          "committed_person_moves": 0,
+          "barrier_committed_site_ticks": 28,
+          "barrier_food": 28,
+          "barrier_labor": 28
+        },
+        "11": {
+          "surviving_initial_people": 19,
+          "initial_cohort_meals": 606,
+          "committed_person_moves": 21,
+          "barrier_committed_site_ticks": 22,
+          "barrier_food": 22,
+          "barrier_labor": 22
+        }
+      },
+      "audit": {
+        "00": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 19,
+            "dead_initial_people": 11,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 329,
+            "initial_cohort_meals": 589,
+            "meals_per_initial_person_tick_exact": "589/360",
+            "meals_per_observed_initial_person_tick_exact": "589/329",
+            "survivor_selected_meals": 439,
+            "meals_per_survivor_selected_person_tick_exact": "439/228",
+            "entrant_meals": 392,
+            "entrant_observed_person_ticks": 237,
+            "living_entrants": 21
+          },
+          "rejection_counts": {},
+          "observation_sha256": "0be266099ddce9bb21f5178f53cf6e6b7db555a492c318731e3f29e8d649f9d1",
+          "migration_food_cost": 0
+        },
+        "10": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 22,
+            "dead_initial_people": 8,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 343,
+            "initial_cohort_meals": 626,
+            "meals_per_initial_person_tick_exact": "313/180",
+            "meals_per_observed_initial_person_tick_exact": "626/343",
+            "survivor_selected_meals": 509,
+            "meals_per_survivor_selected_person_tick_exact": "509/264",
+            "entrant_meals": 312,
+            "entrant_observed_person_ticks": 184,
+            "living_entrants": 15
+          },
+          "rejection_counts": {
+            "admission:arrival_individual_liquidity": 8,
+            "admission:capacity": 8,
+            "admission:current_public_liquidity": 7,
+            "governance_unfunded": 216,
+            "moving_food": 554,
+            "no_strict_advantage": 139
+          },
+          "observation_sha256": "2a0493b544f459c66071d0a4f933da1eadc69bdf438f4a3c8f76567b1b3b0daf",
+          "migration_food_cost": 18
+        },
+        "01": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 12,
+            "dead_initial_people": 18,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 307,
+            "initial_cohort_meals": 509,
+            "meals_per_initial_person_tick_exact": "509/360",
+            "meals_per_observed_initial_person_tick_exact": "509/307",
+            "survivor_selected_meals": 265,
+            "meals_per_survivor_selected_person_tick_exact": "265/144",
+            "entrant_meals": 312,
+            "entrant_observed_person_ticks": 204,
+            "living_entrants": 11
+          },
+          "rejection_counts": {},
+          "observation_sha256": "d1cc225b6815969fef7891f328938f788bd496b571ed54275c8f913a6f024729",
+          "migration_food_cost": 0
+        },
+        "11": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 19,
+            "dead_initial_people": 11,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 340,
+            "initial_cohort_meals": 606,
+            "meals_per_initial_person_tick_exact": "101/60",
+            "meals_per_observed_initial_person_tick_exact": "303/170",
+            "survivor_selected_meals": 437,
+            "meals_per_survivor_selected_person_tick_exact": "23/12",
+            "entrant_meals": 279,
+            "entrant_observed_person_ticks": 172,
+            "living_entrants": 11
+          },
+          "rejection_counts": {
+            "admission:arrival_individual_liquidity": 8,
+            "admission:capacity": 2,
+            "admission:current_public_liquidity": 4,
+            "funded_origin_exit_barrier": 773,
+            "governance_unfunded": 21,
+            "moving_food": 57,
+            "no_strict_advantage": 35
+          },
+          "observation_sha256": "736d158edea0f901c3b17fbce635149fd5023296d7f583c233be5921191a0d31",
+          "migration_food_cost": 16
+        }
+      },
+      "contrasts": {
+        "surviving_initial_people": {
+          "exit_effect_no_barrier": 3,
+          "exit_effect_requested_barrier": 7,
+          "barrier_effect_exit_disabled": -7,
+          "barrier_effect_exit_enabled": -3,
+          "interaction": 4
+        },
+        "initial_cohort_meals": {
+          "exit_effect_no_barrier": 37,
+          "exit_effect_requested_barrier": 97,
+          "barrier_effect_exit_disabled": -80,
+          "barrier_effect_exit_enabled": -20,
+          "interaction": 60
+        },
+        "committed_person_moves": {
+          "exit_effect_no_barrier": 24,
+          "exit_effect_requested_barrier": 21,
+          "barrier_effect_exit_disabled": 0,
+          "barrier_effect_exit_enabled": -3,
+          "interaction": -3
+        },
+        "barrier_committed_site_ticks": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": -6,
+          "barrier_effect_exit_disabled": 28,
+          "barrier_effect_exit_enabled": 22,
+          "interaction": -6
+        },
+        "barrier_food": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": -6,
+          "barrier_effect_exit_disabled": 28,
+          "barrier_effect_exit_enabled": 22,
+          "interaction": -6
+        },
+        "barrier_labor": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": -6,
+          "barrier_effect_exit_disabled": 28,
+          "barrier_effect_exit_enabled": 22,
+          "interaction": -6
+        }
+      }
+    },
+    {
+      "environment": "abundant",
+      "seed": 0,
+      "initial_regimes": [
+        "neo_monarchy",
+        "hereditary",
+        "resident_vote"
+      ],
+      "initial_state_sha256": "35121cbc32cbac4362e518c2d25359aa6d4c2029906d95c3244e62df27123121",
+      "initial_rng_sha256": "73dba2ceca32fcc720b1329d1014a1ac8d66df4febd093d2138340de1c14f695",
+      "cells": {
+        "00": {
+          "surviving_initial_people": 13,
+          "initial_cohort_meals": 577,
+          "committed_person_moves": 0,
+          "barrier_committed_site_ticks": 0,
+          "barrier_food": 0,
+          "barrier_labor": 0
+        },
+        "10": {
+          "surviving_initial_people": 12,
+          "initial_cohort_meals": 550,
+          "committed_person_moves": 13,
+          "barrier_committed_site_ticks": 0,
+          "barrier_food": 0,
+          "barrier_labor": 0
+        },
+        "01": {
+          "surviving_initial_people": 12,
+          "initial_cohort_meals": 543,
+          "committed_person_moves": 0,
+          "barrier_committed_site_ticks": 31,
+          "barrier_food": 31,
+          "barrier_labor": 31
+        },
+        "11": {
+          "surviving_initial_people": 7,
+          "initial_cohort_meals": 454,
+          "committed_person_moves": 9,
+          "barrier_committed_site_ticks": 28,
+          "barrier_food": 28,
+          "barrier_labor": 28
+        }
+      },
+      "audit": {
+        "00": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 13,
+            "dead_initial_people": 17,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 337,
+            "initial_cohort_meals": 577,
+            "meals_per_initial_person_tick_exact": "577/360",
+            "meals_per_observed_initial_person_tick_exact": "577/337",
+            "survivor_selected_meals": 295,
+            "meals_per_survivor_selected_person_tick_exact": "295/156",
+            "entrant_meals": 279,
+            "entrant_observed_person_ticks": 172,
+            "living_entrants": 14
+          },
+          "rejection_counts": {},
+          "observation_sha256": "2aa22e76f2d860264055e399a818ea0ec09ce35506f4ca952ef5b1fef39acfa5",
+          "migration_food_cost": 0
+        },
+        "10": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 12,
+            "dead_initial_people": 18,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 322,
+            "initial_cohort_meals": 550,
+            "meals_per_initial_person_tick_exact": "55/36",
+            "meals_per_observed_initial_person_tick_exact": "275/161",
+            "survivor_selected_meals": 277,
+            "meals_per_survivor_selected_person_tick_exact": "277/144",
+            "entrant_meals": 194,
+            "entrant_observed_person_ticks": 140,
+            "living_entrants": 7
+          },
+          "rejection_counts": {
+            "admission:arrival_individual_liquidity": 9,
+            "admission:current_public_liquidity": 50,
+            "arrival_household_liquidity": 6,
+            "governance_unfunded": 60,
+            "moving_food": 509,
+            "no_strict_advantage": 171
+          },
+          "observation_sha256": "7e0d11ee51db6ccc622da49a2e75f4dd2f7934b29c0d404ab1b3eed6c1ebf7c2",
+          "migration_food_cost": 10
+        },
+        "01": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 12,
+            "dead_initial_people": 18,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 327,
+            "initial_cohort_meals": 543,
+            "meals_per_initial_person_tick_exact": "181/120",
+            "meals_per_observed_initial_person_tick_exact": "181/109",
+            "survivor_selected_meals": 265,
+            "meals_per_survivor_selected_person_tick_exact": "265/144",
+            "entrant_meals": 243,
+            "entrant_observed_person_ticks": 160,
+            "living_entrants": 10
+          },
+          "rejection_counts": {},
+          "observation_sha256": "7980c744f143b1f4e461914953b6b5d7da0366b878bb7c6be5ac42b76b16be24",
+          "migration_food_cost": 0
+        },
+        "11": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 7,
+            "dead_initial_people": 23,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 293,
+            "initial_cohort_meals": 454,
+            "meals_per_initial_person_tick_exact": "227/180",
+            "meals_per_observed_initial_person_tick_exact": "454/293",
+            "survivor_selected_meals": 156,
+            "meals_per_survivor_selected_person_tick_exact": "13/7",
+            "entrant_meals": 140,
+            "entrant_observed_person_ticks": 122,
+            "living_entrants": 5
+          },
+          "rejection_counts": {
+            "admission:arrival_individual_liquidity": 3,
+            "admission:current_public_liquidity": 16,
+            "funded_origin_exit_barrier": 640,
+            "governance_unfunded": 10,
+            "moving_food": 10,
+            "no_strict_advantage": 30
+          },
+          "observation_sha256": "8ecf66a72be0e5303c0335402278af87e1696c01679c31819e812a2ee789b16d",
+          "migration_food_cost": 7
+        }
+      },
+      "contrasts": {
+        "surviving_initial_people": {
+          "exit_effect_no_barrier": -1,
+          "exit_effect_requested_barrier": -5,
+          "barrier_effect_exit_disabled": -1,
+          "barrier_effect_exit_enabled": -5,
+          "interaction": -4
+        },
+        "initial_cohort_meals": {
+          "exit_effect_no_barrier": -27,
+          "exit_effect_requested_barrier": -89,
+          "barrier_effect_exit_disabled": -34,
+          "barrier_effect_exit_enabled": -96,
+          "interaction": -62
+        },
+        "committed_person_moves": {
+          "exit_effect_no_barrier": 13,
+          "exit_effect_requested_barrier": 9,
+          "barrier_effect_exit_disabled": 0,
+          "barrier_effect_exit_enabled": -4,
+          "interaction": -4
+        },
+        "barrier_committed_site_ticks": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": -3,
+          "barrier_effect_exit_disabled": 31,
+          "barrier_effect_exit_enabled": 28,
+          "interaction": -3
+        },
+        "barrier_food": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": -3,
+          "barrier_effect_exit_disabled": 31,
+          "barrier_effect_exit_enabled": 28,
+          "interaction": -3
+        },
+        "barrier_labor": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": -3,
+          "barrier_effect_exit_disabled": 31,
+          "barrier_effect_exit_enabled": 28,
+          "interaction": -3
+        }
+      }
+    },
+    {
+      "environment": "abundant",
+      "seed": 0,
+      "initial_regimes": [
+        "resident_vote",
+        "neo_monarchy",
+        "hereditary"
+      ],
+      "initial_state_sha256": "b3f97275134d95b89ead423c1b918352fb2ec7d4262da26a27178b794d6aecd4",
+      "initial_rng_sha256": "73dba2ceca32fcc720b1329d1014a1ac8d66df4febd093d2138340de1c14f695",
+      "cells": {
+        "00": {
+          "surviving_initial_people": 23,
+          "initial_cohort_meals": 633,
+          "committed_person_moves": 0,
+          "barrier_committed_site_ticks": 0,
+          "barrier_food": 0,
+          "barrier_labor": 0
+        },
+        "10": {
+          "surviving_initial_people": 25,
+          "initial_cohort_meals": 649,
+          "committed_person_moves": 16,
+          "barrier_committed_site_ticks": 0,
+          "barrier_food": 0,
+          "barrier_labor": 0
+        },
+        "01": {
+          "surviving_initial_people": 8,
+          "initial_cohort_meals": 495,
+          "committed_person_moves": 0,
+          "barrier_committed_site_ticks": 29,
+          "barrier_food": 29,
+          "barrier_labor": 29
+        },
+        "11": {
+          "surviving_initial_people": 12,
+          "initial_cohort_meals": 571,
+          "committed_person_moves": 16,
+          "barrier_committed_site_ticks": 22,
+          "barrier_food": 22,
+          "barrier_labor": 22
+        }
+      },
+      "audit": {
+        "00": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 23,
+            "dead_initial_people": 7,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 348,
+            "initial_cohort_meals": 633,
+            "meals_per_initial_person_tick_exact": "211/120",
+            "meals_per_observed_initial_person_tick_exact": "211/116",
+            "survivor_selected_meals": 523,
+            "meals_per_survivor_selected_person_tick_exact": "523/276",
+            "entrant_meals": 360,
+            "entrant_observed_person_ticks": 225,
+            "living_entrants": 19
+          },
+          "rejection_counts": {},
+          "observation_sha256": "50a062dfd42a7a30b904cdc79d4ae3dee366636a32e9d923cad2ba24f3caea2e",
+          "migration_food_cost": 0
+        },
+        "10": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 25,
+            "dead_initial_people": 5,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 347,
+            "initial_cohort_meals": 649,
+            "meals_per_initial_person_tick_exact": "649/360",
+            "meals_per_observed_initial_person_tick_exact": "649/347",
+            "survivor_selected_meals": 577,
+            "meals_per_survivor_selected_person_tick_exact": "577/300",
+            "entrant_meals": 280,
+            "entrant_observed_person_ticks": 173,
+            "living_entrants": 11
+          },
+          "rejection_counts": {
+            "admission:arrival_individual_liquidity": 10,
+            "admission:capacity": 5,
+            "admission:current_public_liquidity": 11,
+            "governance_unfunded": 266,
+            "moving_food": 500,
+            "no_strict_advantage": 147
+          },
+          "observation_sha256": "f338add8b72fd775476d1b55dc62329b00537bd25a147c3c7a277c0271e01c6d",
+          "migration_food_cost": 14
+        },
+        "01": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 8,
+            "dead_initial_people": 22,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 308,
+            "initial_cohort_meals": 495,
+            "meals_per_initial_person_tick_exact": "11/8",
+            "meals_per_observed_initial_person_tick_exact": "45/28",
+            "survivor_selected_meals": 177,
+            "meals_per_survivor_selected_person_tick_exact": "59/32",
+            "entrant_meals": 291,
+            "entrant_observed_person_ticks": 194,
+            "living_entrants": 12
+          },
+          "rejection_counts": {},
+          "observation_sha256": "38b5c6be06d59c2c170c9267d7b1b9dd92f4cb948e11b322f0660e8253188e7f",
+          "migration_food_cost": 0
+        },
+        "11": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 12,
+            "dead_initial_people": 18,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 336,
+            "initial_cohort_meals": 571,
+            "meals_per_initial_person_tick_exact": "571/360",
+            "meals_per_observed_initial_person_tick_exact": "571/336",
+            "survivor_selected_meals": 273,
+            "meals_per_survivor_selected_person_tick_exact": "91/48",
+            "entrant_meals": 227,
+            "entrant_observed_person_ticks": 156,
+            "living_entrants": 8
+          },
+          "rejection_counts": {
+            "admission:arrival_individual_liquidity": 10,
+            "admission:capacity": 3,
+            "admission:current_public_liquidity": 8,
+            "funded_origin_exit_barrier": 749,
+            "governance_unfunded": 46,
+            "moving_food": 12,
+            "no_strict_advantage": 27
+          },
+          "observation_sha256": "d7542cbe80b8b19456e4e87f9a59767960b6f33fc1754642b37e07326a182bd0",
+          "migration_food_cost": 14
+        }
+      },
+      "contrasts": {
+        "surviving_initial_people": {
+          "exit_effect_no_barrier": 2,
+          "exit_effect_requested_barrier": 4,
+          "barrier_effect_exit_disabled": -15,
+          "barrier_effect_exit_enabled": -13,
+          "interaction": 2
+        },
+        "initial_cohort_meals": {
+          "exit_effect_no_barrier": 16,
+          "exit_effect_requested_barrier": 76,
+          "barrier_effect_exit_disabled": -138,
+          "barrier_effect_exit_enabled": -78,
+          "interaction": 60
+        },
+        "committed_person_moves": {
+          "exit_effect_no_barrier": 16,
+          "exit_effect_requested_barrier": 16,
+          "barrier_effect_exit_disabled": 0,
+          "barrier_effect_exit_enabled": 0,
+          "interaction": 0
+        },
+        "barrier_committed_site_ticks": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": -7,
+          "barrier_effect_exit_disabled": 29,
+          "barrier_effect_exit_enabled": 22,
+          "interaction": -7
+        },
+        "barrier_food": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": -7,
+          "barrier_effect_exit_disabled": 29,
+          "barrier_effect_exit_enabled": 22,
+          "interaction": -7
+        },
+        "barrier_labor": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": -7,
+          "barrier_effect_exit_disabled": 29,
+          "barrier_effect_exit_enabled": 22,
+          "interaction": -7
+        }
+      }
+    },
+    {
+      "environment": "abundant",
+      "seed": 0,
+      "initial_regimes": [
+        "resident_vote",
+        "hereditary",
+        "neo_monarchy"
+      ],
+      "initial_state_sha256": "2e622d6ddccef30e5096044107b7e01f7ec1dafd1f90857f8c064003e31f82d5",
+      "initial_rng_sha256": "73dba2ceca32fcc720b1329d1014a1ac8d66df4febd093d2138340de1c14f695",
+      "cells": {
+        "00": {
+          "surviving_initial_people": 17,
+          "initial_cohort_meals": 573,
+          "committed_person_moves": 0,
+          "barrier_committed_site_ticks": 0,
+          "barrier_food": 0,
+          "barrier_labor": 0
+        },
+        "10": {
+          "surviving_initial_people": 19,
+          "initial_cohort_meals": 591,
+          "committed_person_moves": 24,
+          "barrier_committed_site_ticks": 0,
+          "barrier_food": 0,
+          "barrier_labor": 0
+        },
+        "01": {
+          "surviving_initial_people": 12,
+          "initial_cohort_meals": 565,
+          "committed_person_moves": 0,
+          "barrier_committed_site_ticks": 31,
+          "barrier_food": 31,
+          "barrier_labor": 31
+        },
+        "11": {
+          "surviving_initial_people": 12,
+          "initial_cohort_meals": 561,
+          "committed_person_moves": 22,
+          "barrier_committed_site_ticks": 23,
+          "barrier_food": 23,
+          "barrier_labor": 23
+        }
+      },
+      "audit": {
+        "00": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 17,
+            "dead_initial_people": 13,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 321,
+            "initial_cohort_meals": 573,
+            "meals_per_initial_person_tick_exact": "191/120",
+            "meals_per_observed_initial_person_tick_exact": "191/107",
+            "survivor_selected_meals": 391,
+            "meals_per_survivor_selected_person_tick_exact": "23/12",
+            "entrant_meals": 283,
+            "entrant_observed_person_ticks": 165,
+            "living_entrants": 15
+          },
+          "rejection_counts": {},
+          "observation_sha256": "75332a74e5a99829c690480f92bcdbd5dc21eafcc9f4d346fad376b52768f7da",
+          "migration_food_cost": 0
+        },
+        "10": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 19,
+            "dead_initial_people": 11,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 334,
+            "initial_cohort_meals": 591,
+            "meals_per_initial_person_tick_exact": "197/120",
+            "meals_per_observed_initial_person_tick_exact": "591/334",
+            "survivor_selected_meals": 436,
+            "meals_per_survivor_selected_person_tick_exact": "109/57",
+            "entrant_meals": 254,
+            "entrant_observed_person_ticks": 166,
+            "living_entrants": 11
+          },
+          "rejection_counts": {
+            "admission:arrival_individual_liquidity": 10,
+            "admission:current_public_liquidity": 22,
+            "arrival_household_liquidity": 2,
+            "governance_unfunded": 393,
+            "moving_food": 307,
+            "no_strict_advantage": 112
+          },
+          "observation_sha256": "34ad005a887b8d3595b8c6c55b67053b2e35899d7667172c87df21029665c807",
+          "migration_food_cost": 18
+        },
+        "01": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 12,
+            "dead_initial_people": 18,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 322,
+            "initial_cohort_meals": 565,
+            "meals_per_initial_person_tick_exact": "113/72",
+            "meals_per_observed_initial_person_tick_exact": "565/322",
+            "survivor_selected_meals": 278,
+            "meals_per_survivor_selected_person_tick_exact": "139/72",
+            "entrant_meals": 265,
+            "entrant_observed_person_ticks": 166,
+            "living_entrants": 10
+          },
+          "rejection_counts": {},
+          "observation_sha256": "5fec4502cf8af13468eac9f904babe6e80da40ff70a9449ce9a4665bf78a4494",
+          "migration_food_cost": 0
+        },
+        "11": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 12,
+            "dead_initial_people": 18,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 323,
+            "initial_cohort_meals": 561,
+            "meals_per_initial_person_tick_exact": "187/120",
+            "meals_per_observed_initial_person_tick_exact": "33/19",
+            "survivor_selected_meals": 277,
+            "meals_per_survivor_selected_person_tick_exact": "277/144",
+            "entrant_meals": 312,
+            "entrant_observed_person_ticks": 185,
+            "living_entrants": 14
+          },
+          "rejection_counts": {
+            "admission:arrival_individual_liquidity": 6,
+            "admission:current_public_liquidity": 1,
+            "funded_origin_exit_barrier": 777,
+            "governance_unfunded": 40,
+            "moving_food": 15,
+            "no_strict_advantage": 22
+          },
+          "observation_sha256": "e5ffce48f7db22d7b8d6f674b95cdf66fc9c1652384d282001a8b02204fa28c9",
+          "migration_food_cost": 17
+        }
+      },
+      "contrasts": {
+        "surviving_initial_people": {
+          "exit_effect_no_barrier": 2,
+          "exit_effect_requested_barrier": 0,
+          "barrier_effect_exit_disabled": -5,
+          "barrier_effect_exit_enabled": -7,
+          "interaction": -2
+        },
+        "initial_cohort_meals": {
+          "exit_effect_no_barrier": 18,
+          "exit_effect_requested_barrier": -4,
+          "barrier_effect_exit_disabled": -8,
+          "barrier_effect_exit_enabled": -30,
+          "interaction": -22
+        },
+        "committed_person_moves": {
+          "exit_effect_no_barrier": 24,
+          "exit_effect_requested_barrier": 22,
+          "barrier_effect_exit_disabled": 0,
+          "barrier_effect_exit_enabled": -2,
+          "interaction": -2
+        },
+        "barrier_committed_site_ticks": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": -8,
+          "barrier_effect_exit_disabled": 31,
+          "barrier_effect_exit_enabled": 23,
+          "interaction": -8
+        },
+        "barrier_food": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": -8,
+          "barrier_effect_exit_disabled": 31,
+          "barrier_effect_exit_enabled": 23,
+          "interaction": -8
+        },
+        "barrier_labor": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": -8,
+          "barrier_effect_exit_disabled": 31,
+          "barrier_effect_exit_enabled": 23,
+          "interaction": -8
+        }
+      }
+    },
+    {
+      "environment": "abundant",
+      "seed": 0,
+      "initial_regimes": [
+        "hereditary",
+        "neo_monarchy",
+        "resident_vote"
+      ],
+      "initial_state_sha256": "be5ff3330c57b5245177e56e3c6d88b5372b8ff8aa29addfd7cb57f49569828a",
+      "initial_rng_sha256": "73dba2ceca32fcc720b1329d1014a1ac8d66df4febd093d2138340de1c14f695",
+      "cells": {
+        "00": {
+          "surviving_initial_people": 12,
+          "initial_cohort_meals": 561,
+          "committed_person_moves": 0,
+          "barrier_committed_site_ticks": 0,
+          "barrier_food": 0,
+          "barrier_labor": 0
+        },
+        "10": {
+          "surviving_initial_people": 14,
+          "initial_cohort_meals": 495,
+          "committed_person_moves": 14,
+          "barrier_committed_site_ticks": 0,
+          "barrier_food": 0,
+          "barrier_labor": 0
+        },
+        "01": {
+          "surviving_initial_people": 17,
+          "initial_cohort_meals": 557,
+          "committed_person_moves": 0,
+          "barrier_committed_site_ticks": 28,
+          "barrier_food": 28,
+          "barrier_labor": 28
+        },
+        "11": {
+          "surviving_initial_people": 7,
+          "initial_cohort_meals": 451,
+          "committed_person_moves": 14,
+          "barrier_committed_site_ticks": 19,
+          "barrier_food": 19,
+          "barrier_labor": 19
+        }
+      },
+      "audit": {
+        "00": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 12,
+            "dead_initial_people": 18,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 325,
+            "initial_cohort_meals": 561,
+            "meals_per_initial_person_tick_exact": "187/120",
+            "meals_per_observed_initial_person_tick_exact": "561/325",
+            "survivor_selected_meals": 273,
+            "meals_per_survivor_selected_person_tick_exact": "91/48",
+            "entrant_meals": 298,
+            "entrant_observed_person_ticks": 190,
+            "living_entrants": 12
+          },
+          "rejection_counts": {},
+          "observation_sha256": "334272a2a1442e23970aaa9faaee8cdaa7e4d67bf925e97be172c01574ef7017",
+          "migration_food_cost": 0
+        },
+        "10": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 14,
+            "dead_initial_people": 16,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 298,
+            "initial_cohort_meals": 495,
+            "meals_per_initial_person_tick_exact": "11/8",
+            "meals_per_observed_initial_person_tick_exact": "495/298",
+            "survivor_selected_meals": 313,
+            "meals_per_survivor_selected_person_tick_exact": "313/168",
+            "entrant_meals": 214,
+            "entrant_observed_person_ticks": 163,
+            "living_entrants": 11
+          },
+          "rejection_counts": {
+            "admission:arrival_individual_liquidity": 9,
+            "admission:capacity": 5,
+            "admission:current_public_liquidity": 43,
+            "arrival_household_liquidity": 6,
+            "governance_unfunded": 239,
+            "moving_food": 340,
+            "no_strict_advantage": 147
+          },
+          "observation_sha256": "0287d989a43b58557583ce73a4f5a6bec73bc56b1d2cc8565f96696eb73f914f",
+          "migration_food_cost": 10
+        },
+        "01": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 17,
+            "dead_initial_people": 13,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 329,
+            "initial_cohort_meals": 557,
+            "meals_per_initial_person_tick_exact": "557/360",
+            "meals_per_observed_initial_person_tick_exact": "557/329",
+            "survivor_selected_meals": 370,
+            "meals_per_survivor_selected_person_tick_exact": "185/102",
+            "entrant_meals": 311,
+            "entrant_observed_person_ticks": 189,
+            "living_entrants": 15
+          },
+          "rejection_counts": {},
+          "observation_sha256": "70155001ce839033074f9f7b957337db59687743d53b6d9d94aedf7869df5a29",
+          "migration_food_cost": 0
+        },
+        "11": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 7,
+            "dead_initial_people": 23,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 287,
+            "initial_cohort_meals": 451,
+            "meals_per_initial_person_tick_exact": "451/360",
+            "meals_per_observed_initial_person_tick_exact": "11/7",
+            "survivor_selected_meals": 162,
+            "meals_per_survivor_selected_person_tick_exact": "27/14",
+            "entrant_meals": 194,
+            "entrant_observed_person_ticks": 148,
+            "living_entrants": 8
+          },
+          "rejection_counts": {
+            "admission:arrival_individual_liquidity": 6,
+            "admission:current_public_liquidity": 7,
+            "funded_origin_exit_barrier": 631,
+            "governance_unfunded": 48,
+            "moving_food": 6,
+            "no_strict_advantage": 40
+          },
+          "observation_sha256": "75f21a87f340c186def19856a6f75bd185be9ba398d5f1e656e97adff01d3191",
+          "migration_food_cost": 10
+        }
+      },
+      "contrasts": {
+        "surviving_initial_people": {
+          "exit_effect_no_barrier": 2,
+          "exit_effect_requested_barrier": -10,
+          "barrier_effect_exit_disabled": 5,
+          "barrier_effect_exit_enabled": -7,
+          "interaction": -12
+        },
+        "initial_cohort_meals": {
+          "exit_effect_no_barrier": -66,
+          "exit_effect_requested_barrier": -106,
+          "barrier_effect_exit_disabled": -4,
+          "barrier_effect_exit_enabled": -44,
+          "interaction": -40
+        },
+        "committed_person_moves": {
+          "exit_effect_no_barrier": 14,
+          "exit_effect_requested_barrier": 14,
+          "barrier_effect_exit_disabled": 0,
+          "barrier_effect_exit_enabled": 0,
+          "interaction": 0
+        },
+        "barrier_committed_site_ticks": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": -9,
+          "barrier_effect_exit_disabled": 28,
+          "barrier_effect_exit_enabled": 19,
+          "interaction": -9
+        },
+        "barrier_food": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": -9,
+          "barrier_effect_exit_disabled": 28,
+          "barrier_effect_exit_enabled": 19,
+          "interaction": -9
+        },
+        "barrier_labor": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": -9,
+          "barrier_effect_exit_disabled": 28,
+          "barrier_effect_exit_enabled": 19,
+          "interaction": -9
+        }
+      }
+    },
+    {
+      "environment": "abundant",
+      "seed": 0,
+      "initial_regimes": [
+        "hereditary",
+        "resident_vote",
+        "neo_monarchy"
+      ],
+      "initial_state_sha256": "09a74e9ed69ee4949a517753611f227e324c1a09692d31730889644c33e43b4d",
+      "initial_rng_sha256": "73dba2ceca32fcc720b1329d1014a1ac8d66df4febd093d2138340de1c14f695",
+      "cells": {
+        "00": {
+          "surviving_initial_people": 17,
+          "initial_cohort_meals": 582,
+          "committed_person_moves": 0,
+          "barrier_committed_site_ticks": 0,
+          "barrier_food": 0,
+          "barrier_labor": 0
+        },
+        "10": {
+          "surviving_initial_people": 20,
+          "initial_cohort_meals": 586,
+          "committed_person_moves": 17,
+          "barrier_committed_site_ticks": 0,
+          "barrier_food": 0,
+          "barrier_labor": 0
+        },
+        "01": {
+          "surviving_initial_people": 21,
+          "initial_cohort_meals": 608,
+          "committed_person_moves": 0,
+          "barrier_committed_site_ticks": 27,
+          "barrier_food": 27,
+          "barrier_labor": 27
+        },
+        "11": {
+          "surviving_initial_people": 10,
+          "initial_cohort_meals": 499,
+          "committed_person_moves": 17,
+          "barrier_committed_site_ticks": 25,
+          "barrier_food": 25,
+          "barrier_labor": 25
+        }
+      },
+      "audit": {
+        "00": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 17,
+            "dead_initial_people": 13,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 330,
+            "initial_cohort_meals": 582,
+            "meals_per_initial_person_tick_exact": "97/60",
+            "meals_per_observed_initial_person_tick_exact": "97/55",
+            "survivor_selected_meals": 386,
+            "meals_per_survivor_selected_person_tick_exact": "193/102",
+            "entrant_meals": 341,
+            "entrant_observed_person_ticks": 206,
+            "living_entrants": 18
+          },
+          "rejection_counts": {},
+          "observation_sha256": "3afdb6bc5d752e4d26bf3274104d19639b5a1573afdca619e6813140882e9b2a",
+          "migration_food_cost": 0
+        },
+        "10": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 20,
+            "dead_initial_people": 10,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 331,
+            "initial_cohort_meals": 586,
+            "meals_per_initial_person_tick_exact": "293/180",
+            "meals_per_observed_initial_person_tick_exact": "586/331",
+            "survivor_selected_meals": 443,
+            "meals_per_survivor_selected_person_tick_exact": "443/240",
+            "entrant_meals": 251,
+            "entrant_observed_person_ticks": 160,
+            "living_entrants": 11
+          },
+          "rejection_counts": {
+            "admission:arrival_individual_liquidity": 9,
+            "admission:current_public_liquidity": 14,
+            "arrival_household_liquidity": 2,
+            "governance_unfunded": 117,
+            "moving_food": 582,
+            "no_strict_advantage": 125
+          },
+          "observation_sha256": "de48a42c6f699a2dd8a34b638fb71e23afc14834933caf2a4dee2e3eb00696b7",
+          "migration_food_cost": 15
+        },
+        "01": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 21,
+            "dead_initial_people": 9,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 341,
+            "initial_cohort_meals": 608,
+            "meals_per_initial_person_tick_exact": "76/45",
+            "meals_per_observed_initial_person_tick_exact": "608/341",
+            "survivor_selected_meals": 473,
+            "meals_per_survivor_selected_person_tick_exact": "473/252",
+            "entrant_meals": 285,
+            "entrant_observed_person_ticks": 181,
+            "living_entrants": 16
+          },
+          "rejection_counts": {},
+          "observation_sha256": "2dad4007202536da0b54ecad6c2147052c7913fe5de2a03392d2a150369086cf",
+          "migration_food_cost": 0
+        },
+        "11": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 10,
+            "dead_initial_people": 20,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 317,
+            "initial_cohort_meals": 499,
+            "meals_per_initial_person_tick_exact": "499/360",
+            "meals_per_observed_initial_person_tick_exact": "499/317",
+            "survivor_selected_meals": 212,
+            "meals_per_survivor_selected_person_tick_exact": "53/30",
+            "entrant_meals": 244,
+            "entrant_observed_person_ticks": 175,
+            "living_entrants": 6
+          },
+          "rejection_counts": {
+            "admission:arrival_individual_liquidity": 8,
+            "admission:current_public_liquidity": 3,
+            "funded_origin_exit_barrier": 664,
+            "governance_unfunded": 60,
+            "moving_food": 42,
+            "no_strict_advantage": 47
+          },
+          "observation_sha256": "a59072ddf455508e9f469a9f9a8704916ca1818cbdb6d60485647e56ab858a53",
+          "migration_food_cost": 15
+        }
+      },
+      "contrasts": {
+        "surviving_initial_people": {
+          "exit_effect_no_barrier": 3,
+          "exit_effect_requested_barrier": -11,
+          "barrier_effect_exit_disabled": 4,
+          "barrier_effect_exit_enabled": -10,
+          "interaction": -14
+        },
+        "initial_cohort_meals": {
+          "exit_effect_no_barrier": 4,
+          "exit_effect_requested_barrier": -109,
+          "barrier_effect_exit_disabled": 26,
+          "barrier_effect_exit_enabled": -87,
+          "interaction": -113
+        },
+        "committed_person_moves": {
+          "exit_effect_no_barrier": 17,
+          "exit_effect_requested_barrier": 17,
+          "barrier_effect_exit_disabled": 0,
+          "barrier_effect_exit_enabled": 0,
+          "interaction": 0
+        },
+        "barrier_committed_site_ticks": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": -2,
+          "barrier_effect_exit_disabled": 27,
+          "barrier_effect_exit_enabled": 25,
+          "interaction": -2
+        },
+        "barrier_food": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": -2,
+          "barrier_effect_exit_disabled": 27,
+          "barrier_effect_exit_enabled": 25,
+          "interaction": -2
+        },
+        "barrier_labor": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": -2,
+          "barrier_effect_exit_disabled": 27,
+          "barrier_effect_exit_enabled": 25,
+          "interaction": -2
+        }
+      }
+    },
+    {
+      "environment": "abundant",
+      "seed": 1,
+      "initial_regimes": [
+        "neo_monarchy",
+        "resident_vote",
+        "hereditary"
+      ],
+      "initial_state_sha256": "2d69a3726a51c4e667d0d0f5c03abf122caa16affc5b8fe046f1c913b1ba5448",
+      "initial_rng_sha256": "1cebfb554f95174f412f8d2ad7b326ad4c28f191a7d80b0c22b5886dc76f6635",
+      "cells": {
+        "00": {
+          "surviving_initial_people": 13,
+          "initial_cohort_meals": 527,
+          "committed_person_moves": 0,
+          "barrier_committed_site_ticks": 0,
+          "barrier_food": 0,
+          "barrier_labor": 0
+        },
+        "10": {
+          "surviving_initial_people": 13,
+          "initial_cohort_meals": 545,
+          "committed_person_moves": 13,
+          "barrier_committed_site_ticks": 0,
+          "barrier_food": 0,
+          "barrier_labor": 0
+        },
+        "01": {
+          "surviving_initial_people": 1,
+          "initial_cohort_meals": 386,
+          "committed_person_moves": 0,
+          "barrier_committed_site_ticks": 24,
+          "barrier_food": 24,
+          "barrier_labor": 24
+        },
+        "11": {
+          "surviving_initial_people": 11,
+          "initial_cohort_meals": 505,
+          "committed_person_moves": 13,
+          "barrier_committed_site_ticks": 29,
+          "barrier_food": 29,
+          "barrier_labor": 29
+        }
+      },
+      "audit": {
+        "00": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 13,
+            "dead_initial_people": 17,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 310,
+            "initial_cohort_meals": 527,
+            "meals_per_initial_person_tick_exact": "527/360",
+            "meals_per_observed_initial_person_tick_exact": "17/10",
+            "survivor_selected_meals": 292,
+            "meals_per_survivor_selected_person_tick_exact": "73/39",
+            "entrant_meals": 350,
+            "entrant_observed_person_ticks": 214,
+            "living_entrants": 14
+          },
+          "rejection_counts": {},
+          "observation_sha256": "da35df5fe41538425b5483339427a08fcdda3236d5ecf5b33ea45d58d5f1758e",
+          "migration_food_cost": 0
+        },
+        "10": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 13,
+            "dead_initial_people": 17,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 324,
+            "initial_cohort_meals": 545,
+            "meals_per_initial_person_tick_exact": "109/72",
+            "meals_per_observed_initial_person_tick_exact": "545/324",
+            "survivor_selected_meals": 288,
+            "meals_per_survivor_selected_person_tick_exact": "24/13",
+            "entrant_meals": 337,
+            "entrant_observed_person_ticks": 220,
+            "living_entrants": 10
+          },
+          "rejection_counts": {
+            "admission:arrival_individual_liquidity": 6,
+            "admission:current_public_liquidity": 54,
+            "arrival_household_liquidity": 2,
+            "governance_unfunded": 138,
+            "moving_food": 627,
+            "no_strict_advantage": 119
+          },
+          "observation_sha256": "ea2a88fd238a09f667c6b04768249d20995dd0dc8d1865df9ce767660ce662bb",
+          "migration_food_cost": 11
+        },
+        "01": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 1,
+            "dead_initial_people": 29,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 270,
+            "initial_cohort_meals": 386,
+            "meals_per_initial_person_tick_exact": "193/180",
+            "meals_per_observed_initial_person_tick_exact": "193/135",
+            "survivor_selected_meals": 22,
+            "meals_per_survivor_selected_person_tick_exact": "11/6",
+            "entrant_meals": 245,
+            "entrant_observed_person_ticks": 168,
+            "living_entrants": 8
+          },
+          "rejection_counts": {},
+          "observation_sha256": "dad4fa5e912f82af3cbc51ad98e10e431a6a771dbc2588d9ffffc694c14657c9",
+          "migration_food_cost": 0
+        },
+        "11": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 11,
+            "dead_initial_people": 19,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 305,
+            "initial_cohort_meals": 505,
+            "meals_per_initial_person_tick_exact": "101/72",
+            "meals_per_observed_initial_person_tick_exact": "101/61",
+            "survivor_selected_meals": 248,
+            "meals_per_survivor_selected_person_tick_exact": "62/33",
+            "entrant_meals": 381,
+            "entrant_observed_person_ticks": 233,
+            "living_entrants": 17
+          },
+          "rejection_counts": {
+            "admission:arrival_individual_liquidity": 5,
+            "admission:current_public_liquidity": 19,
+            "arrival_household_liquidity": 2,
+            "funded_origin_exit_barrier": 821,
+            "moving_food": 48,
+            "no_strict_advantage": 53
+          },
+          "observation_sha256": "65fbbbfdd42093af6484fe3217c9995995e915a83af3cd2259493fe77f465d3b",
+          "migration_food_cost": 11
+        }
+      },
+      "contrasts": {
+        "surviving_initial_people": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": 10,
+          "barrier_effect_exit_disabled": -12,
+          "barrier_effect_exit_enabled": -2,
+          "interaction": 10
+        },
+        "initial_cohort_meals": {
+          "exit_effect_no_barrier": 18,
+          "exit_effect_requested_barrier": 119,
+          "barrier_effect_exit_disabled": -141,
+          "barrier_effect_exit_enabled": -40,
+          "interaction": 101
+        },
+        "committed_person_moves": {
+          "exit_effect_no_barrier": 13,
+          "exit_effect_requested_barrier": 13,
+          "barrier_effect_exit_disabled": 0,
+          "barrier_effect_exit_enabled": 0,
+          "interaction": 0
+        },
+        "barrier_committed_site_ticks": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": 5,
+          "barrier_effect_exit_disabled": 24,
+          "barrier_effect_exit_enabled": 29,
+          "interaction": 5
+        },
+        "barrier_food": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": 5,
+          "barrier_effect_exit_disabled": 24,
+          "barrier_effect_exit_enabled": 29,
+          "interaction": 5
+        },
+        "barrier_labor": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": 5,
+          "barrier_effect_exit_disabled": 24,
+          "barrier_effect_exit_enabled": 29,
+          "interaction": 5
+        }
+      }
+    },
+    {
+      "environment": "abundant",
+      "seed": 1,
+      "initial_regimes": [
+        "neo_monarchy",
+        "hereditary",
+        "resident_vote"
+      ],
+      "initial_state_sha256": "41632f0d23c2d091f4682f930747e29cea2de37c14bebd8a9ba7ea25d3aa8888",
+      "initial_rng_sha256": "1cebfb554f95174f412f8d2ad7b326ad4c28f191a7d80b0c22b5886dc76f6635",
+      "cells": {
+        "00": {
+          "surviving_initial_people": 13,
+          "initial_cohort_meals": 508,
+          "committed_person_moves": 0,
+          "barrier_committed_site_ticks": 0,
+          "barrier_food": 0,
+          "barrier_labor": 0
+        },
+        "10": {
+          "surviving_initial_people": 15,
+          "initial_cohort_meals": 550,
+          "committed_person_moves": 31,
+          "barrier_committed_site_ticks": 0,
+          "barrier_food": 0,
+          "barrier_labor": 0
+        },
+        "01": {
+          "surviving_initial_people": 2,
+          "initial_cohort_meals": 420,
+          "committed_person_moves": 0,
+          "barrier_committed_site_ticks": 25,
+          "barrier_food": 25,
+          "barrier_labor": 25
+        },
+        "11": {
+          "surviving_initial_people": 15,
+          "initial_cohort_meals": 564,
+          "committed_person_moves": 16,
+          "barrier_committed_site_ticks": 26,
+          "barrier_food": 26,
+          "barrier_labor": 26
+        }
+      },
+      "audit": {
+        "00": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 13,
+            "dead_initial_people": 17,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 306,
+            "initial_cohort_meals": 508,
+            "meals_per_initial_person_tick_exact": "127/90",
+            "meals_per_observed_initial_person_tick_exact": "254/153",
+            "survivor_selected_meals": 291,
+            "meals_per_survivor_selected_person_tick_exact": "97/52",
+            "entrant_meals": 292,
+            "entrant_observed_person_ticks": 194,
+            "living_entrants": 12
+          },
+          "rejection_counts": {},
+          "observation_sha256": "3a8f3e811c8cdfbc60b1f6d5dd5b4b77fa6069528119533660c4e1095ff42b49",
+          "migration_food_cost": 0
+        },
+        "10": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 15,
+            "dead_initial_people": 15,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 320,
+            "initial_cohort_meals": 550,
+            "meals_per_initial_person_tick_exact": "55/36",
+            "meals_per_observed_initial_person_tick_exact": "55/32",
+            "survivor_selected_meals": 334,
+            "meals_per_survivor_selected_person_tick_exact": "167/90",
+            "entrant_meals": 277,
+            "entrant_observed_person_ticks": 174,
+            "living_entrants": 10
+          },
+          "rejection_counts": {
+            "admission:arrival_individual_liquidity": 5,
+            "admission:capacity": 3,
+            "admission:current_public_liquidity": 6,
+            "arrival_household_liquidity": 4,
+            "governance_unfunded": 269,
+            "moving_food": 479,
+            "no_strict_advantage": 80
+          },
+          "observation_sha256": "1445b3f297b62dcd5a659cdcd6e18397ce3d5b79ac633794689dad762bf15467",
+          "migration_food_cost": 27
+        },
+        "01": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 2,
+            "dead_initial_people": 28,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 282,
+            "initial_cohort_meals": 420,
+            "meals_per_initial_person_tick_exact": "7/6",
+            "meals_per_observed_initial_person_tick_exact": "70/47",
+            "survivor_selected_meals": 43,
+            "meals_per_survivor_selected_person_tick_exact": "43/24",
+            "entrant_meals": 275,
+            "entrant_observed_person_ticks": 178,
+            "living_entrants": 6
+          },
+          "rejection_counts": {},
+          "observation_sha256": "285fe1d941a62b97efcfc41de7d330c6bc2179d8cc569d88e705a4d7cd1d3bd8",
+          "migration_food_cost": 0
+        },
+        "11": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 15,
+            "dead_initial_people": 15,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 321,
+            "initial_cohort_meals": 564,
+            "meals_per_initial_person_tick_exact": "47/30",
+            "meals_per_observed_initial_person_tick_exact": "188/107",
+            "survivor_selected_meals": 348,
+            "meals_per_survivor_selected_person_tick_exact": "29/15",
+            "entrant_meals": 388,
+            "entrant_observed_person_ticks": 227,
+            "living_entrants": 19
+          },
+          "rejection_counts": {
+            "admission:arrival_individual_liquidity": 4,
+            "admission:current_public_liquidity": 6,
+            "arrival_household_liquidity": 2,
+            "funded_origin_exit_barrier": 856,
+            "governance_unfunded": 44,
+            "moving_food": 17,
+            "no_strict_advantage": 25
+          },
+          "observation_sha256": "c8fc99357650f7699a877fe552cf546d466899b0521ff3ba5f9f21e9e3e0c81f",
+          "migration_food_cost": 15
+        }
+      },
+      "contrasts": {
+        "surviving_initial_people": {
+          "exit_effect_no_barrier": 2,
+          "exit_effect_requested_barrier": 13,
+          "barrier_effect_exit_disabled": -11,
+          "barrier_effect_exit_enabled": 0,
+          "interaction": 11
+        },
+        "initial_cohort_meals": {
+          "exit_effect_no_barrier": 42,
+          "exit_effect_requested_barrier": 144,
+          "barrier_effect_exit_disabled": -88,
+          "barrier_effect_exit_enabled": 14,
+          "interaction": 102
+        },
+        "committed_person_moves": {
+          "exit_effect_no_barrier": 31,
+          "exit_effect_requested_barrier": 16,
+          "barrier_effect_exit_disabled": 0,
+          "barrier_effect_exit_enabled": -15,
+          "interaction": -15
+        },
+        "barrier_committed_site_ticks": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": 1,
+          "barrier_effect_exit_disabled": 25,
+          "barrier_effect_exit_enabled": 26,
+          "interaction": 1
+        },
+        "barrier_food": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": 1,
+          "barrier_effect_exit_disabled": 25,
+          "barrier_effect_exit_enabled": 26,
+          "interaction": 1
+        },
+        "barrier_labor": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": 1,
+          "barrier_effect_exit_disabled": 25,
+          "barrier_effect_exit_enabled": 26,
+          "interaction": 1
+        }
+      }
+    },
+    {
+      "environment": "abundant",
+      "seed": 1,
+      "initial_regimes": [
+        "resident_vote",
+        "neo_monarchy",
+        "hereditary"
+      ],
+      "initial_state_sha256": "ba28d6494742abb1d4d0b1376223efe33b0f890f48aac032d28b4aeb5df7266d",
+      "initial_rng_sha256": "1cebfb554f95174f412f8d2ad7b326ad4c28f191a7d80b0c22b5886dc76f6635",
+      "cells": {
+        "00": {
+          "surviving_initial_people": 15,
+          "initial_cohort_meals": 559,
+          "committed_person_moves": 0,
+          "barrier_committed_site_ticks": 0,
+          "barrier_food": 0,
+          "barrier_labor": 0
+        },
+        "10": {
+          "surviving_initial_people": 16,
+          "initial_cohort_meals": 516,
+          "committed_person_moves": 16,
+          "barrier_committed_site_ticks": 0,
+          "barrier_food": 0,
+          "barrier_labor": 0
+        },
+        "01": {
+          "surviving_initial_people": 8,
+          "initial_cohort_meals": 474,
+          "committed_person_moves": 0,
+          "barrier_committed_site_ticks": 25,
+          "barrier_food": 25,
+          "barrier_labor": 25
+        },
+        "11": {
+          "surviving_initial_people": 8,
+          "initial_cohort_meals": 474,
+          "committed_person_moves": 0,
+          "barrier_committed_site_ticks": 25,
+          "barrier_food": 25,
+          "barrier_labor": 25
+        }
+      },
+      "audit": {
+        "00": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 15,
+            "dead_initial_people": 15,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 319,
+            "initial_cohort_meals": 559,
+            "meals_per_initial_person_tick_exact": "559/360",
+            "meals_per_observed_initial_person_tick_exact": "559/319",
+            "survivor_selected_meals": 349,
+            "meals_per_survivor_selected_person_tick_exact": "349/180",
+            "entrant_meals": 346,
+            "entrant_observed_person_ticks": 231,
+            "living_entrants": 14
+          },
+          "rejection_counts": {},
+          "observation_sha256": "853b03d60d79ea9fabde0d38d1372cf1335a9394634dc0390842859aeacd8278",
+          "migration_food_cost": 0
+        },
+        "10": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 16,
+            "dead_initial_people": 14,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 314,
+            "initial_cohort_meals": 516,
+            "meals_per_initial_person_tick_exact": "43/30",
+            "meals_per_observed_initial_person_tick_exact": "258/157",
+            "survivor_selected_meals": 349,
+            "meals_per_survivor_selected_person_tick_exact": "349/192",
+            "entrant_meals": 212,
+            "entrant_observed_person_ticks": 152,
+            "living_entrants": 11
+          },
+          "rejection_counts": {
+            "admission:arrival_individual_liquidity": 7,
+            "admission:capacity": 7,
+            "admission:current_public_liquidity": 37,
+            "arrival_household_liquidity": 2,
+            "governance_unfunded": 80,
+            "moving_food": 488,
+            "no_strict_advantage": 174
+          },
+          "observation_sha256": "e934758ee755077d422b524d5a46889f7527e39303790fd2eab735e92cc7c45d",
+          "migration_food_cost": 11
+        },
+        "01": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 8,
+            "dead_initial_people": 22,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 302,
+            "initial_cohort_meals": 474,
+            "meals_per_initial_person_tick_exact": "79/60",
+            "meals_per_observed_initial_person_tick_exact": "237/151",
+            "survivor_selected_meals": 174,
+            "meals_per_survivor_selected_person_tick_exact": "29/16",
+            "entrant_meals": 296,
+            "entrant_observed_person_ticks": 203,
+            "living_entrants": 10
+          },
+          "rejection_counts": {},
+          "observation_sha256": "bc75f801783fb96cc78c6a02689584273cf3207f24f6de8730d359de420c1809",
+          "migration_food_cost": 0
+        },
+        "11": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 8,
+            "dead_initial_people": 22,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 302,
+            "initial_cohort_meals": 474,
+            "meals_per_initial_person_tick_exact": "79/60",
+            "meals_per_observed_initial_person_tick_exact": "237/151",
+            "survivor_selected_meals": 174,
+            "meals_per_survivor_selected_person_tick_exact": "29/16",
+            "entrant_meals": 296,
+            "entrant_observed_person_ticks": 203,
+            "living_entrants": 10
+          },
+          "rejection_counts": {
+            "admission:arrival_individual_liquidity": 9,
+            "admission:current_public_liquidity": 36,
+            "arrival_household_liquidity": 2,
+            "funded_origin_exit_barrier": 647,
+            "governance_unfunded": 76,
+            "moving_food": 54,
+            "no_strict_advantage": 61
+          },
+          "observation_sha256": "bc75f801783fb96cc78c6a02689584273cf3207f24f6de8730d359de420c1809",
+          "migration_food_cost": 0
+        }
+      },
+      "contrasts": {
+        "surviving_initial_people": {
+          "exit_effect_no_barrier": 1,
+          "exit_effect_requested_barrier": 0,
+          "barrier_effect_exit_disabled": -7,
+          "barrier_effect_exit_enabled": -8,
+          "interaction": -1
+        },
+        "initial_cohort_meals": {
+          "exit_effect_no_barrier": -43,
+          "exit_effect_requested_barrier": 0,
+          "barrier_effect_exit_disabled": -85,
+          "barrier_effect_exit_enabled": -42,
+          "interaction": 43
+        },
+        "committed_person_moves": {
+          "exit_effect_no_barrier": 16,
+          "exit_effect_requested_barrier": 0,
+          "barrier_effect_exit_disabled": 0,
+          "barrier_effect_exit_enabled": -16,
+          "interaction": -16
+        },
+        "barrier_committed_site_ticks": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": 0,
+          "barrier_effect_exit_disabled": 25,
+          "barrier_effect_exit_enabled": 25,
+          "interaction": 0
+        },
+        "barrier_food": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": 0,
+          "barrier_effect_exit_disabled": 25,
+          "barrier_effect_exit_enabled": 25,
+          "interaction": 0
+        },
+        "barrier_labor": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": 0,
+          "barrier_effect_exit_disabled": 25,
+          "barrier_effect_exit_enabled": 25,
+          "interaction": 0
+        }
+      }
+    },
+    {
+      "environment": "abundant",
+      "seed": 1,
+      "initial_regimes": [
+        "resident_vote",
+        "hereditary",
+        "neo_monarchy"
+      ],
+      "initial_state_sha256": "dd86ac3961b76a09fe349621479e52e2a20b0e872ac7baf8389103fabacdb11a",
+      "initial_rng_sha256": "1cebfb554f95174f412f8d2ad7b326ad4c28f191a7d80b0c22b5886dc76f6635",
+      "cells": {
+        "00": {
+          "surviving_initial_people": 16,
+          "initial_cohort_meals": 528,
+          "committed_person_moves": 0,
+          "barrier_committed_site_ticks": 0,
+          "barrier_food": 0,
+          "barrier_labor": 0
+        },
+        "10": {
+          "surviving_initial_people": 12,
+          "initial_cohort_meals": 520,
+          "committed_person_moves": 14,
+          "barrier_committed_site_ticks": 0,
+          "barrier_food": 0,
+          "barrier_labor": 0
+        },
+        "01": {
+          "surviving_initial_people": 5,
+          "initial_cohort_meals": 459,
+          "committed_person_moves": 0,
+          "barrier_committed_site_ticks": 25,
+          "barrier_food": 25,
+          "barrier_labor": 25
+        },
+        "11": {
+          "surviving_initial_people": 11,
+          "initial_cohort_meals": 489,
+          "committed_person_moves": 7,
+          "barrier_committed_site_ticks": 25,
+          "barrier_food": 25,
+          "barrier_labor": 25
+        }
+      },
+      "audit": {
+        "00": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 16,
+            "dead_initial_people": 14,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 306,
+            "initial_cohort_meals": 528,
+            "meals_per_initial_person_tick_exact": "22/15",
+            "meals_per_observed_initial_person_tick_exact": "88/51",
+            "survivor_selected_meals": 355,
+            "meals_per_survivor_selected_person_tick_exact": "355/192",
+            "entrant_meals": 335,
+            "entrant_observed_person_ticks": 203,
+            "living_entrants": 13
+          },
+          "rejection_counts": {},
+          "observation_sha256": "fc0dc6dd1e6539b854109360217cb962738960b47f66f52eae9c1a7bbe8ed59f",
+          "migration_food_cost": 0
+        },
+        "10": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 12,
+            "dead_initial_people": 18,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 319,
+            "initial_cohort_meals": 520,
+            "meals_per_initial_person_tick_exact": "13/9",
+            "meals_per_observed_initial_person_tick_exact": "520/319",
+            "survivor_selected_meals": 255,
+            "meals_per_survivor_selected_person_tick_exact": "85/48",
+            "entrant_meals": 249,
+            "entrant_observed_person_ticks": 165,
+            "living_entrants": 9
+          },
+          "rejection_counts": {
+            "admission:arrival_individual_liquidity": 11,
+            "admission:capacity": 10,
+            "admission:current_public_liquidity": 46,
+            "arrival_household_liquidity": 3,
+            "governance_unfunded": 244,
+            "moving_food": 410,
+            "no_strict_advantage": 120
+          },
+          "observation_sha256": "af122969ba1cd917fceaa536ac7064c3ef7ad12a009cc6adf725f93ddc1a32e9",
+          "migration_food_cost": 10
+        },
+        "01": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 5,
+            "dead_initial_people": 25,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 294,
+            "initial_cohort_meals": 459,
+            "meals_per_initial_person_tick_exact": "51/40",
+            "meals_per_observed_initial_person_tick_exact": "153/98",
+            "survivor_selected_meals": 117,
+            "meals_per_survivor_selected_person_tick_exact": "39/20",
+            "entrant_meals": 291,
+            "entrant_observed_person_ticks": 209,
+            "living_entrants": 6
+          },
+          "rejection_counts": {},
+          "observation_sha256": "20123bd2bba9a30ec21d53fc3f703fc3a1445d51b56a4091a764219d940bddf5",
+          "migration_food_cost": 0
+        },
+        "11": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 11,
+            "dead_initial_people": 19,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 309,
+            "initial_cohort_meals": 489,
+            "meals_per_initial_person_tick_exact": "163/120",
+            "meals_per_observed_initial_person_tick_exact": "163/103",
+            "survivor_selected_meals": 234,
+            "meals_per_survivor_selected_person_tick_exact": "39/22",
+            "entrant_meals": 244,
+            "entrant_observed_person_ticks": 186,
+            "living_entrants": 4
+          },
+          "rejection_counts": {
+            "admission:arrival_individual_liquidity": 5,
+            "admission:current_public_liquidity": 17,
+            "funded_origin_exit_barrier": 662,
+            "governance_unfunded": 87,
+            "moving_food": 37,
+            "no_strict_advantage": 30
+          },
+          "observation_sha256": "4e6d87354433ff884e745d6ae99b8ff2a5ff6767071f7c8039b0ffa4c39d0fd0",
+          "migration_food_cost": 6
+        }
+      },
+      "contrasts": {
+        "surviving_initial_people": {
+          "exit_effect_no_barrier": -4,
+          "exit_effect_requested_barrier": 6,
+          "barrier_effect_exit_disabled": -11,
+          "barrier_effect_exit_enabled": -1,
+          "interaction": 10
+        },
+        "initial_cohort_meals": {
+          "exit_effect_no_barrier": -8,
+          "exit_effect_requested_barrier": 30,
+          "barrier_effect_exit_disabled": -69,
+          "barrier_effect_exit_enabled": -31,
+          "interaction": 38
+        },
+        "committed_person_moves": {
+          "exit_effect_no_barrier": 14,
+          "exit_effect_requested_barrier": 7,
+          "barrier_effect_exit_disabled": 0,
+          "barrier_effect_exit_enabled": -7,
+          "interaction": -7
+        },
+        "barrier_committed_site_ticks": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": 0,
+          "barrier_effect_exit_disabled": 25,
+          "barrier_effect_exit_enabled": 25,
+          "interaction": 0
+        },
+        "barrier_food": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": 0,
+          "barrier_effect_exit_disabled": 25,
+          "barrier_effect_exit_enabled": 25,
+          "interaction": 0
+        },
+        "barrier_labor": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": 0,
+          "barrier_effect_exit_disabled": 25,
+          "barrier_effect_exit_enabled": 25,
+          "interaction": 0
+        }
+      }
+    },
+    {
+      "environment": "abundant",
+      "seed": 1,
+      "initial_regimes": [
+        "hereditary",
+        "neo_monarchy",
+        "resident_vote"
+      ],
+      "initial_state_sha256": "634249b0eb9c43e44c945943a55e788c9f40d01a93fac59a318f140171e6c5cc",
+      "initial_rng_sha256": "1cebfb554f95174f412f8d2ad7b326ad4c28f191a7d80b0c22b5886dc76f6635",
+      "cells": {
+        "00": {
+          "surviving_initial_people": 12,
+          "initial_cohort_meals": 505,
+          "committed_person_moves": 0,
+          "barrier_committed_site_ticks": 0,
+          "barrier_food": 0,
+          "barrier_labor": 0
+        },
+        "10": {
+          "surviving_initial_people": 19,
+          "initial_cohort_meals": 558,
+          "committed_person_moves": 13,
+          "barrier_committed_site_ticks": 0,
+          "barrier_food": 0,
+          "barrier_labor": 0
+        },
+        "01": {
+          "surviving_initial_people": 8,
+          "initial_cohort_meals": 444,
+          "committed_person_moves": 0,
+          "barrier_committed_site_ticks": 26,
+          "barrier_food": 26,
+          "barrier_labor": 26
+        },
+        "11": {
+          "surviving_initial_people": 6,
+          "initial_cohort_meals": 445,
+          "committed_person_moves": 14,
+          "barrier_committed_site_ticks": 23,
+          "barrier_food": 23,
+          "barrier_labor": 23
+        }
+      },
+      "audit": {
+        "00": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 12,
+            "dead_initial_people": 18,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 299,
+            "initial_cohort_meals": 505,
+            "meals_per_initial_person_tick_exact": "101/72",
+            "meals_per_observed_initial_person_tick_exact": "505/299",
+            "survivor_selected_meals": 277,
+            "meals_per_survivor_selected_person_tick_exact": "277/144",
+            "entrant_meals": 306,
+            "entrant_observed_person_ticks": 194,
+            "living_entrants": 13
+          },
+          "rejection_counts": {},
+          "observation_sha256": "f21fefd9e25e4ce012fd822639ac823642388b33161491f9fd189823e95dc81f",
+          "migration_food_cost": 0
+        },
+        "10": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 19,
+            "dead_initial_people": 11,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 323,
+            "initial_cohort_meals": 558,
+            "meals_per_initial_person_tick_exact": "31/20",
+            "meals_per_observed_initial_person_tick_exact": "558/323",
+            "survivor_selected_meals": 416,
+            "meals_per_survivor_selected_person_tick_exact": "104/57",
+            "entrant_meals": 311,
+            "entrant_observed_person_ticks": 190,
+            "living_entrants": 11
+          },
+          "rejection_counts": {
+            "admission:arrival_individual_liquidity": 9,
+            "admission:capacity": 9,
+            "admission:current_public_liquidity": 26,
+            "arrival_household_liquidity": 4,
+            "governance_unfunded": 142,
+            "moving_food": 583,
+            "no_strict_advantage": 133
+          },
+          "observation_sha256": "1c736ddade75a653bdf8a8d473221ccfc29256e6233a9176a3cfd3b27c7481df",
+          "migration_food_cost": 12
+        },
+        "01": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 8,
+            "dead_initial_people": 22,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 278,
+            "initial_cohort_meals": 444,
+            "meals_per_initial_person_tick_exact": "37/30",
+            "meals_per_observed_initial_person_tick_exact": "222/139",
+            "survivor_selected_meals": 176,
+            "meals_per_survivor_selected_person_tick_exact": "11/6",
+            "entrant_meals": 350,
+            "entrant_observed_person_ticks": 221,
+            "living_entrants": 13
+          },
+          "rejection_counts": {},
+          "observation_sha256": "af93d19656eb931f7b4efc02a78eb3283d5ccf3856a760b2e2c83820a92c8008",
+          "migration_food_cost": 0
+        },
+        "11": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 6,
+            "dead_initial_people": 24,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 287,
+            "initial_cohort_meals": 445,
+            "meals_per_initial_person_tick_exact": "89/72",
+            "meals_per_observed_initial_person_tick_exact": "445/287",
+            "survivor_selected_meals": 138,
+            "meals_per_survivor_selected_person_tick_exact": "23/12",
+            "entrant_meals": 212,
+            "entrant_observed_person_ticks": 169,
+            "living_entrants": 6
+          },
+          "rejection_counts": {
+            "admission:arrival_individual_liquidity": 8,
+            "admission:capacity": 3,
+            "admission:current_public_liquidity": 9,
+            "funded_origin_exit_barrier": 648,
+            "governance_unfunded": 39,
+            "moving_food": 7,
+            "no_strict_advantage": 32
+          },
+          "observation_sha256": "08e8965d4e11f5ff44cb644c2b9c6996fec5caad2b470f86fd6eba50638347e1",
+          "migration_food_cost": 13
+        }
+      },
+      "contrasts": {
+        "surviving_initial_people": {
+          "exit_effect_no_barrier": 7,
+          "exit_effect_requested_barrier": -2,
+          "barrier_effect_exit_disabled": -4,
+          "barrier_effect_exit_enabled": -13,
+          "interaction": -9
+        },
+        "initial_cohort_meals": {
+          "exit_effect_no_barrier": 53,
+          "exit_effect_requested_barrier": 1,
+          "barrier_effect_exit_disabled": -61,
+          "barrier_effect_exit_enabled": -113,
+          "interaction": -52
+        },
+        "committed_person_moves": {
+          "exit_effect_no_barrier": 13,
+          "exit_effect_requested_barrier": 14,
+          "barrier_effect_exit_disabled": 0,
+          "barrier_effect_exit_enabled": 1,
+          "interaction": 1
+        },
+        "barrier_committed_site_ticks": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": -3,
+          "barrier_effect_exit_disabled": 26,
+          "barrier_effect_exit_enabled": 23,
+          "interaction": -3
+        },
+        "barrier_food": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": -3,
+          "barrier_effect_exit_disabled": 26,
+          "barrier_effect_exit_enabled": 23,
+          "interaction": -3
+        },
+        "barrier_labor": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": -3,
+          "barrier_effect_exit_disabled": 26,
+          "barrier_effect_exit_enabled": 23,
+          "interaction": -3
+        }
+      }
+    },
+    {
+      "environment": "abundant",
+      "seed": 1,
+      "initial_regimes": [
+        "hereditary",
+        "resident_vote",
+        "neo_monarchy"
+      ],
+      "initial_state_sha256": "aa6334bf517545cc8dab4633c11fca3e44128bc2e869c6fcbf8488bec7a3e680",
+      "initial_rng_sha256": "1cebfb554f95174f412f8d2ad7b326ad4c28f191a7d80b0c22b5886dc76f6635",
+      "cells": {
+        "00": {
+          "surviving_initial_people": 9,
+          "initial_cohort_meals": 506,
+          "committed_person_moves": 0,
+          "barrier_committed_site_ticks": 0,
+          "barrier_food": 0,
+          "barrier_labor": 0
+        },
+        "10": {
+          "surviving_initial_people": 12,
+          "initial_cohort_meals": 525,
+          "committed_person_moves": 12,
+          "barrier_committed_site_ticks": 0,
+          "barrier_food": 0,
+          "barrier_labor": 0
+        },
+        "01": {
+          "surviving_initial_people": 8,
+          "initial_cohort_meals": 448,
+          "committed_person_moves": 0,
+          "barrier_committed_site_ticks": 26,
+          "barrier_food": 26,
+          "barrier_labor": 26
+        },
+        "11": {
+          "surviving_initial_people": 16,
+          "initial_cohort_meals": 541,
+          "committed_person_moves": 7,
+          "barrier_committed_site_ticks": 26,
+          "barrier_food": 26,
+          "barrier_labor": 26
+        }
+      },
+      "audit": {
+        "00": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 9,
+            "dead_initial_people": 21,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 310,
+            "initial_cohort_meals": 506,
+            "meals_per_initial_person_tick_exact": "253/180",
+            "meals_per_observed_initial_person_tick_exact": "253/155",
+            "survivor_selected_meals": 200,
+            "meals_per_survivor_selected_person_tick_exact": "50/27",
+            "entrant_meals": 335,
+            "entrant_observed_person_ticks": 217,
+            "living_entrants": 11
+          },
+          "rejection_counts": {},
+          "observation_sha256": "cf04127b57cdd6cc73fc537b02828b960d6ed64717827c338f70f135469b19d8",
+          "migration_food_cost": 0
+        },
+        "10": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 12,
+            "dead_initial_people": 18,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 315,
+            "initial_cohort_meals": 525,
+            "meals_per_initial_person_tick_exact": "35/24",
+            "meals_per_observed_initial_person_tick_exact": "5/3",
+            "survivor_selected_meals": 259,
+            "meals_per_survivor_selected_person_tick_exact": "259/144",
+            "entrant_meals": 307,
+            "entrant_observed_person_ticks": 197,
+            "living_entrants": 11
+          },
+          "rejection_counts": {
+            "admission:arrival_individual_liquidity": 8,
+            "admission:capacity": 5,
+            "admission:current_public_liquidity": 43,
+            "arrival_household_liquidity": 2,
+            "governance_unfunded": 143,
+            "moving_food": 549,
+            "no_strict_advantage": 144
+          },
+          "observation_sha256": "2c9751b8420b1482c60bf40fbef5e8dd751c7c6523779c80802e400b991ecfb2",
+          "migration_food_cost": 10
+        },
+        "01": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 8,
+            "dead_initial_people": 22,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 291,
+            "initial_cohort_meals": 448,
+            "meals_per_initial_person_tick_exact": "56/45",
+            "meals_per_observed_initial_person_tick_exact": "448/291",
+            "survivor_selected_meals": 170,
+            "meals_per_survivor_selected_person_tick_exact": "85/48",
+            "entrant_meals": 235,
+            "entrant_observed_person_ticks": 169,
+            "living_entrants": 5
+          },
+          "rejection_counts": {},
+          "observation_sha256": "d4addeac1a8cfb4514c85ff5b6426d90ccbb1b12948a4950f43287a2ebaa42ea",
+          "migration_food_cost": 0
+        },
+        "11": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 16,
+            "dead_initial_people": 14,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 325,
+            "initial_cohort_meals": 541,
+            "meals_per_initial_person_tick_exact": "541/360",
+            "meals_per_observed_initial_person_tick_exact": "541/325",
+            "survivor_selected_meals": 347,
+            "meals_per_survivor_selected_person_tick_exact": "347/192",
+            "entrant_meals": 265,
+            "entrant_observed_person_ticks": 181,
+            "living_entrants": 7
+          },
+          "rejection_counts": {
+            "admission:arrival_individual_liquidity": 3,
+            "admission:current_public_liquidity": 17,
+            "funded_origin_exit_barrier": 752,
+            "governance_unfunded": 50,
+            "moving_food": 29,
+            "no_strict_advantage": 40
+          },
+          "observation_sha256": "4cc1d92575cffd5e8835c0b6420c506a10fc0b8183d37d07daa89d9944b272e9",
+          "migration_food_cost": 7
+        }
+      },
+      "contrasts": {
+        "surviving_initial_people": {
+          "exit_effect_no_barrier": 3,
+          "exit_effect_requested_barrier": 8,
+          "barrier_effect_exit_disabled": -1,
+          "barrier_effect_exit_enabled": 4,
+          "interaction": 5
+        },
+        "initial_cohort_meals": {
+          "exit_effect_no_barrier": 19,
+          "exit_effect_requested_barrier": 93,
+          "barrier_effect_exit_disabled": -58,
+          "barrier_effect_exit_enabled": 16,
+          "interaction": 74
+        },
+        "committed_person_moves": {
+          "exit_effect_no_barrier": 12,
+          "exit_effect_requested_barrier": 7,
+          "barrier_effect_exit_disabled": 0,
+          "barrier_effect_exit_enabled": -5,
+          "interaction": -5
+        },
+        "barrier_committed_site_ticks": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": 0,
+          "barrier_effect_exit_disabled": 26,
+          "barrier_effect_exit_enabled": 26,
+          "interaction": 0
+        },
+        "barrier_food": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": 0,
+          "barrier_effect_exit_disabled": 26,
+          "barrier_effect_exit_enabled": 26,
+          "interaction": 0
+        },
+        "barrier_labor": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": 0,
+          "barrier_effect_exit_disabled": 26,
+          "barrier_effect_exit_enabled": 26,
+          "interaction": 0
+        }
+      }
+    },
+    {
+      "environment": "constrained",
+      "seed": 0,
+      "initial_regimes": [
+        "neo_monarchy",
+        "resident_vote",
+        "hereditary"
+      ],
+      "initial_state_sha256": "e53387da252201112c3004eb3ea50b5accee7fef516ed8385886fa16dbee54c6",
+      "initial_rng_sha256": "73dba2ceca32fcc720b1329d1014a1ac8d66df4febd093d2138340de1c14f695",
+      "cells": {
+        "00": {
+          "surviving_initial_people": 0,
+          "initial_cohort_meals": 387,
+          "committed_person_moves": 0,
+          "barrier_committed_site_ticks": 0,
+          "barrier_food": 0,
+          "barrier_labor": 0
+        },
+        "10": {
+          "surviving_initial_people": 2,
+          "initial_cohort_meals": 362,
+          "committed_person_moves": 20,
+          "barrier_committed_site_ticks": 0,
+          "barrier_food": 0,
+          "barrier_labor": 0
+        },
+        "01": {
+          "surviving_initial_people": 1,
+          "initial_cohort_meals": 387,
+          "committed_person_moves": 0,
+          "barrier_committed_site_ticks": 20,
+          "barrier_food": 20,
+          "barrier_labor": 20
+        },
+        "11": {
+          "surviving_initial_people": 1,
+          "initial_cohort_meals": 344,
+          "committed_person_moves": 20,
+          "barrier_committed_site_ticks": 18,
+          "barrier_food": 18,
+          "barrier_labor": 18
+        }
+      },
+      "audit": {
+        "00": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 0,
+            "dead_initial_people": 30,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 281,
+            "initial_cohort_meals": 387,
+            "meals_per_initial_person_tick_exact": "43/40",
+            "meals_per_observed_initial_person_tick_exact": "387/281",
+            "survivor_selected_meals": 0,
+            "meals_per_survivor_selected_person_tick_exact": null,
+            "entrant_meals": 152,
+            "entrant_observed_person_ticks": 148,
+            "living_entrants": 0
+          },
+          "rejection_counts": {},
+          "observation_sha256": "d31e67ba708737421a3c97d458c7a90bcf88d5b59ac9f11e6291851ccedc6dd8",
+          "migration_food_cost": 0
+        },
+        "10": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 2,
+            "dead_initial_people": 28,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 266,
+            "initial_cohort_meals": 362,
+            "meals_per_initial_person_tick_exact": "181/180",
+            "meals_per_observed_initial_person_tick_exact": "181/133",
+            "survivor_selected_meals": 36,
+            "meals_per_survivor_selected_person_tick_exact": "3/2",
+            "entrant_meals": 137,
+            "entrant_observed_person_ticks": 122,
+            "living_entrants": 3
+          },
+          "rejection_counts": {
+            "admission:arrival_individual_liquidity": 9,
+            "admission:capacity": 8,
+            "admission:current_public_liquidity": 17,
+            "governance_unfunded": 103,
+            "moving_food": 340,
+            "no_strict_advantage": 136
+          },
+          "observation_sha256": "cb7ccdf6870aef45982b3f16ec4f50855ee4d211ba8067b84beca398d2afa213",
+          "migration_food_cost": 15
+        },
+        "01": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 1,
+            "dead_initial_people": 29,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 277,
+            "initial_cohort_meals": 387,
+            "meals_per_initial_person_tick_exact": "43/40",
+            "meals_per_observed_initial_person_tick_exact": "387/277",
+            "survivor_selected_meals": 16,
+            "meals_per_survivor_selected_person_tick_exact": "4/3",
+            "entrant_meals": 166,
+            "entrant_observed_person_ticks": 150,
+            "living_entrants": 0
+          },
+          "rejection_counts": {},
+          "observation_sha256": "346d6f401ac802d5056262543261a63b7c1c6f275995b129f3627cf38577dd3c",
+          "migration_food_cost": 0
+        },
+        "11": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 1,
+            "dead_initial_people": 29,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 254,
+            "initial_cohort_meals": 344,
+            "meals_per_initial_person_tick_exact": "43/45",
+            "meals_per_observed_initial_person_tick_exact": "172/127",
+            "survivor_selected_meals": 20,
+            "meals_per_survivor_selected_person_tick_exact": "5/3",
+            "entrant_meals": 107,
+            "entrant_observed_person_ticks": 109,
+            "living_entrants": 0
+          },
+          "rejection_counts": {
+            "admission:arrival_individual_liquidity": 9,
+            "admission:capacity": 3,
+            "admission:current_public_liquidity": 6,
+            "arrival_household_liquidity": 2,
+            "funded_origin_exit_barrier": 473,
+            "governance_unfunded": 20,
+            "moving_food": 10,
+            "no_strict_advantage": 36
+          },
+          "observation_sha256": "161fa4bb24a007705039139861da86819fbc38efab0d0175f361995ae24c374b",
+          "migration_food_cost": 15
+        }
+      },
+      "contrasts": {
+        "surviving_initial_people": {
+          "exit_effect_no_barrier": 2,
+          "exit_effect_requested_barrier": 0,
+          "barrier_effect_exit_disabled": 1,
+          "barrier_effect_exit_enabled": -1,
+          "interaction": -2
+        },
+        "initial_cohort_meals": {
+          "exit_effect_no_barrier": -25,
+          "exit_effect_requested_barrier": -43,
+          "barrier_effect_exit_disabled": 0,
+          "barrier_effect_exit_enabled": -18,
+          "interaction": -18
+        },
+        "committed_person_moves": {
+          "exit_effect_no_barrier": 20,
+          "exit_effect_requested_barrier": 20,
+          "barrier_effect_exit_disabled": 0,
+          "barrier_effect_exit_enabled": 0,
+          "interaction": 0
+        },
+        "barrier_committed_site_ticks": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": -2,
+          "barrier_effect_exit_disabled": 20,
+          "barrier_effect_exit_enabled": 18,
+          "interaction": -2
+        },
+        "barrier_food": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": -2,
+          "barrier_effect_exit_disabled": 20,
+          "barrier_effect_exit_enabled": 18,
+          "interaction": -2
+        },
+        "barrier_labor": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": -2,
+          "barrier_effect_exit_disabled": 20,
+          "barrier_effect_exit_enabled": 18,
+          "interaction": -2
+        }
+      }
+    },
+    {
+      "environment": "constrained",
+      "seed": 0,
+      "initial_regimes": [
+        "neo_monarchy",
+        "hereditary",
+        "resident_vote"
+      ],
+      "initial_state_sha256": "b02bbc82bfcad5136bb3eb6ef28c3fc377f2bfd7c47e57741a1ff8e1b02ee399",
+      "initial_rng_sha256": "73dba2ceca32fcc720b1329d1014a1ac8d66df4febd093d2138340de1c14f695",
+      "cells": {
+        "00": {
+          "surviving_initial_people": 2,
+          "initial_cohort_meals": 396,
+          "committed_person_moves": 0,
+          "barrier_committed_site_ticks": 0,
+          "barrier_food": 0,
+          "barrier_labor": 0
+        },
+        "10": {
+          "surviving_initial_people": 1,
+          "initial_cohort_meals": 376,
+          "committed_person_moves": 13,
+          "barrier_committed_site_ticks": 0,
+          "barrier_food": 0,
+          "barrier_labor": 0
+        },
+        "01": {
+          "surviving_initial_people": 1,
+          "initial_cohort_meals": 411,
+          "committed_person_moves": 0,
+          "barrier_committed_site_ticks": 22,
+          "barrier_food": 22,
+          "barrier_labor": 22
+        },
+        "11": {
+          "surviving_initial_people": 1,
+          "initial_cohort_meals": 375,
+          "committed_person_moves": 9,
+          "barrier_committed_site_ticks": 17,
+          "barrier_food": 17,
+          "barrier_labor": 17
+        }
+      },
+      "audit": {
+        "00": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 2,
+            "dead_initial_people": 28,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 282,
+            "initial_cohort_meals": 396,
+            "meals_per_initial_person_tick_exact": "11/10",
+            "meals_per_observed_initial_person_tick_exact": "66/47",
+            "survivor_selected_meals": 42,
+            "meals_per_survivor_selected_person_tick_exact": "7/4",
+            "entrant_meals": 124,
+            "entrant_observed_person_ticks": 113,
+            "living_entrants": 0
+          },
+          "rejection_counts": {},
+          "observation_sha256": "0dc74f80d446bc3e40e2b83feceef0d3a40cadd159ec8418681cd0136dc53c85",
+          "migration_food_cost": 0
+        },
+        "10": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 1,
+            "dead_initial_people": 29,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 276,
+            "initial_cohort_meals": 376,
+            "meals_per_initial_person_tick_exact": "47/45",
+            "meals_per_observed_initial_person_tick_exact": "94/69",
+            "survivor_selected_meals": 18,
+            "meals_per_survivor_selected_person_tick_exact": "3/2",
+            "entrant_meals": 109,
+            "entrant_observed_person_ticks": 114,
+            "living_entrants": 0
+          },
+          "rejection_counts": {
+            "admission:arrival_individual_liquidity": 6,
+            "admission:current_public_liquidity": 42,
+            "arrival_household_liquidity": 2,
+            "governance_unfunded": 56,
+            "moving_food": 390,
+            "no_strict_advantage": 133
+          },
+          "observation_sha256": "68fdb13703b3259c82702f10a6587905cae5b03b787183e53a94484e4ee89ed1",
+          "migration_food_cost": 10
+        },
+        "01": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 1,
+            "dead_initial_people": 29,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 289,
+            "initial_cohort_meals": 411,
+            "meals_per_initial_person_tick_exact": "137/120",
+            "meals_per_observed_initial_person_tick_exact": "411/289",
+            "survivor_selected_meals": 24,
+            "meals_per_survivor_selected_person_tick_exact": "2",
+            "entrant_meals": 120,
+            "entrant_observed_person_ticks": 109,
+            "living_entrants": 0
+          },
+          "rejection_counts": {},
+          "observation_sha256": "064c2452dda5e96b2a8db4e31460ded0a27b691e0b416a2211c9f2634ced37bb",
+          "migration_food_cost": 0
+        },
+        "11": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 1,
+            "dead_initial_people": 29,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 273,
+            "initial_cohort_meals": 375,
+            "meals_per_initial_person_tick_exact": "25/24",
+            "meals_per_observed_initial_person_tick_exact": "125/91",
+            "survivor_selected_meals": 19,
+            "meals_per_survivor_selected_person_tick_exact": "19/12",
+            "entrant_meals": 104,
+            "entrant_observed_person_ticks": 104,
+            "living_entrants": 1
+          },
+          "rejection_counts": {
+            "admission:arrival_individual_liquidity": 6,
+            "admission:current_public_liquidity": 20,
+            "funded_origin_exit_barrier": 424,
+            "governance_unfunded": 70,
+            "moving_food": 66,
+            "no_strict_advantage": 33
+          },
+          "observation_sha256": "fb0dced3d48928fe83b58ae66c635b402eaf9408ea43c69797d1c7a5f6d2d2f4",
+          "migration_food_cost": 7
+        }
+      },
+      "contrasts": {
+        "surviving_initial_people": {
+          "exit_effect_no_barrier": -1,
+          "exit_effect_requested_barrier": 0,
+          "barrier_effect_exit_disabled": -1,
+          "barrier_effect_exit_enabled": 0,
+          "interaction": 1
+        },
+        "initial_cohort_meals": {
+          "exit_effect_no_barrier": -20,
+          "exit_effect_requested_barrier": -36,
+          "barrier_effect_exit_disabled": 15,
+          "barrier_effect_exit_enabled": -1,
+          "interaction": -16
+        },
+        "committed_person_moves": {
+          "exit_effect_no_barrier": 13,
+          "exit_effect_requested_barrier": 9,
+          "barrier_effect_exit_disabled": 0,
+          "barrier_effect_exit_enabled": -4,
+          "interaction": -4
+        },
+        "barrier_committed_site_ticks": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": -5,
+          "barrier_effect_exit_disabled": 22,
+          "barrier_effect_exit_enabled": 17,
+          "interaction": -5
+        },
+        "barrier_food": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": -5,
+          "barrier_effect_exit_disabled": 22,
+          "barrier_effect_exit_enabled": 17,
+          "interaction": -5
+        },
+        "barrier_labor": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": -5,
+          "barrier_effect_exit_disabled": 22,
+          "barrier_effect_exit_enabled": 17,
+          "interaction": -5
+        }
+      }
+    },
+    {
+      "environment": "constrained",
+      "seed": 0,
+      "initial_regimes": [
+        "resident_vote",
+        "neo_monarchy",
+        "hereditary"
+      ],
+      "initial_state_sha256": "58523f9f903e4e75f8995ad68ce5e40b3d97068985b31c2bfaae2d4709188402",
+      "initial_rng_sha256": "73dba2ceca32fcc720b1329d1014a1ac8d66df4febd093d2138340de1c14f695",
+      "cells": {
+        "00": {
+          "surviving_initial_people": 1,
+          "initial_cohort_meals": 375,
+          "committed_person_moves": 0,
+          "barrier_committed_site_ticks": 0,
+          "barrier_food": 0,
+          "barrier_labor": 0
+        },
+        "10": {
+          "surviving_initial_people": 2,
+          "initial_cohort_meals": 355,
+          "committed_person_moves": 17,
+          "barrier_committed_site_ticks": 0,
+          "barrier_food": 0,
+          "barrier_labor": 0
+        },
+        "01": {
+          "surviving_initial_people": 0,
+          "initial_cohort_meals": 369,
+          "committed_person_moves": 0,
+          "barrier_committed_site_ticks": 18,
+          "barrier_food": 18,
+          "barrier_labor": 18
+        },
+        "11": {
+          "surviving_initial_people": 2,
+          "initial_cohort_meals": 352,
+          "committed_person_moves": 16,
+          "barrier_committed_site_ticks": 18,
+          "barrier_food": 18,
+          "barrier_labor": 18
+        }
+      },
+      "audit": {
+        "00": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 1,
+            "dead_initial_people": 29,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 275,
+            "initial_cohort_meals": 375,
+            "meals_per_initial_person_tick_exact": "25/24",
+            "meals_per_observed_initial_person_tick_exact": "15/11",
+            "survivor_selected_meals": 22,
+            "meals_per_survivor_selected_person_tick_exact": "11/6",
+            "entrant_meals": 147,
+            "entrant_observed_person_ticks": 150,
+            "living_entrants": 0
+          },
+          "rejection_counts": {},
+          "observation_sha256": "109a547aa7a0ec6743445b3f7a36090fe944d0ed193f8c0dfcb9b73799440d8f",
+          "migration_food_cost": 0
+        },
+        "10": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 2,
+            "dead_initial_people": 28,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 269,
+            "initial_cohort_meals": 355,
+            "meals_per_initial_person_tick_exact": "71/72",
+            "meals_per_observed_initial_person_tick_exact": "355/269",
+            "survivor_selected_meals": 39,
+            "meals_per_survivor_selected_person_tick_exact": "13/8",
+            "entrant_meals": 133,
+            "entrant_observed_person_ticks": 113,
+            "living_entrants": 3
+          },
+          "rejection_counts": {
+            "admission:arrival_individual_liquidity": 14,
+            "admission:capacity": 3,
+            "admission:current_public_liquidity": 11,
+            "governance_unfunded": 255,
+            "moving_food": 236,
+            "no_strict_advantage": 93
+          },
+          "observation_sha256": "37a6192e57a7c88b1d077b8576d55463f795f2a227bc10914a81b8c02ac1087a",
+          "migration_food_cost": 15
+        },
+        "01": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 0,
+            "dead_initial_people": 30,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 264,
+            "initial_cohort_meals": 369,
+            "meals_per_initial_person_tick_exact": "41/40",
+            "meals_per_observed_initial_person_tick_exact": "123/88",
+            "survivor_selected_meals": 0,
+            "meals_per_survivor_selected_person_tick_exact": null,
+            "entrant_meals": 159,
+            "entrant_observed_person_ticks": 153,
+            "living_entrants": 0
+          },
+          "rejection_counts": {},
+          "observation_sha256": "92efbbd154844fc002683b299d0435441a17de1012dd6ea3eaef62629133153d",
+          "migration_food_cost": 0
+        },
+        "11": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 2,
+            "dead_initial_people": 28,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 263,
+            "initial_cohort_meals": 352,
+            "meals_per_initial_person_tick_exact": "44/45",
+            "meals_per_observed_initial_person_tick_exact": "352/263",
+            "survivor_selected_meals": 40,
+            "meals_per_survivor_selected_person_tick_exact": "5/3",
+            "entrant_meals": 127,
+            "entrant_observed_person_ticks": 117,
+            "living_entrants": 1
+          },
+          "rejection_counts": {
+            "admission:arrival_individual_liquidity": 10,
+            "admission:capacity": 3,
+            "admission:current_public_liquidity": 8,
+            "funded_origin_exit_barrier": 473,
+            "governance_unfunded": 44,
+            "moving_food": 28,
+            "no_strict_advantage": 27
+          },
+          "observation_sha256": "d3f1e4eac003d4dab027cdf2d69c9e12c62c3268f3f5948c6b8a8a9d50e2039f",
+          "migration_food_cost": 14
+        }
+      },
+      "contrasts": {
+        "surviving_initial_people": {
+          "exit_effect_no_barrier": 1,
+          "exit_effect_requested_barrier": 2,
+          "barrier_effect_exit_disabled": -1,
+          "barrier_effect_exit_enabled": 0,
+          "interaction": 1
+        },
+        "initial_cohort_meals": {
+          "exit_effect_no_barrier": -20,
+          "exit_effect_requested_barrier": -17,
+          "barrier_effect_exit_disabled": -6,
+          "barrier_effect_exit_enabled": -3,
+          "interaction": 3
+        },
+        "committed_person_moves": {
+          "exit_effect_no_barrier": 17,
+          "exit_effect_requested_barrier": 16,
+          "barrier_effect_exit_disabled": 0,
+          "barrier_effect_exit_enabled": -1,
+          "interaction": -1
+        },
+        "barrier_committed_site_ticks": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": 0,
+          "barrier_effect_exit_disabled": 18,
+          "barrier_effect_exit_enabled": 18,
+          "interaction": 0
+        },
+        "barrier_food": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": 0,
+          "barrier_effect_exit_disabled": 18,
+          "barrier_effect_exit_enabled": 18,
+          "interaction": 0
+        },
+        "barrier_labor": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": 0,
+          "barrier_effect_exit_disabled": 18,
+          "barrier_effect_exit_enabled": 18,
+          "interaction": 0
+        }
+      }
+    },
+    {
+      "environment": "constrained",
+      "seed": 0,
+      "initial_regimes": [
+        "resident_vote",
+        "hereditary",
+        "neo_monarchy"
+      ],
+      "initial_state_sha256": "d2a07378dbb7a1d53cb914071399d331d48cc9c0f7e22ac075b86e4811aa60ac",
+      "initial_rng_sha256": "73dba2ceca32fcc720b1329d1014a1ac8d66df4febd093d2138340de1c14f695",
+      "cells": {
+        "00": {
+          "surviving_initial_people": 0,
+          "initial_cohort_meals": 382,
+          "committed_person_moves": 0,
+          "barrier_committed_site_ticks": 0,
+          "barrier_food": 0,
+          "barrier_labor": 0
+        },
+        "10": {
+          "surviving_initial_people": 0,
+          "initial_cohort_meals": 359,
+          "committed_person_moves": 24,
+          "barrier_committed_site_ticks": 0,
+          "barrier_food": 0,
+          "barrier_labor": 0
+        },
+        "01": {
+          "surviving_initial_people": 2,
+          "initial_cohort_meals": 383,
+          "committed_person_moves": 0,
+          "barrier_committed_site_ticks": 20,
+          "barrier_food": 20,
+          "barrier_labor": 20
+        },
+        "11": {
+          "surviving_initial_people": 0,
+          "initial_cohort_meals": 352,
+          "committed_person_moves": 22,
+          "barrier_committed_site_ticks": 13,
+          "barrier_food": 13,
+          "barrier_labor": 13
+        }
+      },
+      "audit": {
+        "00": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 0,
+            "dead_initial_people": 30,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 273,
+            "initial_cohort_meals": 382,
+            "meals_per_initial_person_tick_exact": "191/180",
+            "meals_per_observed_initial_person_tick_exact": "382/273",
+            "survivor_selected_meals": 0,
+            "meals_per_survivor_selected_person_tick_exact": null,
+            "entrant_meals": 118,
+            "entrant_observed_person_ticks": 114,
+            "living_entrants": 0
+          },
+          "rejection_counts": {},
+          "observation_sha256": "1ad53b9d41a66c537b4c43c7ef8175367622f5dfa700a3eaef1226ab4c951db9",
+          "migration_food_cost": 0
+        },
+        "10": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 0,
+            "dead_initial_people": 30,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 266,
+            "initial_cohort_meals": 359,
+            "meals_per_initial_person_tick_exact": "359/360",
+            "meals_per_observed_initial_person_tick_exact": "359/266",
+            "survivor_selected_meals": 0,
+            "meals_per_survivor_selected_person_tick_exact": null,
+            "entrant_meals": 106,
+            "entrant_observed_person_ticks": 118,
+            "living_entrants": 0
+          },
+          "rejection_counts": {
+            "admission:arrival_individual_liquidity": 8,
+            "admission:current_public_liquidity": 16,
+            "arrival_household_liquidity": 2,
+            "governance_unfunded": 191,
+            "moving_food": 259,
+            "no_strict_advantage": 96
+          },
+          "observation_sha256": "8cbc36c679c0e6c058454cbedde1984761539445fdd51b847d4734ab227b54a9",
+          "migration_food_cost": 18
+        },
+        "01": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 2,
+            "dead_initial_people": 28,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 272,
+            "initial_cohort_meals": 383,
+            "meals_per_initial_person_tick_exact": "383/360",
+            "meals_per_observed_initial_person_tick_exact": "383/272",
+            "survivor_selected_meals": 42,
+            "meals_per_survivor_selected_person_tick_exact": "7/4",
+            "entrant_meals": 127,
+            "entrant_observed_person_ticks": 118,
+            "living_entrants": 0
+          },
+          "rejection_counts": {},
+          "observation_sha256": "a4da6d30617c9e5c5b7480ef27ae46dbad59876c59df85e01fecbc133a09da30",
+          "migration_food_cost": 0
+        },
+        "11": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 0,
+            "dead_initial_people": 30,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 261,
+            "initial_cohort_meals": 352,
+            "meals_per_initial_person_tick_exact": "44/45",
+            "meals_per_observed_initial_person_tick_exact": "352/261",
+            "survivor_selected_meals": 0,
+            "meals_per_survivor_selected_person_tick_exact": null,
+            "entrant_meals": 96,
+            "entrant_observed_person_ticks": 103,
+            "living_entrants": 0
+          },
+          "rejection_counts": {
+            "admission:arrival_individual_liquidity": 6,
+            "funded_origin_exit_barrier": 394,
+            "governance_unfunded": 58,
+            "moving_food": 55,
+            "no_strict_advantage": 27
+          },
+          "observation_sha256": "87638639bbd23287d2cdcd0bb8d888708d213ad2d16ca6ab2370c944f3352d15",
+          "migration_food_cost": 17
+        }
+      },
+      "contrasts": {
+        "surviving_initial_people": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": -2,
+          "barrier_effect_exit_disabled": 2,
+          "barrier_effect_exit_enabled": 0,
+          "interaction": -2
+        },
+        "initial_cohort_meals": {
+          "exit_effect_no_barrier": -23,
+          "exit_effect_requested_barrier": -31,
+          "barrier_effect_exit_disabled": 1,
+          "barrier_effect_exit_enabled": -7,
+          "interaction": -8
+        },
+        "committed_person_moves": {
+          "exit_effect_no_barrier": 24,
+          "exit_effect_requested_barrier": 22,
+          "barrier_effect_exit_disabled": 0,
+          "barrier_effect_exit_enabled": -2,
+          "interaction": -2
+        },
+        "barrier_committed_site_ticks": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": -7,
+          "barrier_effect_exit_disabled": 20,
+          "barrier_effect_exit_enabled": 13,
+          "interaction": -7
+        },
+        "barrier_food": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": -7,
+          "barrier_effect_exit_disabled": 20,
+          "barrier_effect_exit_enabled": 13,
+          "interaction": -7
+        },
+        "barrier_labor": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": -7,
+          "barrier_effect_exit_disabled": 20,
+          "barrier_effect_exit_enabled": 13,
+          "interaction": -7
+        }
+      }
+    },
+    {
+      "environment": "constrained",
+      "seed": 0,
+      "initial_regimes": [
+        "hereditary",
+        "neo_monarchy",
+        "resident_vote"
+      ],
+      "initial_state_sha256": "5215e4e275b6b0fb97b9bd51aad04f601d802dfbcdcb523aec9f1d94191e8504",
+      "initial_rng_sha256": "73dba2ceca32fcc720b1329d1014a1ac8d66df4febd093d2138340de1c14f695",
+      "cells": {
+        "00": {
+          "surviving_initial_people": 1,
+          "initial_cohort_meals": 382,
+          "committed_person_moves": 0,
+          "barrier_committed_site_ticks": 0,
+          "barrier_food": 0,
+          "barrier_labor": 0
+        },
+        "10": {
+          "surviving_initial_people": 3,
+          "initial_cohort_meals": 366,
+          "committed_person_moves": 14,
+          "barrier_committed_site_ticks": 0,
+          "barrier_food": 0,
+          "barrier_labor": 0
+        },
+        "01": {
+          "surviving_initial_people": 0,
+          "initial_cohort_meals": 386,
+          "committed_person_moves": 0,
+          "barrier_committed_site_ticks": 18,
+          "barrier_food": 18,
+          "barrier_labor": 18
+        },
+        "11": {
+          "surviving_initial_people": 0,
+          "initial_cohort_meals": 355,
+          "committed_person_moves": 14,
+          "barrier_committed_site_ticks": 15,
+          "barrier_food": 15,
+          "barrier_labor": 15
+        }
+      },
+      "audit": {
+        "00": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 1,
+            "dead_initial_people": 29,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 276,
+            "initial_cohort_meals": 382,
+            "meals_per_initial_person_tick_exact": "191/180",
+            "meals_per_observed_initial_person_tick_exact": "191/138",
+            "survivor_selected_meals": 20,
+            "meals_per_survivor_selected_person_tick_exact": "5/3",
+            "entrant_meals": 137,
+            "entrant_observed_person_ticks": 128,
+            "living_entrants": 0
+          },
+          "rejection_counts": {},
+          "observation_sha256": "04ae523f65e36d59696b079038dcaf645bbc2f15095453c29a2ce40ee1514a70",
+          "migration_food_cost": 0
+        },
+        "10": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 3,
+            "dead_initial_people": 27,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 271,
+            "initial_cohort_meals": 366,
+            "meals_per_initial_person_tick_exact": "61/60",
+            "meals_per_observed_initial_person_tick_exact": "366/271",
+            "survivor_selected_meals": 58,
+            "meals_per_survivor_selected_person_tick_exact": "29/18",
+            "entrant_meals": 109,
+            "entrant_observed_person_ticks": 124,
+            "living_entrants": 0
+          },
+          "rejection_counts": {
+            "admission:arrival_individual_liquidity": 10,
+            "admission:current_public_liquidity": 30,
+            "arrival_household_liquidity": 4,
+            "governance_unfunded": 173,
+            "moving_food": 293,
+            "no_strict_advantage": 122
+          },
+          "observation_sha256": "52f6da0de53225ed607a71b426af2cf583bcbb058deb0b3ef5a54bd1eab53b80",
+          "migration_food_cost": 10
+        },
+        "01": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 0,
+            "dead_initial_people": 30,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 278,
+            "initial_cohort_meals": 386,
+            "meals_per_initial_person_tick_exact": "193/180",
+            "meals_per_observed_initial_person_tick_exact": "193/139",
+            "survivor_selected_meals": 0,
+            "meals_per_survivor_selected_person_tick_exact": null,
+            "entrant_meals": 155,
+            "entrant_observed_person_ticks": 138,
+            "living_entrants": 0
+          },
+          "rejection_counts": {},
+          "observation_sha256": "eb139fd03a9f80d63ed79ca99eaba2a29d2264b01661297edc644f1f4eed98ac",
+          "migration_food_cost": 0
+        },
+        "11": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 0,
+            "dead_initial_people": 30,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 267,
+            "initial_cohort_meals": 355,
+            "meals_per_initial_person_tick_exact": "71/72",
+            "meals_per_observed_initial_person_tick_exact": "355/267",
+            "survivor_selected_meals": 0,
+            "meals_per_survivor_selected_person_tick_exact": null,
+            "entrant_meals": 127,
+            "entrant_observed_person_ticks": 130,
+            "living_entrants": 0
+          },
+          "rejection_counts": {
+            "admission:arrival_individual_liquidity": 6,
+            "admission:current_public_liquidity": 7,
+            "funded_origin_exit_barrier": 532,
+            "governance_unfunded": 30,
+            "moving_food": 14,
+            "no_strict_advantage": 41
+          },
+          "observation_sha256": "01e7d9d53a152c18bb03fe5859d990628d1c247036a9c89e0793b84001104c16",
+          "migration_food_cost": 10
+        }
+      },
+      "contrasts": {
+        "surviving_initial_people": {
+          "exit_effect_no_barrier": 2,
+          "exit_effect_requested_barrier": 0,
+          "barrier_effect_exit_disabled": -1,
+          "barrier_effect_exit_enabled": -3,
+          "interaction": -2
+        },
+        "initial_cohort_meals": {
+          "exit_effect_no_barrier": -16,
+          "exit_effect_requested_barrier": -31,
+          "barrier_effect_exit_disabled": 4,
+          "barrier_effect_exit_enabled": -11,
+          "interaction": -15
+        },
+        "committed_person_moves": {
+          "exit_effect_no_barrier": 14,
+          "exit_effect_requested_barrier": 14,
+          "barrier_effect_exit_disabled": 0,
+          "barrier_effect_exit_enabled": 0,
+          "interaction": 0
+        },
+        "barrier_committed_site_ticks": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": -3,
+          "barrier_effect_exit_disabled": 18,
+          "barrier_effect_exit_enabled": 15,
+          "interaction": -3
+        },
+        "barrier_food": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": -3,
+          "barrier_effect_exit_disabled": 18,
+          "barrier_effect_exit_enabled": 15,
+          "interaction": -3
+        },
+        "barrier_labor": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": -3,
+          "barrier_effect_exit_disabled": 18,
+          "barrier_effect_exit_enabled": 15,
+          "interaction": -3
+        }
+      }
+    },
+    {
+      "environment": "constrained",
+      "seed": 0,
+      "initial_regimes": [
+        "hereditary",
+        "resident_vote",
+        "neo_monarchy"
+      ],
+      "initial_state_sha256": "9566b97c431bc3402dd76ffa54fbc719183b82b158c8e109627e8cdd8ea6f5f9",
+      "initial_rng_sha256": "73dba2ceca32fcc720b1329d1014a1ac8d66df4febd093d2138340de1c14f695",
+      "cells": {
+        "00": {
+          "surviving_initial_people": 2,
+          "initial_cohort_meals": 400,
+          "committed_person_moves": 0,
+          "barrier_committed_site_ticks": 0,
+          "barrier_food": 0,
+          "barrier_labor": 0
+        },
+        "10": {
+          "surviving_initial_people": 0,
+          "initial_cohort_meals": 347,
+          "committed_person_moves": 17,
+          "barrier_committed_site_ticks": 0,
+          "barrier_food": 0,
+          "barrier_labor": 0
+        },
+        "01": {
+          "surviving_initial_people": 0,
+          "initial_cohort_meals": 407,
+          "committed_person_moves": 0,
+          "barrier_committed_site_ticks": 18,
+          "barrier_food": 18,
+          "barrier_labor": 18
+        },
+        "11": {
+          "surviving_initial_people": 1,
+          "initial_cohort_meals": 361,
+          "committed_person_moves": 17,
+          "barrier_committed_site_ticks": 14,
+          "barrier_food": 14,
+          "barrier_labor": 14
+        }
+      },
+      "audit": {
+        "00": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 2,
+            "dead_initial_people": 28,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 288,
+            "initial_cohort_meals": 400,
+            "meals_per_initial_person_tick_exact": "10/9",
+            "meals_per_observed_initial_person_tick_exact": "25/18",
+            "survivor_selected_meals": 37,
+            "meals_per_survivor_selected_person_tick_exact": "37/24",
+            "entrant_meals": 141,
+            "entrant_observed_person_ticks": 134,
+            "living_entrants": 0
+          },
+          "rejection_counts": {},
+          "observation_sha256": "c2f2be6a510aa87baddded2d7eb7adcbee01e5cf10e5b92c5bb859127fc804bd",
+          "migration_food_cost": 0
+        },
+        "10": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 0,
+            "dead_initial_people": 30,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 257,
+            "initial_cohort_meals": 347,
+            "meals_per_initial_person_tick_exact": "347/360",
+            "meals_per_observed_initial_person_tick_exact": "347/257",
+            "survivor_selected_meals": 0,
+            "meals_per_survivor_selected_person_tick_exact": null,
+            "entrant_meals": 127,
+            "entrant_observed_person_ticks": 121,
+            "living_entrants": 1
+          },
+          "rejection_counts": {
+            "admission:arrival_individual_liquidity": 9,
+            "admission:current_public_liquidity": 16,
+            "arrival_household_liquidity": 2,
+            "governance_unfunded": 178,
+            "moving_food": 284,
+            "no_strict_advantage": 86
+          },
+          "observation_sha256": "2c9708c162b11389c44e260919d81e5219bbda1842ada21a9cfa4514a749c6fb",
+          "migration_food_cost": 15
+        },
+        "01": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 0,
+            "dead_initial_people": 30,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 291,
+            "initial_cohort_meals": 407,
+            "meals_per_initial_person_tick_exact": "407/360",
+            "meals_per_observed_initial_person_tick_exact": "407/291",
+            "survivor_selected_meals": 0,
+            "meals_per_survivor_selected_person_tick_exact": null,
+            "entrant_meals": 148,
+            "entrant_observed_person_ticks": 131,
+            "living_entrants": 0
+          },
+          "rejection_counts": {},
+          "observation_sha256": "d9a307e327cbbbbb48ea36f04266ffee27d5be58962c18e590d4410409834e99",
+          "migration_food_cost": 0
+        },
+        "11": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 1,
+            "dead_initial_people": 29,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 267,
+            "initial_cohort_meals": 361,
+            "meals_per_initial_person_tick_exact": "361/360",
+            "meals_per_observed_initial_person_tick_exact": "361/267",
+            "survivor_selected_meals": 18,
+            "meals_per_survivor_selected_person_tick_exact": "3/2",
+            "entrant_meals": 141,
+            "entrant_observed_person_ticks": 128,
+            "living_entrants": 0
+          },
+          "rejection_counts": {
+            "admission:arrival_individual_liquidity": 8,
+            "admission:current_public_liquidity": 1,
+            "arrival_household_liquidity": 2,
+            "funded_origin_exit_barrier": 406,
+            "governance_unfunded": 108,
+            "moving_food": 37,
+            "no_strict_advantage": 47
+          },
+          "observation_sha256": "6706759d87969676800d3cbb137a7b4393a8832b2ee070ba03c93bbcdd3c6cbe",
+          "migration_food_cost": 15
+        }
+      },
+      "contrasts": {
+        "surviving_initial_people": {
+          "exit_effect_no_barrier": -2,
+          "exit_effect_requested_barrier": 1,
+          "barrier_effect_exit_disabled": -2,
+          "barrier_effect_exit_enabled": 1,
+          "interaction": 3
+        },
+        "initial_cohort_meals": {
+          "exit_effect_no_barrier": -53,
+          "exit_effect_requested_barrier": -46,
+          "barrier_effect_exit_disabled": 7,
+          "barrier_effect_exit_enabled": 14,
+          "interaction": 7
+        },
+        "committed_person_moves": {
+          "exit_effect_no_barrier": 17,
+          "exit_effect_requested_barrier": 17,
+          "barrier_effect_exit_disabled": 0,
+          "barrier_effect_exit_enabled": 0,
+          "interaction": 0
+        },
+        "barrier_committed_site_ticks": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": -4,
+          "barrier_effect_exit_disabled": 18,
+          "barrier_effect_exit_enabled": 14,
+          "interaction": -4
+        },
+        "barrier_food": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": -4,
+          "barrier_effect_exit_disabled": 18,
+          "barrier_effect_exit_enabled": 14,
+          "interaction": -4
+        },
+        "barrier_labor": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": -4,
+          "barrier_effect_exit_disabled": 18,
+          "barrier_effect_exit_enabled": 14,
+          "interaction": -4
+        }
+      }
+    },
+    {
+      "environment": "constrained",
+      "seed": 1,
+      "initial_regimes": [
+        "neo_monarchy",
+        "resident_vote",
+        "hereditary"
+      ],
+      "initial_state_sha256": "f59bd05963e3eaf9fb61fbeffebe49628eeb980cc026d44f3682eae859a412d1",
+      "initial_rng_sha256": "1cebfb554f95174f412f8d2ad7b326ad4c28f191a7d80b0c22b5886dc76f6635",
+      "cells": {
+        "00": {
+          "surviving_initial_people": 1,
+          "initial_cohort_meals": 368,
+          "committed_person_moves": 0,
+          "barrier_committed_site_ticks": 0,
+          "barrier_food": 0,
+          "barrier_labor": 0
+        },
+        "10": {
+          "surviving_initial_people": 2,
+          "initial_cohort_meals": 356,
+          "committed_person_moves": 26,
+          "barrier_committed_site_ticks": 0,
+          "barrier_food": 0,
+          "barrier_labor": 0
+        },
+        "01": {
+          "surviving_initial_people": 0,
+          "initial_cohort_meals": 387,
+          "committed_person_moves": 0,
+          "barrier_committed_site_ticks": 20,
+          "barrier_food": 20,
+          "barrier_labor": 20
+        },
+        "11": {
+          "surviving_initial_people": 1,
+          "initial_cohort_meals": 361,
+          "committed_person_moves": 13,
+          "barrier_committed_site_ticks": 20,
+          "barrier_food": 20,
+          "barrier_labor": 20
+        }
+      },
+      "audit": {
+        "00": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 1,
+            "dead_initial_people": 29,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 265,
+            "initial_cohort_meals": 368,
+            "meals_per_initial_person_tick_exact": "46/45",
+            "meals_per_observed_initial_person_tick_exact": "368/265",
+            "survivor_selected_meals": 17,
+            "meals_per_survivor_selected_person_tick_exact": "17/12",
+            "entrant_meals": 185,
+            "entrant_observed_person_ticks": 153,
+            "living_entrants": 1
+          },
+          "rejection_counts": {},
+          "observation_sha256": "bc3ee56cb5ca6b847de6eef75862575e27ab286845dfbceeed8a8332dea8708e",
+          "migration_food_cost": 0
+        },
+        "10": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 2,
+            "dead_initial_people": 28,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 260,
+            "initial_cohort_meals": 356,
+            "meals_per_initial_person_tick_exact": "89/90",
+            "meals_per_observed_initial_person_tick_exact": "89/65",
+            "survivor_selected_meals": 37,
+            "meals_per_survivor_selected_person_tick_exact": "37/24",
+            "entrant_meals": 138,
+            "entrant_observed_person_ticks": 131,
+            "living_entrants": 1
+          },
+          "rejection_counts": {
+            "admission:arrival_individual_liquidity": 3,
+            "admission:capacity": 7,
+            "admission:current_public_liquidity": 27,
+            "arrival_household_liquidity": 3,
+            "governance_unfunded": 231,
+            "moving_food": 225,
+            "no_strict_advantage": 110
+          },
+          "observation_sha256": "43f92924d413d7672a77902e1e49ee5c01e1b2d8cdbf5938dad20ad0d19e1fa8",
+          "migration_food_cost": 19
+        },
+        "01": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 0,
+            "dead_initial_people": 30,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 278,
+            "initial_cohort_meals": 387,
+            "meals_per_initial_person_tick_exact": "43/40",
+            "meals_per_observed_initial_person_tick_exact": "387/278",
+            "survivor_selected_meals": 0,
+            "meals_per_survivor_selected_person_tick_exact": null,
+            "entrant_meals": 171,
+            "entrant_observed_person_ticks": 143,
+            "living_entrants": 0
+          },
+          "rejection_counts": {},
+          "observation_sha256": "c8245d848378a4924ade4a91bf44e8bd1ccd8b04c7e3d0a388d02a27c1f74e78",
+          "migration_food_cost": 0
+        },
+        "11": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 1,
+            "dead_initial_people": 29,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 263,
+            "initial_cohort_meals": 361,
+            "meals_per_initial_person_tick_exact": "361/360",
+            "meals_per_observed_initial_person_tick_exact": "361/263",
+            "survivor_selected_meals": 18,
+            "meals_per_survivor_selected_person_tick_exact": "3/2",
+            "entrant_meals": 176,
+            "entrant_observed_person_ticks": 146,
+            "living_entrants": 1
+          },
+          "rejection_counts": {
+            "admission:arrival_individual_liquidity": 5,
+            "admission:current_public_liquidity": 20,
+            "arrival_household_liquidity": 2,
+            "funded_origin_exit_barrier": 472,
+            "governance_unfunded": 28,
+            "moving_food": 80,
+            "no_strict_advantage": 50
+          },
+          "observation_sha256": "333b6fb4bde1906ce7dfbbd0857f52e217fb2657c0a9f748bc4b14ae4475a983",
+          "migration_food_cost": 11
+        }
+      },
+      "contrasts": {
+        "surviving_initial_people": {
+          "exit_effect_no_barrier": 1,
+          "exit_effect_requested_barrier": 1,
+          "barrier_effect_exit_disabled": -1,
+          "barrier_effect_exit_enabled": -1,
+          "interaction": 0
+        },
+        "initial_cohort_meals": {
+          "exit_effect_no_barrier": -12,
+          "exit_effect_requested_barrier": -26,
+          "barrier_effect_exit_disabled": 19,
+          "barrier_effect_exit_enabled": 5,
+          "interaction": -14
+        },
+        "committed_person_moves": {
+          "exit_effect_no_barrier": 26,
+          "exit_effect_requested_barrier": 13,
+          "barrier_effect_exit_disabled": 0,
+          "barrier_effect_exit_enabled": -13,
+          "interaction": -13
+        },
+        "barrier_committed_site_ticks": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": 0,
+          "barrier_effect_exit_disabled": 20,
+          "barrier_effect_exit_enabled": 20,
+          "interaction": 0
+        },
+        "barrier_food": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": 0,
+          "barrier_effect_exit_disabled": 20,
+          "barrier_effect_exit_enabled": 20,
+          "interaction": 0
+        },
+        "barrier_labor": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": 0,
+          "barrier_effect_exit_disabled": 20,
+          "barrier_effect_exit_enabled": 20,
+          "interaction": 0
+        }
+      }
+    },
+    {
+      "environment": "constrained",
+      "seed": 1,
+      "initial_regimes": [
+        "neo_monarchy",
+        "hereditary",
+        "resident_vote"
+      ],
+      "initial_state_sha256": "5e11a36540b23320ceafa1c03ee05b2e829e9c75c79cb0b2bb7aecde3b27cfc6",
+      "initial_rng_sha256": "1cebfb554f95174f412f8d2ad7b326ad4c28f191a7d80b0c22b5886dc76f6635",
+      "cells": {
+        "00": {
+          "surviving_initial_people": 2,
+          "initial_cohort_meals": 386,
+          "committed_person_moves": 0,
+          "barrier_committed_site_ticks": 0,
+          "barrier_food": 0,
+          "barrier_labor": 0
+        },
+        "10": {
+          "surviving_initial_people": 0,
+          "initial_cohort_meals": 342,
+          "committed_person_moves": 17,
+          "barrier_committed_site_ticks": 0,
+          "barrier_food": 0,
+          "barrier_labor": 0
+        },
+        "01": {
+          "surviving_initial_people": 0,
+          "initial_cohort_meals": 356,
+          "committed_person_moves": 0,
+          "barrier_committed_site_ticks": 19,
+          "barrier_food": 19,
+          "barrier_labor": 19
+        },
+        "11": {
+          "surviving_initial_people": 0,
+          "initial_cohort_meals": 328,
+          "committed_person_moves": 16,
+          "barrier_committed_site_ticks": 16,
+          "barrier_food": 16,
+          "barrier_labor": 16
+        }
+      },
+      "audit": {
+        "00": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 2,
+            "dead_initial_people": 28,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 276,
+            "initial_cohort_meals": 386,
+            "meals_per_initial_person_tick_exact": "193/180",
+            "meals_per_observed_initial_person_tick_exact": "193/138",
+            "survivor_selected_meals": 40,
+            "meals_per_survivor_selected_person_tick_exact": "5/3",
+            "entrant_meals": 169,
+            "entrant_observed_person_ticks": 146,
+            "living_entrants": 0
+          },
+          "rejection_counts": {},
+          "observation_sha256": "aa171ce8e57b9f97f935eb01c14f83d9791218532aec3d09ea0d28f5169726b2",
+          "migration_food_cost": 0
+        },
+        "10": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 0,
+            "dead_initial_people": 30,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 259,
+            "initial_cohort_meals": 342,
+            "meals_per_initial_person_tick_exact": "19/20",
+            "meals_per_observed_initial_person_tick_exact": "342/259",
+            "survivor_selected_meals": 0,
+            "meals_per_survivor_selected_person_tick_exact": null,
+            "entrant_meals": 156,
+            "entrant_observed_person_ticks": 147,
+            "living_entrants": 2
+          },
+          "rejection_counts": {
+            "admission:arrival_individual_liquidity": 6,
+            "admission:current_public_liquidity": 20,
+            "arrival_household_liquidity": 2,
+            "governance_unfunded": 158,
+            "moving_food": 364,
+            "no_strict_advantage": 71
+          },
+          "observation_sha256": "eae14413a2e580b92fad012925a73146082e43f44a7b0224605dbb4146770bfd",
+          "migration_food_cost": 16
+        },
+        "01": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 0,
+            "dead_initial_people": 30,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 257,
+            "initial_cohort_meals": 356,
+            "meals_per_initial_person_tick_exact": "89/90",
+            "meals_per_observed_initial_person_tick_exact": "356/257",
+            "survivor_selected_meals": 0,
+            "meals_per_survivor_selected_person_tick_exact": null,
+            "entrant_meals": 161,
+            "entrant_observed_person_ticks": 143,
+            "living_entrants": 0
+          },
+          "rejection_counts": {},
+          "observation_sha256": "caa904df8fa6c0b8802ffcd286acb7f30a8a5e192d3b89908bd9ba819da41bae",
+          "migration_food_cost": 0
+        },
+        "11": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 0,
+            "dead_initial_people": 30,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 250,
+            "initial_cohort_meals": 328,
+            "meals_per_initial_person_tick_exact": "41/45",
+            "meals_per_observed_initial_person_tick_exact": "164/125",
+            "survivor_selected_meals": 0,
+            "meals_per_survivor_selected_person_tick_exact": null,
+            "entrant_meals": 141,
+            "entrant_observed_person_ticks": 144,
+            "living_entrants": 0
+          },
+          "rejection_counts": {
+            "admission:arrival_individual_liquidity": 4,
+            "admission:current_public_liquidity": 1,
+            "funded_origin_exit_barrier": 461,
+            "governance_unfunded": 66,
+            "moving_food": 30,
+            "no_strict_advantage": 22
+          },
+          "observation_sha256": "0acdabdea3d6884553b901ad036503625eb2d7baea1869f37f82b8f4bd3aa91f",
+          "migration_food_cost": 15
+        }
+      },
+      "contrasts": {
+        "surviving_initial_people": {
+          "exit_effect_no_barrier": -2,
+          "exit_effect_requested_barrier": 0,
+          "barrier_effect_exit_disabled": -2,
+          "barrier_effect_exit_enabled": 0,
+          "interaction": 2
+        },
+        "initial_cohort_meals": {
+          "exit_effect_no_barrier": -44,
+          "exit_effect_requested_barrier": -28,
+          "barrier_effect_exit_disabled": -30,
+          "barrier_effect_exit_enabled": -14,
+          "interaction": 16
+        },
+        "committed_person_moves": {
+          "exit_effect_no_barrier": 17,
+          "exit_effect_requested_barrier": 16,
+          "barrier_effect_exit_disabled": 0,
+          "barrier_effect_exit_enabled": -1,
+          "interaction": -1
+        },
+        "barrier_committed_site_ticks": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": -3,
+          "barrier_effect_exit_disabled": 19,
+          "barrier_effect_exit_enabled": 16,
+          "interaction": -3
+        },
+        "barrier_food": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": -3,
+          "barrier_effect_exit_disabled": 19,
+          "barrier_effect_exit_enabled": 16,
+          "interaction": -3
+        },
+        "barrier_labor": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": -3,
+          "barrier_effect_exit_disabled": 19,
+          "barrier_effect_exit_enabled": 16,
+          "interaction": -3
+        }
+      }
+    },
+    {
+      "environment": "constrained",
+      "seed": 1,
+      "initial_regimes": [
+        "resident_vote",
+        "neo_monarchy",
+        "hereditary"
+      ],
+      "initial_state_sha256": "aff9861ae3ea597611b952050cc2e46972ab87d04a5a58a408f7a8e2acad8129",
+      "initial_rng_sha256": "1cebfb554f95174f412f8d2ad7b326ad4c28f191a7d80b0c22b5886dc76f6635",
+      "cells": {
+        "00": {
+          "surviving_initial_people": 1,
+          "initial_cohort_meals": 369,
+          "committed_person_moves": 0,
+          "barrier_committed_site_ticks": 0,
+          "barrier_food": 0,
+          "barrier_labor": 0
+        },
+        "10": {
+          "surviving_initial_people": 3,
+          "initial_cohort_meals": 390,
+          "committed_person_moves": 16,
+          "barrier_committed_site_ticks": 0,
+          "barrier_food": 0,
+          "barrier_labor": 0
+        },
+        "01": {
+          "surviving_initial_people": 0,
+          "initial_cohort_meals": 362,
+          "committed_person_moves": 0,
+          "barrier_committed_site_ticks": 15,
+          "barrier_food": 15,
+          "barrier_labor": 15
+        },
+        "11": {
+          "surviving_initial_people": 0,
+          "initial_cohort_meals": 362,
+          "committed_person_moves": 0,
+          "barrier_committed_site_ticks": 15,
+          "barrier_food": 15,
+          "barrier_labor": 15
+        }
+      },
+      "audit": {
+        "00": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 1,
+            "dead_initial_people": 29,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 268,
+            "initial_cohort_meals": 369,
+            "meals_per_initial_person_tick_exact": "41/40",
+            "meals_per_observed_initial_person_tick_exact": "369/268",
+            "survivor_selected_meals": 19,
+            "meals_per_survivor_selected_person_tick_exact": "19/12",
+            "entrant_meals": 152,
+            "entrant_observed_person_ticks": 150,
+            "living_entrants": 0
+          },
+          "rejection_counts": {},
+          "observation_sha256": "4eb6e5ae4130db76f6171a4fd5f136dfbd66038dbf3acc1e7106669b82dc8534",
+          "migration_food_cost": 0
+        },
+        "10": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 3,
+            "dead_initial_people": 27,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 277,
+            "initial_cohort_meals": 390,
+            "meals_per_initial_person_tick_exact": "13/12",
+            "meals_per_observed_initial_person_tick_exact": "390/277",
+            "survivor_selected_meals": 62,
+            "meals_per_survivor_selected_person_tick_exact": "31/18",
+            "entrant_meals": 144,
+            "entrant_observed_person_ticks": 125,
+            "living_entrants": 2
+          },
+          "rejection_counts": {
+            "admission:arrival_individual_liquidity": 7,
+            "admission:capacity": 6,
+            "admission:current_public_liquidity": 34,
+            "arrival_household_liquidity": 2,
+            "governance_unfunded": 183,
+            "moving_food": 288,
+            "no_strict_advantage": 125
+          },
+          "observation_sha256": "098a470376b6b6b43ce828295ef04de84c1088c4e1164673aabcc29bb58a9097",
+          "migration_food_cost": 11
+        },
+        "01": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 0,
+            "dead_initial_people": 30,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 267,
+            "initial_cohort_meals": 362,
+            "meals_per_initial_person_tick_exact": "181/180",
+            "meals_per_observed_initial_person_tick_exact": "362/267",
+            "survivor_selected_meals": 0,
+            "meals_per_survivor_selected_person_tick_exact": null,
+            "entrant_meals": 149,
+            "entrant_observed_person_ticks": 135,
+            "living_entrants": 0
+          },
+          "rejection_counts": {},
+          "observation_sha256": "c48c96d38b006356305432892465c8de6ff991ee920ad46cd24a502348b672c0",
+          "migration_food_cost": 0
+        },
+        "11": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 0,
+            "dead_initial_people": 30,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 267,
+            "initial_cohort_meals": 362,
+            "meals_per_initial_person_tick_exact": "181/180",
+            "meals_per_observed_initial_person_tick_exact": "362/267",
+            "survivor_selected_meals": 0,
+            "meals_per_survivor_selected_person_tick_exact": null,
+            "entrant_meals": 149,
+            "entrant_observed_person_ticks": 135,
+            "living_entrants": 0
+          },
+          "rejection_counts": {
+            "admission:arrival_individual_liquidity": 9,
+            "admission:current_public_liquidity": 36,
+            "arrival_household_liquidity": 2,
+            "funded_origin_exit_barrier": 429,
+            "governance_unfunded": 56,
+            "moving_food": 54,
+            "no_strict_advantage": 61
+          },
+          "observation_sha256": "c48c96d38b006356305432892465c8de6ff991ee920ad46cd24a502348b672c0",
+          "migration_food_cost": 0
+        }
+      },
+      "contrasts": {
+        "surviving_initial_people": {
+          "exit_effect_no_barrier": 2,
+          "exit_effect_requested_barrier": 0,
+          "barrier_effect_exit_disabled": -1,
+          "barrier_effect_exit_enabled": -3,
+          "interaction": -2
+        },
+        "initial_cohort_meals": {
+          "exit_effect_no_barrier": 21,
+          "exit_effect_requested_barrier": 0,
+          "barrier_effect_exit_disabled": -7,
+          "barrier_effect_exit_enabled": -28,
+          "interaction": -21
+        },
+        "committed_person_moves": {
+          "exit_effect_no_barrier": 16,
+          "exit_effect_requested_barrier": 0,
+          "barrier_effect_exit_disabled": 0,
+          "barrier_effect_exit_enabled": -16,
+          "interaction": -16
+        },
+        "barrier_committed_site_ticks": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": 0,
+          "barrier_effect_exit_disabled": 15,
+          "barrier_effect_exit_enabled": 15,
+          "interaction": 0
+        },
+        "barrier_food": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": 0,
+          "barrier_effect_exit_disabled": 15,
+          "barrier_effect_exit_enabled": 15,
+          "interaction": 0
+        },
+        "barrier_labor": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": 0,
+          "barrier_effect_exit_disabled": 15,
+          "barrier_effect_exit_enabled": 15,
+          "interaction": 0
+        }
+      }
+    },
+    {
+      "environment": "constrained",
+      "seed": 1,
+      "initial_regimes": [
+        "resident_vote",
+        "hereditary",
+        "neo_monarchy"
+      ],
+      "initial_state_sha256": "66dd03856692d70d38a605fd37806187f80e31a4cb00568fbf09858c113ea88d",
+      "initial_rng_sha256": "1cebfb554f95174f412f8d2ad7b326ad4c28f191a7d80b0c22b5886dc76f6635",
+      "cells": {
+        "00": {
+          "surviving_initial_people": 0,
+          "initial_cohort_meals": 356,
+          "committed_person_moves": 0,
+          "barrier_committed_site_ticks": 0,
+          "barrier_food": 0,
+          "barrier_labor": 0
+        },
+        "10": {
+          "surviving_initial_people": 2,
+          "initial_cohort_meals": 385,
+          "committed_person_moves": 14,
+          "barrier_committed_site_ticks": 0,
+          "barrier_food": 0,
+          "barrier_labor": 0
+        },
+        "01": {
+          "surviving_initial_people": 1,
+          "initial_cohort_meals": 354,
+          "committed_person_moves": 0,
+          "barrier_committed_site_ticks": 15,
+          "barrier_food": 15,
+          "barrier_labor": 15
+        },
+        "11": {
+          "surviving_initial_people": 2,
+          "initial_cohort_meals": 375,
+          "committed_person_moves": 7,
+          "barrier_committed_site_ticks": 24,
+          "barrier_food": 24,
+          "barrier_labor": 24
+        }
+      },
+      "audit": {
+        "00": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 0,
+            "dead_initial_people": 30,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 255,
+            "initial_cohort_meals": 356,
+            "meals_per_initial_person_tick_exact": "89/90",
+            "meals_per_observed_initial_person_tick_exact": "356/255",
+            "survivor_selected_meals": 0,
+            "meals_per_survivor_selected_person_tick_exact": null,
+            "entrant_meals": 165,
+            "entrant_observed_person_ticks": 144,
+            "living_entrants": 0
+          },
+          "rejection_counts": {},
+          "observation_sha256": "cf0dd072a31215d994fbdce9f9e2c0c1de88ba9817b83529a89768ede5baee83",
+          "migration_food_cost": 0
+        },
+        "10": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 2,
+            "dead_initial_people": 28,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 279,
+            "initial_cohort_meals": 385,
+            "meals_per_initial_person_tick_exact": "77/72",
+            "meals_per_observed_initial_person_tick_exact": "385/279",
+            "survivor_selected_meals": 41,
+            "meals_per_survivor_selected_person_tick_exact": "41/24",
+            "entrant_meals": 167,
+            "entrant_observed_person_ticks": 140,
+            "living_entrants": 3
+          },
+          "rejection_counts": {
+            "admission:arrival_individual_liquidity": 11,
+            "admission:capacity": 9,
+            "admission:current_public_liquidity": 50,
+            "arrival_household_liquidity": 1,
+            "governance_unfunded": 80,
+            "moving_food": 435,
+            "no_strict_advantage": 99
+          },
+          "observation_sha256": "febe6034333c3b30ac9862710748dab16475e638677b1cafba1aefad72ea5ed0",
+          "migration_food_cost": 10
+        },
+        "01": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 1,
+            "dead_initial_people": 29,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 255,
+            "initial_cohort_meals": 354,
+            "meals_per_initial_person_tick_exact": "59/60",
+            "meals_per_observed_initial_person_tick_exact": "118/85",
+            "survivor_selected_meals": 18,
+            "meals_per_survivor_selected_person_tick_exact": "3/2",
+            "entrant_meals": 157,
+            "entrant_observed_person_ticks": 144,
+            "living_entrants": 0
+          },
+          "rejection_counts": {},
+          "observation_sha256": "2cb3fa59ded068facef956b8e188dd61b840ac1bfdafb7d682932cbeb14706dc",
+          "migration_food_cost": 0
+        },
+        "11": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 2,
+            "dead_initial_people": 28,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 273,
+            "initial_cohort_meals": 375,
+            "meals_per_initial_person_tick_exact": "25/24",
+            "meals_per_observed_initial_person_tick_exact": "125/91",
+            "survivor_selected_meals": 39,
+            "meals_per_survivor_selected_person_tick_exact": "13/8",
+            "entrant_meals": 167,
+            "entrant_observed_person_ticks": 158,
+            "living_entrants": 2
+          },
+          "rejection_counts": {
+            "admission:arrival_individual_liquidity": 5,
+            "admission:current_public_liquidity": 17,
+            "funded_origin_exit_barrier": 537,
+            "governance_unfunded": 103,
+            "no_strict_advantage": 30
+          },
+          "observation_sha256": "77afd2214cc7436d6f9701b18023232acdc39cc20471ede0bb80b1ddf156982b",
+          "migration_food_cost": 6
+        }
+      },
+      "contrasts": {
+        "surviving_initial_people": {
+          "exit_effect_no_barrier": 2,
+          "exit_effect_requested_barrier": 1,
+          "barrier_effect_exit_disabled": 1,
+          "barrier_effect_exit_enabled": 0,
+          "interaction": -1
+        },
+        "initial_cohort_meals": {
+          "exit_effect_no_barrier": 29,
+          "exit_effect_requested_barrier": 21,
+          "barrier_effect_exit_disabled": -2,
+          "barrier_effect_exit_enabled": -10,
+          "interaction": -8
+        },
+        "committed_person_moves": {
+          "exit_effect_no_barrier": 14,
+          "exit_effect_requested_barrier": 7,
+          "barrier_effect_exit_disabled": 0,
+          "barrier_effect_exit_enabled": -7,
+          "interaction": -7
+        },
+        "barrier_committed_site_ticks": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": 9,
+          "barrier_effect_exit_disabled": 15,
+          "barrier_effect_exit_enabled": 24,
+          "interaction": 9
+        },
+        "barrier_food": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": 9,
+          "barrier_effect_exit_disabled": 15,
+          "barrier_effect_exit_enabled": 24,
+          "interaction": 9
+        },
+        "barrier_labor": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": 9,
+          "barrier_effect_exit_disabled": 15,
+          "barrier_effect_exit_enabled": 24,
+          "interaction": 9
+        }
+      }
+    },
+    {
+      "environment": "constrained",
+      "seed": 1,
+      "initial_regimes": [
+        "hereditary",
+        "neo_monarchy",
+        "resident_vote"
+      ],
+      "initial_state_sha256": "ce43dfb2698c258b36f64d143046f6b77a8993061666d2ffa484633b4a839a84",
+      "initial_rng_sha256": "1cebfb554f95174f412f8d2ad7b326ad4c28f191a7d80b0c22b5886dc76f6635",
+      "cells": {
+        "00": {
+          "surviving_initial_people": 0,
+          "initial_cohort_meals": 368,
+          "committed_person_moves": 0,
+          "barrier_committed_site_ticks": 0,
+          "barrier_food": 0,
+          "barrier_labor": 0
+        },
+        "10": {
+          "surviving_initial_people": 5,
+          "initial_cohort_meals": 368,
+          "committed_person_moves": 13,
+          "barrier_committed_site_ticks": 0,
+          "barrier_food": 0,
+          "barrier_labor": 0
+        },
+        "01": {
+          "surviving_initial_people": 0,
+          "initial_cohort_meals": 357,
+          "committed_person_moves": 0,
+          "barrier_committed_site_ticks": 19,
+          "barrier_food": 19,
+          "barrier_labor": 19
+        },
+        "11": {
+          "surviving_initial_people": 1,
+          "initial_cohort_meals": 308,
+          "committed_person_moves": 13,
+          "barrier_committed_site_ticks": 13,
+          "barrier_food": 13,
+          "barrier_labor": 13
+        }
+      },
+      "audit": {
+        "00": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 0,
+            "dead_initial_people": 30,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 268,
+            "initial_cohort_meals": 368,
+            "meals_per_initial_person_tick_exact": "46/45",
+            "meals_per_observed_initial_person_tick_exact": "92/67",
+            "survivor_selected_meals": 0,
+            "meals_per_survivor_selected_person_tick_exact": null,
+            "entrant_meals": 169,
+            "entrant_observed_person_ticks": 158,
+            "living_entrants": 0
+          },
+          "rejection_counts": {},
+          "observation_sha256": "b258b7395fbc013ca39b63f24de8722b603b6e9b2e004f21603fbdd2fa34c7d4",
+          "migration_food_cost": 0
+        },
+        "10": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 5,
+            "dead_initial_people": 25,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 266,
+            "initial_cohort_meals": 368,
+            "meals_per_initial_person_tick_exact": "46/45",
+            "meals_per_observed_initial_person_tick_exact": "184/133",
+            "survivor_selected_meals": 94,
+            "meals_per_survivor_selected_person_tick_exact": "47/30",
+            "entrant_meals": 169,
+            "entrant_observed_person_ticks": 146,
+            "living_entrants": 2
+          },
+          "rejection_counts": {
+            "admission:arrival_individual_liquidity": 9,
+            "admission:capacity": 5,
+            "admission:current_public_liquidity": 18,
+            "governance_unfunded": 203,
+            "moving_food": 323,
+            "no_strict_advantage": 106
+          },
+          "observation_sha256": "58dc0ce829f0e0c4ab9bcb281931cde627114be3dc8c1ab2d4210f28dac1b437",
+          "migration_food_cost": 12
+        },
+        "01": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 0,
+            "dead_initial_people": 30,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 260,
+            "initial_cohort_meals": 357,
+            "meals_per_initial_person_tick_exact": "119/120",
+            "meals_per_observed_initial_person_tick_exact": "357/260",
+            "survivor_selected_meals": 0,
+            "meals_per_survivor_selected_person_tick_exact": null,
+            "entrant_meals": 189,
+            "entrant_observed_person_ticks": 167,
+            "living_entrants": 1
+          },
+          "rejection_counts": {},
+          "observation_sha256": "27822917e117b1e884641553521916959c128518d7e1f41ab38edaf39a9d50a1",
+          "migration_food_cost": 0
+        },
+        "11": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 1,
+            "dead_initial_people": 29,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 242,
+            "initial_cohort_meals": 308,
+            "meals_per_initial_person_tick_exact": "77/90",
+            "meals_per_observed_initial_person_tick_exact": "14/11",
+            "survivor_selected_meals": 18,
+            "meals_per_survivor_selected_person_tick_exact": "3/2",
+            "entrant_meals": 110,
+            "entrant_observed_person_ticks": 118,
+            "living_entrants": 0
+          },
+          "rejection_counts": {
+            "admission:arrival_individual_liquidity": 6,
+            "admission:capacity": 4,
+            "admission:current_public_liquidity": 11,
+            "funded_origin_exit_barrier": 383,
+            "governance_unfunded": 67,
+            "moving_food": 45,
+            "no_strict_advantage": 31
+          },
+          "observation_sha256": "bbe2b013cdbcd72a9d7241297e00f008fbfb5dfcba09436d3da7c680a4fc7ed8",
+          "migration_food_cost": 12
+        }
+      },
+      "contrasts": {
+        "surviving_initial_people": {
+          "exit_effect_no_barrier": 5,
+          "exit_effect_requested_barrier": 1,
+          "barrier_effect_exit_disabled": 0,
+          "barrier_effect_exit_enabled": -4,
+          "interaction": -4
+        },
+        "initial_cohort_meals": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": -49,
+          "barrier_effect_exit_disabled": -11,
+          "barrier_effect_exit_enabled": -60,
+          "interaction": -49
+        },
+        "committed_person_moves": {
+          "exit_effect_no_barrier": 13,
+          "exit_effect_requested_barrier": 13,
+          "barrier_effect_exit_disabled": 0,
+          "barrier_effect_exit_enabled": 0,
+          "interaction": 0
+        },
+        "barrier_committed_site_ticks": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": -6,
+          "barrier_effect_exit_disabled": 19,
+          "barrier_effect_exit_enabled": 13,
+          "interaction": -6
+        },
+        "barrier_food": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": -6,
+          "barrier_effect_exit_disabled": 19,
+          "barrier_effect_exit_enabled": 13,
+          "interaction": -6
+        },
+        "barrier_labor": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": -6,
+          "barrier_effect_exit_disabled": 19,
+          "barrier_effect_exit_enabled": 13,
+          "interaction": -6
+        }
+      }
+    },
+    {
+      "environment": "constrained",
+      "seed": 1,
+      "initial_regimes": [
+        "hereditary",
+        "resident_vote",
+        "neo_monarchy"
+      ],
+      "initial_state_sha256": "5e9eea5e8f254c9b03b888e3c898f83df954f9301f0421261a97648171b7279a",
+      "initial_rng_sha256": "1cebfb554f95174f412f8d2ad7b326ad4c28f191a7d80b0c22b5886dc76f6635",
+      "cells": {
+        "00": {
+          "surviving_initial_people": 1,
+          "initial_cohort_meals": 352,
+          "committed_person_moves": 0,
+          "barrier_committed_site_ticks": 0,
+          "barrier_food": 0,
+          "barrier_labor": 0
+        },
+        "10": {
+          "surviving_initial_people": 1,
+          "initial_cohort_meals": 353,
+          "committed_person_moves": 12,
+          "barrier_committed_site_ticks": 0,
+          "barrier_food": 0,
+          "barrier_labor": 0
+        },
+        "01": {
+          "surviving_initial_people": 1,
+          "initial_cohort_meals": 367,
+          "committed_person_moves": 0,
+          "barrier_committed_site_ticks": 21,
+          "barrier_food": 21,
+          "barrier_labor": 21
+        },
+        "11": {
+          "surviving_initial_people": 1,
+          "initial_cohort_meals": 376,
+          "committed_person_moves": 7,
+          "barrier_committed_site_ticks": 19,
+          "barrier_food": 19,
+          "barrier_labor": 19
+        }
+      },
+      "audit": {
+        "00": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 1,
+            "dead_initial_people": 29,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 258,
+            "initial_cohort_meals": 352,
+            "meals_per_initial_person_tick_exact": "44/45",
+            "meals_per_observed_initial_person_tick_exact": "176/129",
+            "survivor_selected_meals": 18,
+            "meals_per_survivor_selected_person_tick_exact": "3/2",
+            "entrant_meals": 196,
+            "entrant_observed_person_ticks": 176,
+            "living_entrants": 1
+          },
+          "rejection_counts": {},
+          "observation_sha256": "57f7761f121fdf963cc3dcb7998994d8a0782d701eeacc851ead8896bf7e2fb2",
+          "migration_food_cost": 0
+        },
+        "10": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 1,
+            "dead_initial_people": 29,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 260,
+            "initial_cohort_meals": 353,
+            "meals_per_initial_person_tick_exact": "353/360",
+            "meals_per_observed_initial_person_tick_exact": "353/260",
+            "survivor_selected_meals": 20,
+            "meals_per_survivor_selected_person_tick_exact": "5/3",
+            "entrant_meals": 183,
+            "entrant_observed_person_ticks": 159,
+            "living_entrants": 3
+          },
+          "rejection_counts": {
+            "admission:arrival_individual_liquidity": 7,
+            "admission:capacity": 1,
+            "admission:current_public_liquidity": 41,
+            "arrival_household_liquidity": 4,
+            "governance_unfunded": 181,
+            "moving_food": 349,
+            "no_strict_advantage": 87
+          },
+          "observation_sha256": "a73f5f98d11cf41a580e9c1addecb2b9563f96cbcf824b7912e651502cd11b02",
+          "migration_food_cost": 10
+        },
+        "01": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 1,
+            "dead_initial_people": 29,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 265,
+            "initial_cohort_meals": 367,
+            "meals_per_initial_person_tick_exact": "367/360",
+            "meals_per_observed_initial_person_tick_exact": "367/265",
+            "survivor_selected_meals": 21,
+            "meals_per_survivor_selected_person_tick_exact": "7/4",
+            "entrant_meals": 177,
+            "entrant_observed_person_ticks": 156,
+            "living_entrants": 1
+          },
+          "rejection_counts": {},
+          "observation_sha256": "9d7ab5120c91d7fdf01760f9d9c2437a107b1ed8d6ac41abde36e194d0e1ac63",
+          "migration_food_cost": 0
+        },
+        "11": {
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 1,
+            "dead_initial_people": 29,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 272,
+            "initial_cohort_meals": 376,
+            "meals_per_initial_person_tick_exact": "47/45",
+            "meals_per_observed_initial_person_tick_exact": "47/34",
+            "survivor_selected_meals": 17,
+            "meals_per_survivor_selected_person_tick_exact": "17/12",
+            "entrant_meals": 163,
+            "entrant_observed_person_ticks": 141,
+            "living_entrants": 0
+          },
+          "rejection_counts": {
+            "admission:arrival_individual_liquidity": 3,
+            "admission:current_public_liquidity": 19,
+            "funded_origin_exit_barrier": 476,
+            "governance_unfunded": 75,
+            "moving_food": 57,
+            "no_strict_advantage": 43
+          },
+          "observation_sha256": "d9ee348820ff551b8c9548507f14a14c7b9ac1f14de175fb414eaf9e3e598902",
+          "migration_food_cost": 7
+        }
+      },
+      "contrasts": {
+        "surviving_initial_people": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": 0,
+          "barrier_effect_exit_disabled": 0,
+          "barrier_effect_exit_enabled": 0,
+          "interaction": 0
+        },
+        "initial_cohort_meals": {
+          "exit_effect_no_barrier": 1,
+          "exit_effect_requested_barrier": 9,
+          "barrier_effect_exit_disabled": 15,
+          "barrier_effect_exit_enabled": 23,
+          "interaction": 8
+        },
+        "committed_person_moves": {
+          "exit_effect_no_barrier": 12,
+          "exit_effect_requested_barrier": 7,
+          "barrier_effect_exit_disabled": 0,
+          "barrier_effect_exit_enabled": -5,
+          "interaction": -5
+        },
+        "barrier_committed_site_ticks": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": -2,
+          "barrier_effect_exit_disabled": 21,
+          "barrier_effect_exit_enabled": 19,
+          "interaction": -2
+        },
+        "barrier_food": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": -2,
+          "barrier_effect_exit_disabled": 21,
+          "barrier_effect_exit_enabled": 19,
+          "interaction": -2
+        },
+        "barrier_labor": {
+          "exit_effect_no_barrier": 0,
+          "exit_effect_requested_barrier": -2,
+          "barrier_effect_exit_disabled": 21,
+          "barrier_effect_exit_enabled": 19,
+          "interaction": -2
+        }
+      }
+    }
+  ],
+  "equal_case_summaries": {
+    "abundant": {
+      "surviving_initial_people": {
+        "exit_effect_no_barrier": {
+          "mean_exact": "5/3",
+          "minimum": -4,
+          "maximum": 7
+        },
+        "exit_effect_requested_barrier": {
+          "mean_exact": "5/3",
+          "minimum": -11,
+          "maximum": 13
+        },
+        "barrier_effect_exit_disabled": {
+          "mean_exact": "-65/12",
+          "minimum": -15,
+          "maximum": 5
+        },
+        "barrier_effect_exit_enabled": {
+          "mean_exact": "-65/12",
+          "minimum": -13,
+          "maximum": 4
+        },
+        "interaction": {
+          "mean_exact": "0",
+          "minimum": -14,
+          "maximum": 11
+        }
+      },
+      "initial_cohort_meals": {
+        "exit_effect_no_barrier": {
+          "mean_exact": "21/4",
+          "minimum": -66,
+          "maximum": 53
+        },
+        "exit_effect_requested_barrier": {
+          "mean_exact": "21",
+          "minimum": -109,
+          "maximum": 144
+        },
+        "barrier_effect_exit_disabled": {
+          "mean_exact": "-185/3",
+          "minimum": -141,
+          "maximum": 26
+        },
+        "barrier_effect_exit_enabled": {
+          "mean_exact": "-551/12",
+          "minimum": -113,
+          "maximum": 16
+        },
+        "interaction": {
+          "mean_exact": "63/4",
+          "minimum": -113,
+          "maximum": 102
+        }
+      },
+      "committed_person_moves": {
+        "exit_effect_no_barrier": {
+          "mean_exact": "69/4",
+          "minimum": 12,
+          "maximum": 31
+        },
+        "exit_effect_requested_barrier": {
+          "mean_exact": "13",
+          "minimum": 0,
+          "maximum": 22
+        },
+        "barrier_effect_exit_disabled": {
+          "mean_exact": "0",
+          "minimum": 0,
+          "maximum": 0
+        },
+        "barrier_effect_exit_enabled": {
+          "mean_exact": "-17/4",
+          "minimum": -16,
+          "maximum": 1
+        },
+        "interaction": {
+          "mean_exact": "-17/4",
+          "minimum": -16,
+          "maximum": 1
+        }
+      },
+      "barrier_committed_site_ticks": {
+        "exit_effect_no_barrier": {
+          "mean_exact": "0",
+          "minimum": 0,
+          "maximum": 0
+        },
+        "exit_effect_requested_barrier": {
+          "mean_exact": "-8/3",
+          "minimum": -9,
+          "maximum": 5
+        },
+        "barrier_effect_exit_disabled": {
+          "mean_exact": "325/12",
+          "minimum": 24,
+          "maximum": 31
+        },
+        "barrier_effect_exit_enabled": {
+          "mean_exact": "293/12",
+          "minimum": 19,
+          "maximum": 29
+        },
+        "interaction": {
+          "mean_exact": "-8/3",
+          "minimum": -9,
+          "maximum": 5
+        }
+      },
+      "barrier_food": {
+        "exit_effect_no_barrier": {
+          "mean_exact": "0",
+          "minimum": 0,
+          "maximum": 0
+        },
+        "exit_effect_requested_barrier": {
+          "mean_exact": "-8/3",
+          "minimum": -9,
+          "maximum": 5
+        },
+        "barrier_effect_exit_disabled": {
+          "mean_exact": "325/12",
+          "minimum": 24,
+          "maximum": 31
+        },
+        "barrier_effect_exit_enabled": {
+          "mean_exact": "293/12",
+          "minimum": 19,
+          "maximum": 29
+        },
+        "interaction": {
+          "mean_exact": "-8/3",
+          "minimum": -9,
+          "maximum": 5
+        }
+      },
+      "barrier_labor": {
+        "exit_effect_no_barrier": {
+          "mean_exact": "0",
+          "minimum": 0,
+          "maximum": 0
+        },
+        "exit_effect_requested_barrier": {
+          "mean_exact": "-8/3",
+          "minimum": -9,
+          "maximum": 5
+        },
+        "barrier_effect_exit_disabled": {
+          "mean_exact": "325/12",
+          "minimum": 24,
+          "maximum": 31
+        },
+        "barrier_effect_exit_enabled": {
+          "mean_exact": "293/12",
+          "minimum": 19,
+          "maximum": 29
+        },
+        "interaction": {
+          "mean_exact": "-8/3",
+          "minimum": -9,
+          "maximum": 5
+        }
+      }
+    },
+    "constrained": {
+      "surviving_initial_people": {
+        "exit_effect_no_barrier": {
+          "mean_exact": "5/6",
+          "minimum": -2,
+          "maximum": 5
+        },
+        "exit_effect_requested_barrier": {
+          "mean_exact": "1/3",
+          "minimum": -2,
+          "maximum": 2
+        },
+        "barrier_effect_exit_disabled": {
+          "mean_exact": "-5/12",
+          "minimum": -2,
+          "maximum": 2
+        },
+        "barrier_effect_exit_enabled": {
+          "mean_exact": "-11/12",
+          "minimum": -4,
+          "maximum": 1
+        },
+        "interaction": {
+          "mean_exact": "-1/2",
+          "minimum": -4,
+          "maximum": 3
+        }
+      },
+      "initial_cohort_meals": {
+        "exit_effect_no_barrier": {
+          "mean_exact": "-27/2",
+          "minimum": -53,
+          "maximum": 29
+        },
+        "exit_effect_requested_barrier": {
+          "mean_exact": "-277/12",
+          "minimum": -49,
+          "maximum": 21
+        },
+        "barrier_effect_exit_disabled": {
+          "mean_exact": "5/12",
+          "minimum": -30,
+          "maximum": 19
+        },
+        "barrier_effect_exit_enabled": {
+          "mean_exact": "-55/6",
+          "minimum": -60,
+          "maximum": 23
+        },
+        "interaction": {
+          "mean_exact": "-115/12",
+          "minimum": -49,
+          "maximum": 16
+        }
+      },
+      "committed_person_moves": {
+        "exit_effect_no_barrier": {
+          "mean_exact": "203/12",
+          "minimum": 12,
+          "maximum": 26
+        },
+        "exit_effect_requested_barrier": {
+          "mean_exact": "77/6",
+          "minimum": 0,
+          "maximum": 22
+        },
+        "barrier_effect_exit_disabled": {
+          "mean_exact": "0",
+          "minimum": 0,
+          "maximum": 0
+        },
+        "barrier_effect_exit_enabled": {
+          "mean_exact": "-49/12",
+          "minimum": -16,
+          "maximum": 0
+        },
+        "interaction": {
+          "mean_exact": "-49/12",
+          "minimum": -16,
+          "maximum": 0
+        }
+      },
+      "barrier_committed_site_ticks": {
+        "exit_effect_no_barrier": {
+          "mean_exact": "0",
+          "minimum": 0,
+          "maximum": 0
+        },
+        "exit_effect_requested_barrier": {
+          "mean_exact": "-23/12",
+          "minimum": -7,
+          "maximum": 9
+        },
+        "barrier_effect_exit_disabled": {
+          "mean_exact": "75/4",
+          "minimum": 15,
+          "maximum": 22
+        },
+        "barrier_effect_exit_enabled": {
+          "mean_exact": "101/6",
+          "minimum": 13,
+          "maximum": 24
+        },
+        "interaction": {
+          "mean_exact": "-23/12",
+          "minimum": -7,
+          "maximum": 9
+        }
+      },
+      "barrier_food": {
+        "exit_effect_no_barrier": {
+          "mean_exact": "0",
+          "minimum": 0,
+          "maximum": 0
+        },
+        "exit_effect_requested_barrier": {
+          "mean_exact": "-23/12",
+          "minimum": -7,
+          "maximum": 9
+        },
+        "barrier_effect_exit_disabled": {
+          "mean_exact": "75/4",
+          "minimum": 15,
+          "maximum": 22
+        },
+        "barrier_effect_exit_enabled": {
+          "mean_exact": "101/6",
+          "minimum": 13,
+          "maximum": 24
+        },
+        "interaction": {
+          "mean_exact": "-23/12",
+          "minimum": -7,
+          "maximum": 9
+        }
+      },
+      "barrier_labor": {
+        "exit_effect_no_barrier": {
+          "mean_exact": "0",
+          "minimum": 0,
+          "maximum": 0
+        },
+        "exit_effect_requested_barrier": {
+          "mean_exact": "-23/12",
+          "minimum": -7,
+          "maximum": 9
+        },
+        "barrier_effect_exit_disabled": {
+          "mean_exact": "75/4",
+          "minimum": 15,
+          "maximum": 22
+        },
+        "barrier_effect_exit_enabled": {
+          "mean_exact": "101/6",
+          "minimum": 13,
+          "maximum": 24
+        },
+        "interaction": {
+          "mean_exact": "-23/12",
+          "minimum": -7,
+          "maximum": 9
+        }
+      }
+    }
+  },
+  "scope": "All six initial regime placements, two predeclared seeds, two environments;96 arm runs. Same initial people/resources/RNG within each four-cell case. Requests are not guaranteed funded barriers. Barrier food/labor costs are included in governance, not charged twice. Interaction is a synthetic configuration contrast, not identified human causality or pure movement suppression. Founder outcomes exclude entrants; stateful RNG draw alignment can diverge; no welfare ranking or uncertainty estimate."
+}

@@ -55,7 +55,7 @@ def _rng_states(world):
     return {name:rng.getstate() for name,rng in sorted(vars(world).items()) if isinstance(rng,Random)}
 
 
-def run_pair(*,seed=0,ticks=12,config_overrides=None,enabled_arms=(False,True),regimes=None,randomization='continuous',track_entry_cohorts=False):
+def run_pair(*,seed=0,ticks=12,config_overrides=None,enabled_arms=(False,True),regimes=None,randomization='continuous',track_entry_cohorts=False,site_actions=None):
     """Clone one initialized world before toggling exit.
 
     Default continuous mode never re-seeds; opt-in keyed mode resets each named
@@ -89,6 +89,7 @@ def run_pair(*,seed=0,ticks=12,config_overrides=None,enabled_arms=(False,True),r
     for world,enabled in zip(worlds,enabled_arms):
         world.config=replace(world.config,exit_enabled=enabled)
         world.mechanism_config=world.config
+        if site_actions is not None:world.set_actions(deepcopy(site_actions))
         world.check()
     ledgers=[EntryCohortLedger(founders) for _ in worlds] if track_entry_cohorts else None
     history=[[],[]];rng_divergence=None
@@ -129,6 +130,10 @@ def run_pair(*,seed=0,ticks=12,config_overrides=None,enabled_arms=(False,True),r
                    living & {p for p in founders if origin[p]==site},ticks) for site in range(3)}
         arms.append({'exit_enabled':world.config.exit_enabled,'configuration':json.loads(json.dumps(asdict(world.config))),
                      **({'entry_cohorts':ledgers[arm_index].summary()} if ledgers is not None else {}),
+                     **({'barrier_accounting':{
+                         'committed_site_ticks':sum(e['event']=='exit_barrier_committed' for e in world.mechanism_events),
+                         'food_charged_within_governance':sum(e['food'] for e in world.mechanism_events if e['event']=='exit_barrier_committed'),
+                         'reserved_labor_shifts':sum(e['labor'] for e in world.mechanism_events if e['event']=='exit_barrier_committed')}} if site_actions is not None else {}),
                      'cohort':cohort_summary(founders,world.observations,living,ticks),
                      'by_initial_site':by_origin,'trajectory':trace,
                      'committed_household_moves':len(moves),
@@ -140,6 +145,7 @@ def run_pair(*,seed=0,ticks=12,config_overrides=None,enabled_arms=(False,True),r
                      'observation_sha256':_digest(world.observations)})
     left,right=[a['cohort'] for a in arms]
     return {'schema':'institutional-lab/paired-exit-cohort/v1','seed':seed,'ticks':ticks,
+            **({'site_actions':deepcopy(worlds[0].mechanism_actions)} if site_actions is not None else {}),
             **({'initial_regimes':list(regimes)} if regimes is not None else {}),
             **({'randomization_protocol':'tick_stream_keyed',
                 'randomization_trace':randomization_trace,

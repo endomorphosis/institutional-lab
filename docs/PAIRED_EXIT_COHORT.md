@@ -118,3 +118,7 @@ retains a fixed comparison showing sensitivity of some exit-effect signs.
 
 See [horizon sensitivity](EXIT_HORIZON_SENSITIVITY.md) for repeated within-path
 founder survival-time and meal contrasts beyond the 12-tick endpoint.
+
+[Exit/barrier factorial](EXIT_BARRIER_FACTORIAL.md) separates permission from
+persistent costly barrier requests using all four configurations and balanced
+initial regime placements.
