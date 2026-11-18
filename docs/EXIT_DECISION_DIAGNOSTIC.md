@@ -104,3 +104,6 @@ of institutional mechanisms.
 
 [Receipt robustness](RECEIPT_ROBUSTNESS.md) bounds forecast ranking over every
 nonnegative unit-sum E/U/N receipt mapping, rather than assuming6/1/2 is identified.
+
+[Gain robustness](GAIN_ROBUSTNESS.md) removes uniform-gain averaging as a
+universal ranking assumption, retaining exact threshold jumps and limiting bounds.
