@@ -115,3 +115,6 @@ fixed design choice without turning origin labels into causal regime effects.
 named RNG streams to matching seeds at each tick boundary. It preserves default
 continuous behavior, does not promise within-tick person/event alignment, and
 retains a fixed comparison showing sensitivity of some exit-effect signs.
+
+See [horizon sensitivity](EXIT_HORIZON_SENSITIVITY.md) for repeated within-path
+founder survival-time and meal contrasts beyond the 12-tick endpoint.
