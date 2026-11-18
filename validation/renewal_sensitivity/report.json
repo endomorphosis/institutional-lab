@@ -1,0 +1,830 @@
+{
+  "schema": "institutional-lab/empirical-renewal-sensitivity/v1",
+  "source_manifest_sha256": "60c9e5fb80550e4e0a11221d86e4cf300868d748e0bd61d3ed5203697a781424",
+  "frozen_fit_sha256": "0a9025f12608d433d64c765773fcf13829f31c32819c968d4b7311c4d8a3debc",
+  "schedules": {
+    "empirical_table": {
+      "schema": "institutional-lab/renewal-sensitivity/v1",
+      "steps_per_year": 48,
+      "intrinsic_rate_per_year": -0.008639854753097677,
+      "discounted_kernel_mass": 1.0000000000000004,
+      "discounted_mean_maternal_age_years": 30.353220608743488,
+      "uniform_log_fertility_derivative": 0.032945433135090185,
+      "fertility_bins": [
+        {
+          "age_start": 10,
+          "age_end_exclusive": 15,
+          "discounted_reproduction_share": 0.0005410258257232405,
+          "dr_d_log_fertility_multiplier": 1.7824330165721976e-05
+        },
+        {
+          "age_start": 15,
+          "age_end_exclusive": 20,
+          "discounted_reproduction_share": 0.03555218743144494,
+          "dr_d_log_fertility_multiplier": 0.001171282213828863
+        },
+        {
+          "age_start": 20,
+          "age_end_exclusive": 25,
+          "discounted_reproduction_share": 0.16409294028896912,
+          "dr_d_log_fertility_multiplier": 0.005406112992230578
+        },
+        {
+          "age_start": 25,
+          "age_end_exclusive": 30,
+          "discounted_reproduction_share": 0.2741170144235355,
+          "dr_d_log_fertility_multiplier": 0.00903090376988114
+        },
+        {
+          "age_start": 30,
+          "age_end_exclusive": 35,
+          "discounted_reproduction_share": 0.29854737548618543,
+          "dr_d_log_fertility_multiplier": 0.009835772596736785
+        },
+        {
+          "age_start": 35,
+          "age_end_exclusive": 40,
+          "discounted_reproduction_share": 0.17968976744882337,
+          "dr_d_log_fertility_multiplier": 0.005919957218545115
+        },
+        {
+          "age_start": 40,
+          "age_end_exclusive": 45,
+          "discounted_reproduction_share": 0.04355973361737125,
+          "dr_d_log_fertility_multiplier": 0.0014350942912734446
+        },
+        {
+          "age_start": 45,
+          "age_end_exclusive": 50,
+          "discounted_reproduction_share": 0.0038999554779472075,
+          "dr_d_log_fertility_multiplier": 0.00012848572242853842
+        }
+      ],
+      "female_mortality_years": [
+        {
+          "age_start": 0,
+          "age_end_exclusive": 1,
+          "discounted_expected_hazard_exposure_years": 1.0,
+          "dr_d_annual_hazard": -0.032945433135090185,
+          "dr_d_annual_death_probability": -0.03311634927990197
+        },
+        {
+          "age_start": 1,
+          "age_end_exclusive": 2,
+          "discounted_expected_hazard_exposure_years": 1.0,
+          "dr_d_annual_hazard": -0.032945433135090185,
+          "dr_d_annual_death_probability": -0.032957150844830994
+        },
+        {
+          "age_start": 2,
+          "age_end_exclusive": 3,
+          "discounted_expected_hazard_exposure_years": 1.0,
+          "dr_d_annual_hazard": -0.032945433135090185,
+          "dr_d_annual_death_probability": -0.03295298874134592
+        },
+        {
+          "age_start": 3,
+          "age_end_exclusive": 4,
+          "discounted_expected_hazard_exposure_years": 1.0,
+          "dr_d_annual_hazard": -0.032945433135090185,
+          "dr_d_annual_death_probability": -0.03295104052377051
+        },
+        {
+          "age_start": 4,
+          "age_end_exclusive": 5,
+          "discounted_expected_hazard_exposure_years": 1.0,
+          "dr_d_annual_hazard": -0.032945433135090185,
+          "dr_d_annual_death_probability": -0.032950524135321894
+        },
+        {
+          "age_start": 5,
+          "age_end_exclusive": 6,
+          "discounted_expected_hazard_exposure_years": 1.0,
+          "dr_d_annual_hazard": -0.032945433135090185,
+          "dr_d_annual_death_probability": -0.03294986170598237
+        },
+        {
+          "age_start": 6,
+          "age_end_exclusive": 7,
+          "discounted_expected_hazard_exposure_years": 1.0,
+          "dr_d_annual_hazard": -0.032945433135090185,
+          "dr_d_annual_death_probability": -0.032949446757563464
+        },
+        {
+          "age_start": 7,
+          "age_end_exclusive": 8,
+          "discounted_expected_hazard_exposure_years": 1.0,
+          "dr_d_annual_hazard": -0.032945433135090185,
+          "dr_d_annual_death_probability": -0.03294916704373006
+        },
+        {
+          "age_start": 8,
+          "age_end_exclusive": 9,
+          "discounted_expected_hazard_exposure_years": 1.0,
+          "dr_d_annual_hazard": -0.032945433135090185,
+          "dr_d_annual_death_probability": -0.03294897192549211
+        },
+        {
+          "age_start": 9,
+          "age_end_exclusive": 10,
+          "discounted_expected_hazard_exposure_years": 1.0,
+          "dr_d_annual_hazard": -0.032945433135090185,
+          "dr_d_annual_death_probability": -0.03294885697292574
+        },
+        {
+          "age_start": 10,
+          "age_end_exclusive": 11,
+          "discounted_expected_hazard_exposure_years": 0.999946890637182,
+          "dr_d_annual_hazard": -0.032943683424128616,
+          "dr_d_annual_death_probability": -0.0329471158543772
+        },
+        {
+          "age_start": 11,
+          "age_end_exclusive": 12,
+          "discounted_expected_hazard_exposure_years": 0.9998400654420764,
+          "dr_d_annual_hazard": -0.03294016402180612,
+          "dr_d_annual_death_probability": -0.03294381311788852
+        },
+        {
+          "age_start": 12,
+          "age_end_exclusive": 13,
+          "discounted_expected_hazard_exposure_years": 0.9997323253977904,
+          "dr_d_annual_hazard": -0.03293661447938113,
+          "dr_d_annual_death_probability": -0.03294078555902056
+        },
+        {
+          "age_start": 13,
+          "age_end_exclusive": 14,
+          "discounted_expected_hazard_exposure_years": 0.9996236644138218,
+          "dr_d_annual_hazard": -0.032933034596199395,
+          "dr_d_annual_death_probability": -0.03293806847105362
+        },
+        {
+          "age_start": 14,
+          "age_end_exclusive": 15,
+          "discounted_expected_hazard_exposure_years": 0.9995140774308762,
+          "dr_d_annual_hazard": -0.03292942420558029,
+          "dr_d_annual_death_probability": -0.03293555199316445
+        },
+        {
+          "age_start": 15,
+          "age_end_exclusive": 16,
+          "discounted_expected_hazard_exposure_years": 0.9959678914958544,
+          "dr_d_annual_hazard": -0.032812593573973425,
+          "dr_d_annual_death_probability": -0.03281990023105916
+        },
+        {
+          "age_start": 16,
+          "age_end_exclusive": 17,
+          "discounted_expected_hazard_exposure_years": 0.9889464505041351,
+          "dr_d_annual_hazard": -0.03258126915926876,
+          "dr_d_annual_death_probability": -0.03258969804900256
+        },
+        {
+          "age_start": 17,
+          "age_end_exclusive": 18,
+          "discounted_expected_hazard_exposure_years": 0.9818659120657198,
+          "dr_d_annual_hazard": -0.03234799775358551,
+          "dr_d_annual_death_probability": -0.032357463114393754
+        },
+        {
+          "age_start": 18,
+          "age_end_exclusive": 19,
+          "discounted_expected_hazard_exposure_years": 0.9747260193453047,
+          "dr_d_annual_hazard": -0.03211277089537336,
+          "dr_d_annual_death_probability": -0.03212314965366818
+        },
+        {
+          "age_start": 19,
+          "age_end_exclusive": 20,
+          "discounted_expected_hazard_exposure_years": 0.9675264965867537,
+          "dr_d_annual_hazard": -0.031875579499726955,
+          "dr_d_annual_death_probability": -0.031886795280942
+        },
+        {
+          "age_start": 20,
+          "age_end_exclusive": 21,
+          "discounted_expected_hazard_exposure_years": 0.9477879991074438,
+          "dr_d_annual_hazard": -0.031225286150835207,
+          "dr_d_annual_death_probability": -0.031237281043535566
+        },
+        {
+          "age_start": 21,
+          "age_end_exclusive": 22,
+          "discounted_expected_hazard_exposure_years": 0.9153725677334325,
+          "dr_d_annual_hazard": -0.03015734572395761,
+          "dr_d_annual_death_probability": -0.030169969528896824
+        },
+        {
+          "age_start": 22,
+          "age_end_exclusive": 23,
+          "discounted_expected_hazard_exposure_years": 0.8826895158461774,
+          "dr_d_annual_hazard": -0.029080588423355366,
+          "dr_d_annual_death_probability": -0.029093629874339645
+        },
+        {
+          "age_start": 23,
+          "age_end_exclusive": 24,
+          "discounted_expected_hazard_exposure_years": 0.8497376060320498,
+          "dr_d_annual_hazard": -0.027994973481900505,
+          "dr_d_annual_death_probability": -0.02800817794174924
+        },
+        {
+          "age_start": 24,
+          "age_end_exclusive": 25,
+          "discounted_expected_hazard_exposure_years": 0.8165154159993117,
+          "dr_d_annual_hazard": -0.02690045404157567,
+          "dr_d_annual_death_probability": -0.026913679057327496
+        },
+        {
+          "age_start": 25,
+          "age_end_exclusive": 26,
+          "discounted_expected_hazard_exposure_years": 0.7728797367095808,
+          "dr_d_annual_hazard": -0.0254628576872316,
+          "dr_d_annual_death_probability": -0.025475848010018575
+        },
+        {
+          "age_start": 26,
+          "age_end_exclusive": 27,
+          "discounted_expected_hazard_exposure_years": 0.7187187929600596,
+          "dr_d_annual_hazard": -0.02367850193639837,
+          "dr_d_annual_death_probability": -0.023691173688760198
+        },
+        {
+          "age_start": 27,
+          "age_end_exclusive": 28,
+          "discounted_expected_hazard_exposure_years": 0.664117227554921,
+          "dr_d_annual_hazard": -0.021879629714272122,
+          "dr_d_annual_death_probability": -0.021892187339303135
+        },
+        {
+          "age_start": 28,
+          "age_end_exclusive": 29,
+          "discounted_expected_hazard_exposure_years": 0.609073621099314,
+          "dr_d_annual_hazard": -0.020066194258274703,
+          "dr_d_annual_death_probability": -0.020078832851963428
+        },
+        {
+          "age_start": 29,
+          "age_end_exclusive": 30,
+          "discounted_expected_hazard_exposure_years": 0.5535874395302226,
+          "dr_d_annual_hazard": -0.01823817797346873,
+          "dr_d_annual_death_probability": -0.018250885536114148
+        },
+        {
+          "age_start": 30,
+          "age_end_exclusive": 31,
+          "discounted_expected_hazard_exposure_years": 0.4963430436439631,
+          "dr_d_annual_hazard": -0.016352236556439335,
+          "dr_d_annual_death_probability": -0.0163647820033927
+        },
+        {
+          "age_start": 31,
+          "age_end_exclusive": 32,
+          "discounted_expected_hazard_exposure_years": 0.4373269861845848,
+          "dr_d_annual_hazard": -0.01440792698151475,
+          "dr_d_annual_death_probability": -0.014419954786764427
+        },
+        {
+          "age_start": 32,
+          "age_end_exclusive": 33,
+          "discounted_expected_hazard_exposure_years": 0.37784845764558406,
+          "dr_d_annual_hazard": -0.012448381096559545,
+          "dr_d_annual_death_probability": -0.012459577082186526
+        },
+        {
+          "age_start": 33,
+          "age_end_exclusive": 34,
+          "discounted_expected_hazard_exposure_years": 0.317907699963169,
+          "dr_d_annual_hazard": -0.010473606872266896,
+          "dr_d_annual_death_probability": -0.010483669616790283
+        },
+        {
+          "age_start": 34,
+          "age_end_exclusive": 35,
+          "discounted_expected_hazard_exposure_years": 0.2575048603953957,
+          "dr_d_annual_hazard": -0.008483609160117242,
+          "dr_d_annual_death_probability": -0.008492283346204395
+        },
+        {
+          "age_start": 35,
+          "age_end_exclusive": 36,
+          "discounted_expected_hazard_exposure_years": 0.20946904509176056,
+          "dr_d_annual_hazard": -0.006901048418941788,
+          "dr_d_annual_death_probability": -0.006908557198740364
+        },
+        {
+          "age_start": 36,
+          "age_end_exclusive": 37,
+          "discounted_expected_hazard_exposure_years": 0.17393005012112117,
+          "dr_d_annual_hazard": -0.0057302008364482826,
+          "dr_d_annual_death_probability": -0.005736849075026509
+        },
+        {
+          "age_start": 37,
+          "age_end_exclusive": 38,
+          "discounted_expected_hazard_exposure_years": 0.1381242591739471,
+          "dr_d_annual_hazard": -0.004550563544949142,
+          "dr_d_annual_death_probability": -0.004556202316821711
+        },
+        {
+          "age_start": 38,
+          "age_end_exclusive": 39,
+          "discounted_expected_hazard_exposure_years": 0.10205251239230896,
+          "dr_d_annual_hazard": -0.0033621642232887776,
+          "dr_d_annual_death_probability": -0.0033666180275205636
+        },
+        {
+          "age_start": 39,
+          "age_end_exclusive": 40,
+          "discounted_expected_hazard_exposure_years": 0.06571592993429427,
+          "dr_d_annual_hazard": -0.0021650397755605634,
+          "dr_d_annual_death_probability": -0.0021681040103262088
+        },
+        {
+          "age_start": 40,
+          "age_end_exclusive": 41,
+          "discounted_expected_hazard_exposure_years": 0.043169337752605334,
+          "dr_d_annual_hazard": -0.0014222325304145834,
+          "dr_d_annual_death_probability": -0.0014243869111288396
+        },
+        {
+          "age_start": 41,
+          "age_end_exclusive": 42,
+          "discounted_expected_hazard_exposure_years": 0.03454789895079962,
+          "dr_d_annual_hazard": -0.0011381954948414214,
+          "dr_d_annual_death_probability": -0.0011400385707448124
+        },
+        {
+          "age_start": 42,
+          "age_end_exclusive": 43,
+          "discounted_expected_hazard_exposure_years": 0.02586570649175371,
+          "dr_d_annual_hazard": -0.0008521569037159399,
+          "dr_d_annual_death_probability": -0.000853624062214302
+        },
+        {
+          "age_start": 43,
+          "age_end_exclusive": 44,
+          "discounted_expected_hazard_exposure_years": 0.017123225106584414,
+          "dr_d_annual_hazard": -0.0005641320678060743,
+          "dr_d_annual_death_probability": -0.0005651595572849864
+        },
+        {
+          "age_start": 44,
+          "age_end_exclusive": 45,
+          "discounted_expected_hazard_exposure_years": 0.0083209223968125,
+          "dr_d_annual_hazard": -0.00027413639244646055,
+          "dr_d_annual_death_probability": -0.0002746642287861822
+        },
+        {
+          "age_start": 45,
+          "age_end_exclusive": 46,
+          "discounted_expected_hazard_exposure_years": 0.0035153340385337827,
+          "dr_d_annual_hazard": -0.00011581420251402129,
+          "dr_d_annual_death_probability": -0.0001160510461019023
+        },
+        {
+          "age_start": 46,
+          "age_end_exclusive": 47,
+          "discounted_expected_hazard_exposure_years": 0.002742716980885897,
+          "dr_d_annual_hazard": -9.035999890225274e-05,
+          "dr_d_annual_death_probability": -9.055756130944197e-05
+        },
+        {
+          "age_start": 47,
+          "age_end_exclusive": 48,
+          "discounted_expected_hazard_exposure_years": 0.0019650983746220072,
+          "dr_d_annual_hazard": -6.474101710498374e-05,
+          "dr_d_annual_death_probability": -6.489290134357873e-05
+        },
+        {
+          "age_start": 48,
+          "age_end_exclusive": 49,
+          "discounted_expected_hazard_exposure_years": 0.001182570083068896,
+          "dr_d_annual_hazard": -3.896028359930436e-05,
+          "dr_d_annual_death_probability": -3.9058492547887335e-05
+        },
+        {
+          "age_start": 49,
+          "age_end_exclusive": 50,
+          "discounted_expected_hazard_exposure_years": 0.00039523812966641683,
+          "dr_d_annual_hazard": -1.302129137336304e-05,
+          "dr_d_annual_death_probability": -1.3056563963170153e-05
+        }
+      ],
+      "scope": "Local partial derivatives of stationary female renewal r, holding other schedules and female birth fraction fixed. Fertility directions multiply reporting-bin rates, not fitted curve parameters. Mortality directions change one annual constant hazard and all subsequent survival. Not calibrated behavioral responses, finite interventions, uncertainty intervals or policy effects."
+    },
+    "fitted_interior": {
+      "schema": "institutional-lab/renewal-sensitivity/v1",
+      "steps_per_year": 48,
+      "intrinsic_rate_per_year": -0.008353393121335775,
+      "discounted_kernel_mass": 1.0000000000000007,
+      "discounted_mean_maternal_age_years": 30.362774137223525,
+      "uniform_log_fertility_derivative": 0.03293506698302777,
+      "fertility_bins": [
+        {
+          "age_start": 10,
+          "age_end_exclusive": 15,
+          "discounted_reproduction_share": 0.00053908931015909,
+          "dr_d_log_fertility_multiplier": 1.7754942539923863e-05
+        },
+        {
+          "age_start": 15,
+          "age_end_exclusive": 20,
+          "discounted_reproduction_share": 0.044736403737497446,
+          "dr_d_log_fertility_multiplier": 0.0014733964536742523
+        },
+        {
+          "age_start": 20,
+          "age_end_exclusive": 25,
+          "discounted_reproduction_share": 0.1505425287650513,
+          "dr_d_log_fertility_multiplier": 0.00495812826867135
+        },
+        {
+          "age_start": 25,
+          "age_end_exclusive": 30,
+          "discounted_reproduction_share": 0.2817746792437578,
+          "dr_d_log_fertility_multiplier": 0.009280267935014328
+        },
+        {
+          "age_start": 30,
+          "age_end_exclusive": 35,
+          "discounted_reproduction_share": 0.2935620652205476,
+          "dr_d_log_fertility_multiplier": 0.009668486281714702
+        },
+        {
+          "age_start": 35,
+          "age_end_exclusive": 40,
+          "discounted_reproduction_share": 0.17017874101785077,
+          "dr_d_log_fertility_multiplier": 0.005604848234510251
+        },
+        {
+          "age_start": 40,
+          "age_end_exclusive": 45,
+          "discounted_reproduction_share": 0.054819258337976656,
+          "dr_d_log_fertility_multiplier": 0.0018054759453211648
+        },
+        {
+          "age_start": 45,
+          "age_end_exclusive": 50,
+          "discounted_reproduction_share": 0.0038472343671593886,
+          "dr_d_log_fertility_multiplier": 0.00012670892158180092
+        }
+      ],
+      "female_mortality_years": [
+        {
+          "age_start": 0,
+          "age_end_exclusive": 1,
+          "discounted_expected_hazard_exposure_years": 1.0,
+          "dr_d_annual_hazard": -0.03293506698302777,
+          "dr_d_annual_death_probability": -0.03310592934974109
+        },
+        {
+          "age_start": 1,
+          "age_end_exclusive": 2,
+          "discounted_expected_hazard_exposure_years": 1.0,
+          "dr_d_annual_hazard": -0.03293506698302777,
+          "dr_d_annual_death_probability": -0.0329467810058369
+        },
+        {
+          "age_start": 2,
+          "age_end_exclusive": 3,
+          "discounted_expected_hazard_exposure_years": 1.0,
+          "dr_d_annual_hazard": -0.03293506698302777,
+          "dr_d_annual_death_probability": -0.032942620211941456
+        },
+        {
+          "age_start": 3,
+          "age_end_exclusive": 4,
+          "discounted_expected_hazard_exposure_years": 1.0,
+          "dr_d_annual_hazard": -0.03293506698302777,
+          "dr_d_annual_death_probability": -0.03294067260736511
+        },
+        {
+          "age_start": 4,
+          "age_end_exclusive": 5,
+          "discounted_expected_hazard_exposure_years": 1.0,
+          "dr_d_annual_hazard": -0.03293506698302777,
+          "dr_d_annual_death_probability": -0.03294015638139611
+        },
+        {
+          "age_start": 5,
+          "age_end_exclusive": 6,
+          "discounted_expected_hazard_exposure_years": 1.0,
+          "dr_d_annual_hazard": -0.03293506698302777,
+          "dr_d_annual_death_probability": -0.03293949416048739
+        },
+        {
+          "age_start": 6,
+          "age_end_exclusive": 7,
+          "discounted_expected_hazard_exposure_years": 1.0,
+          "dr_d_annual_hazard": -0.03293506698302777,
+          "dr_d_annual_death_probability": -0.03293907934263039
+        },
+        {
+          "age_start": 7,
+          "age_end_exclusive": 8,
+          "discounted_expected_hazard_exposure_years": 1.0,
+          "dr_d_annual_hazard": -0.03293506698302777,
+          "dr_d_annual_death_probability": -0.032938799716807854
+        },
+        {
+          "age_start": 8,
+          "age_end_exclusive": 9,
+          "discounted_expected_hazard_exposure_years": 1.0,
+          "dr_d_annual_hazard": -0.03293506698302777,
+          "dr_d_annual_death_probability": -0.03293860465996309
+        },
+        {
+          "age_start": 9,
+          "age_end_exclusive": 10,
+          "discounted_expected_hazard_exposure_years": 1.0,
+          "dr_d_annual_hazard": -0.03293506698302777,
+          "dr_d_annual_death_probability": -0.0329384897435661
+        },
+        {
+          "age_start": 10,
+          "age_end_exclusive": 11,
+          "discounted_expected_hazard_exposure_years": 0.9999470476210224,
+          "dr_d_annual_hazard": -0.03293332299287923,
+          "dr_d_annual_death_probability": -0.03293675434366572
+        },
+        {
+          "age_start": 11,
+          "age_end_exclusive": 12,
+          "discounted_expected_hazard_exposure_years": 0.9998405585532926,
+          "dr_d_annual_hazard": -0.03292981576830059,
+          "dr_d_annual_death_probability": -0.032933463718008274
+        },
+        {
+          "age_start": 12,
+          "age_end_exclusive": 13,
+          "discounted_expected_hazard_exposure_years": 0.9997331882767845,
+          "dr_d_annual_hazard": -0.03292627952105181,
+          "dr_d_annual_death_probability": -0.03293044929187626
+        },
+        {
+          "age_start": 13,
+          "age_end_exclusive": 14,
+          "discounted_expected_hazard_exposure_years": 0.9996249312371142,
+          "dr_d_annual_hazard": -0.03292271406819888,
+          "dr_d_annual_death_probability": -0.03292774636554144
+        },
+        {
+          "age_start": 14,
+          "age_end_exclusive": 15,
+          "discounted_expected_hazard_exposure_years": 0.9995157829119743,
+          "dr_d_annual_hazard": -0.032919119260799316,
+          "dr_d_annual_death_probability": -0.03292524513075163
+        },
+        {
+          "age_start": 15,
+          "age_end_exclusive": 16,
+          "discounted_expected_hazard_exposure_years": 0.9974829613799826,
+          "dr_d_annual_hazard": -0.03285216814747863,
+          "dr_d_annual_death_probability": -0.032859483616968575
+        },
+        {
+          "age_start": 16,
+          "age_end_exclusive": 17,
+          "discounted_expected_hazard_exposure_years": 0.9924211877746704,
+          "dr_d_annual_hazard": -0.03268545829473475,
+          "dr_d_annual_death_probability": -0.032693914138566926
+        },
+        {
+          "age_start": 17,
+          "age_end_exclusive": 18,
+          "discounted_expected_hazard_exposure_years": 0.9853091687147567,
+          "dr_d_annual_hazard": -0.032451223470611926,
+          "dr_d_annual_death_probability": -0.032460719036339306
+        },
+        {
+          "age_start": 18,
+          "age_end_exclusive": 19,
+          "discounted_expected_hazard_exposure_years": 0.975558818266226,
+          "dr_d_annual_hazard": -0.03213009502548157,
+          "dr_d_annual_death_probability": -0.0321404793828871
+        },
+        {
+          "age_start": 19,
+          "age_end_exclusive": 20,
+          "discounted_expected_hazard_exposure_years": 0.9625155649796325,
+          "dr_d_annual_hazard": -0.03170051460481101,
+          "dr_d_annual_death_probability": -0.03171166878747348
+        },
+        {
+          "age_start": 20,
+          "age_end_exclusive": 21,
+          "discounted_expected_hazard_exposure_years": 0.945490432196976,
+          "dr_d_annual_hazard": -0.031139790716219282,
+          "dr_d_annual_death_probability": -0.031151752766672508
+        },
+        {
+          "age_start": 21,
+          "age_end_exclusive": 22,
+          "discounted_expected_hazard_exposure_years": 0.9238067565916865,
+          "dr_d_annual_hazard": -0.030425637407720828,
+          "dr_d_annual_death_probability": -0.03043837351902525
+        },
+        {
+          "age_start": 22,
+          "age_end_exclusive": 23,
+          "discounted_expected_hazard_exposure_years": 0.8968596182168941,
+          "dr_d_annual_hazard": -0.02953813160034612,
+          "dr_d_annual_death_probability": -0.029551378240676263
+        },
+        {
+          "age_start": 23,
+          "age_end_exclusive": 24,
+          "discounted_expected_hazard_exposure_years": 0.8641834225279902,
+          "dr_d_annual_hazard": -0.028461938906581545,
+          "dr_d_annual_death_probability": -0.02847536362119155
+        },
+        {
+          "age_start": 24,
+          "age_end_exclusive": 25,
+          "discounted_expected_hazard_exposure_years": 0.8255207488244655,
+          "dr_d_annual_hazard": -0.02718858115841301,
+          "dr_d_annual_death_probability": -0.027201947825515882
+        },
+        {
+          "age_start": 25,
+          "age_end_exclusive": 26,
+          "discounted_expected_hazard_exposure_years": 0.7808837143427702,
+          "dr_d_annual_hazard": -0.025718457437834658,
+          "dr_d_annual_death_probability": -0.02573157815931079
+        },
+        {
+          "age_start": 26,
+          "age_end_exclusive": 27,
+          "discounted_expected_hazard_exposure_years": 0.7305983058490766,
+          "dr_d_annual_hazard": -0.024062304140825948,
+          "dr_d_annual_death_probability": -0.024075181288212493
+        },
+        {
+          "age_start": 27,
+          "age_end_exclusive": 28,
+          "discounted_expected_hazard_exposure_years": 0.6753232679450041,
+          "dr_d_annual_hazard": -0.02224181706496592,
+          "dr_d_annual_death_probability": -0.02225458256430744
+        },
+        {
+          "age_start": 28,
+          "age_end_exclusive": 29,
+          "discounted_expected_hazard_exposure_years": 0.616037441316172,
+          "dr_d_annual_hazard": -0.020289234393801165,
+          "dr_d_annual_death_probability": -0.02030201346822146
+        },
+        {
+          "age_start": 29,
+          "age_end_exclusive": 30,
+          "discounted_expected_hazard_exposure_years": 0.5539932941466208,
+          "dr_d_annual_hazard": -0.018245806250867164,
+          "dr_d_annual_death_probability": -0.018258519128561763
+        },
+        {
+          "age_start": 30,
+          "age_end_exclusive": 31,
+          "discounted_expected_hazard_exposure_years": 0.4906392600103218,
+          "dr_d_annual_hazard": -0.016159236892943126,
+          "dr_d_annual_death_probability": -0.016171634270424035
+        },
+        {
+          "age_start": 31,
+          "age_end_exclusive": 32,
+          "discounted_expected_hazard_exposure_years": 0.42751887105858943,
+          "dr_d_annual_hazard": -0.014080362654823056,
+          "dr_d_annual_death_probability": -0.014092117007831252
+        },
+        {
+          "age_start": 32,
+          "age_end_exclusive": 33,
+          "discounted_expected_hazard_exposure_years": 0.3661585286411155,
+          "dr_d_annual_hazard": -0.01205945566720203,
+          "dr_d_annual_death_probability": -0.012070301856057586
+        },
+        {
+          "age_start": 33,
+          "age_end_exclusive": 34,
+          "discounted_expected_hazard_exposure_years": 0.30795760310500514,
+          "dr_d_annual_hazard": -0.010142604286196025,
+          "dr_d_annual_death_probability": -0.010152349012819672
+        },
+        {
+          "age_start": 34,
+          "age_end_exclusive": 35,
+          "discounted_expected_hazard_exposure_years": 0.25409378555932133,
+          "dr_d_annual_hazard": -0.008368595847367342,
+          "dr_d_annual_death_probability": -0.008377152436467356
+        },
+        {
+          "age_start": 35,
+          "age_end_exclusive": 36,
+          "discounted_expected_hazard_exposure_years": 0.20545425596473382,
+          "dr_d_annual_hazard": -0.006766649682146641,
+          "dr_d_annual_death_probability": -0.006774012227567693
+        },
+        {
+          "age_start": 36,
+          "age_end_exclusive": 37,
+          "discounted_expected_hazard_exposure_years": 0.1625989100306641,
+          "dr_d_annual_hazard": -0.005355205993227228,
+          "dr_d_annual_death_probability": -0.005361419158890124
+        },
+        {
+          "age_start": 37,
+          "age_end_exclusive": 38,
+          "discounted_expected_hazard_exposure_years": 0.12575706138050638,
+          "dr_d_annual_hazard": -0.004141817240155712,
+          "dr_d_annual_death_probability": -0.00414694951933925
+        },
+        {
+          "age_start": 38,
+          "age_end_exclusive": 39,
+          "discounted_expected_hazard_exposure_years": 0.09485441286136313,
+          "dr_d_annual_hazard": -0.0031240364412247657,
+          "dr_d_annual_death_probability": -0.003128174801458868
+        },
+        {
+          "age_start": 39,
+          "age_end_exclusive": 40,
+          "discounted_expected_hazard_exposure_years": 0.06956346514553402,
+          "dr_d_annual_hazard": -0.0022910773841396804,
+          "dr_d_annual_death_probability": -0.0022943200030746823
+        },
+        {
+          "age_start": 40,
+          "age_end_exclusive": 41,
+          "discounted_expected_hazard_exposure_years": 0.04936831621803438,
+          "dr_d_annual_hazard": -0.0016259488014802584,
+          "dr_d_annual_death_probability": -0.0016284117691493045
+        },
+        {
+          "age_start": 41,
+          "age_end_exclusive": 42,
+          "discounted_expected_hazard_exposure_years": 0.03363434667642399,
+          "dr_d_annual_hazard": -0.0011077494607184015,
+          "dr_d_annual_death_probability": -0.0011095432354673773
+        },
+        {
+          "age_start": 42,
+          "age_end_exclusive": 43,
+          "discounted_expected_hazard_exposure_years": 0.0216741919766986,
+          "dr_d_annual_hazard": -0.0007138409645555715,
+          "dr_d_annual_death_probability": -0.0007150699845084226
+        },
+        {
+          "age_start": 43,
+          "age_end_exclusive": 44,
+          "discounted_expected_hazard_exposure_years": 0.012803798755267848,
+          "dr_d_annual_hazard": -0.0004216939696419542,
+          "dr_d_annual_death_probability": -0.00042246202758769875
+        },
+        {
+          "age_start": 44,
+          "age_end_exclusive": 45,
+          "discounted_expected_hazard_exposure_years": 0.006384949291347304,
+          "dr_d_annual_hazard": -0.00021028873259375914,
+          "dr_d_annual_death_probability": -0.00021069363335832536
+        },
+        {
+          "age_start": 45,
+          "age_end_exclusive": 46,
+          "discounted_expected_hazard_exposure_years": 0.0034675754691012297,
+          "dr_d_annual_hazard": -0.00011420483034355294,
+          "dr_d_annual_death_probability": -0.00011443838271610099
+        },
+        {
+          "age_start": 46,
+          "age_end_exclusive": 47,
+          "discounted_expected_hazard_exposure_years": 0.0027050728156448353,
+          "dr_d_annual_hazard": -8.909175437723018e-05,
+          "dr_d_annual_death_probability": -8.928654390433627e-05
+        },
+        {
+          "age_start": 47,
+          "age_end_exclusive": 48,
+          "discounted_expected_hazard_exposure_years": 0.001937853894089898,
+          "dr_d_annual_hazard": -6.3823347805172e-05,
+          "dr_d_annual_death_probability": -6.397307916589889e-05
+        },
+        {
+          "age_start": 48,
+          "age_end_exclusive": 49,
+          "discounted_expected_hazard_exposure_years": 0.001166012076789196,
+          "dr_d_annual_hazard": -3.840268585207149e-05,
+          "dr_d_annual_death_probability": -3.849948923879944e-05
+        },
+        {
+          "age_start": 49,
+          "age_end_exclusive": 50,
+          "discounted_expected_hazard_exposure_years": 0.00038965461986173444,
+          "dr_d_annual_hazard": -1.2833301005392446e-05,
+          "dr_d_annual_death_probability": -1.2868064359445056e-05
+        }
+      ],
+      "scope": "Local partial derivatives of stationary female renewal r, holding other schedules and female birth fraction fixed. Fertility directions multiply reporting-bin rates, not fitted curve parameters. Mortality directions change one annual constant hazard and all subsequent survival. Not calibrated behavioral responses, finite interventions, uncertainty intervals or policy effects."
+    }
+  },
+  "scope": "Existing2024 period inputs,48 cells/year; no refit, target-year lookup or model selection. Synthetic newborn female renewal model with no migration or age-structure momentum. Derivative magnitudes use different units across fertility and mortality; do not rank policies by them."
+}

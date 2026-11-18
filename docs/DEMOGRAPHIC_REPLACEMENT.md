@@ -78,3 +78,7 @@ malformed inputs, population-count independence, mutation detection and retained
 report reproduction. Independent review reconstructs the results separately.
 The engine's finite-population projection has its own discretization and timing;
 this module does not assert an exact spectral equivalence to that implementation.
+
+[Age-specific renewal sensitivity](RENEWAL_SENSITIVITY.md) gives local
+fertility-bin and female mortality-hazard derivatives, with explicit units and
+without interpreting them as policy effects.
