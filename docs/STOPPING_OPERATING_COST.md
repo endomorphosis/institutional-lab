@@ -94,3 +94,8 @@ zero-gain, retained-cost timing and immediate-extraction cases are explicit.
 Report reproduction verifies exact arithmetic, all cash-flow/probability/regret
 identities and zero-cost parity. The original stopping report reproduces
 unchanged after the core's signed-receipt extension.
+
+[Cash-feasible stopping](LIQUID_STOPPING.md) adds working-capital constraints,
+with an unlimited-financing benchmark using the same upfront-cost timing.
+It deliberately does not treat differences from this next-receipt-time cost
+assay as pure liquidity effects.
