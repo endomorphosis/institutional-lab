@@ -103,3 +103,8 @@ The follow-on [`WEIGHT_READINESS.md`](WEIGHT_READINESS.md) audits released
 December person-weight coverage across panels and computes exact binary-completion
 sensitivity for the selected cohort. It deliberately does not attach national
 estimates or survey confidence intervals to the wave-one-only calculation.
+
+[`REPLICATE_JOIN.md`](REPLICATE_JOIN.md) reports a real all-panel join and
+denominator audit of the released 240 replicate weights. It exposes base-weight
+precision differences and unmatched December rows; no ratio or standard error
+is reported pending an explicit validated policy for those discrepancies.
