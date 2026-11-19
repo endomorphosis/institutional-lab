@@ -1,0 +1,97 @@
+{
+  "result": {
+    "blockers": [
+      "wave-one-only target excludes other overlapping panels",
+      "baseline January selection is not the December interviewed population",
+      "replicate weights have not been acquired or joined",
+      "edited flags and missing outcomes require explicit interpretation"
+    ],
+    "complete_definition_table": {
+      "id_repeat_0_flag_repeat_0": 9978,
+      "id_repeat_0_flag_repeat_1": 0,
+      "id_repeat_1_flag_repeat_0": 4,
+      "id_repeat_1_flag_repeat_1": 71
+    },
+    "december_weight_audit": {
+      "2020": {
+        "people": 6778,
+        "positive_weight_people": 6773,
+        "weight_sum": {
+          "denominator": 100000000,
+          "numerator": 7754820951893879
+        }
+      },
+      "2021": {
+        "people": 6154,
+        "positive_weight_people": 6151,
+        "weight_sum": {
+          "denominator": 12500000,
+          "numerator": 708970609144617
+        }
+      },
+      "2022": {
+        "people": 13724,
+        "positive_weight_people": 13715,
+        "weight_sum": {
+          "denominator": 100000000,
+          "numerator": 13297671628605817
+        }
+      },
+      "2023": {
+        "people": 12857,
+        "positive_weight_people": 12845,
+        "weight_sum": {
+          "denominator": 100000000,
+          "numerator": 6135861046342761
+        }
+      }
+    },
+    "fixed_cohort": {
+      "baseline_adults": 10060,
+      "complete_flag_people": 10053,
+      "excluded_from_complete_definition_comparison": 7,
+      "incomplete_flag_people": 7,
+      "missing_flag_months": 32,
+      "observed_flag_months": 110628,
+      "repeat_flag_lower": 71,
+      "repeat_flag_upper": 78
+    },
+    "interpretation": "unweighted bounds over binary completions of suppressed/unobserved flags; not confidence intervals or missing people outside release",
+    "outcome_scope": "wave one only; January adult domestic in-frame cohort",
+    "population_estimation_ready": false,
+    "repeat_flag_share_bounds": [
+      {
+        "denominator": 10060,
+        "numerator": 71
+      },
+      {
+        "denominator": 5030,
+        "numerator": 39
+      }
+    ],
+    "weight_audit_scope": "all released panels, one December weight per person"
+  },
+  "source": {
+    "files": {
+      "dictionary.pdf": {
+        "bytes": 3991831,
+        "sha256": "0f1c5fbd29b24d3f1c18e7168a0f6d9fdfa7578b58d247fa9f475093a6db894f",
+        "url": "https://www2.census.gov/programs-surveys/sipp/tech-documentation/data-dictionaries/2023/2023_SIPP_Data_Dictionary.pdf"
+      },
+      "pu2023_csv.zip": {
+        "bytes": 109036604,
+        "sha256": "9c5363d56aca2041db20d46d17b81e9be931eb5b18bd5f5238b367d2dd7fb74b",
+        "url": "https://www2.census.gov/programs-surveys/sipp/data/datasets/2023/pu2023_csv.zip"
+      },
+      "schema.json": {
+        "bytes": 755059,
+        "sha256": "a1985e1a6dcc8006521bdf22c7ffd36f37f752921b59972f2dbdeb6cd6328113",
+        "url": "https://www2.census.gov/programs-surveys/sipp/data/datasets/2023/pu2023_schema.json"
+      }
+    },
+    "reference_year": 2022,
+    "release": 2023,
+    "retrieved_utc": "2026-11-19",
+    "wave": 1
+  }
+}

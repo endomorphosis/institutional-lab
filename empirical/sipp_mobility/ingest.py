@@ -88,7 +88,7 @@ def normalize(records):
                 weighted=False, confidence_intervals=None)
 
 
-def evaluate(source_dir):
+def read_records(source_dir, *, extra_fields=()):
     source_dir = Path(source_dir)
     manifest = json.loads(Path(__file__).with_name('manifest.json').read_text())
     for name, info in manifest['files'].items():
@@ -104,13 +104,17 @@ def evaluate(source_dir):
             reader = csv.reader(f, delimiter='|')
             header = next(reader)
             if header != expected: raise ValueError('header/schema mismatch')
-            indices = [header.index(x) for x in FIELDS]
-            def records():
-                for row in reader:
-                    if len(row) != len(header): raise ValueError('row width mismatch')
-                    yield {name:row[i].strip() for name,i in zip(FIELDS,indices)}
-            result = normalize(records())
-    return dict(source=manifest, result=result)
+            names = FIELDS + tuple(extra_fields)
+            if len(set(names)) != len(names): raise ValueError("duplicate selected fields")
+            indices = [header.index(x) for x in names]
+            for row in reader:
+                if len(row) != len(header): raise ValueError('row width mismatch')
+                yield {name:row[i].strip() for name,i in zip(names,indices)}
+
+
+def evaluate(source_dir):
+    manifest = json.loads(Path(__file__).with_name('manifest.json').read_text())
+    return dict(source=manifest, result=normalize(read_records(source_dir)))
 
 
 if __name__ == '__main__':

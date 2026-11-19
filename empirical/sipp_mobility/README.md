@@ -98,3 +98,8 @@ The original fixture above remains synthetic. The subsequent
 normalization and aggregate-only unweighted diagnostic, including dictionary
 codes, allocation flags and explicit selection. It does not turn the fixture
 into an empirical model validation or feasible-exit estimate.
+
+The follow-on [`WEIGHT_READINESS.md`](WEIGHT_READINESS.md) audits released
+December person-weight coverage across panels and computes exact binary-completion
+sensitivity for the selected cohort. It deliberately does not attach national
+estimates or survey confidence intervals to the wave-one-only calculation.
