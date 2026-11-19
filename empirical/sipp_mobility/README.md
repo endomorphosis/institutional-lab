@@ -108,3 +108,11 @@ estimates or survey confidence intervals to the wave-one-only calculation.
 denominator audit of the released 240 replicate weights. It exposes base-weight
 precision differences and unmatched December rows; no ratio or standard error
 is reported pending an explicit validated policy for those discrepancies.
+
+## Exact conditional ratio follow-on
+
+[CONDITIONAL_RATIO.md](CONDITIONAL_RATIO.md) computes the matched complete-record
+point ratio, primary-versus-replicate-base perturbation envelope, and exact
+primary-centered versus replicate-base-centered Fay quadratic sensitivity.
+It preserves the earlier QA receipt and distinguishes verified arithmetic from
+unestablished population uncertainty; no population SE or CI is reported.
