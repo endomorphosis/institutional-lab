@@ -33,3 +33,7 @@ Lowest-stock is an alternative food allocation, not forced nutrition or a migrat
 
 `python -m institutional_lab.budget_seed_validation` emits the report.
 `python -m unittest discover -s tests -p test_budget_seed_validation.py -v` checks the frozen seed design, exact statistics, full replay, paired deltas and escrow accounting. `make check` runs the aggregate gate.
+
+## Fiscal mechanism, rather than movement as payoff
+
+[The fiscal accounting audit](MIGRATION_FISCAL_AUDIT.md) separately replays the original development seeds to measure actual taxes, cash receipts and treasury stocks. It identifies the missing extraction-payoff counterfactual without treating movement counts as owner losses. The fresh-seed report above is unchanged.
