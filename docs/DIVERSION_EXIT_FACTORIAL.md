@@ -46,3 +46,7 @@ This narrows the missing counterfactual identified by the [fiscal audit](MIGRATI
 
 `python -m institutional_lab.diversion_exit_factorial` emits the report.
 `python -m unittest discover -s tests -p test_diversion_exit_factorial.py -v` checks positive/no-cash settlement controls, audit scheduling, full replay, treatment fulfillment, exit gating and exact factorial contrasts. `make check` is the full gate.
+
+## Sequenced positive-first-stage prototype
+
+[The settled diversion and explicit relocation experiment](SETTLED_DIVERSION_EXIT.md) requires identical positive onset extraction before toggling a one-shot migration request. It reports actual movement and downstream cash with audits retained, under explicitly constructed preference evidence rather than a population-level automatic-exit claim.
