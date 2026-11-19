@@ -39,8 +39,10 @@ def cash_summary(events,executive):
         original_executive_source_cash=sum(r['amount'] for r in source if r['destination']==f'person:{executive}'))
 
 
-def evaluate():
+def evaluate(*, audit_effective=True):
+    if type(audit_effective) is not bool:raise ValueError("audit_effective must be Boolean")
     base,executive,household=prepare();arms=[]
+    base.config=replace(base.config,audit_effective=audit_effective);base.mechanism_config=base.config
     for request in (False,True):
         for gate in (False,True):
             w=deepcopy(base,{id(base.technology):base.technology});cursor=len(w.adapter_ledger.events)
@@ -75,10 +77,10 @@ def evaluate():
         if arms[offset]['onset_settlement']['source_diversion']!=offset//2:raise ArithmeticError('Diversion first stage failed')
         if arms[offset]['migration_result']['accepted'] or not arms[offset+1]['migration_result']['accepted']:raise ArithmeticError('Movement first stage failed')
     fields=tuple(arms[0]['total'])
-    return json.loads(json.dumps(dict(schema='institutional-lab/settled-diversion-exit/v1',settings=SETUP,
+    return json.loads(json.dumps(dict(schema='institutional-lab/settled-diversion-exit/v1',settings=SETUP if audit_effective else dict(SETUP,audit_effective=False),
         executive=executive,household=list(household),constructed_observations=base.observations,
         onset_governance_funded=[base.governance_funded(i) for i in (0,1)],common_initial_rng_sha256=_digest(_rng_states(base)),
         arms=arms,interaction={f:arms[3]['total'][f]-arms[1]['total'][f]-arms[2]['total'][f]+arms[0]['total'][f] for f in fields},
-        scope='Constructed one-shot settlement then explicit relocation; later exit disabled and request cleared. Actual receipts, no grants or equity measure. Audit/removal retained; not automatic behavioral exit or empirical evidence.')))
+        scope='Constructed one-shot settlement then explicit relocation; later exit disabled and request cleared. Actual receipts, no grants or equity measure. '+('Audit/removal retained' if audit_effective else 'Diversion audit disabled at onset')+'; not automatic behavioral exit or empirical evidence.')))
 
 if __name__=='__main__':print(json.dumps(evaluate(),indent=2))

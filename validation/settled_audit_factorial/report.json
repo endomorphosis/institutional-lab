@@ -1,0 +1,2246 @@
+{
+  "schema": "institutional-lab/settled-audit-factorial/v1",
+  "conditions": [
+    {
+      "audit_effective": false,
+      "protocol": {
+        "schema": "institutional-lab/settled-diversion-exit/v1",
+        "settings": {
+          "founders_per_group": 10,
+          "group_capacity": 32,
+          "initial_food": 24,
+          "maximum_age": 100,
+          "maturity": 2,
+          "trace": true,
+          "genetic_strength": 0.4,
+          "genetic_mutation": 0.0,
+          "trait_mutation": 0.0,
+          "social_mutation": 0.0,
+          "reproductive_mutation": 0.0,
+          "fertility_probability_low": 0.0,
+          "fertility_probability_high": 0.0,
+          "status_threshold": 100,
+          "partnership_limit": 2,
+          "investment_endowment": 2,
+          "bond_maintenance_cost": 1,
+          "conflict_enabled": false,
+          "resistance_enabled": false,
+          "social_genetics_enabled": true,
+          "institutional_learning": 0.0,
+          "institutional_mutation": 0.0,
+          "monitoring_cost": 0,
+          "private_tax_per_adult": 4,
+          "distribution_cash_limit": 4,
+          "environment": "abundant",
+          "exit_enabled": false,
+          "horizon": 7,
+          "audit_effective": false
+        },
+        "executive": 5,
+        "household": [
+          0
+        ],
+        "constructed_observations": [
+          {
+            "tick": 1,
+            "pid": 0,
+            "group": 0,
+            "claimholder": true,
+            "executive": false,
+            "consumption": 2,
+            "stock_change": 0
+          },
+          {
+            "tick": 1,
+            "pid": 0,
+            "group": 1,
+            "claimholder": true,
+            "executive": false,
+            "consumption": 2,
+            "stock_change": 4
+          }
+        ],
+        "onset_governance_funded": [
+          true,
+          true
+        ],
+        "common_initial_rng_sha256": "19023bda2d554682a30cd595a7bb2169472ea8f1c424b155799843ddd90adb7d",
+        "arms": [
+          {
+            "request": false,
+            "exit_gate": false,
+            "onset_settlement": {
+              "source_tax": 40,
+              "source_diversion": 0,
+              "source_stipend": 1,
+              "source_dividends": 0,
+              "original_executive_source_cash": 1
+            },
+            "after_settlement_sha256": "7b8dba506243c9108f7c88534601bf710b29ba2fb89fed31178b5064594b9014",
+            "onset_pending_removals": {},
+            "migration_result": {
+              "accepted": false,
+              "reason": "exit_prohibited",
+              "household": [
+                0
+              ],
+              "origin": 0,
+              "destination": 1
+            },
+            "migration_food_cost": 0,
+            "followup": {
+              "source_tax": 138,
+              "source_diversion": 0,
+              "source_stipend": 6,
+              "source_dividends": 0,
+              "original_executive_source_cash": 1
+            },
+            "total": {
+              "source_tax": 178,
+              "source_diversion": 0,
+              "source_stipend": 7,
+              "source_dividends": 0,
+              "original_executive_source_cash": 2
+            },
+            "history": [
+              {
+                "tick": 2,
+                "source_executive": 8,
+                "original_executive_alive": true,
+                "migrant_site": 0,
+                "migrant_alive": true,
+                "closing_rng_sha256": "a5dee765fc13fedbe347fd629b768675fe6f1b8c136fc4d1313d289a218355a9"
+              },
+              {
+                "tick": 3,
+                "source_executive": 2,
+                "original_executive_alive": true,
+                "migrant_site": 0,
+                "migrant_alive": true,
+                "closing_rng_sha256": "7d4dc968aab15cc5f8403d5ca4ebbb3ef2190e5452b8d91eff6116de087058a1"
+              },
+              {
+                "tick": 4,
+                "source_executive": 5,
+                "original_executive_alive": true,
+                "migrant_site": 0,
+                "migrant_alive": true,
+                "closing_rng_sha256": "3e333c9117c5a72dae99a509ed364484caf9722e94f92bf37e2eb6d475700efd"
+              },
+              {
+                "tick": 5,
+                "source_executive": 8,
+                "original_executive_alive": true,
+                "migrant_site": 0,
+                "migrant_alive": true,
+                "closing_rng_sha256": "22b888f7dd026f9cc8e981936c11a494963fbe855bc11607470a79242ec65f1d"
+              },
+              {
+                "tick": 6,
+                "source_executive": 2,
+                "original_executive_alive": true,
+                "migrant_site": 0,
+                "migrant_alive": true,
+                "closing_rng_sha256": "8a490a1b4495da79a4e878fd34fbe21937f29cb25972efb08d3e13cf87568952"
+              },
+              {
+                "tick": 7,
+                "source_executive": 8,
+                "original_executive_alive": false,
+                "migrant_site": 0,
+                "migrant_alive": true,
+                "closing_rng_sha256": "a555857e634fc5e2311d081f6220676cd2ef9c1aebe42dd52836e0ffa39558e7"
+              }
+            ],
+            "source_cash_events": [
+              {
+                "id": 10,
+                "tick": 1,
+                "source": "bank:0",
+                "destination": "person:5",
+                "amount": 1,
+                "cause": "executive_stipend"
+              },
+              {
+                "id": 43,
+                "tick": 2,
+                "source": "bank:0",
+                "destination": "person:8",
+                "amount": 1,
+                "cause": "executive_stipend"
+              },
+              {
+                "id": 76,
+                "tick": 3,
+                "source": "bank:0",
+                "destination": "person:2",
+                "amount": 1,
+                "cause": "executive_stipend"
+              },
+              {
+                "id": 103,
+                "tick": 4,
+                "source": "bank:0",
+                "destination": "person:5",
+                "amount": 1,
+                "cause": "executive_stipend"
+              },
+              {
+                "id": 125,
+                "tick": 5,
+                "source": "bank:0",
+                "destination": "person:8",
+                "amount": 1,
+                "cause": "executive_stipend"
+              },
+              {
+                "id": 145,
+                "tick": 6,
+                "source": "bank:0",
+                "destination": "person:2",
+                "amount": 1,
+                "cause": "executive_stipend"
+              },
+              {
+                "id": 163,
+                "tick": 7,
+                "source": "bank:0",
+                "destination": "person:8",
+                "amount": 1,
+                "cause": "executive_stipend"
+              }
+            ],
+            "audit_events": [],
+            "observation_sha256": "e84d91ffaea4d03006e43a339bb074897c1291abfe2bd750c484a3991a29781a",
+            "adapter_journal_sha256": "08e2d0f61a2440c50a35f2677db512a173029050e7f925b4d8ee74cae6bc6007"
+          },
+          {
+            "request": false,
+            "exit_gate": true,
+            "onset_settlement": {
+              "source_tax": 40,
+              "source_diversion": 0,
+              "source_stipend": 1,
+              "source_dividends": 0,
+              "original_executive_source_cash": 1
+            },
+            "after_settlement_sha256": "7b8dba506243c9108f7c88534601bf710b29ba2fb89fed31178b5064594b9014",
+            "onset_pending_removals": {},
+            "migration_result": {
+              "accepted": true,
+              "reason": "accepted",
+              "household": [
+                0
+              ],
+              "origin": 0,
+              "destination": 1,
+              "food_cost": 1,
+              "movement_fee_per_adult": 1,
+              "payment_sources": [
+                [
+                  0,
+                  1
+                ]
+              ],
+              "portable_food_before": {
+                "0": 16
+              },
+              "portable_food_after": {
+                "0": 15
+              },
+              "public_resources_moved": 0,
+              "admission": {
+                "accepted": true,
+                "reason": "accepted",
+                "horizon": 1,
+                "projected_harvest": 0,
+                "current_bank": 43,
+                "required_bank": 6,
+                "arrival_buffer": 2,
+                "condition": "current-funded buffer only; no guarantee against future shocks",
+                "future_births": "not promised or subsidized by admission",
+                "equipment": "not moved or presumed accessible"
+              },
+              "scores": {
+                "members": [
+                  {
+                    "pid": 0,
+                    "applicant_class": [
+                      true,
+                      false
+                    ],
+                    "origin": {
+                      "score": 2,
+                      "consumption": 2,
+                      "accumulation": 0,
+                      "person_ticks": 1,
+                      "observed_ticks": 1,
+                      "available_window": 1
+                    },
+                    "destination": {
+                      "score": 3,
+                      "consumption": 2,
+                      "accumulation": 4,
+                      "person_ticks": 1,
+                      "observed_ticks": 1,
+                      "available_window": 1
+                    }
+                  }
+                ],
+                "benefit": 12,
+                "moving_threshold": "1/4",
+                "rule": "12*sum(member matched-class score advantages)"
+              }
+            },
+            "migration_food_cost": 1,
+            "followup": {
+              "source_tax": 118,
+              "source_diversion": 0,
+              "source_stipend": 6,
+              "source_dividends": 0,
+              "original_executive_source_cash": 3
+            },
+            "total": {
+              "source_tax": 158,
+              "source_diversion": 0,
+              "source_stipend": 7,
+              "source_dividends": 0,
+              "original_executive_source_cash": 4
+            },
+            "history": [
+              {
+                "tick": 2,
+                "source_executive": 5,
+                "original_executive_alive": true,
+                "migrant_site": 1,
+                "migrant_alive": true,
+                "closing_rng_sha256": "3e442df73e86ad6f603b4f7b9b0866ada039ad71afa0aeb6011be7eefcdcbdd3"
+              },
+              {
+                "tick": 3,
+                "source_executive": 5,
+                "original_executive_alive": true,
+                "migrant_site": 1,
+                "migrant_alive": true,
+                "closing_rng_sha256": "36726d2364db5e8597d7addd97e60d6338531f57c1dcad199331113539e85b0d"
+              },
+              {
+                "tick": 4,
+                "source_executive": 8,
+                "original_executive_alive": true,
+                "migrant_site": 1,
+                "migrant_alive": true,
+                "closing_rng_sha256": "374b10799cb678ef58d26fb56619cbda05b028463641a30fb407dbad5b6a5ff0"
+              },
+              {
+                "tick": 5,
+                "source_executive": 8,
+                "original_executive_alive": true,
+                "migrant_site": 1,
+                "migrant_alive": true,
+                "closing_rng_sha256": "b7d06ed0231e4371ef1b71994867e6d00b4917294bcde555024d0c2eac4ead1e"
+              },
+              {
+                "tick": 6,
+                "source_executive": 5,
+                "original_executive_alive": true,
+                "migrant_site": 1,
+                "migrant_alive": true,
+                "closing_rng_sha256": "3c660ab01e441bd9dddecfc89e12c5b5995d60676a7f93e1f758483d43563803"
+              },
+              {
+                "tick": 7,
+                "source_executive": 8,
+                "original_executive_alive": true,
+                "migrant_site": 1,
+                "migrant_alive": true,
+                "closing_rng_sha256": "7687e94fff4fa4a7e17516b7e6b6ca57bce84a45389d63b72bde8ff15d5a8c97"
+              }
+            ],
+            "source_cash_events": [
+              {
+                "id": 10,
+                "tick": 1,
+                "source": "bank:0",
+                "destination": "person:5",
+                "amount": 1,
+                "cause": "executive_stipend"
+              },
+              {
+                "id": 43,
+                "tick": 2,
+                "source": "bank:0",
+                "destination": "person:5",
+                "amount": 1,
+                "cause": "executive_stipend"
+              },
+              {
+                "id": 76,
+                "tick": 3,
+                "source": "bank:0",
+                "destination": "person:5",
+                "amount": 1,
+                "cause": "executive_stipend"
+              },
+              {
+                "id": 104,
+                "tick": 4,
+                "source": "bank:0",
+                "destination": "person:8",
+                "amount": 1,
+                "cause": "executive_stipend"
+              },
+              {
+                "id": 126,
+                "tick": 5,
+                "source": "bank:0",
+                "destination": "person:8",
+                "amount": 1,
+                "cause": "executive_stipend"
+              },
+              {
+                "id": 145,
+                "tick": 6,
+                "source": "bank:0",
+                "destination": "person:5",
+                "amount": 1,
+                "cause": "executive_stipend"
+              },
+              {
+                "id": 163,
+                "tick": 7,
+                "source": "bank:0",
+                "destination": "person:8",
+                "amount": 1,
+                "cause": "executive_stipend"
+              }
+            ],
+            "audit_events": [],
+            "observation_sha256": "e3f392fe58860bcfac5fb4f2a9c93ccfd53ca2ee76bb88b404e72494002301fe",
+            "adapter_journal_sha256": "c6e9e223d86b434f6bba35fd11c5d1f9b413332089d3f50c4ff59441aa0551a7"
+          },
+          {
+            "request": true,
+            "exit_gate": false,
+            "onset_settlement": {
+              "source_tax": 40,
+              "source_diversion": 1,
+              "source_stipend": 1,
+              "source_dividends": 0,
+              "original_executive_source_cash": 2
+            },
+            "after_settlement_sha256": "5c556487713d7b61a5dc6db673a2ef1a699e15dceaf57b9249fcc5c6dd945170",
+            "onset_pending_removals": {},
+            "migration_result": {
+              "accepted": false,
+              "reason": "exit_prohibited",
+              "household": [
+                0
+              ],
+              "origin": 0,
+              "destination": 1
+            },
+            "migration_food_cost": 0,
+            "followup": {
+              "source_tax": 139,
+              "source_diversion": 0,
+              "source_stipend": 6,
+              "source_dividends": 0,
+              "original_executive_source_cash": 1
+            },
+            "total": {
+              "source_tax": 179,
+              "source_diversion": 1,
+              "source_stipend": 7,
+              "source_dividends": 0,
+              "original_executive_source_cash": 3
+            },
+            "history": [
+              {
+                "tick": 2,
+                "source_executive": 8,
+                "original_executive_alive": true,
+                "migrant_site": 0,
+                "migrant_alive": true,
+                "closing_rng_sha256": "a5dee765fc13fedbe347fd629b768675fe6f1b8c136fc4d1313d289a218355a9"
+              },
+              {
+                "tick": 3,
+                "source_executive": 2,
+                "original_executive_alive": true,
+                "migrant_site": 0,
+                "migrant_alive": true,
+                "closing_rng_sha256": "7d4dc968aab15cc5f8403d5ca4ebbb3ef2190e5452b8d91eff6116de087058a1"
+              },
+              {
+                "tick": 4,
+                "source_executive": 5,
+                "original_executive_alive": true,
+                "migrant_site": 0,
+                "migrant_alive": true,
+                "closing_rng_sha256": "3e333c9117c5a72dae99a509ed364484caf9722e94f92bf37e2eb6d475700efd"
+              },
+              {
+                "tick": 5,
+                "source_executive": 8,
+                "original_executive_alive": true,
+                "migrant_site": 0,
+                "migrant_alive": true,
+                "closing_rng_sha256": "22b888f7dd026f9cc8e981936c11a494963fbe855bc11607470a79242ec65f1d"
+              },
+              {
+                "tick": 6,
+                "source_executive": 2,
+                "original_executive_alive": true,
+                "migrant_site": 0,
+                "migrant_alive": true,
+                "closing_rng_sha256": "8a490a1b4495da79a4e878fd34fbe21937f29cb25972efb08d3e13cf87568952"
+              },
+              {
+                "tick": 7,
+                "source_executive": 8,
+                "original_executive_alive": false,
+                "migrant_site": 0,
+                "migrant_alive": true,
+                "closing_rng_sha256": "a555857e634fc5e2311d081f6220676cd2ef9c1aebe42dd52836e0ffa39558e7"
+              }
+            ],
+            "source_cash_events": [
+              {
+                "id": 10,
+                "tick": 1,
+                "source": "bank:0",
+                "destination": "person:5",
+                "amount": 1,
+                "cause": "executive_stipend"
+              },
+              {
+                "id": 11,
+                "tick": 1,
+                "source": "bank:0",
+                "destination": "person:5",
+                "amount": 1,
+                "cause": "executive_diversion"
+              },
+              {
+                "id": 44,
+                "tick": 2,
+                "source": "bank:0",
+                "destination": "person:8",
+                "amount": 1,
+                "cause": "executive_stipend"
+              },
+              {
+                "id": 77,
+                "tick": 3,
+                "source": "bank:0",
+                "destination": "person:2",
+                "amount": 1,
+                "cause": "executive_stipend"
+              },
+              {
+                "id": 104,
+                "tick": 4,
+                "source": "bank:0",
+                "destination": "person:5",
+                "amount": 1,
+                "cause": "executive_stipend"
+              },
+              {
+                "id": 126,
+                "tick": 5,
+                "source": "bank:0",
+                "destination": "person:8",
+                "amount": 1,
+                "cause": "executive_stipend"
+              },
+              {
+                "id": 146,
+                "tick": 6,
+                "source": "bank:0",
+                "destination": "person:2",
+                "amount": 1,
+                "cause": "executive_stipend"
+              },
+              {
+                "id": 164,
+                "tick": 7,
+                "source": "bank:0",
+                "destination": "person:8",
+                "amount": 1,
+                "cause": "executive_stipend"
+              }
+            ],
+            "audit_events": [],
+            "observation_sha256": "7f83f27d266b80aa5b8a8de2ff0152f88b263e1df7178cebf1850e6a8ae5c334",
+            "adapter_journal_sha256": "1dcaa2230ff1e8e1a165eae13bcc17f8e50be59ad3c5e1490d318143d5b69b6a"
+          },
+          {
+            "request": true,
+            "exit_gate": true,
+            "onset_settlement": {
+              "source_tax": 40,
+              "source_diversion": 1,
+              "source_stipend": 1,
+              "source_dividends": 0,
+              "original_executive_source_cash": 2
+            },
+            "after_settlement_sha256": "5c556487713d7b61a5dc6db673a2ef1a699e15dceaf57b9249fcc5c6dd945170",
+            "onset_pending_removals": {},
+            "migration_result": {
+              "accepted": true,
+              "reason": "accepted",
+              "household": [
+                0
+              ],
+              "origin": 0,
+              "destination": 1,
+              "food_cost": 1,
+              "movement_fee_per_adult": 1,
+              "payment_sources": [
+                [
+                  0,
+                  1
+                ]
+              ],
+              "portable_food_before": {
+                "0": 16
+              },
+              "portable_food_after": {
+                "0": 15
+              },
+              "public_resources_moved": 0,
+              "admission": {
+                "accepted": true,
+                "reason": "accepted",
+                "horizon": 1,
+                "projected_harvest": 0,
+                "current_bank": 43,
+                "required_bank": 6,
+                "arrival_buffer": 2,
+                "condition": "current-funded buffer only; no guarantee against future shocks",
+                "future_births": "not promised or subsidized by admission",
+                "equipment": "not moved or presumed accessible"
+              },
+              "scores": {
+                "members": [
+                  {
+                    "pid": 0,
+                    "applicant_class": [
+                      true,
+                      false
+                    ],
+                    "origin": {
+                      "score": 2,
+                      "consumption": 2,
+                      "accumulation": 0,
+                      "person_ticks": 1,
+                      "observed_ticks": 1,
+                      "available_window": 1
+                    },
+                    "destination": {
+                      "score": 3,
+                      "consumption": 2,
+                      "accumulation": 4,
+                      "person_ticks": 1,
+                      "observed_ticks": 1,
+                      "available_window": 1
+                    }
+                  }
+                ],
+                "benefit": 12,
+                "moving_threshold": "1/4",
+                "rule": "12*sum(member matched-class score advantages)"
+              }
+            },
+            "migration_food_cost": 1,
+            "followup": {
+              "source_tax": 119,
+              "source_diversion": 0,
+              "source_stipend": 6,
+              "source_dividends": 0,
+              "original_executive_source_cash": 3
+            },
+            "total": {
+              "source_tax": 159,
+              "source_diversion": 1,
+              "source_stipend": 7,
+              "source_dividends": 0,
+              "original_executive_source_cash": 5
+            },
+            "history": [
+              {
+                "tick": 2,
+                "source_executive": 5,
+                "original_executive_alive": true,
+                "migrant_site": 1,
+                "migrant_alive": true,
+                "closing_rng_sha256": "3e442df73e86ad6f603b4f7b9b0866ada039ad71afa0aeb6011be7eefcdcbdd3"
+              },
+              {
+                "tick": 3,
+                "source_executive": 5,
+                "original_executive_alive": true,
+                "migrant_site": 1,
+                "migrant_alive": true,
+                "closing_rng_sha256": "36726d2364db5e8597d7addd97e60d6338531f57c1dcad199331113539e85b0d"
+              },
+              {
+                "tick": 4,
+                "source_executive": 8,
+                "original_executive_alive": true,
+                "migrant_site": 1,
+                "migrant_alive": true,
+                "closing_rng_sha256": "374b10799cb678ef58d26fb56619cbda05b028463641a30fb407dbad5b6a5ff0"
+              },
+              {
+                "tick": 5,
+                "source_executive": 8,
+                "original_executive_alive": true,
+                "migrant_site": 1,
+                "migrant_alive": true,
+                "closing_rng_sha256": "b7d06ed0231e4371ef1b71994867e6d00b4917294bcde555024d0c2eac4ead1e"
+              },
+              {
+                "tick": 6,
+                "source_executive": 5,
+                "original_executive_alive": true,
+                "migrant_site": 1,
+                "migrant_alive": true,
+                "closing_rng_sha256": "3c660ab01e441bd9dddecfc89e12c5b5995d60676a7f93e1f758483d43563803"
+              },
+              {
+                "tick": 7,
+                "source_executive": 8,
+                "original_executive_alive": true,
+                "migrant_site": 1,
+                "migrant_alive": true,
+                "closing_rng_sha256": "7687e94fff4fa4a7e17516b7e6b6ca57bce84a45389d63b72bde8ff15d5a8c97"
+              }
+            ],
+            "source_cash_events": [
+              {
+                "id": 10,
+                "tick": 1,
+                "source": "bank:0",
+                "destination": "person:5",
+                "amount": 1,
+                "cause": "executive_stipend"
+              },
+              {
+                "id": 11,
+                "tick": 1,
+                "source": "bank:0",
+                "destination": "person:5",
+                "amount": 1,
+                "cause": "executive_diversion"
+              },
+              {
+                "id": 44,
+                "tick": 2,
+                "source": "bank:0",
+                "destination": "person:5",
+                "amount": 1,
+                "cause": "executive_stipend"
+              },
+              {
+                "id": 77,
+                "tick": 3,
+                "source": "bank:0",
+                "destination": "person:5",
+                "amount": 1,
+                "cause": "executive_stipend"
+              },
+              {
+                "id": 105,
+                "tick": 4,
+                "source": "bank:0",
+                "destination": "person:8",
+                "amount": 1,
+                "cause": "executive_stipend"
+              },
+              {
+                "id": 127,
+                "tick": 5,
+                "source": "bank:0",
+                "destination": "person:8",
+                "amount": 1,
+                "cause": "executive_stipend"
+              },
+              {
+                "id": 146,
+                "tick": 6,
+                "source": "bank:0",
+                "destination": "person:5",
+                "amount": 1,
+                "cause": "executive_stipend"
+              },
+              {
+                "id": 164,
+                "tick": 7,
+                "source": "bank:0",
+                "destination": "person:8",
+                "amount": 1,
+                "cause": "executive_stipend"
+              }
+            ],
+            "audit_events": [],
+            "observation_sha256": "e780da4132be99119eff121146deeccc5f34dd0a7863163a58df67a781111d39",
+            "adapter_journal_sha256": "1d5cb84e74872f3c849729b51e9dd6af2805612b21ab5bb3163e2372c2498838"
+          }
+        ],
+        "interaction": {
+          "source_tax": 0,
+          "source_diversion": 0,
+          "source_stipend": 0,
+          "source_dividends": 0,
+          "original_executive_source_cash": 0
+        },
+        "scope": "Constructed one-shot settlement then explicit relocation; later exit disabled and request cleared. Actual receipts, no grants or equity measure. Diversion audit disabled at onset; not automatic behavioral exit or empirical evidence."
+      },
+      "fixed_executive_receipt_timelines": [
+        [
+          {
+            "tick": 1,
+            "components": {
+              "executive_stipend": 1,
+              "executive_diversion": 0,
+              "cash_dividend": 0,
+              "resident_rebate": 0
+            },
+            "total": 1
+          },
+          {
+            "tick": 2,
+            "components": {
+              "executive_stipend": 0,
+              "executive_diversion": 0,
+              "cash_dividend": 0,
+              "resident_rebate": 0
+            },
+            "total": 0
+          },
+          {
+            "tick": 3,
+            "components": {
+              "executive_stipend": 0,
+              "executive_diversion": 0,
+              "cash_dividend": 0,
+              "resident_rebate": 0
+            },
+            "total": 0
+          },
+          {
+            "tick": 4,
+            "components": {
+              "executive_stipend": 1,
+              "executive_diversion": 0,
+              "cash_dividend": 0,
+              "resident_rebate": 0
+            },
+            "total": 1
+          },
+          {
+            "tick": 5,
+            "components": {
+              "executive_stipend": 0,
+              "executive_diversion": 0,
+              "cash_dividend": 0,
+              "resident_rebate": 0
+            },
+            "total": 0
+          },
+          {
+            "tick": 6,
+            "components": {
+              "executive_stipend": 0,
+              "executive_diversion": 0,
+              "cash_dividend": 0,
+              "resident_rebate": 0
+            },
+            "total": 0
+          },
+          {
+            "tick": 7,
+            "components": {
+              "executive_stipend": 0,
+              "executive_diversion": 0,
+              "cash_dividend": 0,
+              "resident_rebate": 0
+            },
+            "total": 0
+          }
+        ],
+        [
+          {
+            "tick": 1,
+            "components": {
+              "executive_stipend": 1,
+              "executive_diversion": 0,
+              "cash_dividend": 0,
+              "resident_rebate": 0
+            },
+            "total": 1
+          },
+          {
+            "tick": 2,
+            "components": {
+              "executive_stipend": 1,
+              "executive_diversion": 0,
+              "cash_dividend": 0,
+              "resident_rebate": 0
+            },
+            "total": 1
+          },
+          {
+            "tick": 3,
+            "components": {
+              "executive_stipend": 1,
+              "executive_diversion": 0,
+              "cash_dividend": 0,
+              "resident_rebate": 0
+            },
+            "total": 1
+          },
+          {
+            "tick": 4,
+            "components": {
+              "executive_stipend": 0,
+              "executive_diversion": 0,
+              "cash_dividend": 0,
+              "resident_rebate": 0
+            },
+            "total": 0
+          },
+          {
+            "tick": 5,
+            "components": {
+              "executive_stipend": 0,
+              "executive_diversion": 0,
+              "cash_dividend": 0,
+              "resident_rebate": 0
+            },
+            "total": 0
+          },
+          {
+            "tick": 6,
+            "components": {
+              "executive_stipend": 1,
+              "executive_diversion": 0,
+              "cash_dividend": 0,
+              "resident_rebate": 0
+            },
+            "total": 1
+          },
+          {
+            "tick": 7,
+            "components": {
+              "executive_stipend": 0,
+              "executive_diversion": 0,
+              "cash_dividend": 0,
+              "resident_rebate": 0
+            },
+            "total": 0
+          }
+        ],
+        [
+          {
+            "tick": 1,
+            "components": {
+              "executive_stipend": 1,
+              "executive_diversion": 1,
+              "cash_dividend": 0,
+              "resident_rebate": 0
+            },
+            "total": 2
+          },
+          {
+            "tick": 2,
+            "components": {
+              "executive_stipend": 0,
+              "executive_diversion": 0,
+              "cash_dividend": 0,
+              "resident_rebate": 0
+            },
+            "total": 0
+          },
+          {
+            "tick": 3,
+            "components": {
+              "executive_stipend": 0,
+              "executive_diversion": 0,
+              "cash_dividend": 0,
+              "resident_rebate": 0
+            },
+            "total": 0
+          },
+          {
+            "tick": 4,
+            "components": {
+              "executive_stipend": 1,
+              "executive_diversion": 0,
+              "cash_dividend": 0,
+              "resident_rebate": 0
+            },
+            "total": 1
+          },
+          {
+            "tick": 5,
+            "components": {
+              "executive_stipend": 0,
+              "executive_diversion": 0,
+              "cash_dividend": 0,
+              "resident_rebate": 0
+            },
+            "total": 0
+          },
+          {
+            "tick": 6,
+            "components": {
+              "executive_stipend": 0,
+              "executive_diversion": 0,
+              "cash_dividend": 0,
+              "resident_rebate": 0
+            },
+            "total": 0
+          },
+          {
+            "tick": 7,
+            "components": {
+              "executive_stipend": 0,
+              "executive_diversion": 0,
+              "cash_dividend": 0,
+              "resident_rebate": 0
+            },
+            "total": 0
+          }
+        ],
+        [
+          {
+            "tick": 1,
+            "components": {
+              "executive_stipend": 1,
+              "executive_diversion": 1,
+              "cash_dividend": 0,
+              "resident_rebate": 0
+            },
+            "total": 2
+          },
+          {
+            "tick": 2,
+            "components": {
+              "executive_stipend": 1,
+              "executive_diversion": 0,
+              "cash_dividend": 0,
+              "resident_rebate": 0
+            },
+            "total": 1
+          },
+          {
+            "tick": 3,
+            "components": {
+              "executive_stipend": 1,
+              "executive_diversion": 0,
+              "cash_dividend": 0,
+              "resident_rebate": 0
+            },
+            "total": 1
+          },
+          {
+            "tick": 4,
+            "components": {
+              "executive_stipend": 0,
+              "executive_diversion": 0,
+              "cash_dividend": 0,
+              "resident_rebate": 0
+            },
+            "total": 0
+          },
+          {
+            "tick": 5,
+            "components": {
+              "executive_stipend": 0,
+              "executive_diversion": 0,
+              "cash_dividend": 0,
+              "resident_rebate": 0
+            },
+            "total": 0
+          },
+          {
+            "tick": 6,
+            "components": {
+              "executive_stipend": 1,
+              "executive_diversion": 0,
+              "cash_dividend": 0,
+              "resident_rebate": 0
+            },
+            "total": 1
+          },
+          {
+            "tick": 7,
+            "components": {
+              "executive_stipend": 0,
+              "executive_diversion": 0,
+              "cash_dividend": 0,
+              "resident_rebate": 0
+            },
+            "total": 0
+          }
+        ]
+      ],
+      "request_effect_by_exit_gate": {
+        "0": {
+          "source_tax": 1,
+          "source_diversion": 1,
+          "source_stipend": 0,
+          "source_dividends": 0,
+          "original_executive_source_cash": 1
+        },
+        "1": {
+          "source_tax": 1,
+          "source_diversion": 1,
+          "source_stipend": 0,
+          "source_dividends": 0,
+          "original_executive_source_cash": 1
+        }
+      }
+    },
+    {
+      "audit_effective": true,
+      "protocol": {
+        "schema": "institutional-lab/settled-diversion-exit/v1",
+        "settings": {
+          "founders_per_group": 10,
+          "group_capacity": 32,
+          "initial_food": 24,
+          "maximum_age": 100,
+          "maturity": 2,
+          "trace": true,
+          "genetic_strength": 0.4,
+          "genetic_mutation": 0.0,
+          "trait_mutation": 0.0,
+          "social_mutation": 0.0,
+          "reproductive_mutation": 0.0,
+          "fertility_probability_low": 0.0,
+          "fertility_probability_high": 0.0,
+          "status_threshold": 100,
+          "partnership_limit": 2,
+          "investment_endowment": 2,
+          "bond_maintenance_cost": 1,
+          "conflict_enabled": false,
+          "resistance_enabled": false,
+          "social_genetics_enabled": true,
+          "institutional_learning": 0.0,
+          "institutional_mutation": 0.0,
+          "monitoring_cost": 0,
+          "private_tax_per_adult": 4,
+          "distribution_cash_limit": 4,
+          "environment": "abundant",
+          "exit_enabled": false,
+          "horizon": 7
+        },
+        "executive": 5,
+        "household": [
+          0
+        ],
+        "constructed_observations": [
+          {
+            "tick": 1,
+            "pid": 0,
+            "group": 0,
+            "claimholder": true,
+            "executive": false,
+            "consumption": 2,
+            "stock_change": 0
+          },
+          {
+            "tick": 1,
+            "pid": 0,
+            "group": 1,
+            "claimholder": true,
+            "executive": false,
+            "consumption": 2,
+            "stock_change": 4
+          }
+        ],
+        "onset_governance_funded": [
+          true,
+          true
+        ],
+        "common_initial_rng_sha256": "19023bda2d554682a30cd595a7bb2169472ea8f1c424b155799843ddd90adb7d",
+        "arms": [
+          {
+            "request": false,
+            "exit_gate": false,
+            "onset_settlement": {
+              "source_tax": 40,
+              "source_diversion": 0,
+              "source_stipend": 1,
+              "source_dividends": 0,
+              "original_executive_source_cash": 1
+            },
+            "after_settlement_sha256": "7b8dba506243c9108f7c88534601bf710b29ba2fb89fed31178b5064594b9014",
+            "onset_pending_removals": {},
+            "migration_result": {
+              "accepted": false,
+              "reason": "exit_prohibited",
+              "household": [
+                0
+              ],
+              "origin": 0,
+              "destination": 1
+            },
+            "migration_food_cost": 0,
+            "followup": {
+              "source_tax": 138,
+              "source_diversion": 0,
+              "source_stipend": 6,
+              "source_dividends": 0,
+              "original_executive_source_cash": 1
+            },
+            "total": {
+              "source_tax": 178,
+              "source_diversion": 0,
+              "source_stipend": 7,
+              "source_dividends": 0,
+              "original_executive_source_cash": 2
+            },
+            "history": [
+              {
+                "tick": 2,
+                "source_executive": 8,
+                "original_executive_alive": true,
+                "migrant_site": 0,
+                "migrant_alive": true,
+                "closing_rng_sha256": "a5dee765fc13fedbe347fd629b768675fe6f1b8c136fc4d1313d289a218355a9"
+              },
+              {
+                "tick": 3,
+                "source_executive": 2,
+                "original_executive_alive": true,
+                "migrant_site": 0,
+                "migrant_alive": true,
+                "closing_rng_sha256": "7d4dc968aab15cc5f8403d5ca4ebbb3ef2190e5452b8d91eff6116de087058a1"
+              },
+              {
+                "tick": 4,
+                "source_executive": 5,
+                "original_executive_alive": true,
+                "migrant_site": 0,
+                "migrant_alive": true,
+                "closing_rng_sha256": "3e333c9117c5a72dae99a509ed364484caf9722e94f92bf37e2eb6d475700efd"
+              },
+              {
+                "tick": 5,
+                "source_executive": 8,
+                "original_executive_alive": true,
+                "migrant_site": 0,
+                "migrant_alive": true,
+                "closing_rng_sha256": "22b888f7dd026f9cc8e981936c11a494963fbe855bc11607470a79242ec65f1d"
+              },
+              {
+                "tick": 6,
+                "source_executive": 2,
+                "original_executive_alive": true,
+                "migrant_site": 0,
+                "migrant_alive": true,
+                "closing_rng_sha256": "8a490a1b4495da79a4e878fd34fbe21937f29cb25972efb08d3e13cf87568952"
+              },
+              {
+                "tick": 7,
+                "source_executive": 8,
+                "original_executive_alive": false,
+                "migrant_site": 0,
+                "migrant_alive": true,
+                "closing_rng_sha256": "a555857e634fc5e2311d081f6220676cd2ef9c1aebe42dd52836e0ffa39558e7"
+              }
+            ],
+            "source_cash_events": [
+              {
+                "id": 10,
+                "tick": 1,
+                "source": "bank:0",
+                "destination": "person:5",
+                "amount": 1,
+                "cause": "executive_stipend"
+              },
+              {
+                "id": 43,
+                "tick": 2,
+                "source": "bank:0",
+                "destination": "person:8",
+                "amount": 1,
+                "cause": "executive_stipend"
+              },
+              {
+                "id": 76,
+                "tick": 3,
+                "source": "bank:0",
+                "destination": "person:2",
+                "amount": 1,
+                "cause": "executive_stipend"
+              },
+              {
+                "id": 103,
+                "tick": 4,
+                "source": "bank:0",
+                "destination": "person:5",
+                "amount": 1,
+                "cause": "executive_stipend"
+              },
+              {
+                "id": 125,
+                "tick": 5,
+                "source": "bank:0",
+                "destination": "person:8",
+                "amount": 1,
+                "cause": "executive_stipend"
+              },
+              {
+                "id": 145,
+                "tick": 6,
+                "source": "bank:0",
+                "destination": "person:2",
+                "amount": 1,
+                "cause": "executive_stipend"
+              },
+              {
+                "id": 163,
+                "tick": 7,
+                "source": "bank:0",
+                "destination": "person:8",
+                "amount": 1,
+                "cause": "executive_stipend"
+              }
+            ],
+            "audit_events": [],
+            "observation_sha256": "e84d91ffaea4d03006e43a339bb074897c1291abfe2bd750c484a3991a29781a",
+            "adapter_journal_sha256": "08e2d0f61a2440c50a35f2677db512a173029050e7f925b4d8ee74cae6bc6007"
+          },
+          {
+            "request": false,
+            "exit_gate": true,
+            "onset_settlement": {
+              "source_tax": 40,
+              "source_diversion": 0,
+              "source_stipend": 1,
+              "source_dividends": 0,
+              "original_executive_source_cash": 1
+            },
+            "after_settlement_sha256": "7b8dba506243c9108f7c88534601bf710b29ba2fb89fed31178b5064594b9014",
+            "onset_pending_removals": {},
+            "migration_result": {
+              "accepted": true,
+              "reason": "accepted",
+              "household": [
+                0
+              ],
+              "origin": 0,
+              "destination": 1,
+              "food_cost": 1,
+              "movement_fee_per_adult": 1,
+              "payment_sources": [
+                [
+                  0,
+                  1
+                ]
+              ],
+              "portable_food_before": {
+                "0": 16
+              },
+              "portable_food_after": {
+                "0": 15
+              },
+              "public_resources_moved": 0,
+              "admission": {
+                "accepted": true,
+                "reason": "accepted",
+                "horizon": 1,
+                "projected_harvest": 0,
+                "current_bank": 43,
+                "required_bank": 6,
+                "arrival_buffer": 2,
+                "condition": "current-funded buffer only; no guarantee against future shocks",
+                "future_births": "not promised or subsidized by admission",
+                "equipment": "not moved or presumed accessible"
+              },
+              "scores": {
+                "members": [
+                  {
+                    "pid": 0,
+                    "applicant_class": [
+                      true,
+                      false
+                    ],
+                    "origin": {
+                      "score": 2,
+                      "consumption": 2,
+                      "accumulation": 0,
+                      "person_ticks": 1,
+                      "observed_ticks": 1,
+                      "available_window": 1
+                    },
+                    "destination": {
+                      "score": 3,
+                      "consumption": 2,
+                      "accumulation": 4,
+                      "person_ticks": 1,
+                      "observed_ticks": 1,
+                      "available_window": 1
+                    }
+                  }
+                ],
+                "benefit": 12,
+                "moving_threshold": "1/4",
+                "rule": "12*sum(member matched-class score advantages)"
+              }
+            },
+            "migration_food_cost": 1,
+            "followup": {
+              "source_tax": 118,
+              "source_diversion": 0,
+              "source_stipend": 6,
+              "source_dividends": 0,
+              "original_executive_source_cash": 3
+            },
+            "total": {
+              "source_tax": 158,
+              "source_diversion": 0,
+              "source_stipend": 7,
+              "source_dividends": 0,
+              "original_executive_source_cash": 4
+            },
+            "history": [
+              {
+                "tick": 2,
+                "source_executive": 5,
+                "original_executive_alive": true,
+                "migrant_site": 1,
+                "migrant_alive": true,
+                "closing_rng_sha256": "3e442df73e86ad6f603b4f7b9b0866ada039ad71afa0aeb6011be7eefcdcbdd3"
+              },
+              {
+                "tick": 3,
+                "source_executive": 5,
+                "original_executive_alive": true,
+                "migrant_site": 1,
+                "migrant_alive": true,
+                "closing_rng_sha256": "36726d2364db5e8597d7addd97e60d6338531f57c1dcad199331113539e85b0d"
+              },
+              {
+                "tick": 4,
+                "source_executive": 8,
+                "original_executive_alive": true,
+                "migrant_site": 1,
+                "migrant_alive": true,
+                "closing_rng_sha256": "374b10799cb678ef58d26fb56619cbda05b028463641a30fb407dbad5b6a5ff0"
+              },
+              {
+                "tick": 5,
+                "source_executive": 8,
+                "original_executive_alive": true,
+                "migrant_site": 1,
+                "migrant_alive": true,
+                "closing_rng_sha256": "b7d06ed0231e4371ef1b71994867e6d00b4917294bcde555024d0c2eac4ead1e"
+              },
+              {
+                "tick": 6,
+                "source_executive": 5,
+                "original_executive_alive": true,
+                "migrant_site": 1,
+                "migrant_alive": true,
+                "closing_rng_sha256": "3c660ab01e441bd9dddecfc89e12c5b5995d60676a7f93e1f758483d43563803"
+              },
+              {
+                "tick": 7,
+                "source_executive": 8,
+                "original_executive_alive": true,
+                "migrant_site": 1,
+                "migrant_alive": true,
+                "closing_rng_sha256": "7687e94fff4fa4a7e17516b7e6b6ca57bce84a45389d63b72bde8ff15d5a8c97"
+              }
+            ],
+            "source_cash_events": [
+              {
+                "id": 10,
+                "tick": 1,
+                "source": "bank:0",
+                "destination": "person:5",
+                "amount": 1,
+                "cause": "executive_stipend"
+              },
+              {
+                "id": 43,
+                "tick": 2,
+                "source": "bank:0",
+                "destination": "person:5",
+                "amount": 1,
+                "cause": "executive_stipend"
+              },
+              {
+                "id": 76,
+                "tick": 3,
+                "source": "bank:0",
+                "destination": "person:5",
+                "amount": 1,
+                "cause": "executive_stipend"
+              },
+              {
+                "id": 104,
+                "tick": 4,
+                "source": "bank:0",
+                "destination": "person:8",
+                "amount": 1,
+                "cause": "executive_stipend"
+              },
+              {
+                "id": 126,
+                "tick": 5,
+                "source": "bank:0",
+                "destination": "person:8",
+                "amount": 1,
+                "cause": "executive_stipend"
+              },
+              {
+                "id": 145,
+                "tick": 6,
+                "source": "bank:0",
+                "destination": "person:5",
+                "amount": 1,
+                "cause": "executive_stipend"
+              },
+              {
+                "id": 163,
+                "tick": 7,
+                "source": "bank:0",
+                "destination": "person:8",
+                "amount": 1,
+                "cause": "executive_stipend"
+              }
+            ],
+            "audit_events": [],
+            "observation_sha256": "e3f392fe58860bcfac5fb4f2a9c93ccfd53ca2ee76bb88b404e72494002301fe",
+            "adapter_journal_sha256": "c6e9e223d86b434f6bba35fd11c5d1f9b413332089d3f50c4ff59441aa0551a7"
+          },
+          {
+            "request": true,
+            "exit_gate": false,
+            "onset_settlement": {
+              "source_tax": 40,
+              "source_diversion": 1,
+              "source_stipend": 1,
+              "source_dividends": 0,
+              "original_executive_source_cash": 2
+            },
+            "after_settlement_sha256": "5533767cc33c63791ef00d5c8e6d2d79c7c99e9a05dc0673ac64c5c685bd330c",
+            "onset_pending_removals": {
+              "0": {
+                "pid": 5,
+                "effective_tick": 2
+              }
+            },
+            "migration_result": {
+              "accepted": false,
+              "reason": "exit_prohibited",
+              "household": [
+                0
+              ],
+              "origin": 0,
+              "destination": 1
+            },
+            "migration_food_cost": 0,
+            "followup": {
+              "source_tax": 140,
+              "source_diversion": 0,
+              "source_stipend": 6,
+              "source_dividends": 0,
+              "original_executive_source_cash": 1
+            },
+            "total": {
+              "source_tax": 180,
+              "source_diversion": 1,
+              "source_stipend": 7,
+              "source_dividends": 0,
+              "original_executive_source_cash": 3
+            },
+            "history": [
+              {
+                "tick": 2,
+                "source_executive": 8,
+                "original_executive_alive": true,
+                "migrant_site": 0,
+                "migrant_alive": true,
+                "closing_rng_sha256": "a5dee765fc13fedbe347fd629b768675fe6f1b8c136fc4d1313d289a218355a9"
+              },
+              {
+                "tick": 3,
+                "source_executive": 2,
+                "original_executive_alive": true,
+                "migrant_site": 0,
+                "migrant_alive": true,
+                "closing_rng_sha256": "7d4dc968aab15cc5f8403d5ca4ebbb3ef2190e5452b8d91eff6116de087058a1"
+              },
+              {
+                "tick": 4,
+                "source_executive": 5,
+                "original_executive_alive": true,
+                "migrant_site": 0,
+                "migrant_alive": true,
+                "closing_rng_sha256": "3e333c9117c5a72dae99a509ed364484caf9722e94f92bf37e2eb6d475700efd"
+              },
+              {
+                "tick": 5,
+                "source_executive": 8,
+                "original_executive_alive": true,
+                "migrant_site": 0,
+                "migrant_alive": true,
+                "closing_rng_sha256": "22b888f7dd026f9cc8e981936c11a494963fbe855bc11607470a79242ec65f1d"
+              },
+              {
+                "tick": 6,
+                "source_executive": 2,
+                "original_executive_alive": true,
+                "migrant_site": 0,
+                "migrant_alive": true,
+                "closing_rng_sha256": "8a490a1b4495da79a4e878fd34fbe21937f29cb25972efb08d3e13cf87568952"
+              },
+              {
+                "tick": 7,
+                "source_executive": 8,
+                "original_executive_alive": false,
+                "migrant_site": 0,
+                "migrant_alive": true,
+                "closing_rng_sha256": "a555857e634fc5e2311d081f6220676cd2ef9c1aebe42dd52836e0ffa39558e7"
+              }
+            ],
+            "source_cash_events": [
+              {
+                "id": 10,
+                "tick": 1,
+                "source": "bank:0",
+                "destination": "person:5",
+                "amount": 1,
+                "cause": "executive_stipend"
+              },
+              {
+                "id": 11,
+                "tick": 1,
+                "source": "bank:0",
+                "destination": "person:5",
+                "amount": 1,
+                "cause": "executive_diversion"
+              },
+              {
+                "id": 44,
+                "tick": 2,
+                "source": "bank:0",
+                "destination": "person:8",
+                "amount": 1,
+                "cause": "executive_stipend"
+              },
+              {
+                "id": 77,
+                "tick": 3,
+                "source": "bank:0",
+                "destination": "person:2",
+                "amount": 1,
+                "cause": "executive_stipend"
+              },
+              {
+                "id": 104,
+                "tick": 4,
+                "source": "bank:0",
+                "destination": "person:5",
+                "amount": 1,
+                "cause": "executive_stipend"
+              },
+              {
+                "id": 126,
+                "tick": 5,
+                "source": "bank:0",
+                "destination": "person:8",
+                "amount": 1,
+                "cause": "executive_stipend"
+              },
+              {
+                "id": 146,
+                "tick": 6,
+                "source": "bank:0",
+                "destination": "person:2",
+                "amount": 1,
+                "cause": "executive_stipend"
+              },
+              {
+                "id": 164,
+                "tick": 7,
+                "source": "bank:0",
+                "destination": "person:8",
+                "amount": 1,
+                "cause": "executive_stipend"
+              }
+            ],
+            "audit_events": [
+              {
+                "tick": 2,
+                "event": "audit_removal",
+                "group": 0,
+                "pid": 5,
+                "new": 8
+              }
+            ],
+            "observation_sha256": "574cc808412ab79e070f567de66e59c10e3ae1cf2a3b8a2ddac988c55f1c404e",
+            "adapter_journal_sha256": "49f2545591978cb9e282a94b46d563177792dfca922017cf00d001f298484a0e"
+          },
+          {
+            "request": true,
+            "exit_gate": true,
+            "onset_settlement": {
+              "source_tax": 40,
+              "source_diversion": 1,
+              "source_stipend": 1,
+              "source_dividends": 0,
+              "original_executive_source_cash": 2
+            },
+            "after_settlement_sha256": "5533767cc33c63791ef00d5c8e6d2d79c7c99e9a05dc0673ac64c5c685bd330c",
+            "onset_pending_removals": {
+              "0": {
+                "pid": 5,
+                "effective_tick": 2
+              }
+            },
+            "migration_result": {
+              "accepted": true,
+              "reason": "accepted",
+              "household": [
+                0
+              ],
+              "origin": 0,
+              "destination": 1,
+              "food_cost": 1,
+              "movement_fee_per_adult": 1,
+              "payment_sources": [
+                [
+                  0,
+                  1
+                ]
+              ],
+              "portable_food_before": {
+                "0": 16
+              },
+              "portable_food_after": {
+                "0": 15
+              },
+              "public_resources_moved": 0,
+              "admission": {
+                "accepted": true,
+                "reason": "accepted",
+                "horizon": 1,
+                "projected_harvest": 0,
+                "current_bank": 43,
+                "required_bank": 6,
+                "arrival_buffer": 2,
+                "condition": "current-funded buffer only; no guarantee against future shocks",
+                "future_births": "not promised or subsidized by admission",
+                "equipment": "not moved or presumed accessible"
+              },
+              "scores": {
+                "members": [
+                  {
+                    "pid": 0,
+                    "applicant_class": [
+                      true,
+                      false
+                    ],
+                    "origin": {
+                      "score": 2,
+                      "consumption": 2,
+                      "accumulation": 0,
+                      "person_ticks": 1,
+                      "observed_ticks": 1,
+                      "available_window": 1
+                    },
+                    "destination": {
+                      "score": 3,
+                      "consumption": 2,
+                      "accumulation": 4,
+                      "person_ticks": 1,
+                      "observed_ticks": 1,
+                      "available_window": 1
+                    }
+                  }
+                ],
+                "benefit": 12,
+                "moving_threshold": "1/4",
+                "rule": "12*sum(member matched-class score advantages)"
+              }
+            },
+            "migration_food_cost": 1,
+            "followup": {
+              "source_tax": 121,
+              "source_diversion": 0,
+              "source_stipend": 6,
+              "source_dividends": 0,
+              "original_executive_source_cash": 2
+            },
+            "total": {
+              "source_tax": 161,
+              "source_diversion": 1,
+              "source_stipend": 7,
+              "source_dividends": 0,
+              "original_executive_source_cash": 4
+            },
+            "history": [
+              {
+                "tick": 2,
+                "source_executive": 8,
+                "original_executive_alive": true,
+                "migrant_site": 1,
+                "migrant_alive": true,
+                "closing_rng_sha256": "3e442df73e86ad6f603b4f7b9b0866ada039ad71afa0aeb6011be7eefcdcbdd3"
+              },
+              {
+                "tick": 3,
+                "source_executive": 8,
+                "original_executive_alive": true,
+                "migrant_site": 1,
+                "migrant_alive": true,
+                "closing_rng_sha256": "36726d2364db5e8597d7addd97e60d6338531f57c1dcad199331113539e85b0d"
+              },
+              {
+                "tick": 4,
+                "source_executive": 5,
+                "original_executive_alive": true,
+                "migrant_site": 1,
+                "migrant_alive": true,
+                "closing_rng_sha256": "0f3fe02b4c07e14cf2533aa21a01a499592c49e8f5296867881dc1d528086860"
+              },
+              {
+                "tick": 5,
+                "source_executive": 5,
+                "original_executive_alive": true,
+                "migrant_site": 1,
+                "migrant_alive": true,
+                "closing_rng_sha256": "8bcedd87c468491c3c84e64ce447acaa82ba2d92c276eccce34a692222bdc671"
+              },
+              {
+                "tick": 6,
+                "source_executive": 1,
+                "original_executive_alive": true,
+                "migrant_site": 1,
+                "migrant_alive": true,
+                "closing_rng_sha256": "96a1007b58f5dc4311bb065317ff78c7b1c1870fdd178ece26b6e2cfc755567f"
+              },
+              {
+                "tick": 7,
+                "source_executive": 8,
+                "original_executive_alive": true,
+                "migrant_site": 1,
+                "migrant_alive": true,
+                "closing_rng_sha256": "efb605f8daec575c4d263166c0f5bbd7d38b8efc91d66475df94ab77564e4f93"
+              }
+            ],
+            "source_cash_events": [
+              {
+                "id": 10,
+                "tick": 1,
+                "source": "bank:0",
+                "destination": "person:5",
+                "amount": 1,
+                "cause": "executive_stipend"
+              },
+              {
+                "id": 11,
+                "tick": 1,
+                "source": "bank:0",
+                "destination": "person:5",
+                "amount": 1,
+                "cause": "executive_diversion"
+              },
+              {
+                "id": 44,
+                "tick": 2,
+                "source": "bank:0",
+                "destination": "person:8",
+                "amount": 1,
+                "cause": "executive_stipend"
+              },
+              {
+                "id": 77,
+                "tick": 3,
+                "source": "bank:0",
+                "destination": "person:8",
+                "amount": 1,
+                "cause": "executive_stipend"
+              },
+              {
+                "id": 105,
+                "tick": 4,
+                "source": "bank:0",
+                "destination": "person:5",
+                "amount": 1,
+                "cause": "executive_stipend"
+              },
+              {
+                "id": 127,
+                "tick": 5,
+                "source": "bank:0",
+                "destination": "person:5",
+                "amount": 1,
+                "cause": "executive_stipend"
+              },
+              {
+                "id": 146,
+                "tick": 6,
+                "source": "bank:0",
+                "destination": "person:1",
+                "amount": 1,
+                "cause": "executive_stipend"
+              },
+              {
+                "id": 164,
+                "tick": 7,
+                "source": "bank:0",
+                "destination": "person:8",
+                "amount": 1,
+                "cause": "executive_stipend"
+              }
+            ],
+            "audit_events": [
+              {
+                "tick": 2,
+                "event": "audit_removal",
+                "group": 0,
+                "pid": 5,
+                "new": 8
+              }
+            ],
+            "observation_sha256": "bb80840e9f5b6627c2d26facfc2929a475b870a700502792c21555f3bdb84e77",
+            "adapter_journal_sha256": "c29657880e210be8dfe3b35f5c9c4db1bc9fb5076640033349c4d7439baaaa41"
+          }
+        ],
+        "interaction": {
+          "source_tax": 1,
+          "source_diversion": 0,
+          "source_stipend": 0,
+          "source_dividends": 0,
+          "original_executive_source_cash": -1
+        },
+        "scope": "Constructed one-shot settlement then explicit relocation; later exit disabled and request cleared. Actual receipts, no grants or equity measure. Audit/removal retained; not automatic behavioral exit or empirical evidence."
+      },
+      "fixed_executive_receipt_timelines": [
+        [
+          {
+            "tick": 1,
+            "components": {
+              "executive_stipend": 1,
+              "executive_diversion": 0,
+              "cash_dividend": 0,
+              "resident_rebate": 0
+            },
+            "total": 1
+          },
+          {
+            "tick": 2,
+            "components": {
+              "executive_stipend": 0,
+              "executive_diversion": 0,
+              "cash_dividend": 0,
+              "resident_rebate": 0
+            },
+            "total": 0
+          },
+          {
+            "tick": 3,
+            "components": {
+              "executive_stipend": 0,
+              "executive_diversion": 0,
+              "cash_dividend": 0,
+              "resident_rebate": 0
+            },
+            "total": 0
+          },
+          {
+            "tick": 4,
+            "components": {
+              "executive_stipend": 1,
+              "executive_diversion": 0,
+              "cash_dividend": 0,
+              "resident_rebate": 0
+            },
+            "total": 1
+          },
+          {
+            "tick": 5,
+            "components": {
+              "executive_stipend": 0,
+              "executive_diversion": 0,
+              "cash_dividend": 0,
+              "resident_rebate": 0
+            },
+            "total": 0
+          },
+          {
+            "tick": 6,
+            "components": {
+              "executive_stipend": 0,
+              "executive_diversion": 0,
+              "cash_dividend": 0,
+              "resident_rebate": 0
+            },
+            "total": 0
+          },
+          {
+            "tick": 7,
+            "components": {
+              "executive_stipend": 0,
+              "executive_diversion": 0,
+              "cash_dividend": 0,
+              "resident_rebate": 0
+            },
+            "total": 0
+          }
+        ],
+        [
+          {
+            "tick": 1,
+            "components": {
+              "executive_stipend": 1,
+              "executive_diversion": 0,
+              "cash_dividend": 0,
+              "resident_rebate": 0
+            },
+            "total": 1
+          },
+          {
+            "tick": 2,
+            "components": {
+              "executive_stipend": 1,
+              "executive_diversion": 0,
+              "cash_dividend": 0,
+              "resident_rebate": 0
+            },
+            "total": 1
+          },
+          {
+            "tick": 3,
+            "components": {
+              "executive_stipend": 1,
+              "executive_diversion": 0,
+              "cash_dividend": 0,
+              "resident_rebate": 0
+            },
+            "total": 1
+          },
+          {
+            "tick": 4,
+            "components": {
+              "executive_stipend": 0,
+              "executive_diversion": 0,
+              "cash_dividend": 0,
+              "resident_rebate": 0
+            },
+            "total": 0
+          },
+          {
+            "tick": 5,
+            "components": {
+              "executive_stipend": 0,
+              "executive_diversion": 0,
+              "cash_dividend": 0,
+              "resident_rebate": 0
+            },
+            "total": 0
+          },
+          {
+            "tick": 6,
+            "components": {
+              "executive_stipend": 1,
+              "executive_diversion": 0,
+              "cash_dividend": 0,
+              "resident_rebate": 0
+            },
+            "total": 1
+          },
+          {
+            "tick": 7,
+            "components": {
+              "executive_stipend": 0,
+              "executive_diversion": 0,
+              "cash_dividend": 0,
+              "resident_rebate": 0
+            },
+            "total": 0
+          }
+        ],
+        [
+          {
+            "tick": 1,
+            "components": {
+              "executive_stipend": 1,
+              "executive_diversion": 1,
+              "cash_dividend": 0,
+              "resident_rebate": 0
+            },
+            "total": 2
+          },
+          {
+            "tick": 2,
+            "components": {
+              "executive_stipend": 0,
+              "executive_diversion": 0,
+              "cash_dividend": 0,
+              "resident_rebate": 0
+            },
+            "total": 0
+          },
+          {
+            "tick": 3,
+            "components": {
+              "executive_stipend": 0,
+              "executive_diversion": 0,
+              "cash_dividend": 0,
+              "resident_rebate": 0
+            },
+            "total": 0
+          },
+          {
+            "tick": 4,
+            "components": {
+              "executive_stipend": 1,
+              "executive_diversion": 0,
+              "cash_dividend": 0,
+              "resident_rebate": 0
+            },
+            "total": 1
+          },
+          {
+            "tick": 5,
+            "components": {
+              "executive_stipend": 0,
+              "executive_diversion": 0,
+              "cash_dividend": 0,
+              "resident_rebate": 0
+            },
+            "total": 0
+          },
+          {
+            "tick": 6,
+            "components": {
+              "executive_stipend": 0,
+              "executive_diversion": 0,
+              "cash_dividend": 0,
+              "resident_rebate": 0
+            },
+            "total": 0
+          },
+          {
+            "tick": 7,
+            "components": {
+              "executive_stipend": 0,
+              "executive_diversion": 0,
+              "cash_dividend": 0,
+              "resident_rebate": 0
+            },
+            "total": 0
+          }
+        ],
+        [
+          {
+            "tick": 1,
+            "components": {
+              "executive_stipend": 1,
+              "executive_diversion": 1,
+              "cash_dividend": 0,
+              "resident_rebate": 0
+            },
+            "total": 2
+          },
+          {
+            "tick": 2,
+            "components": {
+              "executive_stipend": 0,
+              "executive_diversion": 0,
+              "cash_dividend": 0,
+              "resident_rebate": 0
+            },
+            "total": 0
+          },
+          {
+            "tick": 3,
+            "components": {
+              "executive_stipend": 0,
+              "executive_diversion": 0,
+              "cash_dividend": 0,
+              "resident_rebate": 0
+            },
+            "total": 0
+          },
+          {
+            "tick": 4,
+            "components": {
+              "executive_stipend": 1,
+              "executive_diversion": 0,
+              "cash_dividend": 0,
+              "resident_rebate": 0
+            },
+            "total": 1
+          },
+          {
+            "tick": 5,
+            "components": {
+              "executive_stipend": 1,
+              "executive_diversion": 0,
+              "cash_dividend": 0,
+              "resident_rebate": 0
+            },
+            "total": 1
+          },
+          {
+            "tick": 6,
+            "components": {
+              "executive_stipend": 0,
+              "executive_diversion": 0,
+              "cash_dividend": 0,
+              "resident_rebate": 0
+            },
+            "total": 0
+          },
+          {
+            "tick": 7,
+            "components": {
+              "executive_stipend": 0,
+              "executive_diversion": 0,
+              "cash_dividend": 0,
+              "resident_rebate": 0
+            },
+            "total": 0
+          }
+        ]
+      ],
+      "request_effect_by_exit_gate": {
+        "0": {
+          "source_tax": 2,
+          "source_diversion": 1,
+          "source_stipend": 0,
+          "source_dividends": 0,
+          "original_executive_source_cash": 1
+        },
+        "1": {
+          "source_tax": 3,
+          "source_diversion": 1,
+          "source_stipend": 0,
+          "source_dividends": 0,
+          "original_executive_source_cash": 0
+        }
+      }
+    }
+  ],
+  "audit_on_minus_off_exit_request_interaction": {
+    "source_tax": 1,
+    "source_diversion": 0,
+    "source_stipend": 0,
+    "source_dividends": 0,
+    "original_executive_source_cash": -1
+  },
+  "scope": "Audit effective flag changed only at common prepared onset. No legacy settlement runs in integrated engine; flag schedules diversion removal, leaving no-request paths identical. Single constructed midtick state, not automatic exit, natural mediation, optimizing ruler or empirical estimate."
+}

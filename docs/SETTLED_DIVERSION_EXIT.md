@@ -49,3 +49,7 @@ The request is deliberately submitted, its preference evidence is constructed, s
 `python -m institutional_lab.settled_diversion_exit` emits the report. It fails closed if either realized first stage or settlement equality fails.
 
 `python -m unittest discover -s tests -p test_settled_diversion_exit.py -v` checks full replay, positive/no-request/dry-cash controls, gate effects, actual audit removal, costs and exact cash/interaction reconciliation. `make check` is the aggregate gate.
+
+## Explicit audit contrast
+
+[The audit-rule factorial](SETTLED_AUDIT_FACTORIAL.md) holds the prepared state and positive first stages fixed, switches the existing diversion-removal rule, and separates fixed-executive cash components and timing. It preserves this original audit-on report exactly.
