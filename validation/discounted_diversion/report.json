@@ -1,0 +1,4701 @@
+{
+  "schema": "institutional-lab/discounted-diversion/v1",
+  "source_sha256": "316a6bd89fc2d9e9c1ad9fb887ee244cf2315ffb7365754eb5409dfda15a70c7",
+  "timing": "Onset tick1 exponent0; tick t exponent t-1. Each prefix has zero terminal value.",
+  "conditions": [
+    {
+      "audit_effective": false,
+      "exit_conditions": [
+        {
+          "exit_gate": false,
+          "increment_coefficients": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "component_coefficients": {
+            "executive_stipend": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "executive_diversion": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "cash_dividend": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "resident_rebate": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "prefixes": [
+            {
+              "horizon": 1,
+              "increment_coefficients": [
+                1
+              ],
+              "evaluations": [
+                {
+                  "discount": {
+                    "numerator": 0,
+                    "denominator": 1
+                  },
+                  "no_request_cash": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 1,
+                    "denominator": 2
+                  },
+                  "no_request_cash": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 9,
+                    "denominator": 10
+                  },
+                  "no_request_cash": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "no_request_cash": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "horizon": 2,
+              "increment_coefficients": [
+                1,
+                0
+              ],
+              "evaluations": [
+                {
+                  "discount": {
+                    "numerator": 0,
+                    "denominator": 1
+                  },
+                  "no_request_cash": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 1,
+                    "denominator": 2
+                  },
+                  "no_request_cash": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 9,
+                    "denominator": 10
+                  },
+                  "no_request_cash": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "no_request_cash": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "horizon": 3,
+              "increment_coefficients": [
+                1,
+                0,
+                0
+              ],
+              "evaluations": [
+                {
+                  "discount": {
+                    "numerator": 0,
+                    "denominator": 1
+                  },
+                  "no_request_cash": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 1,
+                    "denominator": 2
+                  },
+                  "no_request_cash": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 9,
+                    "denominator": 10
+                  },
+                  "no_request_cash": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "no_request_cash": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "horizon": 4,
+              "increment_coefficients": [
+                1,
+                0,
+                0,
+                0
+              ],
+              "evaluations": [
+                {
+                  "discount": {
+                    "numerator": 0,
+                    "denominator": 1
+                  },
+                  "no_request_cash": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 1,
+                    "denominator": 2
+                  },
+                  "no_request_cash": {
+                    "numerator": 9,
+                    "denominator": 8
+                  },
+                  "request_cash": {
+                    "numerator": 17,
+                    "denominator": 8
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 9,
+                    "denominator": 10
+                  },
+                  "no_request_cash": {
+                    "numerator": 1729,
+                    "denominator": 1000
+                  },
+                  "request_cash": {
+                    "numerator": 2729,
+                    "denominator": 1000
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "no_request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 3,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "horizon": 5,
+              "increment_coefficients": [
+                1,
+                0,
+                0,
+                0,
+                0
+              ],
+              "evaluations": [
+                {
+                  "discount": {
+                    "numerator": 0,
+                    "denominator": 1
+                  },
+                  "no_request_cash": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 1,
+                    "denominator": 2
+                  },
+                  "no_request_cash": {
+                    "numerator": 9,
+                    "denominator": 8
+                  },
+                  "request_cash": {
+                    "numerator": 17,
+                    "denominator": 8
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 9,
+                    "denominator": 10
+                  },
+                  "no_request_cash": {
+                    "numerator": 1729,
+                    "denominator": 1000
+                  },
+                  "request_cash": {
+                    "numerator": 2729,
+                    "denominator": 1000
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "no_request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 3,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "horizon": 6,
+              "increment_coefficients": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "evaluations": [
+                {
+                  "discount": {
+                    "numerator": 0,
+                    "denominator": 1
+                  },
+                  "no_request_cash": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 1,
+                    "denominator": 2
+                  },
+                  "no_request_cash": {
+                    "numerator": 9,
+                    "denominator": 8
+                  },
+                  "request_cash": {
+                    "numerator": 17,
+                    "denominator": 8
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 9,
+                    "denominator": 10
+                  },
+                  "no_request_cash": {
+                    "numerator": 1729,
+                    "denominator": 1000
+                  },
+                  "request_cash": {
+                    "numerator": 2729,
+                    "denominator": 1000
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "no_request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 3,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "horizon": 7,
+              "increment_coefficients": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "evaluations": [
+                {
+                  "discount": {
+                    "numerator": 0,
+                    "denominator": 1
+                  },
+                  "no_request_cash": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 1,
+                    "denominator": 2
+                  },
+                  "no_request_cash": {
+                    "numerator": 9,
+                    "denominator": 8
+                  },
+                  "request_cash": {
+                    "numerator": 17,
+                    "denominator": 8
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 9,
+                    "denominator": 10
+                  },
+                  "no_request_cash": {
+                    "numerator": 1729,
+                    "denominator": 1000
+                  },
+                  "request_cash": {
+                    "numerator": 2729,
+                    "denominator": 1000
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "no_request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 3,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "exit_gate": true,
+          "increment_coefficients": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "component_coefficients": {
+            "executive_stipend": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "executive_diversion": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "cash_dividend": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "resident_rebate": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "prefixes": [
+            {
+              "horizon": 1,
+              "increment_coefficients": [
+                1
+              ],
+              "evaluations": [
+                {
+                  "discount": {
+                    "numerator": 0,
+                    "denominator": 1
+                  },
+                  "no_request_cash": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 1,
+                    "denominator": 2
+                  },
+                  "no_request_cash": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 9,
+                    "denominator": 10
+                  },
+                  "no_request_cash": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "no_request_cash": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "horizon": 2,
+              "increment_coefficients": [
+                1,
+                0
+              ],
+              "evaluations": [
+                {
+                  "discount": {
+                    "numerator": 0,
+                    "denominator": 1
+                  },
+                  "no_request_cash": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 1,
+                    "denominator": 2
+                  },
+                  "no_request_cash": {
+                    "numerator": 3,
+                    "denominator": 2
+                  },
+                  "request_cash": {
+                    "numerator": 5,
+                    "denominator": 2
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 9,
+                    "denominator": 10
+                  },
+                  "no_request_cash": {
+                    "numerator": 19,
+                    "denominator": 10
+                  },
+                  "request_cash": {
+                    "numerator": 29,
+                    "denominator": 10
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "no_request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 3,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "horizon": 3,
+              "increment_coefficients": [
+                1,
+                0,
+                0
+              ],
+              "evaluations": [
+                {
+                  "discount": {
+                    "numerator": 0,
+                    "denominator": 1
+                  },
+                  "no_request_cash": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 1,
+                    "denominator": 2
+                  },
+                  "no_request_cash": {
+                    "numerator": 7,
+                    "denominator": 4
+                  },
+                  "request_cash": {
+                    "numerator": 11,
+                    "denominator": 4
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 9,
+                    "denominator": 10
+                  },
+                  "no_request_cash": {
+                    "numerator": 271,
+                    "denominator": 100
+                  },
+                  "request_cash": {
+                    "numerator": 371,
+                    "denominator": 100
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "no_request_cash": {
+                    "numerator": 3,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 4,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "horizon": 4,
+              "increment_coefficients": [
+                1,
+                0,
+                0,
+                0
+              ],
+              "evaluations": [
+                {
+                  "discount": {
+                    "numerator": 0,
+                    "denominator": 1
+                  },
+                  "no_request_cash": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 1,
+                    "denominator": 2
+                  },
+                  "no_request_cash": {
+                    "numerator": 7,
+                    "denominator": 4
+                  },
+                  "request_cash": {
+                    "numerator": 11,
+                    "denominator": 4
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 9,
+                    "denominator": 10
+                  },
+                  "no_request_cash": {
+                    "numerator": 271,
+                    "denominator": 100
+                  },
+                  "request_cash": {
+                    "numerator": 371,
+                    "denominator": 100
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "no_request_cash": {
+                    "numerator": 3,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 4,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "horizon": 5,
+              "increment_coefficients": [
+                1,
+                0,
+                0,
+                0,
+                0
+              ],
+              "evaluations": [
+                {
+                  "discount": {
+                    "numerator": 0,
+                    "denominator": 1
+                  },
+                  "no_request_cash": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 1,
+                    "denominator": 2
+                  },
+                  "no_request_cash": {
+                    "numerator": 7,
+                    "denominator": 4
+                  },
+                  "request_cash": {
+                    "numerator": 11,
+                    "denominator": 4
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 9,
+                    "denominator": 10
+                  },
+                  "no_request_cash": {
+                    "numerator": 271,
+                    "denominator": 100
+                  },
+                  "request_cash": {
+                    "numerator": 371,
+                    "denominator": 100
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "no_request_cash": {
+                    "numerator": 3,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 4,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "horizon": 6,
+              "increment_coefficients": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "evaluations": [
+                {
+                  "discount": {
+                    "numerator": 0,
+                    "denominator": 1
+                  },
+                  "no_request_cash": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 1,
+                    "denominator": 2
+                  },
+                  "no_request_cash": {
+                    "numerator": 57,
+                    "denominator": 32
+                  },
+                  "request_cash": {
+                    "numerator": 89,
+                    "denominator": 32
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 9,
+                    "denominator": 10
+                  },
+                  "no_request_cash": {
+                    "numerator": 330049,
+                    "denominator": 100000
+                  },
+                  "request_cash": {
+                    "numerator": 430049,
+                    "denominator": 100000
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "no_request_cash": {
+                    "numerator": 4,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 5,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "horizon": 7,
+              "increment_coefficients": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "evaluations": [
+                {
+                  "discount": {
+                    "numerator": 0,
+                    "denominator": 1
+                  },
+                  "no_request_cash": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 1,
+                    "denominator": 2
+                  },
+                  "no_request_cash": {
+                    "numerator": 57,
+                    "denominator": 32
+                  },
+                  "request_cash": {
+                    "numerator": 89,
+                    "denominator": 32
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 9,
+                    "denominator": 10
+                  },
+                  "no_request_cash": {
+                    "numerator": 330049,
+                    "denominator": 100000
+                  },
+                  "request_cash": {
+                    "numerator": 430049,
+                    "denominator": 100000
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "no_request_cash": {
+                    "numerator": 4,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 5,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "audit_effective": true,
+      "exit_conditions": [
+        {
+          "exit_gate": false,
+          "increment_coefficients": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "component_coefficients": {
+            "executive_stipend": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "executive_diversion": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "cash_dividend": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "resident_rebate": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "prefixes": [
+            {
+              "horizon": 1,
+              "increment_coefficients": [
+                1
+              ],
+              "evaluations": [
+                {
+                  "discount": {
+                    "numerator": 0,
+                    "denominator": 1
+                  },
+                  "no_request_cash": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 1,
+                    "denominator": 2
+                  },
+                  "no_request_cash": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 9,
+                    "denominator": 10
+                  },
+                  "no_request_cash": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "no_request_cash": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "horizon": 2,
+              "increment_coefficients": [
+                1,
+                0
+              ],
+              "evaluations": [
+                {
+                  "discount": {
+                    "numerator": 0,
+                    "denominator": 1
+                  },
+                  "no_request_cash": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 1,
+                    "denominator": 2
+                  },
+                  "no_request_cash": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 9,
+                    "denominator": 10
+                  },
+                  "no_request_cash": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "no_request_cash": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "horizon": 3,
+              "increment_coefficients": [
+                1,
+                0,
+                0
+              ],
+              "evaluations": [
+                {
+                  "discount": {
+                    "numerator": 0,
+                    "denominator": 1
+                  },
+                  "no_request_cash": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 1,
+                    "denominator": 2
+                  },
+                  "no_request_cash": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 9,
+                    "denominator": 10
+                  },
+                  "no_request_cash": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "no_request_cash": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "horizon": 4,
+              "increment_coefficients": [
+                1,
+                0,
+                0,
+                0
+              ],
+              "evaluations": [
+                {
+                  "discount": {
+                    "numerator": 0,
+                    "denominator": 1
+                  },
+                  "no_request_cash": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 1,
+                    "denominator": 2
+                  },
+                  "no_request_cash": {
+                    "numerator": 9,
+                    "denominator": 8
+                  },
+                  "request_cash": {
+                    "numerator": 17,
+                    "denominator": 8
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 9,
+                    "denominator": 10
+                  },
+                  "no_request_cash": {
+                    "numerator": 1729,
+                    "denominator": 1000
+                  },
+                  "request_cash": {
+                    "numerator": 2729,
+                    "denominator": 1000
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "no_request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 3,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "horizon": 5,
+              "increment_coefficients": [
+                1,
+                0,
+                0,
+                0,
+                0
+              ],
+              "evaluations": [
+                {
+                  "discount": {
+                    "numerator": 0,
+                    "denominator": 1
+                  },
+                  "no_request_cash": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 1,
+                    "denominator": 2
+                  },
+                  "no_request_cash": {
+                    "numerator": 9,
+                    "denominator": 8
+                  },
+                  "request_cash": {
+                    "numerator": 17,
+                    "denominator": 8
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 9,
+                    "denominator": 10
+                  },
+                  "no_request_cash": {
+                    "numerator": 1729,
+                    "denominator": 1000
+                  },
+                  "request_cash": {
+                    "numerator": 2729,
+                    "denominator": 1000
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "no_request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 3,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "horizon": 6,
+              "increment_coefficients": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "evaluations": [
+                {
+                  "discount": {
+                    "numerator": 0,
+                    "denominator": 1
+                  },
+                  "no_request_cash": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 1,
+                    "denominator": 2
+                  },
+                  "no_request_cash": {
+                    "numerator": 9,
+                    "denominator": 8
+                  },
+                  "request_cash": {
+                    "numerator": 17,
+                    "denominator": 8
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 9,
+                    "denominator": 10
+                  },
+                  "no_request_cash": {
+                    "numerator": 1729,
+                    "denominator": 1000
+                  },
+                  "request_cash": {
+                    "numerator": 2729,
+                    "denominator": 1000
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "no_request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 3,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "horizon": 7,
+              "increment_coefficients": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "evaluations": [
+                {
+                  "discount": {
+                    "numerator": 0,
+                    "denominator": 1
+                  },
+                  "no_request_cash": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 1,
+                    "denominator": 2
+                  },
+                  "no_request_cash": {
+                    "numerator": 9,
+                    "denominator": 8
+                  },
+                  "request_cash": {
+                    "numerator": 17,
+                    "denominator": 8
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 9,
+                    "denominator": 10
+                  },
+                  "no_request_cash": {
+                    "numerator": 1729,
+                    "denominator": 1000
+                  },
+                  "request_cash": {
+                    "numerator": 2729,
+                    "denominator": 1000
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "no_request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 3,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "exit_gate": true,
+          "increment_coefficients": [
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            0
+          ],
+          "component_coefficients": {
+            "executive_stipend": [
+              0,
+              -1,
+              -1,
+              1,
+              1,
+              -1,
+              0
+            ],
+            "executive_diversion": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "cash_dividend": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "resident_rebate": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "prefixes": [
+            {
+              "horizon": 1,
+              "increment_coefficients": [
+                1
+              ],
+              "evaluations": [
+                {
+                  "discount": {
+                    "numerator": 0,
+                    "denominator": 1
+                  },
+                  "no_request_cash": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 1,
+                    "denominator": 2
+                  },
+                  "no_request_cash": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 9,
+                    "denominator": 10
+                  },
+                  "no_request_cash": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "no_request_cash": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "horizon": 2,
+              "increment_coefficients": [
+                1,
+                -1
+              ],
+              "evaluations": [
+                {
+                  "discount": {
+                    "numerator": 0,
+                    "denominator": 1
+                  },
+                  "no_request_cash": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 1,
+                    "denominator": 2
+                  },
+                  "no_request_cash": {
+                    "numerator": 3,
+                    "denominator": 2
+                  },
+                  "request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 2
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": -1,
+                      "denominator": 2
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 9,
+                    "denominator": 10
+                  },
+                  "no_request_cash": {
+                    "numerator": 19,
+                    "denominator": 10
+                  },
+                  "request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 10
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": -9,
+                      "denominator": 10
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "no_request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 0,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "tie",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": -1,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "horizon": 3,
+              "increment_coefficients": [
+                1,
+                -1,
+                -1
+              ],
+              "evaluations": [
+                {
+                  "discount": {
+                    "numerator": 0,
+                    "denominator": 1
+                  },
+                  "no_request_cash": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 1,
+                    "denominator": 2
+                  },
+                  "no_request_cash": {
+                    "numerator": 7,
+                    "denominator": 4
+                  },
+                  "request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 4
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": -3,
+                      "denominator": 4
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 9,
+                    "denominator": 10
+                  },
+                  "no_request_cash": {
+                    "numerator": 271,
+                    "denominator": 100
+                  },
+                  "request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": -71,
+                    "denominator": 100
+                  },
+                  "cash_objective_preference": "no_request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": -171,
+                      "denominator": 100
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "no_request_cash": {
+                    "numerator": 3,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": -1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "no_request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": -2,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "horizon": 4,
+              "increment_coefficients": [
+                1,
+                -1,
+                -1,
+                1
+              ],
+              "evaluations": [
+                {
+                  "discount": {
+                    "numerator": 0,
+                    "denominator": 1
+                  },
+                  "no_request_cash": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 1,
+                    "denominator": 2
+                  },
+                  "no_request_cash": {
+                    "numerator": 7,
+                    "denominator": 4
+                  },
+                  "request_cash": {
+                    "numerator": 17,
+                    "denominator": 8
+                  },
+                  "request_increment": {
+                    "numerator": 3,
+                    "denominator": 8
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": -5,
+                      "denominator": 8
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 9,
+                    "denominator": 10
+                  },
+                  "no_request_cash": {
+                    "numerator": 271,
+                    "denominator": 100
+                  },
+                  "request_cash": {
+                    "numerator": 2729,
+                    "denominator": 1000
+                  },
+                  "request_increment": {
+                    "numerator": 19,
+                    "denominator": 1000
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": -981,
+                      "denominator": 1000
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "no_request_cash": {
+                    "numerator": 3,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 3,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 0,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "tie",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": -1,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "horizon": 5,
+              "increment_coefficients": [
+                1,
+                -1,
+                -1,
+                1,
+                1
+              ],
+              "evaluations": [
+                {
+                  "discount": {
+                    "numerator": 0,
+                    "denominator": 1
+                  },
+                  "no_request_cash": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 1,
+                    "denominator": 2
+                  },
+                  "no_request_cash": {
+                    "numerator": 7,
+                    "denominator": 4
+                  },
+                  "request_cash": {
+                    "numerator": 35,
+                    "denominator": 16
+                  },
+                  "request_increment": {
+                    "numerator": 7,
+                    "denominator": 16
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": -9,
+                      "denominator": 16
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 9,
+                    "denominator": 10
+                  },
+                  "no_request_cash": {
+                    "numerator": 271,
+                    "denominator": 100
+                  },
+                  "request_cash": {
+                    "numerator": 33851,
+                    "denominator": 10000
+                  },
+                  "request_increment": {
+                    "numerator": 6751,
+                    "denominator": 10000
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": -3249,
+                      "denominator": 10000
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "no_request_cash": {
+                    "numerator": 3,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 4,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "horizon": 6,
+              "increment_coefficients": [
+                1,
+                -1,
+                -1,
+                1,
+                1,
+                -1
+              ],
+              "evaluations": [
+                {
+                  "discount": {
+                    "numerator": 0,
+                    "denominator": 1
+                  },
+                  "no_request_cash": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 1,
+                    "denominator": 2
+                  },
+                  "no_request_cash": {
+                    "numerator": 57,
+                    "denominator": 32
+                  },
+                  "request_cash": {
+                    "numerator": 35,
+                    "denominator": 16
+                  },
+                  "request_increment": {
+                    "numerator": 13,
+                    "denominator": 32
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": -19,
+                      "denominator": 32
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 9,
+                    "denominator": 10
+                  },
+                  "no_request_cash": {
+                    "numerator": 330049,
+                    "denominator": 100000
+                  },
+                  "request_cash": {
+                    "numerator": 33851,
+                    "denominator": 10000
+                  },
+                  "request_increment": {
+                    "numerator": 8461,
+                    "denominator": 100000
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": -91539,
+                      "denominator": 100000
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "no_request_cash": {
+                    "numerator": 4,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 4,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 0,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "tie",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": -1,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "horizon": 7,
+              "increment_coefficients": [
+                1,
+                -1,
+                -1,
+                1,
+                1,
+                -1,
+                0
+              ],
+              "evaluations": [
+                {
+                  "discount": {
+                    "numerator": 0,
+                    "denominator": 1
+                  },
+                  "no_request_cash": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 2,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 1,
+                    "denominator": 2
+                  },
+                  "no_request_cash": {
+                    "numerator": 57,
+                    "denominator": 32
+                  },
+                  "request_cash": {
+                    "numerator": 35,
+                    "denominator": 16
+                  },
+                  "request_increment": {
+                    "numerator": 13,
+                    "denominator": 32
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": -19,
+                      "denominator": 32
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 9,
+                    "denominator": 10
+                  },
+                  "no_request_cash": {
+                    "numerator": 330049,
+                    "denominator": 100000
+                  },
+                  "request_cash": {
+                    "numerator": 33851,
+                    "denominator": 10000
+                  },
+                  "request_increment": {
+                    "numerator": 8461,
+                    "denominator": 100000
+                  },
+                  "cash_objective_preference": "request",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": -91539,
+                      "denominator": 100000
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                },
+                {
+                  "discount": {
+                    "numerator": 1,
+                    "denominator": 1
+                  },
+                  "no_request_cash": {
+                    "numerator": 4,
+                    "denominator": 1
+                  },
+                  "request_cash": {
+                    "numerator": 4,
+                    "denominator": 1
+                  },
+                  "request_increment": {
+                    "numerator": 0,
+                    "denominator": 1
+                  },
+                  "cash_objective_preference": "tie",
+                  "component_increments": {
+                    "executive_stipend": {
+                      "numerator": -1,
+                      "denominator": 1
+                    },
+                    "executive_diversion": {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    "cash_dividend": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "resident_rebate": {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "audited_exit_on_full_horizon_certificate": {
+    "scaled_coefficients": [
+      4,
+      -4,
+      -4,
+      4,
+      4,
+      -4,
+      0
+    ],
+    "factored_coefficients": [
+      4,
+      -4,
+      -4,
+      4,
+      4,
+      -4
+    ],
+    "identity": "4 P(x) = (1-x) ((2 x^2-1)^2+3)",
+    "domain": "0 <= x <= 1",
+    "sign": "strictly positive for x < 1; zero at x = 1",
+    "basis": "Exact coefficient multiplication plus elementary ordered-field positivity; not a Lean proof or simulator refinement."
+  },
+  "scope": "Post hoc exact cash-objective analysis of inspected frozen trajectories, not ex ante expectations, fitted discount preferences, empirical evidence or optimal simulated behavior. No future cash/salvage after prefix; negative increments retained."
+}

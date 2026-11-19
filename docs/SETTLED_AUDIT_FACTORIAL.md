@@ -40,3 +40,7 @@ All earlier limitations remain: a captured mid-tick restart replaces normal tick
 `python -m institutional_lab.settled_audit_factorial` emits the new report.
 
 `python -m unittest discover -s tests -p 'test_settled*.py' -v` checks the old default report, all eight arms, first-stage equality, no-request negative control, audit events, classified receipt timelines and exact interactions. `make check` runs the aggregate gate.
+
+## Discounting and finite-horizon objectives
+
+[The exact cash-timing analysis](DISCOUNTED_DIVERSION.md) shows that the zero undiscounted request increment is positive for every discount factor below one at the retained full horizon, while shorter prefixes can be negative. It analyzes the actual multi-payment timeline rather than assuming a single delayed loss or claiming an ex ante expectation.
