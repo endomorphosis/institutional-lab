@@ -49,3 +49,7 @@ A clean incentive test still needs an explicitly defined extraction intervention
 
 `python -m institutional_lab.migration_fiscal_audit` emits the compact report.
 `python -m unittest discover -s tests -p test_migration_fiscal_audit.py -v` checks direct named flows, complete replay, frozen-path parity, per-tick and horizon rollforwards, tax-cell reconciliation and payout reconciliation. `make check` is the aggregate gate.
+
+## Bounded extraction counterfactual prototype
+
+[The audited diversion × exit-gate factorial](DIVERSION_EXIT_FACTORIAL.md) uses actual source cash transfers with no fiscal grants as the mobility toggle. It explicitly reports a weak realized-extraction first stage rather than calling unfulfilled requests evidence of deterrence.

@@ -1,0 +1,3398 @@
+{
+  "schema": "institutional-lab/diversion-exit-factorial/v1",
+  "cases": [
+    {
+      "seed": 0,
+      "environment": "abundant",
+      "ticks": 12,
+      "original_source_executive": 0,
+      "initial_source_beneficiaries": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "common_initial_rng_sha256": "73dba2ceca32fcc720b1329d1014a1ac8d66df4febd093d2138340de1c14f695",
+      "arms": [
+        {
+          "exit_enabled": false,
+          "diversion_request": false,
+          "outcomes": {
+            "source_tax": 52,
+            "source_stipend": 10,
+            "source_diversion": 0,
+            "source_dividends": 16,
+            "original_executive_source_cash": 9,
+            "initial_beneficiaries_source_cash": 22,
+            "person_moves": 0,
+            "founder_meals": 589,
+            "founder_survivors": 19
+          },
+          "original_executive_alive": true,
+          "final_source_executive": 0,
+          "source_cash_events": [
+            {
+              "id": 10,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:5",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 11,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:0",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 0
+            },
+            {
+              "id": 12,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 1
+            },
+            {
+              "id": 13,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:2",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 2
+            },
+            {
+              "id": 14,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:3",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 3
+            },
+            {
+              "id": 55,
+              "tick": 2,
+              "source": "bank:0",
+              "destination": "person:5",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 56,
+              "tick": 2,
+              "source": "bank:0",
+              "destination": "person:0",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 0
+            },
+            {
+              "id": 57,
+              "tick": 2,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 1
+            },
+            {
+              "id": 58,
+              "tick": 2,
+              "source": "bank:0",
+              "destination": "person:2",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 2
+            },
+            {
+              "id": 59,
+              "tick": 2,
+              "source": "bank:0",
+              "destination": "person:3",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 3
+            },
+            {
+              "id": 97,
+              "tick": 3,
+              "source": "bank:0",
+              "destination": "person:5",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 98,
+              "tick": 3,
+              "source": "bank:0",
+              "destination": "person:0",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 0
+            },
+            {
+              "id": 99,
+              "tick": 3,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 1
+            },
+            {
+              "id": 100,
+              "tick": 3,
+              "source": "bank:0",
+              "destination": "person:2",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 2
+            },
+            {
+              "id": 101,
+              "tick": 3,
+              "source": "bank:0",
+              "destination": "person:3",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 3
+            },
+            {
+              "id": 133,
+              "tick": 4,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 134,
+              "tick": 4,
+              "source": "bank:0",
+              "destination": "person:0",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 0
+            },
+            {
+              "id": 135,
+              "tick": 4,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 1
+            },
+            {
+              "id": 136,
+              "tick": 4,
+              "source": "bank:0",
+              "destination": "person:2",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 2
+            },
+            {
+              "id": 137,
+              "tick": 4,
+              "source": "bank:0",
+              "destination": "person:3",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 3
+            },
+            {
+              "id": 150,
+              "tick": 5,
+              "source": "bank:0",
+              "destination": "person:0",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 158,
+              "tick": 6,
+              "source": "bank:0",
+              "destination": "person:0",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 167,
+              "tick": 7,
+              "source": "bank:0",
+              "destination": "person:5",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 177,
+              "tick": 9,
+              "source": "bank:0",
+              "destination": "person:0",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 184,
+              "tick": 10,
+              "source": "bank:0",
+              "destination": "person:0",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 189,
+              "tick": 11,
+              "source": "bank:0",
+              "destination": "person:0",
+              "amount": 1,
+              "cause": "executive_stipend"
+            }
+          ],
+          "source_closing_bank": 3,
+          "observation_sha256": "0be266099ddce9bb21f5178f53cf6e6b7db555a492c318731e3f29e8d649f9d1",
+          "adapter_journal_sha256": "276be8e8471e4f1e9dc08ade091c9365b800a80e952e648fa7dc29626232a8f2",
+          "closing_rng_sha256": [
+            "9bf9d5020f7d5641b8bc1fae1be45e4180390d23c8bf625515613aac6a401464",
+            "888dc7c87fe601ad5123b28e898c6b756bdd6612e2997e4c2d8ba077c3b06d40",
+            "12bdd6777f0ff2d6234f03456569f5a3014eb7c6b58340737d9cae7a34a080c9",
+            "0a72a8063fa8a458975fdf56bd353ff4eeffe2c549afed3cca73b207941fce30",
+            "52e0bedbe805603835389fc72cc76e84b74deaf1643d573e4844b502e3d1bc51",
+            "abc710aeedb28925aa9b632bf146466992037c79cc128fad51c87d47bdeef0ba",
+            "2e4b71c90ef42145b3afe42c9c7ecf479cd1950639987bf17bf5e5f7b97cb0e5",
+            "346e60c66b14304a078d639d50cf1fa2e4c8fa0ba813755ebff1dbc1381fcd8f",
+            "cf3d19657ddf21541f0dcdf707ee32c8e3eac0fce9ecfa8b6c0690fe9a7be335",
+            "69adf49afebcff990ac7e904bd8917896f89bc51ec08ce19bbe364e0f73911d5",
+            "a4a4aa54af8f8b3d52ea1a7bc8c381bd11ebb4518456adf1d1974f41ccbf0c38",
+            "ed97047fb57d4ed1cde46d6b082ca269c066694feaa293a793f09680545a8f94"
+          ]
+        },
+        {
+          "exit_enabled": false,
+          "diversion_request": true,
+          "outcomes": {
+            "source_tax": 54,
+            "source_stipend": 11,
+            "source_diversion": 1,
+            "source_dividends": 16,
+            "original_executive_source_cash": 6,
+            "initial_beneficiaries_source_cash": 23,
+            "person_moves": 0,
+            "founder_meals": 583,
+            "founder_survivors": 18
+          },
+          "original_executive_alive": true,
+          "final_source_executive": 1,
+          "source_cash_events": [
+            {
+              "id": 10,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:5",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 11,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:0",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 0
+            },
+            {
+              "id": 12,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 1
+            },
+            {
+              "id": 13,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:2",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 2
+            },
+            {
+              "id": 14,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:3",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 3
+            },
+            {
+              "id": 55,
+              "tick": 2,
+              "source": "bank:0",
+              "destination": "person:5",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 56,
+              "tick": 2,
+              "source": "bank:0",
+              "destination": "person:0",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 0
+            },
+            {
+              "id": 57,
+              "tick": 2,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 1
+            },
+            {
+              "id": 58,
+              "tick": 2,
+              "source": "bank:0",
+              "destination": "person:2",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 2
+            },
+            {
+              "id": 59,
+              "tick": 2,
+              "source": "bank:0",
+              "destination": "person:3",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 3
+            },
+            {
+              "id": 97,
+              "tick": 3,
+              "source": "bank:0",
+              "destination": "person:5",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 98,
+              "tick": 3,
+              "source": "bank:0",
+              "destination": "person:0",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 0
+            },
+            {
+              "id": 99,
+              "tick": 3,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 1
+            },
+            {
+              "id": 100,
+              "tick": 3,
+              "source": "bank:0",
+              "destination": "person:2",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 2
+            },
+            {
+              "id": 101,
+              "tick": 3,
+              "source": "bank:0",
+              "destination": "person:3",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 3
+            },
+            {
+              "id": 133,
+              "tick": 4,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 134,
+              "tick": 4,
+              "source": "bank:0",
+              "destination": "person:0",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 0
+            },
+            {
+              "id": 135,
+              "tick": 4,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 1
+            },
+            {
+              "id": 136,
+              "tick": 4,
+              "source": "bank:0",
+              "destination": "person:2",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 2
+            },
+            {
+              "id": 137,
+              "tick": 4,
+              "source": "bank:0",
+              "destination": "person:3",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 3
+            },
+            {
+              "id": 150,
+              "tick": 5,
+              "source": "bank:0",
+              "destination": "person:0",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 151,
+              "tick": 5,
+              "source": "bank:0",
+              "destination": "person:0",
+              "amount": 1,
+              "cause": "executive_diversion"
+            },
+            {
+              "id": 159,
+              "tick": 6,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 168,
+              "tick": 7,
+              "source": "bank:0",
+              "destination": "person:5",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 175,
+              "tick": 8,
+              "source": "bank:0",
+              "destination": "person:5",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 182,
+              "tick": 9,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 189,
+              "tick": 10,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 194,
+              "tick": 11,
+              "source": "bank:0",
+              "destination": "person:2",
+              "amount": 1,
+              "cause": "executive_stipend"
+            }
+          ],
+          "source_closing_bank": 4,
+          "observation_sha256": "0fba1c65054d61b9a65f8d37f8cb74b7001292a4aeb3922b9f18608ba23f5e14",
+          "adapter_journal_sha256": "ffd89e0bcbb9b6815fc003807fe86895995e51ee565dae7a352d5c7f7eb70ba0",
+          "closing_rng_sha256": [
+            "9bf9d5020f7d5641b8bc1fae1be45e4180390d23c8bf625515613aac6a401464",
+            "888dc7c87fe601ad5123b28e898c6b756bdd6612e2997e4c2d8ba077c3b06d40",
+            "12bdd6777f0ff2d6234f03456569f5a3014eb7c6b58340737d9cae7a34a080c9",
+            "0a72a8063fa8a458975fdf56bd353ff4eeffe2c549afed3cca73b207941fce30",
+            "52e0bedbe805603835389fc72cc76e84b74deaf1643d573e4844b502e3d1bc51",
+            "abc710aeedb28925aa9b632bf146466992037c79cc128fad51c87d47bdeef0ba",
+            "7cdad4238312b9a5e6de2f86d3f92aef239fea792849dba30230bb0c5258aeed",
+            "0c224fa80d9cb39bd1dda5466a56cda480747e5caec8faedaf84acb93394bfe5",
+            "cbe66b2045b601ff4b536078a82838df6a38acb039cf0b6f29e008d4c0ed5efc",
+            "608f85b18fa23214c0115c34f83704b5fe288ce82d3199ab9d0850ba004f1502",
+            "00b95fc5929df911894b7cfb1ef620f1b82c505b355cad9aa82935a244d51c09",
+            "2e595bed847f84b797874a4f22a8087ac9155062f71fb9a5a4b5b62de03a848e"
+          ]
+        },
+        {
+          "exit_enabled": true,
+          "diversion_request": false,
+          "outcomes": {
+            "source_tax": 25,
+            "source_stipend": 6,
+            "source_diversion": 0,
+            "source_dividends": 4,
+            "original_executive_source_cash": 1,
+            "initial_beneficiaries_source_cash": 7,
+            "person_moves": 24,
+            "founder_meals": 626,
+            "founder_survivors": 22
+          },
+          "original_executive_alive": true,
+          "final_source_executive": 47,
+          "source_cash_events": [
+            {
+              "id": 10,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:5",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 11,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:0",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 0
+            },
+            {
+              "id": 12,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 1
+            },
+            {
+              "id": 13,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:2",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 2
+            },
+            {
+              "id": 14,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:3",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 3
+            },
+            {
+              "id": 63,
+              "tick": 2,
+              "source": "bank:0",
+              "destination": "person:5",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 103,
+              "tick": 3,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 129,
+              "tick": 4,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 146,
+              "tick": 5,
+              "source": "bank:0",
+              "destination": "person:5",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 170,
+              "tick": 8,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "executive_stipend"
+            }
+          ],
+          "source_closing_bank": 6,
+          "observation_sha256": "2a0493b544f459c66071d0a4f933da1eadc69bdf438f4a3c8f76567b1b3b0daf",
+          "adapter_journal_sha256": "5635380edb3f558d370741894362118fdcb458f3f54e4db1125ca86adbf6e8c6",
+          "closing_rng_sha256": [
+            "9bf9d5020f7d5641b8bc1fae1be45e4180390d23c8bf625515613aac6a401464",
+            "e1ac449e3dd2829ad1d58b4ad27fdab0536da6f0000dd1881df17dc6aedbb98b",
+            "25ee038a1316effc5f091aba3a163ce3ab20759c8056deecaaf25157c13f265b",
+            "8f5f70f0e78490dbaf5804e27ecfc743e684ee40222035d9e2cfe618e912d47b",
+            "ccbf52aa499d5c8346502a31052e9830829063ce9cb16c2f7cc7dfc8ad5b53a6",
+            "e4516c89d32f9cb0199dfba11bf6988a1d077465e86d4199e2e4f8d54b9ecaa1",
+            "942b1cde865fa1dac11fcfd44efed198c2a3bb50d0ed6a7b5d0b9bba50cb8393",
+            "9277a353c7cb7deddde45dfce0483570d956e3241346f220be1fa65e3034ef5f",
+            "4ee2003c3307d86cb0bc9b70044e8bfcd42533566c567e83549e1a12ef23467b",
+            "43b1f67b97234b881a4b379965caae03a5106b42d27cdea70e2b3f7dc14b05b4",
+            "b25d608e3853bea8b1c92b637e6f3f5941a634b604ab843be76e62fe681ca220",
+            "ec86a5cf34e5e4949eb8340f6ab0854fbe2e529901eb2e8d019927476ad07426"
+          ]
+        },
+        {
+          "exit_enabled": true,
+          "diversion_request": true,
+          "outcomes": {
+            "source_tax": 25,
+            "source_stipend": 6,
+            "source_diversion": 0,
+            "source_dividends": 4,
+            "original_executive_source_cash": 1,
+            "initial_beneficiaries_source_cash": 7,
+            "person_moves": 24,
+            "founder_meals": 626,
+            "founder_survivors": 22
+          },
+          "original_executive_alive": true,
+          "final_source_executive": 47,
+          "source_cash_events": [
+            {
+              "id": 10,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:5",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 11,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:0",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 0
+            },
+            {
+              "id": 12,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 1
+            },
+            {
+              "id": 13,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:2",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 2
+            },
+            {
+              "id": 14,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:3",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 3
+            },
+            {
+              "id": 63,
+              "tick": 2,
+              "source": "bank:0",
+              "destination": "person:5",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 103,
+              "tick": 3,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 129,
+              "tick": 4,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 146,
+              "tick": 5,
+              "source": "bank:0",
+              "destination": "person:5",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 170,
+              "tick": 8,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "executive_stipend"
+            }
+          ],
+          "source_closing_bank": 6,
+          "observation_sha256": "2a0493b544f459c66071d0a4f933da1eadc69bdf438f4a3c8f76567b1b3b0daf",
+          "adapter_journal_sha256": "5635380edb3f558d370741894362118fdcb458f3f54e4db1125ca86adbf6e8c6",
+          "closing_rng_sha256": [
+            "9bf9d5020f7d5641b8bc1fae1be45e4180390d23c8bf625515613aac6a401464",
+            "e1ac449e3dd2829ad1d58b4ad27fdab0536da6f0000dd1881df17dc6aedbb98b",
+            "25ee038a1316effc5f091aba3a163ce3ab20759c8056deecaaf25157c13f265b",
+            "8f5f70f0e78490dbaf5804e27ecfc743e684ee40222035d9e2cfe618e912d47b",
+            "ccbf52aa499d5c8346502a31052e9830829063ce9cb16c2f7cc7dfc8ad5b53a6",
+            "e4516c89d32f9cb0199dfba11bf6988a1d077465e86d4199e2e4f8d54b9ecaa1",
+            "942b1cde865fa1dac11fcfd44efed198c2a3bb50d0ed6a7b5d0b9bba50cb8393",
+            "9277a353c7cb7deddde45dfce0483570d956e3241346f220be1fa65e3034ef5f",
+            "4ee2003c3307d86cb0bc9b70044e8bfcd42533566c567e83549e1a12ef23467b",
+            "43b1f67b97234b881a4b379965caae03a5106b42d27cdea70e2b3f7dc14b05b4",
+            "b25d608e3853bea8b1c92b637e6f3f5941a634b604ab843be76e62fe681ca220",
+            "ec86a5cf34e5e4949eb8340f6ab0854fbe2e529901eb2e8d019927476ad07426"
+          ]
+        }
+      ],
+      "request_effect_by_exit_gate": {
+        "0": {
+          "source_tax": 2,
+          "source_stipend": 1,
+          "source_diversion": 1,
+          "source_dividends": 0,
+          "original_executive_source_cash": -3,
+          "initial_beneficiaries_source_cash": 1,
+          "person_moves": 0,
+          "founder_meals": -6,
+          "founder_survivors": -1
+        },
+        "1": {
+          "source_tax": 0,
+          "source_stipend": 0,
+          "source_diversion": 0,
+          "source_dividends": 0,
+          "original_executive_source_cash": 0,
+          "initial_beneficiaries_source_cash": 0,
+          "person_moves": 0,
+          "founder_meals": 0,
+          "founder_survivors": 0
+        }
+      },
+      "interaction": {
+        "source_tax": -2,
+        "source_stipend": -1,
+        "source_diversion": -1,
+        "source_dividends": 0,
+        "original_executive_source_cash": 3,
+        "initial_beneficiaries_source_cash": -1,
+        "person_moves": 0,
+        "founder_meals": 6,
+        "founder_survivors": 1
+      }
+    },
+    {
+      "seed": 1,
+      "environment": "abundant",
+      "ticks": 12,
+      "original_source_executive": 0,
+      "initial_source_beneficiaries": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "common_initial_rng_sha256": "1cebfb554f95174f412f8d2ad7b326ad4c28f191a7d80b0c22b5886dc76f6635",
+      "arms": [
+        {
+          "exit_enabled": false,
+          "diversion_request": false,
+          "outcomes": {
+            "source_tax": 34,
+            "source_stipend": 7,
+            "source_diversion": 0,
+            "source_dividends": 8,
+            "original_executive_source_cash": 2,
+            "initial_beneficiaries_source_cash": 8,
+            "person_moves": 0,
+            "founder_meals": 527,
+            "founder_survivors": 13
+          },
+          "original_executive_alive": false,
+          "final_source_executive": 52,
+          "source_cash_events": [
+            {
+              "id": 10,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:9",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 11,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:0",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 0
+            },
+            {
+              "id": 12,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 1
+            },
+            {
+              "id": 13,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:2",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 2
+            },
+            {
+              "id": 14,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:3",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 3
+            },
+            {
+              "id": 55,
+              "tick": 2,
+              "source": "bank:0",
+              "destination": "person:5",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 56,
+              "tick": 2,
+              "source": "bank:0",
+              "destination": "person:0",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 0
+            },
+            {
+              "id": 57,
+              "tick": 2,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 1
+            },
+            {
+              "id": 58,
+              "tick": 2,
+              "source": "bank:0",
+              "destination": "person:2",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 2
+            },
+            {
+              "id": 59,
+              "tick": 2,
+              "source": "bank:0",
+              "destination": "person:3",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 3
+            },
+            {
+              "id": 95,
+              "tick": 3,
+              "source": "bank:0",
+              "destination": "person:9",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 119,
+              "tick": 4,
+              "source": "bank:0",
+              "destination": "person:9",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 142,
+              "tick": 5,
+              "source": "bank:0",
+              "destination": "person:9",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 150,
+              "tick": 6,
+              "source": "bank:0",
+              "destination": "person:9",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 157,
+              "tick": 7,
+              "source": "bank:0",
+              "destination": "person:9",
+              "amount": 1,
+              "cause": "executive_stipend"
+            }
+          ],
+          "source_closing_bank": 1,
+          "observation_sha256": "da35df5fe41538425b5483339427a08fcdda3236d5ecf5b33ea45d58d5f1758e",
+          "adapter_journal_sha256": "40f5fe4ad3527b7f0a694cac45e992b95b5ba57cd44afff50d81b4ec937fb9c2",
+          "closing_rng_sha256": [
+            "8a89bf2e5b1dda9ff1c0f30bdeedbf01a3ee4c059df66a3f7b2c73136a88e45c",
+            "ead70802c06dd0693c786248eed190655346b3e863f0562bcc0cc4d1c4503b88",
+            "903dadbaab98a3fc70f6e593395496378bfdc664f542c251cb76f2441d239a14",
+            "60c59b8b7e361778906748a985b7fcc5bbb4509cdb6774dfd2496b17852789ef",
+            "891ce40b077dad62607b7efb4dd097536900a4c027b8ac69080107c05609ef84",
+            "03131d47df4bd34a5a1c19351a8b8ccf628c2d28334223817688b4559a14739c",
+            "59effe28137a50229776d25805246aaebf439cf23da3dbd621abbe3970584c7e",
+            "179c4cd597f0145d3e8fe83854112e2f4798b2b02911f2a37a69d5c8dedcad2a",
+            "369a129ab00ba01cdc53dc4c586e31a6c8fa5d4b3022c6ed8047d17955439659",
+            "9c5ec2efe6fe11622ba8fdba00c8ab3b6e717e2e512c70247267e9a178e4e715",
+            "4b624a289d572965e22905d6608d28d6b92843b80010b7ef1cdb58a9d4f30a2d",
+            "0c7d09c0ee151e932e4904d95363cfd01677065a3758e7f45aa1f1007bcc0912"
+          ]
+        },
+        {
+          "exit_enabled": false,
+          "diversion_request": true,
+          "outcomes": {
+            "source_tax": 34,
+            "source_stipend": 7,
+            "source_diversion": 0,
+            "source_dividends": 8,
+            "original_executive_source_cash": 2,
+            "initial_beneficiaries_source_cash": 8,
+            "person_moves": 0,
+            "founder_meals": 527,
+            "founder_survivors": 13
+          },
+          "original_executive_alive": false,
+          "final_source_executive": 52,
+          "source_cash_events": [
+            {
+              "id": 10,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:9",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 11,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:0",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 0
+            },
+            {
+              "id": 12,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 1
+            },
+            {
+              "id": 13,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:2",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 2
+            },
+            {
+              "id": 14,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:3",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 3
+            },
+            {
+              "id": 55,
+              "tick": 2,
+              "source": "bank:0",
+              "destination": "person:5",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 56,
+              "tick": 2,
+              "source": "bank:0",
+              "destination": "person:0",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 0
+            },
+            {
+              "id": 57,
+              "tick": 2,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 1
+            },
+            {
+              "id": 58,
+              "tick": 2,
+              "source": "bank:0",
+              "destination": "person:2",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 2
+            },
+            {
+              "id": 59,
+              "tick": 2,
+              "source": "bank:0",
+              "destination": "person:3",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 3
+            },
+            {
+              "id": 95,
+              "tick": 3,
+              "source": "bank:0",
+              "destination": "person:9",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 119,
+              "tick": 4,
+              "source": "bank:0",
+              "destination": "person:9",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 142,
+              "tick": 5,
+              "source": "bank:0",
+              "destination": "person:9",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 150,
+              "tick": 6,
+              "source": "bank:0",
+              "destination": "person:9",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 157,
+              "tick": 7,
+              "source": "bank:0",
+              "destination": "person:9",
+              "amount": 1,
+              "cause": "executive_stipend"
+            }
+          ],
+          "source_closing_bank": 1,
+          "observation_sha256": "da35df5fe41538425b5483339427a08fcdda3236d5ecf5b33ea45d58d5f1758e",
+          "adapter_journal_sha256": "40f5fe4ad3527b7f0a694cac45e992b95b5ba57cd44afff50d81b4ec937fb9c2",
+          "closing_rng_sha256": [
+            "8a89bf2e5b1dda9ff1c0f30bdeedbf01a3ee4c059df66a3f7b2c73136a88e45c",
+            "ead70802c06dd0693c786248eed190655346b3e863f0562bcc0cc4d1c4503b88",
+            "903dadbaab98a3fc70f6e593395496378bfdc664f542c251cb76f2441d239a14",
+            "60c59b8b7e361778906748a985b7fcc5bbb4509cdb6774dfd2496b17852789ef",
+            "891ce40b077dad62607b7efb4dd097536900a4c027b8ac69080107c05609ef84",
+            "03131d47df4bd34a5a1c19351a8b8ccf628c2d28334223817688b4559a14739c",
+            "59effe28137a50229776d25805246aaebf439cf23da3dbd621abbe3970584c7e",
+            "179c4cd597f0145d3e8fe83854112e2f4798b2b02911f2a37a69d5c8dedcad2a",
+            "369a129ab00ba01cdc53dc4c586e31a6c8fa5d4b3022c6ed8047d17955439659",
+            "9c5ec2efe6fe11622ba8fdba00c8ab3b6e717e2e512c70247267e9a178e4e715",
+            "4b624a289d572965e22905d6608d28d6b92843b80010b7ef1cdb58a9d4f30a2d",
+            "0c7d09c0ee151e932e4904d95363cfd01677065a3758e7f45aa1f1007bcc0912"
+          ]
+        },
+        {
+          "exit_enabled": true,
+          "diversion_request": false,
+          "outcomes": {
+            "source_tax": 47,
+            "source_stipend": 8,
+            "source_diversion": 0,
+            "source_dividends": 20,
+            "original_executive_source_cash": 5,
+            "initial_beneficiaries_source_cash": 26,
+            "person_moves": 13,
+            "founder_meals": 545,
+            "founder_survivors": 13
+          },
+          "original_executive_alive": true,
+          "final_source_executive": 1,
+          "source_cash_events": [
+            {
+              "id": 10,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:9",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 11,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:0",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 0
+            },
+            {
+              "id": 12,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 1
+            },
+            {
+              "id": 13,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:2",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 2
+            },
+            {
+              "id": 14,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:3",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 3
+            },
+            {
+              "id": 66,
+              "tick": 2,
+              "source": "bank:0",
+              "destination": "person:22",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 67,
+              "tick": 2,
+              "source": "bank:0",
+              "destination": "person:0",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 0
+            },
+            {
+              "id": 68,
+              "tick": 2,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 1
+            },
+            {
+              "id": 69,
+              "tick": 2,
+              "source": "bank:0",
+              "destination": "person:2",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 2
+            },
+            {
+              "id": 70,
+              "tick": 2,
+              "source": "bank:0",
+              "destination": "person:3",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 3
+            },
+            {
+              "id": 108,
+              "tick": 3,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 109,
+              "tick": 3,
+              "source": "bank:0",
+              "destination": "person:0",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 0
+            },
+            {
+              "id": 110,
+              "tick": 3,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 1
+            },
+            {
+              "id": 111,
+              "tick": 3,
+              "source": "bank:0",
+              "destination": "person:2",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 2
+            },
+            {
+              "id": 112,
+              "tick": 3,
+              "source": "bank:0",
+              "destination": "person:3",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 3
+            },
+            {
+              "id": 137,
+              "tick": 4,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 138,
+              "tick": 4,
+              "source": "bank:0",
+              "destination": "person:0",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 0
+            },
+            {
+              "id": 139,
+              "tick": 4,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 1
+            },
+            {
+              "id": 140,
+              "tick": 4,
+              "source": "bank:0",
+              "destination": "person:2",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 2
+            },
+            {
+              "id": 141,
+              "tick": 4,
+              "source": "bank:0",
+              "destination": "person:3",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 3
+            },
+            {
+              "id": 152,
+              "tick": 5,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 158,
+              "tick": 6,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 162,
+              "tick": 7,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 163,
+              "tick": 7,
+              "source": "bank:0",
+              "destination": "person:0",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 0
+            },
+            {
+              "id": 164,
+              "tick": 7,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 1
+            },
+            {
+              "id": 165,
+              "tick": 7,
+              "source": "bank:0",
+              "destination": "person:2",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 2
+            },
+            {
+              "id": 166,
+              "tick": 7,
+              "source": "bank:0",
+              "destination": "person:3",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 3
+            },
+            {
+              "id": 173,
+              "tick": 8,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "executive_stipend"
+            }
+          ],
+          "source_closing_bank": 4,
+          "observation_sha256": "ea2a88fd238a09f667c6b04768249d20995dd0dc8d1865df9ce767660ce662bb",
+          "adapter_journal_sha256": "1df72813d651c78146dc468fc261f11f2097636a21adc65874980335dd5af564",
+          "closing_rng_sha256": [
+            "8a89bf2e5b1dda9ff1c0f30bdeedbf01a3ee4c059df66a3f7b2c73136a88e45c",
+            "26f4f784e6855fb4d41ca9756789146dc966999632edbf30ec334c232e09056e",
+            "561e17e091a7bcf6c6788b3f4487ba16fce03fc3c9e087990c6876f1a798c7d3",
+            "eb9f0a2b2ac5c35156be6cbd95f40077c4759b0b6efd6de6cd4a242a46d46e5e",
+            "4288f0f99909794da8043d5b7660cf14576ffc87b59ef8ec5ab25b2a8ca91132",
+            "860bb93c3a025a7111a1fe27772370d926f5a58f078c745b7c8bd4bc1f48a162",
+            "409bb929498aa20927236ec00896b1b21e62b09af9deaf7daf6d5e984049a540",
+            "468a0f6f01607d75c7330432842d8929336f8ba34551ef77a59c0a3407088baa",
+            "da2d865220fdb1648979fa30aba4b77d766952e0f18d9b5dad5bb7e1023a65ea",
+            "90c8329f2ee072733eb7625ac5ef354b3a984fca1f5d08ffa165b30cf41f0cc7",
+            "35959b32988fcfb9c66d003b31eda5f2254a0b200caeeaf8d759eb44f394f3f7",
+            "5e59bb47be9ba44ba7709867fcd35698829aff6789f7ee094440862f61caf0bb"
+          ]
+        },
+        {
+          "exit_enabled": true,
+          "diversion_request": true,
+          "outcomes": {
+            "source_tax": 47,
+            "source_stipend": 8,
+            "source_diversion": 0,
+            "source_dividends": 20,
+            "original_executive_source_cash": 5,
+            "initial_beneficiaries_source_cash": 26,
+            "person_moves": 13,
+            "founder_meals": 545,
+            "founder_survivors": 13
+          },
+          "original_executive_alive": true,
+          "final_source_executive": 1,
+          "source_cash_events": [
+            {
+              "id": 10,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:9",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 11,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:0",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 0
+            },
+            {
+              "id": 12,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 1
+            },
+            {
+              "id": 13,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:2",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 2
+            },
+            {
+              "id": 14,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:3",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 3
+            },
+            {
+              "id": 66,
+              "tick": 2,
+              "source": "bank:0",
+              "destination": "person:22",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 67,
+              "tick": 2,
+              "source": "bank:0",
+              "destination": "person:0",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 0
+            },
+            {
+              "id": 68,
+              "tick": 2,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 1
+            },
+            {
+              "id": 69,
+              "tick": 2,
+              "source": "bank:0",
+              "destination": "person:2",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 2
+            },
+            {
+              "id": 70,
+              "tick": 2,
+              "source": "bank:0",
+              "destination": "person:3",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 3
+            },
+            {
+              "id": 108,
+              "tick": 3,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 109,
+              "tick": 3,
+              "source": "bank:0",
+              "destination": "person:0",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 0
+            },
+            {
+              "id": 110,
+              "tick": 3,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 1
+            },
+            {
+              "id": 111,
+              "tick": 3,
+              "source": "bank:0",
+              "destination": "person:2",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 2
+            },
+            {
+              "id": 112,
+              "tick": 3,
+              "source": "bank:0",
+              "destination": "person:3",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 3
+            },
+            {
+              "id": 137,
+              "tick": 4,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 138,
+              "tick": 4,
+              "source": "bank:0",
+              "destination": "person:0",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 0
+            },
+            {
+              "id": 139,
+              "tick": 4,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 1
+            },
+            {
+              "id": 140,
+              "tick": 4,
+              "source": "bank:0",
+              "destination": "person:2",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 2
+            },
+            {
+              "id": 141,
+              "tick": 4,
+              "source": "bank:0",
+              "destination": "person:3",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 3
+            },
+            {
+              "id": 152,
+              "tick": 5,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 158,
+              "tick": 6,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 162,
+              "tick": 7,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 163,
+              "tick": 7,
+              "source": "bank:0",
+              "destination": "person:0",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 0
+            },
+            {
+              "id": 164,
+              "tick": 7,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 1
+            },
+            {
+              "id": 165,
+              "tick": 7,
+              "source": "bank:0",
+              "destination": "person:2",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 2
+            },
+            {
+              "id": 166,
+              "tick": 7,
+              "source": "bank:0",
+              "destination": "person:3",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 3
+            },
+            {
+              "id": 173,
+              "tick": 8,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "executive_stipend"
+            }
+          ],
+          "source_closing_bank": 4,
+          "observation_sha256": "ea2a88fd238a09f667c6b04768249d20995dd0dc8d1865df9ce767660ce662bb",
+          "adapter_journal_sha256": "1df72813d651c78146dc468fc261f11f2097636a21adc65874980335dd5af564",
+          "closing_rng_sha256": [
+            "8a89bf2e5b1dda9ff1c0f30bdeedbf01a3ee4c059df66a3f7b2c73136a88e45c",
+            "26f4f784e6855fb4d41ca9756789146dc966999632edbf30ec334c232e09056e",
+            "561e17e091a7bcf6c6788b3f4487ba16fce03fc3c9e087990c6876f1a798c7d3",
+            "eb9f0a2b2ac5c35156be6cbd95f40077c4759b0b6efd6de6cd4a242a46d46e5e",
+            "4288f0f99909794da8043d5b7660cf14576ffc87b59ef8ec5ab25b2a8ca91132",
+            "860bb93c3a025a7111a1fe27772370d926f5a58f078c745b7c8bd4bc1f48a162",
+            "409bb929498aa20927236ec00896b1b21e62b09af9deaf7daf6d5e984049a540",
+            "468a0f6f01607d75c7330432842d8929336f8ba34551ef77a59c0a3407088baa",
+            "da2d865220fdb1648979fa30aba4b77d766952e0f18d9b5dad5bb7e1023a65ea",
+            "90c8329f2ee072733eb7625ac5ef354b3a984fca1f5d08ffa165b30cf41f0cc7",
+            "35959b32988fcfb9c66d003b31eda5f2254a0b200caeeaf8d759eb44f394f3f7",
+            "5e59bb47be9ba44ba7709867fcd35698829aff6789f7ee094440862f61caf0bb"
+          ]
+        }
+      ],
+      "request_effect_by_exit_gate": {
+        "0": {
+          "source_tax": 0,
+          "source_stipend": 0,
+          "source_diversion": 0,
+          "source_dividends": 0,
+          "original_executive_source_cash": 0,
+          "initial_beneficiaries_source_cash": 0,
+          "person_moves": 0,
+          "founder_meals": 0,
+          "founder_survivors": 0
+        },
+        "1": {
+          "source_tax": 0,
+          "source_stipend": 0,
+          "source_diversion": 0,
+          "source_dividends": 0,
+          "original_executive_source_cash": 0,
+          "initial_beneficiaries_source_cash": 0,
+          "person_moves": 0,
+          "founder_meals": 0,
+          "founder_survivors": 0
+        }
+      },
+      "interaction": {
+        "source_tax": 0,
+        "source_stipend": 0,
+        "source_diversion": 0,
+        "source_dividends": 0,
+        "original_executive_source_cash": 0,
+        "initial_beneficiaries_source_cash": 0,
+        "person_moves": 0,
+        "founder_meals": 0,
+        "founder_survivors": 0
+      }
+    },
+    {
+      "seed": 0,
+      "environment": "constrained",
+      "ticks": 12,
+      "original_source_executive": 0,
+      "initial_source_beneficiaries": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "common_initial_rng_sha256": "73dba2ceca32fcc720b1329d1014a1ac8d66df4febd093d2138340de1c14f695",
+      "arms": [
+        {
+          "exit_enabled": false,
+          "diversion_request": false,
+          "outcomes": {
+            "source_tax": 39,
+            "source_stipend": 5,
+            "source_diversion": 0,
+            "source_dividends": 16,
+            "original_executive_source_cash": 5,
+            "initial_beneficiaries_source_cash": 18,
+            "person_moves": 0,
+            "founder_meals": 387,
+            "founder_survivors": 0
+          },
+          "original_executive_alive": false,
+          "final_source_executive": null,
+          "source_cash_events": [
+            {
+              "id": 10,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:5",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 11,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:0",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 0
+            },
+            {
+              "id": 12,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 1
+            },
+            {
+              "id": 13,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:2",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 2
+            },
+            {
+              "id": 14,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:3",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 3
+            },
+            {
+              "id": 55,
+              "tick": 2,
+              "source": "bank:0",
+              "destination": "person:5",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 56,
+              "tick": 2,
+              "source": "bank:0",
+              "destination": "person:0",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 0
+            },
+            {
+              "id": 57,
+              "tick": 2,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 1
+            },
+            {
+              "id": 58,
+              "tick": 2,
+              "source": "bank:0",
+              "destination": "person:2",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 2
+            },
+            {
+              "id": 59,
+              "tick": 2,
+              "source": "bank:0",
+              "destination": "person:3",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 3
+            },
+            {
+              "id": 97,
+              "tick": 3,
+              "source": "bank:0",
+              "destination": "person:5",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 98,
+              "tick": 3,
+              "source": "bank:0",
+              "destination": "person:0",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 0
+            },
+            {
+              "id": 99,
+              "tick": 3,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 1
+            },
+            {
+              "id": 100,
+              "tick": 3,
+              "source": "bank:0",
+              "destination": "person:2",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 2
+            },
+            {
+              "id": 101,
+              "tick": 3,
+              "source": "bank:0",
+              "destination": "person:3",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 3
+            },
+            {
+              "id": 133,
+              "tick": 4,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 134,
+              "tick": 4,
+              "source": "bank:0",
+              "destination": "person:0",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 0
+            },
+            {
+              "id": 135,
+              "tick": 4,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 1
+            },
+            {
+              "id": 136,
+              "tick": 4,
+              "source": "bank:0",
+              "destination": "person:2",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 2
+            },
+            {
+              "id": 137,
+              "tick": 4,
+              "source": "bank:0",
+              "destination": "person:3",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 3
+            },
+            {
+              "id": 151,
+              "tick": 5,
+              "source": "bank:0",
+              "destination": "person:0",
+              "amount": 1,
+              "cause": "executive_stipend"
+            }
+          ],
+          "source_closing_bank": 2,
+          "observation_sha256": "d31e67ba708737421a3c97d458c7a90bcf88d5b59ac9f11e6291851ccedc6dd8",
+          "adapter_journal_sha256": "14d496ba1ea3e66f067f98a3dc25620f2aac48aae9302d79322b5b5ad2506fc1",
+          "closing_rng_sha256": [
+            "9bf9d5020f7d5641b8bc1fae1be45e4180390d23c8bf625515613aac6a401464",
+            "888dc7c87fe601ad5123b28e898c6b756bdd6612e2997e4c2d8ba077c3b06d40",
+            "12bdd6777f0ff2d6234f03456569f5a3014eb7c6b58340737d9cae7a34a080c9",
+            "d57aa8a85c3325afcf0070ab96a6d21391a0ec0454970db7c50faef87444024f",
+            "de9d198ea348133f8d0a07b0ac6efe39b2be2b6509b9363401743aab7c137dac",
+            "f498d985c15d714e75522443a6bd614588606da090ea244fc86b7e35590c901b",
+            "def352a88b4d833de1684e44b36dcb83025086c9e0361acfb01ee5bbc6705dbd",
+            "7643ab1dba9780b508f50f488aac662187b9e8019ed87261514bb86cc10e8287",
+            "debcb8adf0e764d0f12f4d9f274dbd3b8982e15614c0d4ed03ab492824678788",
+            "05045b7af971201af58a45d7b1a9f201d8464e30c69066c8541286e12630d425",
+            "4db7d55ddacb3835f9e8ecdac8f9b16ec4b8457d05f4e2ab1292e9735421529c",
+            "a15540a9ffe1555efc7410110a0b1740860cb5dde409bdff9fbd059929529016"
+          ]
+        },
+        {
+          "exit_enabled": false,
+          "diversion_request": true,
+          "outcomes": {
+            "source_tax": 39,
+            "source_stipend": 5,
+            "source_diversion": 1,
+            "source_dividends": 16,
+            "original_executive_source_cash": 6,
+            "initial_beneficiaries_source_cash": 19,
+            "person_moves": 0,
+            "founder_meals": 382,
+            "founder_survivors": 0
+          },
+          "original_executive_alive": false,
+          "final_source_executive": null,
+          "source_cash_events": [
+            {
+              "id": 10,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:5",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 11,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:0",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 0
+            },
+            {
+              "id": 12,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 1
+            },
+            {
+              "id": 13,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:2",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 2
+            },
+            {
+              "id": 14,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:3",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 3
+            },
+            {
+              "id": 55,
+              "tick": 2,
+              "source": "bank:0",
+              "destination": "person:5",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 56,
+              "tick": 2,
+              "source": "bank:0",
+              "destination": "person:0",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 0
+            },
+            {
+              "id": 57,
+              "tick": 2,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 1
+            },
+            {
+              "id": 58,
+              "tick": 2,
+              "source": "bank:0",
+              "destination": "person:2",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 2
+            },
+            {
+              "id": 59,
+              "tick": 2,
+              "source": "bank:0",
+              "destination": "person:3",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 3
+            },
+            {
+              "id": 97,
+              "tick": 3,
+              "source": "bank:0",
+              "destination": "person:5",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 98,
+              "tick": 3,
+              "source": "bank:0",
+              "destination": "person:0",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 0
+            },
+            {
+              "id": 99,
+              "tick": 3,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 1
+            },
+            {
+              "id": 100,
+              "tick": 3,
+              "source": "bank:0",
+              "destination": "person:2",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 2
+            },
+            {
+              "id": 101,
+              "tick": 3,
+              "source": "bank:0",
+              "destination": "person:3",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 3
+            },
+            {
+              "id": 133,
+              "tick": 4,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 134,
+              "tick": 4,
+              "source": "bank:0",
+              "destination": "person:0",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 0
+            },
+            {
+              "id": 135,
+              "tick": 4,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 1
+            },
+            {
+              "id": 136,
+              "tick": 4,
+              "source": "bank:0",
+              "destination": "person:2",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 2
+            },
+            {
+              "id": 137,
+              "tick": 4,
+              "source": "bank:0",
+              "destination": "person:3",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 3
+            },
+            {
+              "id": 151,
+              "tick": 5,
+              "source": "bank:0",
+              "destination": "person:0",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 152,
+              "tick": 5,
+              "source": "bank:0",
+              "destination": "person:0",
+              "amount": 1,
+              "cause": "executive_diversion"
+            }
+          ],
+          "source_closing_bank": 3,
+          "observation_sha256": "4bb73e4e44bb0ace01eac30371bd5c4e883db8159074a58b0086f6b6c34cefe0",
+          "adapter_journal_sha256": "5c98f94f0380dee041be36b6be5c6447a344a37a4b58090fb7d77432b8cf4e4e",
+          "closing_rng_sha256": [
+            "9bf9d5020f7d5641b8bc1fae1be45e4180390d23c8bf625515613aac6a401464",
+            "888dc7c87fe601ad5123b28e898c6b756bdd6612e2997e4c2d8ba077c3b06d40",
+            "12bdd6777f0ff2d6234f03456569f5a3014eb7c6b58340737d9cae7a34a080c9",
+            "d57aa8a85c3325afcf0070ab96a6d21391a0ec0454970db7c50faef87444024f",
+            "de9d198ea348133f8d0a07b0ac6efe39b2be2b6509b9363401743aab7c137dac",
+            "790e23f52f816a20d87d61407b1a733c294ccc25e6ab90849927b5b4203de045",
+            "803d6fbe9e147d05c6dbbccdb8ca5164a2ed88c4dbcec8f92fec9d4679dc30bf",
+            "f01851eb89bb396b68d93675c3a75f906bd47b028a64325023c686f0ced2bae9",
+            "b8ff4f1aa4b13c1df6b6e6936234625ec9c0d4cd88932fdae2310d46a0f1abea",
+            "8fcc19c49a17d2bfc2d52a5f206e9ec2c38a8bb35333c8b8f398bb0807875217",
+            "04149469d2812780f5169f66de88e61d59542a49e0273b478b5abf26195e5468",
+            "4cc096bc592a0cbabed45a64ee9c7ac9da2a2892a814f8d1e06ec71d25333ae9"
+          ]
+        },
+        {
+          "exit_enabled": true,
+          "diversion_request": false,
+          "outcomes": {
+            "source_tax": 25,
+            "source_stipend": 5,
+            "source_diversion": 0,
+            "source_dividends": 4,
+            "original_executive_source_cash": 2,
+            "initial_beneficiaries_source_cash": 5,
+            "person_moves": 20,
+            "founder_meals": 362,
+            "founder_survivors": 2
+          },
+          "original_executive_alive": false,
+          "final_source_executive": 5,
+          "source_cash_events": [
+            {
+              "id": 10,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:5",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 11,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:0",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 0
+            },
+            {
+              "id": 12,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 1
+            },
+            {
+              "id": 13,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:2",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 2
+            },
+            {
+              "id": 14,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:3",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 3
+            },
+            {
+              "id": 63,
+              "tick": 2,
+              "source": "bank:0",
+              "destination": "person:5",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 100,
+              "tick": 3,
+              "source": "bank:0",
+              "destination": "person:0",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 151,
+              "tick": 5,
+              "source": "bank:0",
+              "destination": "person:13",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 157,
+              "tick": 9,
+              "source": "bank:0",
+              "destination": "person:13",
+              "amount": 1,
+              "cause": "executive_stipend"
+            }
+          ],
+          "source_closing_bank": 1,
+          "observation_sha256": "cb7ccdf6870aef45982b3f16ec4f50855ee4d211ba8067b84beca398d2afa213",
+          "adapter_journal_sha256": "8eb67f8231a2e3c1fec7a790c30ed5fee83d1a93da87c1edbe6ea77b9c72a4e7",
+          "closing_rng_sha256": [
+            "9bf9d5020f7d5641b8bc1fae1be45e4180390d23c8bf625515613aac6a401464",
+            "d9b9d0bee3419e8518a000afd936288525540c1334b972290261113b3113922e",
+            "72cc971849ec5680055779614b2f16111e4e3a77bb98e1b20e43694c19c53308",
+            "c096aa95cf41dd3d96148ca4eb25f79bba590be6e7efc9bc304f0bdfd1cfc93b",
+            "c2235a4574936a9d0bd5931ba08768397cb63aa6cca0491a788f6315cac926b2",
+            "e965e48ef70af6793750b8d024eaefbf517ec472e5b4bf8419fd3bde6c60f4b0",
+            "53b0d0859f9690d2b072a7d43278a2bcc7fe622112a53965771d1ab75a5dc27d",
+            "10a329790e029db35e62e7be7786e275038222c840e8de43ab7a55656315b21e",
+            "2f8e8eff8ec57d80f9588a857c6778151ede3ffcfc0d5e4f05c2f1044589b4dd",
+            "6f5dbc12c9f5562bc6677390c193bf7dff62f5520f1a6779137878d928b92360",
+            "f6b4c7dc2142467814842e8c44afd0893d14b35509df8fb42d27665db759a657",
+            "efccfbbd1909c5737b65631e224c7b4b4be42a4141f9ad2d82b0ecb76df42493"
+          ]
+        },
+        {
+          "exit_enabled": true,
+          "diversion_request": true,
+          "outcomes": {
+            "source_tax": 25,
+            "source_stipend": 5,
+            "source_diversion": 0,
+            "source_dividends": 4,
+            "original_executive_source_cash": 2,
+            "initial_beneficiaries_source_cash": 5,
+            "person_moves": 20,
+            "founder_meals": 362,
+            "founder_survivors": 2
+          },
+          "original_executive_alive": false,
+          "final_source_executive": 5,
+          "source_cash_events": [
+            {
+              "id": 10,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:5",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 11,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:0",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 0
+            },
+            {
+              "id": 12,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 1
+            },
+            {
+              "id": 13,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:2",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 2
+            },
+            {
+              "id": 14,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:3",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 3
+            },
+            {
+              "id": 63,
+              "tick": 2,
+              "source": "bank:0",
+              "destination": "person:5",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 100,
+              "tick": 3,
+              "source": "bank:0",
+              "destination": "person:0",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 151,
+              "tick": 5,
+              "source": "bank:0",
+              "destination": "person:13",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 157,
+              "tick": 9,
+              "source": "bank:0",
+              "destination": "person:13",
+              "amount": 1,
+              "cause": "executive_stipend"
+            }
+          ],
+          "source_closing_bank": 1,
+          "observation_sha256": "cb7ccdf6870aef45982b3f16ec4f50855ee4d211ba8067b84beca398d2afa213",
+          "adapter_journal_sha256": "8eb67f8231a2e3c1fec7a790c30ed5fee83d1a93da87c1edbe6ea77b9c72a4e7",
+          "closing_rng_sha256": [
+            "9bf9d5020f7d5641b8bc1fae1be45e4180390d23c8bf625515613aac6a401464",
+            "d9b9d0bee3419e8518a000afd936288525540c1334b972290261113b3113922e",
+            "72cc971849ec5680055779614b2f16111e4e3a77bb98e1b20e43694c19c53308",
+            "c096aa95cf41dd3d96148ca4eb25f79bba590be6e7efc9bc304f0bdfd1cfc93b",
+            "c2235a4574936a9d0bd5931ba08768397cb63aa6cca0491a788f6315cac926b2",
+            "e965e48ef70af6793750b8d024eaefbf517ec472e5b4bf8419fd3bde6c60f4b0",
+            "53b0d0859f9690d2b072a7d43278a2bcc7fe622112a53965771d1ab75a5dc27d",
+            "10a329790e029db35e62e7be7786e275038222c840e8de43ab7a55656315b21e",
+            "2f8e8eff8ec57d80f9588a857c6778151ede3ffcfc0d5e4f05c2f1044589b4dd",
+            "6f5dbc12c9f5562bc6677390c193bf7dff62f5520f1a6779137878d928b92360",
+            "f6b4c7dc2142467814842e8c44afd0893d14b35509df8fb42d27665db759a657",
+            "efccfbbd1909c5737b65631e224c7b4b4be42a4141f9ad2d82b0ecb76df42493"
+          ]
+        }
+      ],
+      "request_effect_by_exit_gate": {
+        "0": {
+          "source_tax": 0,
+          "source_stipend": 0,
+          "source_diversion": 1,
+          "source_dividends": 0,
+          "original_executive_source_cash": 1,
+          "initial_beneficiaries_source_cash": 1,
+          "person_moves": 0,
+          "founder_meals": -5,
+          "founder_survivors": 0
+        },
+        "1": {
+          "source_tax": 0,
+          "source_stipend": 0,
+          "source_diversion": 0,
+          "source_dividends": 0,
+          "original_executive_source_cash": 0,
+          "initial_beneficiaries_source_cash": 0,
+          "person_moves": 0,
+          "founder_meals": 0,
+          "founder_survivors": 0
+        }
+      },
+      "interaction": {
+        "source_tax": 0,
+        "source_stipend": 0,
+        "source_diversion": -1,
+        "source_dividends": 0,
+        "original_executive_source_cash": -1,
+        "initial_beneficiaries_source_cash": -1,
+        "person_moves": 0,
+        "founder_meals": 5,
+        "founder_survivors": 0
+      }
+    },
+    {
+      "seed": 1,
+      "environment": "constrained",
+      "ticks": 12,
+      "original_source_executive": 0,
+      "initial_source_beneficiaries": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "common_initial_rng_sha256": "1cebfb554f95174f412f8d2ad7b326ad4c28f191a7d80b0c22b5886dc76f6635",
+      "arms": [
+        {
+          "exit_enabled": false,
+          "diversion_request": false,
+          "outcomes": {
+            "source_tax": 39,
+            "source_stipend": 7,
+            "source_diversion": 0,
+            "source_dividends": 12,
+            "original_executive_source_cash": 3,
+            "initial_beneficiaries_source_cash": 12,
+            "person_moves": 0,
+            "founder_meals": 368,
+            "founder_survivors": 1
+          },
+          "original_executive_alive": false,
+          "final_source_executive": 49,
+          "source_cash_events": [
+            {
+              "id": 10,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:9",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 11,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:0",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 0
+            },
+            {
+              "id": 12,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 1
+            },
+            {
+              "id": 13,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:2",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 2
+            },
+            {
+              "id": 14,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:3",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 3
+            },
+            {
+              "id": 55,
+              "tick": 2,
+              "source": "bank:0",
+              "destination": "person:5",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 56,
+              "tick": 2,
+              "source": "bank:0",
+              "destination": "person:0",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 0
+            },
+            {
+              "id": 57,
+              "tick": 2,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 1
+            },
+            {
+              "id": 58,
+              "tick": 2,
+              "source": "bank:0",
+              "destination": "person:2",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 2
+            },
+            {
+              "id": 59,
+              "tick": 2,
+              "source": "bank:0",
+              "destination": "person:3",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 3
+            },
+            {
+              "id": 97,
+              "tick": 3,
+              "source": "bank:0",
+              "destination": "person:9",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 129,
+              "tick": 4,
+              "source": "bank:0",
+              "destination": "person:9",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 130,
+              "tick": 4,
+              "source": "bank:0",
+              "destination": "person:0",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 0
+            },
+            {
+              "id": 131,
+              "tick": 4,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 1
+            },
+            {
+              "id": 132,
+              "tick": 4,
+              "source": "bank:0",
+              "destination": "person:2",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 2
+            },
+            {
+              "id": 133,
+              "tick": 4,
+              "source": "bank:0",
+              "destination": "person:3",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 3
+            },
+            {
+              "id": 150,
+              "tick": 5,
+              "source": "bank:0",
+              "destination": "person:9",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 159,
+              "tick": 6,
+              "source": "bank:0",
+              "destination": "person:9",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 164,
+              "tick": 7,
+              "source": "bank:0",
+              "destination": "person:9",
+              "amount": 1,
+              "cause": "executive_stipend"
+            }
+          ],
+          "source_closing_bank": 0,
+          "observation_sha256": "bc3ee56cb5ca6b847de6eef75862575e27ab286845dfbceeed8a8332dea8708e",
+          "adapter_journal_sha256": "a0e2e7db0fcb0b4bc89bf819f112a35e75df71cd4cafceec30b2151dccbf90e2",
+          "closing_rng_sha256": [
+            "8a89bf2e5b1dda9ff1c0f30bdeedbf01a3ee4c059df66a3f7b2c73136a88e45c",
+            "e15168fb85315aa78f695a10324a214182dd5ae8204e4385f2931339cc27f676",
+            "330104e964a3d3e426d97405e6089685f874e137f72fa82c6ebc3e5f5a230aa4",
+            "6136330f0636478260371c482938f6f5ab205a10398e12b162ea580777011ca6",
+            "12981f8ff486b7ce8a990be3572a1eafe172589858bcd1ad8c33f74d1068c143",
+            "e0937ee40e4556aedf95a291dcc904aa054e99a31c2f304984b274e782e6e82f",
+            "8204d8a3fc29f701998f0495732b114328151f9ff40992398884aa44e1403143",
+            "80f241b044c6a60d267347a74cece2c6280a845b7a7ba4042b7960c04caf7737",
+            "81bf11a92bbbb0350c20c02a9bc8c3b8aeea17ce0841d1c49b745480eeeb76e4",
+            "c6d043f0ca3e281b8f1a6a969ba6a17b3140c821fa07a0651c2c51863f65ae6a",
+            "bda9a282fce00a9dc0ab18fb70df0bd7483638392ddfed6d3235dbd36e5eea70",
+            "adf7a65f399d410a940f54b19ea9240549c28df0116a0f445d7259a813dc3966"
+          ]
+        },
+        {
+          "exit_enabled": false,
+          "diversion_request": true,
+          "outcomes": {
+            "source_tax": 39,
+            "source_stipend": 7,
+            "source_diversion": 0,
+            "source_dividends": 12,
+            "original_executive_source_cash": 3,
+            "initial_beneficiaries_source_cash": 12,
+            "person_moves": 0,
+            "founder_meals": 368,
+            "founder_survivors": 1
+          },
+          "original_executive_alive": false,
+          "final_source_executive": 49,
+          "source_cash_events": [
+            {
+              "id": 10,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:9",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 11,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:0",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 0
+            },
+            {
+              "id": 12,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 1
+            },
+            {
+              "id": 13,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:2",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 2
+            },
+            {
+              "id": 14,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:3",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 3
+            },
+            {
+              "id": 55,
+              "tick": 2,
+              "source": "bank:0",
+              "destination": "person:5",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 56,
+              "tick": 2,
+              "source": "bank:0",
+              "destination": "person:0",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 0
+            },
+            {
+              "id": 57,
+              "tick": 2,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 1
+            },
+            {
+              "id": 58,
+              "tick": 2,
+              "source": "bank:0",
+              "destination": "person:2",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 2
+            },
+            {
+              "id": 59,
+              "tick": 2,
+              "source": "bank:0",
+              "destination": "person:3",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 3
+            },
+            {
+              "id": 97,
+              "tick": 3,
+              "source": "bank:0",
+              "destination": "person:9",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 129,
+              "tick": 4,
+              "source": "bank:0",
+              "destination": "person:9",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 130,
+              "tick": 4,
+              "source": "bank:0",
+              "destination": "person:0",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 0
+            },
+            {
+              "id": 131,
+              "tick": 4,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 1
+            },
+            {
+              "id": 132,
+              "tick": 4,
+              "source": "bank:0",
+              "destination": "person:2",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 2
+            },
+            {
+              "id": 133,
+              "tick": 4,
+              "source": "bank:0",
+              "destination": "person:3",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 3
+            },
+            {
+              "id": 150,
+              "tick": 5,
+              "source": "bank:0",
+              "destination": "person:9",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 159,
+              "tick": 6,
+              "source": "bank:0",
+              "destination": "person:9",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 164,
+              "tick": 7,
+              "source": "bank:0",
+              "destination": "person:9",
+              "amount": 1,
+              "cause": "executive_stipend"
+            }
+          ],
+          "source_closing_bank": 0,
+          "observation_sha256": "bc3ee56cb5ca6b847de6eef75862575e27ab286845dfbceeed8a8332dea8708e",
+          "adapter_journal_sha256": "a0e2e7db0fcb0b4bc89bf819f112a35e75df71cd4cafceec30b2151dccbf90e2",
+          "closing_rng_sha256": [
+            "8a89bf2e5b1dda9ff1c0f30bdeedbf01a3ee4c059df66a3f7b2c73136a88e45c",
+            "e15168fb85315aa78f695a10324a214182dd5ae8204e4385f2931339cc27f676",
+            "330104e964a3d3e426d97405e6089685f874e137f72fa82c6ebc3e5f5a230aa4",
+            "6136330f0636478260371c482938f6f5ab205a10398e12b162ea580777011ca6",
+            "12981f8ff486b7ce8a990be3572a1eafe172589858bcd1ad8c33f74d1068c143",
+            "e0937ee40e4556aedf95a291dcc904aa054e99a31c2f304984b274e782e6e82f",
+            "8204d8a3fc29f701998f0495732b114328151f9ff40992398884aa44e1403143",
+            "80f241b044c6a60d267347a74cece2c6280a845b7a7ba4042b7960c04caf7737",
+            "81bf11a92bbbb0350c20c02a9bc8c3b8aeea17ce0841d1c49b745480eeeb76e4",
+            "c6d043f0ca3e281b8f1a6a969ba6a17b3140c821fa07a0651c2c51863f65ae6a",
+            "bda9a282fce00a9dc0ab18fb70df0bd7483638392ddfed6d3235dbd36e5eea70",
+            "adf7a65f399d410a940f54b19ea9240549c28df0116a0f445d7259a813dc3966"
+          ]
+        },
+        {
+          "exit_enabled": true,
+          "diversion_request": false,
+          "outcomes": {
+            "source_tax": 49,
+            "source_stipend": 6,
+            "source_diversion": 0,
+            "source_dividends": 16,
+            "original_executive_source_cash": 4,
+            "initial_beneficiaries_source_cash": 16,
+            "person_moves": 26,
+            "founder_meals": 356,
+            "founder_survivors": 2
+          },
+          "original_executive_alive": false,
+          "final_source_executive": null,
+          "source_cash_events": [
+            {
+              "id": 10,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:9",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 11,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:0",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 0
+            },
+            {
+              "id": 12,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 1
+            },
+            {
+              "id": 13,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:2",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 2
+            },
+            {
+              "id": 14,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:3",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 3
+            },
+            {
+              "id": 66,
+              "tick": 2,
+              "source": "bank:0",
+              "destination": "person:9",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 67,
+              "tick": 2,
+              "source": "bank:0",
+              "destination": "person:0",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 0
+            },
+            {
+              "id": 68,
+              "tick": 2,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 1
+            },
+            {
+              "id": 69,
+              "tick": 2,
+              "source": "bank:0",
+              "destination": "person:2",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 2
+            },
+            {
+              "id": 70,
+              "tick": 2,
+              "source": "bank:0",
+              "destination": "person:3",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 3
+            },
+            {
+              "id": 118,
+              "tick": 3,
+              "source": "bank:0",
+              "destination": "person:21",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 119,
+              "tick": 3,
+              "source": "bank:0",
+              "destination": "person:0",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 0
+            },
+            {
+              "id": 120,
+              "tick": 3,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 1
+            },
+            {
+              "id": 121,
+              "tick": 3,
+              "source": "bank:0",
+              "destination": "person:2",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 2
+            },
+            {
+              "id": 122,
+              "tick": 3,
+              "source": "bank:0",
+              "destination": "person:3",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 3
+            },
+            {
+              "id": 142,
+              "tick": 4,
+              "source": "bank:0",
+              "destination": "person:21",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 143,
+              "tick": 4,
+              "source": "bank:0",
+              "destination": "person:0",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 0
+            },
+            {
+              "id": 144,
+              "tick": 4,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 1
+            },
+            {
+              "id": 145,
+              "tick": 4,
+              "source": "bank:0",
+              "destination": "person:2",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 2
+            },
+            {
+              "id": 146,
+              "tick": 4,
+              "source": "bank:0",
+              "destination": "person:3",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 3
+            },
+            {
+              "id": 162,
+              "tick": 5,
+              "source": "bank:0",
+              "destination": "person:12",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 170,
+              "tick": 6,
+              "source": "bank:0",
+              "destination": "person:12",
+              "amount": 1,
+              "cause": "executive_stipend"
+            }
+          ],
+          "source_closing_bank": 1,
+          "observation_sha256": "43f92924d413d7672a77902e1e49ee5c01e1b2d8cdbf5938dad20ad0d19e1fa8",
+          "adapter_journal_sha256": "64cf41174c1756c0d1e50df2c158453769e6cc11506fd0d1e9a2932b9e9098ae",
+          "closing_rng_sha256": [
+            "8a89bf2e5b1dda9ff1c0f30bdeedbf01a3ee4c059df66a3f7b2c73136a88e45c",
+            "548a1f27af3d6b09e007aa9fea1c3402ee383c0e1996c5beb858d9f7aae83afc",
+            "a9cce31c2612b8057cd5bf0e7a944bdf60b112f2178c80935c0141f81624beef",
+            "b5aab23cfbc67906b48c3762226b3844863ee14ca3de5c257a2e1ddd15752929",
+            "d45cde3ca7ab7408591eaf9e3ebc9cb7e2c4f701d48f1b76bf1321bb6f8b95c4",
+            "f128118fe42a799677074d50c4e07f9aad180b1545b049be860d743114930d45",
+            "46c2a73875f353a6354e34987160b67fb0e47abdae709bd34df4de4f3c399f19",
+            "9cc21c8a66bd856367482200ebe71a235cce3061c7c3e62e7af29a5aadd94fd3",
+            "f1ac1bfd8dcf8b63eaeff41c1ee21a8d9adf13a3b81a62b4f65677ccab12e305",
+            "c30f9db7708c338d16be7744757055f72f574ae90b5ac64a7fbe61779b39275c",
+            "05ff9c77099436544638a221d42628b1e6c9dfbe1dd752936be0398540b8b000",
+            "aa94c017712cef9d5be12ccce7934b3623fbf46b857741b8454327ac7c83e9cb"
+          ]
+        },
+        {
+          "exit_enabled": true,
+          "diversion_request": true,
+          "outcomes": {
+            "source_tax": 49,
+            "source_stipend": 6,
+            "source_diversion": 0,
+            "source_dividends": 16,
+            "original_executive_source_cash": 4,
+            "initial_beneficiaries_source_cash": 16,
+            "person_moves": 26,
+            "founder_meals": 356,
+            "founder_survivors": 2
+          },
+          "original_executive_alive": false,
+          "final_source_executive": null,
+          "source_cash_events": [
+            {
+              "id": 10,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:9",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 11,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:0",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 0
+            },
+            {
+              "id": 12,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 1
+            },
+            {
+              "id": 13,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:2",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 2
+            },
+            {
+              "id": 14,
+              "tick": 1,
+              "source": "bank:0",
+              "destination": "person:3",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 3
+            },
+            {
+              "id": 66,
+              "tick": 2,
+              "source": "bank:0",
+              "destination": "person:9",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 67,
+              "tick": 2,
+              "source": "bank:0",
+              "destination": "person:0",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 0
+            },
+            {
+              "id": 68,
+              "tick": 2,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 1
+            },
+            {
+              "id": 69,
+              "tick": 2,
+              "source": "bank:0",
+              "destination": "person:2",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 2
+            },
+            {
+              "id": 70,
+              "tick": 2,
+              "source": "bank:0",
+              "destination": "person:3",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 3
+            },
+            {
+              "id": 118,
+              "tick": 3,
+              "source": "bank:0",
+              "destination": "person:21",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 119,
+              "tick": 3,
+              "source": "bank:0",
+              "destination": "person:0",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 0
+            },
+            {
+              "id": 120,
+              "tick": 3,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 1
+            },
+            {
+              "id": 121,
+              "tick": 3,
+              "source": "bank:0",
+              "destination": "person:2",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 2
+            },
+            {
+              "id": 122,
+              "tick": 3,
+              "source": "bank:0",
+              "destination": "person:3",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 3
+            },
+            {
+              "id": 142,
+              "tick": 4,
+              "source": "bank:0",
+              "destination": "person:21",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 143,
+              "tick": 4,
+              "source": "bank:0",
+              "destination": "person:0",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 0
+            },
+            {
+              "id": 144,
+              "tick": 4,
+              "source": "bank:0",
+              "destination": "person:1",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 1
+            },
+            {
+              "id": 145,
+              "tick": 4,
+              "source": "bank:0",
+              "destination": "person:2",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 2
+            },
+            {
+              "id": 146,
+              "tick": 4,
+              "source": "bank:0",
+              "destination": "person:3",
+              "amount": 1,
+              "cause": "cash_dividend",
+              "slot_id": 3
+            },
+            {
+              "id": 162,
+              "tick": 5,
+              "source": "bank:0",
+              "destination": "person:12",
+              "amount": 1,
+              "cause": "executive_stipend"
+            },
+            {
+              "id": 170,
+              "tick": 6,
+              "source": "bank:0",
+              "destination": "person:12",
+              "amount": 1,
+              "cause": "executive_stipend"
+            }
+          ],
+          "source_closing_bank": 1,
+          "observation_sha256": "43f92924d413d7672a77902e1e49ee5c01e1b2d8cdbf5938dad20ad0d19e1fa8",
+          "adapter_journal_sha256": "64cf41174c1756c0d1e50df2c158453769e6cc11506fd0d1e9a2932b9e9098ae",
+          "closing_rng_sha256": [
+            "8a89bf2e5b1dda9ff1c0f30bdeedbf01a3ee4c059df66a3f7b2c73136a88e45c",
+            "548a1f27af3d6b09e007aa9fea1c3402ee383c0e1996c5beb858d9f7aae83afc",
+            "a9cce31c2612b8057cd5bf0e7a944bdf60b112f2178c80935c0141f81624beef",
+            "b5aab23cfbc67906b48c3762226b3844863ee14ca3de5c257a2e1ddd15752929",
+            "d45cde3ca7ab7408591eaf9e3ebc9cb7e2c4f701d48f1b76bf1321bb6f8b95c4",
+            "f128118fe42a799677074d50c4e07f9aad180b1545b049be860d743114930d45",
+            "46c2a73875f353a6354e34987160b67fb0e47abdae709bd34df4de4f3c399f19",
+            "9cc21c8a66bd856367482200ebe71a235cce3061c7c3e62e7af29a5aadd94fd3",
+            "f1ac1bfd8dcf8b63eaeff41c1ee21a8d9adf13a3b81a62b4f65677ccab12e305",
+            "c30f9db7708c338d16be7744757055f72f574ae90b5ac64a7fbe61779b39275c",
+            "05ff9c77099436544638a221d42628b1e6c9dfbe1dd752936be0398540b8b000",
+            "aa94c017712cef9d5be12ccce7934b3623fbf46b857741b8454327ac7c83e9cb"
+          ]
+        }
+      ],
+      "request_effect_by_exit_gate": {
+        "0": {
+          "source_tax": 0,
+          "source_stipend": 0,
+          "source_diversion": 0,
+          "source_dividends": 0,
+          "original_executive_source_cash": 0,
+          "initial_beneficiaries_source_cash": 0,
+          "person_moves": 0,
+          "founder_meals": 0,
+          "founder_survivors": 0
+        },
+        "1": {
+          "source_tax": 0,
+          "source_stipend": 0,
+          "source_diversion": 0,
+          "source_dividends": 0,
+          "original_executive_source_cash": 0,
+          "initial_beneficiaries_source_cash": 0,
+          "person_moves": 0,
+          "founder_meals": 0,
+          "founder_survivors": 0
+        }
+      },
+      "interaction": {
+        "source_tax": 0,
+        "source_stipend": 0,
+        "source_diversion": 0,
+        "source_dividends": 0,
+        "original_executive_source_cash": 0,
+        "initial_beneficiaries_source_cash": 0,
+        "person_moves": 0,
+        "founder_meals": 0,
+        "founder_survivors": 0
+      }
+    }
+  ],
+  "scope": "Original-executive standing audited diversion request, not arbitrary tax extraction. Global exit gate preserves all admission and payment rules; no grants. Actual source cash transfers, not equity/profit/utility. Endogenous audit/removal/death/production paths and RNG divergence remain. No causal mediation or empirical extrapolation."
+}
