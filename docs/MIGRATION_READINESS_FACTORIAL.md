@@ -109,3 +109,8 @@ threshold. It does not identify minimum assistance, optimal targeting, financing
 costs, general-equilibrium effects, persistent demographics or institutional
 superiority. No conditions are silently waived, and no static matching/Lean
 refinement claim is made.
+
+[A persistent finite-escrow policy](BUDGETED_MIGRATION_POLICY.md) now follows
+baseline and assisted worlds across twelve ticks, with a fixed outside budget,
+release caps, unused-balance accounting and endogenous future trajectories.
+It does not reinterpret these separate phase interventions as a persistent path.
