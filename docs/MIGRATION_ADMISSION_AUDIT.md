@@ -90,3 +90,9 @@ balanced placement experiment, an empirical calibration, a welfare comparison,
 a policy ranking or a causal estimate. Existing static joint-admission and
 information-timing results remain conditional abstractions; no refinement proof
 or equivalence to this household mechanism is claimed.
+
+[Paired receiving-capacity intervention](MIGRATION_CAPACITY_INTERVENTION.md)
+executes the actual migration phase on identical opening states with four extra
+receiving seats, retaining substitutions and separate positive/nonbinding controls.
+It goes beyond rejection labels without treating one-phase effects as a future
+policy trajectory.
