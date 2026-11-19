@@ -90,3 +90,11 @@ not such a validated model bridge. No evidence here identifies barriers,
 institutional choice, ruler incentives, welfare or causal effects of exit.
 
 Run `python3 -m unittest empirical.tests.test_sipp_mobility -v`.
+
+## Pinned release follow-on
+
+The original fixture above remains synthetic. The subsequent
+[`INGEST.md`](INGEST.md) documents an actual pinned 2023-release wave-one
+normalization and aggregate-only unweighted diagnostic, including dictionary
+codes, allocation flags and explicit selection. It does not turn the fixture
+into an empirical model validation or feasible-exit estimate.
