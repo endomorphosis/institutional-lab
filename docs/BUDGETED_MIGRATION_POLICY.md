@@ -103,3 +103,8 @@ four synthetic seeded cases. It is not an optimal financing policy, an empirical
 estimate, a household utility model, a causal decomposition of movement effects,
 a welfare ranking or a test of ruler revenue losses. The earlier one-phase
 factorial remains a different estimand and is not overwritten.
+
+[A same-budget active allocation comparator](BUDGET_ALLOCATION_COMPARATOR.md)
+now replaces readiness targeting with lowest-private-stock allocation, verifies
+matched actual release dates, and compares persistent fixed-cohort outcomes
+without treating the alternative as forced nutrition or a migration-only effect.

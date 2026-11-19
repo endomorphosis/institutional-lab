@@ -1,0 +1,5234 @@
+{
+  "schema": "institutional-lab/budget-allocation-comparator/v1",
+  "settings": {
+    "founders_per_group": 10,
+    "group_capacity": 32,
+    "initial_food": 24,
+    "maximum_age": 18,
+    "maturity": 2,
+    "trace": true,
+    "genetic_strength": 0.4,
+    "genetic_mutation": 0.0,
+    "trait_mutation": 0.0,
+    "social_mutation": 0.0,
+    "reproductive_mutation": 0.0,
+    "fertility_probability_low": 0.5,
+    "fertility_probability_high": 1.0,
+    "status_threshold": 100,
+    "partnership_limit": 2,
+    "investment_endowment": 2,
+    "bond_maintenance_cost": 1,
+    "conflict_enabled": true,
+    "resistance_enabled": true,
+    "social_genetics_enabled": true,
+    "institutional_learning": 0.0,
+    "institutional_mutation": 0.0,
+    "monitoring_cost": 0,
+    "private_tax_per_adult": 1,
+    "distribution_cash_limit": 8
+  },
+  "initial_regimes": [
+    "neo_monarchy",
+    "resident_vote",
+    "hereditary"
+  ],
+  "budget": 120,
+  "release_limit": 20,
+  "ticks": 12,
+  "cases": [
+    {
+      "seed": 0,
+      "environment": "abundant",
+      "ticks": 12,
+      "budget": 120,
+      "initial_inventory": 1620,
+      "common_initial_rng_sha256": "73dba2ceca32fcc720b1329d1014a1ac8d66df4febd093d2138340de1c14f695",
+      "first_closing_rng_divergence": 2,
+      "matched_release_schedule": true,
+      "arms": [
+        {
+          "rule": "readiness",
+          "released": 120,
+          "unused_escrow": 0,
+          "grant_history": [
+            {
+              "tick": 1,
+              "escrow_before": 120,
+              "escrow_after": 100,
+              "release_limit": 20,
+              "released": 20,
+              "grants": [
+                {
+                  "account": "person:33",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "person:37",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "person:38",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "person:39",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "bank:1",
+                  "amount": 12,
+                  "requested": 77
+                }
+              ],
+              "public_floor": 86,
+              "inventory_before": 1609,
+              "inventory_after": 1629,
+              "initial_inventory_before": 1620,
+              "initial_inventory_after": 1640
+            },
+            {
+              "tick": 2,
+              "escrow_before": 100,
+              "escrow_after": 80,
+              "release_limit": 20,
+              "released": 20,
+              "grants": [
+                {
+                  "account": "person:33",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:40",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "person:41",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "bank:2",
+                  "amount": 15,
+                  "requested": 83
+                }
+              ],
+              "public_floor": 90,
+              "inventory_before": 1634,
+              "inventory_after": 1654,
+              "initial_inventory_before": 1640,
+              "initial_inventory_after": 1660
+            },
+            {
+              "tick": 3,
+              "escrow_before": 80,
+              "escrow_after": 60,
+              "release_limit": 20,
+              "released": 20,
+              "grants": [
+                {
+                  "account": "person:26",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:30",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:31",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:32",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:33",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:34",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:35",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:36",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "person:37",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:38",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:39",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "person:40",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "person:42",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "person:43",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "bank:0",
+                  "amount": 1,
+                  "requested": 85
+                }
+              ],
+              "public_floor": 92,
+              "inventory_before": 1708,
+              "inventory_after": 1728,
+              "initial_inventory_before": 1660,
+              "initial_inventory_after": 1680
+            },
+            {
+              "tick": 4,
+              "escrow_before": 60,
+              "escrow_after": 40,
+              "release_limit": 20,
+              "released": 20,
+              "grants": [
+                {
+                  "account": "person:3",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:6",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:7",
+                  "amount": 3,
+                  "requested": 3
+                },
+                {
+                  "account": "person:9",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:11",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "person:13",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:14",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:22",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:23",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "person:26",
+                  "amount": 3,
+                  "requested": 3
+                },
+                {
+                  "account": "person:27",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:29",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:30",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:31",
+                  "amount": 1,
+                  "requested": 1
+                }
+              ],
+              "public_floor": 98,
+              "inventory_before": 1648,
+              "inventory_after": 1668,
+              "initial_inventory_before": 1680,
+              "initial_inventory_after": 1700
+            },
+            {
+              "tick": 5,
+              "escrow_before": 40,
+              "escrow_after": 20,
+              "release_limit": 20,
+              "released": 20,
+              "grants": [
+                {
+                  "account": "person:0",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:2",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:3",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "person:4",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:6",
+                  "amount": 3,
+                  "requested": 3
+                },
+                {
+                  "account": "person:7",
+                  "amount": 3,
+                  "requested": 3
+                },
+                {
+                  "account": "person:8",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "person:9",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:10",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "person:11",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:12",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "person:14",
+                  "amount": 1,
+                  "requested": 1
+                }
+              ],
+              "public_floor": 102,
+              "inventory_before": 1572,
+              "inventory_after": 1592,
+              "initial_inventory_before": 1700,
+              "initial_inventory_after": 1720
+            },
+            {
+              "tick": 6,
+              "escrow_before": 20,
+              "escrow_after": 0,
+              "release_limit": 20,
+              "released": 20,
+              "grants": [
+                {
+                  "account": "person:0",
+                  "amount": 3,
+                  "requested": 3
+                },
+                {
+                  "account": "person:2",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:3",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:4",
+                  "amount": 3,
+                  "requested": 3
+                },
+                {
+                  "account": "person:6",
+                  "amount": 3,
+                  "requested": 3
+                },
+                {
+                  "account": "person:7",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "person:8",
+                  "amount": 3,
+                  "requested": 3
+                },
+                {
+                  "account": "person:10",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:11",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:14",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:18",
+                  "amount": 1,
+                  "requested": 1
+                }
+              ],
+              "public_floor": 100,
+              "inventory_before": 1532,
+              "inventory_after": 1552,
+              "initial_inventory_before": 1720,
+              "initial_inventory_after": 1740
+            },
+            {
+              "tick": 7,
+              "escrow_before": 0,
+              "escrow_after": 0,
+              "release_limit": 20,
+              "released": 0,
+              "grants": [],
+              "public_floor": 102,
+              "inventory_before": 1490,
+              "inventory_after": 1490,
+              "initial_inventory_before": 1740,
+              "initial_inventory_after": 1740
+            },
+            {
+              "tick": 8,
+              "escrow_before": 0,
+              "escrow_after": 0,
+              "release_limit": 20,
+              "released": 0,
+              "grants": [],
+              "public_floor": 100,
+              "inventory_before": 1470,
+              "inventory_after": 1470,
+              "initial_inventory_before": 1740,
+              "initial_inventory_after": 1740
+            },
+            {
+              "tick": 9,
+              "escrow_before": 0,
+              "escrow_after": 0,
+              "release_limit": 20,
+              "released": 0,
+              "grants": [],
+              "public_floor": 98,
+              "inventory_before": 1460,
+              "inventory_after": 1460,
+              "initial_inventory_before": 1740,
+              "initial_inventory_after": 1740
+            },
+            {
+              "tick": 10,
+              "escrow_before": 0,
+              "escrow_after": 0,
+              "release_limit": 20,
+              "released": 0,
+              "grants": [],
+              "public_floor": 88,
+              "inventory_before": 1464,
+              "inventory_after": 1464,
+              "initial_inventory_before": 1740,
+              "initial_inventory_after": 1740
+            },
+            {
+              "tick": 11,
+              "escrow_before": 0,
+              "escrow_after": 0,
+              "release_limit": 20,
+              "released": 0,
+              "grants": [],
+              "public_floor": 80,
+              "inventory_before": 1474,
+              "inventory_after": 1474,
+              "initial_inventory_before": 1740,
+              "initial_inventory_after": 1740
+            },
+            {
+              "tick": 12,
+              "escrow_before": 0,
+              "escrow_after": 0,
+              "release_limit": 20,
+              "released": 0,
+              "grants": [],
+              "public_floor": 68,
+              "inventory_before": 1476,
+              "inventory_after": 1476,
+              "initial_inventory_before": 1740,
+              "initial_inventory_after": 1740
+            }
+          ],
+          "journal_sha256": "102ca2912525bf4595480bf2960f19088cc278a8411aabe5921d24100086bfef",
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 17,
+            "dead_initial_people": 13,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 333,
+            "initial_cohort_meals": 593,
+            "meals_per_initial_person_tick_exact": "593/360",
+            "meals_per_observed_initial_person_tick_exact": "593/333",
+            "survivor_selected_meals": 391,
+            "meals_per_survivor_selected_person_tick_exact": "23/12",
+            "entrant_meals": 329,
+            "entrant_observed_person_ticks": 182,
+            "living_entrants": 14
+          },
+          "total_meals": 922,
+          "final_living": 31,
+          "person_moves": 35,
+          "household_moves": 26,
+          "transport_food": 26,
+          "final_inventory": 1476,
+          "growth": 1519,
+          "outflows": {
+            "maintenance": 922,
+            "effort": 324,
+            "monitoring": 0,
+            "reproduction": 80,
+            "migration": 26,
+            "institutional_adoption": 0,
+            "conflict_defense": 0,
+            "conflict_theft": 25,
+            "conflict_raid": 10,
+            "conflict_badges": 82,
+            "conflict_verification": 1,
+            "diplomacy": 6,
+            "political_organization": 23,
+            "political_repression": 3,
+            "political_transition": 8,
+            "reproductive_capital": 0,
+            "reproductive_bonds": 190,
+            "reproductive_reserve": 0,
+            "circular_process": 0,
+            "governance_activity": 66,
+            "social_administration": 12,
+            "social_defense": 5
+          },
+          "observation_sha256": "e728a668cdb5be072b57a80fb30c45d2b8e4c2e1a71a96e341b655e5b97f0361",
+          "final_rng_sha256": "4f05cc153d1a82f93c0bd43ead96b586c56cd19883f40c4bdd22783d2bc43611"
+        },
+        {
+          "rule": "lowest_private_stock",
+          "released": 120,
+          "unused_escrow": 0,
+          "grant_history": [
+            {
+              "tick": 1,
+              "escrow_before": 120,
+              "escrow_after": 100,
+              "release_limit": 20,
+              "released": 20,
+              "grants": [
+                {
+                  "account": "person:30",
+                  "amount": 2
+                },
+                {
+                  "account": "person:31",
+                  "amount": 2
+                },
+                {
+                  "account": "person:33",
+                  "amount": 4
+                },
+                {
+                  "account": "person:35",
+                  "amount": 2
+                },
+                {
+                  "account": "person:37",
+                  "amount": 4
+                },
+                {
+                  "account": "person:38",
+                  "amount": 3
+                },
+                {
+                  "account": "person:39",
+                  "amount": 3
+                }
+              ],
+              "inventory_before": 1609,
+              "inventory_after": 1629,
+              "initial_inventory_before": 1620,
+              "initial_inventory_after": 1640
+            },
+            {
+              "tick": 2,
+              "escrow_before": 100,
+              "escrow_after": 80,
+              "release_limit": 20,
+              "released": 20,
+              "grants": [
+                {
+                  "account": "person:10",
+                  "amount": 2
+                },
+                {
+                  "account": "person:30",
+                  "amount": 2
+                },
+                {
+                  "account": "person:31",
+                  "amount": 2
+                },
+                {
+                  "account": "person:32",
+                  "amount": 1
+                },
+                {
+                  "account": "person:33",
+                  "amount": 1
+                },
+                {
+                  "account": "person:34",
+                  "amount": 1
+                },
+                {
+                  "account": "person:35",
+                  "amount": 1
+                },
+                {
+                  "account": "person:36",
+                  "amount": 1
+                },
+                {
+                  "account": "person:37",
+                  "amount": 1
+                },
+                {
+                  "account": "person:38",
+                  "amount": 1
+                },
+                {
+                  "account": "person:39",
+                  "amount": 1
+                },
+                {
+                  "account": "person:40",
+                  "amount": 3
+                },
+                {
+                  "account": "person:41",
+                  "amount": 3
+                }
+              ],
+              "inventory_before": 1631,
+              "inventory_after": 1651,
+              "initial_inventory_before": 1640,
+              "initial_inventory_after": 1660
+            },
+            {
+              "tick": 3,
+              "escrow_before": 80,
+              "escrow_after": 60,
+              "release_limit": 20,
+              "released": 20,
+              "grants": [
+                {
+                  "account": "person:4",
+                  "amount": 1
+                },
+                {
+                  "account": "person:7",
+                  "amount": 1
+                },
+                {
+                  "account": "person:26",
+                  "amount": 1
+                },
+                {
+                  "account": "person:29",
+                  "amount": 1
+                },
+                {
+                  "account": "person:30",
+                  "amount": 1
+                },
+                {
+                  "account": "person:31",
+                  "amount": 1
+                },
+                {
+                  "account": "person:32",
+                  "amount": 1
+                },
+                {
+                  "account": "person:33",
+                  "amount": 1
+                },
+                {
+                  "account": "person:34",
+                  "amount": 1
+                },
+                {
+                  "account": "person:35",
+                  "amount": 2
+                },
+                {
+                  "account": "person:36",
+                  "amount": 1
+                },
+                {
+                  "account": "person:37",
+                  "amount": 1
+                },
+                {
+                  "account": "person:38",
+                  "amount": 1
+                },
+                {
+                  "account": "person:39",
+                  "amount": 1
+                },
+                {
+                  "account": "person:40",
+                  "amount": 1
+                },
+                {
+                  "account": "person:42",
+                  "amount": 2
+                },
+                {
+                  "account": "person:43",
+                  "amount": 2
+                }
+              ],
+              "inventory_before": 1700,
+              "inventory_after": 1720,
+              "initial_inventory_before": 1660,
+              "initial_inventory_after": 1680
+            },
+            {
+              "tick": 4,
+              "escrow_before": 60,
+              "escrow_after": 40,
+              "release_limit": 20,
+              "released": 20,
+              "grants": [
+                {
+                  "account": "person:2",
+                  "amount": 1
+                },
+                {
+                  "account": "person:4",
+                  "amount": 2
+                },
+                {
+                  "account": "person:5",
+                  "amount": 1
+                },
+                {
+                  "account": "person:7",
+                  "amount": 1
+                },
+                {
+                  "account": "person:8",
+                  "amount": 2
+                },
+                {
+                  "account": "person:9",
+                  "amount": 1
+                },
+                {
+                  "account": "person:11",
+                  "amount": 2
+                },
+                {
+                  "account": "person:22",
+                  "amount": 2
+                },
+                {
+                  "account": "person:29",
+                  "amount": 1
+                },
+                {
+                  "account": "person:30",
+                  "amount": 2
+                },
+                {
+                  "account": "person:35",
+                  "amount": 2
+                },
+                {
+                  "account": "person:40",
+                  "amount": 1
+                },
+                {
+                  "account": "person:43",
+                  "amount": 2
+                }
+              ],
+              "inventory_before": 1643,
+              "inventory_after": 1663,
+              "initial_inventory_before": 1680,
+              "initial_inventory_after": 1700
+            },
+            {
+              "tick": 5,
+              "escrow_before": 40,
+              "escrow_after": 20,
+              "release_limit": 20,
+              "released": 20,
+              "grants": [
+                {
+                  "account": "person:5",
+                  "amount": 2
+                },
+                {
+                  "account": "person:6",
+                  "amount": 2
+                },
+                {
+                  "account": "person:7",
+                  "amount": 2
+                },
+                {
+                  "account": "person:9",
+                  "amount": 1
+                },
+                {
+                  "account": "person:23",
+                  "amount": 1
+                },
+                {
+                  "account": "person:24",
+                  "amount": 2
+                },
+                {
+                  "account": "person:27",
+                  "amount": 1
+                },
+                {
+                  "account": "person:29",
+                  "amount": 2
+                },
+                {
+                  "account": "person:34",
+                  "amount": 1
+                },
+                {
+                  "account": "person:35",
+                  "amount": 1
+                },
+                {
+                  "account": "person:42",
+                  "amount": 1
+                },
+                {
+                  "account": "person:43",
+                  "amount": 1
+                },
+                {
+                  "account": "person:45",
+                  "amount": 1
+                },
+                {
+                  "account": "person:46",
+                  "amount": 1
+                },
+                {
+                  "account": "person:47",
+                  "amount": 1
+                }
+              ],
+              "inventory_before": 1578,
+              "inventory_after": 1598,
+              "initial_inventory_before": 1700,
+              "initial_inventory_after": 1720
+            },
+            {
+              "tick": 6,
+              "escrow_before": 20,
+              "escrow_after": 0,
+              "release_limit": 20,
+              "released": 20,
+              "grants": [
+                {
+                  "account": "person:1",
+                  "amount": 2
+                },
+                {
+                  "account": "person:4",
+                  "amount": 1
+                },
+                {
+                  "account": "person:5",
+                  "amount": 1
+                },
+                {
+                  "account": "person:6",
+                  "amount": 1
+                },
+                {
+                  "account": "person:8",
+                  "amount": 1
+                },
+                {
+                  "account": "person:11",
+                  "amount": 1
+                },
+                {
+                  "account": "person:18",
+                  "amount": 1
+                },
+                {
+                  "account": "person:23",
+                  "amount": 1
+                },
+                {
+                  "account": "person:33",
+                  "amount": 1
+                },
+                {
+                  "account": "person:35",
+                  "amount": 1
+                },
+                {
+                  "account": "person:36",
+                  "amount": 1
+                },
+                {
+                  "account": "person:40",
+                  "amount": 1
+                },
+                {
+                  "account": "person:41",
+                  "amount": 1
+                },
+                {
+                  "account": "person:42",
+                  "amount": 1
+                },
+                {
+                  "account": "person:44",
+                  "amount": 1
+                },
+                {
+                  "account": "person:45",
+                  "amount": 1
+                },
+                {
+                  "account": "person:46",
+                  "amount": 1
+                },
+                {
+                  "account": "person:47",
+                  "amount": 1
+                },
+                {
+                  "account": "person:48",
+                  "amount": 1
+                }
+              ],
+              "inventory_before": 1530,
+              "inventory_after": 1550,
+              "initial_inventory_before": 1720,
+              "initial_inventory_after": 1740
+            },
+            {
+              "tick": 7,
+              "escrow_before": 0,
+              "escrow_after": 0,
+              "release_limit": 20,
+              "released": 0,
+              "grants": [],
+              "inventory_before": 1488,
+              "inventory_after": 1488,
+              "initial_inventory_before": 1740,
+              "initial_inventory_after": 1740
+            },
+            {
+              "tick": 8,
+              "escrow_before": 0,
+              "escrow_after": 0,
+              "release_limit": 20,
+              "released": 0,
+              "grants": [],
+              "inventory_before": 1454,
+              "inventory_after": 1454,
+              "initial_inventory_before": 1740,
+              "initial_inventory_after": 1740
+            },
+            {
+              "tick": 9,
+              "escrow_before": 0,
+              "escrow_after": 0,
+              "release_limit": 20,
+              "released": 0,
+              "grants": [],
+              "inventory_before": 1443,
+              "inventory_after": 1443,
+              "initial_inventory_before": 1740,
+              "initial_inventory_after": 1740
+            },
+            {
+              "tick": 10,
+              "escrow_before": 0,
+              "escrow_after": 0,
+              "release_limit": 20,
+              "released": 0,
+              "grants": [],
+              "inventory_before": 1441,
+              "inventory_after": 1441,
+              "initial_inventory_before": 1740,
+              "initial_inventory_after": 1740
+            },
+            {
+              "tick": 11,
+              "escrow_before": 0,
+              "escrow_after": 0,
+              "release_limit": 20,
+              "released": 0,
+              "grants": [],
+              "inventory_before": 1451,
+              "inventory_after": 1451,
+              "initial_inventory_before": 1740,
+              "initial_inventory_after": 1740
+            },
+            {
+              "tick": 12,
+              "escrow_before": 0,
+              "escrow_after": 0,
+              "release_limit": 20,
+              "released": 0,
+              "grants": [],
+              "inventory_before": 1451,
+              "inventory_after": 1451,
+              "initial_inventory_before": 1740,
+              "initial_inventory_after": 1740
+            }
+          ],
+          "journal_sha256": "f5cede6266a8b7ae9b32e673722a077dcc8244ab776257011b38e8a8eaacd7c6",
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 18,
+            "dead_initial_people": 12,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 336,
+            "initial_cohort_meals": 605,
+            "meals_per_initial_person_tick_exact": "121/72",
+            "meals_per_observed_initial_person_tick_exact": "605/336",
+            "survivor_selected_meals": 411,
+            "meals_per_survivor_selected_person_tick_exact": "137/72",
+            "entrant_meals": 301,
+            "entrant_observed_person_ticks": 173,
+            "living_entrants": 12
+          },
+          "total_meals": 906,
+          "final_living": 30,
+          "person_moves": 30,
+          "household_moves": 21,
+          "transport_food": 21,
+          "final_inventory": 1451,
+          "growth": 1454,
+          "outflows": {
+            "maintenance": 906,
+            "effort": 321,
+            "monitoring": 0,
+            "reproduction": 80,
+            "migration": 21,
+            "institutional_adoption": 0,
+            "conflict_defense": 0,
+            "conflict_theft": 24,
+            "conflict_raid": 12,
+            "conflict_badges": 77,
+            "conflict_verification": 2,
+            "diplomacy": 4,
+            "political_organization": 16,
+            "political_repression": 5,
+            "political_transition": 6,
+            "reproductive_capital": 0,
+            "reproductive_bonds": 198,
+            "reproductive_reserve": 0,
+            "circular_process": 0,
+            "governance_activity": 56,
+            "social_administration": 12,
+            "social_defense": 3
+          },
+          "observation_sha256": "780a7247e6a4c6b3c9bbad70ec72b68e8d5f0f91528c7b176f7c40e0dc1f3c1a",
+          "final_rng_sha256": "70e1e71c7fcf14daced607e7de30713924c48041238938b0cfb17bb8f6e00a1e"
+        }
+      ],
+      "trajectories": [
+        [
+          {
+            "tick": 1,
+            "meals": 60,
+            "living": 40,
+            "founder_survivors": 30,
+            "release": 20,
+            "escrow": 100
+          },
+          {
+            "tick": 2,
+            "meals": 80,
+            "living": 42,
+            "founder_survivors": 30,
+            "release": 20,
+            "escrow": 80
+          },
+          {
+            "tick": 3,
+            "meals": 82,
+            "living": 43,
+            "founder_survivors": 29,
+            "release": 20,
+            "escrow": 60
+          },
+          {
+            "tick": 4,
+            "meals": 83,
+            "living": 46,
+            "founder_survivors": 29,
+            "release": 20,
+            "escrow": 40
+          },
+          {
+            "tick": 5,
+            "meals": 90,
+            "living": 48,
+            "founder_survivors": 29,
+            "release": 20,
+            "escrow": 20
+          },
+          {
+            "tick": 6,
+            "meals": 89,
+            "living": 47,
+            "founder_survivors": 28,
+            "release": 20,
+            "escrow": 0
+          },
+          {
+            "tick": 7,
+            "meals": 88,
+            "living": 48,
+            "founder_survivors": 28,
+            "release": 0,
+            "escrow": 0
+          },
+          {
+            "tick": 8,
+            "meals": 81,
+            "living": 47,
+            "founder_survivors": 28,
+            "release": 0,
+            "escrow": 0
+          },
+          {
+            "tick": 9,
+            "meals": 79,
+            "living": 46,
+            "founder_survivors": 27,
+            "release": 0,
+            "escrow": 0
+          },
+          {
+            "tick": 10,
+            "meals": 71,
+            "living": 41,
+            "founder_survivors": 24,
+            "release": 0,
+            "escrow": 0
+          },
+          {
+            "tick": 11,
+            "meals": 59,
+            "living": 37,
+            "founder_survivors": 21,
+            "release": 0,
+            "escrow": 0
+          },
+          {
+            "tick": 12,
+            "meals": 60,
+            "living": 31,
+            "founder_survivors": 17,
+            "release": 0,
+            "escrow": 0
+          }
+        ],
+        [
+          {
+            "tick": 1,
+            "meals": 60,
+            "living": 40,
+            "founder_survivors": 30,
+            "release": 20,
+            "escrow": 100
+          },
+          {
+            "tick": 2,
+            "meals": 80,
+            "living": 42,
+            "founder_survivors": 30,
+            "release": 20,
+            "escrow": 80
+          },
+          {
+            "tick": 3,
+            "meals": 84,
+            "living": 44,
+            "founder_survivors": 30,
+            "release": 20,
+            "escrow": 60
+          },
+          {
+            "tick": 4,
+            "meals": 88,
+            "living": 46,
+            "founder_survivors": 30,
+            "release": 20,
+            "escrow": 40
+          },
+          {
+            "tick": 5,
+            "meals": 89,
+            "living": 47,
+            "founder_survivors": 29,
+            "release": 20,
+            "escrow": 20
+          },
+          {
+            "tick": 6,
+            "meals": 89,
+            "living": 48,
+            "founder_survivors": 29,
+            "release": 20,
+            "escrow": 0
+          },
+          {
+            "tick": 7,
+            "meals": 83,
+            "living": 48,
+            "founder_survivors": 28,
+            "release": 0,
+            "escrow": 0
+          },
+          {
+            "tick": 8,
+            "meals": 87,
+            "living": 48,
+            "founder_survivors": 28,
+            "release": 0,
+            "escrow": 0
+          },
+          {
+            "tick": 9,
+            "meals": 74,
+            "living": 44,
+            "founder_survivors": 27,
+            "release": 0,
+            "escrow": 0
+          },
+          {
+            "tick": 10,
+            "meals": 66,
+            "living": 40,
+            "founder_survivors": 25,
+            "release": 0,
+            "escrow": 0
+          },
+          {
+            "tick": 11,
+            "meals": 59,
+            "living": 32,
+            "founder_survivors": 20,
+            "release": 0,
+            "escrow": 0
+          },
+          {
+            "tick": 12,
+            "meals": 47,
+            "living": 30,
+            "founder_survivors": 18,
+            "release": 0,
+            "escrow": 0
+          }
+        ]
+      ],
+      "stock_minus_readiness": {
+        "person_moves": -5,
+        "household_moves": -5,
+        "transport_food": -5,
+        "total_meals": -16,
+        "final_living": -1,
+        "final_inventory": -25
+      },
+      "founder_differences": {
+        "initial_cohort_meals": 12,
+        "surviving_initial_people": 1
+      }
+    },
+    {
+      "seed": 1,
+      "environment": "abundant",
+      "ticks": 12,
+      "budget": 120,
+      "initial_inventory": 1620,
+      "common_initial_rng_sha256": "1cebfb554f95174f412f8d2ad7b326ad4c28f191a7d80b0c22b5886dc76f6635",
+      "first_closing_rng_divergence": 2,
+      "matched_release_schedule": true,
+      "arms": [
+        {
+          "rule": "readiness",
+          "released": 120,
+          "unused_escrow": 0,
+          "grant_history": [
+            {
+              "tick": 1,
+              "escrow_before": 120,
+              "escrow_after": 100,
+              "release_limit": 20,
+              "released": 20,
+              "grants": [
+                {
+                  "account": "person:30",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "person:31",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "person:32",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "person:35",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "bank:1",
+                  "amount": 12,
+                  "requested": 75
+                }
+              ],
+              "public_floor": 84,
+              "inventory_before": 1609,
+              "inventory_after": 1629,
+              "initial_inventory_before": 1620,
+              "initial_inventory_after": 1640
+            },
+            {
+              "tick": 2,
+              "escrow_before": 100,
+              "escrow_after": 80,
+              "release_limit": 20,
+              "released": 20,
+              "grants": [
+                {
+                  "account": "person:4",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:5",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:26",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:33",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "person:34",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "person:40",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "person:43",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "bank:2",
+                  "amount": 9,
+                  "requested": 89
+                }
+              ],
+              "public_floor": 98,
+              "inventory_before": 1607,
+              "inventory_after": 1627,
+              "initial_inventory_before": 1640,
+              "initial_inventory_after": 1660
+            },
+            {
+              "tick": 3,
+              "escrow_before": 80,
+              "escrow_after": 60,
+              "release_limit": 20,
+              "released": 20,
+              "grants": [
+                {
+                  "account": "person:4",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:5",
+                  "amount": 3,
+                  "requested": 3
+                },
+                {
+                  "account": "person:7",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "person:8",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:19",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:22",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:26",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:29",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:30",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:31",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:32",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "person:33",
+                  "amount": 3,
+                  "requested": 3
+                },
+                {
+                  "account": "person:34",
+                  "amount": 2,
+                  "requested": 3
+                }
+              ],
+              "public_floor": 100,
+              "inventory_before": 1689,
+              "inventory_after": 1709,
+              "initial_inventory_before": 1660,
+              "initial_inventory_after": 1680
+            },
+            {
+              "tick": 4,
+              "escrow_before": 60,
+              "escrow_after": 40,
+              "release_limit": 20,
+              "released": 20,
+              "grants": [
+                {
+                  "account": "person:4",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:5",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:7",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:9",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "person:11",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:17",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:19",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:22",
+                  "amount": 3,
+                  "requested": 3
+                },
+                {
+                  "account": "person:24",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:26",
+                  "amount": 3,
+                  "requested": 3
+                },
+                {
+                  "account": "person:28",
+                  "amount": 3,
+                  "requested": 3
+                },
+                {
+                  "account": "person:29",
+                  "amount": 2,
+                  "requested": 2
+                }
+              ],
+              "public_floor": 102,
+              "inventory_before": 1652,
+              "inventory_after": 1672,
+              "initial_inventory_before": 1680,
+              "initial_inventory_after": 1700
+            },
+            {
+              "tick": 5,
+              "escrow_before": 40,
+              "escrow_after": 20,
+              "release_limit": 20,
+              "released": 20,
+              "grants": [
+                {
+                  "account": "person:4",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:5",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:6",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:8",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:11",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "person:13",
+                  "amount": 3,
+                  "requested": 3
+                },
+                {
+                  "account": "person:14",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:17",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:18",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:19",
+                  "amount": 3,
+                  "requested": 3
+                },
+                {
+                  "account": "person:24",
+                  "amount": 3,
+                  "requested": 3
+                },
+                {
+                  "account": "person:26",
+                  "amount": 2,
+                  "requested": 3
+                }
+              ],
+              "public_floor": 102,
+              "inventory_before": 1555,
+              "inventory_after": 1575,
+              "initial_inventory_before": 1700,
+              "initial_inventory_after": 1720
+            },
+            {
+              "tick": 6,
+              "escrow_before": 20,
+              "escrow_after": 0,
+              "release_limit": 20,
+              "released": 20,
+              "grants": [
+                {
+                  "account": "person:4",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "person:5",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "person:6",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:11",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "person:14",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "person:17",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:18",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:19",
+                  "amount": 3,
+                  "requested": 3
+                },
+                {
+                  "account": "person:21",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:22",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:23",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:24",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:25",
+                  "amount": 2,
+                  "requested": 2
+                }
+              ],
+              "public_floor": 102,
+              "inventory_before": 1496,
+              "inventory_after": 1516,
+              "initial_inventory_before": 1720,
+              "initial_inventory_after": 1740
+            },
+            {
+              "tick": 7,
+              "escrow_before": 0,
+              "escrow_after": 0,
+              "release_limit": 20,
+              "released": 0,
+              "grants": [],
+              "public_floor": 102,
+              "inventory_before": 1456,
+              "inventory_after": 1456,
+              "initial_inventory_before": 1740,
+              "initial_inventory_after": 1740
+            },
+            {
+              "tick": 8,
+              "escrow_before": 0,
+              "escrow_after": 0,
+              "release_limit": 20,
+              "released": 0,
+              "grants": [],
+              "public_floor": 100,
+              "inventory_before": 1416,
+              "inventory_after": 1416,
+              "initial_inventory_before": 1740,
+              "initial_inventory_after": 1740
+            },
+            {
+              "tick": 9,
+              "escrow_before": 0,
+              "escrow_after": 0,
+              "release_limit": 20,
+              "released": 0,
+              "grants": [],
+              "public_floor": 98,
+              "inventory_before": 1374,
+              "inventory_after": 1374,
+              "initial_inventory_before": 1740,
+              "initial_inventory_after": 1740
+            },
+            {
+              "tick": 10,
+              "escrow_before": 0,
+              "escrow_after": 0,
+              "release_limit": 20,
+              "released": 0,
+              "grants": [],
+              "public_floor": 96,
+              "inventory_before": 1336,
+              "inventory_after": 1336,
+              "initial_inventory_before": 1740,
+              "initial_inventory_after": 1740
+            },
+            {
+              "tick": 11,
+              "escrow_before": 0,
+              "escrow_after": 0,
+              "release_limit": 20,
+              "released": 0,
+              "grants": [],
+              "public_floor": 94,
+              "inventory_before": 1289,
+              "inventory_after": 1289,
+              "initial_inventory_before": 1740,
+              "initial_inventory_after": 1740
+            },
+            {
+              "tick": 12,
+              "escrow_before": 0,
+              "escrow_after": 0,
+              "release_limit": 20,
+              "released": 0,
+              "grants": [],
+              "public_floor": 94,
+              "inventory_before": 1246,
+              "inventory_after": 1246,
+              "initial_inventory_before": 1740,
+              "initial_inventory_after": 1740
+            }
+          ],
+          "journal_sha256": "a92f233692ee5dc10de12f56e00d58ae232725a97b653242f3686441302d60d7",
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 26,
+            "dead_initial_people": 4,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 339,
+            "initial_cohort_meals": 638,
+            "meals_per_initial_person_tick_exact": "319/180",
+            "meals_per_observed_initial_person_tick_exact": "638/339",
+            "survivor_selected_meals": 596,
+            "meals_per_survivor_selected_person_tick_exact": "149/78",
+            "entrant_meals": 368,
+            "entrant_observed_person_ticks": 197,
+            "living_entrants": 18
+          },
+          "total_meals": 1006,
+          "final_living": 44,
+          "person_moves": 40,
+          "household_moves": 30,
+          "transport_food": 30,
+          "final_inventory": 1246,
+          "growth": 1468,
+          "outflows": {
+            "maintenance": 1006,
+            "effort": 369,
+            "monitoring": 0,
+            "reproduction": 80,
+            "migration": 30,
+            "institutional_adoption": 0,
+            "conflict_defense": 0,
+            "conflict_theft": 27,
+            "conflict_raid": 10,
+            "conflict_badges": 100,
+            "conflict_verification": 0,
+            "diplomacy": 4,
+            "political_organization": 31,
+            "political_repression": 2,
+            "political_transition": 10,
+            "reproductive_capital": 0,
+            "reproductive_bonds": 224,
+            "reproductive_reserve": 0,
+            "circular_process": 0,
+            "governance_activity": 66,
+            "social_defense": 3
+          },
+          "observation_sha256": "e2363d0cdefca5a3abc137317fce821178f624e749f68b3a23c07544d406b59e",
+          "final_rng_sha256": "ed4b8c14ef855a31b99ac3cfc54873c9d20b42b3a9c9992a191c44e072b870a1"
+        },
+        {
+          "rule": "lowest_private_stock",
+          "released": 120,
+          "unused_escrow": 0,
+          "grant_history": [
+            {
+              "tick": 1,
+              "escrow_before": 120,
+              "escrow_after": 100,
+              "release_limit": 20,
+              "released": 20,
+              "grants": [
+                {
+                  "account": "person:30",
+                  "amount": 4
+                },
+                {
+                  "account": "person:31",
+                  "amount": 4
+                },
+                {
+                  "account": "person:32",
+                  "amount": 4
+                },
+                {
+                  "account": "person:33",
+                  "amount": 2
+                },
+                {
+                  "account": "person:35",
+                  "amount": 4
+                },
+                {
+                  "account": "person:36",
+                  "amount": 1
+                },
+                {
+                  "account": "person:37",
+                  "amount": 1
+                }
+              ],
+              "inventory_before": 1609,
+              "inventory_after": 1629,
+              "initial_inventory_before": 1620,
+              "initial_inventory_after": 1640
+            },
+            {
+              "tick": 2,
+              "escrow_before": 100,
+              "escrow_after": 80,
+              "release_limit": 20,
+              "released": 20,
+              "grants": [
+                {
+                  "account": "person:4",
+                  "amount": 1
+                },
+                {
+                  "account": "person:11",
+                  "amount": 1
+                },
+                {
+                  "account": "person:26",
+                  "amount": 3
+                },
+                {
+                  "account": "person:30",
+                  "amount": 1
+                },
+                {
+                  "account": "person:31",
+                  "amount": 1
+                },
+                {
+                  "account": "person:32",
+                  "amount": 1
+                },
+                {
+                  "account": "person:33",
+                  "amount": 1
+                },
+                {
+                  "account": "person:34",
+                  "amount": 3
+                },
+                {
+                  "account": "person:35",
+                  "amount": 1
+                },
+                {
+                  "account": "person:36",
+                  "amount": 1
+                },
+                {
+                  "account": "person:38",
+                  "amount": 1
+                },
+                {
+                  "account": "person:39",
+                  "amount": 3
+                },
+                {
+                  "account": "person:43",
+                  "amount": 2
+                }
+              ],
+              "inventory_before": 1607,
+              "inventory_after": 1627,
+              "initial_inventory_before": 1640,
+              "initial_inventory_after": 1660
+            },
+            {
+              "tick": 3,
+              "escrow_before": 80,
+              "escrow_after": 60,
+              "release_limit": 20,
+              "released": 20,
+              "grants": [
+                {
+                  "account": "person:4",
+                  "amount": 2
+                },
+                {
+                  "account": "person:6",
+                  "amount": 2
+                },
+                {
+                  "account": "person:7",
+                  "amount": 2
+                },
+                {
+                  "account": "person:31",
+                  "amount": 1
+                },
+                {
+                  "account": "person:33",
+                  "amount": 1
+                },
+                {
+                  "account": "person:34",
+                  "amount": 1
+                },
+                {
+                  "account": "person:35",
+                  "amount": 1
+                },
+                {
+                  "account": "person:36",
+                  "amount": 1
+                },
+                {
+                  "account": "person:38",
+                  "amount": 1
+                },
+                {
+                  "account": "person:39",
+                  "amount": 1
+                },
+                {
+                  "account": "person:41",
+                  "amount": 1
+                },
+                {
+                  "account": "person:42",
+                  "amount": 1
+                },
+                {
+                  "account": "person:44",
+                  "amount": 1
+                },
+                {
+                  "account": "person:45",
+                  "amount": 1
+                },
+                {
+                  "account": "person:46",
+                  "amount": 1
+                },
+                {
+                  "account": "person:47",
+                  "amount": 1
+                },
+                {
+                  "account": "person:48",
+                  "amount": 1
+                }
+              ],
+              "inventory_before": 1693,
+              "inventory_after": 1713,
+              "initial_inventory_before": 1660,
+              "initial_inventory_after": 1680
+            },
+            {
+              "tick": 4,
+              "escrow_before": 60,
+              "escrow_after": 40,
+              "release_limit": 20,
+              "released": 20,
+              "grants": [
+                {
+                  "account": "person:4",
+                  "amount": 1
+                },
+                {
+                  "account": "person:7",
+                  "amount": 1
+                },
+                {
+                  "account": "person:11",
+                  "amount": 1
+                },
+                {
+                  "account": "person:15",
+                  "amount": 1
+                },
+                {
+                  "account": "person:29",
+                  "amount": 1
+                },
+                {
+                  "account": "person:33",
+                  "amount": 1
+                },
+                {
+                  "account": "person:34",
+                  "amount": 1
+                },
+                {
+                  "account": "person:35",
+                  "amount": 1
+                },
+                {
+                  "account": "person:40",
+                  "amount": 1
+                },
+                {
+                  "account": "person:41",
+                  "amount": 1
+                },
+                {
+                  "account": "person:42",
+                  "amount": 1
+                },
+                {
+                  "account": "person:43",
+                  "amount": 1
+                },
+                {
+                  "account": "person:44",
+                  "amount": 1
+                },
+                {
+                  "account": "person:45",
+                  "amount": 1
+                },
+                {
+                  "account": "person:46",
+                  "amount": 1
+                },
+                {
+                  "account": "person:47",
+                  "amount": 1
+                },
+                {
+                  "account": "person:48",
+                  "amount": 1
+                },
+                {
+                  "account": "person:51",
+                  "amount": 1
+                },
+                {
+                  "account": "person:52",
+                  "amount": 1
+                },
+                {
+                  "account": "person:53",
+                  "amount": 1
+                }
+              ],
+              "inventory_before": 1646,
+              "inventory_after": 1666,
+              "initial_inventory_before": 1680,
+              "initial_inventory_after": 1700
+            },
+            {
+              "tick": 5,
+              "escrow_before": 40,
+              "escrow_after": 20,
+              "release_limit": 20,
+              "released": 20,
+              "grants": [
+                {
+                  "account": "person:4",
+                  "amount": 2
+                },
+                {
+                  "account": "person:6",
+                  "amount": 2
+                },
+                {
+                  "account": "person:7",
+                  "amount": 1
+                },
+                {
+                  "account": "person:8",
+                  "amount": 1
+                },
+                {
+                  "account": "person:11",
+                  "amount": 2
+                },
+                {
+                  "account": "person:13",
+                  "amount": 1
+                },
+                {
+                  "account": "person:15",
+                  "amount": 2
+                },
+                {
+                  "account": "person:20",
+                  "amount": 1
+                },
+                {
+                  "account": "person:34",
+                  "amount": 1
+                },
+                {
+                  "account": "person:35",
+                  "amount": 1
+                },
+                {
+                  "account": "person:36",
+                  "amount": 1
+                },
+                {
+                  "account": "person:45",
+                  "amount": 1
+                },
+                {
+                  "account": "person:47",
+                  "amount": 1
+                },
+                {
+                  "account": "person:48",
+                  "amount": 1
+                },
+                {
+                  "account": "person:51",
+                  "amount": 1
+                },
+                {
+                  "account": "person:52",
+                  "amount": 1
+                }
+              ],
+              "inventory_before": 1575,
+              "inventory_after": 1595,
+              "initial_inventory_before": 1700,
+              "initial_inventory_after": 1720
+            },
+            {
+              "tick": 6,
+              "escrow_before": 20,
+              "escrow_after": 0,
+              "release_limit": 20,
+              "released": 20,
+              "grants": [
+                {
+                  "account": "person:3",
+                  "amount": 2
+                },
+                {
+                  "account": "person:4",
+                  "amount": 1
+                },
+                {
+                  "account": "person:5",
+                  "amount": 2
+                },
+                {
+                  "account": "person:6",
+                  "amount": 2
+                },
+                {
+                  "account": "person:7",
+                  "amount": 1
+                },
+                {
+                  "account": "person:8",
+                  "amount": 1
+                },
+                {
+                  "account": "person:11",
+                  "amount": 2
+                },
+                {
+                  "account": "person:14",
+                  "amount": 1
+                },
+                {
+                  "account": "person:20",
+                  "amount": 1
+                },
+                {
+                  "account": "person:25",
+                  "amount": 1
+                },
+                {
+                  "account": "person:37",
+                  "amount": 1
+                },
+                {
+                  "account": "person:40",
+                  "amount": 1
+                },
+                {
+                  "account": "person:45",
+                  "amount": 1
+                },
+                {
+                  "account": "person:50",
+                  "amount": 1
+                },
+                {
+                  "account": "person:51",
+                  "amount": 1
+                },
+                {
+                  "account": "person:52",
+                  "amount": 1
+                }
+              ],
+              "inventory_before": 1516,
+              "inventory_after": 1536,
+              "initial_inventory_before": 1720,
+              "initial_inventory_after": 1740
+            },
+            {
+              "tick": 7,
+              "escrow_before": 0,
+              "escrow_after": 0,
+              "release_limit": 20,
+              "released": 0,
+              "grants": [],
+              "inventory_before": 1478,
+              "inventory_after": 1478,
+              "initial_inventory_before": 1740,
+              "initial_inventory_after": 1740
+            },
+            {
+              "tick": 8,
+              "escrow_before": 0,
+              "escrow_after": 0,
+              "release_limit": 20,
+              "released": 0,
+              "grants": [],
+              "inventory_before": 1452,
+              "inventory_after": 1452,
+              "initial_inventory_before": 1740,
+              "initial_inventory_after": 1740
+            },
+            {
+              "tick": 9,
+              "escrow_before": 0,
+              "escrow_after": 0,
+              "release_limit": 20,
+              "released": 0,
+              "grants": [],
+              "inventory_before": 1435,
+              "inventory_after": 1435,
+              "initial_inventory_before": 1740,
+              "initial_inventory_after": 1740
+            },
+            {
+              "tick": 10,
+              "escrow_before": 0,
+              "escrow_after": 0,
+              "release_limit": 20,
+              "released": 0,
+              "grants": [],
+              "inventory_before": 1423,
+              "inventory_after": 1423,
+              "initial_inventory_before": 1740,
+              "initial_inventory_after": 1740
+            },
+            {
+              "tick": 11,
+              "escrow_before": 0,
+              "escrow_after": 0,
+              "release_limit": 20,
+              "released": 0,
+              "grants": [],
+              "inventory_before": 1399,
+              "inventory_after": 1399,
+              "initial_inventory_before": 1740,
+              "initial_inventory_after": 1740
+            },
+            {
+              "tick": 12,
+              "escrow_before": 0,
+              "escrow_after": 0,
+              "release_limit": 20,
+              "released": 0,
+              "grants": [],
+              "inventory_before": 1386,
+              "inventory_after": 1386,
+              "initial_inventory_before": 1740,
+              "initial_inventory_after": 1740
+            }
+          ],
+          "journal_sha256": "e604b3e465b3e63748e91b234d3bc52f73c9231ee0d7621f27ed4e08e1ed55d9",
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 24,
+            "dead_initial_people": 6,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 345,
+            "initial_cohort_meals": 632,
+            "meals_per_initial_person_tick_exact": "79/45",
+            "meals_per_observed_initial_person_tick_exact": "632/345",
+            "survivor_selected_meals": 548,
+            "meals_per_survivor_selected_person_tick_exact": "137/72",
+            "entrant_meals": 390,
+            "entrant_observed_person_ticks": 216,
+            "living_entrants": 17
+          },
+          "total_meals": 1022,
+          "final_living": 41,
+          "person_moves": 37,
+          "household_moves": 32,
+          "transport_food": 32,
+          "final_inventory": 1386,
+          "growth": 1518,
+          "outflows": {
+            "maintenance": 1022,
+            "effort": 371,
+            "monitoring": 0,
+            "reproduction": 96,
+            "migration": 32,
+            "institutional_adoption": 0,
+            "conflict_defense": 0,
+            "conflict_theft": 24,
+            "conflict_raid": 12,
+            "conflict_badges": 51,
+            "conflict_verification": 0,
+            "diplomacy": 4,
+            "political_organization": 28,
+            "political_repression": 0,
+            "political_transition": 10,
+            "reproductive_capital": 0,
+            "reproductive_bonds": 158,
+            "reproductive_reserve": 0,
+            "circular_process": 0,
+            "governance_activity": 60,
+            "social_defense": 4
+          },
+          "observation_sha256": "d126b6473149134618cbe8c5a91f8ff2e2af75e643959d58a34df748931d136e",
+          "final_rng_sha256": "6e1b99ec941f8da5ff7605802e9a86f5af817fdb14a20cd5dc83d90fc9d9bda6"
+        }
+      ],
+      "trajectories": [
+        [
+          {
+            "tick": 1,
+            "meals": 60,
+            "living": 39,
+            "founder_survivors": 30,
+            "release": 20,
+            "escrow": 100
+          },
+          {
+            "tick": 2,
+            "meals": 74,
+            "living": 46,
+            "founder_survivors": 29,
+            "release": 20,
+            "escrow": 80
+          },
+          {
+            "tick": 3,
+            "meals": 92,
+            "living": 47,
+            "founder_survivors": 29,
+            "release": 20,
+            "escrow": 60
+          },
+          {
+            "tick": 4,
+            "meals": 94,
+            "living": 48,
+            "founder_survivors": 29,
+            "release": 20,
+            "escrow": 40
+          },
+          {
+            "tick": 5,
+            "meals": 94,
+            "living": 48,
+            "founder_survivors": 28,
+            "release": 20,
+            "escrow": 20
+          },
+          {
+            "tick": 6,
+            "meals": 89,
+            "living": 48,
+            "founder_survivors": 28,
+            "release": 20,
+            "escrow": 0
+          },
+          {
+            "tick": 7,
+            "meals": 89,
+            "living": 48,
+            "founder_survivors": 28,
+            "release": 0,
+            "escrow": 0
+          },
+          {
+            "tick": 8,
+            "meals": 89,
+            "living": 47,
+            "founder_survivors": 28,
+            "release": 0,
+            "escrow": 0
+          },
+          {
+            "tick": 9,
+            "meals": 88,
+            "living": 46,
+            "founder_survivors": 27,
+            "release": 0,
+            "escrow": 0
+          },
+          {
+            "tick": 10,
+            "meals": 86,
+            "living": 45,
+            "founder_survivors": 27,
+            "release": 0,
+            "escrow": 0
+          },
+          {
+            "tick": 11,
+            "meals": 79,
+            "living": 44,
+            "founder_survivors": 26,
+            "release": 0,
+            "escrow": 0
+          },
+          {
+            "tick": 12,
+            "meals": 72,
+            "living": 44,
+            "founder_survivors": 26,
+            "release": 0,
+            "escrow": 0
+          }
+        ],
+        [
+          {
+            "tick": 1,
+            "meals": 60,
+            "living": 39,
+            "founder_survivors": 30,
+            "release": 20,
+            "escrow": 100
+          },
+          {
+            "tick": 2,
+            "meals": 76,
+            "living": 47,
+            "founder_survivors": 30,
+            "release": 20,
+            "escrow": 80
+          },
+          {
+            "tick": 3,
+            "meals": 90,
+            "living": 49,
+            "founder_survivors": 30,
+            "release": 20,
+            "escrow": 60
+          },
+          {
+            "tick": 4,
+            "meals": 89,
+            "living": 53,
+            "founder_survivors": 29,
+            "release": 20,
+            "escrow": 40
+          },
+          {
+            "tick": 5,
+            "meals": 95,
+            "living": 53,
+            "founder_survivors": 29,
+            "release": 20,
+            "escrow": 20
+          },
+          {
+            "tick": 6,
+            "meals": 103,
+            "living": 51,
+            "founder_survivors": 29,
+            "release": 20,
+            "escrow": 0
+          },
+          {
+            "tick": 7,
+            "meals": 99,
+            "living": 50,
+            "founder_survivors": 29,
+            "release": 0,
+            "escrow": 0
+          },
+          {
+            "tick": 8,
+            "meals": 92,
+            "living": 50,
+            "founder_survivors": 29,
+            "release": 0,
+            "escrow": 0
+          },
+          {
+            "tick": 9,
+            "meals": 90,
+            "living": 49,
+            "founder_survivors": 28,
+            "release": 0,
+            "escrow": 0
+          },
+          {
+            "tick": 10,
+            "meals": 80,
+            "living": 45,
+            "founder_survivors": 26,
+            "release": 0,
+            "escrow": 0
+          },
+          {
+            "tick": 11,
+            "meals": 77,
+            "living": 45,
+            "founder_survivors": 26,
+            "release": 0,
+            "escrow": 0
+          },
+          {
+            "tick": 12,
+            "meals": 71,
+            "living": 41,
+            "founder_survivors": 24,
+            "release": 0,
+            "escrow": 0
+          }
+        ]
+      ],
+      "stock_minus_readiness": {
+        "person_moves": -3,
+        "household_moves": 2,
+        "transport_food": 2,
+        "total_meals": 16,
+        "final_living": -3,
+        "final_inventory": 140
+      },
+      "founder_differences": {
+        "initial_cohort_meals": -6,
+        "surviving_initial_people": -2
+      }
+    },
+    {
+      "seed": 0,
+      "environment": "constrained",
+      "ticks": 12,
+      "budget": 120,
+      "initial_inventory": 900,
+      "common_initial_rng_sha256": "73dba2ceca32fcc720b1329d1014a1ac8d66df4febd093d2138340de1c14f695",
+      "first_closing_rng_divergence": 2,
+      "matched_release_schedule": true,
+      "arms": [
+        {
+          "rule": "readiness",
+          "released": 120,
+          "unused_escrow": 0,
+          "grant_history": [
+            {
+              "tick": 1,
+              "escrow_before": 120,
+              "escrow_after": 100,
+              "release_limit": 20,
+              "released": 20,
+              "grants": [
+                {
+                  "account": "person:33",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "person:37",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "person:38",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "person:39",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "bank:1",
+                  "amount": 12,
+                  "requested": 77
+                }
+              ],
+              "public_floor": 86,
+              "inventory_before": 745,
+              "inventory_after": 765,
+              "initial_inventory_before": 900,
+              "initial_inventory_after": 920
+            },
+            {
+              "tick": 2,
+              "escrow_before": 100,
+              "escrow_after": 80,
+              "release_limit": 20,
+              "released": 20,
+              "grants": [
+                {
+                  "account": "person:33",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:40",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "person:41",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "bank:2",
+                  "amount": 15,
+                  "requested": 83
+                }
+              ],
+              "public_floor": 90,
+              "inventory_before": 598,
+              "inventory_after": 618,
+              "initial_inventory_before": 920,
+              "initial_inventory_after": 940
+            },
+            {
+              "tick": 3,
+              "escrow_before": 80,
+              "escrow_after": 60,
+              "release_limit": 20,
+              "released": 20,
+              "grants": [
+                {
+                  "account": "person:9",
+                  "amount": 3,
+                  "requested": 3
+                },
+                {
+                  "account": "person:13",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:26",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:30",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:31",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:32",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:33",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:34",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:35",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:36",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:37",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:38",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:39",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "person:40",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "person:42",
+                  "amount": 2,
+                  "requested": 2
+                }
+              ],
+              "public_floor": 94,
+              "inventory_before": 474,
+              "inventory_after": 494,
+              "initial_inventory_before": 940,
+              "initial_inventory_after": 960
+            },
+            {
+              "tick": 4,
+              "escrow_before": 60,
+              "escrow_after": 40,
+              "release_limit": 20,
+              "released": 20,
+              "grants": [
+                {
+                  "account": "person:2",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:3",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:4",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:6",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:7",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:8",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "person:9",
+                  "amount": 3,
+                  "requested": 3
+                },
+                {
+                  "account": "person:10",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "person:13",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:19",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:22",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:23",
+                  "amount": 3,
+                  "requested": 3
+                },
+                {
+                  "account": "person:24",
+                  "amount": 2,
+                  "requested": 2
+                }
+              ],
+              "public_floor": 102,
+              "inventory_before": 349,
+              "inventory_after": 369,
+              "initial_inventory_before": 960,
+              "initial_inventory_after": 980
+            },
+            {
+              "tick": 5,
+              "escrow_before": 40,
+              "escrow_after": 20,
+              "release_limit": 20,
+              "released": 20,
+              "grants": [
+                {
+                  "account": "person:0",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:2",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:3",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "person:4",
+                  "amount": 3,
+                  "requested": 3
+                },
+                {
+                  "account": "person:5",
+                  "amount": 3,
+                  "requested": 3
+                },
+                {
+                  "account": "person:6",
+                  "amount": 3,
+                  "requested": 3
+                },
+                {
+                  "account": "person:7",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:8",
+                  "amount": 3,
+                  "requested": 3
+                },
+                {
+                  "account": "person:9",
+                  "amount": 3,
+                  "requested": 3
+                }
+              ],
+              "public_floor": 102,
+              "inventory_before": 257,
+              "inventory_after": 277,
+              "initial_inventory_before": 980,
+              "initial_inventory_after": 1000
+            },
+            {
+              "tick": 6,
+              "escrow_before": 20,
+              "escrow_after": 0,
+              "release_limit": 20,
+              "released": 20,
+              "grants": [
+                {
+                  "account": "person:0",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "person:1",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:2",
+                  "amount": 3,
+                  "requested": 3
+                },
+                {
+                  "account": "person:3",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "person:4",
+                  "amount": 3,
+                  "requested": 3
+                },
+                {
+                  "account": "person:5",
+                  "amount": 3,
+                  "requested": 3
+                },
+                {
+                  "account": "person:6",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "person:7",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:8",
+                  "amount": 3,
+                  "requested": 3
+                }
+              ],
+              "public_floor": 102,
+              "inventory_before": 195,
+              "inventory_after": 215,
+              "initial_inventory_before": 1000,
+              "initial_inventory_after": 1020
+            },
+            {
+              "tick": 7,
+              "escrow_before": 0,
+              "escrow_after": 0,
+              "release_limit": 20,
+              "released": 0,
+              "grants": [],
+              "public_floor": 94,
+              "inventory_before": 161,
+              "inventory_after": 161,
+              "initial_inventory_before": 1020,
+              "initial_inventory_after": 1020
+            },
+            {
+              "tick": 8,
+              "escrow_before": 0,
+              "escrow_after": 0,
+              "release_limit": 20,
+              "released": 0,
+              "grants": [],
+              "public_floor": 78,
+              "inventory_before": 143,
+              "inventory_after": 143,
+              "initial_inventory_before": 1020,
+              "initial_inventory_after": 1020
+            },
+            {
+              "tick": 9,
+              "escrow_before": 0,
+              "escrow_after": 0,
+              "release_limit": 20,
+              "released": 0,
+              "grants": [],
+              "public_floor": 42,
+              "inventory_before": 134,
+              "inventory_after": 134,
+              "initial_inventory_before": 1020,
+              "initial_inventory_after": 1020
+            },
+            {
+              "tick": 10,
+              "escrow_before": 0,
+              "escrow_after": 0,
+              "release_limit": 20,
+              "released": 0,
+              "grants": [],
+              "public_floor": 22,
+              "inventory_before": 128,
+              "inventory_after": 128,
+              "initial_inventory_before": 1020,
+              "initial_inventory_after": 1020
+            },
+            {
+              "tick": 11,
+              "escrow_before": 0,
+              "escrow_after": 0,
+              "release_limit": 20,
+              "released": 0,
+              "grants": [],
+              "public_floor": 16,
+              "inventory_before": 128,
+              "inventory_after": 128,
+              "initial_inventory_before": 1020,
+              "initial_inventory_after": 1020
+            },
+            {
+              "tick": 12,
+              "escrow_before": 0,
+              "escrow_after": 0,
+              "release_limit": 20,
+              "released": 0,
+              "grants": [],
+              "public_floor": 8,
+              "inventory_before": 131,
+              "inventory_after": 131,
+              "initial_inventory_before": 1020,
+              "initial_inventory_after": 1020
+            }
+          ],
+          "journal_sha256": "43849d5a457140464b2eb389784a80373d79cf8a48d0eaf3ec2bcc02e4654d1b",
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 0,
+            "dead_initial_people": 30,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 292,
+            "initial_cohort_meals": 413,
+            "meals_per_initial_person_tick_exact": "413/360",
+            "meals_per_observed_initial_person_tick_exact": "413/292",
+            "survivor_selected_meals": 0,
+            "meals_per_survivor_selected_person_tick_exact": null,
+            "entrant_meals": 137,
+            "entrant_observed_person_ticks": 119,
+            "living_entrants": 1
+          },
+          "total_meals": 550,
+          "final_living": 1,
+          "person_moves": 36,
+          "household_moves": 27,
+          "transport_food": 27,
+          "final_inventory": 131,
+          "growth": 210,
+          "outflows": {
+            "maintenance": 550,
+            "effort": 89,
+            "monitoring": 0,
+            "reproduction": 76,
+            "migration": 27,
+            "institutional_adoption": 0,
+            "conflict_defense": 0,
+            "conflict_theft": 22,
+            "conflict_raid": 10,
+            "conflict_badges": 69,
+            "conflict_verification": 1,
+            "diplomacy": 4,
+            "political_organization": 22,
+            "political_repression": 2,
+            "political_transition": 10,
+            "reproductive_capital": 0,
+            "reproductive_bonds": 156,
+            "reproductive_reserve": 0,
+            "circular_process": 0,
+            "governance_activity": 54,
+            "social_administration": 5,
+            "social_defense": 2
+          },
+          "observation_sha256": "ac32345361707e1214bbe567d61c35e06c9cae3f6c9bceebf880fe141335acd8",
+          "final_rng_sha256": "cd7f33556da4e14bd37c5b6d9ca311eebc28760c48b816858c572aa90ce82bc0"
+        },
+        {
+          "rule": "lowest_private_stock",
+          "released": 120,
+          "unused_escrow": 0,
+          "grant_history": [
+            {
+              "tick": 1,
+              "escrow_before": 120,
+              "escrow_after": 100,
+              "release_limit": 20,
+              "released": 20,
+              "grants": [
+                {
+                  "account": "person:30",
+                  "amount": 2
+                },
+                {
+                  "account": "person:31",
+                  "amount": 2
+                },
+                {
+                  "account": "person:33",
+                  "amount": 4
+                },
+                {
+                  "account": "person:35",
+                  "amount": 2
+                },
+                {
+                  "account": "person:37",
+                  "amount": 4
+                },
+                {
+                  "account": "person:38",
+                  "amount": 3
+                },
+                {
+                  "account": "person:39",
+                  "amount": 3
+                }
+              ],
+              "inventory_before": 745,
+              "inventory_after": 765,
+              "initial_inventory_before": 900,
+              "initial_inventory_after": 920
+            },
+            {
+              "tick": 2,
+              "escrow_before": 100,
+              "escrow_after": 80,
+              "release_limit": 20,
+              "released": 20,
+              "grants": [
+                {
+                  "account": "person:10",
+                  "amount": 2
+                },
+                {
+                  "account": "person:30",
+                  "amount": 2
+                },
+                {
+                  "account": "person:31",
+                  "amount": 2
+                },
+                {
+                  "account": "person:32",
+                  "amount": 1
+                },
+                {
+                  "account": "person:33",
+                  "amount": 1
+                },
+                {
+                  "account": "person:34",
+                  "amount": 1
+                },
+                {
+                  "account": "person:35",
+                  "amount": 1
+                },
+                {
+                  "account": "person:36",
+                  "amount": 1
+                },
+                {
+                  "account": "person:37",
+                  "amount": 1
+                },
+                {
+                  "account": "person:38",
+                  "amount": 1
+                },
+                {
+                  "account": "person:39",
+                  "amount": 1
+                },
+                {
+                  "account": "person:40",
+                  "amount": 3
+                },
+                {
+                  "account": "person:41",
+                  "amount": 3
+                }
+              ],
+              "inventory_before": 595,
+              "inventory_after": 615,
+              "initial_inventory_before": 920,
+              "initial_inventory_after": 940
+            },
+            {
+              "tick": 3,
+              "escrow_before": 80,
+              "escrow_after": 60,
+              "release_limit": 20,
+              "released": 20,
+              "grants": [
+                {
+                  "account": "person:4",
+                  "amount": 1
+                },
+                {
+                  "account": "person:7",
+                  "amount": 1
+                },
+                {
+                  "account": "person:9",
+                  "amount": 1
+                },
+                {
+                  "account": "person:10",
+                  "amount": 1
+                },
+                {
+                  "account": "person:26",
+                  "amount": 1
+                },
+                {
+                  "account": "person:29",
+                  "amount": 1
+                },
+                {
+                  "account": "person:30",
+                  "amount": 1
+                },
+                {
+                  "account": "person:31",
+                  "amount": 1
+                },
+                {
+                  "account": "person:32",
+                  "amount": 1
+                },
+                {
+                  "account": "person:33",
+                  "amount": 1
+                },
+                {
+                  "account": "person:34",
+                  "amount": 1
+                },
+                {
+                  "account": "person:35",
+                  "amount": 2
+                },
+                {
+                  "account": "person:36",
+                  "amount": 1
+                },
+                {
+                  "account": "person:37",
+                  "amount": 1
+                },
+                {
+                  "account": "person:40",
+                  "amount": 1
+                },
+                {
+                  "account": "person:42",
+                  "amount": 2
+                },
+                {
+                  "account": "person:43",
+                  "amount": 2
+                }
+              ],
+              "inventory_before": 460,
+              "inventory_after": 480,
+              "initial_inventory_before": 940,
+              "initial_inventory_after": 960
+            },
+            {
+              "tick": 4,
+              "escrow_before": 60,
+              "escrow_after": 40,
+              "release_limit": 20,
+              "released": 20,
+              "grants": [
+                {
+                  "account": "person:4",
+                  "amount": 2
+                },
+                {
+                  "account": "person:7",
+                  "amount": 1
+                },
+                {
+                  "account": "person:9",
+                  "amount": 1
+                },
+                {
+                  "account": "person:10",
+                  "amount": 1
+                },
+                {
+                  "account": "person:11",
+                  "amount": 1
+                },
+                {
+                  "account": "person:18",
+                  "amount": 2
+                },
+                {
+                  "account": "person:22",
+                  "amount": 1
+                },
+                {
+                  "account": "person:24",
+                  "amount": 2
+                },
+                {
+                  "account": "person:28",
+                  "amount": 2
+                },
+                {
+                  "account": "person:32",
+                  "amount": 1
+                },
+                {
+                  "account": "person:33",
+                  "amount": 1
+                },
+                {
+                  "account": "person:38",
+                  "amount": 1
+                },
+                {
+                  "account": "person:43",
+                  "amount": 1
+                },
+                {
+                  "account": "person:44",
+                  "amount": 1
+                },
+                {
+                  "account": "person:45",
+                  "amount": 1
+                },
+                {
+                  "account": "person:47",
+                  "amount": 1
+                }
+              ],
+              "inventory_before": 345,
+              "inventory_after": 365,
+              "initial_inventory_before": 960,
+              "initial_inventory_after": 980
+            },
+            {
+              "tick": 5,
+              "escrow_before": 40,
+              "escrow_after": 20,
+              "release_limit": 20,
+              "released": 20,
+              "grants": [
+                {
+                  "account": "person:4",
+                  "amount": 1
+                },
+                {
+                  "account": "person:5",
+                  "amount": 1
+                },
+                {
+                  "account": "person:6",
+                  "amount": 1
+                },
+                {
+                  "account": "person:7",
+                  "amount": 1
+                },
+                {
+                  "account": "person:13",
+                  "amount": 1
+                },
+                {
+                  "account": "person:23",
+                  "amount": 1
+                },
+                {
+                  "account": "person:24",
+                  "amount": 1
+                },
+                {
+                  "account": "person:25",
+                  "amount": 1
+                },
+                {
+                  "account": "person:26",
+                  "amount": 1
+                },
+                {
+                  "account": "person:27",
+                  "amount": 1
+                },
+                {
+                  "account": "person:28",
+                  "amount": 1
+                },
+                {
+                  "account": "person:29",
+                  "amount": 1
+                },
+                {
+                  "account": "person:30",
+                  "amount": 1
+                },
+                {
+                  "account": "person:32",
+                  "amount": 1
+                },
+                {
+                  "account": "person:33",
+                  "amount": 1
+                },
+                {
+                  "account": "person:34",
+                  "amount": 1
+                },
+                {
+                  "account": "person:35",
+                  "amount": 1
+                },
+                {
+                  "account": "person:36",
+                  "amount": 1
+                },
+                {
+                  "account": "person:37",
+                  "amount": 1
+                },
+                {
+                  "account": "person:38",
+                  "amount": 1
+                }
+              ],
+              "inventory_before": 256,
+              "inventory_after": 276,
+              "initial_inventory_before": 980,
+              "initial_inventory_after": 1000
+            },
+            {
+              "tick": 6,
+              "escrow_before": 20,
+              "escrow_after": 0,
+              "release_limit": 20,
+              "released": 20,
+              "grants": [
+                {
+                  "account": "person:2",
+                  "amount": 1
+                },
+                {
+                  "account": "person:3",
+                  "amount": 1
+                },
+                {
+                  "account": "person:4",
+                  "amount": 1
+                },
+                {
+                  "account": "person:5",
+                  "amount": 1
+                },
+                {
+                  "account": "person:6",
+                  "amount": 1
+                },
+                {
+                  "account": "person:7",
+                  "amount": 1
+                },
+                {
+                  "account": "person:8",
+                  "amount": 1
+                },
+                {
+                  "account": "person:9",
+                  "amount": 1
+                },
+                {
+                  "account": "person:10",
+                  "amount": 1
+                },
+                {
+                  "account": "person:15",
+                  "amount": 1
+                },
+                {
+                  "account": "person:18",
+                  "amount": 1
+                },
+                {
+                  "account": "person:19",
+                  "amount": 1
+                },
+                {
+                  "account": "person:23",
+                  "amount": 1
+                },
+                {
+                  "account": "person:24",
+                  "amount": 1
+                },
+                {
+                  "account": "person:25",
+                  "amount": 1
+                },
+                {
+                  "account": "person:26",
+                  "amount": 1
+                },
+                {
+                  "account": "person:27",
+                  "amount": 1
+                },
+                {
+                  "account": "person:28",
+                  "amount": 1
+                },
+                {
+                  "account": "person:29",
+                  "amount": 1
+                },
+                {
+                  "account": "person:30",
+                  "amount": 1
+                }
+              ],
+              "inventory_before": 181,
+              "inventory_after": 201,
+              "initial_inventory_before": 1000,
+              "initial_inventory_after": 1020
+            },
+            {
+              "tick": 7,
+              "escrow_before": 0,
+              "escrow_after": 0,
+              "release_limit": 20,
+              "released": 0,
+              "grants": [],
+              "inventory_before": 146,
+              "inventory_after": 146,
+              "initial_inventory_before": 1020,
+              "initial_inventory_after": 1020
+            },
+            {
+              "tick": 8,
+              "escrow_before": 0,
+              "escrow_after": 0,
+              "release_limit": 20,
+              "released": 0,
+              "grants": [],
+              "inventory_before": 128,
+              "inventory_after": 128,
+              "initial_inventory_before": 1020,
+              "initial_inventory_after": 1020
+            },
+            {
+              "tick": 9,
+              "escrow_before": 0,
+              "escrow_after": 0,
+              "release_limit": 20,
+              "released": 0,
+              "grants": [],
+              "inventory_before": 115,
+              "inventory_after": 115,
+              "initial_inventory_before": 1020,
+              "initial_inventory_after": 1020
+            },
+            {
+              "tick": 10,
+              "escrow_before": 0,
+              "escrow_after": 0,
+              "release_limit": 20,
+              "released": 0,
+              "grants": [],
+              "inventory_before": 111,
+              "inventory_after": 111,
+              "initial_inventory_before": 1020,
+              "initial_inventory_after": 1020
+            },
+            {
+              "tick": 11,
+              "escrow_before": 0,
+              "escrow_after": 0,
+              "release_limit": 20,
+              "released": 0,
+              "grants": [],
+              "inventory_before": 112,
+              "inventory_after": 112,
+              "initial_inventory_before": 1020,
+              "initial_inventory_after": 1020
+            },
+            {
+              "tick": 12,
+              "escrow_before": 0,
+              "escrow_after": 0,
+              "release_limit": 20,
+              "released": 0,
+              "grants": [],
+              "inventory_before": 113,
+              "inventory_after": 113,
+              "initial_inventory_before": 1020,
+              "initial_inventory_after": 1020
+            }
+          ],
+          "journal_sha256": "3cdafb492914777aea7182639ad8efe71388f15c67cfb2bf2575065c4d599da3",
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 2,
+            "dead_initial_people": 28,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 284,
+            "initial_cohort_meals": 415,
+            "meals_per_initial_person_tick_exact": "83/72",
+            "meals_per_observed_initial_person_tick_exact": "415/284",
+            "survivor_selected_meals": 44,
+            "meals_per_survivor_selected_person_tick_exact": "11/6",
+            "entrant_meals": 158,
+            "entrant_observed_person_ticks": 135,
+            "living_entrants": 3
+          },
+          "total_meals": 573,
+          "final_living": 5,
+          "person_moves": 36,
+          "household_moves": 27,
+          "transport_food": 27,
+          "final_inventory": 113,
+          "growth": 252,
+          "outflows": {
+            "maintenance": 573,
+            "effort": 107,
+            "monitoring": 0,
+            "reproduction": 80,
+            "migration": 27,
+            "institutional_adoption": 0,
+            "conflict_defense": 0,
+            "conflict_theft": 26,
+            "conflict_raid": 10,
+            "conflict_badges": 68,
+            "conflict_verification": 1,
+            "diplomacy": 4,
+            "political_organization": 16,
+            "political_repression": 2,
+            "political_transition": 10,
+            "reproductive_capital": 0,
+            "reproductive_bonds": 164,
+            "reproductive_reserve": 0,
+            "circular_process": 0,
+            "governance_activity": 56,
+            "social_administration": 12,
+            "social_defense": 3
+          },
+          "observation_sha256": "772ac57991c73f5e46857b5266738dbfda13463b4103f2ac77786f0675885a40",
+          "final_rng_sha256": "c89b4c3b9227e391b4f29b230f6e500457ee8036f8f58b3381af73a52dd8257f"
+        }
+      ],
+      "trajectories": [
+        [
+          {
+            "tick": 1,
+            "meals": 60,
+            "living": 40,
+            "founder_survivors": 30,
+            "release": 20,
+            "escrow": 100
+          },
+          {
+            "tick": 2,
+            "meals": 80,
+            "living": 42,
+            "founder_survivors": 30,
+            "release": 20,
+            "escrow": 80
+          },
+          {
+            "tick": 3,
+            "meals": 83,
+            "living": 44,
+            "founder_survivors": 30,
+            "release": 20,
+            "escrow": 60
+          },
+          {
+            "tick": 4,
+            "meals": 88,
+            "living": 48,
+            "founder_survivors": 30,
+            "release": 20,
+            "escrow": 40
+          },
+          {
+            "tick": 5,
+            "meals": 85,
+            "living": 48,
+            "founder_survivors": 30,
+            "release": 20,
+            "escrow": 20
+          },
+          {
+            "tick": 6,
+            "meals": 71,
+            "living": 48,
+            "founder_survivors": 30,
+            "release": 20,
+            "escrow": 0
+          },
+          {
+            "tick": 7,
+            "meals": 42,
+            "living": 44,
+            "founder_survivors": 29,
+            "release": 0,
+            "escrow": 0
+          },
+          {
+            "tick": 8,
+            "meals": 22,
+            "living": 36,
+            "founder_survivors": 27,
+            "release": 0,
+            "escrow": 0
+          },
+          {
+            "tick": 9,
+            "meals": 11,
+            "living": 18,
+            "founder_survivors": 16,
+            "release": 0,
+            "escrow": 0
+          },
+          {
+            "tick": 10,
+            "meals": 4,
+            "living": 8,
+            "founder_survivors": 6,
+            "release": 0,
+            "escrow": 0
+          },
+          {
+            "tick": 11,
+            "meals": 2,
+            "living": 5,
+            "founder_survivors": 4,
+            "release": 0,
+            "escrow": 0
+          },
+          {
+            "tick": 12,
+            "meals": 2,
+            "living": 1,
+            "founder_survivors": 0,
+            "release": 0,
+            "escrow": 0
+          }
+        ],
+        [
+          {
+            "tick": 1,
+            "meals": 60,
+            "living": 40,
+            "founder_survivors": 30,
+            "release": 20,
+            "escrow": 100
+          },
+          {
+            "tick": 2,
+            "meals": 80,
+            "living": 42,
+            "founder_survivors": 30,
+            "release": 20,
+            "escrow": 80
+          },
+          {
+            "tick": 3,
+            "meals": 84,
+            "living": 44,
+            "founder_survivors": 30,
+            "release": 20,
+            "escrow": 60
+          },
+          {
+            "tick": 4,
+            "meals": 81,
+            "living": 48,
+            "founder_survivors": 30,
+            "release": 20,
+            "escrow": 40
+          },
+          {
+            "tick": 5,
+            "meals": 82,
+            "living": 49,
+            "founder_survivors": 30,
+            "release": 20,
+            "escrow": 20
+          },
+          {
+            "tick": 6,
+            "meals": 71,
+            "living": 50,
+            "founder_survivors": 30,
+            "release": 20,
+            "escrow": 0
+          },
+          {
+            "tick": 7,
+            "meals": 48,
+            "living": 44,
+            "founder_survivors": 28,
+            "release": 0,
+            "escrow": 0
+          },
+          {
+            "tick": 8,
+            "meals": 20,
+            "living": 35,
+            "founder_survivors": 26,
+            "release": 0,
+            "escrow": 0
+          },
+          {
+            "tick": 9,
+            "meals": 20,
+            "living": 17,
+            "founder_survivors": 11,
+            "release": 0,
+            "escrow": 0
+          },
+          {
+            "tick": 10,
+            "meals": 8,
+            "living": 12,
+            "founder_survivors": 6,
+            "release": 0,
+            "escrow": 0
+          },
+          {
+            "tick": 11,
+            "meals": 9,
+            "living": 8,
+            "founder_survivors": 3,
+            "release": 0,
+            "escrow": 0
+          },
+          {
+            "tick": 12,
+            "meals": 10,
+            "living": 5,
+            "founder_survivors": 2,
+            "release": 0,
+            "escrow": 0
+          }
+        ]
+      ],
+      "stock_minus_readiness": {
+        "person_moves": 0,
+        "household_moves": 0,
+        "transport_food": 0,
+        "total_meals": 23,
+        "final_living": 4,
+        "final_inventory": -18
+      },
+      "founder_differences": {
+        "initial_cohort_meals": 2,
+        "surviving_initial_people": 2
+      }
+    },
+    {
+      "seed": 1,
+      "environment": "constrained",
+      "ticks": 12,
+      "budget": 120,
+      "initial_inventory": 900,
+      "common_initial_rng_sha256": "1cebfb554f95174f412f8d2ad7b326ad4c28f191a7d80b0c22b5886dc76f6635",
+      "first_closing_rng_divergence": 2,
+      "matched_release_schedule": true,
+      "arms": [
+        {
+          "rule": "readiness",
+          "released": 120,
+          "unused_escrow": 0,
+          "grant_history": [
+            {
+              "tick": 1,
+              "escrow_before": 120,
+              "escrow_after": 100,
+              "release_limit": 20,
+              "released": 20,
+              "grants": [
+                {
+                  "account": "person:30",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "person:31",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "person:32",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "person:35",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "bank:1",
+                  "amount": 12,
+                  "requested": 75
+                }
+              ],
+              "public_floor": 84,
+              "inventory_before": 745,
+              "inventory_after": 765,
+              "initial_inventory_before": 900,
+              "initial_inventory_after": 920
+            },
+            {
+              "tick": 2,
+              "escrow_before": 100,
+              "escrow_after": 80,
+              "release_limit": 20,
+              "released": 20,
+              "grants": [
+                {
+                  "account": "person:4",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:26",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:29",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:32",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "person:33",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "person:34",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "person:37",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "person:39",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "person:43",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "bank:2",
+                  "amount": 5,
+                  "requested": 89
+                }
+              ],
+              "public_floor": 98,
+              "inventory_before": 577,
+              "inventory_after": 597,
+              "initial_inventory_before": 920,
+              "initial_inventory_after": 940
+            },
+            {
+              "tick": 3,
+              "escrow_before": 80,
+              "escrow_after": 60,
+              "release_limit": 20,
+              "released": 20,
+              "grants": [
+                {
+                  "account": "person:4",
+                  "amount": 3,
+                  "requested": 3
+                },
+                {
+                  "account": "person:15",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:19",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "person:26",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "person:29",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:30",
+                  "amount": 3,
+                  "requested": 3
+                },
+                {
+                  "account": "person:31",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "person:32",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "person:33",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "person:34",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:35",
+                  "amount": 1,
+                  "requested": 3
+                }
+              ],
+              "public_floor": 104,
+              "inventory_before": 430,
+              "inventory_after": 450,
+              "initial_inventory_before": 940,
+              "initial_inventory_after": 960
+            },
+            {
+              "tick": 4,
+              "escrow_before": 60,
+              "escrow_after": 40,
+              "release_limit": 20,
+              "released": 20,
+              "grants": [
+                {
+                  "account": "person:4",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "person:5",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "person:7",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:10",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:15",
+                  "amount": 3,
+                  "requested": 3
+                },
+                {
+                  "account": "person:18",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:19",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:24",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:26",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:28",
+                  "amount": 3,
+                  "requested": 3
+                },
+                {
+                  "account": "person:29",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:30",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:31",
+                  "amount": 2,
+                  "requested": 2
+                }
+              ],
+              "public_floor": 112,
+              "inventory_before": 298,
+              "inventory_after": 318,
+              "initial_inventory_before": 960,
+              "initial_inventory_after": 980
+            },
+            {
+              "tick": 5,
+              "escrow_before": 40,
+              "escrow_after": 20,
+              "release_limit": 20,
+              "released": 20,
+              "grants": [
+                {
+                  "account": "person:0",
+                  "amount": 3,
+                  "requested": 3
+                },
+                {
+                  "account": "person:1",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:2",
+                  "amount": 3,
+                  "requested": 3
+                },
+                {
+                  "account": "person:4",
+                  "amount": 3,
+                  "requested": 3
+                },
+                {
+                  "account": "person:5",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "person:6",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:7",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "person:9",
+                  "amount": 3,
+                  "requested": 3
+                },
+                {
+                  "account": "person:10",
+                  "amount": 1,
+                  "requested": 1
+                },
+                {
+                  "account": "person:11",
+                  "amount": 1,
+                  "requested": 2
+                }
+              ],
+              "public_floor": 110,
+              "inventory_before": 209,
+              "inventory_after": 229,
+              "initial_inventory_before": 980,
+              "initial_inventory_after": 1000
+            },
+            {
+              "tick": 6,
+              "escrow_before": 20,
+              "escrow_after": 0,
+              "release_limit": 20,
+              "released": 20,
+              "grants": [
+                {
+                  "account": "person:0",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "person:1",
+                  "amount": 3,
+                  "requested": 3
+                },
+                {
+                  "account": "person:2",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "person:3",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "person:4",
+                  "amount": 2,
+                  "requested": 2
+                },
+                {
+                  "account": "person:5",
+                  "amount": 3,
+                  "requested": 3
+                },
+                {
+                  "account": "person:6",
+                  "amount": 3,
+                  "requested": 3
+                },
+                {
+                  "account": "person:7",
+                  "amount": 3,
+                  "requested": 3
+                }
+              ],
+              "public_floor": 108,
+              "inventory_before": 143,
+              "inventory_after": 163,
+              "initial_inventory_before": 1000,
+              "initial_inventory_after": 1020
+            },
+            {
+              "tick": 7,
+              "escrow_before": 0,
+              "escrow_after": 0,
+              "release_limit": 20,
+              "released": 0,
+              "grants": [],
+              "public_floor": 92,
+              "inventory_before": 118,
+              "inventory_after": 118,
+              "initial_inventory_before": 1020,
+              "initial_inventory_after": 1020
+            },
+            {
+              "tick": 8,
+              "escrow_before": 0,
+              "escrow_after": 0,
+              "release_limit": 20,
+              "released": 0,
+              "grants": [],
+              "public_floor": 72,
+              "inventory_before": 108,
+              "inventory_after": 108,
+              "initial_inventory_before": 1020,
+              "initial_inventory_after": 1020
+            },
+            {
+              "tick": 9,
+              "escrow_before": 0,
+              "escrow_after": 0,
+              "release_limit": 20,
+              "released": 0,
+              "grants": [],
+              "public_floor": 38,
+              "inventory_before": 109,
+              "inventory_after": 109,
+              "initial_inventory_before": 1020,
+              "initial_inventory_after": 1020
+            },
+            {
+              "tick": 10,
+              "escrow_before": 0,
+              "escrow_after": 0,
+              "release_limit": 20,
+              "released": 0,
+              "grants": [],
+              "public_floor": 14,
+              "inventory_before": 103,
+              "inventory_after": 103,
+              "initial_inventory_before": 1020,
+              "initial_inventory_after": 1020
+            },
+            {
+              "tick": 11,
+              "escrow_before": 0,
+              "escrow_after": 0,
+              "release_limit": 20,
+              "released": 0,
+              "grants": [],
+              "public_floor": 10,
+              "inventory_before": 103,
+              "inventory_after": 103,
+              "initial_inventory_before": 1020,
+              "initial_inventory_after": 1020
+            },
+            {
+              "tick": 12,
+              "escrow_before": 0,
+              "escrow_after": 0,
+              "release_limit": 20,
+              "released": 0,
+              "grants": [],
+              "public_floor": 8,
+              "inventory_before": 103,
+              "inventory_after": 103,
+              "initial_inventory_before": 1020,
+              "initial_inventory_after": 1020
+            }
+          ],
+          "journal_sha256": "d148fafa4e232384512d9bfa748ed4c6475d38f2b32c1b36b107518bcb342dbb",
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 1,
+            "dead_initial_people": 29,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 272,
+            "initial_cohort_meals": 383,
+            "meals_per_initial_person_tick_exact": "383/360",
+            "meals_per_observed_initial_person_tick_exact": "383/272",
+            "survivor_selected_meals": 15,
+            "meals_per_survivor_selected_person_tick_exact": "5/4",
+            "entrant_meals": 156,
+            "entrant_observed_person_ticks": 146,
+            "living_entrants": 0
+          },
+          "total_meals": 539,
+          "final_living": 1,
+          "person_moves": 30,
+          "household_moves": 24,
+          "transport_food": 24,
+          "final_inventory": 103,
+          "growth": 164,
+          "outflows": {
+            "maintenance": 539,
+            "effort": 82,
+            "monitoring": 0,
+            "reproduction": 96,
+            "migration": 24,
+            "institutional_adoption": 0,
+            "conflict_defense": 0,
+            "conflict_theft": 24,
+            "conflict_raid": 10,
+            "conflict_badges": 72,
+            "conflict_verification": 0,
+            "diplomacy": 4,
+            "political_organization": 23,
+            "political_repression": 0,
+            "political_transition": 12,
+            "reproductive_capital": 0,
+            "reproductive_bonds": 144,
+            "reproductive_reserve": 0,
+            "circular_process": 0,
+            "governance_activity": 46,
+            "social_defense": 5
+          },
+          "observation_sha256": "9bc5f83727ad8df914760ad56a065916f7a3661d11192e96d61a93d4865a1c7e",
+          "final_rng_sha256": "944bd96206e84cb4528e8b0eb6777111ea4739b3810415107794d8d10bdee7df"
+        },
+        {
+          "rule": "lowest_private_stock",
+          "released": 120,
+          "unused_escrow": 0,
+          "grant_history": [
+            {
+              "tick": 1,
+              "escrow_before": 120,
+              "escrow_after": 100,
+              "release_limit": 20,
+              "released": 20,
+              "grants": [
+                {
+                  "account": "person:30",
+                  "amount": 4
+                },
+                {
+                  "account": "person:31",
+                  "amount": 4
+                },
+                {
+                  "account": "person:32",
+                  "amount": 4
+                },
+                {
+                  "account": "person:33",
+                  "amount": 2
+                },
+                {
+                  "account": "person:35",
+                  "amount": 4
+                },
+                {
+                  "account": "person:36",
+                  "amount": 1
+                },
+                {
+                  "account": "person:37",
+                  "amount": 1
+                }
+              ],
+              "inventory_before": 745,
+              "inventory_after": 765,
+              "initial_inventory_before": 900,
+              "initial_inventory_after": 920
+            },
+            {
+              "tick": 2,
+              "escrow_before": 100,
+              "escrow_after": 80,
+              "release_limit": 20,
+              "released": 20,
+              "grants": [
+                {
+                  "account": "person:4",
+                  "amount": 1
+                },
+                {
+                  "account": "person:5",
+                  "amount": 2
+                },
+                {
+                  "account": "person:29",
+                  "amount": 2
+                },
+                {
+                  "account": "person:30",
+                  "amount": 1
+                },
+                {
+                  "account": "person:31",
+                  "amount": 1
+                },
+                {
+                  "account": "person:32",
+                  "amount": 1
+                },
+                {
+                  "account": "person:33",
+                  "amount": 1
+                },
+                {
+                  "account": "person:34",
+                  "amount": 1
+                },
+                {
+                  "account": "person:35",
+                  "amount": 1
+                },
+                {
+                  "account": "person:36",
+                  "amount": 1
+                },
+                {
+                  "account": "person:37",
+                  "amount": 1
+                },
+                {
+                  "account": "person:38",
+                  "amount": 1
+                },
+                {
+                  "account": "person:39",
+                  "amount": 3
+                },
+                {
+                  "account": "person:40",
+                  "amount": 1
+                },
+                {
+                  "account": "person:43",
+                  "amount": 2
+                }
+              ],
+              "inventory_before": 564,
+              "inventory_after": 584,
+              "initial_inventory_before": 920,
+              "initial_inventory_after": 940
+            },
+            {
+              "tick": 3,
+              "escrow_before": 80,
+              "escrow_after": 60,
+              "release_limit": 20,
+              "released": 20,
+              "grants": [
+                {
+                  "account": "person:0",
+                  "amount": 1
+                },
+                {
+                  "account": "person:4",
+                  "amount": 1
+                },
+                {
+                  "account": "person:31",
+                  "amount": 2
+                },
+                {
+                  "account": "person:32",
+                  "amount": 1
+                },
+                {
+                  "account": "person:34",
+                  "amount": 1
+                },
+                {
+                  "account": "person:35",
+                  "amount": 1
+                },
+                {
+                  "account": "person:36",
+                  "amount": 1
+                },
+                {
+                  "account": "person:37",
+                  "amount": 1
+                },
+                {
+                  "account": "person:39",
+                  "amount": 2
+                },
+                {
+                  "account": "person:40",
+                  "amount": 1
+                },
+                {
+                  "account": "person:43",
+                  "amount": 2
+                },
+                {
+                  "account": "person:46",
+                  "amount": 2
+                },
+                {
+                  "account": "person:47",
+                  "amount": 2
+                },
+                {
+                  "account": "person:49",
+                  "amount": 2
+                }
+              ],
+              "inventory_before": 438,
+              "inventory_after": 458,
+              "initial_inventory_before": 940,
+              "initial_inventory_after": 960
+            },
+            {
+              "tick": 4,
+              "escrow_before": 60,
+              "escrow_after": 40,
+              "release_limit": 20,
+              "released": 20,
+              "grants": [
+                {
+                  "account": "person:11",
+                  "amount": 2
+                },
+                {
+                  "account": "person:15",
+                  "amount": 1
+                },
+                {
+                  "account": "person:16",
+                  "amount": 1
+                },
+                {
+                  "account": "person:18",
+                  "amount": 1
+                },
+                {
+                  "account": "person:19",
+                  "amount": 1
+                },
+                {
+                  "account": "person:24",
+                  "amount": 2
+                },
+                {
+                  "account": "person:29",
+                  "amount": 1
+                },
+                {
+                  "account": "person:30",
+                  "amount": 1
+                },
+                {
+                  "account": "person:32",
+                  "amount": 1
+                },
+                {
+                  "account": "person:33",
+                  "amount": 1
+                },
+                {
+                  "account": "person:34",
+                  "amount": 2
+                },
+                {
+                  "account": "person:35",
+                  "amount": 2
+                },
+                {
+                  "account": "person:36",
+                  "amount": 1
+                },
+                {
+                  "account": "person:37",
+                  "amount": 1
+                },
+                {
+                  "account": "person:50",
+                  "amount": 1
+                },
+                {
+                  "account": "person:51",
+                  "amount": 1
+                }
+              ],
+              "inventory_before": 326,
+              "inventory_after": 346,
+              "initial_inventory_before": 960,
+              "initial_inventory_after": 980
+            },
+            {
+              "tick": 5,
+              "escrow_before": 40,
+              "escrow_after": 20,
+              "release_limit": 20,
+              "released": 20,
+              "grants": [
+                {
+                  "account": "person:6",
+                  "amount": 1
+                },
+                {
+                  "account": "person:7",
+                  "amount": 1
+                },
+                {
+                  "account": "person:14",
+                  "amount": 1
+                },
+                {
+                  "account": "person:15",
+                  "amount": 1
+                },
+                {
+                  "account": "person:16",
+                  "amount": 1
+                },
+                {
+                  "account": "person:18",
+                  "amount": 1
+                },
+                {
+                  "account": "person:19",
+                  "amount": 1
+                },
+                {
+                  "account": "person:22",
+                  "amount": 1
+                },
+                {
+                  "account": "person:24",
+                  "amount": 1
+                },
+                {
+                  "account": "person:29",
+                  "amount": 1
+                },
+                {
+                  "account": "person:30",
+                  "amount": 1
+                },
+                {
+                  "account": "person:31",
+                  "amount": 1
+                },
+                {
+                  "account": "person:33",
+                  "amount": 1
+                },
+                {
+                  "account": "person:36",
+                  "amount": 1
+                },
+                {
+                  "account": "person:38",
+                  "amount": 1
+                },
+                {
+                  "account": "person:39",
+                  "amount": 1
+                },
+                {
+                  "account": "person:40",
+                  "amount": 1
+                },
+                {
+                  "account": "person:41",
+                  "amount": 1
+                },
+                {
+                  "account": "person:42",
+                  "amount": 1
+                },
+                {
+                  "account": "person:43",
+                  "amount": 1
+                }
+              ],
+              "inventory_before": 229,
+              "inventory_after": 249,
+              "initial_inventory_before": 980,
+              "initial_inventory_after": 1000
+            },
+            {
+              "tick": 6,
+              "escrow_before": 20,
+              "escrow_after": 0,
+              "release_limit": 20,
+              "released": 20,
+              "grants": [
+                {
+                  "account": "person:0",
+                  "amount": 1
+                },
+                {
+                  "account": "person:4",
+                  "amount": 1
+                },
+                {
+                  "account": "person:6",
+                  "amount": 1
+                },
+                {
+                  "account": "person:7",
+                  "amount": 1
+                },
+                {
+                  "account": "person:8",
+                  "amount": 1
+                },
+                {
+                  "account": "person:10",
+                  "amount": 1
+                },
+                {
+                  "account": "person:12",
+                  "amount": 1
+                },
+                {
+                  "account": "person:13",
+                  "amount": 1
+                },
+                {
+                  "account": "person:14",
+                  "amount": 1
+                },
+                {
+                  "account": "person:15",
+                  "amount": 1
+                },
+                {
+                  "account": "person:16",
+                  "amount": 1
+                },
+                {
+                  "account": "person:17",
+                  "amount": 1
+                },
+                {
+                  "account": "person:18",
+                  "amount": 1
+                },
+                {
+                  "account": "person:19",
+                  "amount": 1
+                },
+                {
+                  "account": "person:21",
+                  "amount": 1
+                },
+                {
+                  "account": "person:22",
+                  "amount": 1
+                },
+                {
+                  "account": "person:24",
+                  "amount": 1
+                },
+                {
+                  "account": "person:25",
+                  "amount": 1
+                },
+                {
+                  "account": "person:26",
+                  "amount": 1
+                },
+                {
+                  "account": "person:29",
+                  "amount": 1
+                }
+              ],
+              "inventory_before": 142,
+              "inventory_after": 162,
+              "initial_inventory_before": 1000,
+              "initial_inventory_after": 1020
+            },
+            {
+              "tick": 7,
+              "escrow_before": 0,
+              "escrow_after": 0,
+              "release_limit": 20,
+              "released": 0,
+              "grants": [],
+              "inventory_before": 121,
+              "inventory_after": 121,
+              "initial_inventory_before": 1020,
+              "initial_inventory_after": 1020
+            },
+            {
+              "tick": 8,
+              "escrow_before": 0,
+              "escrow_after": 0,
+              "release_limit": 20,
+              "released": 0,
+              "grants": [],
+              "inventory_before": 115,
+              "inventory_after": 115,
+              "initial_inventory_before": 1020,
+              "initial_inventory_after": 1020
+            },
+            {
+              "tick": 9,
+              "escrow_before": 0,
+              "escrow_after": 0,
+              "release_limit": 20,
+              "released": 0,
+              "grants": [],
+              "inventory_before": 114,
+              "inventory_after": 114,
+              "initial_inventory_before": 1020,
+              "initial_inventory_after": 1020
+            },
+            {
+              "tick": 10,
+              "escrow_before": 0,
+              "escrow_after": 0,
+              "release_limit": 20,
+              "released": 0,
+              "grants": [],
+              "inventory_before": 118,
+              "inventory_after": 118,
+              "initial_inventory_before": 1020,
+              "initial_inventory_after": 1020
+            },
+            {
+              "tick": 11,
+              "escrow_before": 0,
+              "escrow_after": 0,
+              "release_limit": 20,
+              "released": 0,
+              "grants": [],
+              "inventory_before": 123,
+              "inventory_after": 123,
+              "initial_inventory_before": 1020,
+              "initial_inventory_after": 1020
+            },
+            {
+              "tick": 12,
+              "escrow_before": 0,
+              "escrow_after": 0,
+              "release_limit": 20,
+              "released": 0,
+              "grants": [],
+              "inventory_before": 130,
+              "inventory_after": 130,
+              "initial_inventory_before": 1020,
+              "initial_inventory_after": 1020
+            }
+          ],
+          "journal_sha256": "8b683eb448a072f2c04a5dba9388df40731a0142157a03e6d5593bc2bd4b9775",
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 1,
+            "dead_initial_people": 29,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 272,
+            "initial_cohort_meals": 395,
+            "meals_per_initial_person_tick_exact": "79/72",
+            "meals_per_observed_initial_person_tick_exact": "395/272",
+            "survivor_selected_meals": 21,
+            "meals_per_survivor_selected_person_tick_exact": "7/4",
+            "entrant_meals": 195,
+            "entrant_observed_person_ticks": 168,
+            "living_entrants": 1
+          },
+          "total_meals": 590,
+          "final_living": 2,
+          "person_moves": 34,
+          "household_moves": 26,
+          "transport_food": 26,
+          "final_inventory": 130,
+          "growth": 231,
+          "outflows": {
+            "maintenance": 590,
+            "effort": 99,
+            "monitoring": 0,
+            "reproduction": 100,
+            "migration": 26,
+            "institutional_adoption": 0,
+            "conflict_defense": 0,
+            "conflict_theft": 23,
+            "conflict_raid": 10,
+            "conflict_badges": 46,
+            "conflict_verification": 0,
+            "diplomacy": 2,
+            "political_organization": 21,
+            "political_repression": 6,
+            "political_transition": 10,
+            "reproductive_capital": 0,
+            "reproductive_bonds": 134,
+            "reproductive_reserve": 0,
+            "circular_process": 0,
+            "governance_activity": 44,
+            "social_defense": 6,
+            "social_administration": 4
+          },
+          "observation_sha256": "c2a8695f60c6718f3b903f057a8f1a65480c738484d1e8da5d0cf546dde1dadc",
+          "final_rng_sha256": "4fda83b3513f17629c96fb24ca630a02c96aea14e86d08d28a5af29f29fae12a"
+        }
+      ],
+      "trajectories": [
+        [
+          {
+            "tick": 1,
+            "meals": 60,
+            "living": 39,
+            "founder_survivors": 30,
+            "release": 20,
+            "escrow": 100
+          },
+          {
+            "tick": 2,
+            "meals": 76,
+            "living": 46,
+            "founder_survivors": 30,
+            "release": 20,
+            "escrow": 80
+          },
+          {
+            "tick": 3,
+            "meals": 90,
+            "living": 49,
+            "founder_survivors": 29,
+            "release": 20,
+            "escrow": 60
+          },
+          {
+            "tick": 4,
+            "meals": 96,
+            "living": 53,
+            "founder_survivors": 29,
+            "release": 20,
+            "escrow": 40
+          },
+          {
+            "tick": 5,
+            "meals": 91,
+            "living": 52,
+            "founder_survivors": 28,
+            "release": 20,
+            "escrow": 20
+          },
+          {
+            "tick": 6,
+            "meals": 73,
+            "living": 51,
+            "founder_survivors": 27,
+            "release": 20,
+            "escrow": 0
+          },
+          {
+            "tick": 7,
+            "meals": 37,
+            "living": 43,
+            "founder_survivors": 26,
+            "release": 0,
+            "escrow": 0
+          },
+          {
+            "tick": 8,
+            "meals": 12,
+            "living": 33,
+            "founder_survivors": 25,
+            "release": 0,
+            "escrow": 0
+          },
+          {
+            "tick": 9,
+            "meals": 2,
+            "living": 16,
+            "founder_survivors": 14,
+            "release": 0,
+            "escrow": 0
+          },
+          {
+            "tick": 10,
+            "meals": 2,
+            "living": 4,
+            "founder_survivors": 3,
+            "release": 0,
+            "escrow": 0
+          },
+          {
+            "tick": 11,
+            "meals": 0,
+            "living": 2,
+            "founder_survivors": 1,
+            "release": 0,
+            "escrow": 0
+          },
+          {
+            "tick": 12,
+            "meals": 0,
+            "living": 1,
+            "founder_survivors": 1,
+            "release": 0,
+            "escrow": 0
+          }
+        ],
+        [
+          {
+            "tick": 1,
+            "meals": 60,
+            "living": 39,
+            "founder_survivors": 30,
+            "release": 20,
+            "escrow": 100
+          },
+          {
+            "tick": 2,
+            "meals": 78,
+            "living": 47,
+            "founder_survivors": 30,
+            "release": 20,
+            "escrow": 80
+          },
+          {
+            "tick": 3,
+            "meals": 91,
+            "living": 50,
+            "founder_survivors": 30,
+            "release": 20,
+            "escrow": 60
+          },
+          {
+            "tick": 4,
+            "meals": 95,
+            "living": 51,
+            "founder_survivors": 28,
+            "release": 20,
+            "escrow": 40
+          },
+          {
+            "tick": 5,
+            "meals": 99,
+            "living": 52,
+            "founder_survivors": 28,
+            "release": 20,
+            "escrow": 20
+          },
+          {
+            "tick": 6,
+            "meals": 88,
+            "living": 53,
+            "founder_survivors": 28,
+            "release": 20,
+            "escrow": 0
+          },
+          {
+            "tick": 7,
+            "meals": 48,
+            "living": 52,
+            "founder_survivors": 28,
+            "release": 0,
+            "escrow": 0
+          },
+          {
+            "tick": 8,
+            "meals": 14,
+            "living": 44,
+            "founder_survivors": 28,
+            "release": 0,
+            "escrow": 0
+          },
+          {
+            "tick": 9,
+            "meals": 8,
+            "living": 13,
+            "founder_survivors": 8,
+            "release": 0,
+            "escrow": 0
+          },
+          {
+            "tick": 10,
+            "meals": 5,
+            "living": 6,
+            "founder_survivors": 3,
+            "release": 0,
+            "escrow": 0
+          },
+          {
+            "tick": 11,
+            "meals": 4,
+            "living": 3,
+            "founder_survivors": 1,
+            "release": 0,
+            "escrow": 0
+          },
+          {
+            "tick": 12,
+            "meals": 0,
+            "living": 2,
+            "founder_survivors": 1,
+            "release": 0,
+            "escrow": 0
+          }
+        ]
+      ],
+      "stock_minus_readiness": {
+        "person_moves": 4,
+        "household_moves": 2,
+        "transport_food": 2,
+        "total_meals": 51,
+        "final_living": 1,
+        "final_inventory": 27
+      },
+      "founder_differences": {
+        "initial_cohort_meals": 12,
+        "surviving_initial_people": 0
+      }
+    }
+  ],
+  "scope": "Same finite escrow and release cap; match actual timing before interpreting equal-dose comparisons. Lowest-private-food person gets next unit, PID tie; ordinary stock not forced consumption or migration prohibition. Persistent endogenous trajectories; no natural mediation, empirical welfare or optimal opportunity-cost estimate."
+}
