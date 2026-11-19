@@ -1,0 +1,11 @@
+import AdmissionInformation
+#print axioms AdmissionInformation.decomposition
+#print axioms AdmissionInformation.totals_nonnegative
+#print axioms AdmissionInformation.value_identity
+#print axioms AdmissionInformation.observation_nonnegative
+#print axioms AdmissionInformation.positive_support
+#print axioms AdmissionInformation.negative_support
+#print axioms AdmissionInformation.strict_observation_iff
+#print axioms AdmissionInformation.zero_value_iff
+#print axioms AdmissionInformation.policy_upper
+#print axioms AdmissionInformation.policy_attains

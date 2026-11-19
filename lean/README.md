@@ -277,3 +277,10 @@ owner losses, exact-count signed bounds, and the precise sign condition for
 exit-set expansion to strengthen discipline. Checked counterexamples show why
 more feasible departures need not lower extraction incentives.
 See [signed exit-loss scope](../docs/SIGNED_EXIT_LOSS.md).
+
+`AdmissionInformation.lean` verifies finite weighted information-timing payoff
+identities for an exogenous admission draw: nonnegative observation value,
+strict mixed-support condition, zero-value common-action characterization and
+an attaining draw-conditioned policy. Natural weights and signed integer payoff
+totals require positive total weight for an expectation interpretation. See
+`docs/ADMISSION_INFORMATION.md` for assumptions and the separate Python examples.

@@ -112,3 +112,7 @@ applications and the policy-relative departure interpretation remain assumptions
 No priority rule is selected as empirically correct or normatively fair.
 There is no causal institutional effect, welfare ranking, equilibrium result,
 confidence interval or Lean refinement claim.
+
+[Observation timing](ADMISSION_INFORMATION.md) now compares choosing before and
+after the same exogenous priority draw, with Lean-checked finite weighted payoff
+identities and an executable bridge to these four constructed examples.

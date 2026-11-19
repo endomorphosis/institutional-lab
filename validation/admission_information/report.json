@@ -1,0 +1,90 @@
+{
+  "schema": "institutional-lab/admission-information/v1",
+  "cases": [
+    {
+      "name": "signed_one_slot",
+      "gain": 3,
+      "draws": [
+        [
+          1,
+          -10
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "total_weight": 2,
+      "expected_extraction_advantage": "11/2",
+      "before_value": "11/2",
+      "after_value": "13/2",
+      "information_value": "1",
+      "strict_value": true,
+      "common_weak_optimal_action": null,
+      "probability_extract_after": "1/2"
+    },
+    {
+      "name": "rerouting_gap",
+      "gain": 10,
+      "draws": [
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          11
+        ]
+      ],
+      "total_weight": 2,
+      "expected_extraction_advantage": "5/2",
+      "before_value": "5/2",
+      "after_value": "3",
+      "information_value": "1/2",
+      "strict_value": true,
+      "common_weak_optimal_action": null,
+      "probability_extract_after": "1/2"
+    },
+    {
+      "name": "preferences_remove_gap",
+      "gain": 10,
+      "draws": [
+        [
+          2,
+          11
+        ]
+      ],
+      "total_weight": 2,
+      "expected_extraction_advantage": "-1",
+      "before_value": "0",
+      "after_value": "0",
+      "information_value": "0",
+      "strict_value": false,
+      "common_weak_optimal_action": "restraint",
+      "probability_extract_after": "0"
+    },
+    {
+      "name": "expected_not_every_draw",
+      "gain": 5,
+      "draws": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          10
+        ]
+      ],
+      "total_weight": 2,
+      "expected_extraction_advantage": "-1",
+      "before_value": "0",
+      "after_value": "3/2",
+      "information_value": "3/2",
+      "strict_value": true,
+      "common_weak_optimal_action": null,
+      "probability_extract_after": "1/2"
+    }
+  ],
+  "scope": "Constructed exogenous priority lottery, risk-neutral additive incremental owner payoff. Observation precedes extraction choice; loss is the fixed policy-relative extraction counterfactual. No strategic draw manipulation, endogenous response, empirical estimate or Python-to-Lean refinement."
+}
