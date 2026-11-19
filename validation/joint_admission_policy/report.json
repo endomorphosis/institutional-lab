@@ -1,0 +1,1004 @@
+{
+  "schema": "institutional-lab/joint-admission-examples/v1",
+  "cases": [
+    {
+      "name": "signed_one_slot",
+      "schema": "institutional-lab/joint-admission-policy/v1",
+      "residents": [
+        {
+          "id": "negative",
+          "loss": -10,
+          "destinations": [
+            "A"
+          ]
+        },
+        {
+          "id": "positive",
+          "loss": 5,
+          "destinations": [
+            "A"
+          ]
+        }
+      ],
+      "capacities": {
+        "A": 1
+      },
+      "preferences": {
+        "positive": [
+          "A"
+        ],
+        "negative": [
+          "A"
+        ]
+      },
+      "gain": 3,
+      "feasible_certificate": {
+        "schema": "institutional-lab/joint-exit-allocation/v1",
+        "residents": [
+          {
+            "id": "negative",
+            "loss": -10,
+            "destinations": [
+              "A"
+            ]
+          },
+          {
+            "id": "positive",
+            "loss": 5,
+            "destinations": [
+              "A"
+            ]
+          }
+        ],
+        "capacities": {
+          "A": 1
+        },
+        "nodes": [
+          [
+            "source"
+          ],
+          [
+            "resident",
+            "negative"
+          ],
+          [
+            "resident",
+            "positive"
+          ],
+          [
+            "destination",
+            "A"
+          ],
+          [
+            "sink"
+          ]
+        ],
+        "maximum_exit_count": 1,
+        "maximum_count_cut": {
+          "source_side": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "capacity": 1
+        },
+        "frontier": [
+          {
+            "count": 0,
+            "minimum": {
+              "count": 0,
+              "loss": 0,
+              "assignment": [],
+              "potentials": [
+                0,
+                -10,
+                0,
+                -10,
+                -10
+              ]
+            },
+            "maximum": {
+              "count": 0,
+              "loss": 0,
+              "assignment": [],
+              "potentials": [
+                0,
+                0,
+                -5,
+                -5,
+                -5
+              ]
+            }
+          },
+          {
+            "count": 1,
+            "minimum": {
+              "count": 1,
+              "loss": -10,
+              "assignment": [
+                {
+                  "resident": "negative",
+                  "destination": "A"
+                }
+              ],
+              "potentials": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "maximum": {
+              "count": 1,
+              "loss": 5,
+              "assignment": [
+                {
+                  "resident": "positive",
+                  "destination": "A"
+                }
+              ],
+              "potentials": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        ],
+        "scope": "Exact capacitated bipartite matching of supplied eligibility edges. Every resident uses at most one destination slot. Signed integer losses independent of destination; minimum/maximum over all assignments at each exact count. Maximum-cardinality admission is an extra behavioral rule, not implied by permission or work conservation. Edges, slots, incremental departure response and additive net losses are supplied assumptions, not inferred empirical facts."
+      },
+      "fixed_priority": {
+        "priority": [
+          "positive",
+          "negative"
+        ],
+        "assignment": [
+          {
+            "resident": "positive",
+            "destination": "A"
+          }
+        ],
+        "count": 1,
+        "loss": 5,
+        "extraction_minus_restraint": -2,
+        "weak_restraint": true
+      },
+      "random_priority": {
+        "total_orders": 2,
+        "distribution": [
+          {
+            "count": 1,
+            "loss": -10,
+            "probability": "1/2",
+            "orders": 1,
+            "witness": {
+              "priority": [
+                "negative",
+                "positive"
+              ],
+              "assignment": [
+                {
+                  "resident": "negative",
+                  "destination": "A"
+                }
+              ],
+              "count": 1,
+              "loss": -10
+            }
+          },
+          {
+            "count": 1,
+            "loss": 5,
+            "probability": "1/2",
+            "orders": 1,
+            "witness": {
+              "priority": [
+                "positive",
+                "negative"
+              ],
+              "assignment": [
+                {
+                  "resident": "positive",
+                  "destination": "A"
+                }
+              ],
+              "count": 1,
+              "loss": 5
+            }
+          }
+        ],
+        "admission_probabilities": {
+          "negative": "1/2",
+          "positive": "1/2"
+        },
+        "expected_count": "1",
+        "expected_loss": "-5/2",
+        "extraction_minus_restraint": "11/2",
+        "ex_ante_weak_restraint": false,
+        "probability_weak_restraint": "1/2",
+        "probability_below_maximum_count": "0"
+      },
+      "scope": "Each resident greedily takes its highest-ranked available eligible destination; no reassignment or rerouting. Uniform lottery over all resident orders, not over feasible matchings. Preferences/eligibility fixed; all residents apply. Expected incentive threshold assumes risk-neutral owner and an order draw unobserved when choosing extraction. Maximum feasible count is not guaranteed; no simulator household/funding or empirical behavior equivalence."
+    },
+    {
+      "name": "rerouting_gap",
+      "schema": "institutional-lab/joint-admission-policy/v1",
+      "residents": [
+        {
+          "id": "flexible",
+          "loss": 4,
+          "destinations": [
+            "A",
+            "B"
+          ]
+        },
+        {
+          "id": "restricted",
+          "loss": 7,
+          "destinations": [
+            "A"
+          ]
+        }
+      ],
+      "capacities": {
+        "A": 1,
+        "B": 1
+      },
+      "preferences": {
+        "flexible": [
+          "A",
+          "B"
+        ],
+        "restricted": [
+          "A"
+        ]
+      },
+      "gain": 10,
+      "feasible_certificate": {
+        "schema": "institutional-lab/joint-exit-allocation/v1",
+        "residents": [
+          {
+            "id": "flexible",
+            "loss": 4,
+            "destinations": [
+              "A",
+              "B"
+            ]
+          },
+          {
+            "id": "restricted",
+            "loss": 7,
+            "destinations": [
+              "A"
+            ]
+          }
+        ],
+        "capacities": {
+          "A": 1,
+          "B": 1
+        },
+        "nodes": [
+          [
+            "source"
+          ],
+          [
+            "resident",
+            "flexible"
+          ],
+          [
+            "resident",
+            "restricted"
+          ],
+          [
+            "destination",
+            "A"
+          ],
+          [
+            "destination",
+            "B"
+          ],
+          [
+            "sink"
+          ]
+        ],
+        "maximum_exit_count": 2,
+        "maximum_count_cut": {
+          "source_side": [
+            0
+          ],
+          "capacity": 2
+        },
+        "frontier": [
+          {
+            "count": 0,
+            "minimum": {
+              "count": 0,
+              "loss": 0,
+              "assignment": [],
+              "potentials": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "maximum": {
+              "count": 0,
+              "loss": 0,
+              "assignment": [],
+              "potentials": [
+                0,
+                -4,
+                -7,
+                -7,
+                -4,
+                -7
+              ]
+            }
+          },
+          {
+            "count": 1,
+            "minimum": {
+              "count": 1,
+              "loss": 4,
+              "assignment": [
+                {
+                  "resident": "flexible",
+                  "destination": "A"
+                }
+              ],
+              "potentials": [
+                -4,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "maximum": {
+              "count": 1,
+              "loss": 7,
+              "assignment": [
+                {
+                  "resident": "restricted",
+                  "destination": "A"
+                }
+              ],
+              "potentials": [
+                0,
+                -4,
+                -4,
+                -4,
+                -4,
+                -4
+              ]
+            }
+          },
+          {
+            "count": 2,
+            "minimum": {
+              "count": 2,
+              "loss": 11,
+              "assignment": [
+                {
+                  "resident": "flexible",
+                  "destination": "B"
+                },
+                {
+                  "resident": "restricted",
+                  "destination": "A"
+                }
+              ],
+              "potentials": [
+                -7,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "maximum": {
+              "count": 2,
+              "loss": 11,
+              "assignment": [
+                {
+                  "resident": "flexible",
+                  "destination": "B"
+                },
+                {
+                  "resident": "restricted",
+                  "destination": "A"
+                }
+              ],
+              "potentials": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        ],
+        "scope": "Exact capacitated bipartite matching of supplied eligibility edges. Every resident uses at most one destination slot. Signed integer losses independent of destination; minimum/maximum over all assignments at each exact count. Maximum-cardinality admission is an extra behavioral rule, not implied by permission or work conservation. Edges, slots, incremental departure response and additive net losses are supplied assumptions, not inferred empirical facts."
+      },
+      "fixed_priority": {
+        "priority": [
+          "flexible",
+          "restricted"
+        ],
+        "assignment": [
+          {
+            "resident": "flexible",
+            "destination": "A"
+          }
+        ],
+        "count": 1,
+        "loss": 4,
+        "extraction_minus_restraint": 6,
+        "weak_restraint": false
+      },
+      "random_priority": {
+        "total_orders": 2,
+        "distribution": [
+          {
+            "count": 1,
+            "loss": 4,
+            "probability": "1/2",
+            "orders": 1,
+            "witness": {
+              "priority": [
+                "flexible",
+                "restricted"
+              ],
+              "assignment": [
+                {
+                  "resident": "flexible",
+                  "destination": "A"
+                }
+              ],
+              "count": 1,
+              "loss": 4
+            }
+          },
+          {
+            "count": 2,
+            "loss": 11,
+            "probability": "1/2",
+            "orders": 1,
+            "witness": {
+              "priority": [
+                "restricted",
+                "flexible"
+              ],
+              "assignment": [
+                {
+                  "resident": "restricted",
+                  "destination": "A"
+                },
+                {
+                  "resident": "flexible",
+                  "destination": "B"
+                }
+              ],
+              "count": 2,
+              "loss": 11
+            }
+          }
+        ],
+        "admission_probabilities": {
+          "flexible": "1",
+          "restricted": "1/2"
+        },
+        "expected_count": "3/2",
+        "expected_loss": "15/2",
+        "extraction_minus_restraint": "5/2",
+        "ex_ante_weak_restraint": false,
+        "probability_weak_restraint": "1/2",
+        "probability_below_maximum_count": "1/2"
+      },
+      "scope": "Each resident greedily takes its highest-ranked available eligible destination; no reassignment or rerouting. Uniform lottery over all resident orders, not over feasible matchings. Preferences/eligibility fixed; all residents apply. Expected incentive threshold assumes risk-neutral owner and an order draw unobserved when choosing extraction. Maximum feasible count is not guaranteed; no simulator household/funding or empirical behavior equivalence."
+    },
+    {
+      "name": "preferences_remove_gap",
+      "schema": "institutional-lab/joint-admission-policy/v1",
+      "residents": [
+        {
+          "id": "flexible",
+          "loss": 4,
+          "destinations": [
+            "A",
+            "B"
+          ]
+        },
+        {
+          "id": "restricted",
+          "loss": 7,
+          "destinations": [
+            "A"
+          ]
+        }
+      ],
+      "capacities": {
+        "A": 1,
+        "B": 1
+      },
+      "preferences": {
+        "flexible": [
+          "B",
+          "A"
+        ],
+        "restricted": [
+          "A"
+        ]
+      },
+      "gain": 10,
+      "feasible_certificate": {
+        "schema": "institutional-lab/joint-exit-allocation/v1",
+        "residents": [
+          {
+            "id": "flexible",
+            "loss": 4,
+            "destinations": [
+              "A",
+              "B"
+            ]
+          },
+          {
+            "id": "restricted",
+            "loss": 7,
+            "destinations": [
+              "A"
+            ]
+          }
+        ],
+        "capacities": {
+          "A": 1,
+          "B": 1
+        },
+        "nodes": [
+          [
+            "source"
+          ],
+          [
+            "resident",
+            "flexible"
+          ],
+          [
+            "resident",
+            "restricted"
+          ],
+          [
+            "destination",
+            "A"
+          ],
+          [
+            "destination",
+            "B"
+          ],
+          [
+            "sink"
+          ]
+        ],
+        "maximum_exit_count": 2,
+        "maximum_count_cut": {
+          "source_side": [
+            0
+          ],
+          "capacity": 2
+        },
+        "frontier": [
+          {
+            "count": 0,
+            "minimum": {
+              "count": 0,
+              "loss": 0,
+              "assignment": [],
+              "potentials": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "maximum": {
+              "count": 0,
+              "loss": 0,
+              "assignment": [],
+              "potentials": [
+                0,
+                -4,
+                -7,
+                -7,
+                -4,
+                -7
+              ]
+            }
+          },
+          {
+            "count": 1,
+            "minimum": {
+              "count": 1,
+              "loss": 4,
+              "assignment": [
+                {
+                  "resident": "flexible",
+                  "destination": "A"
+                }
+              ],
+              "potentials": [
+                -4,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "maximum": {
+              "count": 1,
+              "loss": 7,
+              "assignment": [
+                {
+                  "resident": "restricted",
+                  "destination": "A"
+                }
+              ],
+              "potentials": [
+                0,
+                -4,
+                -4,
+                -4,
+                -4,
+                -4
+              ]
+            }
+          },
+          {
+            "count": 2,
+            "minimum": {
+              "count": 2,
+              "loss": 11,
+              "assignment": [
+                {
+                  "resident": "flexible",
+                  "destination": "B"
+                },
+                {
+                  "resident": "restricted",
+                  "destination": "A"
+                }
+              ],
+              "potentials": [
+                -7,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "maximum": {
+              "count": 2,
+              "loss": 11,
+              "assignment": [
+                {
+                  "resident": "flexible",
+                  "destination": "B"
+                },
+                {
+                  "resident": "restricted",
+                  "destination": "A"
+                }
+              ],
+              "potentials": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        ],
+        "scope": "Exact capacitated bipartite matching of supplied eligibility edges. Every resident uses at most one destination slot. Signed integer losses independent of destination; minimum/maximum over all assignments at each exact count. Maximum-cardinality admission is an extra behavioral rule, not implied by permission or work conservation. Edges, slots, incremental departure response and additive net losses are supplied assumptions, not inferred empirical facts."
+      },
+      "fixed_priority": {
+        "priority": [
+          "flexible",
+          "restricted"
+        ],
+        "assignment": [
+          {
+            "resident": "flexible",
+            "destination": "B"
+          },
+          {
+            "resident": "restricted",
+            "destination": "A"
+          }
+        ],
+        "count": 2,
+        "loss": 11,
+        "extraction_minus_restraint": -1,
+        "weak_restraint": true
+      },
+      "random_priority": {
+        "total_orders": 2,
+        "distribution": [
+          {
+            "count": 2,
+            "loss": 11,
+            "probability": "1",
+            "orders": 2,
+            "witness": {
+              "priority": [
+                "flexible",
+                "restricted"
+              ],
+              "assignment": [
+                {
+                  "resident": "flexible",
+                  "destination": "B"
+                },
+                {
+                  "resident": "restricted",
+                  "destination": "A"
+                }
+              ],
+              "count": 2,
+              "loss": 11
+            }
+          }
+        ],
+        "admission_probabilities": {
+          "flexible": "1",
+          "restricted": "1"
+        },
+        "expected_count": "2",
+        "expected_loss": "11",
+        "extraction_minus_restraint": "-1",
+        "ex_ante_weak_restraint": true,
+        "probability_weak_restraint": "1",
+        "probability_below_maximum_count": "0"
+      },
+      "scope": "Each resident greedily takes its highest-ranked available eligible destination; no reassignment or rerouting. Uniform lottery over all resident orders, not over feasible matchings. Preferences/eligibility fixed; all residents apply. Expected incentive threshold assumes risk-neutral owner and an order draw unobserved when choosing extraction. Maximum feasible count is not guaranteed; no simulator household/funding or empirical behavior equivalence."
+    },
+    {
+      "name": "expected_not_every_draw",
+      "schema": "institutional-lab/joint-admission-policy/v1",
+      "residents": [
+        {
+          "id": "high",
+          "loss": 10,
+          "destinations": [
+            "A"
+          ]
+        },
+        {
+          "id": "low",
+          "loss": 2,
+          "destinations": [
+            "A"
+          ]
+        }
+      ],
+      "capacities": {
+        "A": 1
+      },
+      "preferences": {
+        "low": [
+          "A"
+        ],
+        "high": [
+          "A"
+        ]
+      },
+      "gain": 5,
+      "feasible_certificate": {
+        "schema": "institutional-lab/joint-exit-allocation/v1",
+        "residents": [
+          {
+            "id": "high",
+            "loss": 10,
+            "destinations": [
+              "A"
+            ]
+          },
+          {
+            "id": "low",
+            "loss": 2,
+            "destinations": [
+              "A"
+            ]
+          }
+        ],
+        "capacities": {
+          "A": 1
+        },
+        "nodes": [
+          [
+            "source"
+          ],
+          [
+            "resident",
+            "high"
+          ],
+          [
+            "resident",
+            "low"
+          ],
+          [
+            "destination",
+            "A"
+          ],
+          [
+            "sink"
+          ]
+        ],
+        "maximum_exit_count": 1,
+        "maximum_count_cut": {
+          "source_side": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "capacity": 1
+        },
+        "frontier": [
+          {
+            "count": 0,
+            "minimum": {
+              "count": 0,
+              "loss": 0,
+              "assignment": [],
+              "potentials": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "maximum": {
+              "count": 0,
+              "loss": 0,
+              "assignment": [],
+              "potentials": [
+                0,
+                -10,
+                -2,
+                -10,
+                -10
+              ]
+            }
+          },
+          {
+            "count": 1,
+            "minimum": {
+              "count": 1,
+              "loss": 2,
+              "assignment": [
+                {
+                  "resident": "low",
+                  "destination": "A"
+                }
+              ],
+              "potentials": [
+                -2,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "maximum": {
+              "count": 1,
+              "loss": 10,
+              "assignment": [
+                {
+                  "resident": "high",
+                  "destination": "A"
+                }
+              ],
+              "potentials": [
+                0,
+                -2,
+                -2,
+                -2,
+                0
+              ]
+            }
+          }
+        ],
+        "scope": "Exact capacitated bipartite matching of supplied eligibility edges. Every resident uses at most one destination slot. Signed integer losses independent of destination; minimum/maximum over all assignments at each exact count. Maximum-cardinality admission is an extra behavioral rule, not implied by permission or work conservation. Edges, slots, incremental departure response and additive net losses are supplied assumptions, not inferred empirical facts."
+      },
+      "fixed_priority": {
+        "priority": [
+          "low",
+          "high"
+        ],
+        "assignment": [
+          {
+            "resident": "low",
+            "destination": "A"
+          }
+        ],
+        "count": 1,
+        "loss": 2,
+        "extraction_minus_restraint": 3,
+        "weak_restraint": false
+      },
+      "random_priority": {
+        "total_orders": 2,
+        "distribution": [
+          {
+            "count": 1,
+            "loss": 2,
+            "probability": "1/2",
+            "orders": 1,
+            "witness": {
+              "priority": [
+                "low",
+                "high"
+              ],
+              "assignment": [
+                {
+                  "resident": "low",
+                  "destination": "A"
+                }
+              ],
+              "count": 1,
+              "loss": 2
+            }
+          },
+          {
+            "count": 1,
+            "loss": 10,
+            "probability": "1/2",
+            "orders": 1,
+            "witness": {
+              "priority": [
+                "high",
+                "low"
+              ],
+              "assignment": [
+                {
+                  "resident": "high",
+                  "destination": "A"
+                }
+              ],
+              "count": 1,
+              "loss": 10
+            }
+          }
+        ],
+        "admission_probabilities": {
+          "high": "1/2",
+          "low": "1/2"
+        },
+        "expected_count": "1",
+        "expected_loss": "6",
+        "extraction_minus_restraint": "-1",
+        "ex_ante_weak_restraint": true,
+        "probability_weak_restraint": "1/2",
+        "probability_below_maximum_count": "0"
+      },
+      "scope": "Each resident greedily takes its highest-ranked available eligible destination; no reassignment or rerouting. Uniform lottery over all resident orders, not over feasible matchings. Preferences/eligibility fixed; all residents apply. Expected incentive threshold assumes risk-neutral owner and an order draw unobserved when choosing extraction. Maximum feasible count is not guaranteed; no simulator household/funding or empirical behavior equivalence."
+    }
+  ],
+  "scope": "Constructed fixed-priority and exact random-priority policies, no selected empirical allocation rule. Static unit demand and loss assumptions; current integrated simulator uses dynamic funded household requests and is unchanged."
+}

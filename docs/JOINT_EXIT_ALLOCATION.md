@@ -117,3 +117,8 @@ signed extrema, check larger randomized graphs and the maximum supported size,
 verify input/order invariance, reject malformed inputs/certificates, and
 reproduce the retained witnesses. No causal institutional effect, welfare
 ranking or evolutionary stability claim is made.
+
+[Explicit admission-policy comparison](JOINT_ADMISSION_POLICIES.md) applies
+fixed serial priority and an exact uniform random-order lottery to the same
+feasible graph. It shows why maximum feasible count and rule-produced departure
+count can differ, without changing simulator admission behavior.
