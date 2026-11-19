@@ -1,0 +1,823 @@
+{
+  "schema": "institutional-lab/joint-exit-examples/v1",
+  "cases": [
+    {
+      "name": "one_shared_slot",
+      "gain": 3,
+      "certificate": {
+        "schema": "institutional-lab/joint-exit-allocation/v1",
+        "residents": [
+          {
+            "id": "negative",
+            "loss": -10,
+            "destinations": [
+              "A"
+            ]
+          },
+          {
+            "id": "positive",
+            "loss": 5,
+            "destinations": [
+              "A"
+            ]
+          }
+        ],
+        "capacities": {
+          "A": 1
+        },
+        "nodes": [
+          [
+            "source"
+          ],
+          [
+            "resident",
+            "negative"
+          ],
+          [
+            "resident",
+            "positive"
+          ],
+          [
+            "destination",
+            "A"
+          ],
+          [
+            "sink"
+          ]
+        ],
+        "maximum_exit_count": 1,
+        "maximum_count_cut": {
+          "source_side": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "capacity": 1
+        },
+        "frontier": [
+          {
+            "count": 0,
+            "minimum": {
+              "count": 0,
+              "loss": 0,
+              "assignment": [],
+              "potentials": [
+                0,
+                -10,
+                0,
+                -10,
+                -10
+              ]
+            },
+            "maximum": {
+              "count": 0,
+              "loss": 0,
+              "assignment": [],
+              "potentials": [
+                0,
+                0,
+                -5,
+                -5,
+                -5
+              ]
+            }
+          },
+          {
+            "count": 1,
+            "minimum": {
+              "count": 1,
+              "loss": -10,
+              "assignment": [
+                {
+                  "resident": "negative",
+                  "destination": "A"
+                }
+              ],
+              "potentials": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "maximum": {
+              "count": 1,
+              "loss": 5,
+              "assignment": [
+                {
+                  "resident": "positive",
+                  "destination": "A"
+                }
+              ],
+              "potentials": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        ],
+        "scope": "Exact capacitated bipartite matching of supplied eligibility edges. Every resident uses at most one destination slot. Signed integer losses independent of destination; minimum/maximum over all assignments at each exact count. Maximum-cardinality admission is an extra behavioral rule, not implied by permission or work conservation. Edges, slots, incremental departure response and additive net losses are supplied assumptions, not inferred empirical facts."
+      },
+      "maximum_count_conclusion": "allocation_dependent_or_tied"
+    },
+    {
+      "name": "two_shared_slots",
+      "gain": 3,
+      "certificate": {
+        "schema": "institutional-lab/joint-exit-allocation/v1",
+        "residents": [
+          {
+            "id": "negative",
+            "loss": -10,
+            "destinations": [
+              "A"
+            ]
+          },
+          {
+            "id": "positive",
+            "loss": 5,
+            "destinations": [
+              "A"
+            ]
+          }
+        ],
+        "capacities": {
+          "A": 2
+        },
+        "nodes": [
+          [
+            "source"
+          ],
+          [
+            "resident",
+            "negative"
+          ],
+          [
+            "resident",
+            "positive"
+          ],
+          [
+            "destination",
+            "A"
+          ],
+          [
+            "sink"
+          ]
+        ],
+        "maximum_exit_count": 2,
+        "maximum_count_cut": {
+          "source_side": [
+            0
+          ],
+          "capacity": 2
+        },
+        "frontier": [
+          {
+            "count": 0,
+            "minimum": {
+              "count": 0,
+              "loss": 0,
+              "assignment": [],
+              "potentials": [
+                0,
+                -10,
+                0,
+                -10,
+                -10
+              ]
+            },
+            "maximum": {
+              "count": 0,
+              "loss": 0,
+              "assignment": [],
+              "potentials": [
+                0,
+                0,
+                -5,
+                -5,
+                -5
+              ]
+            }
+          },
+          {
+            "count": 1,
+            "minimum": {
+              "count": 1,
+              "loss": -10,
+              "assignment": [
+                {
+                  "resident": "negative",
+                  "destination": "A"
+                }
+              ],
+              "potentials": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "maximum": {
+              "count": 1,
+              "loss": 5,
+              "assignment": [
+                {
+                  "resident": "positive",
+                  "destination": "A"
+                }
+              ],
+              "potentials": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          {
+            "count": 2,
+            "minimum": {
+              "count": 2,
+              "loss": -5,
+              "assignment": [
+                {
+                  "resident": "negative",
+                  "destination": "A"
+                },
+                {
+                  "resident": "positive",
+                  "destination": "A"
+                }
+              ],
+              "potentials": [
+                -5,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "maximum": {
+              "count": 2,
+              "loss": -5,
+              "assignment": [
+                {
+                  "resident": "negative",
+                  "destination": "A"
+                },
+                {
+                  "resident": "positive",
+                  "destination": "A"
+                }
+              ],
+              "potentials": [
+                -10,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        ],
+        "scope": "Exact capacitated bipartite matching of supplied eligibility edges. Every resident uses at most one destination slot. Signed integer losses independent of destination; minimum/maximum over all assignments at each exact count. Maximum-cardinality admission is an extra behavioral rule, not implied by permission or work conservation. Edges, slots, incremental departure response and additive net losses are supplied assumptions, not inferred empirical facts."
+      },
+      "maximum_count_conclusion": "extraction_for_every_allocation"
+    },
+    {
+      "name": "bottleneck_not_total_capacity",
+      "gain": 6,
+      "certificate": {
+        "schema": "institutional-lab/joint-exit-allocation/v1",
+        "residents": [
+          {
+            "id": "one",
+            "loss": 4,
+            "destinations": [
+              "A"
+            ]
+          },
+          {
+            "id": "three",
+            "loss": 9,
+            "destinations": [
+              "A"
+            ]
+          },
+          {
+            "id": "two",
+            "loss": 7,
+            "destinations": [
+              "A"
+            ]
+          }
+        ],
+        "capacities": {
+          "A": 1,
+          "B": 2
+        },
+        "nodes": [
+          [
+            "source"
+          ],
+          [
+            "resident",
+            "one"
+          ],
+          [
+            "resident",
+            "three"
+          ],
+          [
+            "resident",
+            "two"
+          ],
+          [
+            "destination",
+            "A"
+          ],
+          [
+            "destination",
+            "B"
+          ],
+          [
+            "sink"
+          ]
+        ],
+        "maximum_exit_count": 1,
+        "maximum_count_cut": {
+          "source_side": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "capacity": 1
+        },
+        "frontier": [
+          {
+            "count": 0,
+            "minimum": {
+              "count": 0,
+              "loss": 0,
+              "assignment": [],
+              "potentials": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "maximum": {
+              "count": 0,
+              "loss": 0,
+              "assignment": [],
+              "potentials": [
+                0,
+                -4,
+                -9,
+                -7,
+                -9,
+                0,
+                -9
+              ]
+            }
+          },
+          {
+            "count": 1,
+            "minimum": {
+              "count": 1,
+              "loss": 4,
+              "assignment": [
+                {
+                  "resident": "one",
+                  "destination": "A"
+                }
+              ],
+              "potentials": [
+                -4,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "maximum": {
+              "count": 1,
+              "loss": 9,
+              "assignment": [
+                {
+                  "resident": "three",
+                  "destination": "A"
+                }
+              ],
+              "potentials": [
+                0,
+                -4,
+                -7,
+                -7,
+                -7,
+                0,
+                0
+              ]
+            }
+          }
+        ],
+        "scope": "Exact capacitated bipartite matching of supplied eligibility edges. Every resident uses at most one destination slot. Signed integer losses independent of destination; minimum/maximum over all assignments at each exact count. Maximum-cardinality admission is an extra behavioral rule, not implied by permission or work conservation. Edges, slots, incremental departure response and additive net losses are supplied assumptions, not inferred empirical facts."
+      },
+      "maximum_count_conclusion": "allocation_dependent_or_tied"
+    },
+    {
+      "name": "rerouting_needed",
+      "gain": 10,
+      "certificate": {
+        "schema": "institutional-lab/joint-exit-allocation/v1",
+        "residents": [
+          {
+            "id": "flexible",
+            "loss": 4,
+            "destinations": [
+              "A",
+              "B"
+            ]
+          },
+          {
+            "id": "restricted",
+            "loss": 7,
+            "destinations": [
+              "A"
+            ]
+          }
+        ],
+        "capacities": {
+          "A": 1,
+          "B": 1
+        },
+        "nodes": [
+          [
+            "source"
+          ],
+          [
+            "resident",
+            "flexible"
+          ],
+          [
+            "resident",
+            "restricted"
+          ],
+          [
+            "destination",
+            "A"
+          ],
+          [
+            "destination",
+            "B"
+          ],
+          [
+            "sink"
+          ]
+        ],
+        "maximum_exit_count": 2,
+        "maximum_count_cut": {
+          "source_side": [
+            0
+          ],
+          "capacity": 2
+        },
+        "frontier": [
+          {
+            "count": 0,
+            "minimum": {
+              "count": 0,
+              "loss": 0,
+              "assignment": [],
+              "potentials": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "maximum": {
+              "count": 0,
+              "loss": 0,
+              "assignment": [],
+              "potentials": [
+                0,
+                -4,
+                -7,
+                -7,
+                -4,
+                -7
+              ]
+            }
+          },
+          {
+            "count": 1,
+            "minimum": {
+              "count": 1,
+              "loss": 4,
+              "assignment": [
+                {
+                  "resident": "flexible",
+                  "destination": "A"
+                }
+              ],
+              "potentials": [
+                -4,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "maximum": {
+              "count": 1,
+              "loss": 7,
+              "assignment": [
+                {
+                  "resident": "restricted",
+                  "destination": "A"
+                }
+              ],
+              "potentials": [
+                0,
+                -4,
+                -4,
+                -4,
+                -4,
+                -4
+              ]
+            }
+          },
+          {
+            "count": 2,
+            "minimum": {
+              "count": 2,
+              "loss": 11,
+              "assignment": [
+                {
+                  "resident": "flexible",
+                  "destination": "B"
+                },
+                {
+                  "resident": "restricted",
+                  "destination": "A"
+                }
+              ],
+              "potentials": [
+                -7,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "maximum": {
+              "count": 2,
+              "loss": 11,
+              "assignment": [
+                {
+                  "resident": "flexible",
+                  "destination": "B"
+                },
+                {
+                  "resident": "restricted",
+                  "destination": "A"
+                }
+              ],
+              "potentials": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        ],
+        "scope": "Exact capacitated bipartite matching of supplied eligibility edges. Every resident uses at most one destination slot. Signed integer losses independent of destination; minimum/maximum over all assignments at each exact count. Maximum-cardinality admission is an extra behavioral rule, not implied by permission or work conservation. Edges, slots, incremental departure response and additive net losses are supplied assumptions, not inferred empirical facts."
+      },
+      "maximum_count_conclusion": "restraint_for_every_allocation"
+    },
+    {
+      "name": "guaranteed_at_max_count",
+      "gain": 10,
+      "certificate": {
+        "schema": "institutional-lab/joint-exit-allocation/v1",
+        "residents": [
+          {
+            "id": "one",
+            "loss": 4,
+            "destinations": [
+              "A",
+              "B"
+            ]
+          },
+          {
+            "id": "three",
+            "loss": 9,
+            "destinations": [
+              "B"
+            ]
+          },
+          {
+            "id": "two",
+            "loss": 7,
+            "destinations": [
+              "A"
+            ]
+          }
+        ],
+        "capacities": {
+          "A": 1,
+          "B": 1
+        },
+        "nodes": [
+          [
+            "source"
+          ],
+          [
+            "resident",
+            "one"
+          ],
+          [
+            "resident",
+            "three"
+          ],
+          [
+            "resident",
+            "two"
+          ],
+          [
+            "destination",
+            "A"
+          ],
+          [
+            "destination",
+            "B"
+          ],
+          [
+            "sink"
+          ]
+        ],
+        "maximum_exit_count": 2,
+        "maximum_count_cut": {
+          "source_side": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "capacity": 2
+        },
+        "frontier": [
+          {
+            "count": 0,
+            "minimum": {
+              "count": 0,
+              "loss": 0,
+              "assignment": [],
+              "potentials": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "maximum": {
+              "count": 0,
+              "loss": 0,
+              "assignment": [],
+              "potentials": [
+                0,
+                -4,
+                -9,
+                -7,
+                -7,
+                -9,
+                -9
+              ]
+            }
+          },
+          {
+            "count": 1,
+            "minimum": {
+              "count": 1,
+              "loss": 4,
+              "assignment": [
+                {
+                  "resident": "one",
+                  "destination": "A"
+                }
+              ],
+              "potentials": [
+                -4,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "maximum": {
+              "count": 1,
+              "loss": 9,
+              "assignment": [
+                {
+                  "resident": "three",
+                  "destination": "B"
+                }
+              ],
+              "potentials": [
+                0,
+                -4,
+                -7,
+                -7,
+                -7,
+                -7,
+                -7
+              ]
+            }
+          },
+          {
+            "count": 2,
+            "minimum": {
+              "count": 2,
+              "loss": 11,
+              "assignment": [
+                {
+                  "resident": "one",
+                  "destination": "B"
+                },
+                {
+                  "resident": "two",
+                  "destination": "A"
+                }
+              ],
+              "potentials": [
+                -7,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "maximum": {
+              "count": 2,
+              "loss": 16,
+              "assignment": [
+                {
+                  "resident": "three",
+                  "destination": "B"
+                },
+                {
+                  "resident": "two",
+                  "destination": "A"
+                }
+              ],
+              "potentials": [
+                0,
+                -4,
+                -4,
+                -4,
+                -4,
+                -4,
+                0
+              ]
+            }
+          }
+        ],
+        "scope": "Exact capacitated bipartite matching of supplied eligibility edges. Every resident uses at most one destination slot. Signed integer losses independent of destination; minimum/maximum over all assignments at each exact count. Maximum-cardinality admission is an extra behavioral rule, not implied by permission or work conservation. Edges, slots, incremental departure response and additive net losses are supplied assumptions, not inferred empirical facts."
+      },
+      "maximum_count_conclusion": "restraint_for_every_allocation"
+    }
+  ],
+  "scope": "Constructed identity/eligibility/capacity/signed-loss witnesses. Incentive classification assumes maximum-cardinality departure and baseline+gain-loss. No empirical population, causal effect, endogenous admission mechanism or Lean refinement claim."
+}

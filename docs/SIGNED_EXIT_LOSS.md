@@ -103,3 +103,8 @@ resident-level incremental losses and are not substituted into this theorem.
 Run `bash lean/check.sh` using the pinned Lean4.19.0 toolchain. The new library,
 audit and regressions are registered in the aggregate gate; the full repository
 check remains `make check`.
+
+[Joint admission certificates](JOINT_EXIT_ALLOCATION.md) supplies a bounded
+executable allocation layer with signed-loss extrema at each feasible exit
+count. It checks slot competition but does not infer an actual departure rule
+or establish a Lean refinement.
