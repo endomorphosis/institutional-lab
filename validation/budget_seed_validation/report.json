@@ -1,0 +1,3236 @@
+{
+  "schema": "institutional-lab/budget-seed-validation/v1",
+  "domain": "institutional-lab/budget-validation/v1",
+  "seeds": [
+    1794806321,
+    4084717763,
+    1001081584,
+    1263003083,
+    3726625468,
+    3895757110,
+    2645402374,
+    76135647
+  ],
+  "seed_rule": "SHA256 UTF-8 domain + colon + decimal index 0..7; first 8 hex digits unsigned.",
+  "ticks": 12,
+  "budget": 120,
+  "release_limit": 20,
+  "policies": [
+    "no_grant",
+    "readiness",
+    "lowest_private_stock"
+  ],
+  "cases": [
+    {
+      "seed": 1794806321,
+      "environment": "abundant",
+      "arms": {
+        "no_grant": {
+          "person_moves": 16,
+          "household_moves": 13,
+          "transport_food": 13,
+          "total_meals": 961,
+          "final_living": 39,
+          "initial_cohort_meals": 669,
+          "surviving_initial_people": 25,
+          "released": 0,
+          "unused_escrow": 0,
+          "release_schedule": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 25,
+            "dead_initial_people": 5,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 354,
+            "initial_cohort_meals": 669,
+            "meals_per_initial_person_tick_exact": "223/120",
+            "meals_per_observed_initial_person_tick_exact": "223/118",
+            "survivor_selected_meals": 581,
+            "meals_per_survivor_selected_person_tick_exact": "581/300",
+            "entrant_meals": 292,
+            "entrant_observed_person_ticks": 157,
+            "living_entrants": 14
+          },
+          "observation_sha256": "530eed924ad05e1badde7e174e7c78f1d11ff422eb99e71bae0dc33ab15c8abb",
+          "final_rng_sha256": "84c15491de495c309bfd2f7744b08ce90c831e0f1d92a4843d6009b42a42cdf5",
+          "journal_sha256": "ed059a73295d9bde59313225f073af77eef263e19d7c20775ec2321ed5b6393d"
+        },
+        "readiness": {
+          "person_moves": 30,
+          "household_moves": 21,
+          "transport_food": 21,
+          "total_meals": 1066,
+          "final_living": 46,
+          "initial_cohort_meals": 692,
+          "surviving_initial_people": 28,
+          "released": 120,
+          "unused_escrow": 0,
+          "release_schedule": [
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 28,
+            "dead_initial_people": 2,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 358,
+            "initial_cohort_meals": 692,
+            "meals_per_initial_person_tick_exact": "173/90",
+            "meals_per_observed_initial_person_tick_exact": "346/179",
+            "survivor_selected_meals": 657,
+            "meals_per_survivor_selected_person_tick_exact": "219/112",
+            "entrant_meals": 374,
+            "entrant_observed_person_ticks": 192,
+            "living_entrants": 18
+          },
+          "observation_sha256": "61123d403698abefa2d5aec3a09a1ab52548cfe634f9ec1f86f33b1ca2facfd2",
+          "final_rng_sha256": "a0eef2498d6040ace703f86b55a0118b18549035844227ea7d301e43629bedf1",
+          "journal_sha256": "2646163de90dce097077b5bdb218c9f3eff42c47a8d50b6a4bb6644ea1037be1"
+        },
+        "lowest_private_stock": {
+          "person_moves": 36,
+          "household_moves": 26,
+          "transport_food": 26,
+          "total_meals": 1076,
+          "final_living": 46,
+          "initial_cohort_meals": 692,
+          "surviving_initial_people": 27,
+          "released": 120,
+          "unused_escrow": 0,
+          "release_schedule": [
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 27,
+            "dead_initial_people": 3,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 360,
+            "initial_cohort_meals": 692,
+            "meals_per_initial_person_tick_exact": "173/90",
+            "meals_per_observed_initial_person_tick_exact": "173/90",
+            "survivor_selected_meals": 630,
+            "meals_per_survivor_selected_person_tick_exact": "35/18",
+            "entrant_meals": 384,
+            "entrant_observed_person_ticks": 199,
+            "living_entrants": 19
+          },
+          "observation_sha256": "7aa1a59d46b6d2798e313fdeac99b661bb2f464c604c274dbc8906772966bb85",
+          "final_rng_sha256": "fa0b29c4d92af7cf5b683965957996b1f0d684009dc9d3cecfd4588ccdd90151",
+          "journal_sha256": "5b7368cde91286afd6f69519ad5e1152946708da5f9276c2b67958dbbd25c107"
+        }
+      },
+      "common_initial_rng_sha256": "582b5e04bc1555edcf93cad773989168111456aacb9bd694fe37eec27e74c54e",
+      "full_readiness_pair_sha256": "adae0b290ba63a79f129a59b392c5d4344cb313fe0376b6a9783ab060e5ce33c",
+      "full_allocation_pair_sha256": "c28d2fa9a3a2804541c9a2d55ec57404b839bdd2e80380b924a694bc90667970",
+      "matched_active_release_schedule": true,
+      "deltas": {
+        "readiness_minus_no_grant": {
+          "person_moves": 14,
+          "household_moves": 8,
+          "transport_food": 8,
+          "total_meals": 105,
+          "final_living": 7,
+          "initial_cohort_meals": 23,
+          "surviving_initial_people": 3
+        },
+        "lowest_private_stock_minus_no_grant": {
+          "person_moves": 20,
+          "household_moves": 13,
+          "transport_food": 13,
+          "total_meals": 115,
+          "final_living": 7,
+          "initial_cohort_meals": 23,
+          "surviving_initial_people": 2
+        },
+        "lowest_private_stock_minus_readiness": {
+          "person_moves": 6,
+          "household_moves": 5,
+          "transport_food": 5,
+          "total_meals": 10,
+          "final_living": 0,
+          "initial_cohort_meals": 0,
+          "surviving_initial_people": -1
+        }
+      }
+    },
+    {
+      "seed": 4084717763,
+      "environment": "abundant",
+      "arms": {
+        "no_grant": {
+          "person_moves": 20,
+          "household_moves": 14,
+          "transport_food": 14,
+          "total_meals": 967,
+          "final_living": 38,
+          "initial_cohort_meals": 638,
+          "surviving_initial_people": 23,
+          "released": 0,
+          "unused_escrow": 0,
+          "release_schedule": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 23,
+            "dead_initial_people": 7,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 348,
+            "initial_cohort_meals": 638,
+            "meals_per_initial_person_tick_exact": "319/180",
+            "meals_per_observed_initial_person_tick_exact": "11/6",
+            "survivor_selected_meals": 537,
+            "meals_per_survivor_selected_person_tick_exact": "179/92",
+            "entrant_meals": 329,
+            "entrant_observed_person_ticks": 204,
+            "living_entrants": 15
+          },
+          "observation_sha256": "a9bcc9ff706cdc94ee0b21a6433b6b609be8350e5f3a8e6a4801c404a1c01093",
+          "final_rng_sha256": "03b7917e1903b540837a0d187511c1ad3e006cb0980d4fe100cc255ced973961",
+          "journal_sha256": "ed059a73295d9bde59313225f073af77eef263e19d7c20775ec2321ed5b6393d"
+        },
+        "readiness": {
+          "person_moves": 25,
+          "household_moves": 18,
+          "transport_food": 18,
+          "total_meals": 957,
+          "final_living": 35,
+          "initial_cohort_meals": 681,
+          "surviving_initial_people": 25,
+          "released": 120,
+          "unused_escrow": 0,
+          "release_schedule": [
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 25,
+            "dead_initial_people": 5,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 357,
+            "initial_cohort_meals": 681,
+            "meals_per_initial_person_tick_exact": "227/120",
+            "meals_per_observed_initial_person_tick_exact": "227/119",
+            "survivor_selected_meals": 593,
+            "meals_per_survivor_selected_person_tick_exact": "593/300",
+            "entrant_meals": 276,
+            "entrant_observed_person_ticks": 152,
+            "living_entrants": 10
+          },
+          "observation_sha256": "6169459a4efdafbbf5d11b54cad8875f972d248cb4be1e33f83bff81065900a2",
+          "final_rng_sha256": "ffc55a819fee45de89a34df24f2983121d0ba92e3ab66b1139311e8574e2a57e",
+          "journal_sha256": "c251fae19f3f559a5b6a5f0d1d0ea600e9ee5e3ba68f6fe5b4e27e4bea9b378f"
+        },
+        "lowest_private_stock": {
+          "person_moves": 25,
+          "household_moves": 18,
+          "transport_food": 18,
+          "total_meals": 971,
+          "final_living": 40,
+          "initial_cohort_meals": 683,
+          "surviving_initial_people": 26,
+          "released": 120,
+          "unused_escrow": 0,
+          "release_schedule": [
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 26,
+            "dead_initial_people": 4,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 357,
+            "initial_cohort_meals": 683,
+            "meals_per_initial_person_tick_exact": "683/360",
+            "meals_per_observed_initial_person_tick_exact": "683/357",
+            "survivor_selected_meals": 612,
+            "meals_per_survivor_selected_person_tick_exact": "51/26",
+            "entrant_meals": 288,
+            "entrant_observed_person_ticks": 153,
+            "living_entrants": 14
+          },
+          "observation_sha256": "1cc820a4747cd10ba2e063178f272b1002b4d4c2df61b27bf2dedd14696862b2",
+          "final_rng_sha256": "0124d2e3aa9d05c6cf9fd54a0727e72a3dbfc88bf9d73fdf5d663d156ae17837",
+          "journal_sha256": "f17ff65960b70ff54e7e12c402ef3c2cda9f88604de785e9f961e6e76420404e"
+        }
+      },
+      "common_initial_rng_sha256": "9af0872e277e36e2315136b0f64c247bea09b288df706de48c9f3c3384ab7221",
+      "full_readiness_pair_sha256": "6ae9ecea1baae706b98afa27609f56ea336a6b27342b635014addbbb983d216f",
+      "full_allocation_pair_sha256": "bdc8d74b3d3a9b88fb54a43e1664532301ffc7016f75b56a4f02efc43b9499ac",
+      "matched_active_release_schedule": true,
+      "deltas": {
+        "readiness_minus_no_grant": {
+          "person_moves": 5,
+          "household_moves": 4,
+          "transport_food": 4,
+          "total_meals": -10,
+          "final_living": -3,
+          "initial_cohort_meals": 43,
+          "surviving_initial_people": 2
+        },
+        "lowest_private_stock_minus_no_grant": {
+          "person_moves": 5,
+          "household_moves": 4,
+          "transport_food": 4,
+          "total_meals": 4,
+          "final_living": 2,
+          "initial_cohort_meals": 45,
+          "surviving_initial_people": 3
+        },
+        "lowest_private_stock_minus_readiness": {
+          "person_moves": 0,
+          "household_moves": 0,
+          "transport_food": 0,
+          "total_meals": 14,
+          "final_living": 5,
+          "initial_cohort_meals": 2,
+          "surviving_initial_people": 1
+        }
+      }
+    },
+    {
+      "seed": 1001081584,
+      "environment": "abundant",
+      "arms": {
+        "no_grant": {
+          "person_moves": 8,
+          "household_moves": 5,
+          "transport_food": 5,
+          "total_meals": 778,
+          "final_living": 17,
+          "initial_cohort_meals": 508,
+          "surviving_initial_people": 9,
+          "released": 0,
+          "unused_escrow": 0,
+          "release_schedule": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 9,
+            "dead_initial_people": 21,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 313,
+            "initial_cohort_meals": 508,
+            "meals_per_initial_person_tick_exact": "127/90",
+            "meals_per_observed_initial_person_tick_exact": "508/313",
+            "survivor_selected_meals": 198,
+            "meals_per_survivor_selected_person_tick_exact": "11/6",
+            "entrant_meals": 270,
+            "entrant_observed_person_ticks": 187,
+            "living_entrants": 8
+          },
+          "observation_sha256": "53287c18173c922773802008326f3fc6c1c15c0e50909b284e47a36658ca3368",
+          "final_rng_sha256": "d544cda219950aea3f40c417e4b47149d1f44f004a1282d64ef457bffea3b7b8",
+          "journal_sha256": "ed059a73295d9bde59313225f073af77eef263e19d7c20775ec2321ed5b6393d"
+        },
+        "readiness": {
+          "person_moves": 24,
+          "household_moves": 18,
+          "transport_food": 18,
+          "total_meals": 897,
+          "final_living": 35,
+          "initial_cohort_meals": 628,
+          "surviving_initial_people": 24,
+          "released": 120,
+          "unused_escrow": 0,
+          "release_schedule": [
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 24,
+            "dead_initial_people": 6,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 336,
+            "initial_cohort_meals": 628,
+            "meals_per_initial_person_tick_exact": "157/90",
+            "meals_per_observed_initial_person_tick_exact": "157/84",
+            "survivor_selected_meals": 560,
+            "meals_per_survivor_selected_person_tick_exact": "35/18",
+            "entrant_meals": 269,
+            "entrant_observed_person_ticks": 144,
+            "living_entrants": 11
+          },
+          "observation_sha256": "a71692a31b0e67f9fa6f08ba9d2ab571521eca406348fd51ccc3fb26cc9757f7",
+          "final_rng_sha256": "2d1338ea5fb66810442c38c741a36c90b6d2c2d7e5a4f30700226a32dfda387c",
+          "journal_sha256": "c7c0a98d61997a942da8f7b1dae47412e693a8af61ec5bb4b961021b45868791"
+        },
+        "lowest_private_stock": {
+          "person_moves": 24,
+          "household_moves": 18,
+          "transport_food": 18,
+          "total_meals": 986,
+          "final_living": 44,
+          "initial_cohort_meals": 644,
+          "surviving_initial_people": 26,
+          "released": 120,
+          "unused_escrow": 0,
+          "release_schedule": [
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 26,
+            "dead_initial_people": 4,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 330,
+            "initial_cohort_meals": 644,
+            "meals_per_initial_person_tick_exact": "161/90",
+            "meals_per_observed_initial_person_tick_exact": "322/165",
+            "survivor_selected_meals": 616,
+            "meals_per_survivor_selected_person_tick_exact": "77/39",
+            "entrant_meals": 342,
+            "entrant_observed_person_ticks": 174,
+            "living_entrants": 18
+          },
+          "observation_sha256": "334ee495173a1e1812c5387b25d9716d6e6e4cbd12e0ea8b54b38ac59cde158b",
+          "final_rng_sha256": "48f6f6f4e8c13a945ae156896a400a8f8097844201d9934495c978458bd21df5",
+          "journal_sha256": "bb675761d2c6fb23f49cfa7bdcfb38a4acb925e7316450d0a6c9ba4ed696bfd4"
+        }
+      },
+      "common_initial_rng_sha256": "830bbfe9abc4d2092ca9b6feefeab8870016e915de56306c605aae61a22a054c",
+      "full_readiness_pair_sha256": "83dacb6e0becab0ea9ec8500df5dc0883f6e23f4bc7a00e0ad9eee34fbd9a0ba",
+      "full_allocation_pair_sha256": "fa94679766973f2247aa06f34f7bd025ba1d2417a09156b8e0e2f488ea28cdd2",
+      "matched_active_release_schedule": true,
+      "deltas": {
+        "readiness_minus_no_grant": {
+          "person_moves": 16,
+          "household_moves": 13,
+          "transport_food": 13,
+          "total_meals": 119,
+          "final_living": 18,
+          "initial_cohort_meals": 120,
+          "surviving_initial_people": 15
+        },
+        "lowest_private_stock_minus_no_grant": {
+          "person_moves": 16,
+          "household_moves": 13,
+          "transport_food": 13,
+          "total_meals": 208,
+          "final_living": 27,
+          "initial_cohort_meals": 136,
+          "surviving_initial_people": 17
+        },
+        "lowest_private_stock_minus_readiness": {
+          "person_moves": 0,
+          "household_moves": 0,
+          "transport_food": 0,
+          "total_meals": 89,
+          "final_living": 9,
+          "initial_cohort_meals": 16,
+          "surviving_initial_people": 2
+        }
+      }
+    },
+    {
+      "seed": 1263003083,
+      "environment": "abundant",
+      "arms": {
+        "no_grant": {
+          "person_moves": 26,
+          "household_moves": 20,
+          "transport_food": 20,
+          "total_meals": 925,
+          "final_living": 34,
+          "initial_cohort_meals": 642,
+          "surviving_initial_people": 23,
+          "released": 0,
+          "unused_escrow": 0,
+          "release_schedule": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 23,
+            "dead_initial_people": 7,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 346,
+            "initial_cohort_meals": 642,
+            "meals_per_initial_person_tick_exact": "107/60",
+            "meals_per_observed_initial_person_tick_exact": "321/173",
+            "survivor_selected_meals": 541,
+            "meals_per_survivor_selected_person_tick_exact": "541/276",
+            "entrant_meals": 283,
+            "entrant_observed_person_ticks": 168,
+            "living_entrants": 11
+          },
+          "observation_sha256": "6a84c5e84355e518f69bd8099c0bacc6902200622bd428698a7a12232c161063",
+          "final_rng_sha256": "36b172e0a946f4524c5aefc689d98d69cbee8a28c31d9e4e5a436707cf53efb0",
+          "journal_sha256": "ed059a73295d9bde59313225f073af77eef263e19d7c20775ec2321ed5b6393d"
+        },
+        "readiness": {
+          "person_moves": 33,
+          "household_moves": 23,
+          "transport_food": 23,
+          "total_meals": 752,
+          "final_living": 24,
+          "initial_cohort_meals": 563,
+          "surviving_initial_people": 17,
+          "released": 120,
+          "unused_escrow": 0,
+          "release_schedule": [
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 17,
+            "dead_initial_people": 13,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 322,
+            "initial_cohort_meals": 563,
+            "meals_per_initial_person_tick_exact": "563/360",
+            "meals_per_observed_initial_person_tick_exact": "563/322",
+            "survivor_selected_meals": 386,
+            "meals_per_survivor_selected_person_tick_exact": "193/102",
+            "entrant_meals": 189,
+            "entrant_observed_person_ticks": 149,
+            "living_entrants": 7
+          },
+          "observation_sha256": "df56168dd61742ad5481081a5fbd6f00711f0f0452dcb06e731cd21fdc039de3",
+          "final_rng_sha256": "c270c925b6d54bbc6055c539216bb941ce3b1b9cd2f608f50d6cd782e3d108aa",
+          "journal_sha256": "4fdffff8fbabd067f262ae04d46cf816bc5e832cf6b0f8b4079905d4fefe023e"
+        },
+        "lowest_private_stock": {
+          "person_moves": 32,
+          "household_moves": 21,
+          "transport_food": 21,
+          "total_meals": 782,
+          "final_living": 23,
+          "initial_cohort_meals": 496,
+          "surviving_initial_people": 12,
+          "released": 120,
+          "unused_escrow": 0,
+          "release_schedule": [
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 12,
+            "dead_initial_people": 18,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 299,
+            "initial_cohort_meals": 496,
+            "meals_per_initial_person_tick_exact": "62/45",
+            "meals_per_observed_initial_person_tick_exact": "496/299",
+            "survivor_selected_meals": 262,
+            "meals_per_survivor_selected_person_tick_exact": "131/72",
+            "entrant_meals": 286,
+            "entrant_observed_person_ticks": 176,
+            "living_entrants": 11
+          },
+          "observation_sha256": "51d240a869a480a1c991b39259a8ed0903890b0119b2531391165797df88bc94",
+          "final_rng_sha256": "6e79dd73889e1ac2e841cc5f89157cd7cfb163f6a27588fc82e7aa6959273d53",
+          "journal_sha256": "b18eb047298444d8231dc0170636170dc34ff1294cf9e7dc637ff1ffd40994eb"
+        }
+      },
+      "common_initial_rng_sha256": "5070b377c065337de18a949b6edb43ef66960d9cddf6f4f37bef0670327dbce0",
+      "full_readiness_pair_sha256": "2226cfd30d21d88f0a3455d9c2f4f3a887d9a97a03761ee169a19b52b39490dd",
+      "full_allocation_pair_sha256": "6238d773ac05182645c2fd553ca6ce2d1cf62fe453009370ec3321f0cfea85fd",
+      "matched_active_release_schedule": true,
+      "deltas": {
+        "readiness_minus_no_grant": {
+          "person_moves": 7,
+          "household_moves": 3,
+          "transport_food": 3,
+          "total_meals": -173,
+          "final_living": -10,
+          "initial_cohort_meals": -79,
+          "surviving_initial_people": -6
+        },
+        "lowest_private_stock_minus_no_grant": {
+          "person_moves": 6,
+          "household_moves": 1,
+          "transport_food": 1,
+          "total_meals": -143,
+          "final_living": -11,
+          "initial_cohort_meals": -146,
+          "surviving_initial_people": -11
+        },
+        "lowest_private_stock_minus_readiness": {
+          "person_moves": -1,
+          "household_moves": -2,
+          "transport_food": -2,
+          "total_meals": 30,
+          "final_living": -1,
+          "initial_cohort_meals": -67,
+          "surviving_initial_people": -5
+        }
+      }
+    },
+    {
+      "seed": 3726625468,
+      "environment": "abundant",
+      "arms": {
+        "no_grant": {
+          "person_moves": 26,
+          "household_moves": 19,
+          "transport_food": 19,
+          "total_meals": 821,
+          "final_living": 28,
+          "initial_cohort_meals": 601,
+          "surviving_initial_people": 20,
+          "released": 0,
+          "unused_escrow": 0,
+          "release_schedule": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 20,
+            "dead_initial_people": 10,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 340,
+            "initial_cohort_meals": 601,
+            "meals_per_initial_person_tick_exact": "601/360",
+            "meals_per_observed_initial_person_tick_exact": "601/340",
+            "survivor_selected_meals": 453,
+            "meals_per_survivor_selected_person_tick_exact": "151/80",
+            "entrant_meals": 220,
+            "entrant_observed_person_ticks": 122,
+            "living_entrants": 8
+          },
+          "observation_sha256": "7dc6705d23abf75d779ada9e73a519d7916ab6a2b000307dd27e6574cee1df89",
+          "final_rng_sha256": "ee11c83f00dc385e08547224bba42c4306f429f9492ff0d34415d8e566f40b81",
+          "journal_sha256": "ed059a73295d9bde59313225f073af77eef263e19d7c20775ec2321ed5b6393d"
+        },
+        "readiness": {
+          "person_moves": 55,
+          "household_moves": 43,
+          "transport_food": 43,
+          "total_meals": 886,
+          "final_living": 27,
+          "initial_cohort_meals": 573,
+          "surviving_initial_people": 13,
+          "released": 120,
+          "unused_escrow": 0,
+          "release_schedule": [
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 13,
+            "dead_initial_people": 17,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 338,
+            "initial_cohort_meals": 573,
+            "meals_per_initial_person_tick_exact": "191/120",
+            "meals_per_observed_initial_person_tick_exact": "573/338",
+            "survivor_selected_meals": 289,
+            "meals_per_survivor_selected_person_tick_exact": "289/156",
+            "entrant_meals": 313,
+            "entrant_observed_person_ticks": 168,
+            "living_entrants": 14
+          },
+          "observation_sha256": "18b951dd9fc6d8e9e0db17f3d7c6d2ab06ddf778bdcfba2303d0d649aa35d48b",
+          "final_rng_sha256": "071bafc2e9b74bfef63616d3192dad31612d7ab0f37d1f060dd6a9cddd6571ce",
+          "journal_sha256": "a7943627e179a2a372bcde9eaace4f6e19d42bb2ff5e921c39ad43eda7fbea66"
+        },
+        "lowest_private_stock": {
+          "person_moves": 44,
+          "household_moves": 36,
+          "transport_food": 36,
+          "total_meals": 968,
+          "final_living": 38,
+          "initial_cohort_meals": 622,
+          "surviving_initial_people": 21,
+          "released": 120,
+          "unused_escrow": 0,
+          "release_schedule": [
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 21,
+            "dead_initial_people": 9,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 340,
+            "initial_cohort_meals": 622,
+            "meals_per_initial_person_tick_exact": "311/180",
+            "meals_per_observed_initial_person_tick_exact": "311/170",
+            "survivor_selected_meals": 482,
+            "meals_per_survivor_selected_person_tick_exact": "241/126",
+            "entrant_meals": 346,
+            "entrant_observed_person_ticks": 178,
+            "living_entrants": 17
+          },
+          "observation_sha256": "97fbc9759d7b23e78fb0853fcf4e1a0c9ec5906f2b27115138cbee9ab405e10a",
+          "final_rng_sha256": "4d75637c67248a426991c5d486116a5d52a4cb884ae6cf8c560a85b55c45dee9",
+          "journal_sha256": "a2119cb6739390f6ea8b49149bef391bff9bdb9cd9f76b05279c2ea726b02bae"
+        }
+      },
+      "common_initial_rng_sha256": "5c0ae0dd3e6c95bfee760f352bcd510976ee3b315a4d1f9cc7bdf555e5358c90",
+      "full_readiness_pair_sha256": "20f8f8caeb83143717353161840635faae8efd74836ed32bae84c26f979d9bf7",
+      "full_allocation_pair_sha256": "08b6e2efccc0857517dd103b3bdf86756d53703223b9c055a7835b37513b6318",
+      "matched_active_release_schedule": true,
+      "deltas": {
+        "readiness_minus_no_grant": {
+          "person_moves": 29,
+          "household_moves": 24,
+          "transport_food": 24,
+          "total_meals": 65,
+          "final_living": -1,
+          "initial_cohort_meals": -28,
+          "surviving_initial_people": -7
+        },
+        "lowest_private_stock_minus_no_grant": {
+          "person_moves": 18,
+          "household_moves": 17,
+          "transport_food": 17,
+          "total_meals": 147,
+          "final_living": 10,
+          "initial_cohort_meals": 21,
+          "surviving_initial_people": 1
+        },
+        "lowest_private_stock_minus_readiness": {
+          "person_moves": -11,
+          "household_moves": -7,
+          "transport_food": -7,
+          "total_meals": 82,
+          "final_living": 11,
+          "initial_cohort_meals": 49,
+          "surviving_initial_people": 8
+        }
+      }
+    },
+    {
+      "seed": 3895757110,
+      "environment": "abundant",
+      "arms": {
+        "no_grant": {
+          "person_moves": 14,
+          "household_moves": 9,
+          "transport_food": 9,
+          "total_meals": 717,
+          "final_living": 20,
+          "initial_cohort_meals": 447,
+          "surviving_initial_people": 8,
+          "released": 0,
+          "unused_escrow": 0,
+          "release_schedule": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 8,
+            "dead_initial_people": 22,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 286,
+            "initial_cohort_meals": 447,
+            "meals_per_initial_person_tick_exact": "149/120",
+            "meals_per_observed_initial_person_tick_exact": "447/286",
+            "survivor_selected_meals": 176,
+            "meals_per_survivor_selected_person_tick_exact": "11/6",
+            "entrant_meals": 270,
+            "entrant_observed_person_ticks": 209,
+            "living_entrants": 12
+          },
+          "observation_sha256": "aadb2fda89528d7b58b1609224ac1d37273c941472b8dcf48043b1a47c6a1599",
+          "final_rng_sha256": "a123181d61c0bb884a25f58a8cccebe7be1c0c7ede1f13218f665d9a5c551a06",
+          "journal_sha256": "ed059a73295d9bde59313225f073af77eef263e19d7c20775ec2321ed5b6393d"
+        },
+        "readiness": {
+          "person_moves": 39,
+          "household_moves": 26,
+          "transport_food": 26,
+          "total_meals": 867,
+          "final_living": 28,
+          "initial_cohort_meals": 599,
+          "surviving_initial_people": 20,
+          "released": 120,
+          "unused_escrow": 0,
+          "release_schedule": [
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 20,
+            "dead_initial_people": 10,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 344,
+            "initial_cohort_meals": 599,
+            "meals_per_initial_person_tick_exact": "599/360",
+            "meals_per_observed_initial_person_tick_exact": "599/344",
+            "survivor_selected_meals": 442,
+            "meals_per_survivor_selected_person_tick_exact": "221/120",
+            "entrant_meals": 268,
+            "entrant_observed_person_ticks": 182,
+            "living_entrants": 8
+          },
+          "observation_sha256": "df7619d807ef2133d4f0fcf8af531a9aff92e1fbd4e4891bc78b14a6d286dd0f",
+          "final_rng_sha256": "fccc7b7fccaa991c202d4f77243a9ca25a74aa6b0a235c40f24da3ea7fbca8fa",
+          "journal_sha256": "bf80ad964089e7b4edf3709665e2829c618eaf4bf28a7b6abefec848715ae49b"
+        },
+        "lowest_private_stock": {
+          "person_moves": 38,
+          "household_moves": 26,
+          "transport_food": 26,
+          "total_meals": 1089,
+          "final_living": 47,
+          "initial_cohort_meals": 651,
+          "surviving_initial_people": 24,
+          "released": 120,
+          "unused_escrow": 0,
+          "release_schedule": [
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 24,
+            "dead_initial_people": 6,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 347,
+            "initial_cohort_meals": 651,
+            "meals_per_initial_person_tick_exact": "217/120",
+            "meals_per_observed_initial_person_tick_exact": "651/347",
+            "survivor_selected_meals": 555,
+            "meals_per_survivor_selected_person_tick_exact": "185/96",
+            "entrant_meals": 438,
+            "entrant_observed_person_ticks": 232,
+            "living_entrants": 23
+          },
+          "observation_sha256": "349c1d9f5a11e5d622eb00f7b5dd4cd77e1ab22b62576e76859c0374765d3f77",
+          "final_rng_sha256": "e5899af7c79ddde205410dbf487cdad672574de78fb50953a4734ae0e5147961",
+          "journal_sha256": "95b872ad0bc66dbd943e029600b61cef04125acbafc2d9a036b3bebaf55775da"
+        }
+      },
+      "common_initial_rng_sha256": "6658a9a96b4d7f7bf43044e8fcb48d2d20568d7dccb7faec658d196fd6003961",
+      "full_readiness_pair_sha256": "8839720401fb886ff09b7a146dcec633cd7822228b238b96a46ce73bc559e6e3",
+      "full_allocation_pair_sha256": "6822575180845bfd82d93d7d83dd12ed7e054b573ce2773296c0f9b5556fb688",
+      "matched_active_release_schedule": true,
+      "deltas": {
+        "readiness_minus_no_grant": {
+          "person_moves": 25,
+          "household_moves": 17,
+          "transport_food": 17,
+          "total_meals": 150,
+          "final_living": 8,
+          "initial_cohort_meals": 152,
+          "surviving_initial_people": 12
+        },
+        "lowest_private_stock_minus_no_grant": {
+          "person_moves": 24,
+          "household_moves": 17,
+          "transport_food": 17,
+          "total_meals": 372,
+          "final_living": 27,
+          "initial_cohort_meals": 204,
+          "surviving_initial_people": 16
+        },
+        "lowest_private_stock_minus_readiness": {
+          "person_moves": -1,
+          "household_moves": 0,
+          "transport_food": 0,
+          "total_meals": 222,
+          "final_living": 19,
+          "initial_cohort_meals": 52,
+          "surviving_initial_people": 4
+        }
+      }
+    },
+    {
+      "seed": 2645402374,
+      "environment": "abundant",
+      "arms": {
+        "no_grant": {
+          "person_moves": 25,
+          "household_moves": 20,
+          "transport_food": 20,
+          "total_meals": 864,
+          "final_living": 27,
+          "initial_cohort_meals": 564,
+          "surviving_initial_people": 15,
+          "released": 0,
+          "unused_escrow": 0,
+          "release_schedule": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 15,
+            "dead_initial_people": 15,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 321,
+            "initial_cohort_meals": 564,
+            "meals_per_initial_person_tick_exact": "47/30",
+            "meals_per_observed_initial_person_tick_exact": "188/107",
+            "survivor_selected_meals": 345,
+            "meals_per_survivor_selected_person_tick_exact": "23/12",
+            "entrant_meals": 300,
+            "entrant_observed_person_ticks": 179,
+            "living_entrants": 12
+          },
+          "observation_sha256": "e555a5b866ec252b696d5ba6082722a2f654bb32e54dbdbf6563f0eabb80f0d6",
+          "final_rng_sha256": "07680ee6cf4f3ed349fd26723f401dc5b2858c3dee63c8d1597fb340c2e42e1f",
+          "journal_sha256": "ed059a73295d9bde59313225f073af77eef263e19d7c20775ec2321ed5b6393d"
+        },
+        "readiness": {
+          "person_moves": 40,
+          "household_moves": 27,
+          "transport_food": 27,
+          "total_meals": 958,
+          "final_living": 32,
+          "initial_cohort_meals": 612,
+          "surviving_initial_people": 20,
+          "released": 120,
+          "unused_escrow": 0,
+          "release_schedule": [
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 20,
+            "dead_initial_people": 10,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 338,
+            "initial_cohort_meals": 612,
+            "meals_per_initial_person_tick_exact": "17/10",
+            "meals_per_observed_initial_person_tick_exact": "306/169",
+            "survivor_selected_meals": 454,
+            "meals_per_survivor_selected_person_tick_exact": "227/120",
+            "entrant_meals": 346,
+            "entrant_observed_person_ticks": 197,
+            "living_entrants": 12
+          },
+          "observation_sha256": "84b4a711fca66a68288596f6ae1482afbf4f57a564e390df7c9a25c3d3743529",
+          "final_rng_sha256": "82faa821a35e81650175a50fc88c8fb398003f1c12806190943822271d3f6f64",
+          "journal_sha256": "fcb9e52f1eece99683e7cb23fbd53fc4e02d6bee008204ba310b17ecbf35602b"
+        },
+        "lowest_private_stock": {
+          "person_moves": 36,
+          "household_moves": 23,
+          "transport_food": 23,
+          "total_meals": 963,
+          "final_living": 31,
+          "initial_cohort_meals": 612,
+          "surviving_initial_people": 18,
+          "released": 120,
+          "unused_escrow": 0,
+          "release_schedule": [
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 18,
+            "dead_initial_people": 12,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 344,
+            "initial_cohort_meals": 612,
+            "meals_per_initial_person_tick_exact": "17/10",
+            "meals_per_observed_initial_person_tick_exact": "153/86",
+            "survivor_selected_meals": 410,
+            "meals_per_survivor_selected_person_tick_exact": "205/108",
+            "entrant_meals": 351,
+            "entrant_observed_person_ticks": 203,
+            "living_entrants": 13
+          },
+          "observation_sha256": "463721af915d10404a13f083da21a5381c8710d88499f3f9fda2ea2e351d6f57",
+          "final_rng_sha256": "5a896e032365f902b95b56bfb6ff5046aff3733477b07c369f29e8cf7d0bd738",
+          "journal_sha256": "5782b9a20a67cad51b56a80aa20763273aada8eed94dd632ddf06913c652fa03"
+        }
+      },
+      "common_initial_rng_sha256": "c1dbe2525063fd581fe551036ba995438fcc11cb3713c5d76df86de73784a163",
+      "full_readiness_pair_sha256": "7f4e8d4cc9dc182d2673e1d7fe6538942c759214a65fbe92d86758be5a76513a",
+      "full_allocation_pair_sha256": "d18d320acdabb0d0f64028caf58cc87d7f1de3cbb17baf6833d5c3e130d94296",
+      "matched_active_release_schedule": true,
+      "deltas": {
+        "readiness_minus_no_grant": {
+          "person_moves": 15,
+          "household_moves": 7,
+          "transport_food": 7,
+          "total_meals": 94,
+          "final_living": 5,
+          "initial_cohort_meals": 48,
+          "surviving_initial_people": 5
+        },
+        "lowest_private_stock_minus_no_grant": {
+          "person_moves": 11,
+          "household_moves": 3,
+          "transport_food": 3,
+          "total_meals": 99,
+          "final_living": 4,
+          "initial_cohort_meals": 48,
+          "surviving_initial_people": 3
+        },
+        "lowest_private_stock_minus_readiness": {
+          "person_moves": -4,
+          "household_moves": -4,
+          "transport_food": -4,
+          "total_meals": 5,
+          "final_living": -1,
+          "initial_cohort_meals": 0,
+          "surviving_initial_people": -2
+        }
+      }
+    },
+    {
+      "seed": 76135647,
+      "environment": "abundant",
+      "arms": {
+        "no_grant": {
+          "person_moves": 20,
+          "household_moves": 15,
+          "transport_food": 15,
+          "total_meals": 1004,
+          "final_living": 40,
+          "initial_cohort_meals": 682,
+          "surviving_initial_people": 27,
+          "released": 0,
+          "unused_escrow": 0,
+          "release_schedule": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 27,
+            "dead_initial_people": 3,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 355,
+            "initial_cohort_meals": 682,
+            "meals_per_initial_person_tick_exact": "341/180",
+            "meals_per_observed_initial_person_tick_exact": "682/355",
+            "survivor_selected_meals": 634,
+            "meals_per_survivor_selected_person_tick_exact": "317/162",
+            "entrant_meals": 322,
+            "entrant_observed_person_ticks": 172,
+            "living_entrants": 13
+          },
+          "observation_sha256": "3c3a1c05759726d93dcdfbf4a95cf92f2444a481ef336ec183ca56bc132d05d0",
+          "final_rng_sha256": "18669af48860db08ab1a0cf7e0d0c664d34254c184e496425306bfa620b1db5a",
+          "journal_sha256": "ed059a73295d9bde59313225f073af77eef263e19d7c20775ec2321ed5b6393d"
+        },
+        "readiness": {
+          "person_moves": 31,
+          "household_moves": 24,
+          "transport_food": 24,
+          "total_meals": 866,
+          "final_living": 32,
+          "initial_cohort_meals": 626,
+          "surviving_initial_people": 22,
+          "released": 120,
+          "unused_escrow": 0,
+          "release_schedule": [
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 22,
+            "dead_initial_people": 8,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 358,
+            "initial_cohort_meals": 626,
+            "meals_per_initial_person_tick_exact": "313/180",
+            "meals_per_observed_initial_person_tick_exact": "313/179",
+            "survivor_selected_meals": 479,
+            "meals_per_survivor_selected_person_tick_exact": "479/264",
+            "entrant_meals": 240,
+            "entrant_observed_person_ticks": 148,
+            "living_entrants": 10
+          },
+          "observation_sha256": "f5c608dcc2e459b151a4b9708119c907e11cda1e5806f07c09d48b2fd0b4ee9f",
+          "final_rng_sha256": "f73d544299251b7a31087c0704b4e32e28819c0ce0f3979eda06c940bf3d598b",
+          "journal_sha256": "5c55fec5e6a4ab30f26a48877325cff07570c7fe61e43a613efd5ec87f690128"
+        },
+        "lowest_private_stock": {
+          "person_moves": 41,
+          "household_moves": 32,
+          "transport_food": 32,
+          "total_meals": 984,
+          "final_living": 42,
+          "initial_cohort_meals": 678,
+          "surviving_initial_people": 27,
+          "released": 120,
+          "unused_escrow": 0,
+          "release_schedule": [
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 27,
+            "dead_initial_people": 3,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 349,
+            "initial_cohort_meals": 678,
+            "meals_per_initial_person_tick_exact": "113/60",
+            "meals_per_observed_initial_person_tick_exact": "678/349",
+            "survivor_selected_meals": 636,
+            "meals_per_survivor_selected_person_tick_exact": "53/27",
+            "entrant_meals": 306,
+            "entrant_observed_person_ticks": 154,
+            "living_entrants": 15
+          },
+          "observation_sha256": "8e8fa602069a355658cfbd8078a330e77e2c389ef292ae460b75ac0c8880541d",
+          "final_rng_sha256": "b1d5735d5031f9958700ac5c08e07bc01901fcea1984ce4584d6285a1bf9874f",
+          "journal_sha256": "b53f135989791949536acbb8459c10bda445bf063881413533024ce7b58312f7"
+        }
+      },
+      "common_initial_rng_sha256": "513550c9bdef834c70c5c0300dccb197fdd06ab36312cf497301de1a0327b725",
+      "full_readiness_pair_sha256": "1c76a73f7823d3b2e522b6a7786b76eeb40275686cf3acd86d58b87d557b6a6b",
+      "full_allocation_pair_sha256": "3c73a526baeea960233de9ec8c76264b7dd1e4da94b18278f0ad0b8fbcd326ce",
+      "matched_active_release_schedule": true,
+      "deltas": {
+        "readiness_minus_no_grant": {
+          "person_moves": 11,
+          "household_moves": 9,
+          "transport_food": 9,
+          "total_meals": -138,
+          "final_living": -8,
+          "initial_cohort_meals": -56,
+          "surviving_initial_people": -5
+        },
+        "lowest_private_stock_minus_no_grant": {
+          "person_moves": 21,
+          "household_moves": 17,
+          "transport_food": 17,
+          "total_meals": -20,
+          "final_living": 2,
+          "initial_cohort_meals": -4,
+          "surviving_initial_people": 0
+        },
+        "lowest_private_stock_minus_readiness": {
+          "person_moves": 10,
+          "household_moves": 8,
+          "transport_food": 8,
+          "total_meals": 118,
+          "final_living": 10,
+          "initial_cohort_meals": 52,
+          "surviving_initial_people": 5
+        }
+      }
+    },
+    {
+      "seed": 1794806321,
+      "environment": "constrained",
+      "arms": {
+        "no_grant": {
+          "person_moves": 16,
+          "household_moves": 13,
+          "transport_food": 13,
+          "total_meals": 543,
+          "final_living": 3,
+          "initial_cohort_meals": 379,
+          "surviving_initial_people": 0,
+          "released": 0,
+          "unused_escrow": 0,
+          "release_schedule": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 0,
+            "dead_initial_people": 30,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 273,
+            "initial_cohort_meals": 379,
+            "meals_per_initial_person_tick_exact": "379/360",
+            "meals_per_observed_initial_person_tick_exact": "379/273",
+            "survivor_selected_meals": 0,
+            "meals_per_survivor_selected_person_tick_exact": null,
+            "entrant_meals": 164,
+            "entrant_observed_person_ticks": 125,
+            "living_entrants": 3
+          },
+          "observation_sha256": "fc73f1f9eb196f5ef84ecaeab35de1a074969c11b49cdfc21ef98ac5d44d69e0",
+          "final_rng_sha256": "a67a4f9af5ed58f0111cc52ddb7afe8344d3438d52f893915d024285716f9d0a",
+          "journal_sha256": "ed059a73295d9bde59313225f073af77eef263e19d7c20775ec2321ed5b6393d"
+        },
+        "readiness": {
+          "person_moves": 30,
+          "household_moves": 21,
+          "transport_food": 21,
+          "total_meals": 567,
+          "final_living": 4,
+          "initial_cohort_meals": 410,
+          "surviving_initial_people": 2,
+          "released": 120,
+          "unused_escrow": 0,
+          "release_schedule": [
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 2,
+            "dead_initial_people": 28,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 289,
+            "initial_cohort_meals": 410,
+            "meals_per_initial_person_tick_exact": "41/36",
+            "meals_per_observed_initial_person_tick_exact": "410/289",
+            "survivor_selected_meals": 41,
+            "meals_per_survivor_selected_person_tick_exact": "41/24",
+            "entrant_meals": 157,
+            "entrant_observed_person_ticks": 126,
+            "living_entrants": 2
+          },
+          "observation_sha256": "457f8f15dfa153c6e89b393bb169949dd26e2e153e55decd8519005ecc77dac5",
+          "final_rng_sha256": "d38e694f1eefb85564031dde08692718b6b62ad6303b226c162712afccee1b7a",
+          "journal_sha256": "71188129a41d3a8efc7f39d7b0fefd882c2e806562be5ed49729a6c76d6f45d2"
+        },
+        "lowest_private_stock": {
+          "person_moves": 31,
+          "household_moves": 23,
+          "transport_food": 23,
+          "total_meals": 542,
+          "final_living": 0,
+          "initial_cohort_meals": 393,
+          "surviving_initial_people": 0,
+          "released": 120,
+          "unused_escrow": 0,
+          "release_schedule": [
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 0,
+            "dead_initial_people": 30,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 276,
+            "initial_cohort_meals": 393,
+            "meals_per_initial_person_tick_exact": "131/120",
+            "meals_per_observed_initial_person_tick_exact": "131/92",
+            "survivor_selected_meals": 0,
+            "meals_per_survivor_selected_person_tick_exact": null,
+            "entrant_meals": 149,
+            "entrant_observed_person_ticks": 127,
+            "living_entrants": 0
+          },
+          "observation_sha256": "f317b64b62c2850831d1bf87c3a95b18c54b971abb20840a809e0c2484063a65",
+          "final_rng_sha256": "b5a023ad0d98f76eb76518bdb91191f7ce63a285bd667ac6b1eb92f64f5bee01",
+          "journal_sha256": "7f520b83d1ab09dcafbdd3031ae750fb251b9f5dc9f79c258cd973e8ab3c1fc6"
+        }
+      },
+      "common_initial_rng_sha256": "582b5e04bc1555edcf93cad773989168111456aacb9bd694fe37eec27e74c54e",
+      "full_readiness_pair_sha256": "c7997d2d7ed40fcb016e6b82b15a54005daa375e57b6853515b5b5b295cbad19",
+      "full_allocation_pair_sha256": "17ed55b1b699a0f3d7d970a17cb63b6396435179d1a4cd09ac448302b7502869",
+      "matched_active_release_schedule": true,
+      "deltas": {
+        "readiness_minus_no_grant": {
+          "person_moves": 14,
+          "household_moves": 8,
+          "transport_food": 8,
+          "total_meals": 24,
+          "final_living": 1,
+          "initial_cohort_meals": 31,
+          "surviving_initial_people": 2
+        },
+        "lowest_private_stock_minus_no_grant": {
+          "person_moves": 15,
+          "household_moves": 10,
+          "transport_food": 10,
+          "total_meals": -1,
+          "final_living": -3,
+          "initial_cohort_meals": 14,
+          "surviving_initial_people": 0
+        },
+        "lowest_private_stock_minus_readiness": {
+          "person_moves": 1,
+          "household_moves": 2,
+          "transport_food": 2,
+          "total_meals": -25,
+          "final_living": -4,
+          "initial_cohort_meals": -17,
+          "surviving_initial_people": -2
+        }
+      }
+    },
+    {
+      "seed": 4084717763,
+      "environment": "constrained",
+      "arms": {
+        "no_grant": {
+          "person_moves": 20,
+          "household_moves": 14,
+          "transport_food": 14,
+          "total_meals": 483,
+          "final_living": 1,
+          "initial_cohort_meals": 354,
+          "surviving_initial_people": 1,
+          "released": 0,
+          "unused_escrow": 0,
+          "release_schedule": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 1,
+            "dead_initial_people": 29,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 264,
+            "initial_cohort_meals": 354,
+            "meals_per_initial_person_tick_exact": "59/60",
+            "meals_per_observed_initial_person_tick_exact": "59/44",
+            "survivor_selected_meals": 20,
+            "meals_per_survivor_selected_person_tick_exact": "5/3",
+            "entrant_meals": 129,
+            "entrant_observed_person_ticks": 123,
+            "living_entrants": 0
+          },
+          "observation_sha256": "ae1a6c69891b1576468aa7d4b2559502db1ce8ab1724a68981e6baae00e0c6d7",
+          "final_rng_sha256": "51dc3d64e1429239af28e80dc73ac8cc93291d1203366dca1c8c6fbd7cc71fd5",
+          "journal_sha256": "ed059a73295d9bde59313225f073af77eef263e19d7c20775ec2321ed5b6393d"
+        },
+        "readiness": {
+          "person_moves": 25,
+          "household_moves": 18,
+          "transport_food": 18,
+          "total_meals": 536,
+          "final_living": 0,
+          "initial_cohort_meals": 404,
+          "surviving_initial_people": 0,
+          "released": 120,
+          "unused_escrow": 0,
+          "release_schedule": [
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 0,
+            "dead_initial_people": 30,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 291,
+            "initial_cohort_meals": 404,
+            "meals_per_initial_person_tick_exact": "101/90",
+            "meals_per_observed_initial_person_tick_exact": "404/291",
+            "survivor_selected_meals": 0,
+            "meals_per_survivor_selected_person_tick_exact": null,
+            "entrant_meals": 132,
+            "entrant_observed_person_ticks": 108,
+            "living_entrants": 0
+          },
+          "observation_sha256": "02c1b6000bec1e77ece82fa9b046f0731f09ff3eac40cdd2bb2ed2ce707d1c53",
+          "final_rng_sha256": "458f038d2fca3b8384f01337d5cdf9c4b7e557bbf0550368070326fb464692eb",
+          "journal_sha256": "9a62ad77870c049af5a863092342aa5796ba5a3d8d2a27c12e4710a0e971707e"
+        },
+        "lowest_private_stock": {
+          "person_moves": 24,
+          "household_moves": 17,
+          "transport_food": 17,
+          "total_meals": 573,
+          "final_living": 3,
+          "initial_cohort_meals": 427,
+          "surviving_initial_people": 3,
+          "released": 120,
+          "unused_escrow": 0,
+          "release_schedule": [
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 3,
+            "dead_initial_people": 27,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 292,
+            "initial_cohort_meals": 427,
+            "meals_per_initial_person_tick_exact": "427/360",
+            "meals_per_observed_initial_person_tick_exact": "427/292",
+            "survivor_selected_meals": 63,
+            "meals_per_survivor_selected_person_tick_exact": "7/4",
+            "entrant_meals": 146,
+            "entrant_observed_person_ticks": 112,
+            "living_entrants": 0
+          },
+          "observation_sha256": "24964d8b08650278164647dbe21c770fbdbc05910b5d1f8ad9bee3cc42129c34",
+          "final_rng_sha256": "be0e17d4717f58ec34af824b4255b5260f8827ee14027905d2a25d0a27432f41",
+          "journal_sha256": "1b895c51f0cafcca07f5cd15cd415f07d6bc50181862b0f8fbdd9811b859ffe7"
+        }
+      },
+      "common_initial_rng_sha256": "9af0872e277e36e2315136b0f64c247bea09b288df706de48c9f3c3384ab7221",
+      "full_readiness_pair_sha256": "2f47a65107760ea5fc7266076e3cbbffa0e2556f14c3af64c43be736eddc9655",
+      "full_allocation_pair_sha256": "14e3239dc4a5480c41b3d0e31b44725079c670351fc417181e88925f4c2c8680",
+      "matched_active_release_schedule": true,
+      "deltas": {
+        "readiness_minus_no_grant": {
+          "person_moves": 5,
+          "household_moves": 4,
+          "transport_food": 4,
+          "total_meals": 53,
+          "final_living": -1,
+          "initial_cohort_meals": 50,
+          "surviving_initial_people": -1
+        },
+        "lowest_private_stock_minus_no_grant": {
+          "person_moves": 4,
+          "household_moves": 3,
+          "transport_food": 3,
+          "total_meals": 90,
+          "final_living": 2,
+          "initial_cohort_meals": 73,
+          "surviving_initial_people": 2
+        },
+        "lowest_private_stock_minus_readiness": {
+          "person_moves": -1,
+          "household_moves": -1,
+          "transport_food": -1,
+          "total_meals": 37,
+          "final_living": 3,
+          "initial_cohort_meals": 23,
+          "surviving_initial_people": 3
+        }
+      }
+    },
+    {
+      "seed": 1001081584,
+      "environment": "constrained",
+      "arms": {
+        "no_grant": {
+          "person_moves": 8,
+          "household_moves": 5,
+          "transport_food": 5,
+          "total_meals": 523,
+          "final_living": 1,
+          "initial_cohort_meals": 352,
+          "surviving_initial_people": 0,
+          "released": 0,
+          "unused_escrow": 0,
+          "release_schedule": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 0,
+            "dead_initial_people": 30,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 259,
+            "initial_cohort_meals": 352,
+            "meals_per_initial_person_tick_exact": "44/45",
+            "meals_per_observed_initial_person_tick_exact": "352/259",
+            "survivor_selected_meals": 0,
+            "meals_per_survivor_selected_person_tick_exact": null,
+            "entrant_meals": 171,
+            "entrant_observed_person_ticks": 166,
+            "living_entrants": 1
+          },
+          "observation_sha256": "a5194a7b5e092184e4fc01164e8c66f53c060ab83aae19da783b43a97d84a7ef",
+          "final_rng_sha256": "be0e4c0ad4f05046e655c712e23afda23963ae8e07f3398914d8dee210a828a8",
+          "journal_sha256": "ed059a73295d9bde59313225f073af77eef263e19d7c20775ec2321ed5b6393d"
+        },
+        "readiness": {
+          "person_moves": 30,
+          "household_moves": 22,
+          "transport_food": 22,
+          "total_meals": 550,
+          "final_living": 2,
+          "initial_cohort_meals": 435,
+          "surviving_initial_people": 2,
+          "released": 120,
+          "unused_escrow": 0,
+          "release_schedule": [
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 2,
+            "dead_initial_people": 28,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 303,
+            "initial_cohort_meals": 435,
+            "meals_per_initial_person_tick_exact": "29/24",
+            "meals_per_observed_initial_person_tick_exact": "145/101",
+            "survivor_selected_meals": 40,
+            "meals_per_survivor_selected_person_tick_exact": "5/3",
+            "entrant_meals": 115,
+            "entrant_observed_person_ticks": 95,
+            "living_entrants": 0
+          },
+          "observation_sha256": "c7f3fba4b2d557c66b04060514afa02786cb1fa20a4957d70e8807815ddf6732",
+          "final_rng_sha256": "6772e263096bb84b19793d86b409cf676731495747439cbbab57fca814e165a3",
+          "journal_sha256": "ae7b05893bfd3967f704a59bc48ccd9d477f3a2e201cf737d54057a2af237c51"
+        },
+        "lowest_private_stock": {
+          "person_moves": 35,
+          "household_moves": 27,
+          "transport_food": 27,
+          "total_meals": 529,
+          "final_living": 0,
+          "initial_cohort_meals": 386,
+          "surviving_initial_people": 0,
+          "released": 120,
+          "unused_escrow": 0,
+          "release_schedule": [
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 0,
+            "dead_initial_people": 30,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 272,
+            "initial_cohort_meals": 386,
+            "meals_per_initial_person_tick_exact": "193/180",
+            "meals_per_observed_initial_person_tick_exact": "193/136",
+            "survivor_selected_meals": 0,
+            "meals_per_survivor_selected_person_tick_exact": null,
+            "entrant_meals": 143,
+            "entrant_observed_person_ticks": 130,
+            "living_entrants": 0
+          },
+          "observation_sha256": "d7012439f39623bc8934c62e1390e5364be526520f89bbc8c1318c9ca36403a5",
+          "final_rng_sha256": "0fcfa84cea872a1bd7daaff79b67297e129c892a813c7feba27e2c520b765bf5",
+          "journal_sha256": "475957ba96e18cf527479435b4a3c856e25aa8b75cb61887b35d331b9b4d7c82"
+        }
+      },
+      "common_initial_rng_sha256": "830bbfe9abc4d2092ca9b6feefeab8870016e915de56306c605aae61a22a054c",
+      "full_readiness_pair_sha256": "da8f8076e84b7593eefd2f77a34259a05e2a876e4db0747bb1fe5f59a802d13c",
+      "full_allocation_pair_sha256": "f9fc645b372176d876d9451faaf68f0c0f40b60a1bcb63a1c803dfae4e216b9c",
+      "matched_active_release_schedule": true,
+      "deltas": {
+        "readiness_minus_no_grant": {
+          "person_moves": 22,
+          "household_moves": 17,
+          "transport_food": 17,
+          "total_meals": 27,
+          "final_living": 1,
+          "initial_cohort_meals": 83,
+          "surviving_initial_people": 2
+        },
+        "lowest_private_stock_minus_no_grant": {
+          "person_moves": 27,
+          "household_moves": 22,
+          "transport_food": 22,
+          "total_meals": 6,
+          "final_living": -1,
+          "initial_cohort_meals": 34,
+          "surviving_initial_people": 0
+        },
+        "lowest_private_stock_minus_readiness": {
+          "person_moves": 5,
+          "household_moves": 5,
+          "transport_food": 5,
+          "total_meals": -21,
+          "final_living": -2,
+          "initial_cohort_meals": -49,
+          "surviving_initial_people": -2
+        }
+      }
+    },
+    {
+      "seed": 1263003083,
+      "environment": "constrained",
+      "arms": {
+        "no_grant": {
+          "person_moves": 26,
+          "household_moves": 20,
+          "transport_food": 20,
+          "total_meals": 476,
+          "final_living": 2,
+          "initial_cohort_meals": 367,
+          "surviving_initial_people": 2,
+          "released": 0,
+          "unused_escrow": 0,
+          "release_schedule": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 2,
+            "dead_initial_people": 28,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 265,
+            "initial_cohort_meals": 367,
+            "meals_per_initial_person_tick_exact": "367/360",
+            "meals_per_observed_initial_person_tick_exact": "367/265",
+            "survivor_selected_meals": 45,
+            "meals_per_survivor_selected_person_tick_exact": "15/8",
+            "entrant_meals": 109,
+            "entrant_observed_person_ticks": 112,
+            "living_entrants": 0
+          },
+          "observation_sha256": "50196cb7e54ea3229eae97b4d7c08d371fbcb5815f5f04290a6e6061421e424a",
+          "final_rng_sha256": "46ed99c64c01ec976fbb85bfb84f2d1390e3895f8740ddacba3529da93a0db50",
+          "journal_sha256": "ed059a73295d9bde59313225f073af77eef263e19d7c20775ec2321ed5b6393d"
+        },
+        "readiness": {
+          "person_moves": 31,
+          "household_moves": 21,
+          "transport_food": 21,
+          "total_meals": 534,
+          "final_living": 1,
+          "initial_cohort_meals": 398,
+          "surviving_initial_people": 1,
+          "released": 120,
+          "unused_escrow": 0,
+          "release_schedule": [
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 1,
+            "dead_initial_people": 29,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 285,
+            "initial_cohort_meals": 398,
+            "meals_per_initial_person_tick_exact": "199/180",
+            "meals_per_observed_initial_person_tick_exact": "398/285",
+            "survivor_selected_meals": 21,
+            "meals_per_survivor_selected_person_tick_exact": "7/4",
+            "entrant_meals": 136,
+            "entrant_observed_person_ticks": 128,
+            "living_entrants": 0
+          },
+          "observation_sha256": "9556e2478df54b1ef0f4c8cbe811e6db19fe102b7fbd89eb788eda7b9ce13e38",
+          "final_rng_sha256": "f401f8294777fd9eada7b7eb0f6404bceca9796c87ae75cb4da351b0032a1f95",
+          "journal_sha256": "514441ca4dcc8a42e51afe0229855902f980320a317d3b1798056aa80fa61352"
+        },
+        "lowest_private_stock": {
+          "person_moves": 32,
+          "household_moves": 21,
+          "transport_food": 21,
+          "total_meals": 545,
+          "final_living": 2,
+          "initial_cohort_meals": 393,
+          "surviving_initial_people": 1,
+          "released": 120,
+          "unused_escrow": 0,
+          "release_schedule": [
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 1,
+            "dead_initial_people": 29,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 280,
+            "initial_cohort_meals": 393,
+            "meals_per_initial_person_tick_exact": "131/120",
+            "meals_per_observed_initial_person_tick_exact": "393/280",
+            "survivor_selected_meals": 18,
+            "meals_per_survivor_selected_person_tick_exact": "3/2",
+            "entrant_meals": 152,
+            "entrant_observed_person_ticks": 127,
+            "living_entrants": 1
+          },
+          "observation_sha256": "f47a55440bacb64e8760e056f526c0aaa1bfa3d423973f57a3c8933e14e38b8f",
+          "final_rng_sha256": "af5f884869624601f387804604e58f7822df71bf01956a8328f7fdd67140bf75",
+          "journal_sha256": "7af0b2dc90c47494a109244c6eb9c66a36db897de9ccf6d06be1d98f0782de5e"
+        }
+      },
+      "common_initial_rng_sha256": "5070b377c065337de18a949b6edb43ef66960d9cddf6f4f37bef0670327dbce0",
+      "full_readiness_pair_sha256": "2dd48061adb146e8424963d53f01cdc4cc3d45715dba87f50eb67bd8b1913201",
+      "full_allocation_pair_sha256": "909d772a7444fdb838e1bf4e4122ba87ec5930fef3403c24ac6848e336380d6e",
+      "matched_active_release_schedule": true,
+      "deltas": {
+        "readiness_minus_no_grant": {
+          "person_moves": 5,
+          "household_moves": 1,
+          "transport_food": 1,
+          "total_meals": 58,
+          "final_living": -1,
+          "initial_cohort_meals": 31,
+          "surviving_initial_people": -1
+        },
+        "lowest_private_stock_minus_no_grant": {
+          "person_moves": 6,
+          "household_moves": 1,
+          "transport_food": 1,
+          "total_meals": 69,
+          "final_living": 0,
+          "initial_cohort_meals": 26,
+          "surviving_initial_people": -1
+        },
+        "lowest_private_stock_minus_readiness": {
+          "person_moves": 1,
+          "household_moves": 0,
+          "transport_food": 0,
+          "total_meals": 11,
+          "final_living": 1,
+          "initial_cohort_meals": -5,
+          "surviving_initial_people": 0
+        }
+      }
+    },
+    {
+      "seed": 3726625468,
+      "environment": "constrained",
+      "arms": {
+        "no_grant": {
+          "person_moves": 26,
+          "household_moves": 19,
+          "transport_food": 19,
+          "total_meals": 449,
+          "final_living": 0,
+          "initial_cohort_meals": 349,
+          "surviving_initial_people": 0,
+          "released": 0,
+          "unused_escrow": 0,
+          "release_schedule": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 0,
+            "dead_initial_people": 30,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 260,
+            "initial_cohort_meals": 349,
+            "meals_per_initial_person_tick_exact": "349/360",
+            "meals_per_observed_initial_person_tick_exact": "349/260",
+            "survivor_selected_meals": 0,
+            "meals_per_survivor_selected_person_tick_exact": null,
+            "entrant_meals": 100,
+            "entrant_observed_person_ticks": 88,
+            "living_entrants": 0
+          },
+          "observation_sha256": "991ac8e035f5d7378a18d64fd954b34ecb3ce0df3289ddd0c9caaadee2bb5ce2",
+          "final_rng_sha256": "b7ac19d15267e3d19c6909cf78579f2d1f76398b83fad4a9f22c4f0e08962cac",
+          "journal_sha256": "ed059a73295d9bde59313225f073af77eef263e19d7c20775ec2321ed5b6393d"
+        },
+        "readiness": {
+          "person_moves": 33,
+          "household_moves": 23,
+          "transport_food": 23,
+          "total_meals": 505,
+          "final_living": 1,
+          "initial_cohort_meals": 383,
+          "surviving_initial_people": 1,
+          "released": 120,
+          "unused_escrow": 0,
+          "release_schedule": [
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 1,
+            "dead_initial_people": 29,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 269,
+            "initial_cohort_meals": 383,
+            "meals_per_initial_person_tick_exact": "383/360",
+            "meals_per_observed_initial_person_tick_exact": "383/269",
+            "survivor_selected_meals": 23,
+            "meals_per_survivor_selected_person_tick_exact": "23/12",
+            "entrant_meals": 122,
+            "entrant_observed_person_ticks": 105,
+            "living_entrants": 0
+          },
+          "observation_sha256": "f7da270297673ec77853fbd369322df880a5c023ccb1b64eaef4060092ddae67",
+          "final_rng_sha256": "2c0a865d1fae289820f9d95c9d8557a338bfba71662691d55d3565f0481d74cc",
+          "journal_sha256": "aa3bcf4f728aba2477f12624a17923e7e7bd971ace0930675d127759d5230884"
+        },
+        "lowest_private_stock": {
+          "person_moves": 44,
+          "household_moves": 35,
+          "transport_food": 35,
+          "total_meals": 548,
+          "final_living": 1,
+          "initial_cohort_meals": 401,
+          "surviving_initial_people": 1,
+          "released": 120,
+          "unused_escrow": 0,
+          "release_schedule": [
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 1,
+            "dead_initial_people": 29,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 282,
+            "initial_cohort_meals": 401,
+            "meals_per_initial_person_tick_exact": "401/360",
+            "meals_per_observed_initial_person_tick_exact": "401/282",
+            "survivor_selected_meals": 16,
+            "meals_per_survivor_selected_person_tick_exact": "4/3",
+            "entrant_meals": 147,
+            "entrant_observed_person_ticks": 121,
+            "living_entrants": 0
+          },
+          "observation_sha256": "f75d10e7379f921cfac5777a98968f553b8e2ba1d3ff45c535d9b9f45520a5c3",
+          "final_rng_sha256": "adccde559d399dac03afa190f767c545ebd36f31d7a82079b1246b3b5f38be0c",
+          "journal_sha256": "4b6a4ff6ded596a1797276e916d485bbb192b6b6aa558a687502b5831cd5a42b"
+        }
+      },
+      "common_initial_rng_sha256": "5c0ae0dd3e6c95bfee760f352bcd510976ee3b315a4d1f9cc7bdf555e5358c90",
+      "full_readiness_pair_sha256": "18cb5bbdfdf1137647cdf17aee57d2f4a93a2ac1cbfea5700d447ceb497617d7",
+      "full_allocation_pair_sha256": "7e879ee3c7ecabe505c6f53a662e80fe57f1b35c06687992931a87510ff05803",
+      "matched_active_release_schedule": true,
+      "deltas": {
+        "readiness_minus_no_grant": {
+          "person_moves": 7,
+          "household_moves": 4,
+          "transport_food": 4,
+          "total_meals": 56,
+          "final_living": 1,
+          "initial_cohort_meals": 34,
+          "surviving_initial_people": 1
+        },
+        "lowest_private_stock_minus_no_grant": {
+          "person_moves": 18,
+          "household_moves": 16,
+          "transport_food": 16,
+          "total_meals": 99,
+          "final_living": 1,
+          "initial_cohort_meals": 52,
+          "surviving_initial_people": 1
+        },
+        "lowest_private_stock_minus_readiness": {
+          "person_moves": 11,
+          "household_moves": 12,
+          "transport_food": 12,
+          "total_meals": 43,
+          "final_living": 0,
+          "initial_cohort_meals": 18,
+          "surviving_initial_people": 0
+        }
+      }
+    },
+    {
+      "seed": 3895757110,
+      "environment": "constrained",
+      "arms": {
+        "no_grant": {
+          "person_moves": 14,
+          "household_moves": 9,
+          "transport_food": 9,
+          "total_meals": 601,
+          "final_living": 7,
+          "initial_cohort_meals": 387,
+          "surviving_initial_people": 2,
+          "released": 0,
+          "unused_escrow": 0,
+          "release_schedule": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 2,
+            "dead_initial_people": 28,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 273,
+            "initial_cohort_meals": 387,
+            "meals_per_initial_person_tick_exact": "43/40",
+            "meals_per_observed_initial_person_tick_exact": "129/91",
+            "survivor_selected_meals": 46,
+            "meals_per_survivor_selected_person_tick_exact": "23/12",
+            "entrant_meals": 214,
+            "entrant_observed_person_ticks": 177,
+            "living_entrants": 5
+          },
+          "observation_sha256": "590fb3d1121ece48d4d3cdbe36ac5daf8d662d7699ce8c10a628ef398ee371ab",
+          "final_rng_sha256": "27fda147c2c1cd75add4c0530185a58ad6aa0e3a2c6a51293981e235ec7c46c2",
+          "journal_sha256": "ed059a73295d9bde59313225f073af77eef263e19d7c20775ec2321ed5b6393d"
+        },
+        "readiness": {
+          "person_moves": 39,
+          "household_moves": 26,
+          "transport_food": 26,
+          "total_meals": 560,
+          "final_living": 2,
+          "initial_cohort_meals": 399,
+          "surviving_initial_people": 2,
+          "released": 120,
+          "unused_escrow": 0,
+          "release_schedule": [
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 2,
+            "dead_initial_people": 28,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 291,
+            "initial_cohort_meals": 399,
+            "meals_per_initial_person_tick_exact": "133/120",
+            "meals_per_observed_initial_person_tick_exact": "133/97",
+            "survivor_selected_meals": 34,
+            "meals_per_survivor_selected_person_tick_exact": "17/12",
+            "entrant_meals": 161,
+            "entrant_observed_person_ticks": 154,
+            "living_entrants": 0
+          },
+          "observation_sha256": "b18852bc9198cdcfdeed52aa0c788930f6978c1555c1fc3dcfc72bfb19aff345",
+          "final_rng_sha256": "1b91f4ab10c73dc1e3cba8471e4c542dfd036d6218ad98b1a63387e2029e79b6",
+          "journal_sha256": "ff917151810c691a254ca21eb9a660894ef911acf8de98239e68a61a6d7a817b"
+        },
+        "lowest_private_stock": {
+          "person_moves": 38,
+          "household_moves": 26,
+          "transport_food": 26,
+          "total_meals": 591,
+          "final_living": 3,
+          "initial_cohort_meals": 418,
+          "surviving_initial_people": 3,
+          "released": 120,
+          "unused_escrow": 0,
+          "release_schedule": [
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 3,
+            "dead_initial_people": 27,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 279,
+            "initial_cohort_meals": 418,
+            "meals_per_initial_person_tick_exact": "209/180",
+            "meals_per_observed_initial_person_tick_exact": "418/279",
+            "survivor_selected_meals": 67,
+            "meals_per_survivor_selected_person_tick_exact": "67/36",
+            "entrant_meals": 173,
+            "entrant_observed_person_ticks": 157,
+            "living_entrants": 0
+          },
+          "observation_sha256": "3d21f8fd0d401452e78bedbe69873326e20381a6b65a511618dc218a64a5781d",
+          "final_rng_sha256": "4cadde55c8bca09ee513df0dee7b4f9b9b3436d7f2bbd4114489118ab2101c1f",
+          "journal_sha256": "46edf0ab0b43b6f38fc9c62383600cb8ad12ec5cc453ddfeca9dc4a889d61cad"
+        }
+      },
+      "common_initial_rng_sha256": "6658a9a96b4d7f7bf43044e8fcb48d2d20568d7dccb7faec658d196fd6003961",
+      "full_readiness_pair_sha256": "d11a5242f8ed75cbebae3bca8baf779ce6ca9001715050462ccf05546b01abce",
+      "full_allocation_pair_sha256": "219b608710b7caa3cb32c8ccb925b82f54a59318e40fd6afcacbdd7a92f57ca2",
+      "matched_active_release_schedule": true,
+      "deltas": {
+        "readiness_minus_no_grant": {
+          "person_moves": 25,
+          "household_moves": 17,
+          "transport_food": 17,
+          "total_meals": -41,
+          "final_living": -5,
+          "initial_cohort_meals": 12,
+          "surviving_initial_people": 0
+        },
+        "lowest_private_stock_minus_no_grant": {
+          "person_moves": 24,
+          "household_moves": 17,
+          "transport_food": 17,
+          "total_meals": -10,
+          "final_living": -4,
+          "initial_cohort_meals": 31,
+          "surviving_initial_people": 1
+        },
+        "lowest_private_stock_minus_readiness": {
+          "person_moves": -1,
+          "household_moves": 0,
+          "transport_food": 0,
+          "total_meals": 31,
+          "final_living": 1,
+          "initial_cohort_meals": 19,
+          "surviving_initial_people": 1
+        }
+      }
+    },
+    {
+      "seed": 2645402374,
+      "environment": "constrained",
+      "arms": {
+        "no_grant": {
+          "person_moves": 27,
+          "household_moves": 21,
+          "transport_food": 21,
+          "total_meals": 471,
+          "final_living": 0,
+          "initial_cohort_meals": 351,
+          "surviving_initial_people": 0,
+          "released": 0,
+          "unused_escrow": 0,
+          "release_schedule": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 0,
+            "dead_initial_people": 30,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 259,
+            "initial_cohort_meals": 351,
+            "meals_per_initial_person_tick_exact": "39/40",
+            "meals_per_observed_initial_person_tick_exact": "351/259",
+            "survivor_selected_meals": 0,
+            "meals_per_survivor_selected_person_tick_exact": null,
+            "entrant_meals": 120,
+            "entrant_observed_person_ticks": 119,
+            "living_entrants": 0
+          },
+          "observation_sha256": "02ea7b0051937446f52c393631c60bd623bf4c199d1e7801be3bda27ee430ba5",
+          "final_rng_sha256": "2b3bd7aad2f296f2b4eb6fb3055458a6139375a2a6d39304fd36cfa6c534a5f8",
+          "journal_sha256": "ed059a73295d9bde59313225f073af77eef263e19d7c20775ec2321ed5b6393d"
+        },
+        "readiness": {
+          "person_moves": 38,
+          "household_moves": 27,
+          "transport_food": 27,
+          "total_meals": 595,
+          "final_living": 8,
+          "initial_cohort_meals": 439,
+          "surviving_initial_people": 6,
+          "released": 120,
+          "unused_escrow": 0,
+          "release_schedule": [
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 6,
+            "dead_initial_people": 24,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 286,
+            "initial_cohort_meals": 439,
+            "meals_per_initial_person_tick_exact": "439/360",
+            "meals_per_observed_initial_person_tick_exact": "439/286",
+            "survivor_selected_meals": 135,
+            "meals_per_survivor_selected_person_tick_exact": "15/8",
+            "entrant_meals": 156,
+            "entrant_observed_person_ticks": 133,
+            "living_entrants": 2
+          },
+          "observation_sha256": "a52b10fb9fbff43268dfe085e5bab102b7b94baea1552815a6bc64939822586e",
+          "final_rng_sha256": "ae66557cd48952992a01049d6e3e1d23d43dd72e375628519d75e4288ab2af0c",
+          "journal_sha256": "8782b1ed95b3b5967d29f4ceb599dd7b995b6f054b3ceda3e9d31b99f66d0636"
+        },
+        "lowest_private_stock": {
+          "person_moves": 37,
+          "household_moves": 24,
+          "transport_food": 24,
+          "total_meals": 566,
+          "final_living": 0,
+          "initial_cohort_meals": 391,
+          "surviving_initial_people": 0,
+          "released": 120,
+          "unused_escrow": 0,
+          "release_schedule": [
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 0,
+            "dead_initial_people": 30,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 272,
+            "initial_cohort_meals": 391,
+            "meals_per_initial_person_tick_exact": "391/360",
+            "meals_per_observed_initial_person_tick_exact": "23/16",
+            "survivor_selected_meals": 0,
+            "meals_per_survivor_selected_person_tick_exact": null,
+            "entrant_meals": 175,
+            "entrant_observed_person_ticks": 141,
+            "living_entrants": 0
+          },
+          "observation_sha256": "0ba2dd52e3655e3463f9433c872d5c07e34df274e395bbce9e9164751178f0bd",
+          "final_rng_sha256": "e0712105e7a987e6aea51edfc54fcd5d1c1d76a428223b954f13d9dc54946093",
+          "journal_sha256": "d116a647f9b198b085e8f3e6367287bbc128b526a1b0992cb944b9cfd3332742"
+        }
+      },
+      "common_initial_rng_sha256": "c1dbe2525063fd581fe551036ba995438fcc11cb3713c5d76df86de73784a163",
+      "full_readiness_pair_sha256": "c1acf25cfcc56509777c53296b877fa288e57c118bfdc3f5931f897cd0930d7c",
+      "full_allocation_pair_sha256": "de14a1eff18a5ae845630f03155227a84dfcaab4747310a1232e94351c2ba96a",
+      "matched_active_release_schedule": true,
+      "deltas": {
+        "readiness_minus_no_grant": {
+          "person_moves": 11,
+          "household_moves": 6,
+          "transport_food": 6,
+          "total_meals": 124,
+          "final_living": 8,
+          "initial_cohort_meals": 88,
+          "surviving_initial_people": 6
+        },
+        "lowest_private_stock_minus_no_grant": {
+          "person_moves": 10,
+          "household_moves": 3,
+          "transport_food": 3,
+          "total_meals": 95,
+          "final_living": 0,
+          "initial_cohort_meals": 40,
+          "surviving_initial_people": 0
+        },
+        "lowest_private_stock_minus_readiness": {
+          "person_moves": -1,
+          "household_moves": -3,
+          "transport_food": -3,
+          "total_meals": -29,
+          "final_living": -8,
+          "initial_cohort_meals": -48,
+          "surviving_initial_people": -6
+        }
+      }
+    },
+    {
+      "seed": 76135647,
+      "environment": "constrained",
+      "arms": {
+        "no_grant": {
+          "person_moves": 20,
+          "household_moves": 15,
+          "transport_food": 15,
+          "total_meals": 522,
+          "final_living": 7,
+          "initial_cohort_meals": 374,
+          "surviving_initial_people": 4,
+          "released": 0,
+          "unused_escrow": 0,
+          "release_schedule": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 4,
+            "dead_initial_people": 26,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 267,
+            "initial_cohort_meals": 374,
+            "meals_per_initial_person_tick_exact": "187/180",
+            "meals_per_observed_initial_person_tick_exact": "374/267",
+            "survivor_selected_meals": 78,
+            "meals_per_survivor_selected_person_tick_exact": "13/8",
+            "entrant_meals": 148,
+            "entrant_observed_person_ticks": 115,
+            "living_entrants": 3
+          },
+          "observation_sha256": "8bc456c629f6b7e53bdc415ff15aabe4472c48f4f9bca8b86541953d3ab7393c",
+          "final_rng_sha256": "c384d0991cd8554d24dead7623f2000bbbe4aad5804420e8e12444243290d3cc",
+          "journal_sha256": "ed059a73295d9bde59313225f073af77eef263e19d7c20775ec2321ed5b6393d"
+        },
+        "readiness": {
+          "person_moves": 31,
+          "household_moves": 24,
+          "transport_food": 24,
+          "total_meals": 530,
+          "final_living": 1,
+          "initial_cohort_meals": 411,
+          "surviving_initial_people": 1,
+          "released": 120,
+          "unused_escrow": 0,
+          "release_schedule": [
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 1,
+            "dead_initial_people": 29,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 291,
+            "initial_cohort_meals": 411,
+            "meals_per_initial_person_tick_exact": "137/120",
+            "meals_per_observed_initial_person_tick_exact": "137/97",
+            "survivor_selected_meals": 21,
+            "meals_per_survivor_selected_person_tick_exact": "7/4",
+            "entrant_meals": 119,
+            "entrant_observed_person_ticks": 99,
+            "living_entrants": 0
+          },
+          "observation_sha256": "fb2af557b97d0a38c0051146ccc1eb3a595065522aded9de3fb38ff13bf1ce8f",
+          "final_rng_sha256": "bd558b137e638be00c34ea749d3ff20feb5a88b69c07045d9f3252881bed67ad",
+          "journal_sha256": "d3b5392fd76df72bbc1c90e27140f2a1e2f0ba618a4f79286b9a3b6c91b9461a"
+        },
+        "lowest_private_stock": {
+          "person_moves": 39,
+          "household_moves": 31,
+          "transport_food": 31,
+          "total_meals": 525,
+          "final_living": 0,
+          "initial_cohort_meals": 398,
+          "surviving_initial_people": 0,
+          "released": 120,
+          "unused_escrow": 0,
+          "release_schedule": [
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "cohort": {
+            "initial_people": 30,
+            "surviving_initial_people": 0,
+            "dead_initial_people": 30,
+            "initial_person_ticks": 360,
+            "observed_initial_person_ticks": 275,
+            "initial_cohort_meals": 398,
+            "meals_per_initial_person_tick_exact": "199/180",
+            "meals_per_observed_initial_person_tick_exact": "398/275",
+            "survivor_selected_meals": 0,
+            "meals_per_survivor_selected_person_tick_exact": null,
+            "entrant_meals": 127,
+            "entrant_observed_person_ticks": 110,
+            "living_entrants": 0
+          },
+          "observation_sha256": "70c12c496b068977e5843c2767bfefa96d2665a0dadc3842fc086be2315114c8",
+          "final_rng_sha256": "82c006e9705a64f767b4eb5613d1a773116fc131c286d720252731b7ad6e4062",
+          "journal_sha256": "a8050c89bc75688bb17d65c34fb372f9e29da78c4cdd54605eefea20faf1903f"
+        }
+      },
+      "common_initial_rng_sha256": "513550c9bdef834c70c5c0300dccb197fdd06ab36312cf497301de1a0327b725",
+      "full_readiness_pair_sha256": "c6a4f5cad48340f17b24d38d7189b7b2d70a6dd0b0a3894a37b411b2718e4d08",
+      "full_allocation_pair_sha256": "4e6be2d5fcbe9c729017c9448e6c989d4076f2cb44a022c040ae6786cf9bed07",
+      "matched_active_release_schedule": true,
+      "deltas": {
+        "readiness_minus_no_grant": {
+          "person_moves": 11,
+          "household_moves": 9,
+          "transport_food": 9,
+          "total_meals": 8,
+          "final_living": -6,
+          "initial_cohort_meals": 37,
+          "surviving_initial_people": -3
+        },
+        "lowest_private_stock_minus_no_grant": {
+          "person_moves": 19,
+          "household_moves": 16,
+          "transport_food": 16,
+          "total_meals": 3,
+          "final_living": -7,
+          "initial_cohort_meals": 24,
+          "surviving_initial_people": -4
+        },
+        "lowest_private_stock_minus_readiness": {
+          "person_moves": 8,
+          "household_moves": 7,
+          "transport_food": 7,
+          "total_meals": -5,
+          "final_living": -1,
+          "initial_cohort_meals": -13,
+          "surviving_initial_people": -1
+        }
+      }
+    }
+  ],
+  "summaries": {
+    "abundant": {
+      "readiness_minus_no_grant": {
+        "person_moves": {
+          "negative": 0,
+          "zero": 0,
+          "positive": 8,
+          "total": 122,
+          "minimum": 5,
+          "maximum": 29,
+          "mean": {
+            "numerator": 61,
+            "denominator": 4
+          }
+        },
+        "household_moves": {
+          "negative": 0,
+          "zero": 0,
+          "positive": 8,
+          "total": 85,
+          "minimum": 3,
+          "maximum": 24,
+          "mean": {
+            "numerator": 85,
+            "denominator": 8
+          }
+        },
+        "transport_food": {
+          "negative": 0,
+          "zero": 0,
+          "positive": 8,
+          "total": 85,
+          "minimum": 3,
+          "maximum": 24,
+          "mean": {
+            "numerator": 85,
+            "denominator": 8
+          }
+        },
+        "total_meals": {
+          "negative": 3,
+          "zero": 0,
+          "positive": 5,
+          "total": 212,
+          "minimum": -173,
+          "maximum": 150,
+          "mean": {
+            "numerator": 53,
+            "denominator": 2
+          }
+        },
+        "final_living": {
+          "negative": 4,
+          "zero": 0,
+          "positive": 4,
+          "total": 16,
+          "minimum": -10,
+          "maximum": 18,
+          "mean": {
+            "numerator": 2,
+            "denominator": 1
+          }
+        },
+        "initial_cohort_meals": {
+          "negative": 3,
+          "zero": 0,
+          "positive": 5,
+          "total": 223,
+          "minimum": -79,
+          "maximum": 152,
+          "mean": {
+            "numerator": 223,
+            "denominator": 8
+          }
+        },
+        "surviving_initial_people": {
+          "negative": 3,
+          "zero": 0,
+          "positive": 5,
+          "total": 19,
+          "minimum": -7,
+          "maximum": 15,
+          "mean": {
+            "numerator": 19,
+            "denominator": 8
+          }
+        }
+      },
+      "lowest_private_stock_minus_no_grant": {
+        "person_moves": {
+          "negative": 0,
+          "zero": 0,
+          "positive": 8,
+          "total": 121,
+          "minimum": 5,
+          "maximum": 24,
+          "mean": {
+            "numerator": 121,
+            "denominator": 8
+          }
+        },
+        "household_moves": {
+          "negative": 0,
+          "zero": 0,
+          "positive": 8,
+          "total": 85,
+          "minimum": 1,
+          "maximum": 17,
+          "mean": {
+            "numerator": 85,
+            "denominator": 8
+          }
+        },
+        "transport_food": {
+          "negative": 0,
+          "zero": 0,
+          "positive": 8,
+          "total": 85,
+          "minimum": 1,
+          "maximum": 17,
+          "mean": {
+            "numerator": 85,
+            "denominator": 8
+          }
+        },
+        "total_meals": {
+          "negative": 2,
+          "zero": 0,
+          "positive": 6,
+          "total": 782,
+          "minimum": -143,
+          "maximum": 372,
+          "mean": {
+            "numerator": 391,
+            "denominator": 4
+          }
+        },
+        "final_living": {
+          "negative": 1,
+          "zero": 0,
+          "positive": 7,
+          "total": 68,
+          "minimum": -11,
+          "maximum": 27,
+          "mean": {
+            "numerator": 17,
+            "denominator": 2
+          }
+        },
+        "initial_cohort_meals": {
+          "negative": 2,
+          "zero": 0,
+          "positive": 6,
+          "total": 327,
+          "minimum": -146,
+          "maximum": 204,
+          "mean": {
+            "numerator": 327,
+            "denominator": 8
+          }
+        },
+        "surviving_initial_people": {
+          "negative": 1,
+          "zero": 1,
+          "positive": 6,
+          "total": 31,
+          "minimum": -11,
+          "maximum": 17,
+          "mean": {
+            "numerator": 31,
+            "denominator": 8
+          }
+        }
+      },
+      "lowest_private_stock_minus_readiness": {
+        "person_moves": {
+          "negative": 4,
+          "zero": 2,
+          "positive": 2,
+          "total": -1,
+          "minimum": -11,
+          "maximum": 10,
+          "mean": {
+            "numerator": -1,
+            "denominator": 8
+          }
+        },
+        "household_moves": {
+          "negative": 3,
+          "zero": 3,
+          "positive": 2,
+          "total": 0,
+          "minimum": -7,
+          "maximum": 8,
+          "mean": {
+            "numerator": 0,
+            "denominator": 1
+          }
+        },
+        "transport_food": {
+          "negative": 3,
+          "zero": 3,
+          "positive": 2,
+          "total": 0,
+          "minimum": -7,
+          "maximum": 8,
+          "mean": {
+            "numerator": 0,
+            "denominator": 1
+          }
+        },
+        "total_meals": {
+          "negative": 0,
+          "zero": 0,
+          "positive": 8,
+          "total": 570,
+          "minimum": 5,
+          "maximum": 222,
+          "mean": {
+            "numerator": 285,
+            "denominator": 4
+          }
+        },
+        "final_living": {
+          "negative": 2,
+          "zero": 1,
+          "positive": 5,
+          "total": 52,
+          "minimum": -1,
+          "maximum": 19,
+          "mean": {
+            "numerator": 13,
+            "denominator": 2
+          }
+        },
+        "initial_cohort_meals": {
+          "negative": 1,
+          "zero": 2,
+          "positive": 5,
+          "total": 104,
+          "minimum": -67,
+          "maximum": 52,
+          "mean": {
+            "numerator": 13,
+            "denominator": 1
+          }
+        },
+        "surviving_initial_people": {
+          "negative": 3,
+          "zero": 0,
+          "positive": 5,
+          "total": 12,
+          "minimum": -5,
+          "maximum": 8,
+          "mean": {
+            "numerator": 3,
+            "denominator": 2
+          }
+        }
+      }
+    },
+    "constrained": {
+      "readiness_minus_no_grant": {
+        "person_moves": {
+          "negative": 0,
+          "zero": 0,
+          "positive": 8,
+          "total": 100,
+          "minimum": 5,
+          "maximum": 25,
+          "mean": {
+            "numerator": 25,
+            "denominator": 2
+          }
+        },
+        "household_moves": {
+          "negative": 0,
+          "zero": 0,
+          "positive": 8,
+          "total": 66,
+          "minimum": 1,
+          "maximum": 17,
+          "mean": {
+            "numerator": 33,
+            "denominator": 4
+          }
+        },
+        "transport_food": {
+          "negative": 0,
+          "zero": 0,
+          "positive": 8,
+          "total": 66,
+          "minimum": 1,
+          "maximum": 17,
+          "mean": {
+            "numerator": 33,
+            "denominator": 4
+          }
+        },
+        "total_meals": {
+          "negative": 1,
+          "zero": 0,
+          "positive": 7,
+          "total": 309,
+          "minimum": -41,
+          "maximum": 124,
+          "mean": {
+            "numerator": 309,
+            "denominator": 8
+          }
+        },
+        "final_living": {
+          "negative": 4,
+          "zero": 0,
+          "positive": 4,
+          "total": -2,
+          "minimum": -6,
+          "maximum": 8,
+          "mean": {
+            "numerator": -1,
+            "denominator": 4
+          }
+        },
+        "initial_cohort_meals": {
+          "negative": 0,
+          "zero": 0,
+          "positive": 8,
+          "total": 366,
+          "minimum": 12,
+          "maximum": 88,
+          "mean": {
+            "numerator": 183,
+            "denominator": 4
+          }
+        },
+        "surviving_initial_people": {
+          "negative": 3,
+          "zero": 1,
+          "positive": 4,
+          "total": 6,
+          "minimum": -3,
+          "maximum": 6,
+          "mean": {
+            "numerator": 3,
+            "denominator": 4
+          }
+        }
+      },
+      "lowest_private_stock_minus_no_grant": {
+        "person_moves": {
+          "negative": 0,
+          "zero": 0,
+          "positive": 8,
+          "total": 123,
+          "minimum": 4,
+          "maximum": 27,
+          "mean": {
+            "numerator": 123,
+            "denominator": 8
+          }
+        },
+        "household_moves": {
+          "negative": 0,
+          "zero": 0,
+          "positive": 8,
+          "total": 88,
+          "minimum": 1,
+          "maximum": 22,
+          "mean": {
+            "numerator": 11,
+            "denominator": 1
+          }
+        },
+        "transport_food": {
+          "negative": 0,
+          "zero": 0,
+          "positive": 8,
+          "total": 88,
+          "minimum": 1,
+          "maximum": 22,
+          "mean": {
+            "numerator": 11,
+            "denominator": 1
+          }
+        },
+        "total_meals": {
+          "negative": 2,
+          "zero": 0,
+          "positive": 6,
+          "total": 351,
+          "minimum": -10,
+          "maximum": 99,
+          "mean": {
+            "numerator": 351,
+            "denominator": 8
+          }
+        },
+        "final_living": {
+          "negative": 4,
+          "zero": 2,
+          "positive": 2,
+          "total": -12,
+          "minimum": -7,
+          "maximum": 2,
+          "mean": {
+            "numerator": -3,
+            "denominator": 2
+          }
+        },
+        "initial_cohort_meals": {
+          "negative": 0,
+          "zero": 0,
+          "positive": 8,
+          "total": 294,
+          "minimum": 14,
+          "maximum": 73,
+          "mean": {
+            "numerator": 147,
+            "denominator": 4
+          }
+        },
+        "surviving_initial_people": {
+          "negative": 2,
+          "zero": 3,
+          "positive": 3,
+          "total": -1,
+          "minimum": -4,
+          "maximum": 2,
+          "mean": {
+            "numerator": -1,
+            "denominator": 8
+          }
+        }
+      },
+      "lowest_private_stock_minus_readiness": {
+        "person_moves": {
+          "negative": 3,
+          "zero": 0,
+          "positive": 5,
+          "total": 23,
+          "minimum": -1,
+          "maximum": 11,
+          "mean": {
+            "numerator": 23,
+            "denominator": 8
+          }
+        },
+        "household_moves": {
+          "negative": 2,
+          "zero": 2,
+          "positive": 4,
+          "total": 22,
+          "minimum": -3,
+          "maximum": 12,
+          "mean": {
+            "numerator": 11,
+            "denominator": 4
+          }
+        },
+        "transport_food": {
+          "negative": 2,
+          "zero": 2,
+          "positive": 4,
+          "total": 22,
+          "minimum": -3,
+          "maximum": 12,
+          "mean": {
+            "numerator": 11,
+            "denominator": 4
+          }
+        },
+        "total_meals": {
+          "negative": 4,
+          "zero": 0,
+          "positive": 4,
+          "total": 42,
+          "minimum": -29,
+          "maximum": 43,
+          "mean": {
+            "numerator": 21,
+            "denominator": 4
+          }
+        },
+        "final_living": {
+          "negative": 4,
+          "zero": 1,
+          "positive": 3,
+          "total": -10,
+          "minimum": -8,
+          "maximum": 3,
+          "mean": {
+            "numerator": -5,
+            "denominator": 4
+          }
+        },
+        "initial_cohort_meals": {
+          "negative": 5,
+          "zero": 0,
+          "positive": 3,
+          "total": -72,
+          "minimum": -49,
+          "maximum": 23,
+          "mean": {
+            "numerator": -9,
+            "denominator": 1
+          }
+        },
+        "surviving_initial_people": {
+          "negative": 4,
+          "zero": 2,
+          "positive": 2,
+          "total": -7,
+          "minimum": -6,
+          "maximum": 3,
+          "mean": {
+            "numerator": -7,
+            "denominator": 8
+          }
+        }
+      }
+    }
+  },
+  "scope": "Seed panel frozen before outcomes, after inspecting development seeds 0 and 1. Deterministic seed coverage, not random sampling or real-world inference. Frozen allocation rules and endogenous paths; founder outcomes include all initial people, not selected movers. No natural mediation, welfare, optimal allocation or common future individual shock claim."
+}

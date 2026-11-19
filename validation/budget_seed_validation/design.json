@@ -1,0 +1,27 @@
+{
+  "seed_rule": "First 8 SHA256 domain-separated indices, first 8 hex digits interpreted unsigned; no selection on outcomes",
+  "domain": "institutional-lab/budget-validation/v1",
+  "seeds": [
+    1794806321,
+    4084717763,
+    1001081584,
+    1263003083,
+    3726625468,
+    3895757110,
+    2645402374,
+    76135647
+  ],
+  "environments": [
+    "abundant",
+    "constrained"
+  ],
+  "ticks": 12,
+  "budget": 120,
+  "release_limit": 20,
+  "policies": [
+    "no_grant",
+    "readiness",
+    "lowest_private_stock"
+  ],
+  "design": "Frozen before running any panel outcome; seeds 0 and 1 excluded; no confidence intervals for deterministic seed panel."
+}

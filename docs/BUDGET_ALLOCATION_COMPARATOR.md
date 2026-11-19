@@ -101,3 +101,7 @@ estimate empirical nutrition, identify the optimal use of assistance or establis
 institutional superiority. It answers a narrower question: how these two explicit
 allocation rules perform on the same externally supplied resource and timing in
 four persistent model trajectories.
+
+## Fresh-seed replication
+
+[The frozen-policy validation panel](BUDGET_SEED_VALIDATION.md) retains eight new deterministic seeds per environment, all paired outcomes and sign/tie counts. It preserves this development report unchanged and separates repeatable mobility from mixed fixed-founder survival.
