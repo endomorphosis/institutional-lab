@@ -94,3 +94,8 @@ No new simulator rule is introduced. The result does not estimate real migration
 owner revenue, extraction incentives, welfare or institutional superiority, and
 it does not connect the static matching certificates to household movement by
 a refinement proof. It is a controlled mechanism test inside the existing model.
+
+[Capacity/public/private readiness factorial](MIGRATION_READINESS_FACTORIAL.md)
+now separates the seat intervention from explicit exogenous treasury and private
+buffer endowments, with source accounting and actual within-phase substitutions.
+It retains the same limits on baseline-conditioned rather than persistent effects.
