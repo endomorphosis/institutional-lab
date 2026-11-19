@@ -116,3 +116,8 @@ confidence interval or Lean refinement claim.
 [Observation timing](ADMISSION_INFORMATION.md) now compares choosing before and
 after the same exogenous priority draw, with Lean-checked finite weighted payoff
 identities and an executable bridge to these four constructed examples.
+
+[Actual integrated household admission audit](MIGRATION_ADMISSION_AUDIT.md)
+now retains real ordered simulator requests and conditional phase-opening/current
+quotes. It preserves the distinction between static feasible allocations and
+funded, preference-screened household moves rather than asserting an equivalence.
