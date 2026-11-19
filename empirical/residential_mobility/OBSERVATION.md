@@ -161,3 +161,11 @@ site/dwelling conversions and hashes the exact supplied snapshots. This is only
 caller-declared readiness, not source authentication or empirical validation;
 all existing coverage and completeness blockers remain in force. See
 [`ENDPOINT_PROVENANCE.md`](../../docs/ENDPOINT_PROVENANCE.md).
+
+## Prospective monthly alternative
+
+The separate [`sipp_mobility` fixture](../sipp_mobility/README.md) defines a
+January-adult monthly residence-ID/flag target motivated by official SIPP
+measurement documentation. It does not change this ACS endpoint contract,
+ingest SIPP respondents, identify all move events, or convert simulator ticks
+into months. Missing followup and ID/flag disagreements remain explicit.
