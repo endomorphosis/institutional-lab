@@ -152,3 +152,12 @@ The [multi-wave bounds aggregator](../../docs/RESIDENTIAL_MOBILITY_WAVE_BOUNDS.m
 pools count bounds and uncertain eligible denominators across waves, rather
 than averaging percentages. It retains global history validation and existing
 export blockers; repeated person-observations are not independent samples.
+
+## Provenance envelope (November 19 increment)
+
+`provenance.audit_bundle` reuses this observer while requiring explicit source,
+clock, geography and population references. It refuses assumed tick/year and
+site/dwelling conversions and hashes the exact supplied snapshots. This is only
+caller-declared readiness, not source authentication or empirical validation;
+all existing coverage and completeness blockers remain in force. See
+[`ENDPOINT_PROVENANCE.md`](../../docs/ENDPOINT_PROVENANCE.md).
