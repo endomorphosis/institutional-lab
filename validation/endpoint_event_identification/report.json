@@ -1,0 +1,1391 @@
+{
+  "schema": "institutional-lab/endpoint-event-identification/v1",
+  "source_hashes": {
+    "B07001.json": "1c1ab461b33387583f1174366405b500049cc496d3f0571251dbfff24a8e5bad",
+    "acsdt1y2024-b07001.dat": "d78fd11345a5942fd67fe13c43240dbe5115d0fcd35c1a882c546b628ee43281"
+  },
+  "target_contract": {
+    "outcome": "one_year_residential_endpoint_counts",
+    "denominator": "current_alive_domestic_age1plus",
+    "clock": "rolling_calendar_year_at_interview",
+    "geography": "stable_dwelling_county_state_and_abroad",
+    "coverage": "household_and_group_quarters",
+    "weighting": "current_resident_population"
+  },
+  "integrated_event_candidate": {
+    "outcome": "completed_person_move_events",
+    "denominator": "endogenous_tick_population",
+    "clock": "simulation_ticks_without_calendar_crosswalk",
+    "geography": "abstract_society_sites",
+    "coverage": "modeled_founders_and_entrants",
+    "weighting": "unweighted_simulated_person_events"
+  },
+  "integrated_event_readiness": {
+    "compatible_declared_contract": false,
+    "mismatches": [
+      {
+        "field": "outcome",
+        "required": "one_year_residential_endpoint_counts",
+        "supplied": "completed_person_move_events"
+      },
+      {
+        "field": "denominator",
+        "required": "current_alive_domestic_age1plus",
+        "supplied": "endogenous_tick_population"
+      },
+      {
+        "field": "clock",
+        "required": "rolling_calendar_year_at_interview",
+        "supplied": "simulation_ticks_without_calendar_crosswalk"
+      },
+      {
+        "field": "geography",
+        "required": "stable_dwelling_county_state_and_abroad",
+        "supplied": "abstract_society_sites"
+      },
+      {
+        "field": "coverage",
+        "required": "household_and_group_quarters",
+        "supplied": "modeled_founders_and_entrants"
+      },
+      {
+        "field": "weighting",
+        "required": "current_resident_population",
+        "supplied": "unweighted_simulated_person_events"
+      }
+    ],
+    "permission": "refuse_conversion_or_scoring",
+    "caveat": "Matching declarations are necessary, not independent verification of coverage, sampling or valid geography. Never authorizes event-hazard or feasible-exit inference."
+  },
+  "age_panels": [
+    {
+      "age": "1 year and over",
+      "total": 336636468,
+      "same_house": 297038514,
+      "different_house": 39597954,
+      "scenarios": [
+        {
+          "population": 336636468,
+          "different_endpoint": 39597954,
+          "max_moves": null,
+          "ever_moved_persons": {
+            "lower": 39597954,
+            "upper": 336636468
+          },
+          "move_events": {
+            "lower": 39597954,
+            "upper": null
+          },
+          "ever_moved_share": {
+            "lower": {
+              "numerator": 6599659,
+              "denominator": 56106078
+            },
+            "upper": {
+              "numerator": 1,
+              "denominator": 1
+            }
+          },
+          "institutional_feasible_exit_share": null,
+          "scope": "Sharp marginal history bounds for this fixed current-resident cohort, unrestricted paths among at least three dwellings; cap is an assumption, not ACS data. No origin-risk cohort, policy motive or feasible institutional exit identified."
+        },
+        {
+          "population": 336636468,
+          "different_endpoint": 39597954,
+          "max_moves": 1,
+          "ever_moved_persons": {
+            "lower": 39597954,
+            "upper": 39597954
+          },
+          "move_events": {
+            "lower": 39597954,
+            "upper": 39597954
+          },
+          "ever_moved_share": {
+            "lower": {
+              "numerator": 6599659,
+              "denominator": 56106078
+            },
+            "upper": {
+              "numerator": 6599659,
+              "denominator": 56106078
+            }
+          },
+          "institutional_feasible_exit_share": null,
+          "scope": "Sharp marginal history bounds for this fixed current-resident cohort, unrestricted paths among at least three dwellings; cap is an assumption, not ACS data. No origin-risk cohort, policy motive or feasible institutional exit identified."
+        },
+        {
+          "population": 336636468,
+          "different_endpoint": 39597954,
+          "max_moves": 2,
+          "ever_moved_persons": {
+            "lower": 39597954,
+            "upper": 336636468
+          },
+          "move_events": {
+            "lower": 39597954,
+            "upper": 673272936
+          },
+          "ever_moved_share": {
+            "lower": {
+              "numerator": 6599659,
+              "denominator": 56106078
+            },
+            "upper": {
+              "numerator": 1,
+              "denominator": 1
+            }
+          },
+          "institutional_feasible_exit_share": null,
+          "scope": "Sharp marginal history bounds for this fixed current-resident cohort, unrestricted paths among at least three dwellings; cap is an assumption, not ACS data. No origin-risk cohort, policy motive or feasible institutional exit identified."
+        }
+      ]
+    },
+    {
+      "age": "1 to 4 years",
+      "total": 14890525,
+      "same_house": 12782008,
+      "different_house": 2108517,
+      "scenarios": [
+        {
+          "population": 14890525,
+          "different_endpoint": 2108517,
+          "max_moves": null,
+          "ever_moved_persons": {
+            "lower": 2108517,
+            "upper": 14890525
+          },
+          "move_events": {
+            "lower": 2108517,
+            "upper": null
+          },
+          "ever_moved_share": {
+            "lower": {
+              "numerator": 2108517,
+              "denominator": 14890525
+            },
+            "upper": {
+              "numerator": 1,
+              "denominator": 1
+            }
+          },
+          "institutional_feasible_exit_share": null,
+          "scope": "Sharp marginal history bounds for this fixed current-resident cohort, unrestricted paths among at least three dwellings; cap is an assumption, not ACS data. No origin-risk cohort, policy motive or feasible institutional exit identified."
+        },
+        {
+          "population": 14890525,
+          "different_endpoint": 2108517,
+          "max_moves": 1,
+          "ever_moved_persons": {
+            "lower": 2108517,
+            "upper": 2108517
+          },
+          "move_events": {
+            "lower": 2108517,
+            "upper": 2108517
+          },
+          "ever_moved_share": {
+            "lower": {
+              "numerator": 2108517,
+              "denominator": 14890525
+            },
+            "upper": {
+              "numerator": 2108517,
+              "denominator": 14890525
+            }
+          },
+          "institutional_feasible_exit_share": null,
+          "scope": "Sharp marginal history bounds for this fixed current-resident cohort, unrestricted paths among at least three dwellings; cap is an assumption, not ACS data. No origin-risk cohort, policy motive or feasible institutional exit identified."
+        },
+        {
+          "population": 14890525,
+          "different_endpoint": 2108517,
+          "max_moves": 2,
+          "ever_moved_persons": {
+            "lower": 2108517,
+            "upper": 14890525
+          },
+          "move_events": {
+            "lower": 2108517,
+            "upper": 29781050
+          },
+          "ever_moved_share": {
+            "lower": {
+              "numerator": 2108517,
+              "denominator": 14890525
+            },
+            "upper": {
+              "numerator": 1,
+              "denominator": 1
+            }
+          },
+          "institutional_feasible_exit_share": null,
+          "scope": "Sharp marginal history bounds for this fixed current-resident cohort, unrestricted paths among at least three dwellings; cap is an assumption, not ACS data. No origin-risk cohort, policy motive or feasible institutional exit identified."
+        }
+      ]
+    },
+    {
+      "age": "5 to 17 years",
+      "total": 54564265,
+      "same_house": 49372504,
+      "different_house": 5191761,
+      "scenarios": [
+        {
+          "population": 54564265,
+          "different_endpoint": 5191761,
+          "max_moves": null,
+          "ever_moved_persons": {
+            "lower": 5191761,
+            "upper": 54564265
+          },
+          "move_events": {
+            "lower": 5191761,
+            "upper": null
+          },
+          "ever_moved_share": {
+            "lower": {
+              "numerator": 5191761,
+              "denominator": 54564265
+            },
+            "upper": {
+              "numerator": 1,
+              "denominator": 1
+            }
+          },
+          "institutional_feasible_exit_share": null,
+          "scope": "Sharp marginal history bounds for this fixed current-resident cohort, unrestricted paths among at least three dwellings; cap is an assumption, not ACS data. No origin-risk cohort, policy motive or feasible institutional exit identified."
+        },
+        {
+          "population": 54564265,
+          "different_endpoint": 5191761,
+          "max_moves": 1,
+          "ever_moved_persons": {
+            "lower": 5191761,
+            "upper": 5191761
+          },
+          "move_events": {
+            "lower": 5191761,
+            "upper": 5191761
+          },
+          "ever_moved_share": {
+            "lower": {
+              "numerator": 5191761,
+              "denominator": 54564265
+            },
+            "upper": {
+              "numerator": 5191761,
+              "denominator": 54564265
+            }
+          },
+          "institutional_feasible_exit_share": null,
+          "scope": "Sharp marginal history bounds for this fixed current-resident cohort, unrestricted paths among at least three dwellings; cap is an assumption, not ACS data. No origin-risk cohort, policy motive or feasible institutional exit identified."
+        },
+        {
+          "population": 54564265,
+          "different_endpoint": 5191761,
+          "max_moves": 2,
+          "ever_moved_persons": {
+            "lower": 5191761,
+            "upper": 54564265
+          },
+          "move_events": {
+            "lower": 5191761,
+            "upper": 109128530
+          },
+          "ever_moved_share": {
+            "lower": {
+              "numerator": 5191761,
+              "denominator": 54564265
+            },
+            "upper": {
+              "numerator": 1,
+              "denominator": 1
+            }
+          },
+          "institutional_feasible_exit_share": null,
+          "scope": "Sharp marginal history bounds for this fixed current-resident cohort, unrestricted paths among at least three dwellings; cap is an assumption, not ACS data. No origin-risk cohort, policy motive or feasible institutional exit identified."
+        }
+      ]
+    },
+    {
+      "age": "18 and 19 years",
+      "total": 9038404,
+      "same_house": 6939848,
+      "different_house": 2098556,
+      "scenarios": [
+        {
+          "population": 9038404,
+          "different_endpoint": 2098556,
+          "max_moves": null,
+          "ever_moved_persons": {
+            "lower": 2098556,
+            "upper": 9038404
+          },
+          "move_events": {
+            "lower": 2098556,
+            "upper": null
+          },
+          "ever_moved_share": {
+            "lower": {
+              "numerator": 524639,
+              "denominator": 2259601
+            },
+            "upper": {
+              "numerator": 1,
+              "denominator": 1
+            }
+          },
+          "institutional_feasible_exit_share": null,
+          "scope": "Sharp marginal history bounds for this fixed current-resident cohort, unrestricted paths among at least three dwellings; cap is an assumption, not ACS data. No origin-risk cohort, policy motive or feasible institutional exit identified."
+        },
+        {
+          "population": 9038404,
+          "different_endpoint": 2098556,
+          "max_moves": 1,
+          "ever_moved_persons": {
+            "lower": 2098556,
+            "upper": 2098556
+          },
+          "move_events": {
+            "lower": 2098556,
+            "upper": 2098556
+          },
+          "ever_moved_share": {
+            "lower": {
+              "numerator": 524639,
+              "denominator": 2259601
+            },
+            "upper": {
+              "numerator": 524639,
+              "denominator": 2259601
+            }
+          },
+          "institutional_feasible_exit_share": null,
+          "scope": "Sharp marginal history bounds for this fixed current-resident cohort, unrestricted paths among at least three dwellings; cap is an assumption, not ACS data. No origin-risk cohort, policy motive or feasible institutional exit identified."
+        },
+        {
+          "population": 9038404,
+          "different_endpoint": 2098556,
+          "max_moves": 2,
+          "ever_moved_persons": {
+            "lower": 2098556,
+            "upper": 9038404
+          },
+          "move_events": {
+            "lower": 2098556,
+            "upper": 18076808
+          },
+          "ever_moved_share": {
+            "lower": {
+              "numerator": 524639,
+              "denominator": 2259601
+            },
+            "upper": {
+              "numerator": 1,
+              "denominator": 1
+            }
+          },
+          "institutional_feasible_exit_share": null,
+          "scope": "Sharp marginal history bounds for this fixed current-resident cohort, unrestricted paths among at least three dwellings; cap is an assumption, not ACS data. No origin-risk cohort, policy motive or feasible institutional exit identified."
+        }
+      ]
+    },
+    {
+      "age": "20 to 24 years",
+      "total": 22232555,
+      "same_house": 16395715,
+      "different_house": 5836840,
+      "scenarios": [
+        {
+          "population": 22232555,
+          "different_endpoint": 5836840,
+          "max_moves": null,
+          "ever_moved_persons": {
+            "lower": 5836840,
+            "upper": 22232555
+          },
+          "move_events": {
+            "lower": 5836840,
+            "upper": null
+          },
+          "ever_moved_share": {
+            "lower": {
+              "numerator": 1167368,
+              "denominator": 4446511
+            },
+            "upper": {
+              "numerator": 1,
+              "denominator": 1
+            }
+          },
+          "institutional_feasible_exit_share": null,
+          "scope": "Sharp marginal history bounds for this fixed current-resident cohort, unrestricted paths among at least three dwellings; cap is an assumption, not ACS data. No origin-risk cohort, policy motive or feasible institutional exit identified."
+        },
+        {
+          "population": 22232555,
+          "different_endpoint": 5836840,
+          "max_moves": 1,
+          "ever_moved_persons": {
+            "lower": 5836840,
+            "upper": 5836840
+          },
+          "move_events": {
+            "lower": 5836840,
+            "upper": 5836840
+          },
+          "ever_moved_share": {
+            "lower": {
+              "numerator": 1167368,
+              "denominator": 4446511
+            },
+            "upper": {
+              "numerator": 1167368,
+              "denominator": 4446511
+            }
+          },
+          "institutional_feasible_exit_share": null,
+          "scope": "Sharp marginal history bounds for this fixed current-resident cohort, unrestricted paths among at least three dwellings; cap is an assumption, not ACS data. No origin-risk cohort, policy motive or feasible institutional exit identified."
+        },
+        {
+          "population": 22232555,
+          "different_endpoint": 5836840,
+          "max_moves": 2,
+          "ever_moved_persons": {
+            "lower": 5836840,
+            "upper": 22232555
+          },
+          "move_events": {
+            "lower": 5836840,
+            "upper": 44465110
+          },
+          "ever_moved_share": {
+            "lower": {
+              "numerator": 1167368,
+              "denominator": 4446511
+            },
+            "upper": {
+              "numerator": 1,
+              "denominator": 1
+            }
+          },
+          "institutional_feasible_exit_share": null,
+          "scope": "Sharp marginal history bounds for this fixed current-resident cohort, unrestricted paths among at least three dwellings; cap is an assumption, not ACS data. No origin-risk cohort, policy motive or feasible institutional exit identified."
+        }
+      ]
+    },
+    {
+      "age": "25 to 29 years",
+      "total": 22323951,
+      "same_house": 16955077,
+      "different_house": 5368874,
+      "scenarios": [
+        {
+          "population": 22323951,
+          "different_endpoint": 5368874,
+          "max_moves": null,
+          "ever_moved_persons": {
+            "lower": 5368874,
+            "upper": 22323951
+          },
+          "move_events": {
+            "lower": 5368874,
+            "upper": null
+          },
+          "ever_moved_share": {
+            "lower": {
+              "numerator": 5368874,
+              "denominator": 22323951
+            },
+            "upper": {
+              "numerator": 1,
+              "denominator": 1
+            }
+          },
+          "institutional_feasible_exit_share": null,
+          "scope": "Sharp marginal history bounds for this fixed current-resident cohort, unrestricted paths among at least three dwellings; cap is an assumption, not ACS data. No origin-risk cohort, policy motive or feasible institutional exit identified."
+        },
+        {
+          "population": 22323951,
+          "different_endpoint": 5368874,
+          "max_moves": 1,
+          "ever_moved_persons": {
+            "lower": 5368874,
+            "upper": 5368874
+          },
+          "move_events": {
+            "lower": 5368874,
+            "upper": 5368874
+          },
+          "ever_moved_share": {
+            "lower": {
+              "numerator": 5368874,
+              "denominator": 22323951
+            },
+            "upper": {
+              "numerator": 5368874,
+              "denominator": 22323951
+            }
+          },
+          "institutional_feasible_exit_share": null,
+          "scope": "Sharp marginal history bounds for this fixed current-resident cohort, unrestricted paths among at least three dwellings; cap is an assumption, not ACS data. No origin-risk cohort, policy motive or feasible institutional exit identified."
+        },
+        {
+          "population": 22323951,
+          "different_endpoint": 5368874,
+          "max_moves": 2,
+          "ever_moved_persons": {
+            "lower": 5368874,
+            "upper": 22323951
+          },
+          "move_events": {
+            "lower": 5368874,
+            "upper": 44647902
+          },
+          "ever_moved_share": {
+            "lower": {
+              "numerator": 5368874,
+              "denominator": 22323951
+            },
+            "upper": {
+              "numerator": 1,
+              "denominator": 1
+            }
+          },
+          "institutional_feasible_exit_share": null,
+          "scope": "Sharp marginal history bounds for this fixed current-resident cohort, unrestricted paths among at least three dwellings; cap is an assumption, not ACS data. No origin-risk cohort, policy motive or feasible institutional exit identified."
+        }
+      ]
+    },
+    {
+      "age": "30 to 34 years",
+      "total": 23874454,
+      "same_house": 19683974,
+      "different_house": 4190480,
+      "scenarios": [
+        {
+          "population": 23874454,
+          "different_endpoint": 4190480,
+          "max_moves": null,
+          "ever_moved_persons": {
+            "lower": 4190480,
+            "upper": 23874454
+          },
+          "move_events": {
+            "lower": 4190480,
+            "upper": null
+          },
+          "ever_moved_share": {
+            "lower": {
+              "numerator": 2095240,
+              "denominator": 11937227
+            },
+            "upper": {
+              "numerator": 1,
+              "denominator": 1
+            }
+          },
+          "institutional_feasible_exit_share": null,
+          "scope": "Sharp marginal history bounds for this fixed current-resident cohort, unrestricted paths among at least three dwellings; cap is an assumption, not ACS data. No origin-risk cohort, policy motive or feasible institutional exit identified."
+        },
+        {
+          "population": 23874454,
+          "different_endpoint": 4190480,
+          "max_moves": 1,
+          "ever_moved_persons": {
+            "lower": 4190480,
+            "upper": 4190480
+          },
+          "move_events": {
+            "lower": 4190480,
+            "upper": 4190480
+          },
+          "ever_moved_share": {
+            "lower": {
+              "numerator": 2095240,
+              "denominator": 11937227
+            },
+            "upper": {
+              "numerator": 2095240,
+              "denominator": 11937227
+            }
+          },
+          "institutional_feasible_exit_share": null,
+          "scope": "Sharp marginal history bounds for this fixed current-resident cohort, unrestricted paths among at least three dwellings; cap is an assumption, not ACS data. No origin-risk cohort, policy motive or feasible institutional exit identified."
+        },
+        {
+          "population": 23874454,
+          "different_endpoint": 4190480,
+          "max_moves": 2,
+          "ever_moved_persons": {
+            "lower": 4190480,
+            "upper": 23874454
+          },
+          "move_events": {
+            "lower": 4190480,
+            "upper": 47748908
+          },
+          "ever_moved_share": {
+            "lower": {
+              "numerator": 2095240,
+              "denominator": 11937227
+            },
+            "upper": {
+              "numerator": 1,
+              "denominator": 1
+            }
+          },
+          "institutional_feasible_exit_share": null,
+          "scope": "Sharp marginal history bounds for this fixed current-resident cohort, unrestricted paths among at least three dwellings; cap is an assumption, not ACS data. No origin-risk cohort, policy motive or feasible institutional exit identified."
+        }
+      ]
+    },
+    {
+      "age": "35 to 39 years",
+      "total": 23255856,
+      "same_house": 20165842,
+      "different_house": 3090014,
+      "scenarios": [
+        {
+          "population": 23255856,
+          "different_endpoint": 3090014,
+          "max_moves": null,
+          "ever_moved_persons": {
+            "lower": 3090014,
+            "upper": 23255856
+          },
+          "move_events": {
+            "lower": 3090014,
+            "upper": null
+          },
+          "ever_moved_share": {
+            "lower": {
+              "numerator": 1545007,
+              "denominator": 11627928
+            },
+            "upper": {
+              "numerator": 1,
+              "denominator": 1
+            }
+          },
+          "institutional_feasible_exit_share": null,
+          "scope": "Sharp marginal history bounds for this fixed current-resident cohort, unrestricted paths among at least three dwellings; cap is an assumption, not ACS data. No origin-risk cohort, policy motive or feasible institutional exit identified."
+        },
+        {
+          "population": 23255856,
+          "different_endpoint": 3090014,
+          "max_moves": 1,
+          "ever_moved_persons": {
+            "lower": 3090014,
+            "upper": 3090014
+          },
+          "move_events": {
+            "lower": 3090014,
+            "upper": 3090014
+          },
+          "ever_moved_share": {
+            "lower": {
+              "numerator": 1545007,
+              "denominator": 11627928
+            },
+            "upper": {
+              "numerator": 1545007,
+              "denominator": 11627928
+            }
+          },
+          "institutional_feasible_exit_share": null,
+          "scope": "Sharp marginal history bounds for this fixed current-resident cohort, unrestricted paths among at least three dwellings; cap is an assumption, not ACS data. No origin-risk cohort, policy motive or feasible institutional exit identified."
+        },
+        {
+          "population": 23255856,
+          "different_endpoint": 3090014,
+          "max_moves": 2,
+          "ever_moved_persons": {
+            "lower": 3090014,
+            "upper": 23255856
+          },
+          "move_events": {
+            "lower": 3090014,
+            "upper": 46511712
+          },
+          "ever_moved_share": {
+            "lower": {
+              "numerator": 1545007,
+              "denominator": 11627928
+            },
+            "upper": {
+              "numerator": 1,
+              "denominator": 1
+            }
+          },
+          "institutional_feasible_exit_share": null,
+          "scope": "Sharp marginal history bounds for this fixed current-resident cohort, unrestricted paths among at least three dwellings; cap is an assumption, not ACS data. No origin-risk cohort, policy motive or feasible institutional exit identified."
+        }
+      ]
+    },
+    {
+      "age": "40 to 44 years",
+      "total": 22701029,
+      "same_house": 20368373,
+      "different_house": 2332656,
+      "scenarios": [
+        {
+          "population": 22701029,
+          "different_endpoint": 2332656,
+          "max_moves": null,
+          "ever_moved_persons": {
+            "lower": 2332656,
+            "upper": 22701029
+          },
+          "move_events": {
+            "lower": 2332656,
+            "upper": null
+          },
+          "ever_moved_share": {
+            "lower": {
+              "numerator": 2332656,
+              "denominator": 22701029
+            },
+            "upper": {
+              "numerator": 1,
+              "denominator": 1
+            }
+          },
+          "institutional_feasible_exit_share": null,
+          "scope": "Sharp marginal history bounds for this fixed current-resident cohort, unrestricted paths among at least three dwellings; cap is an assumption, not ACS data. No origin-risk cohort, policy motive or feasible institutional exit identified."
+        },
+        {
+          "population": 22701029,
+          "different_endpoint": 2332656,
+          "max_moves": 1,
+          "ever_moved_persons": {
+            "lower": 2332656,
+            "upper": 2332656
+          },
+          "move_events": {
+            "lower": 2332656,
+            "upper": 2332656
+          },
+          "ever_moved_share": {
+            "lower": {
+              "numerator": 2332656,
+              "denominator": 22701029
+            },
+            "upper": {
+              "numerator": 2332656,
+              "denominator": 22701029
+            }
+          },
+          "institutional_feasible_exit_share": null,
+          "scope": "Sharp marginal history bounds for this fixed current-resident cohort, unrestricted paths among at least three dwellings; cap is an assumption, not ACS data. No origin-risk cohort, policy motive or feasible institutional exit identified."
+        },
+        {
+          "population": 22701029,
+          "different_endpoint": 2332656,
+          "max_moves": 2,
+          "ever_moved_persons": {
+            "lower": 2332656,
+            "upper": 22701029
+          },
+          "move_events": {
+            "lower": 2332656,
+            "upper": 45402058
+          },
+          "ever_moved_share": {
+            "lower": {
+              "numerator": 2332656,
+              "denominator": 22701029
+            },
+            "upper": {
+              "numerator": 1,
+              "denominator": 1
+            }
+          },
+          "institutional_feasible_exit_share": null,
+          "scope": "Sharp marginal history bounds for this fixed current-resident cohort, unrestricted paths among at least three dwellings; cap is an assumption, not ACS data. No origin-risk cohort, policy motive or feasible institutional exit identified."
+        }
+      ]
+    },
+    {
+      "age": "45 to 49 years",
+      "total": 20348201,
+      "same_house": 18623795,
+      "different_house": 1724406,
+      "scenarios": [
+        {
+          "population": 20348201,
+          "different_endpoint": 1724406,
+          "max_moves": null,
+          "ever_moved_persons": {
+            "lower": 1724406,
+            "upper": 20348201
+          },
+          "move_events": {
+            "lower": 1724406,
+            "upper": null
+          },
+          "ever_moved_share": {
+            "lower": {
+              "numerator": 1724406,
+              "denominator": 20348201
+            },
+            "upper": {
+              "numerator": 1,
+              "denominator": 1
+            }
+          },
+          "institutional_feasible_exit_share": null,
+          "scope": "Sharp marginal history bounds for this fixed current-resident cohort, unrestricted paths among at least three dwellings; cap is an assumption, not ACS data. No origin-risk cohort, policy motive or feasible institutional exit identified."
+        },
+        {
+          "population": 20348201,
+          "different_endpoint": 1724406,
+          "max_moves": 1,
+          "ever_moved_persons": {
+            "lower": 1724406,
+            "upper": 1724406
+          },
+          "move_events": {
+            "lower": 1724406,
+            "upper": 1724406
+          },
+          "ever_moved_share": {
+            "lower": {
+              "numerator": 1724406,
+              "denominator": 20348201
+            },
+            "upper": {
+              "numerator": 1724406,
+              "denominator": 20348201
+            }
+          },
+          "institutional_feasible_exit_share": null,
+          "scope": "Sharp marginal history bounds for this fixed current-resident cohort, unrestricted paths among at least three dwellings; cap is an assumption, not ACS data. No origin-risk cohort, policy motive or feasible institutional exit identified."
+        },
+        {
+          "population": 20348201,
+          "different_endpoint": 1724406,
+          "max_moves": 2,
+          "ever_moved_persons": {
+            "lower": 1724406,
+            "upper": 20348201
+          },
+          "move_events": {
+            "lower": 1724406,
+            "upper": 40696402
+          },
+          "ever_moved_share": {
+            "lower": {
+              "numerator": 1724406,
+              "denominator": 20348201
+            },
+            "upper": {
+              "numerator": 1,
+              "denominator": 1
+            }
+          },
+          "institutional_feasible_exit_share": null,
+          "scope": "Sharp marginal history bounds for this fixed current-resident cohort, unrestricted paths among at least three dwellings; cap is an assumption, not ACS data. No origin-risk cohort, policy motive or feasible institutional exit identified."
+        }
+      ]
+    },
+    {
+      "age": "50 to 54 years",
+      "total": 20474684,
+      "same_house": 18949016,
+      "different_house": 1525668,
+      "scenarios": [
+        {
+          "population": 20474684,
+          "different_endpoint": 1525668,
+          "max_moves": null,
+          "ever_moved_persons": {
+            "lower": 1525668,
+            "upper": 20474684
+          },
+          "move_events": {
+            "lower": 1525668,
+            "upper": null
+          },
+          "ever_moved_share": {
+            "lower": {
+              "numerator": 381417,
+              "denominator": 5118671
+            },
+            "upper": {
+              "numerator": 1,
+              "denominator": 1
+            }
+          },
+          "institutional_feasible_exit_share": null,
+          "scope": "Sharp marginal history bounds for this fixed current-resident cohort, unrestricted paths among at least three dwellings; cap is an assumption, not ACS data. No origin-risk cohort, policy motive or feasible institutional exit identified."
+        },
+        {
+          "population": 20474684,
+          "different_endpoint": 1525668,
+          "max_moves": 1,
+          "ever_moved_persons": {
+            "lower": 1525668,
+            "upper": 1525668
+          },
+          "move_events": {
+            "lower": 1525668,
+            "upper": 1525668
+          },
+          "ever_moved_share": {
+            "lower": {
+              "numerator": 381417,
+              "denominator": 5118671
+            },
+            "upper": {
+              "numerator": 381417,
+              "denominator": 5118671
+            }
+          },
+          "institutional_feasible_exit_share": null,
+          "scope": "Sharp marginal history bounds for this fixed current-resident cohort, unrestricted paths among at least three dwellings; cap is an assumption, not ACS data. No origin-risk cohort, policy motive or feasible institutional exit identified."
+        },
+        {
+          "population": 20474684,
+          "different_endpoint": 1525668,
+          "max_moves": 2,
+          "ever_moved_persons": {
+            "lower": 1525668,
+            "upper": 20474684
+          },
+          "move_events": {
+            "lower": 1525668,
+            "upper": 40949368
+          },
+          "ever_moved_share": {
+            "lower": {
+              "numerator": 381417,
+              "denominator": 5118671
+            },
+            "upper": {
+              "numerator": 1,
+              "denominator": 1
+            }
+          },
+          "institutional_feasible_exit_share": null,
+          "scope": "Sharp marginal history bounds for this fixed current-resident cohort, unrestricted paths among at least three dwellings; cap is an assumption, not ACS data. No origin-risk cohort, policy motive or feasible institutional exit identified."
+        }
+      ]
+    },
+    {
+      "age": "55 to 59 years",
+      "total": 19958796,
+      "same_house": 18583979,
+      "different_house": 1374817,
+      "scenarios": [
+        {
+          "population": 19958796,
+          "different_endpoint": 1374817,
+          "max_moves": null,
+          "ever_moved_persons": {
+            "lower": 1374817,
+            "upper": 19958796
+          },
+          "move_events": {
+            "lower": 1374817,
+            "upper": null
+          },
+          "ever_moved_share": {
+            "lower": {
+              "numerator": 1374817,
+              "denominator": 19958796
+            },
+            "upper": {
+              "numerator": 1,
+              "denominator": 1
+            }
+          },
+          "institutional_feasible_exit_share": null,
+          "scope": "Sharp marginal history bounds for this fixed current-resident cohort, unrestricted paths among at least three dwellings; cap is an assumption, not ACS data. No origin-risk cohort, policy motive or feasible institutional exit identified."
+        },
+        {
+          "population": 19958796,
+          "different_endpoint": 1374817,
+          "max_moves": 1,
+          "ever_moved_persons": {
+            "lower": 1374817,
+            "upper": 1374817
+          },
+          "move_events": {
+            "lower": 1374817,
+            "upper": 1374817
+          },
+          "ever_moved_share": {
+            "lower": {
+              "numerator": 1374817,
+              "denominator": 19958796
+            },
+            "upper": {
+              "numerator": 1374817,
+              "denominator": 19958796
+            }
+          },
+          "institutional_feasible_exit_share": null,
+          "scope": "Sharp marginal history bounds for this fixed current-resident cohort, unrestricted paths among at least three dwellings; cap is an assumption, not ACS data. No origin-risk cohort, policy motive or feasible institutional exit identified."
+        },
+        {
+          "population": 19958796,
+          "different_endpoint": 1374817,
+          "max_moves": 2,
+          "ever_moved_persons": {
+            "lower": 1374817,
+            "upper": 19958796
+          },
+          "move_events": {
+            "lower": 1374817,
+            "upper": 39917592
+          },
+          "ever_moved_share": {
+            "lower": {
+              "numerator": 1374817,
+              "denominator": 19958796
+            },
+            "upper": {
+              "numerator": 1,
+              "denominator": 1
+            }
+          },
+          "institutional_feasible_exit_share": null,
+          "scope": "Sharp marginal history bounds for this fixed current-resident cohort, unrestricted paths among at least three dwellings; cap is an assumption, not ACS data. No origin-risk cohort, policy motive or feasible institutional exit identified."
+        }
+      ]
+    },
+    {
+      "age": "60 to 64 years",
+      "total": 21728465,
+      "same_house": 20352885,
+      "different_house": 1375580,
+      "scenarios": [
+        {
+          "population": 21728465,
+          "different_endpoint": 1375580,
+          "max_moves": null,
+          "ever_moved_persons": {
+            "lower": 1375580,
+            "upper": 21728465
+          },
+          "move_events": {
+            "lower": 1375580,
+            "upper": null
+          },
+          "ever_moved_share": {
+            "lower": {
+              "numerator": 275116,
+              "denominator": 4345693
+            },
+            "upper": {
+              "numerator": 1,
+              "denominator": 1
+            }
+          },
+          "institutional_feasible_exit_share": null,
+          "scope": "Sharp marginal history bounds for this fixed current-resident cohort, unrestricted paths among at least three dwellings; cap is an assumption, not ACS data. No origin-risk cohort, policy motive or feasible institutional exit identified."
+        },
+        {
+          "population": 21728465,
+          "different_endpoint": 1375580,
+          "max_moves": 1,
+          "ever_moved_persons": {
+            "lower": 1375580,
+            "upper": 1375580
+          },
+          "move_events": {
+            "lower": 1375580,
+            "upper": 1375580
+          },
+          "ever_moved_share": {
+            "lower": {
+              "numerator": 275116,
+              "denominator": 4345693
+            },
+            "upper": {
+              "numerator": 275116,
+              "denominator": 4345693
+            }
+          },
+          "institutional_feasible_exit_share": null,
+          "scope": "Sharp marginal history bounds for this fixed current-resident cohort, unrestricted paths among at least three dwellings; cap is an assumption, not ACS data. No origin-risk cohort, policy motive or feasible institutional exit identified."
+        },
+        {
+          "population": 21728465,
+          "different_endpoint": 1375580,
+          "max_moves": 2,
+          "ever_moved_persons": {
+            "lower": 1375580,
+            "upper": 21728465
+          },
+          "move_events": {
+            "lower": 1375580,
+            "upper": 43456930
+          },
+          "ever_moved_share": {
+            "lower": {
+              "numerator": 275116,
+              "denominator": 4345693
+            },
+            "upper": {
+              "numerator": 1,
+              "denominator": 1
+            }
+          },
+          "institutional_feasible_exit_share": null,
+          "scope": "Sharp marginal history bounds for this fixed current-resident cohort, unrestricted paths among at least three dwellings; cap is an assumption, not ACS data. No origin-risk cohort, policy motive or feasible institutional exit identified."
+        }
+      ]
+    },
+    {
+      "age": "65 to 69 years",
+      "total": 19356883,
+      "same_house": 18294330,
+      "different_house": 1062553,
+      "scenarios": [
+        {
+          "population": 19356883,
+          "different_endpoint": 1062553,
+          "max_moves": null,
+          "ever_moved_persons": {
+            "lower": 1062553,
+            "upper": 19356883
+          },
+          "move_events": {
+            "lower": 1062553,
+            "upper": null
+          },
+          "ever_moved_share": {
+            "lower": {
+              "numerator": 1062553,
+              "denominator": 19356883
+            },
+            "upper": {
+              "numerator": 1,
+              "denominator": 1
+            }
+          },
+          "institutional_feasible_exit_share": null,
+          "scope": "Sharp marginal history bounds for this fixed current-resident cohort, unrestricted paths among at least three dwellings; cap is an assumption, not ACS data. No origin-risk cohort, policy motive or feasible institutional exit identified."
+        },
+        {
+          "population": 19356883,
+          "different_endpoint": 1062553,
+          "max_moves": 1,
+          "ever_moved_persons": {
+            "lower": 1062553,
+            "upper": 1062553
+          },
+          "move_events": {
+            "lower": 1062553,
+            "upper": 1062553
+          },
+          "ever_moved_share": {
+            "lower": {
+              "numerator": 1062553,
+              "denominator": 19356883
+            },
+            "upper": {
+              "numerator": 1062553,
+              "denominator": 19356883
+            }
+          },
+          "institutional_feasible_exit_share": null,
+          "scope": "Sharp marginal history bounds for this fixed current-resident cohort, unrestricted paths among at least three dwellings; cap is an assumption, not ACS data. No origin-risk cohort, policy motive or feasible institutional exit identified."
+        },
+        {
+          "population": 19356883,
+          "different_endpoint": 1062553,
+          "max_moves": 2,
+          "ever_moved_persons": {
+            "lower": 1062553,
+            "upper": 19356883
+          },
+          "move_events": {
+            "lower": 1062553,
+            "upper": 38713766
+          },
+          "ever_moved_share": {
+            "lower": {
+              "numerator": 1062553,
+              "denominator": 19356883
+            },
+            "upper": {
+              "numerator": 1,
+              "denominator": 1
+            }
+          },
+          "institutional_feasible_exit_share": null,
+          "scope": "Sharp marginal history bounds for this fixed current-resident cohort, unrestricted paths among at least three dwellings; cap is an assumption, not ACS data. No origin-risk cohort, policy motive or feasible institutional exit identified."
+        }
+      ]
+    },
+    {
+      "age": "70 to 74 years",
+      "total": 16228208,
+      "same_house": 15431418,
+      "different_house": 796790,
+      "scenarios": [
+        {
+          "population": 16228208,
+          "different_endpoint": 796790,
+          "max_moves": null,
+          "ever_moved_persons": {
+            "lower": 796790,
+            "upper": 16228208
+          },
+          "move_events": {
+            "lower": 796790,
+            "upper": null
+          },
+          "ever_moved_share": {
+            "lower": {
+              "numerator": 398395,
+              "denominator": 8114104
+            },
+            "upper": {
+              "numerator": 1,
+              "denominator": 1
+            }
+          },
+          "institutional_feasible_exit_share": null,
+          "scope": "Sharp marginal history bounds for this fixed current-resident cohort, unrestricted paths among at least three dwellings; cap is an assumption, not ACS data. No origin-risk cohort, policy motive or feasible institutional exit identified."
+        },
+        {
+          "population": 16228208,
+          "different_endpoint": 796790,
+          "max_moves": 1,
+          "ever_moved_persons": {
+            "lower": 796790,
+            "upper": 796790
+          },
+          "move_events": {
+            "lower": 796790,
+            "upper": 796790
+          },
+          "ever_moved_share": {
+            "lower": {
+              "numerator": 398395,
+              "denominator": 8114104
+            },
+            "upper": {
+              "numerator": 398395,
+              "denominator": 8114104
+            }
+          },
+          "institutional_feasible_exit_share": null,
+          "scope": "Sharp marginal history bounds for this fixed current-resident cohort, unrestricted paths among at least three dwellings; cap is an assumption, not ACS data. No origin-risk cohort, policy motive or feasible institutional exit identified."
+        },
+        {
+          "population": 16228208,
+          "different_endpoint": 796790,
+          "max_moves": 2,
+          "ever_moved_persons": {
+            "lower": 796790,
+            "upper": 16228208
+          },
+          "move_events": {
+            "lower": 796790,
+            "upper": 32456416
+          },
+          "ever_moved_share": {
+            "lower": {
+              "numerator": 398395,
+              "denominator": 8114104
+            },
+            "upper": {
+              "numerator": 1,
+              "denominator": 1
+            }
+          },
+          "institutional_feasible_exit_share": null,
+          "scope": "Sharp marginal history bounds for this fixed current-resident cohort, unrestricted paths among at least three dwellings; cap is an assumption, not ACS data. No origin-risk cohort, policy motive or feasible institutional exit identified."
+        }
+      ]
+    },
+    {
+      "age": "75 years and over",
+      "total": 25660192,
+      "same_house": 24139750,
+      "different_house": 1520442,
+      "scenarios": [
+        {
+          "population": 25660192,
+          "different_endpoint": 1520442,
+          "max_moves": null,
+          "ever_moved_persons": {
+            "lower": 1520442,
+            "upper": 25660192
+          },
+          "move_events": {
+            "lower": 1520442,
+            "upper": null
+          },
+          "ever_moved_share": {
+            "lower": {
+              "numerator": 760221,
+              "denominator": 12830096
+            },
+            "upper": {
+              "numerator": 1,
+              "denominator": 1
+            }
+          },
+          "institutional_feasible_exit_share": null,
+          "scope": "Sharp marginal history bounds for this fixed current-resident cohort, unrestricted paths among at least three dwellings; cap is an assumption, not ACS data. No origin-risk cohort, policy motive or feasible institutional exit identified."
+        },
+        {
+          "population": 25660192,
+          "different_endpoint": 1520442,
+          "max_moves": 1,
+          "ever_moved_persons": {
+            "lower": 1520442,
+            "upper": 1520442
+          },
+          "move_events": {
+            "lower": 1520442,
+            "upper": 1520442
+          },
+          "ever_moved_share": {
+            "lower": {
+              "numerator": 760221,
+              "denominator": 12830096
+            },
+            "upper": {
+              "numerator": 760221,
+              "denominator": 12830096
+            }
+          },
+          "institutional_feasible_exit_share": null,
+          "scope": "Sharp marginal history bounds for this fixed current-resident cohort, unrestricted paths among at least three dwellings; cap is an assumption, not ACS data. No origin-risk cohort, policy motive or feasible institutional exit identified."
+        },
+        {
+          "population": 25660192,
+          "different_endpoint": 1520442,
+          "max_moves": 2,
+          "ever_moved_persons": {
+            "lower": 1520442,
+            "upper": 25660192
+          },
+          "move_events": {
+            "lower": 1520442,
+            "upper": 51320384
+          },
+          "ever_moved_share": {
+            "lower": {
+              "numerator": 760221,
+              "denominator": 12830096
+            },
+            "upper": {
+              "numerator": 1,
+              "denominator": 1
+            }
+          },
+          "institutional_feasible_exit_share": null,
+          "scope": "Sharp marginal history bounds for this fixed current-resident cohort, unrestricted paths among at least three dwellings; cap is an assumption, not ACS data. No origin-risk cohort, policy motive or feasible institutional exit identified."
+        }
+      ]
+    }
+  ],
+  "scope": "Already-inspected2024 ACS weighted estimates treated as fixed endpoint counts for identification algebra, not true census counts or confidence bounds. No new historical holdout, simulator fit, policy elasticity or event-to-year conversion."
+}

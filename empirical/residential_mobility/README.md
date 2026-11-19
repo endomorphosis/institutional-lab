@@ -136,3 +136,7 @@ The [replicate-source audit](../../docs/RESIDENTIAL_MOBILITY_UNCERTAINTY_SOURCES
 documents why the inspected public VRE package cannot supply covariance for this
 one-year B07001 benchmark: it is a five-year package and omits B07001. A separate
 PUMS design is a possible next step, not a drop-in uncertainty correction.
+
+## Endpoint/event identification and target readiness
+
+[The event-history diagnostic](../../docs/ENDPOINT_EVENT_IDENTIFICATION.md) computes exact conditional bounds on ever-moved people and event totals under explicit optional move caps. Its target contract refuses direct scoring of integrated move-event counts against ACS endpoints and leaves institutional feasible-exit shares unidentified.
