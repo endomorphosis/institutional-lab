@@ -67,3 +67,6 @@ is hash-pinned. See [WEALTH_TAX_TARGET.md](WEALTH_TAX_TARGET.md) for the
 actual target's typed matching requirements; this assay does not satisfy
 them and makes no claim about net fiscal effects, ruler incentives or
 owner discipline.
+
+See [the fallback routing extension](WEALTH_TAX_ROUTING_ASSAY.md) for an
+allocation replay that separates destination switching from aggregate outflow.
