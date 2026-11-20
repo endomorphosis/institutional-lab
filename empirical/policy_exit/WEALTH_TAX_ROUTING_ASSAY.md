@@ -36,3 +36,6 @@ Replay with
 The independent test enumerates all feasible placements, ranks feasible
 choices lexicographically by priority, and reconstructs the comparison from
 the resulting four cell means instead of reusing the allocator or 2SLS fit.
+
+See the [timing assay](WEALTH_TAX_TIMING_ASSAY.md) for identical annual
+endpoints with different dates of exit and different origin receipts.

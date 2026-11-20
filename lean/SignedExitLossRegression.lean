@@ -21,3 +21,9 @@ example : loss (fun r => decide (r.contribution < 0)) people ≤ loss large peop
 -- sound when its multiplier is negative.
 example : (-20 : Int) ≤ loss large people := by decide
 example : ¬ ((1 : Int) * (-10) ≤ loss (fun _ => true) [⟨-10⟩, ⟨-10⟩]) := by decide
+
+-- A matched terminal departure can have a different incentive by timing.
+example : 0 < 3 - timingLoss false 4 2 ∧ 3 - timingLoss true 4 2 ≤ 0 :=
+  timing_separates_incentive 3 4 2 (by decide) (by decide)
+example : ¬ ∃ f : Bool → Bool, ∀ e : Bool, f true = decide (3 ≤ timingLoss e 4 2) :=
+  endpoint_cannot_classify_timing 3 4 2 (by decide) (by decide)

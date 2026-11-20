@@ -8,3 +8,5 @@ import SignedExitLoss
 #print axioms SignedExitLoss.lower_bound_sufficient
 #print axioms SignedExitLoss.upper_bound_extracts
 #print axioms SignedExitLoss.negative_added_loss_weakens
+#print axioms SignedExitLoss.timing_separates_incentive
+#print axioms SignedExitLoss.endpoint_cannot_classify_timing

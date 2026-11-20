@@ -117,4 +117,31 @@ theorem negative_added_loss_weakens (baseline gain : Int)
   have h := expansion_identity small large rs subset
   unfold extractReturn; omega
 
+/-- Fixed ending absence, with its discounted receipt loss and a pre-end
+    receipt loss that applies only to early departures. -/
+def timingLoss (early : Bool) (preEnd ending : Int) : Int :=
+  ending + (if early then preEnd else 0)
+
+theorem timing_separates_incentive (gain preEnd ending : Int)
+    (lateExtracts : ending < gain) (earlyRestrains : gain ≤ ending + preEnd) :
+    0 < gain - timingLoss false preEnd ending ∧
+    gain - timingLoss true preEnd ending ≤ 0 := by
+  simp [timingLoss]
+  omega
+
+/-- Adding the same observed terminal departure to both cases does not
+    allow any Boolean decision rule on that endpoint alone. -/
+theorem endpoint_cannot_classify_timing (gain preEnd ending : Int)
+    (lateExtracts : ending < gain) (earlyRestrains : gain ≤ ending + preEnd) :
+    ¬ ∃ classifier : Bool → Bool,
+        ∀ early : Bool, classifier true = decide (gain ≤ timingLoss early preEnd ending) := by
+  rintro ⟨classifier, heq⟩
+  have h1 : classifier true = true := by
+    simpa [timingLoss, earlyRestrains] using heq true
+  have h2 : classifier true = false := by
+    have h : ¬ gain ≤ ending := by omega
+    simpa [timingLoss, h] using heq false
+  rw [h1] at h2
+  contradiction
+
 end SignedExitLoss

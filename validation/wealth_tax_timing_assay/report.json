@@ -1,0 +1,223 @@
+{
+  "discount": {
+    "denominator": 2,
+    "numerator": 1
+  },
+  "first_period_gain": {
+    "denominator": 1,
+    "numerator": 3
+  },
+  "no_extraction_sites": {
+    "entrant": "C",
+    "routine": "O",
+    "sensitive1": "O",
+    "sensitive2": "O",
+    "stayer": "O"
+  },
+  "predecessor_sha256": "bbce071a5703bf03972906a03ef4a3485f8b65338c55f27d49dc1fd7fe32aada",
+  "scenarios": {
+    "early": {
+      "departure_phase": 1,
+      "extraction_minus_restraint": {
+        "denominator": 1,
+        "numerator": -3
+      },
+      "final_sites": {
+        "entrant": "C",
+        "routine": "O",
+        "sensitive1": "C",
+        "sensitive2": "O",
+        "stayer": "O"
+      },
+      "gross_annual_outflow": [
+        "sensitive1"
+      ],
+      "ledger": [
+        {
+          "applications": [
+            {
+              "person": "sensitive1",
+              "ranked_sites": [
+                "C"
+              ]
+            }
+          ],
+          "capacities": {
+            "B": 0,
+            "C": 1,
+            "O": 0
+          },
+          "denied": [],
+          "moves": [
+            {
+              "destination": "C",
+              "origin": "O",
+              "person": "sensitive1"
+            }
+          ],
+          "phase": 1
+        },
+        {
+          "applications": [],
+          "capacities": {
+            "B": 0,
+            "C": 1,
+            "O": 0
+          },
+          "denied": [],
+          "moves": [],
+          "phase": 2
+        }
+      ],
+      "origin_discounted_receipt_loss": {
+        "denominator": 1,
+        "numerator": 6
+      },
+      "receipts": [
+        {
+          "assigned_site": "C",
+          "discounted_loss": {
+            "denominator": 1,
+            "numerator": 4
+          },
+          "extraction_receipt": {
+            "denominator": 1,
+            "numerator": 0
+          },
+          "no_extraction_receipt": {
+            "denominator": 1,
+            "numerator": 4
+          },
+          "phase": 1,
+          "weight": {
+            "denominator": 1,
+            "numerator": 1
+          }
+        },
+        {
+          "assigned_site": "C",
+          "discounted_loss": {
+            "denominator": 1,
+            "numerator": 2
+          },
+          "extraction_receipt": {
+            "denominator": 1,
+            "numerator": 0
+          },
+          "no_extraction_receipt": {
+            "denominator": 1,
+            "numerator": 4
+          },
+          "phase": 2,
+          "weight": {
+            "denominator": 2,
+            "numerator": 1
+          }
+        }
+      ],
+      "weak_restraint": true
+    },
+    "late": {
+      "departure_phase": 2,
+      "extraction_minus_restraint": {
+        "denominator": 1,
+        "numerator": 1
+      },
+      "final_sites": {
+        "entrant": "C",
+        "routine": "O",
+        "sensitive1": "C",
+        "sensitive2": "O",
+        "stayer": "O"
+      },
+      "gross_annual_outflow": [
+        "sensitive1"
+      ],
+      "ledger": [
+        {
+          "applications": [],
+          "capacities": {
+            "B": 0,
+            "C": 1,
+            "O": 0
+          },
+          "denied": [],
+          "moves": [],
+          "phase": 1
+        },
+        {
+          "applications": [
+            {
+              "person": "sensitive1",
+              "ranked_sites": [
+                "C"
+              ]
+            }
+          ],
+          "capacities": {
+            "B": 0,
+            "C": 1,
+            "O": 0
+          },
+          "denied": [],
+          "moves": [
+            {
+              "destination": "C",
+              "origin": "O",
+              "person": "sensitive1"
+            }
+          ],
+          "phase": 2
+        }
+      ],
+      "origin_discounted_receipt_loss": {
+        "denominator": 1,
+        "numerator": 2
+      },
+      "receipts": [
+        {
+          "assigned_site": "O",
+          "discounted_loss": {
+            "denominator": 1,
+            "numerator": 0
+          },
+          "extraction_receipt": {
+            "denominator": 1,
+            "numerator": 4
+          },
+          "no_extraction_receipt": {
+            "denominator": 1,
+            "numerator": 4
+          },
+          "phase": 1,
+          "weight": {
+            "denominator": 1,
+            "numerator": 1
+          }
+        },
+        {
+          "assigned_site": "C",
+          "discounted_loss": {
+            "denominator": 1,
+            "numerator": 2
+          },
+          "extraction_receipt": {
+            "denominator": 1,
+            "numerator": 0
+          },
+          "no_extraction_receipt": {
+            "denominator": 1,
+            "numerator": 4
+          },
+          "phase": 2,
+          "weight": {
+            "denominator": 2,
+            "numerator": 1
+          }
+        }
+      ],
+      "weak_restraint": false
+    }
+  },
+  "scope": "synthetic branch and receipt assumptions; no empirical or behavioral validation"
+}
