@@ -137,3 +137,8 @@ claiming causal identification or statistical significance.
 benchmark against the full count distribution, without fitting higher-order
 targets, and gives a necessary third-factorial-moment bound for the stated
 stable multiplicative class.
+
+[PANEL_TRANSPORT.md](PANEL_TRANSPORT.md) checks whether the frozen 2022 pair
+multiplier transports to the next release's incoming Wave 1 panel after
+conditioning on its own marginal month rates. Participant-key overlap checks,
+selection rules and cross-release limitations are recorded.
