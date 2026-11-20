@@ -20,3 +20,7 @@ Reproduce: `python3 -m empirical.succession.deposition`. The exact output is in 
 
 For the distinct enactment/confirmation selection check, see the
 [successor assignment audit](ASSIGNMENT_AUDIT.md).
+
+The opt-in [effective-control observer](OBSERVER.md) now exercises a narrow
+simulated funded-removal endpoint. It is not a historical deposition crosswalk:
+the nominal/effective role, causal event codes and time units still differ.
