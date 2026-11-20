@@ -1,0 +1,7 @@
+import ExitIdentification
+
+#print axioms ExitIdentification.same_realized_history
+#print axioms ExitIdentification.different_counterfactual_departures
+#print axioms ExitIdentification.no_feasible_exit_identifier
+#print axioms ExitIdentification.opposite_strict_returns
+#print axioms ExitIdentification.no_history_identifier

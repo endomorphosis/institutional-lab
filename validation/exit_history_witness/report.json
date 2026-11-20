@@ -1,0 +1,317 @@
+{
+  "canonical_observation_sha256": "7eb9a3a56ce528dfd520dbc9c384867b5f9335fcc8d1ded40b39b1e37dfabd20",
+  "common_observation": {
+    "policy": "restraint",
+    "rows": [
+      {
+        "month": 1,
+        "mover": null,
+        "person": "routine",
+        "residence": "origin-dwelling",
+        "sample": "synthetic"
+      },
+      {
+        "month": 2,
+        "mover": 3,
+        "person": "routine",
+        "residence": "destination-dwelling",
+        "sample": "synthetic"
+      },
+      {
+        "month": 3,
+        "mover": 1,
+        "person": "routine",
+        "residence": "destination-dwelling",
+        "sample": "synthetic"
+      },
+      {
+        "month": 4,
+        "mover": 1,
+        "person": "routine",
+        "residence": "destination-dwelling",
+        "sample": "synthetic"
+      },
+      {
+        "month": 5,
+        "mover": 1,
+        "person": "routine",
+        "residence": "destination-dwelling",
+        "sample": "synthetic"
+      },
+      {
+        "month": 6,
+        "mover": 1,
+        "person": "routine",
+        "residence": "destination-dwelling",
+        "sample": "synthetic"
+      },
+      {
+        "month": 7,
+        "mover": 3,
+        "person": "routine",
+        "residence": "origin-dwelling",
+        "sample": "synthetic"
+      },
+      {
+        "month": 8,
+        "mover": 1,
+        "person": "routine",
+        "residence": "origin-dwelling",
+        "sample": "synthetic"
+      },
+      {
+        "month": 9,
+        "mover": 1,
+        "person": "routine",
+        "residence": "origin-dwelling",
+        "sample": "synthetic"
+      },
+      {
+        "month": 10,
+        "mover": 1,
+        "person": "routine",
+        "residence": "origin-dwelling",
+        "sample": "synthetic"
+      },
+      {
+        "month": 11,
+        "mover": 1,
+        "person": "routine",
+        "residence": "origin-dwelling",
+        "sample": "synthetic"
+      },
+      {
+        "month": 12,
+        "mover": 1,
+        "person": "routine",
+        "residence": "origin-dwelling",
+        "sample": "synthetic"
+      },
+      {
+        "month": 1,
+        "mover": null,
+        "person": "candidate",
+        "residence": "origin-dwelling",
+        "sample": "synthetic"
+      },
+      {
+        "month": 2,
+        "mover": 1,
+        "person": "candidate",
+        "residence": "origin-dwelling",
+        "sample": "synthetic"
+      },
+      {
+        "month": 3,
+        "mover": 1,
+        "person": "candidate",
+        "residence": "origin-dwelling",
+        "sample": "synthetic"
+      },
+      {
+        "month": 4,
+        "mover": 1,
+        "person": "candidate",
+        "residence": "origin-dwelling",
+        "sample": "synthetic"
+      },
+      {
+        "month": 5,
+        "mover": 1,
+        "person": "candidate",
+        "residence": "origin-dwelling",
+        "sample": "synthetic"
+      },
+      {
+        "month": 6,
+        "mover": 1,
+        "person": "candidate",
+        "residence": "origin-dwelling",
+        "sample": "synthetic"
+      },
+      {
+        "month": 7,
+        "mover": 1,
+        "person": "candidate",
+        "residence": "origin-dwelling",
+        "sample": "synthetic"
+      },
+      {
+        "month": 8,
+        "mover": 1,
+        "person": "candidate",
+        "residence": "origin-dwelling",
+        "sample": "synthetic"
+      },
+      {
+        "month": 9,
+        "mover": 1,
+        "person": "candidate",
+        "residence": "origin-dwelling",
+        "sample": "synthetic"
+      },
+      {
+        "month": 10,
+        "mover": 1,
+        "person": "candidate",
+        "residence": "origin-dwelling",
+        "sample": "synthetic"
+      },
+      {
+        "month": 11,
+        "mover": 1,
+        "person": "candidate",
+        "residence": "origin-dwelling",
+        "sample": "synthetic"
+      },
+      {
+        "month": 12,
+        "mover": 1,
+        "person": "candidate",
+        "residence": "origin-dwelling",
+        "sample": "synthetic"
+      }
+    ]
+  },
+  "common_payoff_inputs": {
+    "baseline": 10,
+    "contribution": 5,
+    "gain": 3
+  },
+  "common_synthetic_observer": {
+    "actual_move_event_count_identified": false,
+    "baseline_adults": 2,
+    "excluded_baseline_children": 0,
+    "institutional_feasible_exit_identified": false,
+    "national_estimate": false,
+    "nonbaseline_people": 0,
+    "reference_year": 2022,
+    "repeat_flag_share_complete": {
+      "denominator": 2,
+      "numerator": 1
+    },
+    "repeat_residence_share_complete": {
+      "denominator": 2,
+      "numerator": 1
+    },
+    "totals": {
+      "complete_endpoint_return_people": 1,
+      "complete_flag_histories": 2,
+      "complete_residence_histories": 2,
+      "discordant_transitions": 0,
+      "flag_observed_months": 22,
+      "flagged_move_months": 2,
+      "jointly_observed_transitions": 22,
+      "missing_person_months": 0,
+      "observed_person_months": 24,
+      "repeat_flagged_people": 1,
+      "repeat_residence_change_people": 1,
+      "residence_changes": 2,
+      "residence_comparable_transitions": 22
+    },
+    "window": "January through December; transitions February through December"
+  },
+  "scope": "synthetic identification counterexample, not fitted evidence",
+  "worlds": {
+    "closed": {
+      "counterfactual_candidate_december": {
+        "month": 12,
+        "mover": 1,
+        "person": "candidate",
+        "residence": "origin-dwelling",
+        "sample": "synthetic"
+      },
+      "counterfactual_synthetic_observer": {
+        "actual_move_event_count_identified": false,
+        "baseline_adults": 2,
+        "excluded_baseline_children": 0,
+        "institutional_feasible_exit_identified": false,
+        "national_estimate": false,
+        "nonbaseline_people": 0,
+        "reference_year": 2022,
+        "repeat_flag_share_complete": {
+          "denominator": 2,
+          "numerator": 1
+        },
+        "repeat_residence_share_complete": {
+          "denominator": 2,
+          "numerator": 1
+        },
+        "totals": {
+          "complete_endpoint_return_people": 1,
+          "complete_flag_histories": 2,
+          "complete_residence_histories": 2,
+          "discordant_transitions": 0,
+          "flag_observed_months": 22,
+          "flagged_move_months": 2,
+          "jointly_observed_transitions": 22,
+          "missing_person_months": 0,
+          "observed_person_months": 24,
+          "repeat_flagged_people": 1,
+          "repeat_residence_change_people": 1,
+          "residence_changes": 2,
+          "residence_comparable_transitions": 22
+        },
+        "window": "January through December; transitions February through December"
+      },
+      "extraction_return": 13,
+      "extraction_slot": false,
+      "incremental_departures": 0,
+      "net_extraction_incentive": 3,
+      "restraint_return": 10,
+      "signed_loss": 0,
+      "strict_restraint": false,
+      "weak_restraint": false
+    },
+    "open": {
+      "counterfactual_candidate_december": {
+        "month": 12,
+        "mover": 3,
+        "person": "candidate",
+        "residence": "destination-dwelling",
+        "sample": "synthetic"
+      },
+      "counterfactual_synthetic_observer": {
+        "actual_move_event_count_identified": false,
+        "baseline_adults": 2,
+        "excluded_baseline_children": 0,
+        "institutional_feasible_exit_identified": false,
+        "national_estimate": false,
+        "nonbaseline_people": 0,
+        "reference_year": 2022,
+        "repeat_flag_share_complete": {
+          "denominator": 2,
+          "numerator": 1
+        },
+        "repeat_residence_share_complete": {
+          "denominator": 2,
+          "numerator": 1
+        },
+        "totals": {
+          "complete_endpoint_return_people": 1,
+          "complete_flag_histories": 2,
+          "complete_residence_histories": 2,
+          "discordant_transitions": 0,
+          "flag_observed_months": 22,
+          "flagged_move_months": 3,
+          "jointly_observed_transitions": 22,
+          "missing_person_months": 0,
+          "observed_person_months": 24,
+          "repeat_flagged_people": 1,
+          "repeat_residence_change_people": 1,
+          "residence_changes": 3,
+          "residence_comparable_transitions": 22
+        },
+        "window": "January through December; transitions February through December"
+      },
+      "extraction_return": 8,
+      "extraction_slot": true,
+      "incremental_departures": 1,
+      "net_extraction_incentive": -2,
+      "restraint_return": 10,
+      "signed_loss": 5,
+      "strict_restraint": true,
+      "weak_restraint": true
+    }
+  }
+}

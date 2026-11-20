@@ -58,6 +58,9 @@ The single-move assumption collapses the interval because it excludes all return
 
 ## Feasible institutional exit remains unidentified
 
+[The full-history witness](EXIT_HISTORY_WITNESS.md) extends this limit to
+identical realized monthly paths with opposite counterfactual owner incentives.
+
 `institutional_feasible_exit_share` is null in every scenario. Residential moves include ordinary within-jurisdiction changes and do not measure opportunity, admission, liquidity, motives or counterfactual escape from a particular institutional policy. People who never move may have many feasible options; an observed residential move does not establish the policy-specific outside option of interest. No lower bound on that institutional-feasibility quantity is asserted from D.
 
 The current-resident cohort excludes deaths and people who left and remain abroad, while including arrivals from abroad; it is not an origin risk set. “From abroad” includes the documented territories/returning-resident conventions, and annual interviews use overlapping lookback windows rather than a single calendar-year event census. Consequently these conditional history bounds must not be applied to integrated-engine event totals or used to infer an origin-population annual exit hazard.
