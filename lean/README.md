@@ -298,3 +298,9 @@ coding differences, and the separation from causal inference and simulation.
 confirmation guarantees zero first-year depositions in the confirmed subset.
 See the [assignment audit](../empirical/succession/ASSIGNMENT_AUDIT.md) for
 the distinct prospective and retrospective designs.
+
+`SuccessionRetention.lean` proves the payoff threshold for a conditional succession
+forecast, and its `SuccessionRequestAudit` namespace proves sharp count intervals
+for total and unfulfilled applications with incomplete request records. The count
+model assumes a fixed window, one request opportunity per household and complete
+recording of departure. See [the residence assay and interpretation](../empirical/succession/RETENTION.md).

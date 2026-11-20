@@ -63,6 +63,15 @@ def check(report):
                 assert r["priority_receipt"]["chosen"] == selected
                 assert r["priority_receipt"]["used_child_priority"]
     assert len(signatures) == 1
+    # Project away payoffs, fees and application receipts. These published
+    # residence/succession outcomes do not identify the request status.
+    rows = report["scenarios"]
+    decided = rows["retention_flip"]["arms"]["priority"]
+    rejected = rows["both_request_unaffordable_fee"]["arms"]["priority"]
+    project = lambda r: (r["residence_after"], r["opening"], r["priority_receipt"])
+    assert project(decided) == project(rejected)
+    assert not decided["requested"] and rejected["requested"]
+    assert rejected["receipt"]["reason"] == "moving_food"
     print("Independent receipt reconstruction validated 6 applications/decisions and openings.")
 
 

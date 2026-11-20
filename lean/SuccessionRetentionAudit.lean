@@ -3,3 +3,8 @@ import SuccessionRetention
 #print axioms SuccessionRetention.strict_exit_flip_iff
 #print axioms SuccessionRetention.no_flip_without_award
 #print axioms SuccessionRetention.nonnegative_award_preserves_staying
+
+#print axioms SuccessionRequestAudit.blocked_sharp
+#print axioms SuccessionRequestAudit.requests_sharp
+#print axioms SuccessionRequestAudit.complete_request_logs_identify
+#print axioms SuccessionRequestAudit.no_exact_blocked_estimator
