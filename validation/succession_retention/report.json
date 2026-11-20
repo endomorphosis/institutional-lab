@@ -1,0 +1,100 @@
+{
+  "candidate": 23,
+  "conditional_engine_choices": {
+    "original": 6,
+    "priority": 23
+  },
+  "does_not_move_any_simulated_person": true,
+  "scenarios": {
+    "flips": {
+      "belief": "1/4",
+      "choices": {
+        "original": {
+          "conditional_nomination": false,
+          "stay": false,
+          "stay_payoff": 2
+        },
+        "priority": {
+          "conditional_nomination": true,
+          "stay": true,
+          "stay_payoff": "7/2"
+        }
+      },
+      "home_excluding_office": 2,
+      "office_increment": 6,
+      "outside": 3
+    },
+    "office_is_a_burden": {
+      "belief": "1/4",
+      "choices": {
+        "original": {
+          "conditional_nomination": false,
+          "stay": true,
+          "stay_payoff": 3
+        },
+        "priority": {
+          "conditional_nomination": true,
+          "stay": false,
+          "stay_payoff": "5/2"
+        }
+      },
+      "home_excluding_office": 3,
+      "office_increment": -2,
+      "outside": 3
+    },
+    "outside_gain_too_large": {
+      "belief": "1/4",
+      "choices": {
+        "original": {
+          "conditional_nomination": false,
+          "stay": false,
+          "stay_payoff": 2
+        },
+        "priority": {
+          "conditional_nomination": true,
+          "stay": false,
+          "stay_payoff": "7/2"
+        }
+      },
+      "home_excluding_office": 2,
+      "office_increment": 6,
+      "outside": 4
+    },
+    "ties_stay": {
+      "belief": "1/4",
+      "choices": {
+        "original": {
+          "conditional_nomination": false,
+          "stay": false,
+          "stay_payoff": 2
+        },
+        "priority": {
+          "conditional_nomination": true,
+          "stay": true,
+          "stay_payoff": "3"
+        }
+      },
+      "home_excluding_office": 2,
+      "office_increment": 4,
+      "outside": 3
+    },
+    "vacancy_not_expected": {
+      "belief": "0",
+      "choices": {
+        "original": {
+          "conditional_nomination": false,
+          "stay": false,
+          "stay_payoff": 2
+        },
+        "priority": {
+          "conditional_nomination": true,
+          "stay": false,
+          "stay_payoff": "2"
+        }
+      },
+      "home_excluding_office": 2,
+      "office_increment": 6,
+      "outside": 3
+    }
+  }
+}

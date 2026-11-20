@@ -1,0 +1,5 @@
+import SuccessionRetention
+
+#print axioms SuccessionRetention.strict_exit_flip_iff
+#print axioms SuccessionRetention.no_flip_without_award
+#print axioms SuccessionRetention.nonnegative_award_preserves_staying

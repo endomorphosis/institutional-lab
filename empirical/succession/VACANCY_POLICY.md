@@ -13,3 +13,6 @@ The assay sets common initial genealogies and an incumbent age that triggers the
 This tests selection conditional on a realized vacancy, not anticipatory deterrence, legitimacy, a regency, rivalry, or primogeniture as a historical package. It does not estimate how often any vacancy would occur, establish a welfare effect, or attribute a personal actor to automated auditing. The policy models direct children rather than the historical close-family category. No new formal theorem is claimed.
 
 Reproduce: `python3 -m validation.succession_vacancy_policy.assay` yields the [paired receipt report](../../validation/succession_vacancy_policy/report.json). `python3 -m validation.succession_vacancy_policy.independent_review` separately computes each expected outcome from the unmodified world's candidate roster and checks raw transitions.
+
+The [retention assay](RETENTION.md) feeds these conditional choices into an
+explicit pre-vacancy decision on whether to stay. It does not alter the core run.
