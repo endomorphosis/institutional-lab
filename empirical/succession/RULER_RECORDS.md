@@ -29,3 +29,6 @@ The [report](../../validation/succession_ruler_records/report.json) records exac
 
 See [common-support diagnostics](RULER_OVERLAP.md) for comparisons restricted to
 archival labels observed within the same polity and fixed calendar bins.
+
+See [deposition actors versus successors](KIN_ROLES.md) for the source's separate
+close-family codes for who removed the ruler and who took the office.
