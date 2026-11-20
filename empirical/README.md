@@ -99,3 +99,8 @@ historical evidence, simulator calibration, causal identification or Lean result
 published PUMS statistics before computing a replicate-weight ratio standard
 error. This is a separate estimator and coarse mobility definition, not an
 uncertainty correction for the B07001 state-age model.
+
+[Swedish wealth-tax outflow target](policy_exit/WEALTH_TAX_TARGET.md) pins a
+registered cross-border migration response to the 2007 repeal. Its typed
+comparison separates the annual flow slope from stock changes, universal
+exit probabilities, and owner incentives.

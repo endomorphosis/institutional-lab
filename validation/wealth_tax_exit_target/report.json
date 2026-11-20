@@ -1,0 +1,183 @@
+{
+  "additional_scope": {
+    "effective_rate": "wealth tax payments divided by total household net wealth",
+    "identifying_requirements": [
+      "credible untreated trends in annual migration for classified groups",
+      "repeal exposure supplies a relevant effective-tax first stage",
+      "no group-specific concurrent shocks or anticipation that confound the instrument",
+      "no direct differential instrument channel beyond effective tax for the slope interpretation",
+      "stable enough classification/measurement and no control contamination that invalidates comparison"
+    ],
+    "risk_set_note": "person group-year rate as specified by study; exact microdata cell counts not reconstructed",
+    "treatment_context": "statutory above-threshold marginal rate 1.5% to zero; effective mean treated rate fell about 0.5 percentage points"
+  },
+  "confidence_interval": {
+    "exact_endpoints": null,
+    "level": {
+      "denominator": 20,
+      "numerator": 19
+    },
+    "location": "Figure 4A, Sweden predicted wealth",
+    "note": "plotted; no numeric endpoints transcribed"
+  },
+  "estimate": {
+    "denominator": 125,
+    "numerator": -21
+  },
+  "illustrative_scaling": {
+    "alternatives": [
+      {
+        "toy_wald_coefficient": {
+          "denominator": 125,
+          "numerator": -21
+        },
+        "treated_after": {
+          "denominator": 25000,
+          "numerator": 29
+        },
+        "treated_before": {
+          "denominator": 500,
+          "numerator": 1
+        },
+        "unchanged_control": {
+          "denominator": 1000,
+          "numerator": 1
+        }
+      },
+      {
+        "toy_wald_coefficient": {
+          "denominator": 125,
+          "numerator": -21
+        },
+        "treated_after": {
+          "denominator": 25000,
+          "numerator": 279
+        },
+        "treated_before": {
+          "denominator": 250,
+          "numerator": 3
+        },
+        "unchanged_control": {
+          "denominator": 1000,
+          "numerator": 1
+        }
+      }
+    ],
+    "hypothetical_log_net_of_tax_change": {
+      "denominator": 200,
+      "numerator": 1
+    },
+    "scope": "synthetic arithmetic only; not an estimate or simulator calibration"
+  },
+  "refused_uses": {
+    "owner_discipline": {
+      "candidate_kind": "study_comparison",
+      "candidate_minus_printed_point": null,
+      "dimension_mismatches": [],
+      "institutional_feasibility": null,
+      "missing_simulation_bridges": [],
+      "owner_discipline": null,
+      "owner_loss": null,
+      "permission_is_not_external_validation": true,
+      "status": "refuse",
+      "universal_exit_probability": null,
+      "unknown_simulation_bridges": [],
+      "unsupported_purpose": true
+    },
+    "owner_loss": {
+      "candidate_kind": "study_comparison",
+      "candidate_minus_printed_point": null,
+      "dimension_mismatches": [],
+      "institutional_feasibility": null,
+      "missing_simulation_bridges": [],
+      "owner_discipline": null,
+      "owner_loss": null,
+      "permission_is_not_external_validation": true,
+      "status": "refuse",
+      "universal_exit_probability": null,
+      "unknown_simulation_bridges": [],
+      "unsupported_purpose": true
+    },
+    "resident_stock_elasticity": {
+      "candidate_kind": "study_comparison",
+      "candidate_minus_printed_point": null,
+      "dimension_mismatches": [],
+      "institutional_feasibility": null,
+      "missing_simulation_bridges": [],
+      "owner_discipline": null,
+      "owner_loss": null,
+      "permission_is_not_external_validation": true,
+      "status": "refuse",
+      "universal_exit_probability": null,
+      "unknown_simulation_bridges": [],
+      "unsupported_purpose": true
+    },
+    "universal_exit_probability": {
+      "candidate_kind": "study_comparison",
+      "candidate_minus_printed_point": null,
+      "dimension_mismatches": [],
+      "institutional_feasibility": null,
+      "missing_simulation_bridges": [],
+      "owner_discipline": null,
+      "owner_loss": null,
+      "permission_is_not_external_validation": true,
+      "status": "refuse",
+      "universal_exit_probability": null,
+      "unknown_simulation_bridges": [],
+      "unsupported_purpose": true
+    }
+  },
+  "reported_standard_error": {
+    "denominator": 1000,
+    "numerator": 53
+  },
+  "scope": "conditional before/after policy-response target; no re-estimation, universal feasibility or payoff inference",
+  "source": {
+    "anchor": "Sections 3.1 and 5.1\u20135.2; Equation 4; Figure 3B (printed p.44, PDF p.45); Figure 4A",
+    "bytes": 1886045,
+    "doi": "10.3386/w32153",
+    "sha256": "066e8ea4ab162cfd82dd0182e1965edf1c94767e98c8dfb08c149b477c2720ab",
+    "url": "https://www.nber.org/system/files/working_papers/w32153/w32153.pdf",
+    "version": "revised January 2026"
+  },
+  "study": "Jakobsen, Kleven, Kolsrud, Landais, and Mu\u00f1oz, Taxing Top Wealth",
+  "target_signature": {
+    "coefficient_unit": "annual outflow probability fraction per log net-of-tax-rate unit",
+    "control": "individuals in predicted percentiles 80 to 90 of household net wealth",
+    "destination": "outside Sweden at end of same calendar year",
+    "estimation_window": [
+      2001,
+      2013
+    ],
+    "estimator": "Eq.4 group-year 2SLS, treated x post instrument, group and post indicators",
+    "horizon": "one calendar year per group-year outcome",
+    "origin": "Sweden at start of calendar year",
+    "outcome": "annual registered gross out-migration flow rate",
+    "outcome_unit": "probability fraction",
+    "policy_variable": "log(1 minus group effective average wealth-tax rate)",
+    "population": "Swedish linked administrative wealth and migration study population",
+    "reform": "Swedish wealth tax repeal, January 2007",
+    "risk_set": "group-year individuals at risk of leaving Sweden, not just movers",
+    "treated": "individuals in predicted top 2 percent of household net wealth"
+  },
+  "unmatched_simulation": {
+    "candidate_kind": "simulation",
+    "candidate_minus_printed_point": null,
+    "dimension_mismatches": [],
+    "institutional_feasibility": null,
+    "missing_simulation_bridges": [
+      "population",
+      "boundary_and_clock",
+      "policy_and_exposure",
+      "risk_set_and_estimator",
+      "comparability_and_identification"
+    ],
+    "owner_discipline": null,
+    "owner_loss": null,
+    "permission_is_not_external_validation": true,
+    "status": "refuse",
+    "universal_exit_probability": null,
+    "unknown_simulation_bridges": [],
+    "unsupported_purpose": false
+  }
+}
