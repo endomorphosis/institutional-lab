@@ -132,3 +132,8 @@ summaries on the frozen count-benchmark domain. Seasonal-product normalization,
 raw support, denominators and an explicitly feasible restricted stable-propensity
 construction separate count concentration from chronological shape without
 claiming causal identification or statistical significance.
+
+[PROPENSITY_COUNTS.md](PROPENSITY_COUNTS.md) checks the stable two-point
+benchmark against the full count distribution, without fitting higher-order
+targets, and gives a necessary third-factorial-moment bound for the stated
+stable multiplicative class.
