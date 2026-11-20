@@ -1,0 +1,732 @@
+{
+  "candidate": 23,
+  "common_offer": {
+    "home": 2,
+    "office_increment": 6,
+    "probability": "1/4"
+  },
+  "conditional_no_move_choices": {
+    "original": 6,
+    "priority": 23
+  },
+  "scenarios": {
+    "both_request": {
+      "arms": {
+        "original": {
+          "destination": 1,
+          "home_payoff": "2",
+          "household": [
+            23
+          ],
+          "inventory_loss": 1,
+          "movement_fee_per_adult": 1,
+          "nominated_if_no_move": false,
+          "old_office_end": "DEATH",
+          "opening": {
+            "current": 6,
+            "due_target": null,
+            "effective_tick": 2,
+            "group": 0,
+            "previous": 4,
+            "previous_alive": false,
+            "previous_group": 0
+          },
+          "opening_eligible": [
+            3,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22
+          ],
+          "opening_eligible_children": [
+            22
+          ],
+          "portable_food_after": 9,
+          "portable_food_before": 10,
+          "receipt": {
+            "accepted": true,
+            "admission": {
+              "accepted": true,
+              "arrival_food": 9,
+              "arrival_required": 2,
+              "birth_allowance": 12,
+              "birth_slots": 3,
+              "care_workers": [
+                32,
+                34,
+                36
+              ],
+              "condition": "continued observed cooperation; age expiry reserves births only, no meal/work/estate or maturation credit",
+              "energy": 4,
+              "future_machines": 4,
+              "global_age_expiries": 2,
+              "governance_food": 2,
+              "governance_workers": [
+                46
+              ],
+              "gross_harvest": 80,
+              "harvest_workers": [
+                43,
+                42,
+                41,
+                40,
+                39,
+                38,
+                37,
+                35,
+                33,
+                31,
+                23,
+                30,
+                29,
+                28,
+                27
+              ],
+              "horizon": 1,
+              "industry_workers": [
+                45,
+                44
+              ],
+              "local_age_expiries": 1,
+              "material_total": 6,
+              "meal_shortfall": 0,
+              "movement_fee_per_adult": 1,
+              "movement_food": 1,
+              "net_harvest": 65,
+              "opening_bank": 64,
+              "opening_food": 4,
+              "paid_service": 20,
+              "process_food": 2,
+              "projected_closing_bank": 113,
+              "reason": "accepted",
+              "required_closing_liquidity": 4,
+              "uncovered_children": []
+            },
+            "destination": 1,
+            "food_cost": 1,
+            "household": [
+              23
+            ],
+            "movement_fee_per_adult": 1,
+            "origin": 0,
+            "payment_sources": [
+              [
+                23,
+                1
+              ]
+            ],
+            "portable_food_after": {
+              "23": 9
+            },
+            "portable_food_before": {
+              "23": 10
+            },
+            "public_resources_moved": 0,
+            "reason": "accepted",
+            "scores": null
+          },
+          "requested": true,
+          "residence_after": [
+            1
+          ],
+          "residence_before": [
+            0
+          ],
+          "rng_unchanged": true
+        },
+        "priority": {
+          "destination": 1,
+          "home_payoff": "7/2",
+          "household": [
+            23
+          ],
+          "inventory_loss": 1,
+          "movement_fee_per_adult": 1,
+          "nominated_if_no_move": true,
+          "old_office_end": "DEATH",
+          "opening": {
+            "current": 22,
+            "due_target": null,
+            "effective_tick": 2,
+            "group": 0,
+            "previous": 4,
+            "previous_alive": false,
+            "previous_group": 0
+          },
+          "opening_eligible": [
+            3,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22
+          ],
+          "opening_eligible_children": [
+            22
+          ],
+          "portable_food_after": 9,
+          "portable_food_before": 10,
+          "priority_receipt": {
+            "chosen": 22,
+            "eligible": [
+              3,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22
+            ],
+            "eligible_children": [
+              22
+            ],
+            "group": 0,
+            "incumbent": 4,
+            "opening": 2,
+            "used_child_priority": true
+          },
+          "receipt": {
+            "accepted": true,
+            "admission": {
+              "accepted": true,
+              "arrival_food": 9,
+              "arrival_required": 2,
+              "birth_allowance": 12,
+              "birth_slots": 3,
+              "care_workers": [
+                32,
+                34,
+                36
+              ],
+              "condition": "continued observed cooperation; age expiry reserves births only, no meal/work/estate or maturation credit",
+              "energy": 4,
+              "future_machines": 4,
+              "global_age_expiries": 2,
+              "governance_food": 2,
+              "governance_workers": [
+                46
+              ],
+              "gross_harvest": 80,
+              "harvest_workers": [
+                43,
+                42,
+                41,
+                40,
+                39,
+                38,
+                37,
+                35,
+                33,
+                31,
+                23,
+                30,
+                29,
+                28,
+                27
+              ],
+              "horizon": 1,
+              "industry_workers": [
+                45,
+                44
+              ],
+              "local_age_expiries": 1,
+              "material_total": 6,
+              "meal_shortfall": 0,
+              "movement_fee_per_adult": 1,
+              "movement_food": 1,
+              "net_harvest": 65,
+              "opening_bank": 64,
+              "opening_food": 4,
+              "paid_service": 20,
+              "process_food": 2,
+              "projected_closing_bank": 113,
+              "reason": "accepted",
+              "required_closing_liquidity": 4,
+              "uncovered_children": []
+            },
+            "destination": 1,
+            "food_cost": 1,
+            "household": [
+              23
+            ],
+            "movement_fee_per_adult": 1,
+            "origin": 0,
+            "payment_sources": [
+              [
+                23,
+                1
+              ]
+            ],
+            "portable_food_after": {
+              "23": 9
+            },
+            "portable_food_before": {
+              "23": 10
+            },
+            "public_resources_moved": 0,
+            "reason": "accepted",
+            "scores": null
+          },
+          "requested": true,
+          "residence_after": [
+            1
+          ],
+          "residence_before": [
+            0
+          ],
+          "rng_unchanged": true
+        }
+      },
+      "common_prechoice_sha256": "d128698565d8eb8f7ebe526f4f44cf1cfb1492e00533db005c3c8949520c0c80",
+      "fee_shock": false,
+      "outside_net_payoff": 4
+    },
+    "both_request_unaffordable_fee": {
+      "arms": {
+        "original": {
+          "destination": 1,
+          "home_payoff": "2",
+          "household": [
+            23
+          ],
+          "inventory_loss": 0,
+          "movement_fee_per_adult": 12,
+          "nominated_if_no_move": false,
+          "old_office_end": "DEATH",
+          "opening": {
+            "current": 6,
+            "due_target": null,
+            "effective_tick": 2,
+            "group": 0,
+            "previous": 4,
+            "previous_alive": false,
+            "previous_group": 0
+          },
+          "opening_eligible": [
+            3,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ],
+          "opening_eligible_children": [
+            22,
+            23
+          ],
+          "portable_food_after": 10,
+          "portable_food_before": 10,
+          "receipt": {
+            "accepted": false,
+            "destination": 1,
+            "household": [
+              23
+            ],
+            "origin": 0,
+            "reason": "moving_food"
+          },
+          "requested": true,
+          "residence_after": [
+            0
+          ],
+          "residence_before": [
+            0
+          ],
+          "rng_unchanged": true
+        },
+        "priority": {
+          "destination": 1,
+          "home_payoff": "7/2",
+          "household": [
+            23
+          ],
+          "inventory_loss": 0,
+          "movement_fee_per_adult": 12,
+          "nominated_if_no_move": true,
+          "old_office_end": "DEATH",
+          "opening": {
+            "current": 23,
+            "due_target": null,
+            "effective_tick": 2,
+            "group": 0,
+            "previous": 4,
+            "previous_alive": false,
+            "previous_group": 0
+          },
+          "opening_eligible": [
+            3,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ],
+          "opening_eligible_children": [
+            22,
+            23
+          ],
+          "portable_food_after": 10,
+          "portable_food_before": 10,
+          "priority_receipt": {
+            "chosen": 23,
+            "eligible": [
+              3,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "eligible_children": [
+              22,
+              23
+            ],
+            "group": 0,
+            "incumbent": 4,
+            "opening": 2,
+            "used_child_priority": true
+          },
+          "receipt": {
+            "accepted": false,
+            "destination": 1,
+            "household": [
+              23
+            ],
+            "origin": 0,
+            "reason": "moving_food"
+          },
+          "requested": true,
+          "residence_after": [
+            0
+          ],
+          "residence_before": [
+            0
+          ],
+          "rng_unchanged": true
+        }
+      },
+      "common_prechoice_sha256": "d128698565d8eb8f7ebe526f4f44cf1cfb1492e00533db005c3c8949520c0c80",
+      "fee_shock": true,
+      "outside_net_payoff": 4
+    },
+    "retention_flip": {
+      "arms": {
+        "original": {
+          "destination": 1,
+          "home_payoff": "2",
+          "household": [
+            23
+          ],
+          "inventory_loss": 1,
+          "movement_fee_per_adult": 1,
+          "nominated_if_no_move": false,
+          "old_office_end": "DEATH",
+          "opening": {
+            "current": 6,
+            "due_target": null,
+            "effective_tick": 2,
+            "group": 0,
+            "previous": 4,
+            "previous_alive": false,
+            "previous_group": 0
+          },
+          "opening_eligible": [
+            3,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22
+          ],
+          "opening_eligible_children": [
+            22
+          ],
+          "portable_food_after": 9,
+          "portable_food_before": 10,
+          "receipt": {
+            "accepted": true,
+            "admission": {
+              "accepted": true,
+              "arrival_food": 9,
+              "arrival_required": 2,
+              "birth_allowance": 12,
+              "birth_slots": 3,
+              "care_workers": [
+                32,
+                34,
+                36
+              ],
+              "condition": "continued observed cooperation; age expiry reserves births only, no meal/work/estate or maturation credit",
+              "energy": 4,
+              "future_machines": 4,
+              "global_age_expiries": 2,
+              "governance_food": 2,
+              "governance_workers": [
+                46
+              ],
+              "gross_harvest": 80,
+              "harvest_workers": [
+                43,
+                42,
+                41,
+                40,
+                39,
+                38,
+                37,
+                35,
+                33,
+                31,
+                23,
+                30,
+                29,
+                28,
+                27
+              ],
+              "horizon": 1,
+              "industry_workers": [
+                45,
+                44
+              ],
+              "local_age_expiries": 1,
+              "material_total": 6,
+              "meal_shortfall": 0,
+              "movement_fee_per_adult": 1,
+              "movement_food": 1,
+              "net_harvest": 65,
+              "opening_bank": 64,
+              "opening_food": 4,
+              "paid_service": 20,
+              "process_food": 2,
+              "projected_closing_bank": 113,
+              "reason": "accepted",
+              "required_closing_liquidity": 4,
+              "uncovered_children": []
+            },
+            "destination": 1,
+            "food_cost": 1,
+            "household": [
+              23
+            ],
+            "movement_fee_per_adult": 1,
+            "origin": 0,
+            "payment_sources": [
+              [
+                23,
+                1
+              ]
+            ],
+            "portable_food_after": {
+              "23": 9
+            },
+            "portable_food_before": {
+              "23": 10
+            },
+            "public_resources_moved": 0,
+            "reason": "accepted",
+            "scores": null
+          },
+          "requested": true,
+          "residence_after": [
+            1
+          ],
+          "residence_before": [
+            0
+          ],
+          "rng_unchanged": true
+        },
+        "priority": {
+          "destination": 1,
+          "home_payoff": "7/2",
+          "household": [
+            23
+          ],
+          "inventory_loss": 0,
+          "movement_fee_per_adult": 1,
+          "nominated_if_no_move": true,
+          "old_office_end": "DEATH",
+          "opening": {
+            "current": 23,
+            "due_target": null,
+            "effective_tick": 2,
+            "group": 0,
+            "previous": 4,
+            "previous_alive": false,
+            "previous_group": 0
+          },
+          "opening_eligible": [
+            3,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ],
+          "opening_eligible_children": [
+            22,
+            23
+          ],
+          "portable_food_after": 10,
+          "portable_food_before": 10,
+          "priority_receipt": {
+            "chosen": 23,
+            "eligible": [
+              3,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "eligible_children": [
+              22,
+              23
+            ],
+            "group": 0,
+            "incumbent": 4,
+            "opening": 2,
+            "used_child_priority": true
+          },
+          "receipt": null,
+          "requested": false,
+          "residence_after": [
+            0
+          ],
+          "residence_before": [
+            0
+          ],
+          "rng_unchanged": true
+        }
+      },
+      "common_prechoice_sha256": "d128698565d8eb8f7ebe526f4f44cf1cfb1492e00533db005c3c8949520c0c80",
+      "fee_shock": false,
+      "outside_net_payoff": 3
+    }
+  },
+  "schema": "institutional-lab/succession-residence/v1",
+  "siblings": [
+    22,
+    23
+  ]
+}
