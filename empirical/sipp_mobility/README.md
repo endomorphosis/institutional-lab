@@ -116,3 +116,11 @@ point ratio, primary-versus-replicate-base perturbation envelope, and exact
 primary-centered versus replicate-base-centered Fay quadratic sensitivity.
 It preserves the earlier QA receipt and distinguishes verified arithmetic from
 unestablished population uncertainty; no population SE or CI is reported.
+
+## Monthly count mechanism benchmark
+
+[COUNT_BENCHMARK.md](COUNT_BENCHMARK.md) reports the weighted edited-month count
+histogram on the same matched complete adult domain. Exact mean-fitted binomial
+and month-specific independent predictions are compared with observed any,
+repeat and second factorial moments. This is a descriptive mechanism check,
+not an independence p-value or an institutional-exit calibration.
