@@ -219,6 +219,9 @@ class InstitutionalMechanismWorld(FinanceMixin, MigrationMixin, CircularRecruitm
                    e['group']==group and e['reserved_shifts']>=1 and e['food']>=2
                    for e in self.circular_events)
 
+    def _select_executive_replacement(self, group, previous, candidates, upcoming_tick):
+        return candidates[(upcoming_tick+group)%len(candidates)] if candidates else None
+
     def _apply_executive_transitions(self, upcoming_tick):
         for gi in range(3):
             old = self.executives[gi]
@@ -230,7 +233,9 @@ class InstitutionalMechanismWorld(FinanceMixin, MigrationMixin, CircularRecruitm
             candidates=sorted((p.pid for p in self.living(group=gi,adult=True) if self._eligible(p)))
             if due:
                 candidates=[pid for pid in candidates if pid!=pending['pid']]
-            replacement=candidates[(upcoming_tick+gi)%len(candidates)] if candidates else None
+            replacement=self._select_executive_replacement(gi, old, tuple(candidates), upcoming_tick)
+            if replacement is not None and replacement not in candidates:
+                raise ValueError("replacement must belong to the eligible candidate list")
             self.executives[gi]=replacement
             if due:
                 del self.pending_removals[gi]

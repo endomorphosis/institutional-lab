@@ -9,3 +9,6 @@ The ordered phase index is 0 at initialization, `2k-1` at opening `k`, and `2k` 
 In the controlled two-step assay, the same one-unit diversion is settled in both arms. With auditing enabled it schedules a removal, but the initial incumbent is still censored at the first settlement (phase 2); the replacement is observed at the next opening (phase 3). Without auditing, the initial incumbent still holds the role at the final cutoff (phase 4). Four tested seeds produce the same controlled pattern and are not four independent historical observations. This establishes that the observer separates detection from completed removal without changing a paired raw run. It is neither a measured hazard nor a comparison between succession regimes.
 
 Reproduce: `python3 -m validation.succession_observer.independent_review`. The [assay output](../../validation/succession_observer/report.json) checks those expected control spells against raw settlement/transition receipts from the uninstrumented engine. See the [historical target](DEPOSITION_TARGET.md) for differences between the historical coding and this first effective-control measurement. No new Lean identification theorem is claimed by this adapter.
+
+The [death-vacancy policy assay](VACANCY_POLICY.md) changes the choice within
+the eligible pool while leaving the incumbent's recorded end fixed.
