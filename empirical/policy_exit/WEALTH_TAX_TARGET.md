@@ -82,3 +82,7 @@ estimate and uncertainty, scope refusals, and toy arithmetic. Only aggregate
 metadata is tracked, not the source PDF or administrative microdata.
 `python3 -m unittest empirical.tests.test_wealth_tax_target -v` tests
 the exact arithmetic, scope guards, compatibility and receipt.
+
+[The synthetic design check](WEALTH_TAX_DESIGN.md) reconstructs annual
+group-year risk sets and exact residualized 2SLS without claiming a
+replication of the restricted study data.
