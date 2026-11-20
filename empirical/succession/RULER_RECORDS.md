@@ -26,3 +26,6 @@ python3 validation/succession_ruler_records/independent_review.py bloodisthicker
 ```
 
 The [report](../../validation/succession_ruler_records/report.json) records exact counts and fractions for bins 1, 5 and 10. The SQL check independently aggregates the raw TSV. No new Lean theorem or historical identification claim is made here.
+
+See [common-support diagnostics](RULER_OVERLAP.md) for comparisons restricted to
+archival labels observed within the same polity and fixed calendar bins.
