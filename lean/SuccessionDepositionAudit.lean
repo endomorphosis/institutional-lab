@@ -1,0 +1,7 @@
+import SuccessionDeposition
+
+#print axioms SuccessionDeposition.swap_keeps_summary
+#print axioms SuccessionDeposition.swap_changes_horizon
+#print axioms SuccessionDeposition.no_summary_classifier
+#print axioms SuccessionDeposition.authors_rounded_bounds
+#print axioms SuccessionDeposition.authors_rank_robust

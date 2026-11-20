@@ -124,3 +124,8 @@ The companion `INFINITE_HORIZON_ANALYSIS.md` supplies the code-specific argument
 That conclusion is a demographic property shared across these configurations, not an ESS ranking and not a disproof of neocameralism. It does not license claiming that every imaginable finite society must disappear. Taking population size to infinity first needs a specified model family; it is not addressed by fixed-capacity extinction. Quasi-stationary survival-conditioned comparisons and finite-time invasion tests remain distinct estimands.
 
 **Current defensible conclusion:** the requested broad infinite-generation ESS verdict is not identified. The next rigorous deliverables are an exact conditional discipline test, explicit institutional transmission/invasion rules, an ecological-limit analysis, and an honestly bounded full-engine stress experiment. Success in one does not substitute for success in the others.
+
+For the distinct hereditary comparator, see the
+[historical succession-deposition benchmark](../empirical/succession/DEPOSITION_TARGET.md).
+It constrains what a descriptive historical comparison would measure, not the
+effectiveness of shareholder removal or resident exit in neocameralism.

@@ -104,3 +104,7 @@ uncertainty correction for the B07001 state-age model.
 registered cross-border migration response to the 2007 repeal. Its typed
 comparison separates the annual flow slope from stock changes, universal
 exit probabilities, and owner incentives.
+
+- [Historical succession/deposition target](succession/DEPOSITION_TARGET.md):
+  descriptive 42-state reign data, exact rounding bounds, and a formal
+  demonstration that the aggregate shares do not identify fixed-horizon risk.

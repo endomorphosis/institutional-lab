@@ -284,3 +284,12 @@ strict mixed-support condition, zero-value common-action characterization and
 an attaining draw-conditioned policy. Natural weights and signed integer payoff
 totals require positive total weight for an expectation interpretation. See
 `docs/ADMISSION_INFORMATION.md` for assumptions and the separate Python examples.
+
+## Historical succession observability
+
+`SuccessionDeposition.lean` establishes integer count bounds and a robust
+descriptive ordering conditional on a whole-percent rounding model for the
+authors' published Table 1. It also proves that two equal aggregate summaries
+can hide different by-horizon deposition counts. See the
+[empirical scope](../empirical/succession/DEPOSITION_TARGET.md) for source,
+coding differences, and the separation from causal inference and simulation.
