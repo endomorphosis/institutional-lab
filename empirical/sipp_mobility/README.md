@@ -124,3 +124,11 @@ histogram on the same matched complete adult domain. Exact mean-fitted binomial
 and month-specific independent predictions are compared with observed any,
 repeat and second factorial moments. This is a descriptive mechanism check,
 not an independence p-value or an institutional-exit calibration.
+
+## Chronological pair diagnostic
+
+[LAG_PAIRS.md](LAG_PAIRS.md) retains all 55 calendar-pair joint rates and lag
+summaries on the frozen count-benchmark domain. Seasonal-product normalization,
+raw support, denominators and an explicitly feasible restricted stable-propensity
+construction separate count concentration from chronological shape without
+claiming causal identification or statistical significance.

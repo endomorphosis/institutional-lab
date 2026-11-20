@@ -1,0 +1,3356 @@
+{
+  "primary_no_december": {
+    "no_december": 750
+  },
+  "primary_source": {
+    "files": {
+      "dictionary.pdf": {
+        "bytes": 3991831,
+        "sha256": "0f1c5fbd29b24d3f1c18e7168a0f6d9fdfa7578b58d247fa9f475093a6db894f",
+        "url": "https://www2.census.gov/programs-surveys/sipp/tech-documentation/data-dictionaries/2023/2023_SIPP_Data_Dictionary.pdf"
+      },
+      "pu2023_csv.zip": {
+        "bytes": 109036604,
+        "sha256": "9c5363d56aca2041db20d46d17b81e9be931eb5b18bd5f5238b367d2dd7fb74b",
+        "url": "https://www2.census.gov/programs-surveys/sipp/data/datasets/2023/pu2023_csv.zip"
+      },
+      "schema.json": {
+        "bytes": 755059,
+        "sha256": "a1985e1a6dcc8006521bdf22c7ffd36f37f752921b59972f2dbdeb6cd6328113",
+        "url": "https://www2.census.gov/programs-surveys/sipp/data/datasets/2023/pu2023_schema.json"
+      }
+    },
+    "reference_year": 2022,
+    "release": 2023,
+    "retrieved_utc": "2026-11-19",
+    "wave": 1
+  },
+  "prior_receipt_sha256": "da7449d062594389334b14dfb57f5056a83a9d53f8dadcc4d47f8ab78461f662",
+  "replicate_source": {
+    "files": {
+      "rw2023_csv.zip": {
+        "bytes": 665305538,
+        "sha256": "c83cdd8f3237f63c4b00ae1adfd87fcd828759ef2c375313dabcdf21d4ee01a5",
+        "url": "https://www2.census.gov/programs-surveys/sipp/data/datasets/2023/rw2023_csv.zip"
+      },
+      "rw2023_dictionary.txt": {
+        "bytes": 1412,
+        "sha256": "8311e830fda9aa31ede6d466f5e2d1cd304b529be4dae0be231bb2992e46308c",
+        "url": "https://www2.census.gov/programs-surveys/sipp/data/datasets/2023/rw2023_dictionary.txt"
+      },
+      "rw2023_schema.json": {
+        "bytes": 22164,
+        "sha256": "9a7c9ddfa1344f96a65425590a4efc34919a131a34b669f0fa89a075dd85c6e9",
+        "url": "https://www2.census.gov/programs-surveys/sipp/data/datasets/2023/rw2023_schema.json"
+      }
+    },
+    "reference_year": 2022,
+    "release": 2023
+  },
+  "result": {
+    "adjacent": {
+      "calendar_pairs": 10,
+      "excess_mean_joint_rate": {
+        "denominator": "217573130324884096792194538791675",
+        "numerator": "24023167639124916286852158398",
+        "value": 0.00011041422074156442
+      },
+      "joint_to_independent": {
+        "denominator": "10038888617904353473878676391",
+        "numerator": "22050472437466811617304755590",
+        "value": 2.196505338064993
+      },
+      "mean_independent_rate": {
+        "denominator": "217573130324884096792194538791675",
+        "numerator": "20077777235808706947757352782",
+        "value": 9.228059184435234e-05
+      },
+      "mean_joint_rate": {
+        "denominator": "8516124516172915",
+        "numerator": "1726174262764",
+        "value": 0.00020269481258591675
+      },
+      "person_pair_opportunities": 320060,
+      "raw_joint_pair_occurrences": 69,
+      "relative_to_global_multiplier": {
+        "denominator": "6446997255086116475870138692384153807133",
+        "numerator": "6303223980532911562414740808952950137652",
+        "value": 0.9776991878754439
+      },
+      "stable_propensity_mean_joint_rate": {
+        "denominator": "217679807888660388858237228352545444564160915",
+        "numerator": "45128980785602815331090970846689076649931",
+        "value": 0.00020731817628525995
+      },
+      "weighted_joint_pair_mass": {
+        "denominator": "2500000",
+        "numerator": "1294630697073",
+        "value": 517852.2788292
+      },
+      "weighted_pair_denominator": {
+        "denominator": "2000000",
+        "numerator": "5109674709703749",
+        "value": 2554837354.8518744
+      }
+    },
+    "by_lag": [
+      {
+        "calendar_pairs": 10,
+        "excess_mean_joint_rate": {
+          "denominator": "217573130324884096792194538791675",
+          "numerator": "24023167639124916286852158398",
+          "value": 0.00011041422074156442
+        },
+        "joint_to_independent": {
+          "denominator": "10038888617904353473878676391",
+          "numerator": "22050472437466811617304755590",
+          "value": 2.196505338064993
+        },
+        "lag": 1,
+        "mean_independent_rate": {
+          "denominator": "217573130324884096792194538791675",
+          "numerator": "20077777235808706947757352782",
+          "value": 9.228059184435234e-05
+        },
+        "mean_joint_rate": {
+          "denominator": "8516124516172915",
+          "numerator": "1726174262764",
+          "value": 0.00020269481258591675
+        },
+        "person_pair_opportunities": 320060,
+        "raw_joint_pair_occurrences": 69,
+        "relative_to_global_multiplier": {
+          "denominator": "6446997255086116475870138692384153807133",
+          "numerator": "6303223980532911562414740808952950137652",
+          "value": 0.9776991878754439
+        },
+        "stable_propensity_mean_joint_rate": {
+          "denominator": "217679807888660388858237228352545444564160915",
+          "numerator": "45128980785602815331090970846689076649931",
+          "value": 0.00020731817628525995
+        },
+        "weighted_joint_pair_mass": {
+          "denominator": "2500000",
+          "numerator": "1294630697073",
+          "value": 517852.2788292
+        },
+        "weighted_pair_denominator": {
+          "denominator": "2000000",
+          "numerator": "5109674709703749",
+          "value": 2554837354.8518744
+        }
+      },
+      {
+        "calendar_pairs": 9,
+        "excess_mean_joint_rate": {
+          "denominator": "391631634584791374225950169825015",
+          "numerator": "50919674709856996093078654888",
+          "value": 0.0001300193095071141
+        },
+        "joint_to_independent": {
+          "denominator": "4640203607290487949828460669",
+          "numerator": "11005162946022612461463292530",
+          "value": 2.371698286844951
+        },
+        "lag": 2,
+        "mean_independent_rate": {
+          "denominator": "391631634584791374225950169825015",
+          "numerator": "37121628858323903598627685352",
+          "value": 9.478710497347929e-05
+        },
+        "mean_joint_rate": {
+          "denominator": "15329024129111247",
+          "numerator": "3446062951952",
+          "value": 0.00022480641448059338
+        },
+        "person_pair_opportunities": 288054,
+        "raw_joint_pair_occurrences": 55,
+        "relative_to_global_multiplier": {
+          "denominator": "20859645664483101561479095203121862883529",
+          "numerator": "22021117702323357794879153113103370851588",
+          "value": 1.0556803340057617
+        },
+        "stable_propensity_mean_joint_rate": {
+          "denominator": "391823654199588699944827011034581800215489647",
+          "numerator": "83438582657932406245916380812487451534116",
+          "value": 0.0002129493249415466
+        },
+        "weighted_joint_pair_mass": {
+          "denominator": "1250000",
+          "numerator": "646136803491",
+          "value": 516909.4427928
+        },
+        "weighted_pair_denominator": {
+          "denominator": "20000000",
+          "numerator": "45987072387333741",
+          "value": 2299353619.366687
+        }
+      },
+      {
+        "calendar_pairs": 8,
+        "excess_mean_joint_rate": {
+          "denominator": "522175512779721832301266893100020",
+          "numerator": "117800796788426780109641673659",
+          "value": 0.0002255961719869478
+        },
+        "joint_to_independent": {
+          "denominator": "49220728513686418189407711676",
+          "numerator": "167021525302113198299049385335",
+          "value": 3.393316806671621
+        },
+        "lag": 3,
+        "mean_independent_rate": {
+          "denominator": "130543878194930458075316723275005",
+          "numerator": "12305182128421604547351927919",
+          "value": 9.426088989057983e-05
+        },
+        "mean_joint_rate": {
+          "denominator": "6812899612938332",
+          "numerator": "2179154053061",
+          "value": 0.0003198570618775276
+        },
+        "person_pair_opportunities": 256048,
+        "raw_joint_pair_occurrences": 70,
+        "relative_to_global_multiplier": {
+          "denominator": "110633825909068895099290125016255188131558",
+          "numerator": "167103417075195767938794951122075448876783",
+          "value": 1.510418858808515
+        },
+        "stable_propensity_mean_joint_rate": {
+          "denominator": "261215769466392466629884674023054533476993098",
+          "numerator": "55316912954534447549645062508127594065779",
+          "value": 0.0002117671267226132
+        },
+        "weighted_joint_pair_mass": {
+          "denominator": "10000000",
+          "numerator": "6537462159183",
+          "value": 653746.2159183
+        },
+        "weighted_pair_denominator": {
+          "denominator": "2500000",
+          "numerator": "5109674709703749",
+          "value": 2043869883.8814995
+        }
+      },
+      {
+        "calendar_pairs": 7,
+        "excess_mean_joint_rate": {
+          "denominator": "20306825496989182367271490287223",
+          "numerator": "1238471746194776568941459676",
+          "value": 6.098795433970712e-05
+        },
+        "joint_to_independent": {
+          "denominator": "1402375497394895822249257390",
+          "numerator": "2331229307040978248955352147",
+          "value": 1.6623431537213502
+        },
+        "lag": 4,
+        "mean_independent_rate": {
+          "denominator": "60920476490967547101814470861669",
+          "numerator": "5609501989579583288997029560",
+          "value": 9.20790892108548e-05
+        },
+        "mean_joint_rate": {
+          "denominator": "35767722967926243",
+          "numerator": "5474859609236",
+          "value": 0.00015306704355056192
+        },
+        "person_pair_opportunities": 224042,
+        "raw_joint_pair_occurrences": 44,
+        "relative_to_global_multiplier": {
+          "denominator": "47281959650837784547412670047561125079925",
+          "numerator": "34985584865880107955656911062871165327109",
+          "value": 0.7399351702898422
+        },
+        "stable_propensity_mean_joint_rate": {
+          "denominator": "43535961577732077771647445670509088912832183",
+          "numerator": "9006087552540530389983365723344976205700",
+          "value": 0.0002068654791616454
+        },
+        "weighted_joint_pair_mass": {
+          "denominator": "5000000",
+          "numerator": "1368714902309",
+          "value": 273742.9804618
+        },
+        "weighted_pair_denominator": {
+          "denominator": "20000000",
+          "numerator": "35767722967926243",
+          "value": 1788386148.3963122
+        }
+      },
+      {
+        "calendar_pairs": 6,
+        "excess_mean_joint_rate": {
+          "denominator": "14504875354992273119479635919445",
+          "numerator": "316367378878318165513044908",
+          "value": 2.181110634428383e-05
+        },
+        "joint_to_independent": {
+          "denominator": "502717958028377741614159669",
+          "numerator": "632140976660416991142223495",
+          "value": 1.2574465792700675
+        },
+        "lag": 5,
+        "mean_independent_rate": {
+          "denominator": "130543878194930458075316723275005",
+          "numerator": "11059795076624310315511512718",
+          "value": 8.4720901734738e-05
+        },
+        "mean_joint_rate": {
+          "denominator": "15329024129111247",
+          "numerator": "1633031722366",
+          "value": 0.00010653200807902183
+        },
+        "person_pair_opportunities": 192036,
+        "raw_joint_pair_occurrences": 22,
+        "relative_to_global_multiplier": {
+          "denominator": "6779779096655466782816051818213138927587",
+          "numerator": "3794705517703858252672178370737737632506",
+          "value": 0.5597093155403581
+        },
+        "stable_propensity_mean_joint_rate": {
+          "denominator": "130607884733196233314942337011527266738496549",
+          "numerator": "24859190021070044870325523333448176067819",
+          "value": 0.00019033452744336235
+        },
+        "weighted_joint_pair_mass": {
+          "denominator": "5000000",
+          "numerator": "816515861183",
+          "value": 163303.1722366
+        },
+        "weighted_pair_denominator": {
+          "denominator": "10000000",
+          "numerator": "15329024129111247",
+          "value": 1532902412.9111247
+        }
+      },
+      {
+        "calendar_pairs": 5,
+        "excess_mean_joint_rate": {
+          "denominator": "652719390974652290376583616375025",
+          "numerator": "43136271007667016455988655546",
+          "value": 6.608700707244986e-05
+        },
+        "joint_to_independent": {
+          "denominator": "26488131221316092050266963652",
+          "numerator": "48056266725149600278261291425",
+          "value": 1.814256593778754
+        },
+        "lag": 6,
+        "mean_independent_rate": {
+          "denominator": "652719390974652290376583616375025",
+          "numerator": "52976262442632184100533927304",
+          "value": 8.116238490100176e-05
+        },
+        "mean_joint_rate": {
+          "denominator": "5109674709703749",
+          "numerator": "752396494186",
+          "value": 0.00014724939197345162
+        },
+        "person_pair_opportunities": 160030,
+        "raw_joint_pair_occurrences": 28,
+        "relative_to_global_multiplier": {
+          "denominator": "59537584808010322246859874299430749874266",
+          "numerator": "48079829034754502451044057762763399583465",
+          "value": 0.8075542397259913
+        },
+        "stable_propensity_mean_joint_rate": {
+          "denominator": "653039423665981166574711685057636333692482745",
+          "numerator": "119075169616020644493719748598861499748532",
+          "value": 0.0001823399404396841
+        },
+        "weighted_joint_pair_mass": {
+          "denominator": "2000000",
+          "numerator": "376198247093",
+          "value": 188099.1235465
+        },
+        "weighted_pair_denominator": {
+          "denominator": "4000000",
+          "numerator": "5109674709703749",
+          "value": 1277418677.4259372
+        }
+      },
+      {
+        "calendar_pairs": 4,
+        "excess_mean_joint_rate": {
+          "denominator": "14504875354992273119479635919445",
+          "numerator": "1333583943707366500524589872",
+          "value": 9.194039321740017e-05
+        },
+        "joint_to_independent": {
+          "denominator": "1504958269957654058317326517",
+          "numerator": "3505334185518703809104211325",
+          "value": 2.329190287526933
+        },
+        "lag": 7,
+        "mean_independent_rate": {
+          "denominator": "43514626064976819358438907758335",
+          "numerator": "3009916539915308116634653034",
+          "value": 6.917022647559574e-05
+        },
+        "mean_joint_rate": {
+          "denominator": "5109674709703749",
+          "numerator": "823222858910",
+          "value": 0.0001611106196929959
+        },
+        "person_pair_opportunities": 128024,
+        "raw_joint_pair_occurrences": 19,
+        "relative_to_global_multiplier": {
+          "denominator": "20296240579935114381461402060619497083491",
+          "numerator": "21042317246156625359437286667468669010910",
+          "value": 1.0367593527127916
+        },
+        "stable_propensity_mean_joint_rate": {
+          "denominator": "43535961577732077771647445670509088912832183",
+          "numerator": "6765413526645038127153800686873165694497",
+          "value": 0.0001553982795249763
+        },
+        "weighted_joint_pair_mass": {
+          "denominator": "500000",
+          "numerator": "82322285891",
+          "value": 164644.571782
+        },
+        "weighted_pair_denominator": {
+          "denominator": "5000000",
+          "numerator": "5109674709703749",
+          "value": 1021934941.9407498
+        }
+      },
+      {
+        "calendar_pairs": 3,
+        "excess_mean_joint_rate": {
+          "denominator": "130543878194930458075316723275005",
+          "numerator": "20751729099173728982986084192",
+          "value": 0.00015896363265833788
+        },
+        "joint_to_independent": {
+          "denominator": "1000391895333450597899345201",
+          "numerator": "3594358032730166720772605725",
+          "value": 3.5929499724026606
+        },
+        "lag": 8,
+        "mean_independent_rate": {
+          "denominator": "130543878194930458075316723275005",
+          "numerator": "8003135162667604783194761608",
+          "value": 6.130609319509552e-05
+        },
+        "mean_joint_rate": {
+          "denominator": "15329024129111247",
+          "numerator": "3376519942520",
+          "value": 0.0002202697258534334
+        },
+        "person_pair_opportunities": 96018,
+        "raw_joint_pair_occurrences": 15,
+        "relative_to_global_multiplier": {
+          "denominator": "13491533278511631615554326092314625180423",
+          "numerator": "21576722223358472529360792333317592521630",
+          "value": 1.599278731182049
+        },
+        "stable_propensity_mean_joint_rate": {
+          "denominator": "130607884733196233314942337011527266738496549",
+          "numerator": "17988711038015508820739101456419500240564",
+          "value": 0.00013773066668036597
+        },
+        "weighted_joint_pair_mass": {
+          "denominator": "500000",
+          "numerator": "84412998563",
+          "value": 168825.997126
+        },
+        "weighted_pair_denominator": {
+          "denominator": "20000000",
+          "numerator": "15329024129111247",
+          "value": 766451206.4555624
+        }
+      },
+      {
+        "calendar_pairs": 2,
+        "excess_mean_joint_rate": {
+          "denominator": "26108775638986091615063344655001",
+          "numerator": "567067966124582121171034822",
+          "value": 2.171943924010845e-05
+        },
+        "joint_to_independent": {
+          "denominator": "688156285740561546260326852",
+          "numerator": "971690268802852606845844263",
+          "value": 1.4120197532703855
+        },
+        "lag": 9,
+        "mean_independent_rate": {
+          "denominator": "26108775638986091615063344655001",
+          "numerator": "1376312571481123092520653704",
+          "value": 5.2714558143660654e-05
+        },
+        "mean_joint_rate": {
+          "denominator": "5109674709703749",
+          "numerator": "380333513974",
+          "value": 7.44339973837691e-05
+        },
+        "person_pair_opportunities": 64012,
+        "raw_joint_pair_occurrences": 5,
+        "relative_to_global_multiplier": {
+          "denominator": "7733871989895776795449705283774744299330",
+          "numerator": "4860833475265172449787351618281570463387",
+          "value": 0.6285122745263693
+        },
+        "stable_propensity_mean_joint_rate": {
+          "denominator": "130607884733196233314942337011527266738496549",
+          "numerator": "15467743979791553590899410567549488598660",
+          "value": 0.000118428868298333
+        },
+        "weighted_joint_pair_mass": {
+          "denominator": "5000000",
+          "numerator": "190166756987",
+          "value": 38033.3513974
+        },
+        "weighted_pair_denominator": {
+          "denominator": "10000000",
+          "numerator": "5109674709703749",
+          "value": 510967470.9703749
+        }
+      },
+      {
+        "calendar_pairs": 1,
+        "excess_mean_joint_rate": {
+          "denominator": "8702925212995363871687781551667",
+          "numerator": "23957488910227813426684744",
+          "value": 2.7528087768069134e-06
+        },
+        "joint_to_independent": {
+          "denominator": "48495855412107972182577262",
+          "numerator": "51490541525886448860912855",
+          "value": 1.0617513824290805
+        },
+        "lag": 10,
+        "mean_independent_rate": {
+          "denominator": "8702925212995363871687781551667",
+          "numerator": "387966843296863777460618096",
+          "value": 4.4578901208704484e-05
+        },
+        "mean_joint_rate": {
+          "denominator": "1703224903234583",
+          "numerator": "80616547160",
+          "value": 4.73317099855114e-05
+        },
+        "person_pair_opportunities": 32006,
+        "raw_joint_pair_occurrences": 1,
+        "relative_to_global_multiplier": {
+          "denominator": "109004522829901806267356811700903007771",
+          "numerator": "51515787683439550622825645865981702479",
+          "value": 0.47260229526281533
+        },
+        "stable_propensity_mean_joint_rate": {
+          "denominator": "43535961577732077771647445670509088912832183",
+          "numerator": "4360180913196072250694272468036120310840",
+          "value": 0.00010015124865017872
+        },
+        "weighted_joint_pair_mass": {
+          "denominator": "500000",
+          "numerator": "6046241037",
+          "value": 12092.482074
+        },
+        "weighted_pair_denominator": {
+          "denominator": "20000000",
+          "numerator": "5109674709703749",
+          "value": 255483735.48518744
+        }
+      }
+    ],
+    "count_weight_mass": [
+      {
+        "denominator": "100000000",
+        "numerator": "23195164373596147",
+        "value": 231951643.73596147
+      },
+      {
+        "denominator": "50000000",
+        "numerator": "1059542274114309",
+        "value": 21190845.48228618
+      },
+      {
+        "denominator": "5000000",
+        "numerator": "11023577367687",
+        "value": 2204715.4735374
+      },
+      {
+        "denominator": "625000",
+        "numerator": "68052212039",
+        "value": 108883.5392624
+      },
+      {
+        "denominator": "50000",
+        "numerator": "1382362707",
+        "value": 27647.25414
+      },
+      {
+        "denominator": "1",
+        "numerator": "0",
+        "value": 0.0
+      },
+      {
+        "denominator": "1",
+        "numerator": "0",
+        "value": 0.0
+      },
+      {
+        "denominator": "1",
+        "numerator": "0",
+        "value": 0.0
+      },
+      {
+        "denominator": "1",
+        "numerator": "0",
+        "value": 0.0
+      },
+      {
+        "denominator": "1",
+        "numerator": "0",
+        "value": 0.0
+      },
+      {
+        "denominator": "1",
+        "numerator": "0",
+        "value": 0.0
+      },
+      {
+        "denominator": "1",
+        "numerator": "0",
+        "value": 0.0
+      }
+    ],
+    "design_based_p_value": null,
+    "domain_people": 32006,
+    "domain_weight": {
+      "denominator": "20000000",
+      "numerator": "5109674709703749",
+      "value": 255483735.48518744
+    },
+    "global_multiplier": {
+      "denominator": "51121800174543273627176414402",
+      "numerator": "114850567912286674343563509045",
+      "value": 2.2466064872550775
+    },
+    "half_factorial_second": {
+      "denominator": "1703224903234583",
+      "numerator": "17981664107764",
+      "value": 0.010557422025485385
+    },
+    "independent_pair_sum": {
+      "denominator": "43514626064976819358438907758335",
+      "numerator": "204487200698173094508705657608",
+      "value": 0.004699275144702591
+    },
+    "joint_pair_sum": {
+      "denominator": "1703224903234583",
+      "numerator": "17981664107764",
+      "value": 0.010557422025485385
+    },
+    "month_weight_mass": [
+      {
+        "denominator": "2500000",
+        "numerator": "4544117865761",
+        "value": 1817647.1463044
+      },
+      {
+        "denominator": "1250000",
+        "numerator": "2841113494841",
+        "value": 2272890.7958728
+      },
+      {
+        "denominator": "5000000",
+        "numerator": "12890565129287",
+        "value": 2578113.0258574
+      },
+      {
+        "denominator": "1250000",
+        "numerator": "3480807005951",
+        "value": 2784645.6047608
+      },
+      {
+        "denominator": "1000000",
+        "numerator": "2939663977063",
+        "value": 2939663.977063
+      },
+      {
+        "denominator": "10000000",
+        "numerator": "24707772525117",
+        "value": 2470777.2525117
+      },
+      {
+        "denominator": "10000000",
+        "numerator": "33629371081093",
+        "value": 3362937.1081093
+      },
+      {
+        "denominator": "2000000",
+        "numerator": "4645868408879",
+        "value": 2322934.2044395
+      },
+      {
+        "denominator": "12500000",
+        "numerator": "26285939633191",
+        "value": 2102875.17065528
+      },
+      {
+        "denominator": "10000000",
+        "numerator": "17841977930327",
+        "value": 1784197.7930327
+      },
+      {
+        "denominator": "10000000",
+        "numerator": "16008339851013",
+        "value": 1600833.9851013
+      }
+    ],
+    "nonadjacent": {
+      "calendar_pairs": 45,
+      "excess_mean_joint_rate": {
+        "denominator": "652719390974652290376583616375025",
+        "numerator": "68956245224241256763948020592",
+        "value": 0.00010564454829704776
+      },
+      "joint_to_independent": {
+        "denominator": "13694303852212973384432579337",
+        "numerator": "30933365158273287575419584485",
+        "value": 2.258849043522173
+      },
+      "mean_independent_rate": {
+        "denominator": "72524376774961365597398179597225",
+        "numerator": "6086357267650210393081146372",
+        "value": 8.392153836131263e-05
+      },
+      "mean_joint_rate": {
+        "denominator": "76645120645556235",
+        "numerator": "14529315582236",
+        "value": 0.0001895660866583604
+      },
+      "person_pair_opportunities": 1440270,
+      "raw_joint_pair_occurrences": 259,
+      "relative_to_global_multiplier": {
+        "denominator": "26383539863587746875323750295493133679193",
+        "numerator": "26527313138140951788779148178924337348674",
+        "value": 1.005449354987866
+      },
+      "stable_propensity_mean_joint_rate": {
+        "denominator": "217679807888660388858237228352545444564160915",
+        "numerator": "41041062010025384028281389348544874612078",
+        "value": 0.0001885386725029508
+      },
+      "weighted_joint_pair_mass": {
+        "denominator": "5000000",
+        "numerator": "10896986686677",
+        "value": 2179397.3373354
+      },
+      "weighted_pair_denominator": {
+        "denominator": "4000000",
+        "numerator": "45987072387333741",
+        "value": 11496768096.833435
+      }
+    },
+    "pair_cells": [
+      {
+        "calendar_pairs": 1,
+        "excess_mean_joint_rate": {
+          "denominator": "26108775638986091615063344655001",
+          "numerator": "1708721103854650072642176766",
+          "value": 6.544623644868115e-05
+        },
+        "first_month": 2,
+        "joint_to_independent": {
+          "denominator": "826262693795946291458496064",
+          "numerator": "1680623245723271327779584447",
+          "value": 2.0340059624407028
+        },
+        "mean_independent_rate": {
+          "denominator": "26108775638986091615063344655001",
+          "numerator": "1652525387591892582916992128",
+          "value": 6.329386756552123e-05
+        },
+        "mean_joint_rate": {
+          "denominator": "1703224903234583",
+          "numerator": "219273351202",
+          "value": 0.00012874010401420238
+        },
+        "person_pair_opportunities": 32006,
+        "raw_joint_pair_occurrences": 4,
+        "relative_to_global_multiplier": {
+          "denominator": "9285986390384352318299438950564916150560",
+          "numerator": "8407236332813319103498978745085627608403",
+          "value": 0.9053681514673574
+        },
+        "second_month": 3,
+        "stable_propensity_mean_joint_rate": {
+          "denominator": "130607884733196233314942337011527266738496549",
+          "numerator": "18571972780768704636598877901129832301120",
+          "value": 0.00014219641347616374
+        },
+        "weighted_joint_pair_mass": {
+          "denominator": "10000000",
+          "numerator": "328910026803",
+          "value": 32891.0026803
+        },
+        "weighted_pair_denominator": {
+          "denominator": "20000000",
+          "numerator": "5109674709703749",
+          "value": 255483735.48518744
+        }
+      },
+      {
+        "calendar_pairs": 1,
+        "excess_mean_joint_rate": {
+          "denominator": "26108775638986091615063344655001",
+          "numerator": "4260111758213266310394560998",
+          "value": 0.0001631678105905507
+        },
+        "first_month": 2,
+        "joint_to_independent": {
+          "denominator": "937219956859980983610278512",
+          "numerator": "3067275835966614138807559011",
+          "value": 3.2727385001948477
+        },
+        "mean_independent_rate": {
+          "denominator": "26108775638986091615063344655001",
+          "numerator": "1874439913719961967220557024",
+          "value": 7.179348199388618e-05
+        },
+        "mean_joint_rate": {
+          "denominator": "1703224903234583",
+          "numerator": "400191924826",
+          "value": 0.00023496129258443685
+        },
+        "person_pair_opportunities": 32006,
+        "raw_joint_pair_occurrences": 5,
+        "relative_to_global_multiplier": {
+          "denominator": "10532984037093277827955328666863763479480",
+          "numerator": "15343898709315461578718198987254055808039",
+          "value": 1.4567475518124702
+        },
+        "second_month": 4,
+        "stable_propensity_mean_joint_rate": {
+          "denominator": "130607884733196233314942337011527266738496549",
+          "numerator": "21065968074186555655910657333727526958960",
+          "value": 0.0001612917023900953
+        },
+        "weighted_joint_pair_mass": {
+          "denominator": "10000000",
+          "numerator": "600287887239",
+          "value": 60028.7887239
+        },
+        "weighted_pair_denominator": {
+          "denominator": "20000000",
+          "numerator": "5109674709703749",
+          "value": 255483735.48518744
+        }
+      },
+      {
+        "calendar_pairs": 1,
+        "excess_mean_joint_rate": {
+          "denominator": "26108775638986091615063344655001",
+          "numerator": "259216930758553117226933350",
+          "value": 9.928344949714369e-06
+        },
+        "first_month": 2,
+        "joint_to_independent": {
+          "denominator": "1012300627392511650953197504",
+          "numerator": "1141909092771788209566664179",
+          "value": 1.1280335721149581
+        },
+        "mean_independent_rate": {
+          "denominator": "26108775638986091615063344655001",
+          "numerator": "2024601254785023301906395008",
+          "value": 7.754485628816131e-05
+        },
+        "mean_joint_rate": {
+          "denominator": "1703224903234583",
+          "numerator": "148986534714",
+          "value": 8.747320123787567e-05
+        },
+        "person_pair_opportunities": 32006,
+        "raw_joint_pair_occurrences": 5,
+        "relative_to_global_multiplier": {
+          "denominator": "11376781161156815896157689247429394888160",
+          "numerator": "5712344892260072021512889668579216913271",
+          "value": 0.5021055438565919
+        },
+        "second_month": 5,
+        "stable_propensity_mean_joint_rate": {
+          "denominator": "130607884733196233314942337011527266738496549",
+          "numerator": "22753562322313631792315378494858789776320",
+          "value": 0.00017421277719024587
+        },
+        "weighted_joint_pair_mass": {
+          "denominator": "10000000",
+          "numerator": "223479802071",
+          "value": 22347.9802071
+        },
+        "weighted_pair_denominator": {
+          "denominator": "20000000",
+          "numerator": "5109674709703749",
+          "value": 255483735.48518744
+        }
+      },
+      {
+        "calendar_pairs": 1,
+        "excess_mean_joint_rate": {
+          "denominator": "26108775638986091615063344655001",
+          "numerator": "335036856942980812272388840",
+          "value": 1.2832346547982043e-05
+        },
+        "first_month": 2,
+        "joint_to_independent": {
+          "denominator": "53432718390024051268159772",
+          "numerator": "61808639813598571574969493",
+          "value": 1.1567564158431123
+        },
+        "mean_independent_rate": {
+          "denominator": "26108775638986091615063344655001",
+          "numerator": "2137308735600962050726390880",
+          "value": 8.18616991142815e-05
+        },
+        "mean_joint_rate": {
+          "denominator": "1703224903234583",
+          "numerator": "161285256760",
+          "value": 9.469404566226353e-05
+        },
+        "person_pair_opportunities": 32006,
+        "raw_joint_pair_occurrences": 2,
+        "relative_to_global_multiplier": {
+          "denominator": "600505746533848066503359237051611043630",
+          "numerator": "309194725019423426350878169149102444657",
+          "value": 0.5148905348601779
+        },
+        "second_month": 6,
+        "stable_propensity_mean_joint_rate": {
+          "denominator": "130607884733196233314942337011527266738496549",
+          "numerator": "24020229861353922660134369482064441745200",
+          "value": 0.00018391102428786806
+        },
+        "weighted_joint_pair_mass": {
+          "denominator": "500000",
+          "numerator": "12096394257",
+          "value": 24192.788514
+        },
+        "weighted_pair_denominator": {
+          "denominator": "20000000",
+          "numerator": "5109674709703749",
+          "value": 255483735.48518744
+        }
+      },
+      {
+        "calendar_pairs": 1,
+        "excess_mean_joint_rate": {
+          "denominator": "8702925212995363871687781551667",
+          "numerator": "790344684230050895786571302",
+          "value": 9.081368216859936e-05
+        },
+        "first_month": 2,
+        "joint_to_independent": {
+          "denominator": "27218189225343742013774312",
+          "numerator": "63142947599436964549527553",
+          "value": 2.3198805429952154
+        },
+        "mean_independent_rate": {
+          "denominator": "8702925212995363871687781551667",
+          "numerator": "598800162957562324303034864",
+          "value": 6.880447071559609e-05
+        },
+        "mean_joint_rate": {
+          "denominator": "5109674709703749",
+          "numerator": "815596839002",
+          "value": 0.00015961815288419545
+        },
+        "person_pair_opportunities": 32006,
+        "raw_joint_pair_occurrences": 5,
+        "relative_to_global_multiplier": {
+          "denominator": "917678130509423244514342621101643046940",
+          "numerator": "947608605146576950895141696110900638791",
+          "value": 1.0326154385095117
+        },
+        "second_month": 7,
+        "stable_propensity_mean_joint_rate": {
+          "denominator": "43535961577732077771647445670509088912832183",
+          "numerator": "6729639623735770459771845888078715677560",
+          "value": 0.00015457657026181018
+        },
+        "weighted_joint_pair_mass": {
+          "denominator": "10000000",
+          "numerator": "407798419501",
+          "value": 40779.8419501
+        },
+        "weighted_pair_denominator": {
+          "denominator": "20000000",
+          "numerator": "5109674709703749",
+          "value": 255483735.48518744
+        }
+      },
+      {
+        "calendar_pairs": 1,
+        "excess_mean_joint_rate": {
+          "denominator": "26108775638986091615063344655001",
+          "numerator": "124670554770213311701845910",
+          "value": 4.775044088396585e-06
+        },
+        "first_month": 2,
+        "joint_to_independent": {
+          "denominator": "1222526607551208131353254184",
+          "numerator": "1284861884936314787204177139",
+          "value": 1.0509888921844963
+        },
+        "mean_independent_rate": {
+          "denominator": "26108775638986091615063344655001",
+          "numerator": "2445053215102416262706508368",
+          "value": 9.36487121767372e-05
+        },
+        "mean_joint_rate": {
+          "denominator": "5109674709703749",
+          "numerator": "502913378222",
+          "value": 9.842375626513378e-05
+        },
+        "person_pair_opportunities": 32006,
+        "raw_joint_pair_occurrences": 4,
+        "relative_to_global_multiplier": {
+          "denominator": "13739414262368777967631546944021412427860",
+          "numerator": "6427459306642396746442552478517708488311",
+          "value": 0.4678117410177175
+        },
+        "second_month": 8,
+        "stable_propensity_mean_joint_rate": {
+          "denominator": "130607884733196233314942337011527266738496549",
+          "numerator": "27478828524737555935263093888042824855720",
+          "value": 0.00021039180429934136
+        },
+        "weighted_joint_pair_mass": {
+          "denominator": "10000000",
+          "numerator": "251456689111",
+          "value": 25145.6689111
+        },
+        "weighted_pair_denominator": {
+          "denominator": "20000000",
+          "numerator": "5109674709703749",
+          "value": 255483735.48518744
+        }
+      },
+      {
+        "calendar_pairs": 1,
+        "excess_mean_joint_rate": {
+          "denominator": "26108775638986091615063344655001",
+          "numerator": "1391140881428495187926630002",
+          "value": 5.328250166396998e-05
+        },
+        "first_month": 2,
+        "joint_to_independent": {
+          "denominator": "844454945550467775299676760",
+          "numerator": "1540025386264715369262991761",
+          "value": 1.8236915946543861
+        },
+        "mean_independent_rate": {
+          "denominator": "26108775638986091615063344655001",
+          "numerator": "1688909891100935550599353520",
+          "value": 6.468744128234896e-05
+        },
+        "mean_joint_rate": {
+          "denominator": "5109674709703749",
+          "numerator": "602788033978",
+          "value": 0.00011796994294631892
+        },
+        "person_pair_opportunities": 32006,
+        "raw_joint_pair_occurrences": 4,
+        "relative_to_global_multiplier": {
+          "denominator": "9490440740642905831604310090201878977900",
+          "numerator": "7703902355157279288452441947188246137789",
+          "value": 0.8117539075045527
+        },
+        "second_month": 9,
+        "stable_propensity_mean_joint_rate": {
+          "denominator": "130607884733196233314942337011527266738496549",
+          "numerator": "18980881481285811663208620180403757955800",
+          "value": 0.00014532722522885708
+        },
+        "weighted_joint_pair_mass": {
+          "denominator": "10000000",
+          "numerator": "301394016989",
+          "value": 30139.4016989
+        },
+        "weighted_pair_denominator": {
+          "denominator": "20000000",
+          "numerator": "5109674709703749",
+          "value": 255483735.48518744
+        }
+      },
+      {
+        "calendar_pairs": 1,
+        "excess_mean_joint_rate": {
+          "denominator": "130543878194930458075316723275005",
+          "numerator": "53277063771649580755407636526",
+          "value": 0.0004081161407821462
+        },
+        "first_month": 2,
+        "joint_to_independent": {
+          "denominator": "3822285052975947843778347232",
+          "numerator": "30460816938800738221482165495",
+          "value": 7.9692687794398305
+        },
+        "mean_independent_rate": {
+          "denominator": "130543878194930458075316723275005",
+          "numerator": "7644570105951895687556694464",
+          "value": 5.8559391766627975e-05
+        },
+        "mean_joint_rate": {
+          "denominator": "5109674709703749",
+          "numerator": "2384560166302",
+          "value": 0.0004666755325487741
+        },
+        "person_pair_opportunities": 32006,
+        "raw_joint_pair_occurrences": 9,
+        "relative_to_global_multiplier": {
+          "denominator": "8591380743342552582155846729760482388656",
+          "numerator": "30475752081466630296828820368281296970351",
+          "value": 3.547247292594062
+        },
+        "second_month": 10,
+        "stable_propensity_mean_joint_rate": {
+          "denominator": "130607884733196233314942337011527266738496549",
+          "numerator": "17182761486685105164311693459520964777312",
+          "value": 0.00013155990943261798
+        },
+        "weighted_joint_pair_mass": {
+          "denominator": "10000000",
+          "numerator": "1192280083151",
+          "value": 119228.0083151
+        },
+        "weighted_pair_denominator": {
+          "denominator": "20000000",
+          "numerator": "5109674709703749",
+          "value": 255483735.48518744
+        }
+      },
+      {
+        "calendar_pairs": 1,
+        "excess_mean_joint_rate": {
+          "denominator": "26108775638986091615063344655001",
+          "numerator": "1178880158329622325545271860",
+          "value": 4.515264042367798e-05
+        },
+        "first_month": 2,
+        "joint_to_independent": {
+          "denominator": "324304202694849564787335388",
+          "numerator": "619024242277255146173653353",
+          "value": 1.908776504076696
+        },
+        "mean_independent_rate": {
+          "denominator": "26108775638986091615063344655001",
+          "numerator": "1297216810779398259149341552",
+          "value": 4.968508783086599e-05
+        },
+        "mean_joint_rate": {
+          "denominator": "5109674709703749",
+          "numerator": "484589941588",
+          "value": 9.483772825454398e-05
+        },
+        "person_pair_opportunities": 32006,
+        "raw_joint_pair_occurrences": 4,
+        "relative_to_global_multiplier": {
+          "denominator": "3644705775996873439849915563792526720270",
+          "numerator": "3096638770056916646446464943054557743797",
+          "value": 0.8496265433689079
+        },
+        "second_month": 11,
+        "stable_propensity_mean_joint_rate": {
+          "denominator": "130607884733196233314942337011527266738496549",
+          "numerator": "14578823103987493759399662255170106881080",
+          "value": 0.00011162284064066184
+        },
+        "weighted_joint_pair_mass": {
+          "denominator": "5000000",
+          "numerator": "121147485397",
+          "value": 24229.4970794
+        },
+        "weighted_pair_denominator": {
+          "denominator": "20000000",
+          "numerator": "5109674709703749",
+          "value": 255483735.48518744
+        }
+      },
+      {
+        "calendar_pairs": 1,
+        "excess_mean_joint_rate": {
+          "denominator": "8702925212995363871687781551667",
+          "numerator": "23957488910227813426684744",
+          "value": 2.7528087768069134e-06
+        },
+        "first_month": 2,
+        "joint_to_independent": {
+          "denominator": "48495855412107972182577262",
+          "numerator": "51490541525886448860912855",
+          "value": 1.0617513824290805
+        },
+        "mean_independent_rate": {
+          "denominator": "8702925212995363871687781551667",
+          "numerator": "387966843296863777460618096",
+          "value": 4.4578901208704484e-05
+        },
+        "mean_joint_rate": {
+          "denominator": "1703224903234583",
+          "numerator": "80616547160",
+          "value": 4.73317099855114e-05
+        },
+        "person_pair_opportunities": 32006,
+        "raw_joint_pair_occurrences": 1,
+        "relative_to_global_multiplier": {
+          "denominator": "109004522829901806267356811700903007771",
+          "numerator": "51515787683439550622825645865981702479",
+          "value": 0.47260229526281533
+        },
+        "second_month": 12,
+        "stable_propensity_mean_joint_rate": {
+          "denominator": "43535961577732077771647445670509088912832183",
+          "numerator": "4360180913196072250694272468036120310840",
+          "value": 0.00010015124865017872
+        },
+        "weighted_joint_pair_mass": {
+          "denominator": "500000",
+          "numerator": "6046241037",
+          "value": 12092.482074
+        },
+        "weighted_pair_denominator": {
+          "denominator": "20000000",
+          "numerator": "5109674709703749",
+          "value": 255483735.48518744
+        }
+      },
+      {
+        "calendar_pairs": 1,
+        "excess_mean_joint_rate": {
+          "denominator": "26108775638986091615063344655001",
+          "numerator": "-743102773271656436859151282",
+          "value": -2.8461800872885134e-05
+        },
+        "first_month": 3,
+        "joint_to_independent": {
+          "denominator": "1171953873438211698320267744",
+          "numerator": "800402486802383479890692103",
+          "value": 0.6829641549408495
+        },
+        "mean_independent_rate": {
+          "denominator": "26108775638986091615063344655001",
+          "numerator": "2343907746876423396640535488",
+          "value": 8.977470944200303e-05
+        },
+        "mean_joint_rate": {
+          "denominator": "5109674709703749",
+          "numerator": "313289018294",
+          "value": 6.13129085691179e-05
+        },
+        "person_pair_opportunities": 32006,
+        "raw_joint_pair_occurrences": 2,
+        "relative_to_global_multiplier": {
+          "denominator": "1881578651960614708683916466109941889680",
+          "numerator": "571996378218025001588539979541196538221",
+          "value": 0.3039981228645435
+        },
+        "second_month": 4,
+        "stable_propensity_mean_joint_rate": {
+          "denominator": "130607884733196233314942337011527266738496549",
+          "numerator": "26342101127448605921574830525539186455520",
+          "value": 0.00020168844462384368
+        },
+        "weighted_joint_pair_mass": {
+          "denominator": "10000000",
+          "numerator": "156644509147",
+          "value": 15664.4509147
+        },
+        "weighted_pair_denominator": {
+          "denominator": "20000000",
+          "numerator": "5109674709703749",
+          "value": 255483735.48518744
+        }
+      },
+      {
+        "calendar_pairs": 1,
+        "excess_mean_joint_rate": {
+          "denominator": "26108775638986091615063344655001",
+          "numerator": "4414534894379414756488204478",
+          "value": 0.00016908241716963364
+        },
+        "first_month": 3,
+        "joint_to_independent": {
+          "denominator": "1265839072965693836134245248",
+          "numerator": "3473106520155401214378347487",
+          "value": 2.743718845728447
+        },
+        "mean_independent_rate": {
+          "denominator": "26108775638986091615063344655001",
+          "numerator": "2531678145931387672268490496",
+          "value": 9.696655947937446e-05
+        },
+        "mean_joint_rate": {
+          "denominator": "5109674709703749",
+          "numerator": "1359423727526",
+          "value": 0.0002660489766490081
+        },
+        "person_pair_opportunities": 32006,
+        "raw_joint_pair_occurrences": 8,
+        "relative_to_global_multiplier": {
+          "denominator": "14226183140345294967070054687689673065920",
+          "numerator": "17374047037779233612211682920189527557363",
+          "value": 1.2212725554268054
+        },
+        "second_month": 5,
+        "stable_propensity_mean_joint_rate": {
+          "denominator": "130607884733196233314942337011527266738496549",
+          "numerator": "28452366280690589934140109375379346131840",
+          "value": 0.00021784570157316798
+        },
+        "weighted_joint_pair_mass": {
+          "denominator": "10000000",
+          "numerator": "679711863763",
+          "value": 67971.1863763
+        },
+        "weighted_pair_denominator": {
+          "denominator": "20000000",
+          "numerator": "5109674709703749",
+          "value": 255483735.48518744
+        }
+      },
+      {
+        "calendar_pairs": 1,
+        "excess_mean_joint_rate": {
+          "denominator": "26108775638986091615063344655001",
+          "numerator": "6219679305081024998120747588",
+          "value": 0.00023822179144217273
+        },
+        "first_month": 3,
+        "joint_to_independent": {
+          "denominator": "668153519642532255426558640",
+          "numerator": "2223073345912788504956745537",
+          "value": 3.3271894565520683
+        },
+        "mean_independent_rate": {
+          "denominator": "26108775638986091615063344655001",
+          "numerator": "2672614078570129021706234560",
+          "value": 0.00010236458865498595
+        },
+        "mean_joint_rate": {
+          "denominator": "1703224903234583",
+          "numerator": "580095204284",
+          "value": 0.0003405863800971587
+        },
+        "person_pair_opportunities": 32006,
+        "raw_joint_pair_occurrences": 10,
+        "relative_to_global_multiplier": {
+          "denominator": "7509070101645194385625250071602890800600",
+          "numerator": "11120816668356565189183129412488061136813",
+          "value": 1.480984531749152
+        },
+        "second_month": 6,
+        "stable_propensity_mean_joint_rate": {
+          "denominator": "130607884733196233314942337011527266738496549",
+          "numerator": "30036280406580777542501000286411563202400",
+          "value": 0.00022997294893748894
+        },
+        "weighted_joint_pair_mass": {
+          "denominator": "5000000",
+          "numerator": "435071403213",
+          "value": 87014.2806426
+        },
+        "weighted_pair_denominator": {
+          "denominator": "20000000",
+          "numerator": "5109674709703749",
+          "value": 255483735.48518744
+        }
+      },
+      {
+        "calendar_pairs": 1,
+        "excess_mean_joint_rate": {
+          "denominator": "8702925212995363871687781551667",
+          "numerator": "-179350977426932624318045522",
+          "value": -2.0608125778114527e-05
+        },
+        "first_month": 3,
+        "joint_to_independent": {
+          "denominator": "374387125059048529719580784",
+          "numerator": "284711636345582217560558023",
+          "value": 0.7604738979757313
+        },
+        "mean_independent_rate": {
+          "denominator": "8702925212995363871687781551667",
+          "numerator": "748774250118097059439161568",
+          "value": 8.603707739554213e-05
+        },
+        "mean_joint_rate": {
+          "denominator": "5109674709703749",
+          "numerator": "334320659362",
+          "value": 6.54289516174276e-05
+        },
+        "person_pair_opportunities": 32006,
+        "raw_joint_pair_occurrences": 4,
+        "relative_to_global_multiplier": {
+          "denominator": "12622694117031084311202790566460274263080",
+          "numerator": "4272768485531428481559901056292898232881",
+          "value": 0.338498932630113
+        },
+        "second_month": 7,
+        "stable_propensity_mean_joint_rate": {
+          "denominator": "43535961577732077771647445670509088912832183",
+          "numerator": "8415129411354056207468527044306849508720",
+          "value": 0.00019329145622129214
+        },
+        "weighted_joint_pair_mass": {
+          "denominator": "10000000",
+          "numerator": "167160329681",
+          "value": 16716.0329681
+        },
+        "weighted_pair_denominator": {
+          "denominator": "20000000",
+          "numerator": "5109674709703749",
+          "value": 255483735.48518744
+        }
+      },
+      {
+        "calendar_pairs": 1,
+        "excess_mean_joint_rate": {
+          "denominator": "26108775638986091615063344655001",
+          "numerator": "-604379387739179626410253336",
+          "value": -2.3148515123654804e-05
+        },
+        "first_month": 3,
+        "joint_to_independent": {
+          "denominator": "382179440006035966592564852",
+          "numerator": "306632016538638513291283185",
+          "value": 0.8023247313717234
+        },
+        "mean_independent_rate": {
+          "denominator": "26108775638986091615063344655001",
+          "numerator": "3057435520048287732740518816",
+          "value": 0.00011710374941837067
+        },
+        "mean_joint_rate": {
+          "denominator": "1703224903234583",
+          "numerator": "160026894840",
+          "value": 9.395523429471586e-05
+        },
+        "person_pair_opportunities": 32006,
+        "raw_joint_pair_occurrences": 2,
+        "relative_to_global_multiplier": {
+          "denominator": "859027789885235236999148246344360838866",
+          "numerator": "306782360271117378516206453761391830713",
+          "value": 0.3571273990007972
+        },
+        "second_month": 8,
+        "stable_propensity_mean_joint_rate": {
+          "denominator": "130607884733196233314942337011527266738496549",
+          "numerator": "34361111595409409479965929853774433554640",
+          "value": 0.0002630860431252046
+        },
+        "weighted_joint_pair_mass": {
+          "denominator": "500000",
+          "numerator": "12002017113",
+          "value": 24004.034226
+        },
+        "weighted_pair_denominator": {
+          "denominator": "20000000",
+          "numerator": "5109674709703749",
+          "value": 255483735.48518744
+        }
+      },
+      {
+        "calendar_pairs": 1,
+        "excess_mean_joint_rate": {
+          "denominator": "26108775638986091615063344655001",
+          "numerator": "1570685163622453695399447008",
+          "value": 6.015928074685657e-05
+        },
+        "first_month": 3,
+        "joint_to_independent": {
+          "denominator": "65997197158608058225466195",
+          "numerator": "115081108521809736206698914",
+          "value": 1.7437272107971578
+        },
+        "mean_independent_rate": {
+          "denominator": "26108775638986091615063344655001",
+          "numerator": "2111910309075457863214918240",
+          "value": 8.088890640746538e-05
+        },
+        "mean_joint_rate": {
+          "denominator": "5109674709703749",
+          "numerator": "720710354752",
+          "value": 0.00014104818715432194
+        },
+        "person_pair_opportunities": 32006,
+        "raw_joint_pair_occurrences": 3,
+        "relative_to_global_multiplier": {
+          "denominator": "1483424289199958456628760185572023797475",
+          "numerator": "1151375335604873070481803731617274435572",
+          "value": 0.7761604983735528
+        },
+        "second_month": 9,
+        "stable_propensity_mean_joint_rate": {
+          "denominator": "130607884733196233314942337011527266738496549",
+          "numerator": "23734788627199335306060162969152380759600",
+          "value": 0.00018172554188198052
+        },
+        "weighted_joint_pair_mass": {
+          "denominator": "312500",
+          "numerator": "11261099293",
+          "value": 36035.5177376
+        },
+        "weighted_pair_denominator": {
+          "denominator": "20000000",
+          "numerator": "5109674709703749",
+          "value": 255483735.48518744
+        }
+      },
+      {
+        "calendar_pairs": 1,
+        "excess_mean_joint_rate": {
+          "denominator": "130543878194930458075316723275005",
+          "numerator": "15105041635021102542438127052",
+          "value": 0.00011570854063693423
+        },
+        "first_month": 3,
+        "joint_to_independent": {
+          "denominator": "2389802810125914739547764192",
+          "numerator": "6166063218881190375157295955",
+          "value": 2.5801556483048533
+        },
+        "mean_independent_rate": {
+          "denominator": "130543878194930458075316723275005",
+          "numerator": "9559211240503658958191056768",
+          "value": 7.322603995439505e-05
+        },
+        "mean_joint_rate": {
+          "denominator": "5109674709703749",
+          "numerator": "965394248236",
+          "value": 0.00018893458059132928
+        },
+        "person_pair_opportunities": 32006,
+        "raw_joint_pair_occurrences": 6,
+        "relative_to_global_multiplier": {
+          "denominator": "5371578926934338321200560455550093548336",
+          "numerator": "6169086480996777153494802440121099186859",
+          "value": 1.148467995148233
+        },
+        "second_month": 10,
+        "stable_propensity_mean_joint_rate": {
+          "denominator": "130607884733196233314942337011527266738496549",
+          "numerator": "21486315707737353284802241822200374193344",
+          "value": 0.00016451009639754344
+        },
+        "weighted_joint_pair_mass": {
+          "denominator": "5000000",
+          "numerator": "241348562059",
+          "value": 48269.7124118
+        },
+        "weighted_pair_denominator": {
+          "denominator": "20000000",
+          "numerator": "5109674709703749",
+          "value": 255483735.48518744
+        }
+      },
+      {
+        "calendar_pairs": 1,
+        "excess_mean_joint_rate": {
+          "denominator": "26108775638986091615063344655001",
+          "numerator": "990250775214365868139438528",
+          "value": 3.792789018170985e-05
+        },
+        "first_month": 3,
+        "joint_to_independent": {
+          "denominator": "50691084272507334971943007",
+          "numerator": "81636420997956268351300461",
+          "value": 1.6104690236865253
+        },
+        "mean_independent_rate": {
+          "denominator": "26108775638986091615063344655001",
+          "numerator": "1622114696720234719102176224",
+          "value": 6.212909862759187e-05
+        },
+        "mean_joint_rate": {
+          "denominator": "5109674709703749",
+          "numerator": "511258665248",
+          "value": 0.00010005698880930171
+        },
+        "person_pair_opportunities": 32006,
+        "raw_joint_pair_occurrences": 2,
+        "relative_to_global_multiplier": {
+          "denominator": "1139387563308231675679261281175142757935",
+          "numerator": "816764478822248984457707912693532628178",
+          "value": 0.7168451764128082
+        },
+        "second_month": 11,
+        "stable_propensity_mean_joint_rate": {
+          "denominator": "130607884733196233314942337011527266738496549",
+          "numerator": "18230201012931706810868180498802284126960",
+          "value": 0.00013957963602405843
+        },
+        "weighted_joint_pair_mass": {
+          "denominator": "625000",
+          "numerator": "15976833289",
+          "value": 25562.9332624
+        },
+        "weighted_pair_denominator": {
+          "denominator": "20000000",
+          "numerator": "5109674709703749",
+          "value": 255483735.48518744
+        }
+      },
+      {
+        "calendar_pairs": 1,
+        "excess_mean_joint_rate": {
+          "denominator": "8702925212995363871687781551667",
+          "numerator": "-14914742026819361067734072",
+          "value": -1.7137619434610791e-06
+        },
+        "first_month": 3,
+        "joint_to_independent": {
+          "denominator": "60642013840951996912165244",
+          "numerator": "58777671087599576778698485",
+          "value": 0.9692565824373495
+        },
+        "mean_independent_rate": {
+          "denominator": "8702925212995363871687781551667",
+          "numerator": "485136110727615975297321952",
+          "value": 5.574402845645531e-05
+        },
+        "mean_joint_rate": {
+          "denominator": "5109674709703749",
+          "numerator": "276077086360",
+          "value": 5.403026651299423e-05
+        },
+        "person_pair_opportunities": 32006,
+        "raw_joint_pair_occurrences": 1,
+        "relative_to_global_multiplier": {
+          "denominator": "408916621389890335559978971998221757906",
+          "numerator": "176419470520825580334088667522701271959",
+          "value": 0.43143140017440046
+        },
+        "second_month": 12,
+        "stable_propensity_mean_joint_rate": {
+          "denominator": "43535961577732077771647445670509088912832183",
+          "numerator": "5452221618531871140799719626642956772080",
+          "value": 0.00012523489595600416
+        },
+        "weighted_joint_pair_mass": {
+          "denominator": "500000",
+          "numerator": "6901927159",
+          "value": 13803.854318
+        },
+        "weighted_pair_denominator": {
+          "denominator": "20000000",
+          "numerator": "5109674709703749",
+          "value": 255483735.48518744
+        }
+      },
+      {
+        "calendar_pairs": 1,
+        "excess_mean_joint_rate": {
+          "denominator": "26108775638986091615063344655001",
+          "numerator": "5617189922738065004640492056",
+          "value": 0.00021514566597869784
+        },
+        "first_month": 4,
+        "joint_to_independent": {
+          "denominator": "358956555301518781547095496",
+          "numerator": "1061105295643776907127157003",
+          "value": 2.956082790443714
+        },
+        "mean_independent_rate": {
+          "denominator": "26108775638986091615063344655001",
+          "numerator": "2871652442412150252376763968",
+          "value": 0.0001099880163711755
+        },
+        "mean_joint_rate": {
+          "denominator": "5109674709703749",
+          "numerator": "1661327353976",
+          "value": 0.00032513368234987335
+        },
+        "person_pair_opportunities": 32006,
+        "raw_joint_pair_occurrences": 15,
+        "relative_to_global_multiplier": {
+          "denominator": "4034147629194952278113838349766589394340",
+          "numerator": "5308127813403986983084121028914369897647",
+          "value": 1.315799098423988
+        },
+        "second_month": 5,
+        "stable_propensity_mean_joint_rate": {
+          "denominator": "130607884733196233314942337011527266738496549",
+          "numerator": "32273181033559618224910706798132715154720",
+          "value": 0.00024709979109980055
+        },
+        "weighted_joint_pair_mass": {
+          "denominator": "2500000",
+          "numerator": "207665919247",
+          "value": 83066.3676988
+        },
+        "weighted_pair_denominator": {
+          "denominator": "20000000",
+          "numerator": "5109674709703749",
+          "value": 255483735.48518744
+        }
+      },
+      {
+        "calendar_pairs": 1,
+        "excess_mean_joint_rate": {
+          "denominator": "26108775638986091615063344655001",
+          "numerator": "1041686378960915310086621150",
+          "value": 3.9897940576173575e-05
+        },
+        "first_month": 4,
+        "joint_to_independent": {
+          "denominator": "303151439636395577580352648",
+          "numerator": "407320077532487108589014763",
+          "value": 1.3436191430297444
+        },
+        "mean_independent_rate": {
+          "denominator": "26108775638986091615063344655001",
+          "numerator": "3031514396363955775803526480",
+          "value": 0.00011611093673183373
+        },
+        "mean_joint_rate": {
+          "denominator": "5109674709703749",
+          "numerator": "797154614870",
+          "value": 0.0001560088773080073
+        },
+        "person_pair_opportunities": 32006,
+        "raw_joint_pair_occurrences": 4,
+        "relative_to_global_multiplier": {
+          "denominator": "3406979600829224492570229587634621724420",
+          "numerator": "2037598946479957103321042129408691567887",
+          "value": 0.5980660835139799
+        },
+        "second_month": 6,
+        "stable_propensity_mean_joint_rate": {
+          "denominator": "130607884733196233314942337011527266738496549",
+          "numerator": "34069796008292244925702295876346217244200",
+          "value": 0.0002608555837030015
+        },
+        "weighted_joint_pair_mass": {
+          "denominator": "2000000",
+          "numerator": "79715461487",
+          "value": 39857.7307435
+        },
+        "weighted_pair_denominator": {
+          "denominator": "20000000",
+          "numerator": "5109674709703749",
+          "value": 255483735.48518744
+        }
+      },
+      {
+        "calendar_pairs": 1,
+        "excess_mean_joint_rate": {
+          "denominator": "2900975070998454623895927183889",
+          "numerator": "901958631225411052557486990",
+          "value": 0.00031091567805681825
+        },
+        "first_month": 4,
+        "joint_to_independent": {
+          "denominator": "424662867912838143413068772",
+          "numerator": "1777600814750954722249299257",
+          "value": 4.185910634211151
+        },
+        "mean_independent_rate": {
+          "denominator": "8702925212995363871687781551667",
+          "numerator": "849325735825676286826137544",
+          "value": 9.759083469514916e-05
+        },
+        "mean_joint_rate": {
+          "denominator": "5109674709703749",
+          "numerator": "2087335396958",
+          "value": 0.00040850651275196745
+        },
+        "person_pair_opportunities": 32006,
+        "raw_joint_pair_occurrences": 10,
+        "relative_to_global_multiplier": {
+          "denominator": "2045395995495108771159831844757826199770",
+          "numerator": "3811012252162065633676110480446206363897",
+          "value": 1.8632148789552958
+        },
+        "second_month": 7,
+        "stable_propensity_mean_joint_rate": {
+          "denominator": "43535961577732077771647445670509088912832183",
+          "numerator": "9545181312310507598745881942203188932260",
+          "value": 0.00021924820232275998
+        },
+        "weighted_joint_pair_mass": {
+          "denominator": "10000000",
+          "numerator": "1043667698479",
+          "value": 104366.7698479
+        },
+        "weighted_pair_denominator": {
+          "denominator": "20000000",
+          "numerator": "5109674709703749",
+          "value": 255483735.48518744
+        }
+      },
+      {
+        "calendar_pairs": 1,
+        "excess_mean_joint_rate": {
+          "denominator": "26108775638986091615063344655001",
+          "numerator": "1066280150182717165135043234",
+          "value": 4.083991394029709e-05
+        },
+        "first_month": 4,
+        "joint_to_independent": {
+          "denominator": "1734006392711160346025082764",
+          "numerator": "2267146467802518928592604381",
+          "value": 1.3074614242095044
+        },
+        "mean_independent_rate": {
+          "denominator": "26108775638986091615063344655001",
+          "numerator": "3468012785422320692050165528",
+          "value": 0.00013282939167181098
+        },
+        "mean_joint_rate": {
+          "denominator": "1703224903234583",
+          "numerator": "295797886246",
+          "value": 0.00017366930561210807
+        },
+        "person_pair_opportunities": 32006,
+        "raw_joint_pair_occurrences": 5,
+        "relative_to_global_multiplier": {
+          "denominator": "19487700321529749560295160852178946862310",
+          "numerator": "11341290324540220648031985631092714086169",
+          "value": 0.5819717122810286
+        },
+        "second_month": 8,
+        "stable_propensity_mean_joint_rate": {
+          "denominator": "130607884733196233314942337011527266738496549",
+          "numerator": "38975400643059499120590321704357893724620",
+          "value": 0.00029841537302803615
+        },
+        "weighted_joint_pair_mass": {
+          "denominator": "10000000",
+          "numerator": "443696829369",
+          "value": 44369.6829369
+        },
+        "weighted_pair_denominator": {
+          "denominator": "20000000",
+          "numerator": "5109674709703749",
+          "value": 255483735.48518744
+        }
+      },
+      {
+        "calendar_pairs": 1,
+        "excess_mean_joint_rate": {
+          "denominator": "26108775638986091615063344655001",
+          "numerator": "-603645607925180515302184630",
+          "value": -2.3120410404224628e-05
+        },
+        "first_month": 4,
+        "joint_to_independent": {
+          "denominator": "239551477227006862454957092",
+          "numerator": "179186916434488810924738629",
+          "value": 0.748010066599111
+        },
+        "mean_independent_rate": {
+          "denominator": "26108775638986091615063344655001",
+          "numerator": "2395514772270068624549570920",
+          "value": 9.1751325508081e-05
+        },
+        "mean_joint_rate": {
+          "denominator": "5109674709703749",
+          "numerator": "350681651210",
+          "value": 6.863091510385638e-05
+        },
+        "person_pair_opportunities": 32006,
+        "raw_joint_pair_occurrences": 3,
+        "relative_to_global_multiplier": {
+          "denominator": "2692208875009196573906513180223177538930",
+          "numerator": "896373864901825070158853546623029236321",
+          "value": 0.33295108459917067
+        },
+        "second_month": 9,
+        "stable_propensity_mean_joint_rate": {
+          "denominator": "130607884733196233314942337011527266738496549",
+          "numerator": "26922088750091965739065131802231775389300",
+          "value": 0.00020612912310070705
+        },
+        "weighted_joint_pair_mass": {
+          "denominator": "2000000",
+          "numerator": "35068165121",
+          "value": 17534.0825605
+        },
+        "weighted_pair_denominator": {
+          "denominator": "20000000",
+          "numerator": "5109674709703749",
+          "value": 255483735.48518744
+        }
+      },
+      {
+        "calendar_pairs": 1,
+        "excess_mean_joint_rate": {
+          "denominator": "130543878194930458075316723275005",
+          "numerator": "7289729438416466225830253576",
+          "value": 5.584122012624224e-05
+        },
+        "first_month": 4,
+        "joint_to_independent": {
+          "denominator": "1355362467304620081085459268",
+          "numerator": "2266578647106678359314240965",
+          "value": 1.672304421719877
+        },
+        "mean_independent_rate": {
+          "denominator": "130543878194930458075316723275005",
+          "numerator": "10842899738436960648683674144",
+          "value": 8.305942713181961e-05
+        },
+        "mean_joint_rate": {
+          "denominator": "5109674709703749",
+          "numerator": "709737124456",
+          "value": 0.00013890064725806183
+        },
+        "person_pair_opportunities": 32006,
+        "raw_joint_pair_occurrences": 6,
+        "relative_to_global_multiplier": {
+          "denominator": "3046459078917743109043320282619423069594",
+          "numerator": "2267689965805911369830560585768756550957",
+          "value": 0.7443690878695505
+        },
+        "second_month": 10,
+        "stable_propensity_mean_joint_rate": {
+          "denominator": "130607884733196233314942337011527266738496549",
+          "numerator": "24371672631341944872346562260955384556752",
+          "value": 0.00018660184782203632
+        },
+        "weighted_joint_pair_mass": {
+          "denominator": "2500000",
+          "numerator": "88717140557",
+          "value": 35486.8562228
+        },
+        "weighted_pair_denominator": {
+          "denominator": "20000000",
+          "numerator": "5109674709703749",
+          "value": 255483735.48518744
+        }
+      },
+      {
+        "calendar_pairs": 1,
+        "excess_mean_joint_rate": {
+          "denominator": "26108775638986091615063344655001",
+          "numerator": "4704682009866514078915666180",
+          "value": 0.00018019542834637556
+        },
+        "first_month": 4,
+        "joint_to_independent": {
+          "denominator": "459986357092362930866373698",
+          "numerator": "1636156859558991450595290243",
+          "value": 3.5569682324957728
+        },
+        "mean_independent_rate": {
+          "denominator": "26108775638986091615063344655001",
+          "numerator": "1839945428369451723465494792",
+          "value": 7.047229842605152e-05
+        },
+        "mean_joint_rate": {
+          "denominator": "1703224903234583",
+          "numerator": "426943514676",
+          "value": 0.00025066772677242706
+        },
+        "person_pair_opportunities": 32006,
+        "raw_joint_pair_occurrences": 6,
+        "relative_to_global_multiplier": {
+          "denominator": "738510729231147944160335680156907784935",
+          "numerator": "1169256484450910116362936280429357755201",
+          "value": 1.583262690940462
+        },
+        "second_month": 11,
+        "stable_propensity_mean_joint_rate": {
+          "denominator": "130607884733196233314942337011527266738496549",
+          "numerator": "20678300418472142436489399044393417978180",
+          "value": 0.00015832352281574313
+        },
+        "weighted_joint_pair_mass": {
+          "denominator": "5000000",
+          "numerator": "320207636007",
+          "value": 64041.5272014
+        },
+        "weighted_pair_denominator": {
+          "denominator": "20000000",
+          "numerator": "5109674709703749",
+          "value": 255483735.48518744
+        }
+      },
+      {
+        "calendar_pairs": 1,
+        "excess_mean_joint_rate": {
+          "denominator": "2900975070998454623895927183889",
+          "numerator": "89485992217772818952298298",
+          "value": 3.084686701115761e-05
+        },
+        "first_month": 4,
+        "joint_to_independent": {
+          "denominator": "275142063281658168883890308",
+          "numerator": "409371051608317397312337755",
+          "value": 1.4878533900839848
+        },
+        "mean_independent_rate": {
+          "denominator": "8702925212995363871687781551667",
+          "numerator": "550284126563316337767780616",
+          "value": 6.322978919106673e-05
+        },
+        "mean_joint_rate": {
+          "denominator": "5109674709703749",
+          "numerator": "480701110970",
+          "value": 9.407665620222432e-05
+        },
+        "person_pair_opportunities": 32006,
+        "raw_joint_pair_occurrences": 4,
+        "relative_to_global_multiplier": {
+          "denominator": "1855317061442971448703743041093525181742",
+          "numerator": "1228715306934464577246220199361125409497",
+          "value": 0.6622670229630897
+        },
+        "second_month": 12,
+        "stable_propensity_mean_joint_rate": {
+          "denominator": "43535961577732077771647445670509088912832183",
+          "numerator": "6184390204809904829012476803645083939140",
+          "value": 0.0001420524545844215
+        },
+        "weighted_joint_pair_mass": {
+          "denominator": "2000000",
+          "numerator": "48070111097",
+          "value": 24035.0555485
+        },
+        "weighted_pair_denominator": {
+          "denominator": "20000000",
+          "numerator": "5109674709703749",
+          "value": 255483735.48518744
+        }
+      },
+      {
+        "calendar_pairs": 1,
+        "excess_mean_joint_rate": {
+          "denominator": "26108775638986091615063344655001",
+          "numerator": "4904833922949065348062801634",
+          "value": 0.00018786150644402793
+        },
+        "first_month": 5,
+        "joint_to_independent": {
+          "denominator": "1637184474640427226960306080",
+          "numerator": "4089601436114959900991706897",
+          "value": 2.497947848554546
+        },
+        "mean_independent_rate": {
+          "denominator": "26108775638986091615063344655001",
+          "numerator": "3274368949280854453920612160",
+          "value": 0.00012541258136944224
+        },
+        "mean_joint_rate": {
+          "denominator": "1703224903234583",
+          "numerator": "533576227902",
+          "value": 0.0003132740878134702
+        },
+        "person_pair_opportunities": 32006,
+        "raw_joint_pair_occurrences": 12,
+        "relative_to_global_multiplier": {
+          "denominator": "18399563315893894335501853096167215253200",
+          "numerator": "20458032975519453860741571503790560283453",
+          "value": 1.1118760062010502
+        },
+        "second_month": 6,
+        "stable_propensity_mean_joint_rate": {
+          "denominator": "130607884733196233314942337011527266738496549",
+          "numerator": "36799126631787788671003706192334430506400",
+          "value": 0.0002817527188879942
+        },
+        "weighted_joint_pair_mass": {
+          "denominator": "10000000",
+          "numerator": "800364341853",
+          "value": 80036.4341853
+        },
+        "weighted_pair_denominator": {
+          "denominator": "20000000",
+          "numerator": "5109674709703749",
+          "value": 255483735.48518744
+        }
+      },
+      {
+        "calendar_pairs": 1,
+        "excess_mean_joint_rate": {
+          "denominator": "2900975070998454623895927183889",
+          "numerator": "324668047177765660774689046",
+          "value": 0.00011191686906362203
+        },
+        "first_month": 5,
+        "joint_to_independent": {
+          "denominator": "458682601103311379818513424",
+          "numerator": "945684671869959870980546993",
+          "value": 2.0617408848629046
+        },
+        "mean_independent_rate": {
+          "denominator": "8702925212995363871687781551667",
+          "numerator": "917365202206622759637026848",
+          "value": 0.00010540883435799225
+        },
+        "mean_joint_rate": {
+          "denominator": "5109674709703749",
+          "numerator": "1110463650542",
+          "value": 0.0002173257034216143
+        },
+        "person_pair_opportunities": 32006,
+        "raw_joint_pair_occurrences": 8,
+        "relative_to_global_multiplier": {
+          "denominator": "15464768372091086896069006696162156169880",
+          "numerator": "14192225211025494102396378659171775976471",
+          "value": 0.9177134031077943
+        },
+        "second_month": 7,
+        "stable_propensity_mean_joint_rate": {
+          "denominator": "43535961577732077771647445670509088912832183",
+          "numerator": "10309845581394057930712671130774770779920",
+          "value": 0.0002368121710826613
+        },
+        "weighted_joint_pair_mass": {
+          "denominator": "10000000",
+          "numerator": "555231825271",
+          "value": 55523.1825271
+        },
+        "weighted_pair_denominator": {
+          "denominator": "20000000",
+          "numerator": "5109674709703749",
+          "value": 255483735.48518744
+        }
+      },
+      {
+        "calendar_pairs": 1,
+        "excess_mean_joint_rate": {
+          "denominator": "26108775638986091615063344655001",
+          "numerator": "9598690698177238260947713970",
+          "value": 0.00036764231425101
+        },
+        "first_month": 5,
+        "joint_to_independent": {
+          "denominator": "1872917607436711509673351088",
+          "numerator": "6672262956525330640147208073",
+          "value": 3.562496785780682
+        },
+        "mean_independent_rate": {
+          "denominator": "26108775638986091615063344655001",
+          "numerator": "3745835214873423019346702176",
+          "value": 0.00014347035137412091
+        },
+        "mean_joint_rate": {
+          "denominator": "5109674709703749",
+          "numerator": "2611619461354",
+          "value": 0.0005111126656251308
+        },
+        "person_pair_opportunities": 32006,
+        "raw_joint_pair_occurrences": 12,
+        "relative_to_global_multiplier": {
+          "denominator": "21048859574027462924805455091805899154520",
+          "numerator": "33377672058821881863292575299121082005077",
+          "value": 1.5857235372507852
+        },
+        "second_month": 8,
+        "stable_propensity_mean_joint_rate": {
+          "denominator": "130607884733196233314942337011527266738496549",
+          "numerator": "42097719148054925849610910183611798309040",
+          "value": 0.0003223214221258655
+        },
+        "weighted_joint_pair_mass": {
+          "denominator": "10000000",
+          "numerator": "1305809730677",
+          "value": 130580.9730677
+        },
+        "weighted_pair_denominator": {
+          "denominator": "20000000",
+          "numerator": "5109674709703749",
+          "value": 255483735.48518744
+        }
+      },
+      {
+        "calendar_pairs": 1,
+        "excess_mean_joint_rate": {
+          "denominator": "26108775638986091615063344655001",
+          "numerator": "3227508664717364714673330686",
+          "value": 0.00012361777163912623
+        },
+        "first_month": 5,
+        "joint_to_independent": {
+          "denominator": "1293709704508195860339114320",
+          "numerator": "2907464036866878217675779663",
+          "value": 2.24738519525302
+        },
+        "mean_independent_rate": {
+          "denominator": "26108775638986091615063344655001",
+          "numerator": "2587419409016391720678228640",
+          "value": 9.910152221587942e-05
+        },
+        "mean_joint_rate": {
+          "denominator": "5109674709703749",
+          "numerator": "1138023143174",
+          "value": 0.00022271929385500567
+        },
+        "person_pair_opportunities": 32006,
+        "raw_joint_pair_occurrences": 8,
+        "relative_to_global_multiplier": {
+          "denominator": "14539408349638122377143811533382997237800",
+          "numerator": "14544447929836719518269710736090800397987",
+          "value": 1.000346615218268
+        },
+        "second_month": 9,
+        "stable_propensity_mean_joint_rate": {
+          "denominator": "130607884733196233314942337011527266738496549",
+          "numerator": "29078816699276244754287623066765994475600",
+          "value": 0.00022264212270704792
+        },
+        "weighted_joint_pair_mass": {
+          "denominator": "10000000",
+          "numerator": "569011571587",
+          "value": 56901.1571587
+        },
+        "weighted_pair_denominator": {
+          "denominator": "20000000",
+          "numerator": "5109674709703749",
+          "value": 255483735.48518744
+        }
+      },
+      {
+        "calendar_pairs": 1,
+        "excess_mean_joint_rate": {
+          "denominator": "130543878194930458075316723275005",
+          "numerator": "16835940815707278870269968352",
+          "value": 0.0001289676777532804
+        },
+        "first_month": 5,
+        "joint_to_independent": {
+          "denominator": "52283590190409309653782652",
+          "numerator": "127444040260531090324630725",
+          "value": 2.4375533469755664
+        },
+        "mean_independent_rate": {
+          "denominator": "130543878194930458075316723275005",
+          "numerator": "11711524202651685362447314048",
+          "value": 8.971331604813998e-05
+        },
+        "mean_joint_rate": {
+          "denominator": "5109674709703749",
+          "numerator": "1117388743520",
+          "value": 0.00021868099380142038
+        },
+        "person_pair_opportunities": 32006,
+        "raw_joint_pair_occurrences": 7,
+        "relative_to_global_multiplier": {
+          "denominator": "117518244643990630243193102852895213766",
+          "numerator": "127506526927485324125308496906316098605",
+          "value": 1.0849934604941824
+        },
+        "second_month": 10,
+        "stable_propensity_mean_joint_rate": {
+          "denominator": "130607884733196233314942337011527266738496549",
+          "numerator": "26324086800253901174475255039048527883584",
+          "value": 0.00020155051782691632
+        },
+        "weighted_joint_pair_mass": {
+          "denominator": "125000",
+          "numerator": "6983679647",
+          "value": 55869.437176
+        },
+        "weighted_pair_denominator": {
+          "denominator": "20000000",
+          "numerator": "5109674709703749",
+          "value": 255483735.48518744
+        }
+      },
+      {
+        "calendar_pairs": 1,
+        "excess_mean_joint_rate": {
+          "denominator": "26108775638986091615063344655001",
+          "numerator": "1443285272844706697832043630",
+          "value": 5.527969954629229e-05
+        },
+        "first_month": 5,
+        "joint_to_independent": {
+          "denominator": "993671708478485512838015632",
+          "numerator": "1715314344900838861754037447",
+          "value": 1.726238485271293
+        },
+        "mean_independent_rate": {
+          "denominator": "26108775638986091615063344655001",
+          "numerator": "1987343416956971025676031264",
+          "value": 7.611783273319927e-05
+        },
+        "mean_joint_rate": {
+          "denominator": "1703224903234583",
+          "numerator": "223799549202",
+          "value": 0.00013139753227949156
+        },
+        "person_pair_opportunities": 32006,
+        "raw_joint_pair_occurrences": 8,
+        "relative_to_global_multiplier": {
+          "denominator": "11167419309530072320747747704279727854280",
+          "numerator": "8580776875093132165502562719470755305403",
+          "value": 0.7683759906615536
+        },
+        "second_month": 11,
+        "stable_propensity_mean_joint_rate": {
+          "denominator": "130607884733196233314942337011527266738496549",
+          "numerator": "22334838619060144641495495408559455708560",
+          "value": 0.00017100681681420234
+        },
+        "weighted_joint_pair_mass": {
+          "denominator": "10000000",
+          "numerator": "335699323803",
+          "value": 33569.9323803
+        },
+        "weighted_pair_denominator": {
+          "denominator": "20000000",
+          "numerator": "5109674709703749",
+          "value": 255483735.48518744
+        }
+      },
+      {
+        "calendar_pairs": 1,
+        "excess_mean_joint_rate": {
+          "denominator": "8702925212995363871687781551667",
+          "numerator": "161657725464603009482375162",
+          "value": 1.8575102222320927e-05
+        },
+        "first_month": 5,
+        "joint_to_independent": {
+          "denominator": "297183688037603402370017936",
+          "numerator": "378012550769904907111205517",
+          "value": 1.2719828375037665
+        },
+        "mean_independent_rate": {
+          "denominator": "8702925212995363871687781551667",
+          "numerator": "594367376075206804740035872",
+          "value": 6.829512623958744e-05
+        },
+        "mean_joint_rate": {
+          "denominator": "1703224903234583",
+          "numerator": "147959536466",
+          "value": 8.687022846190837e-05
+        },
+        "person_pair_opportunities": 32006,
+        "raw_joint_pair_occurrences": 3,
+        "relative_to_global_multiplier": {
+          "denominator": "477130112196313098603460647511439004920",
+          "numerator": "270141352040460737826258027690280235119",
+          "value": 0.566179633469271
+        },
+        "second_month": 12,
+        "stable_propensity_mean_joint_rate": {
+          "denominator": "43535961577732077771647445670509088912832183",
+          "numerator": "6679821570748383380448449065160146068880",
+          "value": 0.00015343227365776163
+        },
+        "weighted_joint_pair_mass": {
+          "denominator": "10000000",
+          "numerator": "221939304699",
+          "value": 22193.9304699
+        },
+        "weighted_pair_denominator": {
+          "denominator": "20000000",
+          "numerator": "5109674709703749",
+          "value": 255483735.48518744
+        }
+      },
+      {
+        "calendar_pairs": 1,
+        "excess_mean_joint_rate": {
+          "denominator": "8702925212995363871687781551667",
+          "numerator": "410860961040574544157053452",
+          "value": 4.720952449724256e-05
+        },
+        "first_month": 6,
+        "joint_to_independent": {
+          "denominator": "242108496151844540931304570",
+          "numerator": "344823736411988176970567933",
+          "value": 1.424252935740525
+        },
+        "mean_independent_rate": {
+          "denominator": "8702925212995363871687781551667",
+          "numerator": "968433984607378163725218280",
+          "value": 0.00011127683634018768
+        },
+        "mean_joint_rate": {
+          "denominator": "5109674709703749",
+          "numerator": "809813749804",
+          "value": 0.00015848636083743025
+        },
+        "person_pair_opportunities": 32006,
+        "raw_joint_pair_occurrences": 5,
+        "relative_to_global_multiplier": {
+          "denominator": "8162838103946890302315639315610473152775",
+          "numerator": "5174892087009708764886169053438881284651",
+          "value": 0.6339574570892872
+        },
+        "second_month": 7,
+        "stable_propensity_mean_joint_rate": {
+          "denominator": "43535961577732077771647445670509088912832183",
+          "numerator": "10883784138595853736420852420813964203700",
+          "value": 0.0002499952624030872
+        },
+        "weighted_joint_pair_mass": {
+          "denominator": "5000000",
+          "numerator": "202453437451",
+          "value": 40490.6874902
+        },
+        "weighted_pair_denominator": {
+          "denominator": "20000000",
+          "numerator": "5109674709703749",
+          "value": 255483735.48518744
+        }
+      },
+      {
+        "calendar_pairs": 1,
+        "excess_mean_joint_rate": {
+          "denominator": "26108775638986091615063344655001",
+          "numerator": "15710269612517131626445119584",
+          "value": 0.0006017237203976074
+        },
+        "first_month": 6,
+        "joint_to_independent": {
+          "denominator": "494295253691866441324849295",
+          "numerator": "2458078955256507894630489243",
+          "value": 4.972896132214986
+        },
+        "mean_independent_rate": {
+          "denominator": "26108775638986091615063344655001",
+          "numerator": "3954362029534931530598794360",
+          "value": 0.0001514571990741001
+        },
+        "mean_joint_rate": {
+          "denominator": "5109674709703749",
+          "numerator": "3848509496056",
+          "value": 0.0007531809194717075
+        },
+        "person_pair_opportunities": 32006,
+        "raw_joint_pair_occurrences": 21,
+        "relative_to_global_multiplier": {
+          "denominator": "11110314027436419499536812570322424282975",
+          "numerator": "24592841678400883353361152227056255074814",
+          "value": 2.213514543123621
+        },
+        "second_month": 8,
+        "stable_propensity_mean_joint_rate": {
+          "denominator": "130607884733196233314942337011527266738496549",
+          "numerator": "44441256109745677998147250281289697131900",
+          "value": 0.000340264725981357
+        },
+        "weighted_joint_pair_mass": {
+          "denominator": "2500000",
+          "numerator": "481063687007",
+          "value": 192425.4748028
+        },
+        "weighted_pair_denominator": {
+          "denominator": "20000000",
+          "numerator": "5109674709703749",
+          "value": 255483735.48518744
+        }
+      },
+      {
+        "calendar_pairs": 1,
+        "excess_mean_joint_rate": {
+          "denominator": "26108775638986091615063344655001",
+          "numerator": "14259169711725053735879551394",
+          "value": 0.0005461447104563956
+        },
+        "first_month": 6,
+        "joint_to_independent": {
+          "denominator": "1365729200375659296154237700",
+          "numerator": "8495314056238186164094013397",
+          "value": 6.220350310955828
+        },
+        "mean_independent_rate": {
+          "denominator": "26108775638986091615063344655001",
+          "numerator": "2731458400751318592308475400",
+          "value": 0.00010461840258310144
+        },
+        "mean_joint_rate": {
+          "denominator": "5109674709703749",
+          "numerator": "3325187820706",
+          "value": 0.000650763113039497
+        },
+        "person_pair_opportunities": 32006,
+        "raw_joint_pair_occurrences": 15,
+        "relative_to_global_multiplier": {
+          "denominator": "15348802339575137994502839305186294689250",
+          "numerator": "42497396828239289612810446335397383051953",
+          "value": 2.7687760835035706
+        },
+        "second_month": 9,
+        "stable_propensity_mean_joint_rate": {
+          "denominator": "130607884733196233314942337011527266738496549",
+          "numerator": "30697604679150275989005678610372589378500",
+          "value": 0.00023503638192945908
+        },
+        "weighted_joint_pair_mass": {
+          "denominator": "10000000",
+          "numerator": "1662593910353",
+          "value": 166259.3910353
+        },
+        "weighted_pair_denominator": {
+          "denominator": "20000000",
+          "numerator": "5109674709703749",
+          "value": 255483735.48518744
+        }
+      },
+      {
+        "calendar_pairs": 1,
+        "excess_mean_joint_rate": {
+          "denominator": "26108775638986091615063344655001",
+          "numerator": "3825102477833133554036737312",
+          "value": 0.00014650639044603157
+        },
+        "first_month": 6,
+        "joint_to_independent": {
+          "denominator": "77271829842944190457498033",
+          "numerator": "196806282275229614021146074",
+          "value": 2.5469344090238377
+        },
+        "mean_independent_rate": {
+          "denominator": "26108775638986091615063344655001",
+          "numerator": "2472698554974214094639937056",
+          "value": 9.470756458154002e-05
+        },
+        "mean_joint_rate": {
+          "denominator": "5109674709703749",
+          "numerator": "1232524845632",
+          "value": 0.0002412139550275716
+        },
+        "person_pair_opportunities": 32006,
+        "raw_joint_pair_occurrences": 12,
+        "relative_to_global_multiplier": {
+          "denominator": "1736845111535145843442217063160912535265",
+          "numerator": "1969027777142465593232485840026759737252",
+          "value": 1.1336806972972393
+        },
+        "second_month": 10,
+        "stable_propensity_mean_joint_rate": {
+          "denominator": "130607884733196233314942337011527266738496549",
+          "numerator": "27789521784562333495075473010574600564240",
+          "value": 0.00021277062898101702
+        },
+        "weighted_joint_pair_mass": {
+          "denominator": "312500",
+          "numerator": "19258200713",
+          "value": 61626.2422816
+        },
+        "weighted_pair_denominator": {
+          "denominator": "20000000",
+          "numerator": "5109674709703749",
+          "value": 255483735.48518744
+        }
+      },
+      {
+        "calendar_pairs": 1,
+        "excess_mean_joint_rate": {
+          "denominator": "26108775638986091615063344655001",
+          "numerator": "-1251611287449391983115390532",
+          "value": -4.793833708465684e-05
+        },
+        "first_month": 6,
+        "joint_to_independent": {
+          "denominator": "47681290728486674854626910",
+          "numerator": "19235579650091402511095307",
+          "value": 0.4034198604149638
+        },
+        "mean_independent_rate": {
+          "denominator": "26108775638986091615063344655001",
+          "numerator": "2097976792053413693603584040",
+          "value": 8.035523461776879e-05
+        },
+        "mean_joint_rate": {
+          "denominator": "1703224903234583",
+          "numerator": "55213267164",
+          "value": 3.2416897533111956e-05
+        },
+        "person_pair_opportunities": 32006,
+        "raw_joint_pair_occurrences": 2,
+        "relative_to_global_multiplier": {
+          "denominator": "535868096315180768611117481257658955775",
+          "numerator": "96225054918466349947378864750131930543",
+          "value": 0.17956854602866634
+        },
+        "second_month": 11,
+        "stable_propensity_mean_joint_rate": {
+          "denominator": "130607884733196233314942337011527266738496549",
+          "numerator": "23578196237867953818889169175336994054100",
+          "value": 0.00018052659137718314
+        },
+        "weighted_joint_pair_mass": {
+          "denominator": "5000000",
+          "numerator": "41409950373",
+          "value": 8281.9900746
+        },
+        "weighted_pair_denominator": {
+          "denominator": "20000000",
+          "numerator": "5109674709703749",
+          "value": 255483735.48518744
+        }
+      },
+      {
+        "calendar_pairs": 1,
+        "excess_mean_joint_rate": {
+          "denominator": "8702925212995363871687781551667",
+          "numerator": "1343555774204245447032781282",
+          "value": 0.00015437979085446165
+        },
+        "first_month": 6,
+        "joint_to_independent": {
+          "denominator": "313727599950699923128765460",
+          "numerator": "985505487052822646645156101",
+          "value": 3.1412776153825415
+        },
+        "mean_independent_rate": {
+          "denominator": "8702925212995363871687781551667",
+          "numerator": "627455199901399846257530920",
+          "value": 7.209704605578737e-05
+        },
+        "mean_joint_rate": {
+          "denominator": "5109674709703749",
+          "numerator": "1157222965894",
+          "value": 0.00022647683691024903
+        },
+        "person_pair_opportunities": 32006,
+        "raw_joint_pair_occurrences": 7,
+        "relative_to_global_multiplier": {
+          "denominator": "10577520606840831869277217036075726933950",
+          "numerator": "14789830304956343495922270368761714101347",
+          "value": 1.3982322374669989
+        },
+        "second_month": 12,
+        "stable_propensity_mean_joint_rate": {
+          "denominator": "43535961577732077771647445670509088912832183",
+          "numerator": "7051680404560554579518144690717151289300",
+          "value": 0.00016197369138086
+        },
+        "weighted_joint_pair_mass": {
+          "denominator": "10000000",
+          "numerator": "578611482947",
+          "value": 57861.1482947
+        },
+        "weighted_pair_denominator": {
+          "denominator": "20000000",
+          "numerator": "5109674709703749",
+          "value": 255483735.48518744
+        }
+      },
+      {
+        "calendar_pairs": 1,
+        "excess_mean_joint_rate": {
+          "denominator": "2900975070998454623895927183889",
+          "numerator": "546674102696257994951737140",
+          "value": 0.0001884449501691527
+        },
+        "first_month": 7,
+        "joint_to_independent": {
+          "denominator": "276968950278131269595437627",
+          "numerator": "686974527300324765809240482",
+          "value": 2.480330472460784
+        },
+        "mean_independent_rate": {
+          "denominator": "8702925212995363871687781551667",
+          "numerator": "1107875801112525078381750508",
+          "value": 0.00012729924410452535
+        },
+        "mean_joint_rate": {
+          "denominator": "5109674709703749",
+          "numerator": "1613350124216",
+          "value": 0.00031574419427367805
+        },
+        "person_pair_opportunities": 32006,
+        "raw_joint_pair_occurrences": 10,
+        "relative_to_global_multiplier": {
+          "denominator": "18676359870680043733241675543827756635105",
+          "numerator": "20619340665436230246868086262203047839708",
+          "value": 1.1040342340911125
+        },
+        "second_month": 8,
+        "stable_propensity_mean_joint_rate": {
+          "denominator": "43535961577732077771647445670509088912832183",
+          "numerator": "12450906580453362488827783695885171090070",
+          "value": 0.00028599130762789433
+        },
+        "weighted_joint_pair_mass": {
+          "denominator": "2500000",
+          "numerator": "201668765527",
+          "value": 80667.5062108
+        },
+        "weighted_pair_denominator": {
+          "denominator": "20000000",
+          "numerator": "5109674709703749",
+          "value": 255483735.48518744
+        }
+      },
+      {
+        "calendar_pairs": 1,
+        "excess_mean_joint_rate": {
+          "denominator": "8702925212995363871687781551667",
+          "numerator": "-765260398854730592355425620",
+          "value": -8.793140008971122e-05
+        },
+        "first_month": 7,
+        "joint_to_independent": {
+          "denominator": "1",
+          "numerator": "0",
+          "value": 0.0
+        },
+        "mean_independent_rate": {
+          "denominator": "8702925212995363871687781551667",
+          "numerator": "765260398854730592355425620",
+          "value": 8.793140008971122e-05
+        },
+        "mean_joint_rate": {
+          "denominator": "1",
+          "numerator": "0",
+          "value": 0.0
+        },
+        "person_pair_opportunities": 32006,
+        "raw_joint_pair_occurrences": 0,
+        "relative_to_global_multiplier": {
+          "denominator": "1",
+          "numerator": "0",
+          "value": 0.0
+        },
+        "second_month": 9,
+        "stable_propensity_mean_joint_rate": {
+          "denominator": "43535961577732077771647445670509088912832183",
+          "numerator": "8600409654487044965273387269013604071050",
+          "value": 0.00019754725387496693
+        },
+        "weighted_joint_pair_mass": {
+          "denominator": "1",
+          "numerator": "0",
+          "value": 0.0
+        },
+        "weighted_pair_denominator": {
+          "denominator": "20000000",
+          "numerator": "5109674709703749",
+          "value": 255483735.48518744
+        }
+      },
+      {
+        "calendar_pairs": 1,
+        "excess_mean_joint_rate": {
+          "denominator": "43514626064976819358438907758335",
+          "numerator": "13040574067989069180691808456",
+          "value": 0.00029968254923107117
+        },
+        "first_month": 7,
+        "joint_to_independent": {
+          "denominator": "432978011377227081876238898",
+          "numerator": "2063049769875860729462714955",
+          "value": 4.7647910879207505
+        },
+        "mean_independent_rate": {
+          "denominator": "43514626064976819358438907758335",
+          "numerator": "3463824091017816655009911184",
+          "value": 7.960137554314663e-05
+        },
+        "mean_joint_rate": {
+          "denominator": "1703224903234583",
+          "numerator": "646005826072",
+          "value": 0.0003792839247742178
+        },
+        "person_pair_opportunities": 32006,
+        "raw_joint_pair_occurrences": 12,
+        "relative_to_global_multiplier": {
+          "denominator": "973208145829114632006814587359660075509",
+          "numerator": "2064061297002721329052201958414937993059",
+          "value": 2.120883703911321
+        },
+        "second_month": 10,
+        "stable_propensity_mean_joint_rate": {
+          "denominator": "43535961577732077771647445670509088912832183",
+          "numerator": "7785665166632917056054516698877280604072",
+          "value": 0.00017883296668966088
+        },
+        "weighted_joint_pair_mass": {
+          "denominator": "2500000",
+          "numerator": "242252184777",
+          "value": 96900.8739108
+        },
+        "weighted_pair_denominator": {
+          "denominator": "20000000",
+          "numerator": "5109674709703749",
+          "value": 255483735.48518744
+        }
+      },
+      {
+        "calendar_pairs": 1,
+        "excess_mean_joint_rate": {
+          "denominator": "2900975070998454623895927183889",
+          "numerator": "92064368695082894145120182",
+          "value": 3.1735663506889866e-05
+        },
+        "first_month": 7,
+        "joint_to_independent": {
+          "denominator": "293890354733784884189015506",
+          "numerator": "431986907776409225406695779",
+          "value": 1.4698914095623061
+        },
+        "mean_independent_rate": {
+          "denominator": "8702925212995363871687781551667",
+          "numerator": "587780709467569768378031012",
+          "value": 6.753829259498692e-05
+        },
+        "mean_joint_rate": {
+          "denominator": "5109674709703749",
+          "numerator": "507257622826",
+          "value": 9.927395610187678e-05
+        },
+        "person_pair_opportunities": 32006,
+        "raw_joint_pair_occurrences": 5,
+        "relative_to_global_multiplier": {
+          "denominator": "9908695581252242668682594211425720603595",
+          "numerator": "6482980707781153215097391640023197585013",
+          "value": 0.6542718619842639
+        },
+        "second_month": 11,
+        "stable_propensity_mean_joint_rate": {
+          "denominator": "43535961577732077771647445670509088912832183",
+          "numerator": "6605797054168161779121729474283813735730",
+          "value": 0.0001517319662820292
+        },
+        "weighted_joint_pair_mass": {
+          "denominator": "10000000",
+          "numerator": "253628811413",
+          "value": 25362.8811413
+        },
+        "weighted_pair_denominator": {
+          "denominator": "20000000",
+          "numerator": "5109674709703749",
+          "value": 255483735.48518744
+        }
+      },
+      {
+        "calendar_pairs": 1,
+        "excess_mean_joint_rate": {
+          "denominator": "8702925212995363871687781551667",
+          "numerator": "46060586389326616985001976",
+          "value": 5.292540756359497e-06
+        },
+        "first_month": 7,
+        "joint_to_independent": {
+          "denominator": "131843473181198190193464507",
+          "numerator": "143358619778529844439715001",
+          "value": 1.087339527088352
+        },
+        "mean_independent_rate": {
+          "denominator": "2900975070998454623895927183889",
+          "numerator": "175791297574930920257952676",
+          "value": 6.0597314100471486e-05
+        },
+        "mean_joint_rate": {
+          "denominator": "5109674709703749",
+          "numerator": "336675724988",
+          "value": 6.588985485683099e-05
+        },
+        "person_pair_opportunities": 32006,
+        "raw_joint_pair_occurrences": 3,
+        "relative_to_global_multiplier": {
+          "denominator": "8890368935794863815121058233030589246305",
+          "numerator": "4302867284114005397552119934541918619294",
+          "value": 0.483991982243794
+        },
+        "second_month": 12,
+        "stable_propensity_mean_joint_rate": {
+          "denominator": "43535961577732077771647445670509088912832183",
+          "numerator": "5926912623863242543414038822020392830870",
+          "value": 0.00013613831896835282
+        },
+        "weighted_joint_pair_mass": {
+          "denominator": "5000000",
+          "numerator": "84168931247",
+          "value": 16833.7862494
+        },
+        "weighted_pair_denominator": {
+          "denominator": "20000000",
+          "numerator": "5109674709703749",
+          "value": 255483735.48518744
+        }
+      },
+      {
+        "calendar_pairs": 1,
+        "excess_mean_joint_rate": {
+          "denominator": "26108775638986091615063344655001",
+          "numerator": "2576389282822303692459897674",
+          "value": 9.867905406392144e-05
+        },
+        "first_month": 8,
+        "joint_to_independent": {
+          "denominator": "1562376327161189919902247470",
+          "numerator": "2850570968572341766132196307",
+          "value": 1.8245098309648473
+        },
+        "mean_independent_rate": {
+          "denominator": "26108775638986091615063344655001",
+          "numerator": "3124752654322379839804494940",
+          "value": 0.00011968208304859931
+        },
+        "mean_joint_rate": {
+          "denominator": "5109674709703749",
+          "numerator": "1115754379886",
+          "value": 0.00021836113711252075
+        },
+        "person_pair_opportunities": 32006,
+        "raw_joint_pair_occurrences": 7,
+        "relative_to_global_multiplier": {
+          "denominator": "17558828953084070937542248361709922723175",
+          "numerator": "14259843113100884207290659552057117379543",
+          "value": 0.8121181173984985
+        },
+        "second_month": 9,
+        "stable_propensity_mean_joint_rate": {
+          "denominator": "130607884733196233314942337011527266738496549",
+          "numerator": "35117657906168141875084496723419845446350",
+          "value": 0.0002688785441851842
+        },
+        "weighted_joint_pair_mass": {
+          "denominator": "10000000",
+          "numerator": "557877189943",
+          "value": 55787.7189943
+        },
+        "weighted_pair_denominator": {
+          "denominator": "20000000",
+          "numerator": "5109674709703749",
+          "value": 255483735.48518744
+        }
+      },
+      {
+        "calendar_pairs": 1,
+        "excess_mean_joint_rate": {
+          "denominator": "130543878194930458075316723275005",
+          "numerator": "-4517148553299489735923860558",
+          "value": -3.460253070277568e-05
+        },
+        "first_month": 8,
+        "joint_to_independent": {
+          "denominator": "1010262420731188292040408872",
+          "numerator": "687608952638367596617275975",
+          "value": 0.6806241017464584
+        },
+        "mean_independent_rate": {
+          "denominator": "130543878194930458075316723275005",
+          "numerator": "14143673890236636088565724208",
+          "value": 0.00010834421411256872
+        },
+        "mean_joint_rate": {
+          "denominator": "1703224903234583",
+          "numerator": "125598671590",
+          "value": 7.374168340979304e-05
+        },
+        "person_pair_opportunities": 32006,
+        "raw_joint_pair_occurrences": 3,
+        "relative_to_global_multiplier": {
+          "denominator": "2270774938785597711985035232795703710276",
+          "numerator": "687946091915578425272489846943272597055",
+          "value": 0.3029565282605636
+        },
+        "second_month": 10,
+        "stable_propensity_mean_joint_rate": {
+          "denominator": "130607884733196233314942337011527266738496549",
+          "numerator": "31790849142998367967790493259139851943864",
+          "value": 0.00024340681428185
+        },
+        "weighted_joint_pair_mass": {
+          "denominator": "2000000",
+          "numerator": "37679601477",
+          "value": 18839.8007385
+        },
+        "weighted_pair_denominator": {
+          "denominator": "20000000",
+          "numerator": "5109674709703749",
+          "value": 255483735.48518744
+        }
+      },
+      {
+        "calendar_pairs": 1,
+        "excess_mean_joint_rate": {
+          "denominator": "26108775638986091615063344655001",
+          "numerator": "-830440987384977159746562584",
+          "value": -3.180696785125948e-05
+        },
+        "first_month": 8,
+        "joint_to_independent": {
+          "denominator": "600014496639638350621007411",
+          "numerator": "392404249793394060684366765",
+          "value": 0.6539912818624238
+        },
+        "mean_independent_rate": {
+          "denominator": "26108775638986091615063344655001",
+          "numerator": "2400057986558553402484029644",
+          "value": 9.192533651308964e-05
+        },
+        "mean_joint_rate": {
+          "denominator": "5109674709703749",
+          "numerator": "307185307940",
+          "value": 6.0118368661830165e-05
+        },
+        "person_pair_opportunities": 32006,
+        "raw_joint_pair_occurrences": 1,
+        "relative_to_global_multiplier": {
+          "denominator": "385330683512966718509111922229790951393",
+          "numerator": "112170470921887294700141911505595863942",
+          "value": 0.2911018398515691
+        },
+        "second_month": 11,
+        "stable_propensity_mean_joint_rate": {
+          "denominator": "130607884733196233314942337011527266738496549",
+          "numerator": "26973147845907670295637834556085366597510",
+          "value": 0.00020652005735341322
+        },
+        "weighted_joint_pair_mass": {
+          "denominator": "1000000",
+          "numerator": "15359265397",
+          "value": 15359.265397
+        },
+        "weighted_pair_denominator": {
+          "denominator": "20000000",
+          "numerator": "5109674709703749",
+          "value": 255483735.48518744
+        }
+      },
+      {
+        "calendar_pairs": 1,
+        "excess_mean_joint_rate": {
+          "denominator": "2900975070998454623895927183889",
+          "numerator": "266865686677982744444854660",
+          "value": 9.199172007573757e-05
+        },
+        "first_month": 8,
+        "joint_to_independent": {
+          "denominator": "179450133747321735453732403",
+          "numerator": "379599398755808793787373398",
+          "value": 2.1153475387781606
+        },
+        "mean_independent_rate": {
+          "denominator": "8702925212995363871687781551667",
+          "numerator": "717800534989286941814929612",
+          "value": 8.247807690194261e-05
+        },
+        "mean_joint_rate": {
+          "denominator": "5109674709703749",
+          "numerator": "891483909224",
+          "value": 0.00017446979697768018
+        },
+        "person_pair_opportunities": 32006,
+        "raw_joint_pair_occurrences": 8,
+        "relative_to_global_multiplier": {
+          "denominator": "12100545109266242099896061685354790038345",
+          "numerator": "11393565566542500775477382959046593561012",
+          "value": 0.9415745707040621
+        },
+        "second_month": 12,
+        "stable_propensity_mean_joint_rate": {
+          "denominator": "43535961577732077771647445670509088912832183",
+          "numerator": "8067030072844161399930707790236526692230",
+          "value": 0.00018529578262422745
+        },
+        "weighted_joint_pair_mass": {
+          "denominator": "2500000",
+          "numerator": "111435488653",
+          "value": 44574.1954612
+        },
+        "weighted_pair_denominator": {
+          "denominator": "20000000",
+          "numerator": "5109674709703749",
+          "value": 255483735.48518744
+        }
+      },
+      {
+        "calendar_pairs": 1,
+        "excess_mean_joint_rate": {
+          "denominator": "26108775638986091615063344655001",
+          "numerator": "1794209978175830228579378020",
+          "value": 6.872057131230174e-05
+        },
+        "first_month": 9,
+        "joint_to_independent": {
+          "denominator": "488484066158170064270011556",
+          "numerator": "937036560702127621414856061",
+          "value": 1.918254095925244
+        },
+        "mean_independent_rate": {
+          "denominator": "26108775638986091615063344655001",
+          "numerator": "1953936264632680257080046224",
+          "value": 7.483829543178684e-05
+        },
+        "mean_joint_rate": {
+          "denominator": "5109674709703749",
+          "numerator": "733539110756",
+          "value": 0.00014355886674408857
+        },
+        "person_pair_opportunities": 32006,
+        "raw_joint_pair_occurrences": 7,
+        "relative_to_global_multiplier": {
+          "denominator": "5489847749781863660019244926314193325490",
+          "numerator": "4687479980035049815615021711947453938489",
+          "value": 0.85384516906162
+        },
+        "second_month": 10,
+        "stable_propensity_mean_joint_rate": {
+          "denominator": "130607884733196233314942337011527266738496549",
+          "numerator": "21959390999127454640076979705256773301960",
+          "value": 0.00016813220001216434
+        },
+        "weighted_joint_pair_mass": {
+          "denominator": "5000000",
+          "numerator": "183384777689",
+          "value": 36676.9555378
+        },
+        "weighted_pair_denominator": {
+          "denominator": "20000000",
+          "numerator": "5109674709703749",
+          "value": 255483735.48518744
+        }
+      },
+      {
+        "calendar_pairs": 1,
+        "excess_mean_joint_rate": {
+          "denominator": "26108775638986091615063344655001",
+          "numerator": "2490276487046073738888038224",
+          "value": 9.538082219863072e-05
+        },
+        "first_month": 9,
+        "joint_to_independent": {
+          "denominator": "414457408092112665050867165",
+          "numerator": "1037026529853631099772876721",
+          "value": 2.502130519580804
+        },
+        "mean_independent_rate": {
+          "denominator": "26108775638986091615063344655001",
+          "numerator": "1657829632368450660203468660",
+          "value": 6.349702702615245e-05
+        },
+        "mean_joint_rate": {
+          "denominator": "1703224903234583",
+          "numerator": "270604709372",
+          "value": 0.0001588778492247832
+        },
+        "person_pair_opportunities": 32006,
+        "raw_joint_pair_occurrences": 4,
+        "relative_to_global_multiplier": {
+          "denominator": "9315792374108548898409581882755261461325",
+          "numerator": "10375349909104306074539659425169683881658",
+          "value": 1.1137377790793828
+        },
+        "second_month": 11,
+        "stable_propensity_mean_joint_rate": {
+          "denominator": "130607884733196233314942337011527266738496549",
+          "numerator": "18631584748217097796819163765510522922650",
+          "value": 0.0001426528328383651
+        },
+        "weighted_joint_pair_mass": {
+          "denominator": "5000000",
+          "numerator": "202953532029",
+          "value": 40590.7064058
+        },
+        "weighted_pair_denominator": {
+          "denominator": "20000000",
+          "numerator": "5109674709703749",
+          "value": 255483735.48518744
+        }
+      },
+      {
+        "calendar_pairs": 1,
+        "excess_mean_joint_rate": {
+          "denominator": "8702925212995363871687781551667",
+          "numerator": "557343645063892703331939254",
+          "value": 6.404095535965967e-05
+        },
+        "first_month": 9,
+        "joint_to_independent": {
+          "denominator": "247908801308066847421148090",
+          "numerator": "526580623840013199087117717",
+          "value": 2.1240900728879386
+        },
+        "mean_independent_rate": {
+          "denominator": "8702925212995363871687781551667",
+          "numerator": "495817602616133694842296180",
+          "value": 5.6971373472883574e-05
+        },
+        "mean_joint_rate": {
+          "denominator": "1703224903234583",
+          "numerator": "206111212066",
+          "value": 0.00012101232883254324
+        },
+        "person_pair_opportunities": 32006,
+        "raw_joint_pair_occurrences": 5,
+        "relative_to_global_multiplier": {
+          "denominator": "2786132996550039127518041996321476731725",
+          "numerator": "2634194049242741121316205742401029643633",
+          "value": 0.9454660105976858
+        },
+        "second_month": 12,
+        "stable_propensity_mean_joint_rate": {
+          "denominator": "43535961577732077771647445670509088912832183",
+          "numerator": "5572265993100078255036083992642953463450",
+          "value": 0.00012799225723201206
+        },
+        "weighted_joint_pair_mass": {
+          "denominator": "10000000",
+          "numerator": "309166818099",
+          "value": 30916.6818099
+        },
+        "weighted_pair_denominator": {
+          "denominator": "20000000",
+          "numerator": "5109674709703749",
+          "value": 255483735.48518744
+        }
+      },
+      {
+        "calendar_pairs": 1,
+        "excess_mean_joint_rate": {
+          "denominator": "130543878194930458075316723275005",
+          "numerator": "-133017165812596082505999572",
+          "value": -1.0189460252894622e-06
+        },
+        "first_month": 10,
+        "joint_to_independent": {
+          "denominator": "1875972619253206478938733828",
+          "numerator": "1842718327800057458312233935",
+          "value": 0.9822735731258236
+        },
+        "mean_independent_rate": {
+          "denominator": "130543878194930458075316723275005",
+          "numerator": "7503890477012825915754935312",
+          "value": 5.748174928438913e-05
+        },
+        "mean_joint_rate": {
+          "denominator": "5109674709703749",
+          "numerator": "288506557852",
+          "value": 5.646280325909967e-05
+        },
+        "person_pair_opportunities": 32006,
+        "raw_joint_pair_occurrences": 2,
+        "relative_to_global_multiplier": {
+          "denominator": "4216638689346675396012741409610438030074",
+          "numerator": "1843621824944406583799554760135067373063",
+          "value": 0.4372254681441669
+        },
+        "second_month": 11,
+        "stable_propensity_mean_joint_rate": {
+          "denominator": "130607884733196233314942337011527266738496549",
+          "numerator": "16866554757386701584050965638441752120296",
+          "value": 0.00012913887084107852
+        },
+        "weighted_joint_pair_mass": {
+          "denominator": "5000000",
+          "numerator": "72126639463",
+          "value": 14425.3278926
+        },
+        "weighted_pair_denominator": {
+          "denominator": "20000000",
+          "numerator": "5109674709703749",
+          "value": 255483735.48518744
+        }
+      },
+      {
+        "calendar_pairs": 1,
+        "excess_mean_joint_rate": {
+          "denominator": "43514626064976819358438907758335",
+          "numerator": "4853540295702657818039160094",
+          "value": 0.0001115381363602956
+        },
+        "first_month": 10,
+        "joint_to_independent": {
+          "denominator": "1122118013203556066159393288",
+          "numerator": "3548888161054884975178973335",
+          "value": 3.162669273014428
+        },
+        "mean_independent_rate": {
+          "denominator": "43514626064976819358438907758335",
+          "numerator": "2244236026407112132318786576",
+          "value": 5.157429189569454e-05
+        },
+        "mean_joint_rate": {
+          "denominator": "5109674709703749",
+          "numerator": "833451449498",
+          "value": 0.00016311242825599014
+        },
+        "person_pair_opportunities": 32006,
+        "raw_joint_pair_occurrences": 2,
+        "relative_to_global_multiplier": {
+          "denominator": "7566580951011687885640498673352033858012",
+          "numerator": "10651884614105050201174054657076305717549",
+          "value": 1.40775400184952
+        },
+        "second_month": 12,
+        "stable_propensity_mean_joint_rate": {
+          "denominator": "43535961577732077771647445670509088912832183",
+          "numerator": "5044387300674458590426999115568022572008",
+          "value": 0.00011586713874845432
+        },
+        "weighted_joint_pair_mass": {
+          "denominator": "10000000",
+          "numerator": "416725724749",
+          "value": 41672.5724749
+        },
+        "weighted_pair_denominator": {
+          "denominator": "20000000",
+          "numerator": "5109674709703749",
+          "value": 255483735.48518744
+        }
+      },
+      {
+        "calendar_pairs": 1,
+        "excess_mean_joint_rate": {
+          "denominator": "8702925212995363871687781551667",
+          "numerator": "2281171118485371754720466836",
+          "value": 0.00026211544539979343
+        },
+        "first_month": 11,
+        "joint_to_independent": {
+          "denominator": "95206815440982720424790417",
+          "numerator": "665499595062325659104907126",
+          "value": 6.990041542507625
+        },
+        "mean_independent_rate": {
+          "denominator": "8702925212995363871687781551667",
+          "numerator": "380827261763930881699161668",
+          "value": 4.3758535485893044e-05
+        },
+        "mean_joint_rate": {
+          "denominator": "1703224903234583",
+          "numerator": "520972181496",
+          "value": 0.00030587398088568644
+        },
+        "person_pair_opportunities": 32006,
+        "raw_joint_pair_occurrences": 5,
+        "relative_to_global_multiplier": {
+          "denominator": "2139971220037037959583225540963753121985",
+          "numerator": "6658258939733600706750835300462313076348",
+          "value": 3.1113777967623144
+        },
+        "second_month": 12,
+        "stable_propensity_mean_joint_rate": {
+          "denominator": "43535961577732077771647445670509088912832183",
+          "numerator": "4279942440074075919166451081927506243970",
+          "value": 9.830820969538883e-05
+        },
+        "weighted_joint_pair_mass": {
+          "denominator": "2500000",
+          "numerator": "195364568061",
+          "value": 78145.8272244
+        },
+        "weighted_pair_denominator": {
+          "denominator": "20000000",
+          "numerator": "5109674709703749",
+          "value": 255483735.48518744
+        }
+      }
+    ],
+    "scope": "in-sample selected weighted edited-month chronology; no causal or population uncertainty claim",
+    "stable_propensity": {
+      "active_multiplier": {
+        "denominator": "51121800174543273627176414402",
+        "numerator": "114850567912286674343563509045",
+        "value": 2.2466064872550775
+      },
+      "active_probability": {
+        "denominator": "114850567912286674343563509045",
+        "numerator": "51121800174543273627176414402",
+        "value": 0.4451157804773404
+      },
+      "feasible": true,
+      "inactive_probability": {
+        "denominator": "114850567912286674343563509045",
+        "numerator": "63728767737743400716387094643",
+        "value": 0.5548842195226595
+      }
+    }
+  }
+}
