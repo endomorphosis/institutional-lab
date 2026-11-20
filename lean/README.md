@@ -293,3 +293,8 @@ authors' published Table 1. It also proves that two equal aggregate summaries
 can hide different by-horizon deposition counts. See the
 [empirical scope](../empirical/succession/DEPOSITION_TARGET.md) for source,
 coding differences, and the separation from causal inference and simulation.
+
+`SuccessionAssignment.lean` proves that requiring first-year survival in
+confirmation guarantees zero first-year depositions in the confirmed subset.
+See the [assignment audit](../empirical/succession/ASSIGNMENT_AUDIT.md) for
+the distinct prospective and retrospective designs.
