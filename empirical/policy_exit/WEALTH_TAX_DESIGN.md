@@ -72,3 +72,6 @@ receipt. The pinned target receipt is hash-checked; no registry records
 are used. The tests cover risk sets, orientation, rank, residuals, typed
 refusals, and invariance to within-year returns and to the size of an
 individual cell at fixed rate under equal cell weights.
+
+[The matched admission assay](WEALTH_TAX_ADMISSION_ASSAY.md) feeds this
+arithmetic with actual synthetic paths from the serial admission engine.
