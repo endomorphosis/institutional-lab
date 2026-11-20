@@ -142,3 +142,7 @@ stable multiplicative class.
 multiplier transports to the next release's incoming Wave 1 panel after
 conditioning on its own marginal month rates. Participant-key overlap checks,
 selection rules and cross-release limitations are recorded.
+
+[STAGE_TRANSPORT.md](STAGE_TRANSPORT.md) repeats the cross-release comparison
+with the source restricted to incoming Wave 1, and decomposes the multiplier
+gap arithmetically without attributing it to a causal wave effect.
