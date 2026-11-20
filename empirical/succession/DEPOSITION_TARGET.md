@@ -24,3 +24,6 @@ For the distinct enactment/confirmation selection check, see the
 The opt-in [effective-control observer](OBSERVER.md) now exercises a narrow
 simulated funded-removal endpoint. It is not a historical deposition crosswalk:
 the nominal/effective role, causal event codes and time units still differ.
+
+A [ruler-level timing cross-check](RULER_RECORDS.md) uses the later 27-polity
+kinship replication panel, not the original 42-state Table 1 sample.
