@@ -60,3 +60,7 @@ example (n : Nat) :
     (∃ before after : Nat, 2222 = n + before ∧ n = 1609 + after) ↔
       1609 ≤ n ∧ n ≤ 2222 :=
   SuccessionMortality.interior_survivors_iff 2222 1609 n
+
+-- Monotonicity permits equality, not only strict advantage.
+example : SuccessionMortality.survivalWindow (fun _ => 99) 55 2 =
+    SuccessionMortality.survivalWindow (fun _ => 99) 60 2 := by decide

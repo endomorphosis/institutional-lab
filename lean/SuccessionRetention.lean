@@ -215,3 +215,25 @@ theorem interior_survivors_iff (left right sample : Nat) :
     exact ⟨left - sample, sample - right, by omega, by omega⟩
 
 end SuccessionMortality
+
+namespace SuccessionMortality
+
+/-- A common denominator per year cancels in a same-length comparison.
+    This product is of the nonnegative annual survival numerators. -/
+def survivalWindow (rate : Nat → Nat) (age : Nat) : Nat → Nat
+  | 0 => 1
+  | n + 1 => rate age * survivalWindow rate (age + 1) n
+
+theorem younger_survival_ge (rate : Nat → Nat)
+    (nonincreasing : ∀ a b, a ≤ b → rate b ≤ rate a) (n : Nat) :
+    ∀ younger older, younger ≤ older →
+      survivalWindow rate older n ≤ survivalWindow rate younger n := by
+  induction n with
+  | zero => intro younger older _; simp [survivalWindow]
+  | succ n ih =>
+    intro younger older h
+    simp only [survivalWindow]
+    exact Nat.mul_le_mul (nonincreasing younger older h)
+      (ih (younger + 1) (older + 1) (by omega))
+
+end SuccessionMortality

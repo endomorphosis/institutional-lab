@@ -171,3 +171,42 @@ or mapping to engine ticks. The assay uses the preceding Lean-verified
 count bound; it adds no Lean theorem.
 
 Reproduce with `python3 -m validation.succession_life_table.appointment`.
+
+### Add an explicit nondecreasing annual mortality assumption
+
+The preceding reversal allows very abrupt drops followed by flat survival.
+If annual death risk is assumed never to fall after age 50, the reversal
+cannot occur in this same-age-stratum appointment comparison. Conditional
+one-year survival then never rises with age. Every annual factor for the
+55-year-old is at least as large as the corresponding factor for the
+60-year-old. Multiplying them preserves the ordering for any common
+follow-up. Lean checks that product inequality for common-scale integer
+probabilities in `SuccessionMortality.younger_survival_ge`.
+
+This extra assumption is feasible in all four tables: assign each
+five-year band's survival ratio an equal fifth-root factor in each of its
+years. The exact five-year ratios are ordered from age 50 onward. This
+constructs one fit, not an estimate of the actual annual hazards.
+
+* **Two years:** the younger nominee weakly leads, but an exact tie is
+  compatible with all anchors in each stratum. Hold the first seven
+  annual factors from age 55 constant. If `C`, `R` and `N` denote the
+  five-year factors combined over ages 55, 60 and 65 respectively, the
+  remaining three factors in the age-60 band can all be
+  `(R / C^(2/5))^(1/3)`. This fits without rising factors exactly when
+  `R^5 ≥ C^2 N^3` given the ordered bands; the test uses exact fractions.
+* **Seven years:** the five-year lead is observed in the anchors, and
+  the final two factors cannot favor the older nominee. The seven-year
+  survival difference is at least `(C-R) × N`, since the older nominee's
+  last two years cannot be worse than the full five-year age-65 band.
+  The conservative lower bound is about 3.9–4.6 percentage points across
+  the four strata; it is not claimed sharp.
+
+The contrast with the earlier sign-reversal witnesses is conditional
+on a **new shape assumption**. The historically published five-year
+ratios can accommodate it but cannot establish annual monotonicity. These
+are resident survival calculations for a hypothetical vacancy, not results
+on dynastic stability or a simulation-engine mortality change.
+
+Reproduce the [shape sensitivity report](../../validation/succession_life_table/monotone_report.json)
+with `python3 -m validation.succession_life_table.monotone`.
