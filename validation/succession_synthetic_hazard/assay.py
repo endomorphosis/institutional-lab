@@ -61,10 +61,10 @@ def _outcome(w):
                 age_rule_population_deaths=len(w.synthetic_deaths))
 
 
-def run(seed):
+def run(seed, world_types=(("rotation", Rotation), ("child_priority", Child)), outcome=_outcome):
     arms = {}
     setup = []
-    for name, cls in (("rotation", Rotation), ("child_priority", Child)):
+    for name, cls in world_types:
         w, initial = make_world(seed=seed, probability=.5, horizon=STEPS, world_class=cls)
         w.mortality_seed = seed
         w.synthetic_deaths = {}
@@ -84,7 +84,7 @@ def run(seed):
             assert a.report() == b.report() and _rng_states(a) == _rng_states(b)
             assert a.synthetic_deaths == b.synthetic_deaths
     return dict(seed=seed, first_selector_divergence=divergence,
-                arms={k: _outcome(w) for k, w in arms.items()})
+                arms={k: outcome(w) for k, w in arms.items()})
 
 
 def evaluate():

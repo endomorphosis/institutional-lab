@@ -162,3 +162,49 @@ rule. No Lean theorem is added for this scenario.
 Reproduce with `python3 -m validation.succession_synthetic_hazard.assay`.
 Run `python3 -m validation.succession_synthetic_hazard.independent_review`
 for a raw seed-zero replay and trigger cross-check.
+
+### Local softening of the age-24 cap
+
+The broad stress test combines a change in the ages at death with a large
+loss of population. The [near-cap replay](../../validation/succession_near_cap/report.json)
+instead perturbs age 24 locally: no added risk through post-aging age 22,
+then death probabilities 1/4, 1/2, 3/4, and 1 at ages 23–26, conditional on
+surviving to that age without starvation taking precedence. The draw
+scheme, fixture, eight seeds, selectors, and horizon are unchanged. The
+default engine still uses the fixed cap.
+
+Before reading turnover, the comparison required every seed to finish
+with a living population and each softened arm to retain at least 80% of
+both final headcount and cumulative living-person snapshots of its own
+fixed-cap arm. The screen is an operational guard against the collapse in
+the broad stress test, not a calibration criterion. Snapshots are counted
+after each of the 48 steps, excluding initialization. A living-office
+snapshot counts a slot only if its recorded incumbent is alive then; it
+is a descriptive exposure measure, not an exact at-risk denominator for
+opening events.
+
+| 48-step result, pooled over eight seeds | Fixed rotation | Fixed child priority | Near-cap rotation | Near-cap child priority |
+| --- | ---: | ---: | ---: | ---: |
+| Realized office ends by tick 24 | 43 | 26 | 39 | 26 |
+| Realized office ends by tick 36 | 70 | 56 | 65 | 53 |
+| Realized office ends by tick 48 | 110 | 86 | 93 | 86 |
+| Final living people | 553 | 553 | 548 | 548 |
+| Living-person snapshots | 26,642 | 26,642 | 26,676 | 26,676 |
+| Living-office snapshots | 1,041 | 1,064 | 1,055 | 1,062 |
+
+Both near-cap arms pass all three checks (zero extinctions). The gap at
+48 steps drops from 24 fewer ends under child priority to seven fewer.
+Here the change comes entirely from fewer realized rotation ends. Under
+the near-cap rule, child priority has fewer ends in five pairs, more in
+two, and the same number in one. Of its two arms' 179 combined ends, 162
+followed a nonterminal age draw and 17 the age-26 limit; none followed
+starvation. The pooled population measures stay close to those at the
+fixed cap, so a population collapse is not necessary for sensitivity
+to the age rule. But the screen does not match age structure, candidate
+availability, or individual tenure exposure; these are the same eight
+seeds, not an independent replication. Neither mortality scenario is a
+historical calibration; fewer office ends are not a welfare result.
+
+Reproduce with `python3 -m validation.succession_near_cap.assay`, and
+check both selectors under both age rules against raw engine transitions
+and living counts with `python3 -m validation.succession_near_cap.independent_review`.
