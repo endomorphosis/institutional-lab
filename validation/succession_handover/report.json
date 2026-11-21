@@ -1,0 +1,83 @@
+{
+  "eligible_children": {
+    "baseline_report_and_rng_parity": [
+      true,
+      true
+    ],
+    "former_threshold_state": {
+      "age": 24,
+      "hunger": 0,
+      "maximum_age": 24
+    },
+    "receipt": {
+      "direct_child": true,
+      "eligible_children": [
+        22,
+        23
+      ],
+      "end": "DEATH",
+      "former": 4,
+      "group": 0,
+      "meal_death": {
+        "age_limit_reached": true,
+        "group": 0,
+        "person": 4,
+        "starvation_threshold_reached": false,
+        "tick": 1
+      },
+      "opening": 2,
+      "successor": 23
+    }
+  },
+  "funded_removal": {
+    "baseline_report_and_rng_parity": [
+      true,
+      true
+    ],
+    "former_threshold_state": {
+      "age": 6,
+      "hunger": 0,
+      "maximum_age": 24
+    },
+    "receipt": {
+      "direct_child": false,
+      "eligible_children": [
+        22,
+        23
+      ],
+      "end": "FUNDED_REMOVAL",
+      "former": 4,
+      "group": 0,
+      "meal_death": null,
+      "opening": 2,
+      "successor": 6
+    }
+  },
+  "no_children": {
+    "baseline_report_and_rng_parity": [
+      true,
+      true
+    ],
+    "former_threshold_state": {
+      "age": 24,
+      "hunger": 0,
+      "maximum_age": 24
+    },
+    "receipt": {
+      "direct_child": false,
+      "eligible_children": [],
+      "end": "DEATH",
+      "former": 4,
+      "group": 0,
+      "meal_death": {
+        "age_limit_reached": true,
+        "group": 0,
+        "person": 4,
+        "starvation_threshold_reached": false,
+        "tick": 1
+      },
+      "opening": 2,
+      "successor": 6
+    }
+  }
+}

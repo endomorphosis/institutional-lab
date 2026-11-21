@@ -16,3 +16,11 @@ Reproduce: `python3 -m validation.succession_vacancy_policy.assay` yields the [p
 
 The [retention assay](RETENTION.md) feeds these conditional choices into an
 explicit pre-vacancy decision on whether to stay. It does not alter the core run.
+
+## Separate mortality evidence from family transfer
+
+The optional `ObservedHandoverWorld` records incumbents alive immediately before the inherited meal/mortality loop who were dead immediately after it. At a subsequent realized opening, its receipt joins the former executive, successor, eligible children, direct-child relationship, and the preceding death evidence, if any. Age and hunger threshold flags are separate; simultaneous triggers are not assigned a unique cause. A found-dead incumbent without a matched phase receipt gets no threshold classification. A death between openings is not itself a completed succession. An empty successor is unknown for the direct-child field, not a nonchild appointment.
+
+The [paired receipt](../../validation/succession_handover/report.json) shows a direct-child handover at an age-only ending with two eligible children, no direct-child handover at an age-only ending without children, and no meal-death receipt for funded removal despite eligible children. The original report and RNG state remain identical to the otherwise identical child-priority world at each of the two checked ticks. This does not change the selector or make starvation ineligible for child priority. A simulated maximum-age ending is not equivalent to the historical panel's [natural-death class](NATURAL_ENDS.md), and direct child is narrower than the historical close-family code. No historical calibration result is supplied by these three constructed cases.
+
+Run `python3 -m validation.succession_handover.assay` and `python3 -m validation.succession_handover.independent_review`.
