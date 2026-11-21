@@ -120,3 +120,45 @@ the cutoffs against raw engine transitions using
 The separate [historical mortality benchmark](MORTALITY_BENCHMARK.md) tests
 the hard-cap shape against two population life tables without assigning
 years to these simulation ticks or treating those tables as ruler hazards.
+
+### Synthetic age-risk stress test in the engine
+
+The [synthetic replay](../../validation/succession_synthetic_hazard/report.json)
+replaces the fixed age-24 death rule only in the validation classes. It uses
+the same population fixture, eight seeds, fertility setting, selectors, and
+48-step horizon as before. A separate hash draw keyed by seed, tick, and
+person ID avoids shifting the engine's other RNG streams merely by making a
+mortality draw. At the post-aging meal phase the added rule uses probabilities
+0 below age 4, 1/64 at ages 4–11, 4/64 at 12–19, 16/64 at 20–27, and 32/64 at
+28–31, with a terminal age of 32. Starvation at that phase takes precedence
+and does not count as a threshold draw. These are **synthetic scenario
+values**, not transformed or fitted historical probabilities.
+
+| Cumulative realized office ends | Rotation | Child priority |
+| --- | ---: | ---: |
+| Tick 24 | 48 | 45 |
+| Tick 36 | 85 | 79 |
+| Tick 48 | 117 | 115 |
+
+Child priority had fewer observed ends at tick 48 in three seed pairs,
+more in three, and the same number in two. The pooled difference fell from
+24 fewer under the fixed age cap to two fewer under this scenario. Across
+both synthetic arms, 205 recorded ends followed the synthetic age draw and
+27 followed starvation; none used the terminal age-32 rule. These figures
+count office ends at the next opening, not physical deaths at the last
+meal. Paired final headcounts agree within each seed, but total headcount
+is 130 across the eight seeds in each synthetic arm versus 553 under the
+fixed cap, and seed 3 goes extinct in both synthetic arms. Thus this is a
+stress test that changes the population substantially, not a comparison
+holding demographic exposure and welfare fixed.
+
+The reports and unrelated RNG states agree within each seed until the
+first changed executive. Later openings are distinct realized paths, not
+fixed matched risk sets. The demography-sensitive result is not a test of
+whether historical rulers were healthier, nor evidence of either regime's
+welfare superiority. The default world retains its original mortality
+rule. No Lean theorem is added for this scenario.
+
+Reproduce with `python3 -m validation.succession_synthetic_hazard.assay`.
+Run `python3 -m validation.succession_synthetic_hazard.independent_review`
+for a raw seed-zero replay and trigger cross-check.

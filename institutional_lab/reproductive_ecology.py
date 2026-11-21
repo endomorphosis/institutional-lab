@@ -68,6 +68,10 @@ class ReproductiveConfig(SocialGeneticsConfig):
         if type(self.partnership_limit) is not int or self.partnership_limit not in (1,2): raise ValueError('partnership_limit must be 1 or 2')
 
 class _ReproductiveKernel(StressWorld):
+    def _age_mortality(self, person):
+        """Evaluate age-related death after aging, for a non-starving person."""
+        return person.age >= self.config.maximum_age
+
     def step(self):
         if not self.config.reproductive_enabled:
             return super().step()
@@ -119,7 +123,7 @@ class _ReproductiveKernel(StressWorld):
             self.outflows['maintenance']+=meal;s['food_consumed']+=meal
             p.hunger=p.hunger+1 if meal<2 else 0
             p.age+=1
-            if p.hunger>=3 or p.age>=c.maximum_age:
+            if p.hunger>=3 or self._age_mortality(p):
                 p.alive=False;s['deaths']+=1;g['deaths']+=1
                 self.gene_events['deaths_'+str(p.gene)]+=1
                 s['bank']+=p.food;p.food=0
