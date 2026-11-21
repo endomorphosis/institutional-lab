@@ -199,3 +199,19 @@ theorem remaining_deaths_unique (baseline target extra : Nat)
   omega
 
 end SuccessionMortality
+
+namespace SuccessionMortality
+
+/-- At a sample point strictly between two anchors, monotonicity is the
+    only restriction used. An admissible split assigns deaths to the part
+    before the sample point or the part after it. -/
+theorem interior_survivors_iff (left right sample : Nat) :
+    (∃ before after : Nat, left = sample + before ∧ sample = right + after) ↔
+      right ≤ sample ∧ sample ≤ left := by
+  constructor
+  · rintro ⟨before, after, h₁, h₂⟩
+    omega
+  · rintro ⟨hl, hr⟩
+    exact ⟨left - sample, sample - right, by omega, by omega⟩
+
+end SuccessionMortality

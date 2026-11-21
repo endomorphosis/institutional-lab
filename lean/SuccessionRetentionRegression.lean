@@ -53,3 +53,10 @@ example (b : Bool) : 2775 ≤ SuccessionMortality.scaledError 5679 2775 b :=
 example : ¬ ∃ extra : Nat, 594 + extra = 485 ∧ extra ≤ 5939 - 594 :=
   fun h => (by decide : ¬ (594 ≤ 485))
     ((SuccessionMortality.remaining_deaths_iff 5939 594 485 (by decide)).1 h)
+
+-- Both extremes and every integer between them fit the male 65 and 70
+-- landmarks in 1751–1790. The fixed conditioning count at age 60 is 2,775.
+example (n : Nat) :
+    (∃ before after : Nat, 2222 = n + before ∧ n = 1609 + after) ↔
+      1609 ≤ n ∧ n ≤ 2222 :=
+  SuccessionMortality.interior_survivors_iff 2222 1609 n

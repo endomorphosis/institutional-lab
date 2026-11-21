@@ -95,3 +95,40 @@ and a check that adding risk does not itself change baseline deaths.
 Deposition and departure are office ends, not population deaths.
 
 Reproduce with `python3 -m validation.succession_life_table.residual`.
+
+### Five-year anchors narrow uncertainty without identifying annual timing
+
+The same Statistics Sweden scan also publishes ages 25, 35, …, 85. The
+[timing audit](../../validation/succession_life_table/timing_report.json)
+adds those values, then brackets survival to intermediate ages without
+imposing a constant annual hazard or interpolating death dates. For an
+observed entrant age `x` and a later target age `y` bracketed by observed
+ages `a ≤ y ≤ b`, the sharp monotone range is
+`[l(b)/l(x), l(a)/l(x)]`. Its endpoints correspond to placing the deaths
+in that band entirely before or entirely after `y`. Those are limiting
+assignments that keep **all** published anchors fixed, not historical
+claims about when people died.
+
+| Period | Stratum | Age 60 → 67, ten-year anchors | Age 60 → 67, all five-year anchors |
+| --- | --- | ---: | ---: |
+| 1751–1790 | Male | 58.0–100% | 58.0–80.1% |
+| 1751–1790 | Female | 62.1–100% | 62.1–82.4% |
+| 1791–1815 | Male | 55.4–100% | 55.4–77.9% |
+| 1791–1815 | Female | 59.5–100% | 59.5–80.7% |
+
+Even after using the published age-65 count, the age-67 survival intervals
+are about 20–23 percentage points wide. Lean proves the underlying finite
+count statement in `SuccessionMortality.interior_survivors_iff`: each
+integer between adjacent counts is feasible and no other one is. Fixing
+the positive entrant count turns those counts into survival fractions.
+These are shape-only bounds at one point, not uncertainty intervals from
+a statistical model. When varying several points jointly, their survival
+values must also remain nonincreasing.
+
+The numbers concern ordinary residents under the published period-table
+assumptions. They do not estimate a ruler's tenure or map years to simulation
+ticks. An annual alternative that is intended to inform the political
+mechanism should report sensitivity to plausible within-band timing
+instead of treating one interpolant as observed data.
+
+Reproduce with `python3 -m validation.succession_life_table.timing`.
