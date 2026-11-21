@@ -282,3 +282,38 @@ Reproduce with `python3 -m validation.succession_exit_mortality.assay`;
 `python3 -m validation.succession_exit_mortality.independent_review`
 checks all closed controls and replays the eight cells for two seeds
 without the succession observers.
+
+### Open-exit reversal on sixteen held-out seeds
+
+The [locked holdout](../../validation/succession_exit_holdout/protocol.md)
+runs the same 48-step fixture and eight cells for seeds 100–115. These
+are new observations for open exit, not for the previously measured
+closed controls, which reproduce exactly seed by seed.
+
+| Age rule | Closed ends, rotation / priority | Open ends, rotation / priority | Closed gap | Open gap | Open minus closed |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Fixed cap | 209 / 168 | 198 / 205 | +41 | −7 | −48 |
+| Near cap | 199 / 167 | 202 / 216 | +32 | −14 | −46 |
+
+The pooled reversal repeats under both age rules, but is not universal
+across seeds. With exit open, priority has more ends in 8/16 fixed-cap
+pairs (fewer in six, tied in two), and 7/16 near-cap pairs (fewer in five,
+tied in four). Opening exit shifts the gap against priority in 14/16
+fixed-cap pairs and 11/16 near-cap pairs. These are different statements:
+the open gap can shrink without changing sign.
+
+The accounting mechanism differs from the first panel. In the fixed-cap
+holdout, priority has ten more living departures (51 vs. 41) and three
+fewer death ends (154 vs. 157); in the near-cap holdout it has four more
+departures (54 vs. 50) and ten more deaths (162 vs. 152). Thus the initial
+panel's death-coded explanation cannot be generalized to this choice
+of mortality and mobility settings alone. The four open arms have
+331–373 committed household moves each, and headcount at tick 48 remains
+within 14 of its comparison arm's closed total. None of this establishes
+why any death difference emerged, or a causal effect in historical data.
+
+[All pairs and counts](../../validation/succession_exit_holdout/report.json).
+Reproduce with `python3 -m validation.succession_exit_holdout.assay`;
+`python3 -m validation.succession_exit_holdout.independent_review`
+checks all closed controls against the earlier receipt and replays the
+four open cells for four spaced seeds without the observers.
