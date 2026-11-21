@@ -132,3 +132,42 @@ mechanism should report sensitivity to plausible within-band timing
 instead of treating one interpolant as observed data.
 
 Reproduce with `python3 -m validation.succession_life_table.timing`.
+
+### Can unobserved timing reverse a single appointment comparison?
+
+The [appointment sensitivity assay](../../validation/succession_life_table/appointment_report.json)
+takes one hypothetical vacancy. The child-priority choice is 55 years old;
+the rotation choice is 60. Both are eligible, belong to the same published
+resident stratum, and follow the same calendar-age survival curve. The
+outcome is survival to a fixed time after appointment, not any other kind
+of office loss. Kinship only selects the age; it does not affect the
+mortality schedule.
+
+For two- and seven-year follow-up, the two target ages lie in different
+five-year bands. For the lower difference, put the younger nominee's
+target-band deaths early and the older nominee's target-band deaths late.
+Reverse these assignments for the upper difference. All published
+survivor counts, including those at the entrants' ages, are unchanged.
+The schedules are deliberately extreme witnesses, not plausible annual
+estimates. They attain the bounds because the two target bands do not
+overlap; the helper rejects shared-band cases instead of subtracting
+marginal bounds that may not be jointly attainable.
+
+| Follow-up | Age targets | Younger minus older survival, 1751–1790 males |
+| --- | --- | ---: |
+| 2 years | 57 vs. 62 | −14.5 to +19.9 pp |
+| 5 years | 60 vs. 65 | +5.4 pp |
+| 7 years | 62 vs. 67 | −11.6 to +27.5 pp |
+| 10 years | 65 vs. 70 | +10.5 pp |
+
+In **each of the four** Swedish stratum-periods, the observed anchors
+identify the younger nominee's advantage at five and ten years. The same
+anchors allow either sign at two and seven years. An assumption about
+within-band timing can therefore determine the conclusion of a
+short-window age-only appointment test. This is neither a reversal
+observed among actual officeholders nor a reversal of the full simulated
+turnover panel. There is no migration, political loss, further succession,
+or mapping to engine ticks. The assay uses the preceding Lean-verified
+count bound; it adds no Lean theorem.
+
+Reproduce with `python3 -m validation.succession_life_table.appointment`.
