@@ -240,3 +240,45 @@ Reproduce with `python3 -m validation.succession_mortality_holdout.assay`.
 `python3 -m validation.succession_mortality_holdout.independent_review`
 checks every reported aggregate and replays all four cells at four
 evenly spaced holdout seeds using raw engine records.
+
+### Allowing ordinary exit reverses the observed ordering in this fixture
+
+The [three-jurisdiction protocol](../../validation/succession_exit_mortality/protocol.md)
+repeats the original eight seeds and crosses the two age laws and two
+replacement rules with the engine's ordinary household migration off
+versus on. The ceiling, fee (one food per adult), zero-rebate policy, and
+48-step horizon are held fixed. No household or incumbent is made to move.
+The closed cells reproduce each original seed's turnover and living
+exposure.
+
+| 48-step outcomes, over eight paired seeds | Rotation ends | Child-priority ends | Rotation minus priority | Living-incumbent departures, rotation / priority | Committed household moves, rotation / priority |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Fixed cap, closed | 110 | 86 | 24 | 0 / 0 | 0 / 0 |
+| Fixed cap, open | 94 | 108 | −14 | 26 / 26 | 194 / 168 |
+| Near cap, closed | 93 | 86 | 7 | 0 / 0 | 0 / 0 |
+| Near cap, open | 105 | 110 | −5 | 29 / 27 | 189 / 193 |
+
+Child priority has more office ends in six of eight open pairs under each
+age law, and fewer in two. All 108 recorded living-incumbent departures
+match a committed migration out of that jurisdiction in the preceding
+phase. There are no death-coded ends with a matched prior-phase move.
+The reversal is **not** explained by more priority incumbents leaving
+office through exit: departure counts tie under the fixed cap and are
+two fewer under priority for the near cap. Instead, the death-coded
+office-end count is higher under priority in both open cells (82 vs. 68
+and 83 vs. 76). This accounting does not identify which post-move changes
+in selection, candidate composition, or incumbency exposure drive that
+difference. The 744 household moves include any moves in the last step,
+after the final measured opening; repeat movers are counted each time.
+
+This is an interaction in the original synthetic seed panel, not a
+holdout or a finding about real-world regime stability or welfare. The
+policies are held fixed, so the comparison does not test adaptive rulers
+competing to retain residents. The next check is whether the open-cell
+ordering replicates on disjoint simulation seeds.
+
+[Per-seed receipt](../../validation/succession_exit_mortality/report.json).
+Reproduce with `python3 -m validation.succession_exit_mortality.assay`;
+`python3 -m validation.succession_exit_mortality.independent_review`
+checks all closed controls and replays the eight cells for two seeds
+without the succession observers.
