@@ -24,3 +24,18 @@ The optional `ObservedHandoverWorld` records incumbents alive immediately before
 The [paired receipt](../../validation/succession_handover/report.json) shows a direct-child handover at an age-only ending with two eligible children, no direct-child handover at an age-only ending without children, and no meal-death receipt for funded removal despite eligible children. The original report and RNG state remain identical to the otherwise identical child-priority world at each of the two checked ticks. This does not change the selector or make starvation ineligible for child priority. A simulated maximum-age ending is not equivalent to the historical panel's [natural-death class](NATURAL_ENDS.md), and direct child is narrower than the historical close-family code. No historical calibration result is supplied by these three constructed cases.
 
 Run `python3 -m validation.succession_handover.assay` and `python3 -m validation.succession_handover.independent_review`.
+
+## Ordinary-demography paired panel
+
+An eight-seed panel (seeds 0–7, 24 ticks, the common physical fixture at fertility setting 1/2) compares rotation to child priority without rearranging family trees or forcing an incumbent's death. Exit is off and the action schedule is neutral. Both arms share the initial population and RNG state; full reports and RNG states match until the first changed executive in each pair, at tick 19 or 20. Each subsequent arm runs its own realized history; later event-level comparisons are not matched vacancies.
+
+| Realized outcome in the fixed window | Rotation | Child priority |
+| --- | ---: | ---: |
+| Effective office ends | 43 | 26 |
+| With at least one eligible child | 35 | 22 |
+| Direct-child replacements | 1 | 22 |
+| Mean opening age of replacement | 19.0 | 15.7 |
+
+All observed ends in this panel follow the meal loop's maximum-age trigger alone. Each seed has fewer recorded ends under child priority and the same final headcount as its paired rotation. Younger appointments with a fixed maximum age leave more room for a long term; this is consistent with the turnover difference here, not an isolated mediation estimate. Later appointments and the number of opportunities both change, so do not treat the pooled handovers as independent or infer a cross-arm probability using them as fixed denominators. There is no migration, political disruption, or historically calibrated mortality hazard in this experiment. Equal headcount is not equal welfare, and fewer ends are not proof of stability in Yarvin's sense.
+
+Reproduce with `python3 -m validation.succession_seed_panel.assay` ([report](../../validation/succession_seed_panel/report.json)). Run `python3 -m validation.succession_seed_panel.independent_review` to check the totals and replay seed zero through the original uninstrumented classes.
