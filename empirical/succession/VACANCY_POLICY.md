@@ -208,3 +208,35 @@ historical calibration; fewer office ends are not a welfare result.
 Reproduce with `python3 -m validation.succession_near_cap.assay`, and
 check both selectors under both age rules against raw engine transitions
 and living counts with `python3 -m validation.succession_near_cap.independent_review`.
+
+### Sixteen-seed holdout of the mortality interaction
+
+A [fixed protocol](../../validation/succession_mortality_holdout/protocol.md)
+locked seeds 100–115 before running them. It repeats both selectors and
+both mortality rules at 48 steps without changing the fixture or tuning
+rates. The full [receipt](../../validation/succession_mortality_holdout/report.json)
+shows every seed, measured in realized office ends.
+
+| Seed panel | Fixed-cap rotation / child | Near-cap rotation / child | Fixed-cap gap | Near-cap gap |
+| --- | ---: | ---: | ---: | ---: |
+| Original eight | 110 / 86 | 93 / 86 | 24 | 7 |
+| Held-out sixteen | 209 / 168 | 199 / 167 | 41 | 32 |
+
+The direction of attenuation repeats, but its magnitude does not: the
+gap falls 9/41 (22%) rather than 17/24 (71%). Under the near-cap law,
+child priority has fewer office ends in 14 of 16 held-out pairs and ties
+in two. The gap shrank in nine pairs, widened in five, and stayed the
+same in two. Dropping any one seed leaves the pooled attenuation positive
+(the gap shrinks by 5 to 13 ends). Both near-cap arms pass the original population screen:
+no extinction, 1,116 final living people vs. 1,107 under the cap, and
+53,378 living-person snapshots vs. 53,334 (rotation) or 53,350 (priority).
+
+This is replication across model starting seeds, not independent
+historical evidence. The reported leave-one-out range measures
+concentration, not statistical uncertainty. No conclusion about welfare,
+a historical annual mortality rule, or succession with exit follows.
+
+Reproduce with `python3 -m validation.succession_mortality_holdout.assay`.
+`python3 -m validation.succession_mortality_holdout.independent_review`
+checks every reported aggregate and replays all four cells at four
+evenly spaced holdout seeds using raw engine records.
