@@ -354,3 +354,39 @@ Reproduce with `python3 -m validation.succession_office_exposure.assay`.
 The separate `independent_review` module verifies every seed's death and
 departure outcomes against the prior holdout, and reconstructs the exact
 age counts after meals for all four open arms at seeds 100 and 115.
+
+### Age at appointment versus time already in office
+
+In the open near-cap holdout, the [tenure exposure replay](../../validation/succession_tenure_exposure/report.json)
+recovers the prior age histogram exactly when age at appointment and
+elapsed incumbent meals are added. Across all 16 seeds, the first
+appointment where the selectors differ has the same eligible roster,
+same dead predecessor and identical state and random streams through
+the preceding step. Child priority selects the older candidate in 13
+of those 16 matched first appointments, and selects the younger
+candidate in three. There are no age ties among these first changes.
+This is a comparison conditional on the selectors disagreeing, not a
+statement about all appointments or whether children are older in general.
+
+To describe the 23.25 difference in total age-risk weight, let `n` be the
+risk slots at a given elapsed tenure and `h` their mean age-rule
+probability. The exact priority-minus-rotation difference in `nh` is
+the slot-count change times the two-arm mean of `h`, plus the probability
+change times the two-arm mean of `n`. Within any one elapsed tenure,
+varying age is exactly varying age at appointment. All 21 observed
+elapsed tenures have support in both arms. Summed across them, the
+within-tenure age-at-appointment mix contributes **+32.12** deaths'
+worth of probability and the different distribution across elapsed
+tenures contributes **−8.87** (rounding shown). Together they yield
++23.25, before the separately reported draw residual of −13.25.
+
+The two components use each arm's realized age and survival to date, so
+neither is a causal mediation estimate. The matched first changes do
+exhibit an immediate appointment-age difference before the simulation
+paths diverge. They do not establish how much that initial difference
+ultimately changes tenure or turnover. A direct next control would
+compare a same-age unrelated alternative when one is eligible.
+
+Reproduce with `python3 -m validation.succession_tenure_exposure.assay`.
+The independent replay reconstructs each incumbent's age from the
+post-meal state and verifies both selectors at seeds 100 and 115.
