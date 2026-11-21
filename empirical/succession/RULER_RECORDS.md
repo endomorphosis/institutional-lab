@@ -32,3 +32,6 @@ archival labels observed within the same polity and fixed calendar bins.
 
 See [deposition actors versus successors](KIN_ROLES.md) for the source's separate
 close-family codes for who removed the ruler and who took the office.
+
+See [terminal-event and successor-kin codes](NATURAL_ENDS.md) for a separate
+natural-death-conditioned check and the limits on interpreting a child-priority rule.
