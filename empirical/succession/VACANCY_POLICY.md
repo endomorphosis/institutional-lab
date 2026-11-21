@@ -39,3 +39,39 @@ An eight-seed panel (seeds 0–7, 24 ticks, the common physical fixture at ferti
 All observed ends in this panel follow the meal loop's maximum-age trigger alone. Each seed has fewer recorded ends under child priority and the same final headcount as its paired rotation. Younger appointments with a fixed maximum age leave more room for a long term; this is consistent with the turnover difference here, not an isolated mediation estimate. Later appointments and the number of opportunities both change, so do not treat the pooled handovers as independent or infer a cross-arm probability using them as fixed denominators. There is no migration, political disruption, or historically calibrated mortality hazard in this experiment. Equal headcount is not equal welfare, and fewer ends are not proof of stability in Yarvin's sense.
 
 Reproduce with `python3 -m validation.succession_seed_panel.assay` ([report](../../validation/succession_seed_panel/report.json)). Run `python3 -m validation.succession_seed_panel.independent_review` to check the totals and replay seed zero through the original uninstrumented classes.
+
+### Same-age nonchild comparison
+
+A third arm starts from the same eight setups. At a death vacancy, when an
+eligible nonchild has exactly the opening age of the oldest eligible child,
+this arm appoints the lowest-ID such nonchild. At all other openings it keeps
+rotation. Here *nonchild* means not a direct child of the former executive,
+not necessarily unrelated. The policy uses the child's age to define the
+target, so it is not a policy that ignores genealogy.
+
+At the first tick where any selector appoints a different executive, the
+recorded candidate rosters and ages agree across all three arms. Child priority
+changes nine appointments relative to rotation at those common openings.
+Only two of the nine have an eligible same-age nonchild. The test therefore
+cannot compare age-matched appointments for most of the first changed choices.
+
+| Realized outcome in the same fixed window | Rotation | Child priority | Same-age nonchild with rotation fallback |
+| --- | ---: | ---: | ---: |
+| Effective office ends | 43 | 26 | 38 |
+| Direct-child replacements | 1 | 22 | 0 |
+| Mean opening age of replacement | 19.0 | 15.7 | 17.8 |
+
+The third arm makes nine matched appointments and uses rotation at the other
+29 openings. Of those 29, 21 have an eligible child but no exact match and eight
+have no eligible child. Relative to rotation, this mixed rule yields five fewer
+ends without appointing a direct child in this panel. That is a trajectory
+contrast, not the share of the child-priority effect attributable to age:
+unmatched openings use rotation, and subsequent risk sets differ. Outcomes
+remain specific to a 24-tick window with the fixed age cap as the only
+observed ending trigger. No new Lean theorem or historical inference is claimed.
+
+Reproduce with `python3 -m validation.succession_age_match.assay`
+([report](../../validation/succession_age_match/report.json)). Run
+`python3 -m validation.succession_age_match.independent_review` to recompute
+choices from the shared rosters, compare both original arms, and independently
+replay seed zero through the raw engine.
