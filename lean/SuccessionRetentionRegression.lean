@@ -47,3 +47,9 @@ example : ¬ ∃ bits, Completion age18Flags bits ∧ total bits = 190 :=
 -- The printed life-table counts are an input, not independently proven by Lean.
 example (b : Bool) : 2775 ≤ SuccessionMortality.scaledError 5679 2775 b :=
   SuccessionMortality.binary_error_floor 5679 2775 b
+
+-- At age 20→30, 1751–1790 female printed counts predict 485 deaths
+-- among 5,939 entrants. In that scale 594 baseline deaths overshoot.
+example : ¬ ∃ extra : Nat, 594 + extra = 485 ∧ extra ≤ 5939 - 594 :=
+  fun h => (by decide : ¬ (594 ≤ 485))
+    ((SuccessionMortality.remaining_deaths_iff 5939 594 485 (by decide)).1 h)

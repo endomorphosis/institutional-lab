@@ -15,3 +15,5 @@ import SuccessionRetention
 
 #print axioms SuccessionMortality.binary_error_floor
 #print axioms SuccessionMortality.binary_error_attains
+#print axioms SuccessionMortality.remaining_deaths_iff
+#print axioms SuccessionMortality.remaining_deaths_unique

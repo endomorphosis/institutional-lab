@@ -62,3 +62,36 @@ mapping and how the all-cause target constrains competing causes. Applying
 the full life-table risk on top of every existing source of simulated death
 would generally count some risk twice. Treat these two Swedish periods as
 a narrow benchmark, not a model of all preindustrial populations.
+
+### An interval-level check against double-counting
+
+Let `q` be the all-cause probability of dying in a published age interval,
+and `b` the probability of dying from risks already accounted for, measured
+among the same interval's entrants. The validation calculator takes an
+explicit **two-stage interval** model: known risks first, extra risk only
+among their survivors. If `b < 1`, the extra conditional probability must
+be `(q-b)/(1-b)`, so the total is `b + (1-b) × extra = q`. If `b > q`,
+there is no nonnegative solution. If `b = q = 1`, no one reaches the
+second stage, and its conditional probability is undefined, not zero.
+
+The [exact-arithmetic replay](../../validation/succession_life_table/residual_report.json)
+checks 28 historical age interval targets (seven intervals in each of four
+stratum-periods). A synthetic baseline of 0% or 5% per interval is compatible
+everywhere and reproduces all four age-20-to-90 survival probabilities
+exactly when chained. At 10% per interval, three age-20-to-30 targets
+are already overshot: both female strata and the later male stratum.
+This rejects that hypothetical baseline in those strata; it does not
+estimate how many deaths were caused by hunger, disease, or any other
+source. The three failed stratum-periods do not receive a reconstructed
+long-run curve.
+
+Lean's `SuccessionMortality.remaining_deaths_iff` proves the finite-count
+feasibility bound and `remaining_deaths_unique` checks uniqueness of the
+extra death **count**. The computed conditional probability is an accounting
+choice for these two stages, not an identified cause-specific hazard or
+assumption that causes are independent. A full engine would still need
+within-interval timing and an age grid, comparable baseline risk sets,
+and a check that adding risk does not itself change baseline deaths.
+Deposition and departure are office ends, not population deaths.
+
+Reproduce with `python3 -m validation.succession_life_table.residual`.

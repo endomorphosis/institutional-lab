@@ -179,3 +179,23 @@ theorem binary_error_attains (entry surviving : Nat) :
     exact ⟨true, by simp [scaledError, Nat.min_eq_right hr]⟩
 
 end SuccessionMortality
+
+namespace SuccessionMortality
+
+/-- Additional interval deaths cannot restore an already lost life. Given
+    valid target counts, a unique additive residual exists iff the baseline
+    does not exceed the target. No ratio is identified in an empty risk set. -/
+theorem remaining_deaths_iff (entry baseline target : Nat) (ht : target ≤ entry) :
+    (∃ extra : Nat, baseline + extra = target ∧ extra ≤ entry - baseline) ↔
+      baseline ≤ target := by
+  constructor
+  · rintro ⟨extra, h, _⟩
+    omega
+  · intro h
+    exact ⟨target - baseline, by omega, by omega⟩
+
+theorem remaining_deaths_unique (baseline target extra : Nat)
+    (h : baseline + extra = target) : extra = target - baseline := by
+  omega
+
+end SuccessionMortality
