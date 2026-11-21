@@ -75,3 +75,44 @@ Reproduce with `python3 -m validation.succession_age_match.assay`
 `python3 -m validation.succession_age_match.independent_review` to recompute
 choices from the shared rosters, compare both original arms, and independently
 replay seed zero through the raw engine.
+
+### Dependence on the observation cutoff
+
+The [48-tick extension](../../validation/succession_horizon/report.json)
+reproduces all 24 original arm prefixes (three selectors across eight seeds).
+It uses the same configured founders, including the common fixture's startup
+parent links, and ordinary births and deaths thereafter. No new family links
+or deaths are injected halfway through the run.
+
+| Cumulative effective office ends through tick | Rotation | Child priority | Same-age nonchild with rotation fallback |
+| --- | ---: | ---: | ---: |
+| 20 | 17 | 17 | 17 |
+| 24 | 43 | 26 | 38 |
+| 30 | 62 | 43 | 54 |
+| 36 | 70 | 56 | 68 |
+| 42 | 88 | 74 | 82 |
+| 48 | 110 | 86 | 98 |
+
+The pooled ordering persists at the listed cutoffs after tick 20, but the
+all-seed advantage does not. Seed 1 has one **more** office end under child
+priority than rotation at tick 42 (and one fewer at tick 48). Seed 6 ties at
+tick 48. These cutoffs are repeated readings of the same trajectories, not
+independent replications.
+
+All 294 observed ends through tick 48 follow maximum age alone. A replacement
+appointed at opening tick `t` at age `a` below cap `A` reaches the cap in the
+meal phase of tick `t + A - a - 1`, if nothing ends the spell first. The office
+end is recorded at opening `t + A - a`. All 222 observed ends of those
+replacements occur at the predicted opening; the other 72 appointments
+(24 per arm) are not observed to end by the last opening. A death in the last
+meal phase is not counted early; the final report separately shows two such
+pending deaths under child priority and one under each of the other rules.
+
+This checks an age-cap clock, not a general theory of tenure. It does not
+identify how much of the pooled difference is attributable to age rather
+than changing candidate rosters, nor test other mortality or migration
+settings. It adds no historical estimate or new Lean theorem.
+
+Reproduce with `python3 -m validation.succession_horizon.assay` and check
+the cutoffs against raw engine transitions using
+`python3 -m validation.succession_horizon.independent_review`.
