@@ -93,3 +93,66 @@ theorem no_exact_blocked_estimator (o : Observation) (missing : 0 < o.unknownRes
   omega
 
 end SuccessionRequestAudit
+
+/-! Measurement contract: the target requires both observed flags. A jointly
+flagged row may still have a different successor identity. -/
+namespace SuccessionChildLinkage
+
+structure Row where
+  closeFamily : Bool
+  childScreen : Bool
+
+def possible (r : Row) : Bool :=
+  r.closeFamily && r.childScreen
+
+def jointCount : List Row → Nat
+  | [] => 0
+  | r :: more => (possible r).toNat + jointCount more
+
+inductive Completion : List Row → List Bool → Prop where
+  | nil : Completion [] []
+  | other (r : Row) : Completion rows bits → Completion (r :: rows) (false :: bits)
+  | target (r : Row) : possible r = true →
+      Completion rows bits → Completion (r :: rows) (true :: bits)
+
+def total : List Bool → Nat
+  | [] => 0
+  | b :: more => b.toNat + total more
+
+theorem completion_upper {rows bits} (h : Completion rows bits) : total bits ≤ jointCount rows := by
+  induction h with
+  | nil => simp [total, jointCount]
+  | other r _ ih =>
+    simp only [total, jointCount, Bool.toNat_false, Nat.zero_add]
+    omega
+  | target r p _ ih =>
+    simp [total, jointCount, p]
+    omega
+
+theorem completion_attains (rows : List Row) (n : Nat) (h : n ≤ jointCount rows) :
+    ∃ bits, Completion rows bits ∧ total bits = n := by
+  induction rows generalizing n with
+  | nil =>
+    have hz : n = 0 := Nat.eq_zero_of_le_zero h
+    exact ⟨[], .nil, hz.symm⟩
+  | cons r rest ih =>
+    by_cases small : n ≤ jointCount rest
+    · obtain ⟨bits, hb, hn⟩ := ih n small
+      exact ⟨false :: bits, .other r hb, by simpa [total] using hn⟩
+    · have p : possible r = true := by
+        cases ht : possible r <;> simp [jointCount, ht] at h ⊢
+        exact False.elim (small h)
+      have top : n = 1 + jointCount rest := by
+        simp [jointCount, p] at h
+        omega
+      obtain ⟨bits, hb, hn⟩ := ih (jointCount rest) (Nat.le_refl _)
+      exact ⟨true :: bits, .target r p hb, by simp [total, hn, top]⟩
+
+theorem identified_set (rows : List Row) (n : Nat) :
+    (∃ bits, Completion rows bits ∧ total bits = n) ↔ n ≤ jointCount rows := by
+  constructor
+  · rintro ⟨bits, hb, rfl⟩
+    exact completion_upper hb
+  · exact completion_attains rows n
+
+end SuccessionChildLinkage

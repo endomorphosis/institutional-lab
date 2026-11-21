@@ -8,3 +8,7 @@ import SuccessionRetention
 #print axioms SuccessionRequestAudit.requests_sharp
 #print axioms SuccessionRequestAudit.complete_request_logs_identify
 #print axioms SuccessionRequestAudit.no_exact_blocked_estimator
+
+#print axioms SuccessionChildLinkage.completion_upper
+#print axioms SuccessionChildLinkage.completion_attains
+#print axioms SuccessionChildLinkage.identified_set

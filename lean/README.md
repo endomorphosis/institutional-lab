@@ -304,3 +304,8 @@ forecast, and its `SuccessionRequestAudit` namespace proves sharp count interval
 for total and unfulfilled applications with incomplete request records. The count
 model assumes a fixed window, one request opportunity per household and complete
 recording of departure. See [the residence assay and interpretation](../empirical/succession/RETENTION.md).
+
+The `SuccessionChildLinkage` namespace of `SuccessionRetention.lean` proves a
+sharp count interval under a stated necessary measurement implication for two
+proxy flags. It does not assert that this implication holds for undocumented
+historical cases.

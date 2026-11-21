@@ -25,3 +25,20 @@ example : ∃ b s : Nat, mixed.compatible b s ∧ mixed.totalBlocked b = 6 :=
 example : ¬ ∃ b s : Nat, mixed.compatible b s ∧ mixed.totalRequested b = 16 :=
   fun h => (by decide : ¬ (mixed.departed + mixed.verifiedBlocked ≤ 16 ∧
     16 ≤ mixed.departed + mixed.verifiedBlocked + mixed.unknownResident)) ((requests_sharp mixed 16).1 h)
+
+open SuccessionChildLinkage
+
+set_option maxRecDepth 3000
+
+-- Both / family only / screen only / neither in the retained archive.
+def age18Flags : List Row :=
+  List.replicate 189 ⟨true, true⟩ ++ List.replicate 165 ⟨true, false⟩ ++
+  List.replicate 21 ⟨false, true⟩ ++ List.replicate 78 ⟨false, false⟩
+
+example : jointCount age18Flags = 189 := by decide
+example : ∃ bits, Completion age18Flags bits ∧ total bits = 0 :=
+  (identified_set age18Flags 0).2 (by decide)
+example : ∃ bits, Completion age18Flags bits ∧ total bits = 189 :=
+  (identified_set age18Flags 189).2 (by decide)
+example : ¬ ∃ bits, Completion age18Flags bits ∧ total bits = 190 :=
+  fun h => (by decide : ¬ (190 ≤ jointCount age18Flags)) ((identified_set age18Flags 190).1 h)
