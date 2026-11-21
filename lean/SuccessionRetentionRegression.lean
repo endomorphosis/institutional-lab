@@ -42,3 +42,8 @@ example : ∃ bits, Completion age18Flags bits ∧ total bits = 189 :=
   (identified_set age18Flags 189).2 (by decide)
 example : ¬ ∃ bits, Completion age18Flags bits ∧ total bits = 190 :=
   fun h => (by decide : ¬ (190 ≤ jointCount age18Flags)) ((identified_set age18Flags 190).1 h)
+
+-- One numerical witness: males from age 20 to 60, Sweden 1751–1790.
+-- The printed life-table counts are an input, not independently proven by Lean.
+example (b : Bool) : 2775 ≤ SuccessionMortality.scaledError 5679 2775 b :=
+  SuccessionMortality.binary_error_floor 5679 2775 b

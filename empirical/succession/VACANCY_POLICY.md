@@ -116,3 +116,7 @@ settings. It adds no historical estimate or new Lean theorem.
 Reproduce with `python3 -m validation.succession_horizon.assay` and check
 the cutoffs against raw engine transitions using
 `python3 -m validation.succession_horizon.independent_review`.
+
+The separate [historical mortality benchmark](MORTALITY_BENCHMARK.md) tests
+the hard-cap shape against two population life tables without assigning
+years to these simulation ticks or treating those tables as ruler hazards.

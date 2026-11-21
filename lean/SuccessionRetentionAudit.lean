@@ -12,3 +12,6 @@ import SuccessionRetention
 #print axioms SuccessionChildLinkage.completion_upper
 #print axioms SuccessionChildLinkage.completion_attains
 #print axioms SuccessionChildLinkage.identified_set
+
+#print axioms SuccessionMortality.binary_error_floor
+#print axioms SuccessionMortality.binary_error_attains

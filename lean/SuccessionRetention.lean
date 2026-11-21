@@ -156,3 +156,26 @@ theorem identified_set (rows : List Row) (n : Nat) :
   · exact completion_attains rows n
 
 end SuccessionChildLinkage
+
+namespace SuccessionMortality
+
+/-- At a fixed age, a deterministic cap predicts all or none of a same-age cohort
+    survives. Error is scaled by the number alive at the conditioning age. -/
+def scaledError (entry surviving : Nat) (predictAlive : Bool) : Nat :=
+  if predictAlive then entry - surviving else surviving
+
+theorem binary_error_floor (entry surviving : Nat) (predictAlive : Bool) :
+    min surviving (entry - surviving) ≤ scaledError entry surviving predictAlive := by
+  cases predictAlive
+  · simpa [scaledError] using (Nat.min_le_left surviving (entry - surviving))
+  · simpa [scaledError] using (Nat.min_le_right surviving (entry - surviving))
+
+theorem binary_error_attains (entry surviving : Nat) :
+    ∃ predictAlive, scaledError entry surviving predictAlive =
+      min surviving (entry - surviving) := by
+  by_cases h : surviving ≤ entry - surviving
+  · exact ⟨false, by simp [scaledError, Nat.min_eq_left h]⟩
+  · have hr : entry - surviving ≤ surviving := by omega
+    exact ⟨true, by simp [scaledError, Nat.min_eq_right hr]⟩
+
+end SuccessionMortality
