@@ -317,3 +317,40 @@ Reproduce with `python3 -m validation.succession_exit_holdout.assay`;
 `python3 -m validation.succession_exit_holdout.independent_review`
 checks all closed controls against the earlier receipt and replays the
 four open cells for four spaced seeds without the observers.
+
+### Exact age-risk exposure in the open holdout
+
+The [office exposure replay](../../validation/succession_office_exposure/report.json)
+tags the actual incumbent-age evaluations after hunger and aging, before
+births and household movement. A starvation death bypasses the age
+check and is counted separately. Meals 1–47 can produce an office death
+recorded at openings 2–48; meal 48 is outside that window. All recorded
+deaths join an observed age trigger or the prior meal's hunger threshold.
+
+| Open arm, 16 seeds | Incumbent meal slots | Sum of conditional age probabilities | Realized age-rule deaths | Starvation deaths |
+| --- | ---: | ---: | ---: | ---: |
+| Fixed rotation | 2,256 | 157 | 157 | 0 |
+| Fixed priority | 2,256 | 154 | 154 | 0 |
+| Near-cap rotation | 2,256 | 126 | 152 | 0 |
+| Near-cap priority | 2,256 | 149.25 | 162 | 0 |
+
+Exposure volume is identical and all sites start each measured meal
+with an incumbent. Under the near-cap rule, the realized age profile
+puts 23.25 more deaths' worth of probability on priority incumbents,
+but the difference in realized counts is ten. The residual contrast is
+−13.25, so it offsets part of the age-profile contrast. Under the fixed
+cap the three fewer age deaths under priority exactly match three
+fewer threshold exposures. There is no starvation contribution.
+
+The weighting applies each arm's unchanged mortality probabilities to
+its realized sequence of ages; these are endogenous risk sets. It is
+an accounting identity, not an estimate of causation from age, not a
+validation of the hash draws against nature, and not a test of whether
+migration made incoming officeholders younger or changed time spent in
+office within age bands. No uncertainty intervals or independence
+claims are made for the weighted differences.
+
+Reproduce with `python3 -m validation.succession_office_exposure.assay`.
+The separate `independent_review` module verifies every seed's death and
+departure outcomes against the prior holdout, and reconstructs the exact
+age counts after meals for all four open arms at seeds 100 and 115.
