@@ -385,8 +385,43 @@ neither is a causal mediation estimate. The matched first changes do
 exhibit an immediate appointment-age difference before the simulation
 paths diverge. They do not establish how much that initial difference
 ultimately changes tenure or turnover. A direct next control would
-compare a same-age unrelated alternative when one is eligible.
+compare a same-age non-child alternative when one is eligible.
 
 Reproduce with `python3 -m validation.succession_tenure_exposure.assay`.
 The independent replay reconstructs each incumbent's age from the
 post-meal state and verifies both selectors at seeds 100 and 115.
+
+### Exact-age alternatives at the first changed open appointment
+
+An [audit of all 16 first divergences](../../validation/succession_open_age_match/report.json)
+finds only two rosters with an eligible non-child of the exact age of
+the child selected by priority. Non-child means not a direct child of
+the predecessor; it does not establish lack of any other kinship.
+The tested rosters are the same across priority and rotation, with
+matching reports and RNG states before the changed opening. No
+unmatched opening is substituted or averaged into a matched effect.
+
+For each supported opening, a fresh branch replays the same prefix
+and substitutes the lowest-ID eligible same-age non-child only at that
+opening and site. Everything after that uses the original death-only
+child-priority policy. The isolated change does not force either
+incumbent to stay or to experience identical age draws, which are
+person-keyed. Follow-up stops at opening +8.
+
+| Seed | Opening | Chosen age in both arms | Child branch | Non-child branch |
+| --- | ---: | ---: | --- | --- |
+| 106 | 18 | 14 | No end through +8 | No end through +8 |
+| 107 | 26 | 15 | No end through +8 | No end through +8 |
+
+The four spells are right-censored. The age-14 pair does not reach the
+first nonzero age-risk band during observed follow-up; the age-15 pair
+gets at most one such meal. Neither the lack of events nor the 14
+unsupported rosters identifies an age-controlled effect or explains
+the population-wide turnover reversal. This closes the first
+common-support check, not the causal question. A longer predeclared
+sensitivity window could observe more hazard exposure in the same
+two cases, but it would not add common-support cases.
+
+Reproduce with `python3 -m validation.succession_open_age_match.assay`.
+The independent review replays all 16 exact rosters and both branches
+at the two supported openings without the vacancy observer.
