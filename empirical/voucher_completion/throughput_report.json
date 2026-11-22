@@ -1,0 +1,1525 @@
+{
+  "cap_scope": "hypothetical national completions per cohort-relative elapsed day, not calendar workload",
+  "count_bounds": [
+    [
+      60,
+      62040,
+      62234
+    ],
+    [
+      90,
+      87363,
+      87557
+    ],
+    [
+      180,
+      118854,
+      118854
+    ],
+    [
+      240,
+      123009,
+      123203
+    ]
+  ],
+  "minimum_feasible_uniform_daily_cap": 1018,
+  "sample_size": 194788,
+  "scenarios": [
+    {
+      "cases": {
+        "days_181_210": null,
+        "days_61_90": null,
+        "days_61_90_and_181_210": null,
+        "days_70_99": null,
+        "days_91_120": null
+      },
+      "daily_cap": 1017,
+      "feasible": false
+    },
+    {
+      "cases": {
+        "days_181_210": {
+          "lower": {
+            "by_bin_open_shut": [
+              [
+                62040,
+                0
+              ],
+              [
+                25323,
+                0
+              ],
+              [
+                31491,
+                0
+              ],
+              [
+                4155,
+                0
+              ]
+            ],
+            "completed": [
+              62040,
+              87363,
+              118854,
+              123009
+            ],
+            "not_completed_by_horizon": 71779,
+            "overlap": 0
+          },
+          "upper": {
+            "by_bin_open_shut": [
+              [
+                62098,
+                0
+              ],
+              [
+                25459,
+                0
+              ],
+              [
+                31297,
+                0
+              ],
+              [
+                0,
+                4349
+              ]
+            ],
+            "completed": [
+              62098,
+              87557,
+              118854,
+              123203
+            ],
+            "not_completed_by_horizon": 71585,
+            "overlap": 4349
+          }
+        },
+        "days_61_90": {
+          "lower": {
+            "by_bin_open_shut": [
+              [
+                62098,
+                0
+              ],
+              [
+                0,
+                25265
+              ],
+              [
+                31491,
+                0
+              ],
+              [
+                4155,
+                0
+              ]
+            ],
+            "completed": [
+              62098,
+              87363,
+              118854,
+              123009
+            ],
+            "not_completed_by_horizon": 71779,
+            "overlap": 25265
+          },
+          "upper": {
+            "by_bin_open_shut": [
+              [
+                62040,
+                0
+              ],
+              [
+                0,
+                25517
+              ],
+              [
+                31297,
+                0
+              ],
+              [
+                4349,
+                0
+              ]
+            ],
+            "completed": [
+              62040,
+              87557,
+              118854,
+              123203
+            ],
+            "not_completed_by_horizon": 71585,
+            "overlap": 25517
+          }
+        },
+        "days_61_90_and_181_210": {
+          "lower": {
+            "by_bin_open_shut": [
+              [
+                62098,
+                0
+              ],
+              [
+                0,
+                25265
+              ],
+              [
+                31491,
+                0
+              ],
+              [
+                4155,
+                0
+              ]
+            ],
+            "completed": [
+              62098,
+              87363,
+              118854,
+              123009
+            ],
+            "not_completed_by_horizon": 71779,
+            "overlap": 25265
+          },
+          "upper": {
+            "by_bin_open_shut": [
+              [
+                62040,
+                0
+              ],
+              [
+                0,
+                25517
+              ],
+              [
+                31297,
+                0
+              ],
+              [
+                0,
+                4349
+              ]
+            ],
+            "completed": [
+              62040,
+              87557,
+              118854,
+              123203
+            ],
+            "not_completed_by_horizon": 71585,
+            "overlap": 29866
+          }
+        },
+        "days_70_99": {
+          "lower": {
+            "by_bin_open_shut": [
+              [
+                62098,
+                0
+              ],
+              [
+                9162,
+                16103
+              ],
+              [
+                31491,
+                0
+              ],
+              [
+                4155,
+                0
+              ]
+            ],
+            "completed": [
+              62098,
+              87363,
+              118854,
+              123009
+            ],
+            "not_completed_by_horizon": 71779,
+            "overlap": 16103
+          },
+          "upper": {
+            "by_bin_open_shut": [
+              [
+                62098,
+                0
+              ],
+              [
+                4081,
+                21378
+              ],
+              [
+                22135,
+                9162
+              ],
+              [
+                4349,
+                0
+              ]
+            ],
+            "completed": [
+              62098,
+              87557,
+              118854,
+              123203
+            ],
+            "not_completed_by_horizon": 71585,
+            "overlap": 30540
+          }
+        },
+        "days_91_120": {
+          "lower": {
+            "by_bin_open_shut": [
+              [
+                62040,
+                0
+              ],
+              [
+                25323,
+                0
+              ],
+              [
+                31491,
+                0
+              ],
+              [
+                4155,
+                0
+              ]
+            ],
+            "completed": [
+              62040,
+              87363,
+              118854,
+              123009
+            ],
+            "not_completed_by_horizon": 71779,
+            "overlap": 0
+          },
+          "upper": {
+            "by_bin_open_shut": [
+              [
+                62098,
+                0
+              ],
+              [
+                25459,
+                0
+              ],
+              [
+                757,
+                30540
+              ],
+              [
+                4349,
+                0
+              ]
+            ],
+            "completed": [
+              62098,
+              87557,
+              118854,
+              123203
+            ],
+            "not_completed_by_horizon": 71585,
+            "overlap": 30540
+          }
+        }
+      },
+      "daily_cap": 1018,
+      "feasible": true
+    },
+    {
+      "cases": {
+        "days_181_210": {
+          "lower": {
+            "by_bin_open_shut": [
+              [
+                62040,
+                0
+              ],
+              [
+                25323,
+                0
+              ],
+              [
+                31491,
+                0
+              ],
+              [
+                4155,
+                0
+              ]
+            ],
+            "completed": [
+              62040,
+              87363,
+              118854,
+              123009
+            ],
+            "not_completed_by_horizon": 71779,
+            "overlap": 0
+          },
+          "upper": {
+            "by_bin_open_shut": [
+              [
+                62234,
+                0
+              ],
+              [
+                25323,
+                0
+              ],
+              [
+                31297,
+                0
+              ],
+              [
+                0,
+                4349
+              ]
+            ],
+            "completed": [
+              62234,
+              87557,
+              118854,
+              123203
+            ],
+            "not_completed_by_horizon": 71585,
+            "overlap": 4349
+          }
+        },
+        "days_61_90": {
+          "lower": {
+            "by_bin_open_shut": [
+              [
+                62234,
+                0
+              ],
+              [
+                0,
+                25129
+              ],
+              [
+                31491,
+                0
+              ],
+              [
+                4155,
+                0
+              ]
+            ],
+            "completed": [
+              62234,
+              87363,
+              118854,
+              123009
+            ],
+            "not_completed_by_horizon": 71779,
+            "overlap": 25129
+          },
+          "upper": {
+            "by_bin_open_shut": [
+              [
+                62040,
+                0
+              ],
+              [
+                0,
+                25517
+              ],
+              [
+                31297,
+                0
+              ],
+              [
+                4349,
+                0
+              ]
+            ],
+            "completed": [
+              62040,
+              87557,
+              118854,
+              123203
+            ],
+            "not_completed_by_horizon": 71585,
+            "overlap": 25517
+          }
+        },
+        "days_61_90_and_181_210": {
+          "lower": {
+            "by_bin_open_shut": [
+              [
+                62234,
+                0
+              ],
+              [
+                0,
+                25129
+              ],
+              [
+                31491,
+                0
+              ],
+              [
+                4155,
+                0
+              ]
+            ],
+            "completed": [
+              62234,
+              87363,
+              118854,
+              123009
+            ],
+            "not_completed_by_horizon": 71779,
+            "overlap": 25129
+          },
+          "upper": {
+            "by_bin_open_shut": [
+              [
+                62040,
+                0
+              ],
+              [
+                0,
+                25517
+              ],
+              [
+                31297,
+                0
+              ],
+              [
+                0,
+                4349
+              ]
+            ],
+            "completed": [
+              62040,
+              87557,
+              118854,
+              123203
+            ],
+            "not_completed_by_horizon": 71585,
+            "overlap": 29866
+          }
+        },
+        "days_70_99": {
+          "lower": {
+            "by_bin_open_shut": [
+              [
+                62234,
+                0
+              ],
+              [
+                11250,
+                13879
+              ],
+              [
+                31491,
+                0
+              ],
+              [
+                4155,
+                0
+              ]
+            ],
+            "completed": [
+              62234,
+              87363,
+              118854,
+              123009
+            ],
+            "not_completed_by_horizon": 71779,
+            "overlap": 13879
+          },
+          "upper": {
+            "by_bin_open_shut": [
+              [
+                62040,
+                0
+              ],
+              [
+                0,
+                25517
+              ],
+              [
+                20047,
+                11250
+              ],
+              [
+                4349,
+                0
+              ]
+            ],
+            "completed": [
+              62040,
+              87557,
+              118854,
+              123203
+            ],
+            "not_completed_by_horizon": 71585,
+            "overlap": 36767
+          }
+        },
+        "days_91_120": {
+          "lower": {
+            "by_bin_open_shut": [
+              [
+                62040,
+                0
+              ],
+              [
+                25323,
+                0
+              ],
+              [
+                31491,
+                0
+              ],
+              [
+                4155,
+                0
+              ]
+            ],
+            "completed": [
+              62040,
+              87363,
+              118854,
+              123009
+            ],
+            "not_completed_by_horizon": 71779,
+            "overlap": 0
+          },
+          "upper": {
+            "by_bin_open_shut": [
+              [
+                62234,
+                0
+              ],
+              [
+                25129,
+                0
+              ],
+              [
+                0,
+                31491
+              ],
+              [
+                4349,
+                0
+              ]
+            ],
+            "completed": [
+              62234,
+              87363,
+              118854,
+              123203
+            ],
+            "not_completed_by_horizon": 71585,
+            "overlap": 31491
+          }
+        }
+      },
+      "daily_cap": 1250,
+      "feasible": true
+    },
+    {
+      "cases": {
+        "days_181_210": {
+          "lower": {
+            "by_bin_open_shut": [
+              [
+                62040,
+                0
+              ],
+              [
+                25323,
+                0
+              ],
+              [
+                31491,
+                0
+              ],
+              [
+                4155,
+                0
+              ]
+            ],
+            "completed": [
+              62040,
+              87363,
+              118854,
+              123009
+            ],
+            "not_completed_by_horizon": 71779,
+            "overlap": 0
+          },
+          "upper": {
+            "by_bin_open_shut": [
+              [
+                62234,
+                0
+              ],
+              [
+                25323,
+                0
+              ],
+              [
+                31297,
+                0
+              ],
+              [
+                0,
+                4349
+              ]
+            ],
+            "completed": [
+              62234,
+              87557,
+              118854,
+              123203
+            ],
+            "not_completed_by_horizon": 71585,
+            "overlap": 4349
+          }
+        },
+        "days_61_90": {
+          "lower": {
+            "by_bin_open_shut": [
+              [
+                62234,
+                0
+              ],
+              [
+                0,
+                25129
+              ],
+              [
+                31491,
+                0
+              ],
+              [
+                4155,
+                0
+              ]
+            ],
+            "completed": [
+              62234,
+              87363,
+              118854,
+              123009
+            ],
+            "not_completed_by_horizon": 71779,
+            "overlap": 25129
+          },
+          "upper": {
+            "by_bin_open_shut": [
+              [
+                62040,
+                0
+              ],
+              [
+                0,
+                25517
+              ],
+              [
+                31297,
+                0
+              ],
+              [
+                4349,
+                0
+              ]
+            ],
+            "completed": [
+              62040,
+              87557,
+              118854,
+              123203
+            ],
+            "not_completed_by_horizon": 71585,
+            "overlap": 25517
+          }
+        },
+        "days_61_90_and_181_210": {
+          "lower": {
+            "by_bin_open_shut": [
+              [
+                62234,
+                0
+              ],
+              [
+                0,
+                25129
+              ],
+              [
+                31491,
+                0
+              ],
+              [
+                4155,
+                0
+              ]
+            ],
+            "completed": [
+              62234,
+              87363,
+              118854,
+              123009
+            ],
+            "not_completed_by_horizon": 71779,
+            "overlap": 25129
+          },
+          "upper": {
+            "by_bin_open_shut": [
+              [
+                62040,
+                0
+              ],
+              [
+                0,
+                25517
+              ],
+              [
+                31297,
+                0
+              ],
+              [
+                0,
+                4349
+              ]
+            ],
+            "completed": [
+              62040,
+              87557,
+              118854,
+              123203
+            ],
+            "not_completed_by_horizon": 71585,
+            "overlap": 29866
+          }
+        },
+        "days_70_99": {
+          "lower": {
+            "by_bin_open_shut": [
+              [
+                62234,
+                0
+              ],
+              [
+                13500,
+                11629
+              ],
+              [
+                31491,
+                0
+              ],
+              [
+                4155,
+                0
+              ]
+            ],
+            "completed": [
+              62234,
+              87363,
+              118854,
+              123009
+            ],
+            "not_completed_by_horizon": 71779,
+            "overlap": 11629
+          },
+          "upper": {
+            "by_bin_open_shut": [
+              [
+                62040,
+                0
+              ],
+              [
+                0,
+                25517
+              ],
+              [
+                17797,
+                13500
+              ],
+              [
+                4349,
+                0
+              ]
+            ],
+            "completed": [
+              62040,
+              87557,
+              118854,
+              123203
+            ],
+            "not_completed_by_horizon": 71585,
+            "overlap": 39017
+          }
+        },
+        "days_91_120": {
+          "lower": {
+            "by_bin_open_shut": [
+              [
+                62040,
+                0
+              ],
+              [
+                25323,
+                0
+              ],
+              [
+                31491,
+                0
+              ],
+              [
+                4155,
+                0
+              ]
+            ],
+            "completed": [
+              62040,
+              87363,
+              118854,
+              123009
+            ],
+            "not_completed_by_horizon": 71779,
+            "overlap": 0
+          },
+          "upper": {
+            "by_bin_open_shut": [
+              [
+                62234,
+                0
+              ],
+              [
+                25129,
+                0
+              ],
+              [
+                0,
+                31491
+              ],
+              [
+                4349,
+                0
+              ]
+            ],
+            "completed": [
+              62234,
+              87363,
+              118854,
+              123203
+            ],
+            "not_completed_by_horizon": 71585,
+            "overlap": 31491
+          }
+        }
+      },
+      "daily_cap": 1500,
+      "feasible": true
+    },
+    {
+      "cases": {
+        "days_181_210": {
+          "lower": {
+            "by_bin_open_shut": [
+              [
+                62040,
+                0
+              ],
+              [
+                25323,
+                0
+              ],
+              [
+                31491,
+                0
+              ],
+              [
+                4155,
+                0
+              ]
+            ],
+            "completed": [
+              62040,
+              87363,
+              118854,
+              123009
+            ],
+            "not_completed_by_horizon": 71779,
+            "overlap": 0
+          },
+          "upper": {
+            "by_bin_open_shut": [
+              [
+                62234,
+                0
+              ],
+              [
+                25323,
+                0
+              ],
+              [
+                31297,
+                0
+              ],
+              [
+                0,
+                4349
+              ]
+            ],
+            "completed": [
+              62234,
+              87557,
+              118854,
+              123203
+            ],
+            "not_completed_by_horizon": 71585,
+            "overlap": 4349
+          }
+        },
+        "days_61_90": {
+          "lower": {
+            "by_bin_open_shut": [
+              [
+                62234,
+                0
+              ],
+              [
+                0,
+                25129
+              ],
+              [
+                31491,
+                0
+              ],
+              [
+                4155,
+                0
+              ]
+            ],
+            "completed": [
+              62234,
+              87363,
+              118854,
+              123009
+            ],
+            "not_completed_by_horizon": 71779,
+            "overlap": 25129
+          },
+          "upper": {
+            "by_bin_open_shut": [
+              [
+                62040,
+                0
+              ],
+              [
+                0,
+                25517
+              ],
+              [
+                31297,
+                0
+              ],
+              [
+                4349,
+                0
+              ]
+            ],
+            "completed": [
+              62040,
+              87557,
+              118854,
+              123203
+            ],
+            "not_completed_by_horizon": 71585,
+            "overlap": 25517
+          }
+        },
+        "days_61_90_and_181_210": {
+          "lower": {
+            "by_bin_open_shut": [
+              [
+                62234,
+                0
+              ],
+              [
+                0,
+                25129
+              ],
+              [
+                31491,
+                0
+              ],
+              [
+                4155,
+                0
+              ]
+            ],
+            "completed": [
+              62234,
+              87363,
+              118854,
+              123009
+            ],
+            "not_completed_by_horizon": 71779,
+            "overlap": 25129
+          },
+          "upper": {
+            "by_bin_open_shut": [
+              [
+                62040,
+                0
+              ],
+              [
+                0,
+                25517
+              ],
+              [
+                31297,
+                0
+              ],
+              [
+                0,
+                4349
+              ]
+            ],
+            "completed": [
+              62040,
+              87557,
+              118854,
+              123203
+            ],
+            "not_completed_by_horizon": 71585,
+            "overlap": 29866
+          }
+        },
+        "days_70_99": {
+          "lower": {
+            "by_bin_open_shut": [
+              [
+                62234,
+                0
+              ],
+              [
+                22500,
+                2629
+              ],
+              [
+                31491,
+                0
+              ],
+              [
+                4155,
+                0
+              ]
+            ],
+            "completed": [
+              62234,
+              87363,
+              118854,
+              123009
+            ],
+            "not_completed_by_horizon": 71779,
+            "overlap": 2629
+          },
+          "upper": {
+            "by_bin_open_shut": [
+              [
+                62040,
+                0
+              ],
+              [
+                0,
+                25517
+              ],
+              [
+                8797,
+                22500
+              ],
+              [
+                4349,
+                0
+              ]
+            ],
+            "completed": [
+              62040,
+              87557,
+              118854,
+              123203
+            ],
+            "not_completed_by_horizon": 71585,
+            "overlap": 48017
+          }
+        },
+        "days_91_120": {
+          "lower": {
+            "by_bin_open_shut": [
+              [
+                62040,
+                0
+              ],
+              [
+                25323,
+                0
+              ],
+              [
+                31491,
+                0
+              ],
+              [
+                4155,
+                0
+              ]
+            ],
+            "completed": [
+              62040,
+              87363,
+              118854,
+              123009
+            ],
+            "not_completed_by_horizon": 71779,
+            "overlap": 0
+          },
+          "upper": {
+            "by_bin_open_shut": [
+              [
+                62234,
+                0
+              ],
+              [
+                25129,
+                0
+              ],
+              [
+                0,
+                31491
+              ],
+              [
+                4349,
+                0
+              ]
+            ],
+            "completed": [
+              62234,
+              87363,
+              118854,
+              123203
+            ],
+            "not_completed_by_horizon": 71585,
+            "overlap": 31491
+          }
+        }
+      },
+      "daily_cap": 2500,
+      "feasible": true
+    },
+    {
+      "cases": {
+        "days_181_210": {
+          "lower": {
+            "by_bin_open_shut": [
+              [
+                62040,
+                0
+              ],
+              [
+                25323,
+                0
+              ],
+              [
+                31491,
+                0
+              ],
+              [
+                4155,
+                0
+              ]
+            ],
+            "completed": [
+              62040,
+              87363,
+              118854,
+              123009
+            ],
+            "not_completed_by_horizon": 71779,
+            "overlap": 0
+          },
+          "upper": {
+            "by_bin_open_shut": [
+              [
+                62234,
+                0
+              ],
+              [
+                25323,
+                0
+              ],
+              [
+                31297,
+                0
+              ],
+              [
+                0,
+                4349
+              ]
+            ],
+            "completed": [
+              62234,
+              87557,
+              118854,
+              123203
+            ],
+            "not_completed_by_horizon": 71585,
+            "overlap": 4349
+          }
+        },
+        "days_61_90": {
+          "lower": {
+            "by_bin_open_shut": [
+              [
+                62234,
+                0
+              ],
+              [
+                0,
+                25129
+              ],
+              [
+                31491,
+                0
+              ],
+              [
+                4155,
+                0
+              ]
+            ],
+            "completed": [
+              62234,
+              87363,
+              118854,
+              123009
+            ],
+            "not_completed_by_horizon": 71779,
+            "overlap": 25129
+          },
+          "upper": {
+            "by_bin_open_shut": [
+              [
+                62040,
+                0
+              ],
+              [
+                0,
+                25517
+              ],
+              [
+                31297,
+                0
+              ],
+              [
+                4349,
+                0
+              ]
+            ],
+            "completed": [
+              62040,
+              87557,
+              118854,
+              123203
+            ],
+            "not_completed_by_horizon": 71585,
+            "overlap": 25517
+          }
+        },
+        "days_61_90_and_181_210": {
+          "lower": {
+            "by_bin_open_shut": [
+              [
+                62234,
+                0
+              ],
+              [
+                0,
+                25129
+              ],
+              [
+                31491,
+                0
+              ],
+              [
+                4155,
+                0
+              ]
+            ],
+            "completed": [
+              62234,
+              87363,
+              118854,
+              123009
+            ],
+            "not_completed_by_horizon": 71779,
+            "overlap": 25129
+          },
+          "upper": {
+            "by_bin_open_shut": [
+              [
+                62040,
+                0
+              ],
+              [
+                0,
+                25517
+              ],
+              [
+                31297,
+                0
+              ],
+              [
+                0,
+                4349
+              ]
+            ],
+            "completed": [
+              62040,
+              87557,
+              118854,
+              123203
+            ],
+            "not_completed_by_horizon": 71585,
+            "overlap": 29866
+          }
+        },
+        "days_70_99": {
+          "lower": {
+            "by_bin_open_shut": [
+              [
+                62040,
+                0
+              ],
+              [
+                25323,
+                0
+              ],
+              [
+                31491,
+                0
+              ],
+              [
+                4155,
+                0
+              ]
+            ],
+            "completed": [
+              62040,
+              87363,
+              118854,
+              123009
+            ],
+            "not_completed_by_horizon": 71779,
+            "overlap": 0
+          },
+          "upper": {
+            "by_bin_open_shut": [
+              [
+                62040,
+                0
+              ],
+              [
+                0,
+                25517
+              ],
+              [
+                0,
+                31297
+              ],
+              [
+                4349,
+                0
+              ]
+            ],
+            "completed": [
+              62040,
+              87557,
+              118854,
+              123203
+            ],
+            "not_completed_by_horizon": 71585,
+            "overlap": 56814
+          }
+        },
+        "days_91_120": {
+          "lower": {
+            "by_bin_open_shut": [
+              [
+                62040,
+                0
+              ],
+              [
+                25323,
+                0
+              ],
+              [
+                31491,
+                0
+              ],
+              [
+                4155,
+                0
+              ]
+            ],
+            "completed": [
+              62040,
+              87363,
+              118854,
+              123009
+            ],
+            "not_completed_by_horizon": 71779,
+            "overlap": 0
+          },
+          "upper": {
+            "by_bin_open_shut": [
+              [
+                62234,
+                0
+              ],
+              [
+                25129,
+                0
+              ],
+              [
+                0,
+                31491
+              ],
+              [
+                4349,
+                0
+              ]
+            ],
+            "completed": [
+              62234,
+              87363,
+              118854,
+              123203
+            ],
+            "not_completed_by_horizon": 71585,
+            "overlap": 31491
+          }
+        }
+      },
+      "daily_cap": 194788,
+      "feasible": true
+    }
+  ],
+  "schema": "institutional-lab/voucher-completion-throughput/v1",
+  "split_window_cutoffs": {
+    "first_uncapped_upper": 3478,
+    "first_zero_lower": 2793
+  }
+}

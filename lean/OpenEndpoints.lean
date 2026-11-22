@@ -256,4 +256,17 @@ theorem mixed_bin_overlap_iff (total loss : Nat) :
   · intro h
     exact ⟨total-loss, by omega⟩
 
+/-- For one bin, an unavailable-day overlap is feasible precisely
+    when it fits the unavailable portion and leaves an open portion
+    small enough for the remaining dates. Capacities are already summed. -/
+theorem capped_bin_overlap_iff (total openCap shutCap overlap : Nat) :
+    (∃ placedOpen : Nat, placedOpen ≤ openCap ∧ overlap ≤ shutCap ∧
+      placedOpen + overlap = total) ↔
+    total - openCap ≤ overlap ∧ overlap ≤ min total shutCap := by
+  constructor
+  · rintro ⟨placedOpen, ho, hs, hn⟩
+    omega
+  · intro h
+    exact ⟨total-overlap, by omega, by omega, by omega⟩
+
 end OpenEndpoints

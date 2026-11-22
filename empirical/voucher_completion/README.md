@@ -65,3 +65,46 @@ use it to bound an observed program-specific stage before stipulating its
 calendar. It does not map model ticks to days, transport the timing to
 ordinary migration, or identify willingness, queue priority, or entry
 policy effects.
+
+## Sensitivity to a daily completion ceiling
+
+A second [retained report](throughput_report.json) asks what a **hypothetical**
+uniform ceiling changes. Its unit is total completions across the national
+cohort at a given elapsed search day. People start at different real dates,
+so this is not a count of daily office workload or a capacity estimate.
+The published points require at least one elapsed day with 1,018
+completions: even the lowest admissible day-60 count (62,040) cannot fit on
+61 dates at a cap of 1,017, and a full schedule fits at 1,018. The actual
+peak could be higher; none of the tested ceilings is estimated.
+
+| Hypothetical cap per elapsed day | Sharp baseline overlap on days 70–99 |
+| --- | ---: |
+| 1,018 (smallest compatible) | 16,103–30,540 (8.27–15.68%) |
+| 1,250 | 13,879–36,767 (7.13–18.88%) |
+| 1,500 | 11,629–39,017 (5.97–20.03%) |
+| 2,500 | 2,629–48,017 (1.35–24.65%) |
+| No effective cap | 0–56,814 (0–29.17%) |
+
+For this window, 2,793 is the least cap compatible with **zero**
+overlap, and 3,478 is the least compatible with the unconstrained
+**maximum**. For example, only nine days of the 61–90 bin lie outside
+the window, so accommodating even its smallest possible 25,129
+completions there requires at least 2,793 per elapsed day. This is
+a sensitivity statement, not evidence about an interruption's effect.
+
+For a bin with `n` completions and total capacities `o` on open dates
+and `s` on unavailable dates, the feasible overlap is
+`[max(0,n-o), min(n,s)]` if `n <= o+s`. The exact integer path solver
+allows the shared cumulative count in each checkpoint's rounding
+interval and jointly optimizes across the adjacent bins. It retains
+witness placements, checked to satisfy the ceiling, all checkpoints,
+and the separately published median. Lean proves the per-bin split
+(`capped_bin_overlap_iff`), not the full solver or a policy
+interpretation. An independent check enumerates the adjacent count
+choices for the HUD cohort, and a small exhaustive daily-count test
+checks every closure mask at several ceilings.
+
+```sh
+python -m empirical.voucher_completion.throughput
+python -m empirical.voucher_completion.throughput_review
+```

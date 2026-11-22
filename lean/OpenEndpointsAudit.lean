@@ -27,3 +27,4 @@ import OpenEndpoints
 #print axioms OpenEndpoints.publication_matches_appointment
 #print axioms OpenEndpoints.covered_bin_overlap_iff
 #print axioms OpenEndpoints.mixed_bin_overlap_iff
+#print axioms OpenEndpoints.capped_bin_overlap_iff
