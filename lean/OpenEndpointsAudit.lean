@@ -8,3 +8,5 @@ import OpenEndpoints
 #print axioms OpenEndpoints.open_policy_score_strict_antitone
 #print axioms OpenEndpoints.open_policy_reform_persists
 #print axioms OpenEndpoints.open_policy_positive_at_zero_margin
+#print axioms OpenEndpoints.origin_odds_correction_numerator
+#print axioms OpenEndpoints.origin_odds_cross_cap

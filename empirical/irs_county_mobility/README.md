@@ -217,3 +217,70 @@ the original development CSVs:
 ```sh
 python -m empirical.irs_county_mobility.open_policy_review countyoutflow2223.csv countyinflow2223.csv
 ```
+
+### What public county-of-origin rows rule out
+
+The previous section deliberately used only the three-county observation
+table. The same **development** files also contain additional records
+that restrict some of those completions. The destination and origin files
+agree on **3,140 published same-county filing-unit counts outside the
+panel**, totaling **126,975,643**. The filter is the 50 states and DC,
+excluding state-level and special aggregate codes and the three panel
+counties. This is a disjoint **lower bound** on the nationwide statistical
+outside-to-outside cell; cross-county moves that stayed outside the panel
+are not needed. It is not a behavioral exposure count or a statement that
+every county was observed.
+
+Under the old **single pooled exterior row**, this lower bound is far
+above both simulated crossings. It eliminates the low-pool extraction
+witnesses for Multnomah and Washington counties **when the exterior is
+interpreted as the nationwide pool and responds as a single row**. The
+second test below relaxes that pooling assumption without requiring a
+complete outside origin matrix.
+
+Use a separate origin row for each exterior county and the *same* odds
+multiplier `k` at each origin. If a published origin county has `a`
+matched returns to the focal destination and `h` same-county endpoints,
+its total mass is at least `a+h`. The response is
+`k*a + k*(1-k)*a^2 / (d+k*a)`, where `d` is nonfocal origin mass.
+Since `d ≥ h`, the cell's post-shock mass lies between `k*a` and
+`k*a*(a+h)/(h+k*a)`. If the route or diagonal was not identified, do not
+impute it: allow the remaining published focal arrivals to retain any
+aggregate between `k` times baseline and the entire baseline. Summing
+these intervals gives a conservative bound, not a claim about attainable
+endpoints of a joint matrix. The files agree on 373 published detailed
+exterior-to-panel routes covered by the diagonal check. IRS describes
+how small county routes are combined or withheld in its
+[development-wave guide, §§ D and E](https://www.irs.gov/pub/irs-soi/2223inpublicmigdoc.pdf).
+
+At the same illustrative 1.5% receipt premium and `k = 0.9`, exact
+bounds on **extract minus reform receipts** (rounded here) are:
+
+| Focal county | External arrivals with matched route & diagonal | Nationwide, pooled | Separate outside county rows |
+|---|---:|---:|---:|
+| Multnomah, OR | 19,325 / 23,278 | [−745.85, −745.46] | [−745.85, −334.76] |
+| Washington, OR | 10,300 / 13,553 | [−114.49, −114.36] | [−114.49, +219.37] |
+| Clark, WA | 8,011 / 11,038 | [+365.87, +365.96] | [+365.87, +675.30] |
+
+In this scenario the source evidence certifies reform in Multnomah and
+extraction in Clark under either model. It does not certify either sign
+for Washington once origin heterogeneity and unresolved flows are allowed.
+An interval containing zero is not a witness that both signs are
+attainable. At `k = 0.5` all three still favor reform throughout both
+bounds. The existing held-out scores are unchanged.
+
+These calculations hold only for the prior stylized endpoint-receipt
+accounting and a common odds shock on the **entire** represented origin
+row. Neither nationally matched returns nor an origin diagonal measures
+who is able to migrate or would respond to extraction. A policy affecting
+a small eligible subpopulation of a county need not reweight the odds of
+the whole county. No migration cause, behavior parameter, capacity, or
+dominance of one actual regime is estimated.
+
+[Exact report](origin_bounds.json); [Lean clearing and cap lemmas](../../lean/OpenEndpoints.lean).
+To reproduce and independently check from both development CSVs:
+
+```sh
+python -m empirical.irs_county_mobility.origin_bounds countyoutflow2223.csv countyinflow2223.csv
+python -m empirical.irs_county_mobility.origin_bounds_review countyoutflow2223.csv countyinflow2223.csv
+```

@@ -81,4 +81,23 @@ theorem open_policy_reform_persists (C margin offset lo hi : Int)
 theorem open_policy_positive_at_zero_margin (C offset s : Int) (h : 0 < C) :
     0 < openPolicyScore C 0 offset s := by simpa [openPolicyScore] using h
 
+/-- At odds multiplier m/q, clearing denominators in the excess above
+    (m/q)*a leaves a numerator independent of the nonfocal origin mass d. -/
+theorem origin_odds_correction_numerator (m q a d : Int) :
+    q * (m * a * (a+d)) - (m*a) * (m*a+q*d) = m * (q-m) * a * a := by
+  simp only [Int.mul_add, Int.sub_mul, Int.mul_sub]
+  have h₁ : q * (m * a * a) = m * q * a * a := by ac_rfl
+  have h₂ : q * (m * a * d) = m * a * (q*d) := by ac_rfl
+  have h₃ : m * a * (m*a) = m * m * a * a := by ac_rfl
+  rw [h₁, h₂, h₃]
+  omega
+
+/-- Under positive denominators, cross multiplication orders the two
+    nonnegative excess fractions: the larger denominator gives the lower excess. -/
+theorem origin_odds_cross_cap (C q m a stay d : Int)
+    (hc : 0 ≤ C) (hq : 0 ≤ q) (hs : stay ≤ d) :
+    C * (m*a+q*stay) ≤ C * (m*a+q*d) := by
+  have h := Int.mul_le_mul_of_nonneg_left hs hq
+  exact Int.mul_le_mul_of_nonneg_left (Int.add_le_add (Int.le_refl _) h) hc
+
 end OpenEndpoints
