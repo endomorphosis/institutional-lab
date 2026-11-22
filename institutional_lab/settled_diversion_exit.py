@@ -39,9 +39,12 @@ def cash_summary(events,executive):
         original_executive_source_cash=sum(r['amount'] for r in source if r['destination']==f'person:{executive}'))
 
 
-def evaluate(*, audit_effective=True):
+def _evaluate(*, audit_effective, resident_records=None):
     if type(audit_effective) is not bool:raise ValueError("audit_effective must be Boolean")
     base,executive,household=prepare();arms=[]
+    if resident_records is not None:
+        resident_records['baseline'] = {p.pid: p.group for p in base.living()}
+        resident_records['arms'] = []
     base.config=replace(base.config,audit_effective=audit_effective);base.mechanism_config=base.config
     for request in (False,True):
         for gate in (False,True):
@@ -64,6 +67,11 @@ def evaluate(*, audit_effective=True):
                 history.append(dict(tick=w.tick,source_executive=w.executives[0],original_executive_alive=w.people[executive].alive,
                     migrant_site=w.people[household[0]].group,migrant_alive=w.people[household[0]].alive,
                     closing_rng_sha256=_digest(_rng_states(w))))
+            if resident_records is not None:
+                resident_records['arms'].append(dict(
+                    observations=[row.copy() for row in w.observations if row['tick'] > base.tick],
+                    terminal={pid: (w.people[pid].alive, w.people[pid].food, w.people[pid].group)
+                              for pid in resident_records['baseline']}))
             arms.append(dict(request=request,exit_gate=gate,onset_settlement=settlement,
                 after_settlement_sha256=after_settlement,onset_pending_removals=pending,
                 migration_result=result,migration_food_cost=move_cost,
@@ -82,5 +90,9 @@ def evaluate(*, audit_effective=True):
         onset_governance_funded=[base.governance_funded(i) for i in (0,1)],common_initial_rng_sha256=_digest(_rng_states(base)),
         arms=arms,interaction={f:arms[3]['total'][f]-arms[1]['total'][f]-arms[2]['total'][f]+arms[0]['total'][f] for f in fields},
         scope='Constructed one-shot settlement then explicit relocation; later exit disabled and request cleared. Actual receipts, no grants or equity measure. '+('Audit/removal retained' if audit_effective else 'Diversion audit disabled at onset')+'; not automatic behavioral exit or empirical evidence.')))
+
+def evaluate(*, audit_effective=True):
+    return _evaluate(audit_effective=audit_effective)
+
 
 if __name__=='__main__':print(json.dumps(evaluate(),indent=2))

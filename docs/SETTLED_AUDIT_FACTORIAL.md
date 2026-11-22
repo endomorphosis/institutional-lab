@@ -44,3 +44,54 @@ All earlier limitations remain: a captured mid-tick restart replaces normal tick
 ## Discounting and finite-horizon objectives
 
 [The exact cash-timing analysis](DISCOUNTED_DIVERSION.md) shows that the zero undiscounted request increment is positive for every discount factor below one at the retained full horizon, while shorter prefixes can be negative. It analyzes the actual multi-payment timeline rather than assuming a single delayed loss or claiming an ex ante expectation.
+
+## Fixed-resident welfare readout
+
+The [measurement protocol](../validation/settled_resident_exit/protocol.md)
+adds a readout to the exact same eight paths, not a new trial. All 30 people
+alive in the common pre-settlement state stay in the comparison, including
+the mover and those who die. The six follow-up ticks use actual observed meal
+units and terminal personal food. The constructed tick-1 migration preference
+rows are excluded from resident outcomes. Source-executive cash remains a
+different outcome and still includes onset.
+
+| Audit | Diversion request | Exit off/on: meal units | Exit off/on: living at end | Exit on vs off: gain / tie / loss at discount 1 |
+|---|---|---:|---:|---:|
+| Off | Off | 325 / 331 | 26 / 26 | 11 / 7 / 12 |
+| Off | On | 325 / 331 | 26 / 26 | 11 / 7 / 12 |
+| On | Off | 325 / 331 | 26 / 26 | 11 / 7 / 12 |
+| On | On | 324 / 330 | 26 / 26 | 12 / 6 / 12 |
+
+The resident value in the last column adds one quarter of terminal food to
+actual follow-up meals. In every pair, the total goes up by 5 under this
+convention, but 12 people score lower. With a 19/20 per-tick discount, total
+value still rises and 12 people still score lower in every pair. The mover
+has six full meals either way and ends with 37–40 more food units when the
+move is allowed. The aggregate survivor count hides an identity change: PID 5
+dies in the closed paths and lives in the open paths; PID 7 does the reverse.
+Neither the move nor the benefit to the mover establishes that other residents
+benefit or that a gain in the total is a Pareto improvement.
+
+The audit-on executive cash interaction is −1, but the fixed-resident
+interaction is zero in aggregate meal units and undiscounted value. Under the
+19/20 discount, the resident value interaction is small and positive
+(267501/3200000): timing and the distribution of outcomes matter. These receipt
+and welfare measures do not identify each other. The readout values neither
+the full wealth of an owner nor the full welfare of a resident. No behavioral
+exit response, empirical tradeoff, regime ranking or Lean theorem is inferred
+from this single previously inspected, constructed state.
+
+A fair follow-up would freeze an untouched set of initial states and pair
+owner-appointed, resident-elected and hereditary authority on the same menus,
+resources, information and search budget, with fixed-action controls. Require
+actual settlement, applications and admission/accounting checks before
+interpreting incentives. Retain fixed-ID outcomes for movers and nonmovers,
+resident and owner distributions separately, survival as its own outcome, and
+results for the no-move and weak-first-stage cells. This is a proposed next
+design, not validation or a claim that the three selectors are comparable yet.
+
+Reproduce: `python3 -m validation.settled_resident_exit.assay` and
+`python3 -m validation.settled_resident_exit.independent_review`. The latter
+checks all eight timelines against raw premeal food budgets and person states.
+The [individual rows](../validation/settled_resident_exit/report.json) preserve
+site of origin, terminal location, living openings, meal amounts and values.
