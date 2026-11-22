@@ -282,4 +282,15 @@ theorem outage_priority_two_windows (recover later lower upper : Int)
   have laterNotHigh : ¬ upper ≤ later := by omega
   simp [bulletinAdmissions, hHigh, hLow, recoveryLow, laterNotHigh]
 
+/-- Reclassifying a two-person household from inside to outside exchanges
+    location, not identities or food: deducted fees go to the movement
+    sink. Local treasury is carried unchanged in this accounting step. -/
+theorem whole_household_exit_reclassifies_food
+    (insideOutside otherOutside first second feeFirst feeSecond sink treasury : Nat)
+    (hf : feeFirst ≤ first) (hs : feeSecond ≤ second) :
+    (insideOutside + first + second) + otherOutside + sink + treasury =
+    insideOutside + (otherOutside + (first-feeFirst) + (second-feeSecond)) +
+      (sink+feeFirst+feeSecond) + treasury := by
+  omega
+
 end OpenEndpoints
