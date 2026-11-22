@@ -15,3 +15,5 @@ import OpenEndpoints
 #print axioms OpenEndpoints.refill_stock_caps
 #print axioms OpenEndpoints.full_site_refill_masks_exits
 #print axioms OpenEndpoints.no_immediate_refill_at_full_site
+#print axioms OpenEndpoints.waitlist_changes_sign
+#print axioms OpenEndpoints.delayed_waitlist_break_even

@@ -1,0 +1,628 @@
+{
+  "arms": {
+    "immediate": {
+      "final": {
+        "liquid": {
+          "a1": 2,
+          "a2": 2,
+          "b1": 2,
+          "b2": 2,
+          "e1": 1,
+          "e2": 1,
+          "r1": 1,
+          "r2": 1,
+          "r3": 1,
+          "r4": 2
+        },
+        "locations": {
+          "a1": "neighbor_a",
+          "a2": "neighbor_a",
+          "b1": "neighbor_b",
+          "b2": "neighbor_b",
+          "e1": "focal",
+          "e2": "focal",
+          "r1": "outside",
+          "r2": "outside",
+          "r3": "outside",
+          "r4": "focal"
+        },
+        "pending": [],
+        "spending": 5
+      },
+      "gross": {
+        "admitted": 2,
+        "exit": 3
+      },
+      "windows": [
+        {
+          "applications": [
+            "e1"
+          ],
+          "decisions": {
+            "e1": "admitted"
+          },
+          "focal": 4,
+          "locations": {
+            "a1": "neighbor_a",
+            "a2": "neighbor_a",
+            "b1": "neighbor_b",
+            "b2": "neighbor_b",
+            "e1": "focal",
+            "e2": "outside",
+            "r1": "outside",
+            "r2": "focal",
+            "r3": "focal",
+            "r4": "focal"
+          },
+          "moves": [
+            {
+              "cost": 1,
+              "destination": "outside",
+              "id": "r1",
+              "origin": "focal",
+              "result": "exit"
+            },
+            {
+              "cost": 1,
+              "destination": "focal",
+              "id": "e1",
+              "origin": "outside",
+              "result": "admitted"
+            }
+          ],
+          "offer": 1,
+          "pending": [],
+          "receipts": "5"
+        },
+        {
+          "applications": [
+            "e2"
+          ],
+          "decisions": {
+            "e2": "admitted"
+          },
+          "focal": 4,
+          "locations": {
+            "a1": "neighbor_a",
+            "a2": "neighbor_a",
+            "b1": "neighbor_b",
+            "b2": "neighbor_b",
+            "e1": "focal",
+            "e2": "focal",
+            "r1": "outside",
+            "r2": "outside",
+            "r3": "focal",
+            "r4": "focal"
+          },
+          "moves": [
+            {
+              "cost": 1,
+              "destination": "outside",
+              "id": "r2",
+              "origin": "focal",
+              "result": "exit"
+            },
+            {
+              "cost": 1,
+              "destination": "focal",
+              "id": "e2",
+              "origin": "outside",
+              "result": "admitted"
+            }
+          ],
+          "offer": 1,
+          "pending": [],
+          "receipts": "5"
+        },
+        {
+          "applications": [],
+          "decisions": {},
+          "focal": 3,
+          "locations": {
+            "a1": "neighbor_a",
+            "a2": "neighbor_a",
+            "b1": "neighbor_b",
+            "b2": "neighbor_b",
+            "e1": "focal",
+            "e2": "focal",
+            "r1": "outside",
+            "r2": "outside",
+            "r3": "outside",
+            "r4": "focal"
+          },
+          "moves": [
+            {
+              "cost": 1,
+              "destination": "outside",
+              "id": "r3",
+              "origin": "focal",
+              "result": "exit"
+            }
+          ],
+          "offer": 1,
+          "pending": [],
+          "receipts": "15/4"
+        }
+      ]
+    },
+    "reform": {
+      "final": {
+        "liquid": {
+          "a1": 2,
+          "a2": 2,
+          "b1": 2,
+          "b2": 2,
+          "e1": 2,
+          "e2": 2,
+          "r1": 2,
+          "r2": 2,
+          "r3": 2,
+          "r4": 2
+        },
+        "locations": {
+          "a1": "neighbor_a",
+          "a2": "neighbor_a",
+          "b1": "neighbor_b",
+          "b2": "neighbor_b",
+          "e1": "outside",
+          "e2": "outside",
+          "r1": "focal",
+          "r2": "focal",
+          "r3": "focal",
+          "r4": "focal"
+        },
+        "pending": [],
+        "spending": 0
+      },
+      "gross": {},
+      "windows": [
+        {
+          "applications": [
+            "e1"
+          ],
+          "decisions": {
+            "e1": "waiting"
+          },
+          "focal": 4,
+          "locations": {
+            "a1": "neighbor_a",
+            "a2": "neighbor_a",
+            "b1": "neighbor_b",
+            "b2": "neighbor_b",
+            "e1": "outside",
+            "e2": "outside",
+            "r1": "focal",
+            "r2": "focal",
+            "r3": "focal",
+            "r4": "focal"
+          },
+          "moves": [
+            {
+              "cost": 0,
+              "destination": "focal",
+              "id": "e1",
+              "origin": "outside",
+              "result": "capacity"
+            }
+          ],
+          "offer": 1,
+          "pending": [
+            "e1"
+          ],
+          "receipts": "4"
+        },
+        {
+          "applications": [
+            "e2"
+          ],
+          "decisions": {
+            "e1": "waiting",
+            "e2": "waiting"
+          },
+          "focal": 4,
+          "locations": {
+            "a1": "neighbor_a",
+            "a2": "neighbor_a",
+            "b1": "neighbor_b",
+            "b2": "neighbor_b",
+            "e1": "outside",
+            "e2": "outside",
+            "r1": "focal",
+            "r2": "focal",
+            "r3": "focal",
+            "r4": "focal"
+          },
+          "moves": [
+            {
+              "cost": 0,
+              "destination": "focal",
+              "id": "e1",
+              "origin": "outside",
+              "result": "capacity"
+            },
+            {
+              "cost": 0,
+              "destination": "focal",
+              "id": "e2",
+              "origin": "outside",
+              "result": "capacity"
+            }
+          ],
+          "offer": 1,
+          "pending": [
+            "e1",
+            "e2"
+          ],
+          "receipts": "4"
+        },
+        {
+          "applications": [],
+          "decisions": {
+            "e1": "deadline",
+            "e2": "deadline"
+          },
+          "focal": 4,
+          "locations": {
+            "a1": "neighbor_a",
+            "a2": "neighbor_a",
+            "b1": "neighbor_b",
+            "b2": "neighbor_b",
+            "e1": "outside",
+            "e2": "outside",
+            "r1": "focal",
+            "r2": "focal",
+            "r3": "focal",
+            "r4": "focal"
+          },
+          "moves": [
+            {
+              "cost": 0,
+              "destination": "focal",
+              "id": "e1",
+              "origin": "outside",
+              "result": "capacity"
+            },
+            {
+              "cost": 0,
+              "destination": "focal",
+              "id": "e2",
+              "origin": "outside",
+              "result": "capacity"
+            }
+          ],
+          "offer": 1,
+          "pending": [],
+          "receipts": "4"
+        }
+      ]
+    },
+    "waitlist": {
+      "final": {
+        "liquid": {
+          "a1": 2,
+          "a2": 2,
+          "b1": 2,
+          "b2": 2,
+          "e1": 1,
+          "e2": 1,
+          "r1": 1,
+          "r2": 1,
+          "r3": 1,
+          "r4": 2
+        },
+        "locations": {
+          "a1": "neighbor_a",
+          "a2": "neighbor_a",
+          "b1": "neighbor_b",
+          "b2": "neighbor_b",
+          "e1": "focal",
+          "e2": "focal",
+          "r1": "outside",
+          "r2": "outside",
+          "r3": "outside",
+          "r4": "focal"
+        },
+        "pending": [],
+        "spending": 5
+      },
+      "gross": {
+        "admitted": 2,
+        "exit": 3
+      },
+      "windows": [
+        {
+          "applications": [
+            "e1"
+          ],
+          "decisions": {
+            "e1": "waiting"
+          },
+          "focal": 3,
+          "locations": {
+            "a1": "neighbor_a",
+            "a2": "neighbor_a",
+            "b1": "neighbor_b",
+            "b2": "neighbor_b",
+            "e1": "outside",
+            "e2": "outside",
+            "r1": "outside",
+            "r2": "focal",
+            "r3": "focal",
+            "r4": "focal"
+          },
+          "moves": [
+            {
+              "cost": 1,
+              "destination": "outside",
+              "id": "r1",
+              "origin": "focal",
+              "result": "exit"
+            },
+            {
+              "cost": 0,
+              "destination": "focal",
+              "id": "e1",
+              "origin": "outside",
+              "result": "capacity"
+            }
+          ],
+          "offer": 1,
+          "pending": [
+            "e1"
+          ],
+          "receipts": "15/4"
+        },
+        {
+          "applications": [
+            "e2"
+          ],
+          "decisions": {
+            "e1": "admitted",
+            "e2": "waiting"
+          },
+          "focal": 3,
+          "locations": {
+            "a1": "neighbor_a",
+            "a2": "neighbor_a",
+            "b1": "neighbor_b",
+            "b2": "neighbor_b",
+            "e1": "focal",
+            "e2": "outside",
+            "r1": "outside",
+            "r2": "outside",
+            "r3": "focal",
+            "r4": "focal"
+          },
+          "moves": [
+            {
+              "cost": 1,
+              "destination": "outside",
+              "id": "r2",
+              "origin": "focal",
+              "result": "exit"
+            },
+            {
+              "cost": 1,
+              "destination": "focal",
+              "id": "e1",
+              "origin": "outside",
+              "result": "admitted"
+            },
+            {
+              "cost": 0,
+              "destination": "focal",
+              "id": "e2",
+              "origin": "outside",
+              "result": "capacity"
+            }
+          ],
+          "offer": 1,
+          "pending": [
+            "e2"
+          ],
+          "receipts": "15/4"
+        },
+        {
+          "applications": [],
+          "decisions": {
+            "e2": "admitted"
+          },
+          "focal": 3,
+          "locations": {
+            "a1": "neighbor_a",
+            "a2": "neighbor_a",
+            "b1": "neighbor_b",
+            "b2": "neighbor_b",
+            "e1": "focal",
+            "e2": "focal",
+            "r1": "outside",
+            "r2": "outside",
+            "r3": "outside",
+            "r4": "focal"
+          },
+          "moves": [
+            {
+              "cost": 1,
+              "destination": "outside",
+              "id": "r3",
+              "origin": "focal",
+              "result": "exit"
+            },
+            {
+              "cost": 1,
+              "destination": "focal",
+              "id": "e2",
+              "origin": "outside",
+              "result": "admitted"
+            }
+          ],
+          "offer": 1,
+          "pending": [],
+          "receipts": "15/4"
+        }
+      ]
+    },
+    "waitlist_weak_offer": {
+      "final": {
+        "liquid": {
+          "a1": 2,
+          "a2": 2,
+          "b1": 2,
+          "b2": 2,
+          "e1": 2,
+          "e2": 2,
+          "r1": 1,
+          "r2": 1,
+          "r3": 1,
+          "r4": 2
+        },
+        "locations": {
+          "a1": "neighbor_a",
+          "a2": "neighbor_a",
+          "b1": "neighbor_b",
+          "b2": "neighbor_b",
+          "e1": "outside",
+          "e2": "outside",
+          "r1": "outside",
+          "r2": "outside",
+          "r3": "outside",
+          "r4": "focal"
+        },
+        "pending": [],
+        "spending": 3
+      },
+      "gross": {
+        "exit": 3
+      },
+      "windows": [
+        {
+          "applications": [
+            "e1"
+          ],
+          "decisions": {
+            "e1": "waiting"
+          },
+          "focal": 3,
+          "locations": {
+            "a1": "neighbor_a",
+            "a2": "neighbor_a",
+            "b1": "neighbor_b",
+            "b2": "neighbor_b",
+            "e1": "outside",
+            "e2": "outside",
+            "r1": "outside",
+            "r2": "focal",
+            "r3": "focal",
+            "r4": "focal"
+          },
+          "moves": [
+            {
+              "cost": 1,
+              "destination": "outside",
+              "id": "r1",
+              "origin": "focal",
+              "result": "exit"
+            },
+            {
+              "cost": 0,
+              "destination": "focal",
+              "id": "e1",
+              "origin": "outside",
+              "result": "capacity"
+            }
+          ],
+          "offer": 1,
+          "pending": [
+            "e1"
+          ],
+          "receipts": "15/4"
+        },
+        {
+          "applications": [
+            "e2"
+          ],
+          "decisions": {
+            "e1": "withdrawn_offer",
+            "e2": "withdrawn_offer"
+          },
+          "focal": 2,
+          "locations": {
+            "a1": "neighbor_a",
+            "a2": "neighbor_a",
+            "b1": "neighbor_b",
+            "b2": "neighbor_b",
+            "e1": "outside",
+            "e2": "outside",
+            "r1": "outside",
+            "r2": "outside",
+            "r3": "focal",
+            "r4": "focal"
+          },
+          "moves": [
+            {
+              "cost": 1,
+              "destination": "outside",
+              "id": "r2",
+              "origin": "focal",
+              "result": "exit"
+            }
+          ],
+          "offer": 0,
+          "pending": [],
+          "receipts": "5/2"
+        },
+        {
+          "applications": [],
+          "decisions": {},
+          "focal": 1,
+          "locations": {
+            "a1": "neighbor_a",
+            "a2": "neighbor_a",
+            "b1": "neighbor_b",
+            "b2": "neighbor_b",
+            "e1": "outside",
+            "e2": "outside",
+            "r1": "outside",
+            "r2": "outside",
+            "r3": "outside",
+            "r4": "focal"
+          },
+          "moves": [
+            {
+              "cost": 1,
+              "destination": "outside",
+              "id": "r3",
+              "origin": "focal",
+              "result": "exit"
+            }
+          ],
+          "offer": 1,
+          "pending": [],
+          "receipts": "5/4"
+        }
+      ]
+    }
+  },
+  "contrasts": [
+    {
+      "discount": "1",
+      "immediate_gap": "7/4",
+      "waitlist_gap": "-3/4",
+      "waitlist_premium_at_tie": "1/3"
+    },
+    {
+      "discount": "9/10",
+      "immediate_gap": "679/400",
+      "waitlist_gap": "-271/400",
+      "waitlist_premium_at_tie": "1/3"
+    },
+    {
+      "discount": "1/2",
+      "immediate_gap": "23/16",
+      "waitlist_gap": "-7/16",
+      "waitlist_premium_at_tie": "1/3"
+    }
+  ],
+  "schema": "institutional-lab/outside-waitlist-timing/v1",
+  "unit": "synthetic person"
+}

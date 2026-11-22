@@ -147,4 +147,17 @@ theorem no_immediate_refill_at_full_site (stock exits applicants : Nat)
   unfold availableRefill
   omega
 
+/-- Receipt differences scaled by four for stocks (4,4,3) and (3,3,3)
+    versus reform (4,4,4), at extraction receipt multiplier 5/4.
+    Final occupancy is the same; weakly decreasing time weights suffice. -/
+theorem waitlist_changes_sign (w0 w1 w2 : Int)
+    (h0 : 0 < w0) (h1 : 0 ≤ w1) (h2 : 0 ≤ w2) (hd : w2 ≤ w0) :
+    0 < (5*(4*w0+4*w1+3*w2)-4*(4*w0+4*w1+4*w2)) ∧
+    (5*(3*w0+3*w1+3*w2)-4*(4*w0+4*w1+4*w2)) < 0 := by
+  omega
+
+/-- At 4/3 the delayed policy ties reform in every window separately. -/
+theorem delayed_waitlist_break_even (w0 w1 w2 : Int) :
+    4*(3*w0+3*w1+3*w2) = 3*(4*w0+4*w1+4*w2) := by omega
+
 end OpenEndpoints

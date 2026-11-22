@@ -71,3 +71,54 @@ python -m unittest empirical.tests.test_boundary_refill
 ```
 
 [Exact report and per-identity traces](../validation/boundary_refill/report.json).
+
+## Same eventual replacements, different incentives
+
+The [optional waitlist](../institutional_lab/boundary_waitlist.py) layers
+application persistence over the prior movement ledger. Capacity-blocked
+applicants have first priority next window, in order of receipt. They have a
+last eligible window and an individual minimum offer. A below-threshold offer
+permanently drops the application (a later application must be explicit);
+equality still qualifies. Crossing fees apply only to executed moves. An
+unaffordable attempt does not bank priority or borrow money. The offer is a
+stipulated score evaluated separately from the crossing fee, not a cash
+payment or a model of optimal searching. The original no-queue behavior is
+unchanged.
+
+Re-use the opening roster, departure requests, dated applications, and unit
+receipts above, with the same 25% illustrative premium. Hold application
+willingness constant in the timing comparison:
+
+| Extraction arm | Focal stock by window | Gross exits / admissions | Three-window extract minus reform score |
+|---|---:|---:|---:|
+| Immediate vacancies | 4, 4, 3 | 3 / 2 | +1.75 |
+| Opening vacancies only, waitlist carries | 3, 3, 3 | 3 / 2 | −0.75 |
+
+Both arms have **exactly the same final locations by identity**, liquid
+holdings, aggregate spending, and empty queue. Thus even a matched endpoint
+table plus gross event totals cannot distinguish these arms. The waitlist
+preserves eventual replacements but loses the receipts from temporary
+vacancies. A common terminal value depending only on that terminal state
+adds equally to the two extraction arms; a nonzero terminal value relative
+to reform can still alter the policy comparison, which here omits it.
+
+[Lean proves](../lean/OpenEndpoints.lean) the sign reversal for any
+nonnegative window weights with positive first weight at least as large as
+the third. At the constant delayed occupancy, the exact receipt premium
+needed to tie reform is one third for any such weights. The mathematical
+results use the displayed stock paths and illustrative rates, not estimates
+or proofs that a real proprietor orders policy this way.
+
+A separate offer-withdrawal check lowers the second-window offer while
+holding the exit schedule and delayed capacity rule fixed. The queued
+applicant leaves the list despite an available slot, and the new applicant
+also withdraws. Extraction's stock then follows 3, 2, 1 instead of 3, 3, 3.
+This is a distinct applicant response, not a vacancy or affordability event.
+
+[Exact traces](../validation/boundary_waitlist/report.json). Replay and audit:
+
+```sh
+python -m validation.boundary_waitlist.assay
+python -m validation.boundary_waitlist.independent_review
+python -m unittest empirical.tests.test_boundary_waitlist
+```
