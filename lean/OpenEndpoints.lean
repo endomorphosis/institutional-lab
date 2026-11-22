@@ -269,4 +269,17 @@ theorem capped_bin_overlap_iff (total openCap shutCap overlap : Nat) :
   · intro h
     exact ⟨total-overlap, by omega, by omega, by omega⟩
 
+/-- One earlier waiting candidate has a higher cutoff than a new
+    candidate. Both qualify at recovery; only the low-cutoff candidate
+    qualifies at the next one-slot window. Compare first serving the
+    earlier candidate (rank held) versus first serving the new one. -/
+theorem outage_priority_two_windows (recover later lower upper : Int)
+    (hHigh : upper ≤ recover) (hLow : lower ≤ later)
+    (hFall : later < upper) :
+    bulletinAdmissions recover upper 1 + bulletinAdmissions later lower 1 = 2 ∧
+    bulletinAdmissions recover lower 1 + bulletinAdmissions later upper 1 = 1 := by
+  have recoveryLow : lower ≤ recover := by omega
+  have laterNotHigh : ¬ upper ≤ later := by omega
+  simp [bulletinAdmissions, hHigh, hLow, recoveryLow, laterNotHigh]
+
 end OpenEndpoints

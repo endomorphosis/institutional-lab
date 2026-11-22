@@ -62,29 +62,40 @@ def replay(seed, env, arm):
     return dict(native=native, bulletins=[w.bulletins[t] for t in TICKS])
 
 
-def shadow(offers, lag, appointments):
+def shadow(offers, lag, appointments, *, starts=None, retain_on_missing=False):
     """Release vintage t-lag; a common zero bulletin exists before the opening."""
     if (type(lag) is not int or lag not in (0, 1) or len(offers) != len(TICKS)
             or any(o is not None and type(o) is not int for o in offers) or len(appointments) != len(TICKS)
             or any(type(n) is not int or n < 0 for n in appointments)):
         raise ValueError('Invalid bulletin clock or appointment calendar')
+    if starts is None:
+        starts = dict.fromkeys(THRESHOLDS, 1)
+    if (set(starts) != set(THRESHOLDS)
+            or any(type(t) is not int or t not in TICKS for t in starts.values())
+            or type(retain_on_missing) is not bool):
+        raise ValueError('Invalid application availability or outage policy')
     world = World(tuple(Person(pid, OUTSIDE, 2) for pid in THRESHOLDS))
     queue = Queue()
     windows = []
     for t, slots in zip(TICKS, appointments, strict=True):
         vintage = t-lag
         offer = offers[vintage-1] if vintage else 0
+        available = tuple(p.id for p in world.people if p.site == OUTSIDE and starts[p.id] <= t)
         if offer is None:
-            # With no comparable bulletin, no offers are actionable and
-            # applications lose priority; they can be submitted again.
-            queue = Queue(t)
+            # Neither policy can use the appointment or accept a new filing.
+            decisions = dict.fromkeys(available, 'no_bulletin')
+            retained = ()
+            if retain_on_missing:
+                retained = tuple(a for a in queue.pending if t < a.last_window)
+                decisions.update((a.person, 'priority_held' if t < a.last_window else 'deadline_no_bulletin')
+                                 for a in queue.pending)
+            queue = Queue(t, retained)
             windows.append(dict(t=t, vintage=vintage, offer=None, slots=slots,
-                                decisions={p.id: 'no_bulletin' for p in world.people if p.site == OUTSIDE},
-                                admitted=[], pending=[]))
+                                decisions=decisions, admitted=[], pending=[a.person for a in retained]))
             continue
         pending = {a.person for a in queue.pending}
-        submitted = tuple(Application(p.id, 'focal', TICKS[-1], THRESHOLDS[p.id])
-                          for p in world.people if p.site == OUTSIDE and p.id not in pending)
+        submitted = tuple(Application(pid, 'focal', TICKS[-1], THRESHOLDS[pid])
+                          for pid in available if pid not in pending)
         occupied = sum(p.site == 'focal' for p in world.people)
         world, queue, events, decisions = advance_waitlist(
             world, {'focal': occupied+slots, 'neighbor_a': 0, 'neighbor_b': 0}, queue,

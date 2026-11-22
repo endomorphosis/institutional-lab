@@ -28,3 +28,4 @@ import OpenEndpoints
 #print axioms OpenEndpoints.covered_bin_overlap_iff
 #print axioms OpenEndpoints.mixed_bin_overlap_iff
 #print axioms OpenEndpoints.capped_bin_overlap_iff
+#print axioms OpenEndpoints.outage_priority_two_windows

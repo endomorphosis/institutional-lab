@@ -119,3 +119,48 @@ For a separately observed housing-program completion clock, see the
 [HUD voucher lease-up calendar envelope](../empirical/voucher_completion/README.md).
 Published timing checkpoints can bound overlap with a hypothetical
 unavailable window, not establish how many completions would be lost.
+
+## Does an unavailable bulletin have to erase waiting priority?
+
+The [outage comparison](../validation/boundary_priority_outage/assay.py)
+holds bulletin vintages, appointment counts, and applicant balance fixed
+and changes only the treatment of already-pending applications. Neither
+rule can admit anybody or take new applications while the offer is
+unavailable. The reset rule clears the queue; the retain rule keeps
+pending positions, with no deadline extension. When a bulletin returns,
+existing records are still re-evaluated against its current offer.
+Unused appointments still expire. The original timing assay uses reset
+and its retained trace is byte-identical.
+
+Across 256 two-policy contrasts drawn from the original native bulletins
+(two rosters, both signal definitions, calendars, lags and physical
+arms), nobody was admitted earlier or later or under a different rule.
+Every native sequence with an unavailable vintage had no later usable
+vintage in the observation horizon. This is a support limitation: those
+runs do not test whether preserving a position matters **after recovery**.
+
+A separate, stipulated 16-cell recovery fixture crosses a missing or
+continuous bulletin, staggered or simultaneous first availability, one
+or two recovery appointments, and a subsequent offer that stays high or
+falls. Here is the one terminal-count contrast:
+
+| Window | Bulletin and capacity | Reset on missing | Retain on missing |
+| --- | --- | --- | --- |
+| 1 | Offer 1; no slot; only higher-cutoff applicant willing | Higher cutoff waits | Higher cutoff waits |
+| 2 | No bulletin; no slot | Queue cleared | Earlier position held |
+| 3 | Offer 1; one slot; lower-cutoff applicant now files | Lower cutoff enters | Higher cutoff enters |
+| 4 | Offer 0; one slot; only lower cutoff qualifies | Slot goes unused | Lower cutoff enters |
+| End | Same total slots in both rules | 1 admitted | 2 admitted |
+
+With a sustained high offer both eventually enter; with two recovery
+slots both enter at recovery. Without staggered entry or without the
+temporary information gap, the rules agree in this fixture. This is a
+queue counterexample, not evidence that the hold rule generally raises
+admissions. The 256 prior native-input contrasts are negative controls,
+not observations of a real administrative outage. The occupied-site
+economy, household movement, and authority are unchanged.
+
+Lean checks the two-window threshold/count comparison
+(`outage_priority_two_windows`). The Python reviewer separately replays
+all 256 native-input contrasts and 16 recovery fixtures. Neither is a
+formal refinement proof of the migration engine.
