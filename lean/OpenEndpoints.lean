@@ -229,4 +229,31 @@ theorem publication_matches_appointment (old fresh subsequent cutoff : Int) (slo
   have afterIneligible : ¬ cutoff ≤ subsequent := by omega
   simp [bulletinAdmissions, hNew, oldIneligible, afterIneligible]
 
+/-- For a fully covered completion bin, any integer between the
+    cumulative-count difference endpoints is realized by some count pair. -/
+theorem covered_bin_overlap_iff (loA hiA loB hiB loss : Int)
+    (ha : loA ≤ hiA) (hb : loB ≤ hiB) :
+    (∃ a b : Int, loA ≤ a ∧ a ≤ hiA ∧ loB ≤ b ∧ b ≤ hiB ∧ loss = b-a)
+      ↔ loB-hiA ≤ loss ∧ loss ≤ hiB-loA := by
+  constructor
+  · rintro ⟨a, b, h1, h2, h3, h4, h5⟩
+    omega
+  · intro h
+    let a := max loA (loB-loss)
+    have a1 : loA ≤ a := by dsimp [a]; omega
+    have a2 : a ≤ hiA := by dsimp [a]; omega
+    have b1 : loB ≤ a+loss := by dsimp [a]; omega
+    have b2 : a+loss ≤ hiB := by dsimp [a]; omega
+    exact ⟨a, a+loss, a1, a2, b1, b2, by omega⟩
+
+/-- If a bin has an available and an unavailable date and no daily cap,
+    any split of its total completions is arithmetically feasible. -/
+theorem mixed_bin_overlap_iff (total loss : Nat) :
+    (∃ outside : Nat, outside+loss = total) ↔ loss ≤ total := by
+  constructor
+  · rintro ⟨out, h⟩
+    omega
+  · intro h
+    exact ⟨total-loss, by omega⟩
+
 end OpenEndpoints

@@ -114,3 +114,8 @@ information and permission to enter. It does not calibrate reporting
 lags, admission calendars, or applicant behavior with real data, and
 does not establish actual desirability, welfare, or an overall regime
 ranking.
+
+For a separately observed housing-program completion clock, see the
+[HUD voucher lease-up calendar envelope](../empirical/voucher_completion/README.md).
+Published timing checkpoints can bound overlap with a hypothetical
+unavailable window, not establish how many completions would be lost.

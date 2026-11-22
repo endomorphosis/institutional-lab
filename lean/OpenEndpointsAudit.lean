@@ -25,3 +25,5 @@ import OpenEndpoints
 #print axioms OpenEndpoints.executive_signal_threshold
 #print axioms OpenEndpoints.extra_willing_requires_spare_slot
 #print axioms OpenEndpoints.publication_matches_appointment
+#print axioms OpenEndpoints.covered_bin_overlap_iff
+#print axioms OpenEndpoints.mixed_bin_overlap_iff
