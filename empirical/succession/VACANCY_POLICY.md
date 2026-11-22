@@ -458,3 +458,40 @@ statement, not a result about real succession.
 
 Reproduce with `python3 -m validation.succession_match_bounds.assay`
 and check with `python3 -m validation.succession_match_bounds.independent_review`.
+
+### Keeping officeholder households out of the migration channel
+
+The [pre-specified ablation](../../validation/succession_incumbent_mobility/protocol.md)
+leaves ordinary households eligible to apply for exit but screens any
+application from a household containing a current incumbent. It is
+validation-only and does not split households. All other applicants
+keep the same queueing rule, fee and advantage/admission checks.
+The 16 held-out seeds, both selectors and both age laws are unchanged.
+
+| Age rule | Closed gap | Ordinary-open gap | Officeholder-household filter: rotation / priority ends | Filtered gap | Filtered household moves, rotation / priority |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Fixed cap | +41 | −7 | 196 / 167 | +29 | 291 / 272 |
+| Near cap | +32 | −14 | 189 / 173 | +16 | 312 / 301 |
+
+The gap is rotation minus priority. The aggregate open-exit reversal
+disappears in both filtered arms even though other households continue
+to move. No living incumbent departs under the filter. The resulting
+fewer ends under child priority are not universal: rotation has more
+ends in 12/16 fixed-cap pairs and 9/16 near-cap pairs, with 2 and 3 ties.
+There is no extinction and pooled final headcounts stay near the prior
+arms.
+
+This is not equivalent to just removing departure rows. In the
+fixed-cap open runs the death-only gap was +3, compared with +29
+in the filtered runs. In the near-cap open runs it was −10, compared
+with +16 after filtering. Thus both death gaps shift by 26 as realized
+paths change. This accounting does not pinpoint which household,
+population, or appointment spillovers produced that shift. Screened
+route attempts include routes that could have failed the ordinary
+checks and must not be read as foregone successful moves.
+
+This is a simulation channel diagnostic, not a recommendation to
+restrict mobility or an estimated effect on welfare. See the [receipt](../../validation/succession_incumbent_mobility/report.json)
+for each seed and the closed and open controls. Reproduce with
+`python3 -m validation.succession_incumbent_mobility.assay`; the separate
+independent review verifies the aggregation and eight raw replay worlds.
