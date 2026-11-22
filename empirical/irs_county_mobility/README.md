@@ -53,3 +53,32 @@ To replay from the two county CSVs (download links/hashes in the design):
 ```sh
 python -m empirical.irs_county_mobility.benchmark countyoutflow2223.csv countyinflow2223.csv
 ```
+
+## Result on the reserved 2023–2024 wave
+
+The development counts, panel, parser and scoring rule were
+[published first](https://github.com/endomorphosis/institutional-lab/commit/0e188ca229c1e73c77599b35220c2f635a96c4e4).
+The reserved CSVs were then read and scored with those rules unchanged. All
+six directed pairs and three diagonals again agree across both directional
+copies.
+
+| County | Published domestic arrivals | Published domestic departures | Same-county endpoints | Domestic net |
+|---|---:|---:|---:|---:|
+| Multnomah, OR | 27,763 | 28,287 | 332,318 | −524 |
+| Washington, OR | 18,357 | 18,978 | 242,891 | −621 |
+| Clark, WA | 14,535 | 12,985 | 208,764 | +1,550 |
+
+The frozen persistence baseline, which repeats each 2022–2023 conditional
+share, gives **0.22912 percentage points** mean absolute error across its 24
+shares, with the largest error **0.64562 points** (Multnomah outgoing same-county
+share). This is a point of comparison for a later observer, not validation of
+the simulator or evidence about the response to an institutional policy. The
+errors are linked by row normalization and shared records. Also, the metric
+includes the large same-county shares. An informative descriptive check for
+the topology: 44,839 of the 60,250 reported departures from the three counties
+went outside the panel (74.4%). A closed three-county model would miss that
+category, even if it fit the much larger same-county counts.
+
+[Exact report and file hashes](holdout.json).
+Reproduce from the two 2023–2024 county CSVs using
+`python -m empirical.irs_county_mobility.holdout countyoutflow2324.csv countyinflow2324.csv`.
