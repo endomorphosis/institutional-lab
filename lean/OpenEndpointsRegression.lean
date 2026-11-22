@@ -10,3 +10,11 @@ example : ∀ q0 q1 q2 : Int, 360605=q0+q1+q2 →
     41776 ≤ l1ThreePlusOutside 332318 4697 2702 20888 q0 q1 q2 0 := by
   intro q0 q1 q2 h
   exact closed_l1_floor 332318 4697 2702 20888 q0 q1 q2 (by decide) h
+
+-- Positive, zero, and negative score on either side of an exact tie.
+example : 0 < openPolicyScore 56 4 9 4 := by decide
+example : openPolicyScore 56 4 9 5 = 0 := by decide
+example : openPolicyScore 56 4 9 6 < 0 := by decide
+example : ∀ hi : Int, 6 ≤ hi → openPolicyScore 56 4 9 hi < 0 := by
+  intro hi h
+  exact open_policy_reform_persists 56 4 9 6 hi (by decide) h (by decide)

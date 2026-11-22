@@ -5,3 +5,6 @@ import OpenEndpoints
 #print axioms OpenEndpoints.every_gross_at_fixed_net
 #print axioms OpenEndpoints.closed_l1_floor
 #print axioms OpenEndpoints.closed_l1_sharp
+#print axioms OpenEndpoints.open_policy_score_strict_antitone
+#print axioms OpenEndpoints.open_policy_reform_persists
+#print axioms OpenEndpoints.open_policy_positive_at_zero_margin

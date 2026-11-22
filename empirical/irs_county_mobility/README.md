@@ -150,3 +150,70 @@ simulated filing units, their observation coverage, the annual duration and
 the outside state. The existing engine is not enriched with these assumptions
 merely by using this observer. The scoring routine returns arithmetic under
 that contract, not a model fit, prediction or causal validation.
+
+### Why matching both directions still does not identify owner incentives
+
+An opt-in [one-window assay](open_policy.py) completes the 2022–2023 development
+table with a single unobserved cell: `s`, the number of initially external
+matched returns whose next address is also external to the three-county panel.
+It is not a count of people who made no move. Every `s ≥ 0` reproduces **all**
+observed origin- and destination-conditional rows at baseline. The implied
+outside origin has mass `s + 47,869`; it is neither an unconstrained stream
+of new arrivals nor the total US population. This stylized completion excludes
+unmatched or disappearing tax records, births and deaths. The reserved wave
+was not used for the assay.
+
+Hold origin stocks fixed within each paired comparison. Let `k` scale the
+weights for every route into the focal county, including a focal stayer,
+and renormalize each origin row. Other destinations retain their relative
+odds. This specified one-window response introduces no new positive routes,
+preference estimates, moving frictions or capacity feedback. The same fixed
+response rule is used in every completion. The owner can choose reform,
+receiving one unit per final focal filing-unit equivalent, or extraction,
+receiving an illustrative **1.5%** more per final focal equivalent but making
+the focal destination less attractive. These are stipulated receipts, not
+dollar amounts, welfare or asset values; no fixed expenses, multi-window
+feedback or forecasts are included.
+
+For `k = 0.9`, the preferred policy really does reverse in the synthetic
+assay, **although the observed baseline and even the full policy-induced
+departure response of current focal residents are unchanged**:
+
+| Focal county | Extract minus reform, s = 0 | s = 47,869 | s = 478,690 | Finite switch (integer s) |
+|---|---:|---:|---:|---|
+| Multnomah, OR | +341.06 | −215.94 | −651.43 | Reform from 20,825 |
+| Washington, OR | +246.25 | +63.29 | −82.54 | Reform from 100,046 |
+| Clark, WA | +603.87 | +483.48 | +387.06 | Extract for every s ≥ 0 |
+
+The variation is the number of would-be newcomers choosing the focal
+county, not differences in incumbent flight. With **k = 0.5**, reform
+strictly dominates at the same premium in all three counties for every
+nonnegative finite `s`. Neither stimulus magnitude nor premium is an
+estimate. These are counterexamples to identifying the choice from the
+three-county table alone under this response family, not regime comparisons,
+observed choices, or evidence against all versions of exit discipline.
+
+If `a` is baseline exterior arrivals in the focal county, `b` the other
+inside destinations' exterior arrivals, and `I` the fixed contributions
+from inside origins after extraction, then its final focal mass is exactly
+
+```text
+I + k*a + k*(1-k)*a^2 / (s + b + k*a).
+```
+
+When `a > 0` and `0 < k < 1`, the last term falls strictly with `s`.
+The report includes the exact premium thresholds, the unattained endpoint
+limit and any finite continuous crossing before rounding to an integer
+reservoir. The [Lean audit](../../lean/OpenEndpoints.lean) covers the
+monotonicity of the cleared-denominator preference score for positive
+margin and the strictly positive zero-margin score. It does not formalize
+the CSV reconstruction or establish the applicability of the behavioral rule.
+
+[Exact ledgers and break-even frontiers](open_policy.json). Reproduce with
+`python -m empirical.irs_county_mobility.open_policy`. Check the retained
+exact fractions via an independently implemented odds calculation against
+the original development CSVs:
+
+```sh
+python -m empirical.irs_county_mobility.open_policy_review countyoutflow2223.csv countyinflow2223.csv
+```

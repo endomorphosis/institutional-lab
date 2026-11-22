@@ -53,4 +53,32 @@ theorem closed_l1_sharp (p0 p1 p2 pOutside : Int)
   · unfold l1ThreePlusOutside absInt
     omega
 
+/-- The strict incentive comparison after clearing a positive common denominator:
+    C/(s+offset) exceeds margin exactly when this score is positive.
+    C, offset and margin may be rational quantities scaled to integers. -/
+def openPolicyScore (C margin offset s : Int) : Int := C - margin * (s+offset)
+
+theorem open_policy_score_strict_antitone (C margin offset lo hi : Int)
+    (hm : 0 < margin) (hs : lo < hi) :
+    openPolicyScore C margin offset hi < openPolicyScore C margin offset lo := by
+  have h : margin*(lo+offset) < margin*(hi+offset) :=
+    Int.mul_lt_mul_of_pos_left (by omega) hm
+  unfold openPolicyScore
+  omega
+
+/-- The same strict reform preference cannot reverse as hidden exterior stayers rise. -/
+theorem open_policy_reform_persists (C margin offset lo hi : Int)
+    (hm : 0 < margin) (hs : lo ≤ hi)
+    (hlo : openPolicyScore C margin offset lo < 0) :
+    openPolicyScore C margin offset hi < 0 := by
+  have alternatives : lo < hi ∨ lo = hi := by omega
+  rcases alternatives with h | h
+  · exact Int.lt_trans (open_policy_score_strict_antitone C margin offset lo hi hm h) hlo
+  · simpa [h] using hlo
+
+/-- The limiting break-even premium still strictly favors extraction at all finite
+    denominators if the positive exterior term has not vanished. -/
+theorem open_policy_positive_at_zero_margin (C offset s : Int) (h : 0 < C) :
+    0 < openPolicyScore C 0 offset s := by simpa [openPolicyScore] using h
+
 end OpenEndpoints
