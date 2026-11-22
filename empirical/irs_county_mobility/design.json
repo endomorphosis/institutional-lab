@@ -1,0 +1,14 @@
+{
+  "schema": "institutional-lab/irs-county-endpoints-design/v1",
+  "panel": {"41051": "Multnomah County, OR", "41067": "Washington County, OR", "53011": "Clark County, WA"},
+  "development": "2022-2023",
+  "reserved": "2023-2024",
+  "measure": "N1 matched filing-unit endpoints; domestic published totals (97,000); no foreign or AGI inputs",
+  "coverage_rule": "Require all six internal edges, six domestic direction totals and both diagonal views from the published CSVs, without imputing missing or suppressed counts. Require equality of duplicated edges and diagonals.",
+  "county_outside_bucket": "Published domestic total minus the two named internal directed edges, separately for each direction",
+  "held_out_score": "Use development endpoint shares as a frozen persistence baseline. On the reserved wave, report absolute percentage-point error separately for each county's four outgoing conditional shares and four incoming conditional shares (same county, each of the other two counties, outside); macro-average all 24 cells with equal weight. Keep raw counts and origin/destination denominators, no retuning. These directions share records; do not treat their errors as independent.",
+  "sources_2022_2023": {
+    "outflow": {"url": "https://www.irs.gov/pub/irs-soi/countyoutflow2223.csv", "sha256": "364dba518f0db092515ccde03dda987815f6e54bcc8859640001e9185d4c106e"},
+    "inflow": {"url": "https://www.irs.gov/pub/irs-soi/countyinflow2223.csv", "sha256": "813ba2ef550c6a598a5121ccf98edcc79f61f1af69eb495bf44cd830b1586745"}
+  }
+}
