@@ -1,0 +1,17 @@
+{
+  "schema": "institutional-lab/native-diversion-exit-design/v1",
+  "seeds": [520, 521, 522, 523],
+  "environments": ["abundant", "constrained"],
+  "ticks": [1, 2, 3, 4, 5, 6, 7],
+  "audits": [false, true],
+  "request_and_exit_cells": [[false, false], [false, true], [true, false], [true, true]],
+  "focal_site": 0,
+  "protocol": [
+    "Use untouched full steps, the same fixed base configuration as the constructed panel except the assigned environment/audit/exit fields, and the ordinary three-site engine.",
+    "At tick-1 settlement only, either request no diversion or request one unit for the actually qualified executive at site 0. Restore no request immediately after settlement. Other sites always take the default action.",
+    "Never inject a synthetic observation, manually submit a request, choose a focal household, or replace or drop a seed. The native household queue and matching, liquidity and admission checks decide all moves. Exit-on is active at all seven ticks.",
+    "For each paired action, require equal pre-settlement state, RNG and observations. Record actual paid diversion and keep every cell even if the requested unit is not paid. Compare pre-motion audit-on and audit-off states, and check audit-rule negative controls without diversion.",
+    "Separate immediate settlement-before-audit-removal tick from ticks 2–7. Compare actual source departures, arrival flows, identities and gate effects, not raw applications as completed responses.",
+    "Keep initial people fixed for meal units and survival and distinguish source executive receipts from welfare. These are synthetic simulator counterfactuals, not estimates of human policy response or a controller optimum."
+  ]
+}

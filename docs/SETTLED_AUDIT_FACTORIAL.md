@@ -134,3 +134,53 @@ The [panel artifact](../validation/settled_resident_panel/report.json) keeps
 every setting and arm. `python -m validation.settled_resident_panel.independent_review`
 cross-checks 32 arms from four openings by reading raw premeal budgets and
 terminal states.
+
+## Automatic exit with native observations
+
+The [native phase design](../validation/native_diversion_exit/design.json)
+removes the constructed preference rows and explicit single-household request.
+On four new seeds (520–523) in each environment, the same native controller
+runs seven full steps. The only requested diversion is the first settlement,
+paid at site 0. When exit is enabled, every migration phase uses ordinary
+observed meals and stock change, the matched-class scoring rule, and actual
+admission and payment. Initial people stay in the welfare readout. All 64 cells
+are retained; all 32 assigned diversion requests paid exactly one unit. The
+no-request negative controls are identical across audit settings, and the
+retained onset checks match before settlement and before the audit can remove
+anyone.
+
+| Environment | Audit | Additional source departures, tick 1 | Additional arrivals, tick 1 | Additional source departures, ticks 1–7 | Additional arrivals, ticks 1–7 |
+|---|---|---:|---:|---:|---:|
+| Abundant | Off | −1 | +4 | +3 | +4 |
+| Abundant | On | −1 | +4 | −3 | −2 |
+| Constrained | Off | −1 | +4 | +4 | +3 |
+| Constrained | On | −1 | +4 | +2 | −1 |
+
+Values are request minus no request **with exit enabled**, summed across the
+four seeds per row. Each person crossing counts as a movement event; over seven
+ticks a person can move more than once. Both immediate departures and arrivals
+are needed: the first settlement induced no increase in source departures in
+any opening and admitted four additional arrivals per environment before audit
+removal. The net change is not a mere count of people fleeing. Over seven ticks,
+departures increase in some settings and decrease in others. Group averages,
+cash settlement, admission, audit and later institutional/demographic states
+can all transmit effects; the reported contrasts do not identify separate
+causal channels.
+
+With audit off, the undiscounted request increment in receipts to the original
+source executive is +1 in every closed-gate cell and +1 to +4 in the matched
+open-gate cells. With audit on and exit enabled it is −3, 0, −2 and +1 by seed
+in both environments. These are actual bank-to-person transfers; they are not a
+controller's expected payoff, owner profit, claim valuation, or total welfare.
+An optimizing choice or a response to other, especially more salient, policies
+would require a separate test. The two environments share seed values, and
+audit variants share initial states. The table is not statistical inference or
+new evidence about real jurisdictions.
+
+Reproduce with `python -m validation.native_diversion_exit.assay`.
+The [cell records](../validation/native_diversion_exit/report.json) include
+matched receipt hashes, rejected routes, actual origin/destination and IDs,
+movement expenses, meals, survival and executive cash by tick.
+`python -m validation.native_diversion_exit.independent_review` checks 32
+arms by reading physical locations before and after the native phase and
+separately totaling actual transfers.
