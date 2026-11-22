@@ -184,3 +184,37 @@ movement expenses, meals, survival and executive cash by tick.
 `python -m validation.native_diversion_exit.independent_review` checks 32
 arms by reading physical locations before and after the native phase and
 separately totaling actual transfers.
+
+### Why the first automatic response did not resemble flight
+
+An [onset-only crossed replay](../validation/diversion_signal_swap/protocol.md)
+separates the actual settlement state from the stock-change value supplied to
+the migration score. For the same eight openings, run actual no-diversion and
+diversion settlements under each of the two observed stock inputs. Meals,
+class labels, household queue, payment and admission stay native. Replacing
+the recorded stock observation never changes actual private or public balances.
+
+In every opening only one score input changed: the site-0 executive's
+observed stock change rose by one unit. The executive was classified as an
+executive and claimholder in all eight opening observations. A different
+movement occurred in six openings (three seed values in both environments).
+In all six, crossing the stock signal reproduced the **entire** factual
+movement change, including exact household/routes, under either physical
+settlement state. Holding the signal fixed while changing physical settlement
+never changed the first-phase flows in these openings. For seeds 521 and 522,
+one household was newly admitted to site 0 and another switched its
+destination from site 1 to site 0. In seed 523, the site-0 executive's
+departure did not occur. Seed 520 was unchanged.
+
+This isolates a feature of the simulator's matching rule: an executive's
+increased private stock can make a site look more attractive to the matching
+class, even when the extra unit is a public-to-private transfer. It does not
+show that admission or liquidity are generally irrelevant, or that real
+households value rulers' gain as a sign of the destination's appeal. Later
+effects, audit, and other measures of resident welfare are outside this
+first-phase diagnostic.
+
+Reproduce with `python -m validation.diversion_signal_swap.assay`.
+The [routes and balance receipts](../validation/diversion_signal_swap/report.json)
+are cross-checked in all 16 off-diagonal cells by a separate score adapter and
+direct inspection of actual household locations.
