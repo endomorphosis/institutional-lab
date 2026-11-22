@@ -237,3 +237,59 @@ theorem younger_survival_ge (rate : Nat → Nat)
       (ih (younger + 1) (older + 1) (by omega))
 
 end SuccessionMortality
+
+namespace SuccessionMatchBounds
+
+/-- Binary indicator summed over a finite list of hypothetical outcomes. -/
+def endCount : List Bool → Nat
+  | [] => 0
+  | a :: as => (if a then 1 else 0) + endCount as
+
+theorem endCount_le_length (xs : List Bool) : endCount xs ≤ xs.length := by
+  induction xs with
+  | nil => simp [endCount]
+  | cons a as ih =>
+    cases a <;> simp [endCount] <;> omega
+
+theorem endCount_append (xs ys : List Bool) :
+    endCount (xs ++ ys) = endCount xs + endCount ys := by
+  induction xs with
+  | nil => simp [endCount]
+  | cons a as ih => simp [endCount, ih, Nat.add_assoc]
+
+theorem endCount_replicate_true (k : Nat) :
+    endCount (List.replicate k true) = k := by
+  induction k with
+  | zero => rfl
+  | succ k ih => simp [List.replicate_succ, endCount, ih, Nat.add_comm]
+
+theorem endCount_replicate_false (k : Nat) :
+    endCount (List.replicate k false) = 0 := by
+  induction k with
+  | zero => rfl
+  | succ k ih => simp [List.replicate_succ, endCount, ih]
+
+/-- With the factual sum and observed alternative sum fixed, every integer
+between the end points is attained by some binary completion. This does not
+assert the existence of any in-engine alternative for unsupported rows. -/
+theorem contrast_iff (factual observed missing : Nat) (delta : Int) :
+    (∃ xs : List Bool, xs.length = missing ∧
+      delta = (factual : Int) - observed - endCount xs) ↔
+    (factual : Int) - observed - missing ≤ delta ∧
+      delta ≤ (factual : Int) - observed := by
+  constructor
+  · rintro ⟨xs, len, eq⟩
+    have h := endCount_le_length xs
+    omega
+  · rintro ⟨lo, hi⟩
+    let k := ((factual : Int) - observed - delta).toNat
+    have hk : (k : Int) = (factual : Int) - observed - delta := by
+      exact Int.toNat_of_nonneg (by omega)
+    have hm : k ≤ missing := by omega
+    refine ⟨List.replicate k true ++ List.replicate (missing - k) false, ?_, ?_⟩
+    · simp [List.length_append]
+      omega
+    · rw [endCount_append, endCount_replicate_true, endCount_replicate_false, Nat.add_zero]
+      omega
+
+end SuccessionMatchBounds

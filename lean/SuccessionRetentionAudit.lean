@@ -19,3 +19,8 @@ import SuccessionRetention
 #print axioms SuccessionMortality.remaining_deaths_unique
 #print axioms SuccessionMortality.interior_survivors_iff
 #print axioms SuccessionMortality.younger_survival_ge
+#print axioms SuccessionMatchBounds.contrast_iff
+#print axioms SuccessionMatchBounds.endCount_le_length
+#print axioms SuccessionMatchBounds.endCount_append
+#print axioms SuccessionMatchBounds.endCount_replicate_true
+#print axioms SuccessionMatchBounds.endCount_replicate_false

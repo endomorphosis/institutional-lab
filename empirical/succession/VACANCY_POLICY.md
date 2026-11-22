@@ -425,3 +425,36 @@ two cases, but it would not add common-support cases.
 Reproduce with `python3 -m validation.succession_open_age_match.assay`.
 The independent review replays all 16 exact rosters and both branches
 at the two supported openings without the vacancy observer.
+
+### What the unsupported age matches leave unknown
+
+The [binary completion audit](../../validation/succession_match_bounds/report.json)
+keeps the same 16 openings and the same eight-opening endpoint. It
+follows every selected child under ordinary priority, not just those
+with an exact-age non-child option. Five of the 16 appointed children
+lose office by opening +8 (four deaths and one living departure).
+Neither of the two supported pairs has an end in either branch.
+All five factual ends occur in unsupported rosters.
+
+There is no actual exact-age non-child decision in those 14 rosters.
+For a sensitivity calculation only, suppose a different, unspecified
+design supplied one binary alternative outcome for each of them.
+If their total number of ends were `k`, the full-panel mean
+priority-minus-alternative contrast would be `(5-k)/16`.
+Unrestricted binary completion gives the sharp grid from **−9/16
+to +5/16** in increments of 1/16, including zero. This is not a
+confidence interval, not a bound on the ordinary rotation effect,
+and not evidence that those unsupported nominations can be made.
+
+`SuccessionMatchBounds.contrast_iff` in Lean verifies both directions:
+for fixed factual and observed-alternative counts, any missing row
+contributes at most one end, and every integer between the bounds
+is realized by a list with the appropriate number of true entries.
+A regression example checks the actual counts. The independent
+review enumerates all 16,384 hypothetical binary assignments, checks
+the observed age-matched cases, and independently replays the factual
+endpoints with the engine opening observer. This proves a missing-data
+statement, not a result about real succession.
+
+Reproduce with `python3 -m validation.succession_match_bounds.assay`
+and check with `python3 -m validation.succession_match_bounds.independent_review`.

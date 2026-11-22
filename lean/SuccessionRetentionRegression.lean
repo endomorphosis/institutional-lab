@@ -64,3 +64,8 @@ example (n : Nat) :
 -- Monotonicity permits equality, not only strict advantage.
 example : SuccessionMortality.survivalWindow (fun _ => 99) 55 2 =
     SuccessionMortality.survivalWindow (fun _ => 99) 60 2 := by decide
+
+example (δ : Int) :
+    (∃ xs : List Bool, xs.length = 14 ∧
+      δ = 5 - Int.ofNat (SuccessionMatchBounds.endCount xs)) ↔ -9 ≤ δ ∧ δ ≤ 5 := by
+  simpa using SuccessionMatchBounds.contrast_iff 5 0 14 δ
