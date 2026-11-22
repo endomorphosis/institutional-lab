@@ -30,3 +30,5 @@ import OpenEndpoints
 #print axioms OpenEndpoints.capped_bin_overlap_iff
 #print axioms OpenEndpoints.outage_priority_two_windows
 #print axioms OpenEndpoints.whole_household_exit_reclassifies_food
+#print axioms OpenEndpoints.household_fees_balance
+#print axioms OpenEndpoints.funded_roundtrip_debits_both

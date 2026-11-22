@@ -293,4 +293,25 @@ theorem whole_household_exit_reclassifies_food
       (sink+feeFirst+feeSecond) + treasury := by
   omega
 
+/-- Any finite household balances across a boundary when each quoted
+    debit is funded. Each pair is (opening food, movement debit). -/
+theorem household_fees_balance (stocks : List (Nat × Nat))
+    (funded : ∀ x ∈ stocks, x.2 ≤ x.1) :
+    (stocks.map Prod.fst).sum =
+      (stocks.map (fun x => x.1 - x.2)).sum + (stocks.map Prod.snd).sum := by
+  induction stocks with
+  | nil => simp
+  | cons x xs ih =>
+    have hx : x.2 ≤ x.1 := funded x (by simp)
+    have hxs := ih (fun y hy => funded y (by simp [hy]))
+    simp only [List.map_cons, List.sum_cons]
+    omega
+
+/-- Between crossings this accounting model provides no new resources.
+    A funded return and exit therefore debit both fees, not just the net flow. -/
+theorem funded_roundtrip_debits_both (food outward inward : Nat)
+    (ho : outward ≤ food) (hi : inward ≤ food - outward) :
+    food - outward - inward + (outward + inward) = food := by
+  omega
+
 end OpenEndpoints

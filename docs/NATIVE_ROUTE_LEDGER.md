@@ -61,3 +61,6 @@ arithmetic. The Lean result does not certify the engine as a whole.
 python -m validation.native_route_ledger.assay
 python -m validation.native_route_ledger.independent_review
 ```
+
+See the separate [household boundary ledger](HOUSEHOLD_BOUNDARY_LEDGER.md)
+for an accounting-only exit/re-entry projection built on these distinctions.
