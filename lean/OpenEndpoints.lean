@@ -211,4 +211,22 @@ theorem extra_willing_requires_spare_slot (prior vacancies : Nat) :
       (if prior < vacancies then 1 else 0) := by
   split <;> omega
 
+/-- Count a single otherwise eligible outsider in one appointment window.
+    A score threshold and a usable appointment are separate gates. -/
+def bulletinAdmissions (score cutoff : Int) (slots : Nat) : Nat :=
+  if cutoff ≤ score then min 1 slots else 0
+
+/-- If a new bulletin crosses the cutoff, one release window can exchange
+    which of two equal appointment batches makes the same candidate admissible.
+    This is a one-candidate threshold statement, not a multi-window queue proof. -/
+theorem publication_matches_appointment (old fresh subsequent cutoff : Int) (slots : Nat)
+    (hOld : old < cutoff) (hNew : cutoff ≤ fresh) (hAfter : subsequent < cutoff) :
+    (bulletinAdmissions fresh cutoff slots, bulletinAdmissions subsequent cutoff slots)
+      = (min 1 slots, 0) ∧
+    (bulletinAdmissions old cutoff slots, bulletinAdmissions fresh cutoff slots)
+      = (0, min 1 slots) := by
+  have oldIneligible : ¬ cutoff ≤ old := by omega
+  have afterIneligible : ¬ cutoff ≤ subsequent := by omega
+  simp [bulletinAdmissions, hNew, oldIneligible, afterIneligible]
+
 end OpenEndpoints

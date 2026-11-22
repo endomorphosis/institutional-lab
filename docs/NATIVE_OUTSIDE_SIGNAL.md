@@ -52,3 +52,65 @@ Python simulation or identify any threshold in the real world.
 python -m validation.native_outside_signal.assay
 python -m validation.native_outside_signal.independent_review
 ```
+
+## Seven-window bulletin release and appointment timing
+
+The [timing assay](../validation/native_boundary_timing/assay.py) replays
+the same eight paired native starts with exit enabled and effective audit
+off, through all seven native decision windows. It copies opening-cohort
+role totals before native migration and checks the original committed
+routes, movement food costs, diversion, surviving identities, opening
+state digest, and endpoint RNG digest. The shadow applications never
+feed into a native route, budget, household, or institution.
+
+Each publication compares the two arms' **same-vintage** focal-site net
+stock totals, once including opening executives and once excluding them.
+Control offers are zero by definition. On a one-window lag, both arms
+get a common neutral bulletin at the opening; then each uses the
+preceding vintage only. No later observation can qualify an earlier
+applicant. If either arm lacks focal opening-cohort support, the offer
+is unavailable in both arms, not zero (15 of 56 paired vintages in
+this replay). No appointment is used on such a window, and an existing shadow application loses priority but can be
+resubmitted. Changing post-opening people, roles, and stocks are part of
+the descriptive later contrasts; they are not isolated direct effects of
+the original one-unit change. The matched control series is a synthetic
+benchmark, not information a real prospective entrant is assumed to have.
+
+The separate three-person shadow cohort uses fixed thresholds 0, 1 and 2
+and equal initial liquid holdings of two. Each accepted crossing costs
+one; no exit or repeat admission is allowed. Applicants still outside
+can resubmit when not waiting; pending applications retain priority
+until an offer is insufficient, unavailable, accepted, or expires at
+the end of window 7. Two appointment calendars offer equal totals:
+two permits in window 1 **or** window 2, and one in window 4. Unused
+appointments expire, rather than expanding permanent capacity. This
+models a stipulated processing calendar, not observed spare dwellings.
+
+Net additional shadow admissions from the requested arm versus control,
+summed across eight model pairs:
+
+| Signal | First appointment batch | Contemporary bulletin | One-window lag |
+| --- | --- | ---: | ---: |
+| All opening residents | Window 1 | +8 | +4 |
+| All opening residents | Window 2 | 0 | +12 |
+| Opening nonexecutives | Window 1 | 0 | +2 |
+| Opening nonexecutives | Window 2 | −4 | +2 |
+
+The opening batch illustrates the timing mechanism directly: the first
+aggregate bulletin adds eight admissions if released immediately and
+zero in that batch if delayed. Move the batch to window 2 and a delayed
+release adds eight admissions in that batch; with immediate release,
+the updated signal produces two fewer admissions than its control.
+The four window-4 admissions under the delayed, window-2 schedule
+come from later observed vintages, not the original score alone.
+Order effects and prior admissions can prevent addition of separately
+computed single-window responses.
+
+Lean checks the single-candidate threshold and appointment gate
+(`publication_matches_appointment`); a separate Python reviewer checks all
+128 shadow population trajectories and 112 native arm-windows against
+the retained traces. The assay identifies a possible interaction of
+information and permission to enter. It does not calibrate reporting
+lags, admission calendars, or applicant behavior with real data, and
+does not establish actual desirability, welfare, or an overall regime
+ranking.
