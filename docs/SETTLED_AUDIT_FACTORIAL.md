@@ -95,3 +95,42 @@ Reproduce: `python3 -m validation.settled_resident_exit.assay` and
 checks all eight timelines against raw premeal food budgets and person states.
 The [individual rows](../validation/settled_resident_exit/report.json) preserve
 site of origin, terminal location, living openings, meal amounts and values.
+
+## Prospective simulated-state panel
+
+The next [fixed design](../validation/settled_resident_panel/design.json)
+selected eight previously unused seeds (410–417) before running this assay
+in abundant and constrained environments. All 16 openings qualified. All
+128 trajectories (16 openings × two audit settings × four request/exit cells)
+had the designed positive first stages: one actual unit paid per request,
+and an accepted explicit move for one food unit in each open-gate cell.
+The design retains nonfulfillment rather than replacing households or states;
+a separate high-fee control confirms a rejected move is kept.
+
+| Environment | Paired gate contrasts | Total value rose | Total value fell | Total rose but somebody lost | Same survival count, different people |
+|---|---:|---:|---:|---:|---:|
+| Abundant | 32 | 17 | 15 | 17 | 7 |
+| Constrained | 32 | 17 | 15 | 17 | 12 |
+
+The signs and gain-with-loss counts agree at both declared discounts. An
+aggregate improvement with at least one resident losing recurs beyond the
+pilot, but the pilot's positive aggregate sign does not: every positive
+comparison had at least one loser and 30 of 64 comparisons had lower aggregate
+value. Four abundant and three constrained openings had a positive total
+in all four comparisons; three abundant and two constrained had a negative
+total in all four. This variation is lost if the four cells sharing an
+opening are treated as independent data points. Neither the seeds nor the
+openings represent a sample of real jurisdictions.
+
+The same one-shot move is permitted after settlement in both request levels,
+with constructed preference inputs. The panel measures counterfactual
+consequences of that move, **not** whether extraction triggers migration or
+whether an optimizing controller anticipates the outcomes. The audit and
+request interactions, executive receipts and resident distributions are
+reported separately. No general welfare ranking or empirical effect follows.
+
+Reproduce with `python -m validation.settled_resident_panel.assay`.
+The [panel artifact](../validation/settled_resident_panel/report.json) keeps
+every setting and arm. `python -m validation.settled_resident_panel.independent_review`
+cross-checks 32 arms from four openings by reading raw premeal budgets and
+terminal states.

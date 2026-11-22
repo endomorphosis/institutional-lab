@@ -17,13 +17,17 @@ class CaptureWorld(IntegratedSocietyWorld):
         return super()._tax_and_settle()
 
 
-def prepare():
-    w=CaptureWorld(seed=0,config=IntegratedConfig(**SETUP),regimes=REGIMES)
+class MissingOnsetActors(ArithmeticError):
+    """The declared opening executive or focal singleton does not exist."""
+
+
+def prepare(*, seed=0, environment='abundant'):
+    w=CaptureWorld(seed=seed,config=IntegratedConfig(**dict(SETUP, environment=environment)),regimes=REGIMES)
     w.step()
     base=w.onset;base.__class__=IntegratedSocietyWorld;base._integrated_in_step=False
     executive=base.executives[0]
     households=sorted(h for h in base.households(0) if len(h)==1 and h[0]!=executive)
-    if executive is None or not households:raise ArithmeticError('Protocol qualification failed')
+    if executive is None or not households:raise MissingOnsetActors('Protocol qualification failed')
     household=households[0];claim,role=base._migration_class(household[0])
     base.observations=[dict(tick=1,pid=household[0],group=site,claimholder=claim,executive=role,
         consumption=2,stock_change=change) for site,change in ((0,0),(1,4))]
@@ -39,9 +43,15 @@ def cash_summary(events,executive):
         original_executive_source_cash=sum(r['amount'] for r in source if r['destination']==f'person:{executive}'))
 
 
-def _evaluate(*, audit_effective, resident_records=None):
+def _evaluate(*, audit_effective, resident_records=None, prepared=None, require_first_stages=True):
     if type(audit_effective) is not bool:raise ValueError("audit_effective must be Boolean")
-    base,executive,household=prepare();arms=[]
+    if prepared is None:
+        base,executive,household=prepare()
+    else:
+        original,executive,household=prepared
+        base=deepcopy(original,{id(original.technology):original.technology})
+    settings=dict(SETUP, environment=base.config.environment)
+    arms=[]
     if resident_records is not None:
         resident_records['baseline'] = {p.pid: p.group for p in base.living()}
         resident_records['arms'] = []
@@ -82,10 +92,10 @@ def _evaluate(*, audit_effective, resident_records=None):
                 observation_sha256=_digest(w.observations),adapter_journal_sha256=_digest(w.adapter_ledger.report())))
     for offset in (0,2):
         if arms[offset]['after_settlement_sha256']!=arms[offset+1]['after_settlement_sha256']:raise ArithmeticError('Exit affected earlier settlement')
-        if arms[offset]['onset_settlement']['source_diversion']!=offset//2:raise ArithmeticError('Diversion first stage failed')
-        if arms[offset]['migration_result']['accepted'] or not arms[offset+1]['migration_result']['accepted']:raise ArithmeticError('Movement first stage failed')
+        if require_first_stages and arms[offset]['onset_settlement']['source_diversion']!=offset//2:raise ArithmeticError('Diversion first stage failed')
+        if arms[offset]['migration_result']['accepted'] or (require_first_stages and not arms[offset+1]['migration_result']['accepted']):raise ArithmeticError('Movement first stage failed')
     fields=tuple(arms[0]['total'])
-    return json.loads(json.dumps(dict(schema='institutional-lab/settled-diversion-exit/v1',settings=SETUP if audit_effective else dict(SETUP,audit_effective=False),
+    return json.loads(json.dumps(dict(schema='institutional-lab/settled-diversion-exit/v1',settings=settings if audit_effective else dict(settings,audit_effective=False),
         executive=executive,household=list(household),constructed_observations=base.observations,
         onset_governance_funded=[base.governance_funded(i) for i in (0,1)],common_initial_rng_sha256=_digest(_rng_states(base)),
         arms=arms,interaction={f:arms[3]['total'][f]-arms[1]['total'][f]-arms[2]['total'][f]+arms[0]['total'][f] for f in fields},
