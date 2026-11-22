@@ -22,3 +22,5 @@ import OpenEndpoints
 #print axioms OpenEndpoints.capped_levy_conserves
 #print axioms OpenEndpoints.priority_swap_gap_factor
 #print axioms OpenEndpoints.priority_tradeoff
+#print axioms OpenEndpoints.executive_signal_threshold
+#print axioms OpenEndpoints.extra_willing_requires_spare_slot

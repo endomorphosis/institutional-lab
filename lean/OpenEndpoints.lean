@@ -199,4 +199,16 @@ theorem priority_tradeoff (early late baseA baseB gainA gainB : Int)
   rw [priority_swap_gap_factor, priority_swap_gap_factor]
   exact ⟨Int.mul_pos (by omega) (by omega), Int.mul_pos (by omega) (by omega)⟩
 
+/-- If the nonexecutive aggregate is unchanged, a one-unit executive change
+    crosses exactly one integer willingness threshold. -/
+theorem executive_signal_threshold (peer old new cutoff : Int)
+    (he : new=old+1) :
+    (peer+old < cutoff ∧ cutoff ≤ peer+new) ↔ cutoff=peer+new := by omega
+
+/-- One extra willing person can change admissions only at spare capacity. -/
+theorem extra_willing_requires_spare_slot (prior vacancies : Nat) :
+    min (prior+1) vacancies - min prior vacancies =
+      (if prior < vacancies then 1 else 0) := by
+  split <;> omega
+
 end OpenEndpoints
