@@ -100,4 +100,27 @@ theorem origin_odds_cross_cap (C q m a stay d : Int)
   have h := Int.mul_le_mul_of_nonneg_left hs hq
   exact Int.mul_le_mul_of_nonneg_left (Int.add_le_add (Int.le_refl _) h) hc
 
+/-- Scale to integer comparisons after clearing positive denominators.
+    Gross room is the receipt advantage before applying exterior losses. -/
+def exposureScore (gross coveredLoss residualLoss coverage : Int) : Int :=
+  gross - residualLoss - coverage*coveredLoss
+
+theorem exposure_score_interval (gross lo hi loss residual coverage : Int)
+    (hc : 0 ≤ coverage) (hl : lo ≤ loss) (hh : loss ≤ hi) :
+    exposureScore gross hi residual coverage ≤ exposureScore gross loss residual coverage ∧
+    exposureScore gross loss residual coverage ≤ exposureScore gross lo residual coverage := by
+  have a := Int.mul_le_mul_of_nonneg_left hl hc
+  have b := Int.mul_le_mul_of_nonneg_left hh hc
+  unfold exposureScore
+  omega
+
+theorem exposure_strict_choice (gross lo hi loss residual coverage : Int)
+    (hc : 0 ≤ coverage) (hl : lo ≤ loss) (hh : loss ≤ hi) :
+    (0 < exposureScore gross hi residual coverage →
+      0 < exposureScore gross loss residual coverage) ∧
+    (exposureScore gross lo residual coverage < 0 →
+      exposureScore gross loss residual coverage < 0) := by
+  have h := exposure_score_interval gross lo hi loss residual coverage hc hl hh
+  omega
+
 end OpenEndpoints

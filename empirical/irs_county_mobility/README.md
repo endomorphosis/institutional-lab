@@ -284,3 +284,62 @@ To reproduce and independently check from both development CSVs:
 python -m empirical.irs_county_mobility.origin_bounds countyoutflow2223.csv countyinflow2223.csv
 python -m empirical.irs_county_mobility.origin_bounds_review countyoutflow2223.csv countyinflow2223.csv
 ```
+
+### How much of the outside market would have to respond?
+
+A second sensitivity separates having observed a route from knowing how
+many potential entrants would respond to extraction. It keeps the inside
+origins' shock, the premium and the observed baseline fixed. For each
+*resolved* origin, a stipulated share `c` of both its focal and nonfocal
+baseline mass is exposed to the odds shock. The rest of that row does not
+respond. This is **proportional exposure within each row**; it does not cover
+selective eligibility correlated with the destination. A different share is
+not inferred for each county. The unresolved exterior flow is represented
+only by an aggregate loss ratio `u` relative to the maximal `(1-k)` loss.
+No suppressed county-level route or identity is reconstructed.
+
+If `E` is the extract-minus-reform receipt difference with no exterior
+response, `g` is the extraction receipt multiplier, `[L,H]` bounds the
+resolved arrivals lost under full exposure, and `U` is the unresolved
+loss cap, then the new receipt difference is in
+
+```text
+[E - g*(c*H + u*U), E - g*(c*L + u*U)].
+```
+
+A strict sign for both endpoints certifies a choice. The exact coverage
+thresholds are `(E/g-u*U)/H` for guaranteed extraction strictly below, and
+`(E/g-u*U)/L` for guaranteed reform strictly above. Thresholds outside
+0–100% are not rounded back into the feasible interval. The [Lean
+lemmas](../../lean/OpenEndpoints.lean) cover the interval and strict sign
+implications after clearing denominators.
+
+At `k = 0.9` and a 1.5% premium:
+
+- **Multnomah:** if the unresolved flow does not respond, reform is
+  guaranteed above 82.85% resolved exposure; extraction below 82.43%.
+  With unresolved loss at 90% of its maximum, the reform cutoff falls
+  to 64.34%. At half exposure the model instead favors extraction.
+- **Washington, OR:** at full resolved exposure, the model favors
+  extraction when unresolved loss reaches 50% of its maximum (+50.60 to
+  +54.28), and reform when it reaches 90% (−81.47 to −77.79). Both are finite counterfactual response specifications with
+  the same public baseline, not just signs included in the older outer
+  interval. At that stronger unresolved response, reform requires more
+  than 92.53% resolved exposure to be guaranteed.
+- **Clark:** extraction remains strictly preferred throughout this
+  family, even at full exposure and the maximal unresolved loss.
+  At `k = 0.5` all three favor reform throughout.
+
+For the finite demonstrations the unresolved response can be realized
+by a hypothetical aggregate row with `a` baseline focal arrivals and
+nonfocal mass `k*a*u/(1-u)`. The stronger case uses `u=0.9`, not the
+infinite-row limiting case. This row illustrates a response; it is **not**
+a claim that either setup is a geographically feasible completion of
+every IRS record, nor that the modeled policy caused any observed move.
+The exposure parameters are unestimated. The previous held-out benchmark
+and native simulation remain unchanged.
+
+[Exact thresholds and scenario ledgers](exposure_frontier.json).
+Reproduce with `python -m empirical.irs_county_mobility.exposure_frontier`
+and run `python -m empirical.irs_county_mobility.exposure_frontier_review`
+for an independent receipt and response calculation.

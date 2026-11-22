@@ -10,3 +10,5 @@ import OpenEndpoints
 #print axioms OpenEndpoints.open_policy_positive_at_zero_margin
 #print axioms OpenEndpoints.origin_odds_correction_numerator
 #print axioms OpenEndpoints.origin_odds_cross_cap
+#print axioms OpenEndpoints.exposure_score_interval
+#print axioms OpenEndpoints.exposure_strict_choice
