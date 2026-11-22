@@ -182,4 +182,21 @@ theorem capped_levy_conserves (cash billed treasury : Nat) :
     (cash-min billed cash)+(treasury+min billed cash)=cash+treasury := by
   omega
 
+/-- Exchange the order of two entrants with distinct exposure durations.
+    This compares weighted bases or access scores, not tax rates or cash caps. -/
+def prioritySwapGap (early late a b : Int) : Int :=
+  early*a+late*b-(early*b+late*a)
+
+theorem priority_swap_gap_factor (early late a b : Int) :
+    prioritySwapGap early late a b = (early-late)*(a-b) := by
+  simp only [prioritySwapGap, Int.sub_mul, Int.mul_sub]
+  omega
+
+theorem priority_tradeoff (early late baseA baseB gainA gainB : Int)
+    (ht : late < early) (hb : baseB < baseA) (hg : gainA < gainB) :
+    0 < prioritySwapGap early late baseA baseB ∧
+    0 < prioritySwapGap early late gainB gainA := by
+  rw [priority_swap_gap_factor, priority_swap_gap_factor]
+  exact ⟨Int.mul_pos (by omega) (by omega), Int.mul_pos (by omega) (by omega)⟩
+
 end OpenEndpoints

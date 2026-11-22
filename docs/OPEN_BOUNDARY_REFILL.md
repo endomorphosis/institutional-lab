@@ -173,3 +173,57 @@ python -m validation.boundary_fiscal_mix.assay
 python -m validation.boundary_fiscal_mix.independent_review
 python -m unittest empirical.tests.test_boundary_levy
 ```
+
+## When the owner can choose the order of admission
+
+The [priority experiment](../validation/boundary_priority/assay.py) holds
+the outside pool fixed and lets the decision-maker choose the order of
+four synthetic applicants who apply at the start. All accept the same
+offer through window 3. There is one affordable exit and one immediate
+admission per extraction window. Exactly one applicant never enters.
+Reform stays full, so admits none. The only change *among extraction
+arms* is which outside person fills which vacancy; all 24 orders produce
+the same occupancy sequence (4, 4, 4) and gross flows (3 out, 3 in).
+
+Applicants' assessment bases are 48, 36, 16, and 8. Their respective
+stipulated gains from each window of access are 1, 2, 9, and 8. These
+are separate synthetic numbers, not income proxies for welfare. Cash
+settles by person using the previous ledger; no payer hits a cash cap
+in this fixture. The access score sums incremental applicant gains only,
+not incumbent welfare, transfer balances, or an empirical utility index.
+
+The selector maximizes actual model collections over all orders, subject
+to an optional minimum total access score **if it admits a slate**.
+The full reform site makes no admissions, so the constraint does not
+apply to it. A reform authority need not in reality be unable to expand
+capacity; the two modeled policy actions do not include expansion.
+
+| Minimum access score for a slate | Best extraction cash | Reform cash | Choice |
+|---|---:|---:|---|
+| No minimum | 118 | 96 | Extract |
+| 32 | 102 | 96 | Extract |
+| 37 | 98 | 96 | Extract |
+| 38 | 92 | 96 | Reform |
+| 41 | 88 | 96 | Reform |
+| 46 | No qualifying order | 96 | Reform only feasible |
+
+The maximum access score is 45. The strongest still strictly profitable
+extraction order has access 37. All 24 schedules and all 11 undominated
+orders are retained; the labels above only compare the declared owner
+objective. In this fixture, exit alone allows a cash-maximizing owner to
+prefer particular replacements. A constraint on the benefits delivered to
+arrivals reverses the incentive without a change in headcounts or total
+moves *across the extraction arms*. This is an existence example, not a
+housing selection rule or empirical conclusion about institutions.
+
+[Lean](../lean/OpenEndpoints.lean) proves the ordering effect in the
+linear, uncapped case: swapping which of two applicants spends more
+windows inside changes the weighted base by the duration difference times
+the base difference. If gains rank opposite bases, the same swap improves
+the fiscal contribution while reducing the weighted access gain. The
+enumerated alternatives and exact numerical threshold are checked by a
+separate calculation, not claimed as a fully modeled policy equilibrium.
+
+[Exact report](../validation/boundary_priority/report.json). Reproduce with
+`python -m validation.boundary_priority.assay` and verify with
+`python -m validation.boundary_priority.independent_review`.

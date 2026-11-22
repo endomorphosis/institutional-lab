@@ -20,3 +20,5 @@ import OpenEndpoints
 #print axioms OpenEndpoints.weighted_levy_extract_iff
 #print axioms OpenEndpoints.weighted_levy_uniform_entrant_iff
 #print axioms OpenEndpoints.capped_levy_conserves
+#print axioms OpenEndpoints.priority_swap_gap_factor
+#print axioms OpenEndpoints.priority_tradeoff
