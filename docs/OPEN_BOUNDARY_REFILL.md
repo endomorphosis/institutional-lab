@@ -122,3 +122,54 @@ python -m validation.boundary_waitlist.assay
 python -m validation.boundary_waitlist.independent_review
 python -m unittest empirical.tests.test_boundary_waitlist
 ```
+
+## Same movement paths, different contribution bases
+
+The [cash-limited levy](../institutional_lab/boundary_levy.py) is a second,
+independent accounting layer. It assesses residents by closing location and
+their stipulated individual base, and moves up to the amount owed from
+that person's finite fiscal account to the named jurisdiction. Unpaid
+amounts are logged and do not accumulate as arrears. Balances and
+collections conserve cash exactly. A crossing fee uses the separate
+pre-existing transport wallet. No fiscal funds are created by assessment,
+no receipts are charged outside, and there is no equilibrium response of
+the route or the tax base to the fiscal ledger.
+
+The exact simulation uses the immediate-refill pattern above. All
+incumbents have base 40. Extraction collects one quarter of base;
+reform one fifth. Fiscal accounts start at 32 each, which is enough
+to pay all assessed levies in these three windows. The same identities
+leave and enter at the same times under extraction in both cases. A
+permutation swaps two bases of 40 and two of 20 among four initially
+outside people. Only the first two apply, so neither the initial
+distribution nor any movement count reveals which base is recruited.
+
+| Entrant base | Reform cash, three windows | Extract cash, three windows | Extract minus reform |
+|---|---:|---:|---:|
+| 40 each | 96 | 110 | +14 |
+| 20 each | 96 | 85 | −11 |
+
+This is a sign reversal in **collected fiscal cash**, not a claim about
+profit, welfare, productivity, market income or preferences. In this slice
+the modeled policy selector compares collections at equal nonmodeled costs.
+The extraction occupancy path remains 4, 4, 3. At these rates, when cash
+caps do not bind, [Lean](../lean/OpenEndpoints.lean) verifies the
+break-even: with incumbent base `I` and entrant bases `A,B` in order, extraction
+strictly raises collections iff `5*(3*A+2*B) > 18*I`. With equal entrant bases
+this means strictly above 72% of incumbent base. The first entrant matters
+more because they pay in one additional window. If liquidity caps bind,
+use the transfer ledger, not this threshold. Lean also verifies the
+scaled integer cash-cap conservation identity, not the Python execution.
+
+This provides a reason to distinguish filing-unit flows from aggregate
+fiscal composition. It is not a mapping from IRS AGI to taxable base,
+actual collections, or individual income. Transport and tax accounts are
+separate by assumption, not a claim about budgets outside the model.
+
+[Exact trace](../validation/boundary_fiscal_mix/report.json). Replay and audit:
+
+```sh
+python -m validation.boundary_fiscal_mix.assay
+python -m validation.boundary_fiscal_mix.independent_review
+python -m unittest empirical.tests.test_boundary_levy
+```

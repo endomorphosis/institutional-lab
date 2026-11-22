@@ -17,3 +17,6 @@ import OpenEndpoints
 #print axioms OpenEndpoints.no_immediate_refill_at_full_site
 #print axioms OpenEndpoints.waitlist_changes_sign
 #print axioms OpenEndpoints.delayed_waitlist_break_even
+#print axioms OpenEndpoints.weighted_levy_extract_iff
+#print axioms OpenEndpoints.weighted_levy_uniform_entrant_iff
+#print axioms OpenEndpoints.capped_levy_conserves

@@ -1,0 +1,1211 @@
+{
+  "arms": {
+    "equal_entrant_base": {
+      "extract": {
+        "bases": {
+          "a1": 40,
+          "a2": 40,
+          "b1": 40,
+          "b2": 40,
+          "e1": 40,
+          "e2": 40,
+          "e3": 20,
+          "e4": 20,
+          "r1": 40,
+          "r2": 40,
+          "r3": 40,
+          "r4": 40
+        },
+        "collections": {
+          "focal": "110",
+          "neighbor_a": "0",
+          "neighbor_b": "0"
+        },
+        "extract": true,
+        "flow": [
+          {
+            "journal": [
+              {
+                "due": "0",
+                "paid": "0",
+                "person": "a1",
+                "recipient": "neighbor_a",
+                "unpaid": "0"
+              },
+              {
+                "due": "0",
+                "paid": "0",
+                "person": "a2",
+                "recipient": "neighbor_a",
+                "unpaid": "0"
+              },
+              {
+                "due": "0",
+                "paid": "0",
+                "person": "b1",
+                "recipient": "neighbor_b",
+                "unpaid": "0"
+              },
+              {
+                "due": "0",
+                "paid": "0",
+                "person": "b2",
+                "recipient": "neighbor_b",
+                "unpaid": "0"
+              },
+              {
+                "due": "10",
+                "paid": "10",
+                "person": "e1",
+                "recipient": "focal",
+                "unpaid": "0"
+              },
+              {
+                "due": "10",
+                "paid": "10",
+                "person": "r2",
+                "recipient": "focal",
+                "unpaid": "0"
+              },
+              {
+                "due": "10",
+                "paid": "10",
+                "person": "r3",
+                "recipient": "focal",
+                "unpaid": "0"
+              },
+              {
+                "due": "10",
+                "paid": "10",
+                "person": "r4",
+                "recipient": "focal",
+                "unpaid": "0"
+              }
+            ],
+            "locations": {
+              "a1": "neighbor_a",
+              "a2": "neighbor_a",
+              "b1": "neighbor_b",
+              "b2": "neighbor_b",
+              "e1": "focal",
+              "e2": "outside",
+              "e3": "outside",
+              "e4": "outside",
+              "r1": "outside",
+              "r2": "focal",
+              "r3": "focal",
+              "r4": "focal"
+            },
+            "moves": [
+              {
+                "cost": 1,
+                "destination": "outside",
+                "id": "r1",
+                "origin": "focal",
+                "result": "exit"
+              },
+              {
+                "cost": 1,
+                "destination": "focal",
+                "id": "e1",
+                "origin": "outside",
+                "result": "admitted"
+              }
+            ],
+            "net_collected": "40",
+            "transport_spending": 2
+          },
+          {
+            "journal": [
+              {
+                "due": "0",
+                "paid": "0",
+                "person": "a1",
+                "recipient": "neighbor_a",
+                "unpaid": "0"
+              },
+              {
+                "due": "0",
+                "paid": "0",
+                "person": "a2",
+                "recipient": "neighbor_a",
+                "unpaid": "0"
+              },
+              {
+                "due": "0",
+                "paid": "0",
+                "person": "b1",
+                "recipient": "neighbor_b",
+                "unpaid": "0"
+              },
+              {
+                "due": "0",
+                "paid": "0",
+                "person": "b2",
+                "recipient": "neighbor_b",
+                "unpaid": "0"
+              },
+              {
+                "due": "10",
+                "paid": "10",
+                "person": "e1",
+                "recipient": "focal",
+                "unpaid": "0"
+              },
+              {
+                "due": "10",
+                "paid": "10",
+                "person": "e2",
+                "recipient": "focal",
+                "unpaid": "0"
+              },
+              {
+                "due": "10",
+                "paid": "10",
+                "person": "r3",
+                "recipient": "focal",
+                "unpaid": "0"
+              },
+              {
+                "due": "10",
+                "paid": "10",
+                "person": "r4",
+                "recipient": "focal",
+                "unpaid": "0"
+              }
+            ],
+            "locations": {
+              "a1": "neighbor_a",
+              "a2": "neighbor_a",
+              "b1": "neighbor_b",
+              "b2": "neighbor_b",
+              "e1": "focal",
+              "e2": "focal",
+              "e3": "outside",
+              "e4": "outside",
+              "r1": "outside",
+              "r2": "outside",
+              "r3": "focal",
+              "r4": "focal"
+            },
+            "moves": [
+              {
+                "cost": 1,
+                "destination": "outside",
+                "id": "r2",
+                "origin": "focal",
+                "result": "exit"
+              },
+              {
+                "cost": 1,
+                "destination": "focal",
+                "id": "e2",
+                "origin": "outside",
+                "result": "admitted"
+              }
+            ],
+            "net_collected": "40",
+            "transport_spending": 4
+          },
+          {
+            "journal": [
+              {
+                "due": "0",
+                "paid": "0",
+                "person": "a1",
+                "recipient": "neighbor_a",
+                "unpaid": "0"
+              },
+              {
+                "due": "0",
+                "paid": "0",
+                "person": "a2",
+                "recipient": "neighbor_a",
+                "unpaid": "0"
+              },
+              {
+                "due": "0",
+                "paid": "0",
+                "person": "b1",
+                "recipient": "neighbor_b",
+                "unpaid": "0"
+              },
+              {
+                "due": "0",
+                "paid": "0",
+                "person": "b2",
+                "recipient": "neighbor_b",
+                "unpaid": "0"
+              },
+              {
+                "due": "10",
+                "paid": "10",
+                "person": "e1",
+                "recipient": "focal",
+                "unpaid": "0"
+              },
+              {
+                "due": "10",
+                "paid": "10",
+                "person": "e2",
+                "recipient": "focal",
+                "unpaid": "0"
+              },
+              {
+                "due": "10",
+                "paid": "10",
+                "person": "r4",
+                "recipient": "focal",
+                "unpaid": "0"
+              }
+            ],
+            "locations": {
+              "a1": "neighbor_a",
+              "a2": "neighbor_a",
+              "b1": "neighbor_b",
+              "b2": "neighbor_b",
+              "e1": "focal",
+              "e2": "focal",
+              "e3": "outside",
+              "e4": "outside",
+              "r1": "outside",
+              "r2": "outside",
+              "r3": "outside",
+              "r4": "focal"
+            },
+            "moves": [
+              {
+                "cost": 1,
+                "destination": "outside",
+                "id": "r3",
+                "origin": "focal",
+                "result": "exit"
+              }
+            ],
+            "net_collected": "30",
+            "transport_spending": 5
+          }
+        ],
+        "rates": {
+          "focal": "1/4",
+          "neighbor_a": "0",
+          "neighbor_b": "0"
+        },
+        "remaining_fiscal_cash": {
+          "a1": "32",
+          "a2": "32",
+          "b1": "32",
+          "b2": "32",
+          "e1": "2",
+          "e2": "12",
+          "e3": 32,
+          "e4": 32,
+          "r1": 32,
+          "r2": "22",
+          "r3": "12",
+          "r4": "2"
+        }
+      },
+      "reform": {
+        "bases": {
+          "a1": 40,
+          "a2": 40,
+          "b1": 40,
+          "b2": 40,
+          "e1": 40,
+          "e2": 40,
+          "e3": 20,
+          "e4": 20,
+          "r1": 40,
+          "r2": 40,
+          "r3": 40,
+          "r4": 40
+        },
+        "collections": {
+          "focal": "96",
+          "neighbor_a": "0",
+          "neighbor_b": "0"
+        },
+        "extract": false,
+        "flow": [
+          {
+            "journal": [
+              {
+                "due": "0",
+                "paid": "0",
+                "person": "a1",
+                "recipient": "neighbor_a",
+                "unpaid": "0"
+              },
+              {
+                "due": "0",
+                "paid": "0",
+                "person": "a2",
+                "recipient": "neighbor_a",
+                "unpaid": "0"
+              },
+              {
+                "due": "0",
+                "paid": "0",
+                "person": "b1",
+                "recipient": "neighbor_b",
+                "unpaid": "0"
+              },
+              {
+                "due": "0",
+                "paid": "0",
+                "person": "b2",
+                "recipient": "neighbor_b",
+                "unpaid": "0"
+              },
+              {
+                "due": "8",
+                "paid": "8",
+                "person": "r1",
+                "recipient": "focal",
+                "unpaid": "0"
+              },
+              {
+                "due": "8",
+                "paid": "8",
+                "person": "r2",
+                "recipient": "focal",
+                "unpaid": "0"
+              },
+              {
+                "due": "8",
+                "paid": "8",
+                "person": "r3",
+                "recipient": "focal",
+                "unpaid": "0"
+              },
+              {
+                "due": "8",
+                "paid": "8",
+                "person": "r4",
+                "recipient": "focal",
+                "unpaid": "0"
+              }
+            ],
+            "locations": {
+              "a1": "neighbor_a",
+              "a2": "neighbor_a",
+              "b1": "neighbor_b",
+              "b2": "neighbor_b",
+              "e1": "outside",
+              "e2": "outside",
+              "e3": "outside",
+              "e4": "outside",
+              "r1": "focal",
+              "r2": "focal",
+              "r3": "focal",
+              "r4": "focal"
+            },
+            "moves": [
+              {
+                "cost": 0,
+                "destination": "focal",
+                "id": "e1",
+                "origin": "outside",
+                "result": "capacity"
+              }
+            ],
+            "net_collected": "32",
+            "transport_spending": 0
+          },
+          {
+            "journal": [
+              {
+                "due": "0",
+                "paid": "0",
+                "person": "a1",
+                "recipient": "neighbor_a",
+                "unpaid": "0"
+              },
+              {
+                "due": "0",
+                "paid": "0",
+                "person": "a2",
+                "recipient": "neighbor_a",
+                "unpaid": "0"
+              },
+              {
+                "due": "0",
+                "paid": "0",
+                "person": "b1",
+                "recipient": "neighbor_b",
+                "unpaid": "0"
+              },
+              {
+                "due": "0",
+                "paid": "0",
+                "person": "b2",
+                "recipient": "neighbor_b",
+                "unpaid": "0"
+              },
+              {
+                "due": "8",
+                "paid": "8",
+                "person": "r1",
+                "recipient": "focal",
+                "unpaid": "0"
+              },
+              {
+                "due": "8",
+                "paid": "8",
+                "person": "r2",
+                "recipient": "focal",
+                "unpaid": "0"
+              },
+              {
+                "due": "8",
+                "paid": "8",
+                "person": "r3",
+                "recipient": "focal",
+                "unpaid": "0"
+              },
+              {
+                "due": "8",
+                "paid": "8",
+                "person": "r4",
+                "recipient": "focal",
+                "unpaid": "0"
+              }
+            ],
+            "locations": {
+              "a1": "neighbor_a",
+              "a2": "neighbor_a",
+              "b1": "neighbor_b",
+              "b2": "neighbor_b",
+              "e1": "outside",
+              "e2": "outside",
+              "e3": "outside",
+              "e4": "outside",
+              "r1": "focal",
+              "r2": "focal",
+              "r3": "focal",
+              "r4": "focal"
+            },
+            "moves": [
+              {
+                "cost": 0,
+                "destination": "focal",
+                "id": "e2",
+                "origin": "outside",
+                "result": "capacity"
+              }
+            ],
+            "net_collected": "32",
+            "transport_spending": 0
+          },
+          {
+            "journal": [
+              {
+                "due": "0",
+                "paid": "0",
+                "person": "a1",
+                "recipient": "neighbor_a",
+                "unpaid": "0"
+              },
+              {
+                "due": "0",
+                "paid": "0",
+                "person": "a2",
+                "recipient": "neighbor_a",
+                "unpaid": "0"
+              },
+              {
+                "due": "0",
+                "paid": "0",
+                "person": "b1",
+                "recipient": "neighbor_b",
+                "unpaid": "0"
+              },
+              {
+                "due": "0",
+                "paid": "0",
+                "person": "b2",
+                "recipient": "neighbor_b",
+                "unpaid": "0"
+              },
+              {
+                "due": "8",
+                "paid": "8",
+                "person": "r1",
+                "recipient": "focal",
+                "unpaid": "0"
+              },
+              {
+                "due": "8",
+                "paid": "8",
+                "person": "r2",
+                "recipient": "focal",
+                "unpaid": "0"
+              },
+              {
+                "due": "8",
+                "paid": "8",
+                "person": "r3",
+                "recipient": "focal",
+                "unpaid": "0"
+              },
+              {
+                "due": "8",
+                "paid": "8",
+                "person": "r4",
+                "recipient": "focal",
+                "unpaid": "0"
+              }
+            ],
+            "locations": {
+              "a1": "neighbor_a",
+              "a2": "neighbor_a",
+              "b1": "neighbor_b",
+              "b2": "neighbor_b",
+              "e1": "outside",
+              "e2": "outside",
+              "e3": "outside",
+              "e4": "outside",
+              "r1": "focal",
+              "r2": "focal",
+              "r3": "focal",
+              "r4": "focal"
+            },
+            "moves": [],
+            "net_collected": "32",
+            "transport_spending": 0
+          }
+        ],
+        "rates": {
+          "focal": "1/5",
+          "neighbor_a": "0",
+          "neighbor_b": "0"
+        },
+        "remaining_fiscal_cash": {
+          "a1": "32",
+          "a2": "32",
+          "b1": "32",
+          "b2": "32",
+          "e1": 32,
+          "e2": 32,
+          "e3": 32,
+          "e4": 32,
+          "r1": "8",
+          "r2": "8",
+          "r3": "8",
+          "r4": "8"
+        }
+      }
+    },
+    "lower_entrant_base": {
+      "extract": {
+        "bases": {
+          "a1": 40,
+          "a2": 40,
+          "b1": 40,
+          "b2": 40,
+          "e1": 20,
+          "e2": 20,
+          "e3": 40,
+          "e4": 40,
+          "r1": 40,
+          "r2": 40,
+          "r3": 40,
+          "r4": 40
+        },
+        "collections": {
+          "focal": "85",
+          "neighbor_a": "0",
+          "neighbor_b": "0"
+        },
+        "extract": true,
+        "flow": [
+          {
+            "journal": [
+              {
+                "due": "0",
+                "paid": "0",
+                "person": "a1",
+                "recipient": "neighbor_a",
+                "unpaid": "0"
+              },
+              {
+                "due": "0",
+                "paid": "0",
+                "person": "a2",
+                "recipient": "neighbor_a",
+                "unpaid": "0"
+              },
+              {
+                "due": "0",
+                "paid": "0",
+                "person": "b1",
+                "recipient": "neighbor_b",
+                "unpaid": "0"
+              },
+              {
+                "due": "0",
+                "paid": "0",
+                "person": "b2",
+                "recipient": "neighbor_b",
+                "unpaid": "0"
+              },
+              {
+                "due": "5",
+                "paid": "5",
+                "person": "e1",
+                "recipient": "focal",
+                "unpaid": "0"
+              },
+              {
+                "due": "10",
+                "paid": "10",
+                "person": "r2",
+                "recipient": "focal",
+                "unpaid": "0"
+              },
+              {
+                "due": "10",
+                "paid": "10",
+                "person": "r3",
+                "recipient": "focal",
+                "unpaid": "0"
+              },
+              {
+                "due": "10",
+                "paid": "10",
+                "person": "r4",
+                "recipient": "focal",
+                "unpaid": "0"
+              }
+            ],
+            "locations": {
+              "a1": "neighbor_a",
+              "a2": "neighbor_a",
+              "b1": "neighbor_b",
+              "b2": "neighbor_b",
+              "e1": "focal",
+              "e2": "outside",
+              "e3": "outside",
+              "e4": "outside",
+              "r1": "outside",
+              "r2": "focal",
+              "r3": "focal",
+              "r4": "focal"
+            },
+            "moves": [
+              {
+                "cost": 1,
+                "destination": "outside",
+                "id": "r1",
+                "origin": "focal",
+                "result": "exit"
+              },
+              {
+                "cost": 1,
+                "destination": "focal",
+                "id": "e1",
+                "origin": "outside",
+                "result": "admitted"
+              }
+            ],
+            "net_collected": "35",
+            "transport_spending": 2
+          },
+          {
+            "journal": [
+              {
+                "due": "0",
+                "paid": "0",
+                "person": "a1",
+                "recipient": "neighbor_a",
+                "unpaid": "0"
+              },
+              {
+                "due": "0",
+                "paid": "0",
+                "person": "a2",
+                "recipient": "neighbor_a",
+                "unpaid": "0"
+              },
+              {
+                "due": "0",
+                "paid": "0",
+                "person": "b1",
+                "recipient": "neighbor_b",
+                "unpaid": "0"
+              },
+              {
+                "due": "0",
+                "paid": "0",
+                "person": "b2",
+                "recipient": "neighbor_b",
+                "unpaid": "0"
+              },
+              {
+                "due": "5",
+                "paid": "5",
+                "person": "e1",
+                "recipient": "focal",
+                "unpaid": "0"
+              },
+              {
+                "due": "5",
+                "paid": "5",
+                "person": "e2",
+                "recipient": "focal",
+                "unpaid": "0"
+              },
+              {
+                "due": "10",
+                "paid": "10",
+                "person": "r3",
+                "recipient": "focal",
+                "unpaid": "0"
+              },
+              {
+                "due": "10",
+                "paid": "10",
+                "person": "r4",
+                "recipient": "focal",
+                "unpaid": "0"
+              }
+            ],
+            "locations": {
+              "a1": "neighbor_a",
+              "a2": "neighbor_a",
+              "b1": "neighbor_b",
+              "b2": "neighbor_b",
+              "e1": "focal",
+              "e2": "focal",
+              "e3": "outside",
+              "e4": "outside",
+              "r1": "outside",
+              "r2": "outside",
+              "r3": "focal",
+              "r4": "focal"
+            },
+            "moves": [
+              {
+                "cost": 1,
+                "destination": "outside",
+                "id": "r2",
+                "origin": "focal",
+                "result": "exit"
+              },
+              {
+                "cost": 1,
+                "destination": "focal",
+                "id": "e2",
+                "origin": "outside",
+                "result": "admitted"
+              }
+            ],
+            "net_collected": "30",
+            "transport_spending": 4
+          },
+          {
+            "journal": [
+              {
+                "due": "0",
+                "paid": "0",
+                "person": "a1",
+                "recipient": "neighbor_a",
+                "unpaid": "0"
+              },
+              {
+                "due": "0",
+                "paid": "0",
+                "person": "a2",
+                "recipient": "neighbor_a",
+                "unpaid": "0"
+              },
+              {
+                "due": "0",
+                "paid": "0",
+                "person": "b1",
+                "recipient": "neighbor_b",
+                "unpaid": "0"
+              },
+              {
+                "due": "0",
+                "paid": "0",
+                "person": "b2",
+                "recipient": "neighbor_b",
+                "unpaid": "0"
+              },
+              {
+                "due": "5",
+                "paid": "5",
+                "person": "e1",
+                "recipient": "focal",
+                "unpaid": "0"
+              },
+              {
+                "due": "5",
+                "paid": "5",
+                "person": "e2",
+                "recipient": "focal",
+                "unpaid": "0"
+              },
+              {
+                "due": "10",
+                "paid": "10",
+                "person": "r4",
+                "recipient": "focal",
+                "unpaid": "0"
+              }
+            ],
+            "locations": {
+              "a1": "neighbor_a",
+              "a2": "neighbor_a",
+              "b1": "neighbor_b",
+              "b2": "neighbor_b",
+              "e1": "focal",
+              "e2": "focal",
+              "e3": "outside",
+              "e4": "outside",
+              "r1": "outside",
+              "r2": "outside",
+              "r3": "outside",
+              "r4": "focal"
+            },
+            "moves": [
+              {
+                "cost": 1,
+                "destination": "outside",
+                "id": "r3",
+                "origin": "focal",
+                "result": "exit"
+              }
+            ],
+            "net_collected": "20",
+            "transport_spending": 5
+          }
+        ],
+        "rates": {
+          "focal": "1/4",
+          "neighbor_a": "0",
+          "neighbor_b": "0"
+        },
+        "remaining_fiscal_cash": {
+          "a1": "32",
+          "a2": "32",
+          "b1": "32",
+          "b2": "32",
+          "e1": "17",
+          "e2": "22",
+          "e3": 32,
+          "e4": 32,
+          "r1": 32,
+          "r2": "22",
+          "r3": "12",
+          "r4": "2"
+        }
+      },
+      "reform": {
+        "bases": {
+          "a1": 40,
+          "a2": 40,
+          "b1": 40,
+          "b2": 40,
+          "e1": 20,
+          "e2": 20,
+          "e3": 40,
+          "e4": 40,
+          "r1": 40,
+          "r2": 40,
+          "r3": 40,
+          "r4": 40
+        },
+        "collections": {
+          "focal": "96",
+          "neighbor_a": "0",
+          "neighbor_b": "0"
+        },
+        "extract": false,
+        "flow": [
+          {
+            "journal": [
+              {
+                "due": "0",
+                "paid": "0",
+                "person": "a1",
+                "recipient": "neighbor_a",
+                "unpaid": "0"
+              },
+              {
+                "due": "0",
+                "paid": "0",
+                "person": "a2",
+                "recipient": "neighbor_a",
+                "unpaid": "0"
+              },
+              {
+                "due": "0",
+                "paid": "0",
+                "person": "b1",
+                "recipient": "neighbor_b",
+                "unpaid": "0"
+              },
+              {
+                "due": "0",
+                "paid": "0",
+                "person": "b2",
+                "recipient": "neighbor_b",
+                "unpaid": "0"
+              },
+              {
+                "due": "8",
+                "paid": "8",
+                "person": "r1",
+                "recipient": "focal",
+                "unpaid": "0"
+              },
+              {
+                "due": "8",
+                "paid": "8",
+                "person": "r2",
+                "recipient": "focal",
+                "unpaid": "0"
+              },
+              {
+                "due": "8",
+                "paid": "8",
+                "person": "r3",
+                "recipient": "focal",
+                "unpaid": "0"
+              },
+              {
+                "due": "8",
+                "paid": "8",
+                "person": "r4",
+                "recipient": "focal",
+                "unpaid": "0"
+              }
+            ],
+            "locations": {
+              "a1": "neighbor_a",
+              "a2": "neighbor_a",
+              "b1": "neighbor_b",
+              "b2": "neighbor_b",
+              "e1": "outside",
+              "e2": "outside",
+              "e3": "outside",
+              "e4": "outside",
+              "r1": "focal",
+              "r2": "focal",
+              "r3": "focal",
+              "r4": "focal"
+            },
+            "moves": [
+              {
+                "cost": 0,
+                "destination": "focal",
+                "id": "e1",
+                "origin": "outside",
+                "result": "capacity"
+              }
+            ],
+            "net_collected": "32",
+            "transport_spending": 0
+          },
+          {
+            "journal": [
+              {
+                "due": "0",
+                "paid": "0",
+                "person": "a1",
+                "recipient": "neighbor_a",
+                "unpaid": "0"
+              },
+              {
+                "due": "0",
+                "paid": "0",
+                "person": "a2",
+                "recipient": "neighbor_a",
+                "unpaid": "0"
+              },
+              {
+                "due": "0",
+                "paid": "0",
+                "person": "b1",
+                "recipient": "neighbor_b",
+                "unpaid": "0"
+              },
+              {
+                "due": "0",
+                "paid": "0",
+                "person": "b2",
+                "recipient": "neighbor_b",
+                "unpaid": "0"
+              },
+              {
+                "due": "8",
+                "paid": "8",
+                "person": "r1",
+                "recipient": "focal",
+                "unpaid": "0"
+              },
+              {
+                "due": "8",
+                "paid": "8",
+                "person": "r2",
+                "recipient": "focal",
+                "unpaid": "0"
+              },
+              {
+                "due": "8",
+                "paid": "8",
+                "person": "r3",
+                "recipient": "focal",
+                "unpaid": "0"
+              },
+              {
+                "due": "8",
+                "paid": "8",
+                "person": "r4",
+                "recipient": "focal",
+                "unpaid": "0"
+              }
+            ],
+            "locations": {
+              "a1": "neighbor_a",
+              "a2": "neighbor_a",
+              "b1": "neighbor_b",
+              "b2": "neighbor_b",
+              "e1": "outside",
+              "e2": "outside",
+              "e3": "outside",
+              "e4": "outside",
+              "r1": "focal",
+              "r2": "focal",
+              "r3": "focal",
+              "r4": "focal"
+            },
+            "moves": [
+              {
+                "cost": 0,
+                "destination": "focal",
+                "id": "e2",
+                "origin": "outside",
+                "result": "capacity"
+              }
+            ],
+            "net_collected": "32",
+            "transport_spending": 0
+          },
+          {
+            "journal": [
+              {
+                "due": "0",
+                "paid": "0",
+                "person": "a1",
+                "recipient": "neighbor_a",
+                "unpaid": "0"
+              },
+              {
+                "due": "0",
+                "paid": "0",
+                "person": "a2",
+                "recipient": "neighbor_a",
+                "unpaid": "0"
+              },
+              {
+                "due": "0",
+                "paid": "0",
+                "person": "b1",
+                "recipient": "neighbor_b",
+                "unpaid": "0"
+              },
+              {
+                "due": "0",
+                "paid": "0",
+                "person": "b2",
+                "recipient": "neighbor_b",
+                "unpaid": "0"
+              },
+              {
+                "due": "8",
+                "paid": "8",
+                "person": "r1",
+                "recipient": "focal",
+                "unpaid": "0"
+              },
+              {
+                "due": "8",
+                "paid": "8",
+                "person": "r2",
+                "recipient": "focal",
+                "unpaid": "0"
+              },
+              {
+                "due": "8",
+                "paid": "8",
+                "person": "r3",
+                "recipient": "focal",
+                "unpaid": "0"
+              },
+              {
+                "due": "8",
+                "paid": "8",
+                "person": "r4",
+                "recipient": "focal",
+                "unpaid": "0"
+              }
+            ],
+            "locations": {
+              "a1": "neighbor_a",
+              "a2": "neighbor_a",
+              "b1": "neighbor_b",
+              "b2": "neighbor_b",
+              "e1": "outside",
+              "e2": "outside",
+              "e3": "outside",
+              "e4": "outside",
+              "r1": "focal",
+              "r2": "focal",
+              "r3": "focal",
+              "r4": "focal"
+            },
+            "moves": [],
+            "net_collected": "32",
+            "transport_spending": 0
+          }
+        ],
+        "rates": {
+          "focal": "1/5",
+          "neighbor_a": "0",
+          "neighbor_b": "0"
+        },
+        "remaining_fiscal_cash": {
+          "a1": "32",
+          "a2": "32",
+          "b1": "32",
+          "b2": "32",
+          "e1": 32,
+          "e2": 32,
+          "e3": 32,
+          "e4": 32,
+          "r1": "8",
+          "r2": "8",
+          "r3": "8",
+          "r4": "8"
+        }
+      }
+    }
+  },
+  "contrasts": {
+    "equal_entrant_base": {
+      "choice": "extract",
+      "extraction_cash_advantage": "14"
+    },
+    "lower_entrant_base": {
+      "choice": "reform",
+      "extraction_cash_advantage": "-11"
+    }
+  },
+  "opening_cash_per_person": 32,
+  "schema": "institutional-lab/boundary-fiscal-mix/v1",
+  "unit": "synthetic money, assessed bases not observed incomes"
+}

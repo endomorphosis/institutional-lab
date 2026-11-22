@@ -160,4 +160,26 @@ theorem waitlist_changes_sign (w0 w1 w2 : Int)
 theorem delayed_waitlist_break_even (w0 w1 w2 : Int) :
     4*(3*w0+3*w1+3*w2) = 3*(4*w0+4*w1+4*w2) := by omega
 
+/-- Scale the no-cash-cap, three-window levy comparison by 20.
+    An entrant in the first window supplies three levies; the second supplies two. -/
+def weightedLevyGap20 (incumbent first second : Int) : Int :=
+  5*(6*incumbent+3*first+2*second)-4*12*incumbent
+
+theorem weighted_levy_extract_iff (incumbent first second : Int) :
+    0 < weightedLevyGap20 incumbent first second ↔
+    18*incumbent < 5*(3*first+2*second) := by
+  unfold weightedLevyGap20
+  omega
+
+theorem weighted_levy_uniform_entrant_iff (incumbent entrant : Int) :
+    0 < weightedLevyGap20 incumbent entrant entrant ↔ 18*incumbent < 25*entrant := by
+  rw [weighted_levy_extract_iff]
+  omega
+
+/-- A billed levy cannot create cash or collect more than the remaining balance. -/
+theorem capped_levy_conserves (cash billed treasury : Nat) :
+    min billed cash ≤ cash ∧ min billed cash ≤ billed ∧
+    (cash-min billed cash)+(treasury+min billed cash)=cash+treasury := by
+  omega
+
 end OpenEndpoints
