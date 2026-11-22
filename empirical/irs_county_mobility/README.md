@@ -122,3 +122,31 @@ arithmetic is exact in the [projection report](closure_bound.json);
 `python -m empirical.irs_county_mobility.closure_bound` reproduces it without
 network access. Neither nonidentifiability from net nor closure
 misspecification establishes a causal response to extraction.
+
+### Simulation observation bridge
+
+The opt-in [endpoint observer](../../institutional_lab/open_endpoint_observer.py)
+requires the caller to supply two identity/location snapshots. Inside-to-outside
+and outside-to-inside endpoints require an **explicit** outside location on the
+opposite side under the same identity. IDs absent from one snapshot are
+reported separately by their observed geography, not silently interpreted as
+departures or arrivals. Matched outside-to-outside units are counted only for
+reconciliation. A move out and back before the endpoint does not create a
+cross-boundary endpoint count. Duplicate IDs and unknown locations are rejected.
+
+The [replay](../../validation/open_endpoint_observer/report.json) illustrates
+why the distinction matters even before adding an outside option: eight old
+native no-request scenarios record 248 person-move events by 177 people but
+only 161 different matched start/end locations. Twelve matched movers returned
+to their start location, and four movers lack a live final endpoint. These are
+synthetic person counts over seven simulator ticks, **not** one-year IRS counts
+or evidence about the time scale.
+
+The [comparison adapter](simulation_bridge.py) requires an explicit one-year
+window and a simulated filing-unit declaration; it refuses person/household
+inputs or missing directional denominators. Declaration is not verification
+of a crosswalk: a caller still must separately justify how to generate stable
+simulated filing units, their observation coverage, the annual duration and
+the outside state. The existing engine is not enriched with these assumptions
+merely by using this observer. The scoring routine returns arithmetic under
+that contract, not a model fit, prediction or causal validation.
