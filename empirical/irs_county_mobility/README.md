@@ -82,3 +82,43 @@ category, even if it fit the much larger same-county counts.
 [Exact report and file hashes](holdout.json).
 Reproduce from the two 2023–2024 county CSVs using
 `python -m empirical.irs_county_mobility.holdout countyoutflow2324.csv countyinflow2324.csv`.
+
+### What a closed model cannot identify or match
+
+The two gross directions matter even when the net is almost zero. The new
+wave has **45,244 external arrivals and 44,839 external departures**, a total
+of **90,083** cross-boundary endpoint changes, against net **+405**. In the
+development wave the corresponding gross was 96,230 and net −492.
+Inside-to-inside movements cancel in either panel net. These sums exclude
+foreign endpoints and use the published domestic counts.
+
+[Lean definitions and proofs](../../lean/OpenEndpoints.lean) distinguish
+the claims:
+- A net alone only lower-bounds gross by its absolute value, and with no
+  capacity bound there is no finite upper bound. At a fixed net `n`, choose
+  external departures `d ≥ max(0,−n)`, arrivals are `d+n`, and gross is
+  `n+2d`. If caps `D` and `A` are given for departures and arrivals, the
+  exact admissible interval for `d` ends at `min(D,A−n)`. These are
+  conditional bounds; the IRS data do not identify the caps of a simulation.
+- If a prediction forces its outside share to zero, but is scored against
+  one of the observed four-category endpoint rows, its total variation
+  distance is at least the observed outside share. With a common positive
+  denominator, twice that outside numerator lower-bounds the
+  absolute-count sum (the L1 norm). The bound is sharp **for each row**:
+  assigning the missing mass to any one inside category and leaving the
+  others unchanged attains it. This witness is not a fitted demographic
+  process or a joint transition matrix for all the inbound and outbound rows.
+
+| Held-out county | Minimum outgoing TV | Minimum incoming TV |
+|---|---:|---:|
+| Multnomah, OR | 5.792 points | 6.005 points |
+| Washington, OR | 5.180 points | 4.947 points |
+| Clark, WA | 4.683 points | 4.790 points |
+
+These are total variation distances on the full directional endpoint
+distribution (including same-county), not the mover-only 74.4% external
+departure share and not the earlier mean absolute per-cell score. The
+arithmetic is exact in the [projection report](closure_bound.json);
+`python -m empirical.irs_county_mobility.closure_bound` reproduces it without
+network access. Neither nonidentifiability from net nor closure
+misspecification establishes a causal response to extraction.
