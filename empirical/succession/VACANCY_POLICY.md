@@ -495,3 +495,32 @@ restrict mobility or an estimated effect on welfare. See the [receipt](../../val
 for each seed and the closed and open controls. Reproduce with
 `python3 -m validation.succession_incumbent_mobility.assay`; the separate
 independent review verifies the aggregation and eight raw replay worlds.
+
+### Delaying the first officeholder-household move for one phase
+
+The [paired audit](../../validation/succession_one_move/report.json)
+uses the original eight near-cap open seeds. For each selector and
+seed it targets the first successful incumbent-household move that
+is recorded as an office departure at the next opening. The two
+selectors have the same target within each seed. The control follows
+the usual rule. The comparison branch rejects only that household's
+routes at that one phase. All later phases use the original rule.
+Reports and RNG states match at the previous step boundary; the
+first screened application also matches in household, proposed
+destination, population, incumbents, inventory, events, and RNG.
+
+The focal incumbent stays through the next opening in all 16
+comparisons. Over that opening and the next eight, however, total
+office ends fall by **9**, not 16. Allowed paths have 54 ends and
+veto paths have 45. In the focal sites, ends fall from 28 to 16;
+at the other sites, they rise from 26 to 29. System-wide live
+departures fall from 38 to 32 and deaths in office from 16 to 13.
+These are pooled accounting counts over separate paired simulation
+paths, not independent samples or a decomposition of the previous
+persistent-filter comparison. In particular the same household can
+move later, and retained residents can change follow-on appointments
+and other households' admission opportunities.
+
+Reproduce with `python3 -m validation.succession_one_move.assay`.
+The independent review checks all target links and reconstructs
+the opening outcomes for both selectors and branches in seeds 0 and 7.
