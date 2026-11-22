@@ -12,3 +12,6 @@ import OpenEndpoints
 #print axioms OpenEndpoints.origin_odds_cross_cap
 #print axioms OpenEndpoints.exposure_score_interval
 #print axioms OpenEndpoints.exposure_strict_choice
+#print axioms OpenEndpoints.refill_stock_caps
+#print axioms OpenEndpoints.full_site_refill_masks_exits
+#print axioms OpenEndpoints.no_immediate_refill_at_full_site

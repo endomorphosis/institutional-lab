@@ -123,4 +123,28 @@ theorem exposure_strict_choice (gross lo hi loss residual coverage : Int)
   have h := exposure_score_interval gross lo hi loss residual coverage hc hl hh
   omega
 
+/-- A closed roster of applicants and a finite vacancy count both bound refill. -/
+def availableRefill (applicants vacancies exits : Nat) : Nat :=
+  min applicants (vacancies+exits)
+
+theorem refill_stock_caps (applicants vacancies exits : Nat) :
+    availableRefill applicants vacancies exits ≤ applicants ∧
+    availableRefill applicants vacancies exits ≤ vacancies+exits := by
+  unfold availableRefill
+  omega
+
+/-- At an initially full site, all executed exits can be masked in net counts
+    when there are enough eligible applicants and immediate refill is allowed. -/
+theorem full_site_refill_masks_exits (stock exits applicants : Nat)
+    (he : exits ≤ stock) (ha : exits ≤ applicants) :
+    stock-exits+availableRefill applicants 0 exits = stock := by
+  unfold availableRefill
+  omega
+
+theorem no_immediate_refill_at_full_site (stock exits applicants : Nat)
+    (he : 0 < exits) (hs : exits ≤ stock) :
+    stock-exits+availableRefill applicants 0 0 < stock := by
+  unfold availableRefill
+  omega
+
 end OpenEndpoints

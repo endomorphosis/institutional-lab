@@ -1,0 +1,1080 @@
+{
+  "capacities": {
+    "focal": 4,
+    "neighbor_a": 2,
+    "neighbor_b": 2
+  },
+  "contrasts": [
+    {
+      "application_windows": 0,
+      "arms": [
+        {
+          "endpoint": {
+            "counties": {
+              "focal": {
+                "destination_total": 4,
+                "domestic_in": 0,
+                "domestic_net": 0,
+                "domestic_out": 0,
+                "incoming": {
+                  "focal": 4,
+                  "neighbor_a": 0,
+                  "neighbor_b": 0,
+                  "outside": 0
+                },
+                "origin_total": 4,
+                "outgoing": {
+                  "focal": 4,
+                  "neighbor_a": 0,
+                  "neighbor_b": 0,
+                  "outside": 0
+                },
+                "stay": 4
+              },
+              "neighbor_a": {
+                "destination_total": 2,
+                "domestic_in": 0,
+                "domestic_net": 0,
+                "domestic_out": 0,
+                "incoming": {
+                  "focal": 0,
+                  "neighbor_a": 2,
+                  "neighbor_b": 0,
+                  "outside": 0
+                },
+                "origin_total": 2,
+                "outgoing": {
+                  "focal": 0,
+                  "neighbor_a": 2,
+                  "neighbor_b": 0,
+                  "outside": 0
+                },
+                "stay": 2
+              },
+              "neighbor_b": {
+                "destination_total": 2,
+                "domestic_in": 0,
+                "domestic_net": 0,
+                "domestic_out": 0,
+                "incoming": {
+                  "focal": 0,
+                  "neighbor_a": 0,
+                  "neighbor_b": 2,
+                  "outside": 0
+                },
+                "origin_total": 2,
+                "outgoing": {
+                  "focal": 0,
+                  "neighbor_a": 0,
+                  "neighbor_b": 2,
+                  "outside": 0
+                },
+                "stay": 2
+              }
+            },
+            "excluded_outside_to_outside": 2,
+            "finish_only": {
+              "focal": 0,
+              "neighbor_a": 0,
+              "neighbor_b": 0,
+              "outside": 0
+            },
+            "matched_endpoint_units": 10,
+            "start_only": {
+              "focal": 0,
+              "neighbor_a": 0,
+              "neighbor_b": 0,
+              "outside": 0
+            },
+            "unit_kind": "simulated_person"
+          },
+          "flow": [
+            {
+              "focal": 4,
+              "gross_arrivals": 0,
+              "gross_departures": 0,
+              "locations": {
+                "a1": "neighbor_a",
+                "a2": "neighbor_a",
+                "b1": "neighbor_b",
+                "b2": "neighbor_b",
+                "e1": "outside",
+                "e2": "outside",
+                "r1": "focal",
+                "r2": "focal",
+                "r3": "focal",
+                "r4": "focal"
+              },
+              "modeled_receipts": "4",
+              "movements": [],
+              "opening_outside_applicants": 0,
+              "spending": 0,
+              "t": 1
+            },
+            {
+              "focal": 4,
+              "gross_arrivals": 0,
+              "gross_departures": 0,
+              "locations": {
+                "a1": "neighbor_a",
+                "a2": "neighbor_a",
+                "b1": "neighbor_b",
+                "b2": "neighbor_b",
+                "e1": "outside",
+                "e2": "outside",
+                "r1": "focal",
+                "r2": "focal",
+                "r3": "focal",
+                "r4": "focal"
+              },
+              "modeled_receipts": "4",
+              "movements": [],
+              "opening_outside_applicants": 0,
+              "spending": 0,
+              "t": 2
+            },
+            {
+              "focal": 4,
+              "gross_arrivals": 0,
+              "gross_departures": 0,
+              "locations": {
+                "a1": "neighbor_a",
+                "a2": "neighbor_a",
+                "b1": "neighbor_b",
+                "b2": "neighbor_b",
+                "e1": "outside",
+                "e2": "outside",
+                "r1": "focal",
+                "r2": "focal",
+                "r3": "focal",
+                "r4": "focal"
+              },
+              "modeled_receipts": "4",
+              "movements": [],
+              "opening_outside_applicants": 0,
+              "spending": 0,
+              "t": 3
+            }
+          ],
+          "policy": "reform",
+          "total_modeled_receipts": "12"
+        },
+        {
+          "endpoint": {
+            "counties": {
+              "focal": {
+                "destination_total": 1,
+                "domestic_in": 0,
+                "domestic_net": -3,
+                "domestic_out": 3,
+                "incoming": {
+                  "focal": 1,
+                  "neighbor_a": 0,
+                  "neighbor_b": 0,
+                  "outside": 0
+                },
+                "origin_total": 4,
+                "outgoing": {
+                  "focal": 1,
+                  "neighbor_a": 0,
+                  "neighbor_b": 0,
+                  "outside": 3
+                },
+                "stay": 1
+              },
+              "neighbor_a": {
+                "destination_total": 2,
+                "domestic_in": 0,
+                "domestic_net": 0,
+                "domestic_out": 0,
+                "incoming": {
+                  "focal": 0,
+                  "neighbor_a": 2,
+                  "neighbor_b": 0,
+                  "outside": 0
+                },
+                "origin_total": 2,
+                "outgoing": {
+                  "focal": 0,
+                  "neighbor_a": 2,
+                  "neighbor_b": 0,
+                  "outside": 0
+                },
+                "stay": 2
+              },
+              "neighbor_b": {
+                "destination_total": 2,
+                "domestic_in": 0,
+                "domestic_net": 0,
+                "domestic_out": 0,
+                "incoming": {
+                  "focal": 0,
+                  "neighbor_a": 0,
+                  "neighbor_b": 2,
+                  "outside": 0
+                },
+                "origin_total": 2,
+                "outgoing": {
+                  "focal": 0,
+                  "neighbor_a": 0,
+                  "neighbor_b": 2,
+                  "outside": 0
+                },
+                "stay": 2
+              }
+            },
+            "excluded_outside_to_outside": 2,
+            "finish_only": {
+              "focal": 0,
+              "neighbor_a": 0,
+              "neighbor_b": 0,
+              "outside": 0
+            },
+            "matched_endpoint_units": 10,
+            "start_only": {
+              "focal": 0,
+              "neighbor_a": 0,
+              "neighbor_b": 0,
+              "outside": 0
+            },
+            "unit_kind": "simulated_person"
+          },
+          "flow": [
+            {
+              "focal": 3,
+              "gross_arrivals": 0,
+              "gross_departures": 1,
+              "locations": {
+                "a1": "neighbor_a",
+                "a2": "neighbor_a",
+                "b1": "neighbor_b",
+                "b2": "neighbor_b",
+                "e1": "outside",
+                "e2": "outside",
+                "r1": "outside",
+                "r2": "focal",
+                "r3": "focal",
+                "r4": "focal"
+              },
+              "modeled_receipts": "15/4",
+              "movements": [
+                {
+                  "cost": 1,
+                  "destination": "outside",
+                  "id": "r1",
+                  "origin": "focal",
+                  "result": "exit"
+                }
+              ],
+              "opening_outside_applicants": 0,
+              "spending": 1,
+              "t": 1
+            },
+            {
+              "focal": 2,
+              "gross_arrivals": 0,
+              "gross_departures": 1,
+              "locations": {
+                "a1": "neighbor_a",
+                "a2": "neighbor_a",
+                "b1": "neighbor_b",
+                "b2": "neighbor_b",
+                "e1": "outside",
+                "e2": "outside",
+                "r1": "outside",
+                "r2": "outside",
+                "r3": "focal",
+                "r4": "focal"
+              },
+              "modeled_receipts": "5/2",
+              "movements": [
+                {
+                  "cost": 1,
+                  "destination": "outside",
+                  "id": "r2",
+                  "origin": "focal",
+                  "result": "exit"
+                }
+              ],
+              "opening_outside_applicants": 0,
+              "spending": 2,
+              "t": 2
+            },
+            {
+              "focal": 1,
+              "gross_arrivals": 0,
+              "gross_departures": 1,
+              "locations": {
+                "a1": "neighbor_a",
+                "a2": "neighbor_a",
+                "b1": "neighbor_b",
+                "b2": "neighbor_b",
+                "e1": "outside",
+                "e2": "outside",
+                "r1": "outside",
+                "r2": "outside",
+                "r3": "outside",
+                "r4": "focal"
+              },
+              "modeled_receipts": "5/4",
+              "movements": [
+                {
+                  "cost": 1,
+                  "destination": "outside",
+                  "id": "r3",
+                  "origin": "focal",
+                  "result": "exit"
+                }
+              ],
+              "opening_outside_applicants": 0,
+              "spending": 3,
+              "t": 3
+            }
+          ],
+          "policy": "extract",
+          "total_modeled_receipts": "15/2"
+        }
+      ],
+      "extraction_receipt_advantage": "-9/2",
+      "immediate_refill": true,
+      "mode": "no_outside_applications",
+      "owner_choice": "reform"
+    },
+    {
+      "application_windows": 2,
+      "arms": [
+        {
+          "endpoint": {
+            "counties": {
+              "focal": {
+                "destination_total": 4,
+                "domestic_in": 0,
+                "domestic_net": 0,
+                "domestic_out": 0,
+                "incoming": {
+                  "focal": 4,
+                  "neighbor_a": 0,
+                  "neighbor_b": 0,
+                  "outside": 0
+                },
+                "origin_total": 4,
+                "outgoing": {
+                  "focal": 4,
+                  "neighbor_a": 0,
+                  "neighbor_b": 0,
+                  "outside": 0
+                },
+                "stay": 4
+              },
+              "neighbor_a": {
+                "destination_total": 2,
+                "domestic_in": 0,
+                "domestic_net": 0,
+                "domestic_out": 0,
+                "incoming": {
+                  "focal": 0,
+                  "neighbor_a": 2,
+                  "neighbor_b": 0,
+                  "outside": 0
+                },
+                "origin_total": 2,
+                "outgoing": {
+                  "focal": 0,
+                  "neighbor_a": 2,
+                  "neighbor_b": 0,
+                  "outside": 0
+                },
+                "stay": 2
+              },
+              "neighbor_b": {
+                "destination_total": 2,
+                "domestic_in": 0,
+                "domestic_net": 0,
+                "domestic_out": 0,
+                "incoming": {
+                  "focal": 0,
+                  "neighbor_a": 0,
+                  "neighbor_b": 2,
+                  "outside": 0
+                },
+                "origin_total": 2,
+                "outgoing": {
+                  "focal": 0,
+                  "neighbor_a": 0,
+                  "neighbor_b": 2,
+                  "outside": 0
+                },
+                "stay": 2
+              }
+            },
+            "excluded_outside_to_outside": 2,
+            "finish_only": {
+              "focal": 0,
+              "neighbor_a": 0,
+              "neighbor_b": 0,
+              "outside": 0
+            },
+            "matched_endpoint_units": 10,
+            "start_only": {
+              "focal": 0,
+              "neighbor_a": 0,
+              "neighbor_b": 0,
+              "outside": 0
+            },
+            "unit_kind": "simulated_person"
+          },
+          "flow": [
+            {
+              "focal": 4,
+              "gross_arrivals": 0,
+              "gross_departures": 0,
+              "locations": {
+                "a1": "neighbor_a",
+                "a2": "neighbor_a",
+                "b1": "neighbor_b",
+                "b2": "neighbor_b",
+                "e1": "outside",
+                "e2": "outside",
+                "r1": "focal",
+                "r2": "focal",
+                "r3": "focal",
+                "r4": "focal"
+              },
+              "modeled_receipts": "4",
+              "movements": [
+                {
+                  "cost": 0,
+                  "destination": "focal",
+                  "id": "e1",
+                  "origin": "outside",
+                  "result": "capacity"
+                }
+              ],
+              "opening_outside_applicants": 1,
+              "spending": 0,
+              "t": 1
+            },
+            {
+              "focal": 4,
+              "gross_arrivals": 0,
+              "gross_departures": 0,
+              "locations": {
+                "a1": "neighbor_a",
+                "a2": "neighbor_a",
+                "b1": "neighbor_b",
+                "b2": "neighbor_b",
+                "e1": "outside",
+                "e2": "outside",
+                "r1": "focal",
+                "r2": "focal",
+                "r3": "focal",
+                "r4": "focal"
+              },
+              "modeled_receipts": "4",
+              "movements": [
+                {
+                  "cost": 0,
+                  "destination": "focal",
+                  "id": "e2",
+                  "origin": "outside",
+                  "result": "capacity"
+                }
+              ],
+              "opening_outside_applicants": 1,
+              "spending": 0,
+              "t": 2
+            },
+            {
+              "focal": 4,
+              "gross_arrivals": 0,
+              "gross_departures": 0,
+              "locations": {
+                "a1": "neighbor_a",
+                "a2": "neighbor_a",
+                "b1": "neighbor_b",
+                "b2": "neighbor_b",
+                "e1": "outside",
+                "e2": "outside",
+                "r1": "focal",
+                "r2": "focal",
+                "r3": "focal",
+                "r4": "focal"
+              },
+              "modeled_receipts": "4",
+              "movements": [],
+              "opening_outside_applicants": 0,
+              "spending": 0,
+              "t": 3
+            }
+          ],
+          "policy": "reform",
+          "total_modeled_receipts": "12"
+        },
+        {
+          "endpoint": {
+            "counties": {
+              "focal": {
+                "destination_total": 3,
+                "domestic_in": 2,
+                "domestic_net": -1,
+                "domestic_out": 3,
+                "incoming": {
+                  "focal": 1,
+                  "neighbor_a": 0,
+                  "neighbor_b": 0,
+                  "outside": 2
+                },
+                "origin_total": 4,
+                "outgoing": {
+                  "focal": 1,
+                  "neighbor_a": 0,
+                  "neighbor_b": 0,
+                  "outside": 3
+                },
+                "stay": 1
+              },
+              "neighbor_a": {
+                "destination_total": 2,
+                "domestic_in": 0,
+                "domestic_net": 0,
+                "domestic_out": 0,
+                "incoming": {
+                  "focal": 0,
+                  "neighbor_a": 2,
+                  "neighbor_b": 0,
+                  "outside": 0
+                },
+                "origin_total": 2,
+                "outgoing": {
+                  "focal": 0,
+                  "neighbor_a": 2,
+                  "neighbor_b": 0,
+                  "outside": 0
+                },
+                "stay": 2
+              },
+              "neighbor_b": {
+                "destination_total": 2,
+                "domestic_in": 0,
+                "domestic_net": 0,
+                "domestic_out": 0,
+                "incoming": {
+                  "focal": 0,
+                  "neighbor_a": 0,
+                  "neighbor_b": 2,
+                  "outside": 0
+                },
+                "origin_total": 2,
+                "outgoing": {
+                  "focal": 0,
+                  "neighbor_a": 0,
+                  "neighbor_b": 2,
+                  "outside": 0
+                },
+                "stay": 2
+              }
+            },
+            "excluded_outside_to_outside": 0,
+            "finish_only": {
+              "focal": 0,
+              "neighbor_a": 0,
+              "neighbor_b": 0,
+              "outside": 0
+            },
+            "matched_endpoint_units": 10,
+            "start_only": {
+              "focal": 0,
+              "neighbor_a": 0,
+              "neighbor_b": 0,
+              "outside": 0
+            },
+            "unit_kind": "simulated_person"
+          },
+          "flow": [
+            {
+              "focal": 4,
+              "gross_arrivals": 1,
+              "gross_departures": 1,
+              "locations": {
+                "a1": "neighbor_a",
+                "a2": "neighbor_a",
+                "b1": "neighbor_b",
+                "b2": "neighbor_b",
+                "e1": "focal",
+                "e2": "outside",
+                "r1": "outside",
+                "r2": "focal",
+                "r3": "focal",
+                "r4": "focal"
+              },
+              "modeled_receipts": "5",
+              "movements": [
+                {
+                  "cost": 1,
+                  "destination": "outside",
+                  "id": "r1",
+                  "origin": "focal",
+                  "result": "exit"
+                },
+                {
+                  "cost": 1,
+                  "destination": "focal",
+                  "id": "e1",
+                  "origin": "outside",
+                  "result": "admitted"
+                }
+              ],
+              "opening_outside_applicants": 1,
+              "spending": 2,
+              "t": 1
+            },
+            {
+              "focal": 4,
+              "gross_arrivals": 1,
+              "gross_departures": 1,
+              "locations": {
+                "a1": "neighbor_a",
+                "a2": "neighbor_a",
+                "b1": "neighbor_b",
+                "b2": "neighbor_b",
+                "e1": "focal",
+                "e2": "focal",
+                "r1": "outside",
+                "r2": "outside",
+                "r3": "focal",
+                "r4": "focal"
+              },
+              "modeled_receipts": "5",
+              "movements": [
+                {
+                  "cost": 1,
+                  "destination": "outside",
+                  "id": "r2",
+                  "origin": "focal",
+                  "result": "exit"
+                },
+                {
+                  "cost": 1,
+                  "destination": "focal",
+                  "id": "e2",
+                  "origin": "outside",
+                  "result": "admitted"
+                }
+              ],
+              "opening_outside_applicants": 1,
+              "spending": 4,
+              "t": 2
+            },
+            {
+              "focal": 3,
+              "gross_arrivals": 0,
+              "gross_departures": 1,
+              "locations": {
+                "a1": "neighbor_a",
+                "a2": "neighbor_a",
+                "b1": "neighbor_b",
+                "b2": "neighbor_b",
+                "e1": "focal",
+                "e2": "focal",
+                "r1": "outside",
+                "r2": "outside",
+                "r3": "outside",
+                "r4": "focal"
+              },
+              "modeled_receipts": "15/4",
+              "movements": [
+                {
+                  "cost": 1,
+                  "destination": "outside",
+                  "id": "r3",
+                  "origin": "focal",
+                  "result": "exit"
+                }
+              ],
+              "opening_outside_applicants": 0,
+              "spending": 5,
+              "t": 3
+            }
+          ],
+          "policy": "extract",
+          "total_modeled_receipts": "55/4"
+        }
+      ],
+      "extraction_receipt_advantage": "7/4",
+      "immediate_refill": true,
+      "mode": "finite_pool_in_window_refill",
+      "owner_choice": "extract"
+    },
+    {
+      "application_windows": 2,
+      "arms": [
+        {
+          "endpoint": {
+            "counties": {
+              "focal": {
+                "destination_total": 4,
+                "domestic_in": 0,
+                "domestic_net": 0,
+                "domestic_out": 0,
+                "incoming": {
+                  "focal": 4,
+                  "neighbor_a": 0,
+                  "neighbor_b": 0,
+                  "outside": 0
+                },
+                "origin_total": 4,
+                "outgoing": {
+                  "focal": 4,
+                  "neighbor_a": 0,
+                  "neighbor_b": 0,
+                  "outside": 0
+                },
+                "stay": 4
+              },
+              "neighbor_a": {
+                "destination_total": 2,
+                "domestic_in": 0,
+                "domestic_net": 0,
+                "domestic_out": 0,
+                "incoming": {
+                  "focal": 0,
+                  "neighbor_a": 2,
+                  "neighbor_b": 0,
+                  "outside": 0
+                },
+                "origin_total": 2,
+                "outgoing": {
+                  "focal": 0,
+                  "neighbor_a": 2,
+                  "neighbor_b": 0,
+                  "outside": 0
+                },
+                "stay": 2
+              },
+              "neighbor_b": {
+                "destination_total": 2,
+                "domestic_in": 0,
+                "domestic_net": 0,
+                "domestic_out": 0,
+                "incoming": {
+                  "focal": 0,
+                  "neighbor_a": 0,
+                  "neighbor_b": 2,
+                  "outside": 0
+                },
+                "origin_total": 2,
+                "outgoing": {
+                  "focal": 0,
+                  "neighbor_a": 0,
+                  "neighbor_b": 2,
+                  "outside": 0
+                },
+                "stay": 2
+              }
+            },
+            "excluded_outside_to_outside": 2,
+            "finish_only": {
+              "focal": 0,
+              "neighbor_a": 0,
+              "neighbor_b": 0,
+              "outside": 0
+            },
+            "matched_endpoint_units": 10,
+            "start_only": {
+              "focal": 0,
+              "neighbor_a": 0,
+              "neighbor_b": 0,
+              "outside": 0
+            },
+            "unit_kind": "simulated_person"
+          },
+          "flow": [
+            {
+              "focal": 4,
+              "gross_arrivals": 0,
+              "gross_departures": 0,
+              "locations": {
+                "a1": "neighbor_a",
+                "a2": "neighbor_a",
+                "b1": "neighbor_b",
+                "b2": "neighbor_b",
+                "e1": "outside",
+                "e2": "outside",
+                "r1": "focal",
+                "r2": "focal",
+                "r3": "focal",
+                "r4": "focal"
+              },
+              "modeled_receipts": "4",
+              "movements": [
+                {
+                  "cost": 0,
+                  "destination": "focal",
+                  "id": "e1",
+                  "origin": "outside",
+                  "result": "capacity"
+                }
+              ],
+              "opening_outside_applicants": 1,
+              "spending": 0,
+              "t": 1
+            },
+            {
+              "focal": 4,
+              "gross_arrivals": 0,
+              "gross_departures": 0,
+              "locations": {
+                "a1": "neighbor_a",
+                "a2": "neighbor_a",
+                "b1": "neighbor_b",
+                "b2": "neighbor_b",
+                "e1": "outside",
+                "e2": "outside",
+                "r1": "focal",
+                "r2": "focal",
+                "r3": "focal",
+                "r4": "focal"
+              },
+              "modeled_receipts": "4",
+              "movements": [
+                {
+                  "cost": 0,
+                  "destination": "focal",
+                  "id": "e2",
+                  "origin": "outside",
+                  "result": "capacity"
+                }
+              ],
+              "opening_outside_applicants": 1,
+              "spending": 0,
+              "t": 2
+            },
+            {
+              "focal": 4,
+              "gross_arrivals": 0,
+              "gross_departures": 0,
+              "locations": {
+                "a1": "neighbor_a",
+                "a2": "neighbor_a",
+                "b1": "neighbor_b",
+                "b2": "neighbor_b",
+                "e1": "outside",
+                "e2": "outside",
+                "r1": "focal",
+                "r2": "focal",
+                "r3": "focal",
+                "r4": "focal"
+              },
+              "modeled_receipts": "4",
+              "movements": [],
+              "opening_outside_applicants": 0,
+              "spending": 0,
+              "t": 3
+            }
+          ],
+          "policy": "reform",
+          "total_modeled_receipts": "12"
+        },
+        {
+          "endpoint": {
+            "counties": {
+              "focal": {
+                "destination_total": 2,
+                "domestic_in": 1,
+                "domestic_net": -2,
+                "domestic_out": 3,
+                "incoming": {
+                  "focal": 1,
+                  "neighbor_a": 0,
+                  "neighbor_b": 0,
+                  "outside": 1
+                },
+                "origin_total": 4,
+                "outgoing": {
+                  "focal": 1,
+                  "neighbor_a": 0,
+                  "neighbor_b": 0,
+                  "outside": 3
+                },
+                "stay": 1
+              },
+              "neighbor_a": {
+                "destination_total": 2,
+                "domestic_in": 0,
+                "domestic_net": 0,
+                "domestic_out": 0,
+                "incoming": {
+                  "focal": 0,
+                  "neighbor_a": 2,
+                  "neighbor_b": 0,
+                  "outside": 0
+                },
+                "origin_total": 2,
+                "outgoing": {
+                  "focal": 0,
+                  "neighbor_a": 2,
+                  "neighbor_b": 0,
+                  "outside": 0
+                },
+                "stay": 2
+              },
+              "neighbor_b": {
+                "destination_total": 2,
+                "domestic_in": 0,
+                "domestic_net": 0,
+                "domestic_out": 0,
+                "incoming": {
+                  "focal": 0,
+                  "neighbor_a": 0,
+                  "neighbor_b": 2,
+                  "outside": 0
+                },
+                "origin_total": 2,
+                "outgoing": {
+                  "focal": 0,
+                  "neighbor_a": 0,
+                  "neighbor_b": 2,
+                  "outside": 0
+                },
+                "stay": 2
+              }
+            },
+            "excluded_outside_to_outside": 1,
+            "finish_only": {
+              "focal": 0,
+              "neighbor_a": 0,
+              "neighbor_b": 0,
+              "outside": 0
+            },
+            "matched_endpoint_units": 10,
+            "start_only": {
+              "focal": 0,
+              "neighbor_a": 0,
+              "neighbor_b": 0,
+              "outside": 0
+            },
+            "unit_kind": "simulated_person"
+          },
+          "flow": [
+            {
+              "focal": 3,
+              "gross_arrivals": 0,
+              "gross_departures": 1,
+              "locations": {
+                "a1": "neighbor_a",
+                "a2": "neighbor_a",
+                "b1": "neighbor_b",
+                "b2": "neighbor_b",
+                "e1": "outside",
+                "e2": "outside",
+                "r1": "outside",
+                "r2": "focal",
+                "r3": "focal",
+                "r4": "focal"
+              },
+              "modeled_receipts": "15/4",
+              "movements": [
+                {
+                  "cost": 1,
+                  "destination": "outside",
+                  "id": "r1",
+                  "origin": "focal",
+                  "result": "exit"
+                },
+                {
+                  "cost": 0,
+                  "destination": "focal",
+                  "id": "e1",
+                  "origin": "outside",
+                  "result": "capacity"
+                }
+              ],
+              "opening_outside_applicants": 1,
+              "spending": 1,
+              "t": 1
+            },
+            {
+              "focal": 3,
+              "gross_arrivals": 1,
+              "gross_departures": 1,
+              "locations": {
+                "a1": "neighbor_a",
+                "a2": "neighbor_a",
+                "b1": "neighbor_b",
+                "b2": "neighbor_b",
+                "e1": "outside",
+                "e2": "focal",
+                "r1": "outside",
+                "r2": "outside",
+                "r3": "focal",
+                "r4": "focal"
+              },
+              "modeled_receipts": "15/4",
+              "movements": [
+                {
+                  "cost": 1,
+                  "destination": "outside",
+                  "id": "r2",
+                  "origin": "focal",
+                  "result": "exit"
+                },
+                {
+                  "cost": 1,
+                  "destination": "focal",
+                  "id": "e2",
+                  "origin": "outside",
+                  "result": "admitted"
+                }
+              ],
+              "opening_outside_applicants": 1,
+              "spending": 3,
+              "t": 2
+            },
+            {
+              "focal": 2,
+              "gross_arrivals": 0,
+              "gross_departures": 1,
+              "locations": {
+                "a1": "neighbor_a",
+                "a2": "neighbor_a",
+                "b1": "neighbor_b",
+                "b2": "neighbor_b",
+                "e1": "outside",
+                "e2": "focal",
+                "r1": "outside",
+                "r2": "outside",
+                "r3": "outside",
+                "r4": "focal"
+              },
+              "modeled_receipts": "5/2",
+              "movements": [
+                {
+                  "cost": 1,
+                  "destination": "outside",
+                  "id": "r3",
+                  "origin": "focal",
+                  "result": "exit"
+                }
+              ],
+              "opening_outside_applicants": 0,
+              "spending": 4,
+              "t": 3
+            }
+          ],
+          "policy": "extract",
+          "total_modeled_receipts": "10"
+        }
+      ],
+      "extraction_receipt_advantage": "-2",
+      "immediate_refill": false,
+      "mode": "same_applications_no_in_window_refill",
+      "owner_choice": "reform"
+    }
+  ],
+  "rates": {
+    "extract": "5/4",
+    "reform": "1"
+  },
+  "schema": "institutional-lab/open-boundary-refill/v1",
+  "units": "synthetic persons and liquid units; no calendar mapping"
+}
