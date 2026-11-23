@@ -37,3 +37,7 @@ example : 3 + 1 ≤ (2 : Nat) + 3 ∧
 
 example : (2 : Nat) ≤ 4 ∧ 4 - 2 < 3 :=
   (earmark_priority_interval 4 3 2 (by decide)).2 (by decide)
+
+-- Open-minus-closed stock effects in the fixed opening census.
+example : (12 : Int) + (-213) < -24 :=
+  (fixed_cohort_incidence_iff 24 12 (-213) (-177) (by decide)).1 (by decide)

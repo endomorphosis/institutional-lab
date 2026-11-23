@@ -441,4 +441,12 @@ theorem earmark_refund_after_draw (cash pledge draw : Nat)
     cash - pledge - draw + pledge = cash - draw := by
   omega
 
+/-- A positive actor contrast and a negative opening-cohort contrast
+    imply the other members lost more stock than the actor gained. This
+    is an accounting identity for matched effects, not a welfare ordering. -/
+theorem fixed_cohort_incidence_iff (actor focalOther elsewhere total : Int)
+    (partition : total = actor + focalOther + elsewhere) :
+    total < 0 ↔ focalOther + elsewhere < -actor := by
+  omega
+
 end OpenEndpoints

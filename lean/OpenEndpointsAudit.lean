@@ -44,3 +44,4 @@ import OpenEndpoints
 #print axioms OpenEndpoints.whole_sponsor_funded_iff
 #print axioms OpenEndpoints.earmark_priority_interval
 #print axioms OpenEndpoints.earmark_refund_after_draw
+#print axioms OpenEndpoints.fixed_cohort_incidence_iff
