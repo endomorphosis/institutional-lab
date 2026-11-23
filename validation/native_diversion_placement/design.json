@@ -1,0 +1,14 @@
+{
+  "schema": "institutional-lab/native-diversion-placement-design/v1",
+  "seeds": [601, 608],
+  "seed_selection": "endpoints of the previous horizon stress-test seed range; no new outcome-based exclusions",
+  "environments": ["abundant", "constrained"],
+  "placements": "every permutation of the three supported initial regimes",
+  "focal_sites": [0, 1, 2],
+  "horizon": 7,
+  "distribution_cash_limit": 5,
+  "protect_claim_block": false,
+  "audit_effective": false,
+  "arms": "no request or one tick-one request, with closed or open exit",
+  "cointervention": "exactly the same recurring request for one rebate at the focal site in all four arms of each case"
+}

@@ -17,21 +17,26 @@ MEASURES = ('diversion','title','stipend','rebate','tax','selected_net',
 
 
 class Observer(IntegratedSocietyWorld):
+    focal_site = 0
+
     def _tax_and_settle(self):
+        site = self.focal_site
         if self.tick==1:
-            self.actor = self.executives[0]
+            self.actor = self.executives[site]
             self.opening = _digest(dict(people=[vars(p) for p in self.people.values()],
                                         books=repr(self.claim_books),cash=self._accounts(),
                                         offices=self.executives,rng=_rng_states(self)))
             if self.actor is None:
                 raise ArithmeticError('Fixture requires a pre-settlement focal incumbent')
-        self.set_actions([dict(rebate=1, protect_claim_block=self.protected,
-                               divert=(self.request and self.tick==1),
-                               divert_actor=self.actor if self.tick==1 else None),{},{}])
+        actions = [{} for _ in self.societies]
+        actions[site] = dict(rebate=1, protect_claim_block=self.protected,
+                             divert=(self.request and self.tick==1),
+                             divert_actor=self.actor if self.tick==1 else None)
+        self.set_actions(actions)
         j0, m0 = len(self.adapter_ledger.events), len(self.mechanism_events)
         out = super()._tax_and_settle()
         j = self.adapter_ledger.events[j0:]
-        cash, t, focal = Counter(), f'person:{self.actor}', 'bank:0'
+        cash, t, focal = Counter(), f'person:{self.actor}', f'bank:{site}'
         for e in j:
             s,z,n,k = (e[x] for x in ('source','destination','amount','cause'))
             if s==focal and z==t and k in ACTOR_CREDITS:
@@ -40,12 +45,12 @@ class Observer(IntegratedSocietyWorld):
                 cash['tax'] += n
             if s==focal and k=='cash_dividend':
                 cash['focal_dividends'] += n
-                if self.people[int(z.split(':')[1])].group!=0:
+                if self.people[int(z.split(':')[1])].group!=site:
                     cash['away_dividends'] += n
             if s==focal and k=='resident_rebate':
                 cash['focal_rebates'] += n
         cash['selected_net'] = sum(cash[k] for k in ACTOR_CREDITS.values())-cash['tax']
-        marker, = [e for e in self.mechanism_events[m0:] if e.get('group')==0
+        marker, = [e for e in self.mechanism_events[m0:] if e.get('group')==site
                    and e['event'] in ('cash_settlement','cash_settlement_skipped')]
         authorized = marker.get('authorized_cash',0)
         spend = sum(e['amount'] for e in j if e['source']==focal)
@@ -60,7 +65,7 @@ class Observer(IntegratedSocietyWorld):
                           and e['cause']=='executive_stipend')
             room = authorized-stipend
             protected = 4 if self.protected and room>=4 else 0
-            if self.claim_books[0].denominator_block!=4:
+            if self.claim_books[site].denominator_block!=4:
                 raise ArithmeticError('Assay requires one four-unit claim block')
             if diversion != int(self.request and stipend==1 and room>protected):
                 raise ArithmeticError('First-stage cash differs from independent arithmetic')

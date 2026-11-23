@@ -23,9 +23,9 @@ def net_for(events, pid):
     return sum(amount for _, amount in signed_entries(events, pid))
 
 
-def classify(e):
-    if ((e['source'] == 'bank:0' and e['cause'] in fiscal.ACTOR_CREDITS)
-            or (e['destination'] == 'bank:0' and e['cause'] == 'explicit_private_tax')):
+def classify(e, site=0):
+    if ((e['source'] == f'bank:{site}' and e['cause'] in fiscal.ACTOR_CREDITS)
+            or (e['destination'] == f'bank:{site}' and e['cause'] == 'explicit_private_tax')):
         return 'focal_cash'
     return e['cause']
 
@@ -45,7 +45,7 @@ class Observer(fiscal.Observer):
         focal = self.cash['selected_net'] - self.prior_focal
         measured = Counter()
         for event, amount in signed_entries(events[j0:], pid):
-            measured[classify(event)] += amount
+            measured[classify(event,self.focal_site)] += amount
         if measured.pop('focal_cash', 0) != focal or sum(measured.values()) != journal-focal:
             raise ArithmeticError('Whole-tick journal decomposition disagrees with focal observer')
         self.other_journal.update(measured)
@@ -72,7 +72,7 @@ class Observer(fiscal.Observer):
             self.opening_stock = food, started_alive
 
     def _tax_and_settle(self):
-        pid = self.executives[0] if self.tick == 1 else self.actor
+        pid = self.executives[self.focal_site] if self.tick == 1 else self.actor
         if pid is None:
             raise ArithmeticError('Fixture requires a pre-settlement focal incumbent')
         self.pre_food = self.people[pid].food
