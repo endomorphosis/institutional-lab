@@ -46,3 +46,4 @@ import OpenEndpoints
 #print axioms OpenEndpoints.earmark_refund_after_draw
 #print axioms OpenEndpoints.fixed_cohort_incidence_iff
 #print axioms OpenEndpoints.common_target_error_floor
+#print axioms OpenEndpoints.reassignment_positive_iff

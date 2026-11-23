@@ -1,0 +1,22 @@
+{
+  "schema": "institutional-lab/cps-reason-microdata-design/v1",
+  "validation": "Before analysis of 2026, require all 16 2023 Table 13 selected cells to reproduce at their published precision.",
+  "primary": {"employment": "domestic intercounty minus intracounty > 0", "housing": "domestic intercounty minus intracounty < 0"},
+  "secondary": ["separate cross-county within state and cross-state compositions",
+                "exclude nonzero I_NXTRES and unknown reasons",
+                "bound both gaps if any flagged or unknown reason may be adversarially reassigned"],
+  "layout": {
+    "2023": {"scope": 1583, "reason": 1589, "flag": 1595},
+    "2026": {"scope": 1587, "reason": 1593, "flag": 1614}
+  },
+  "sources": {
+    "2023": {
+      "data": "https://www2.census.gov/programs-surveys/cps/datasets/2023/march/asec2023_pubuse.dat.gz",
+      "dictionary": "https://www2.census.gov/programs-surveys/cps/datasets/2023/march/asec2023_ddl_pub_full.pdf"
+    },
+    "2026": {
+      "data": "https://www2.census.gov/programs-surveys/cps/datasets/2026/march/asec2026_pubuse.dat.gz",
+      "dictionary": "https://www2.census.gov/programs-surveys/cps/datasets/2026/march/asec2026_ddl_pub_full.pdf"
+    }
+  }
+}

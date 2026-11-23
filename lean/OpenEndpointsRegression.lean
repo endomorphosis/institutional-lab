@@ -49,3 +49,11 @@ example (a b t : Int) (ha : a ≤ 10230) (hb : 33810 ≤ b) :
   intro h
   have bound := common_target_error_floor a 10230 33810 b t 11789 ha hb h.1 h.2
   omega
+
+-- Equal-weight synthetic bound: the cross share remains strictly higher.
+example : ∀ c l : Nat, c ≤ 20 → l ≤ 10 → (10 + l) * 100 < (30 + c) * 100 :=
+  (reassignment_positive_iff 30 20 10 10 100 100).2 (by decide)
+
+-- In the 2026 employment data, the adverse endpoint is nonpositive.
+example : ¬ ((115342904 + 253191337) * (957498223 : Nat) <
+    217092105 * 1420096097) := by decide

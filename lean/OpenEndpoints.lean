@@ -459,4 +459,24 @@ theorem common_target_error_floor
     lowerB - upperA ≤ 2 * allowance := by
   omega
 
+/-- A cross-scope positive share difference survives every reassignment
+    of uncertain category counts exactly when the lowest cross share is
+    above the highest local share. For positive denominators, compare
+    shares by cross multiplication. The extremal assignment is feasible. -/
+theorem reassignment_positive_iff
+    (crossKnown crossUncertain localKnown localUncertain crossWeight localWeight : Nat) :
+    (∀ c l : Nat, c ≤ crossUncertain → l ≤ localUncertain →
+      (localKnown + l) * crossWeight < (crossKnown + c) * localWeight) ↔
+      (localKnown + localUncertain) * crossWeight < crossKnown * localWeight := by
+  constructor
+  · intro all
+    simpa using all 0 localUncertain (Nat.zero_le _) (Nat.le_refl _)
+  · intro gap c l hc hl
+    have localBound : (localKnown + l) * crossWeight ≤
+        (localKnown + localUncertain) * crossWeight :=
+      Nat.mul_le_mul_right _ (Nat.add_le_add_left hl _)
+    have crossBound : crossKnown * localWeight ≤ (crossKnown + c) * localWeight :=
+      Nat.mul_le_mul_right _ (by omega)
+    omega
+
 end OpenEndpoints

@@ -1,0 +1,924 @@
+{
+  "design_sha256": "a16482380cbbe12e009aabd841bfae3f4360337c6af14df5e684caf33fbdd56c",
+  "schema": "institutional-lab/cps-reason-microdata/v1",
+  "validation_2023": {
+    "domestic_intercounty": {
+      "cheaper_housing": 760,
+      "employment": 3544,
+      "family": 2277,
+      "foreclosure_or_eviction": 11,
+      "housing": 2911,
+      "new_job_or_transfer": 2411,
+      "other": 1747,
+      "total": 10480
+    },
+    "intracounty": {
+      "cheaper_housing": 1600,
+      "employment": 1415,
+      "family": 3239,
+      "foreclosure_or_eviction": 174,
+      "housing": 7563,
+      "new_job_or_transfer": 499,
+      "other": 1634,
+      "total": 13851
+    }
+  },
+  "waves": {
+    "2023": {
+      "archive_sha256": "dcc44223bbffff631e7d2145aabef493f6fbb63f208f515d957b7640246574c7",
+      "contrasts": {
+        "employment": {
+          "gap": "171279937889343439/725746957963971000",
+          "predicted_direction": true,
+          "reassignment_gap_bounds": [
+            "4944571974000149/725746957963971000",
+            "93273670376904029/181436739490992750"
+          ],
+          "shares": {
+            "domestic_intercounty": {
+              "all": "354392349/1047961000",
+              "reassignment_lower": "253509459/1047961000",
+              "reassignment_upper": "76558832/130995125",
+              "unflagged_known": "84503153/229666601"
+            },
+            "intercounty_same_state": {
+              "all": "159548609/598699091",
+              "reassignment_lower": "101216807/598699091",
+              "reassignment_upper": "325034766/598699091",
+              "unflagged_known": "101216807/374881132"
+            },
+            "interstate": {
+              "all": "194843740/449261909",
+              "reassignment_lower": "152292652/449261909",
+              "reassignment_upper": "287435890/449261909",
+              "unflagged_known": "152292652/314118671"
+            },
+            "intracounty": {
+              "all": "70754780/692532411",
+              "reassignment_lower": "97448471/1385064822",
+              "reassignment_upper": "325620791/1385064822",
+              "unflagged_known": "97448471/1156892502"
+            }
+          },
+          "unflagged_known_gap": "75380404993841735/265699568656725702"
+        },
+        "housing": {
+          "gap": "-194653401080886421/725746957963971000",
+          "predicted_direction": true,
+          "reassignment_gap_bounds": [
+            "-28680617308808031/60478913163664250",
+            "1598846788527973/48383130530931400"
+          ],
+          "shares": {
+            "domestic_intercounty": {
+              "all": "291123589/1047961000",
+              "reassignment_lower": "20509181/130995125",
+              "reassignment_upper": "104606929/209592200",
+              "unflagged_known": "164073448/688999803"
+            },
+            "intercounty_same_state": {
+              "all": "210407711/598699091",
+              "reassignment_lower": "122528539/598699091",
+              "reassignment_upper": "346346498/598699091",
+              "unflagged_known": "122528539/374881132"
+            },
+            "interstate": {
+              "all": "80715878/449261909",
+              "reassignment_lower": "41544909/449261909",
+              "reassignment_upper": "176688147/449261909",
+              "unflagged_known": "41544909/314118671"
+            },
+            "intracounty": {
+              "all": "756260819/1385064822",
+              "reassignment_lower": "215170693/461688274",
+              "reassignment_upper": "291228133/461688274",
+              "unflagged_known": "215170693/385630834"
+            }
+          },
+          "unflagged_known_gap": "-84980784498877847/265699568656725702"
+        }
+      },
+      "groups": {
+        "domestic_intercounty": {
+          "flagged": {
+            "centipersons": 358961197,
+            "records": 1494
+          },
+          "reasons": {
+            "cheaper_housing": {
+              "centipersons": 76018228,
+              "records": 309
+            },
+            "employment": {
+              "centipersons": 354392349,
+              "records": 1341
+            },
+            "family": {
+              "centipersons": 227724075,
+              "records": 916
+            },
+            "foreclosure_or_eviction": {
+              "centipersons": 1089157,
+              "records": 6
+            },
+            "housing": {
+              "centipersons": 291123589,
+              "records": 1124
+            },
+            "new_job_or_transfer": {
+              "centipersons": 241071501,
+              "records": 938
+            },
+            "other": {
+              "centipersons": 174720987,
+              "records": 641
+            }
+          },
+          "retained": {
+            "centipersons": 688999803,
+            "records": 2528
+          },
+          "total": {
+            "centipersons": 1047961000,
+            "records": 4022
+          },
+          "uncertain": {
+            "centipersons": 358961197,
+            "records": 1494
+          },
+          "unflagged_reasons": {
+            "cheaper_housing": {
+              "centipersons": 41907045,
+              "records": 153
+            },
+            "employment": {
+              "centipersons": 253509459,
+              "records": 928
+            },
+            "family": {
+              "centipersons": 151481597,
+              "records": 584
+            },
+            "foreclosure_or_eviction": {
+              "centipersons": 893655,
+              "records": 5
+            },
+            "housing": {
+              "centipersons": 164073448,
+              "records": 588
+            },
+            "new_job_or_transfer": {
+              "centipersons": 178922730,
+              "records": 669
+            },
+            "other": {
+              "centipersons": 119935299,
+              "records": 428
+            }
+          },
+          "unknown": {
+            "centipersons": 0,
+            "records": 0
+          }
+        },
+        "intercounty_same_state": {
+          "flagged": {
+            "centipersons": 223817959,
+            "records": 864
+          },
+          "reasons": {
+            "cheaper_housing": {
+              "centipersons": 48054731,
+              "records": 170
+            },
+            "employment": {
+              "centipersons": 159548609,
+              "records": 561
+            },
+            "family": {
+              "centipersons": 138904861,
+              "records": 483
+            },
+            "foreclosure_or_eviction": {
+              "centipersons": 944181,
+              "records": 5
+            },
+            "housing": {
+              "centipersons": 210407711,
+              "records": 752
+            },
+            "new_job_or_transfer": {
+              "centipersons": 90634178,
+              "records": 332
+            },
+            "other": {
+              "centipersons": 89837910,
+              "records": 301
+            }
+          },
+          "retained": {
+            "centipersons": 374881132,
+            "records": 1233
+          },
+          "total": {
+            "centipersons": 598699091,
+            "records": 2097
+          },
+          "uncertain": {
+            "centipersons": 223817959,
+            "records": 864
+          },
+          "unflagged_reasons": {
+            "cheaper_housing": {
+              "centipersons": 23118326,
+              "records": 73
+            },
+            "employment": {
+              "centipersons": 101216807,
+              "records": 350
+            },
+            "family": {
+              "centipersons": 88531865,
+              "records": 282
+            },
+            "foreclosure_or_eviction": {
+              "centipersons": 748679,
+              "records": 4
+            },
+            "housing": {
+              "centipersons": 122528539,
+              "records": 401
+            },
+            "new_job_or_transfer": {
+              "centipersons": 57308683,
+              "records": 206
+            },
+            "other": {
+              "centipersons": 62603921,
+              "records": 200
+            }
+          },
+          "unknown": {
+            "centipersons": 0,
+            "records": 0
+          }
+        },
+        "interstate": {
+          "flagged": {
+            "centipersons": 135143238,
+            "records": 630
+          },
+          "reasons": {
+            "cheaper_housing": {
+              "centipersons": 27963497,
+              "records": 139
+            },
+            "employment": {
+              "centipersons": 194843740,
+              "records": 780
+            },
+            "family": {
+              "centipersons": 88819214,
+              "records": 433
+            },
+            "foreclosure_or_eviction": {
+              "centipersons": 144976,
+              "records": 1
+            },
+            "housing": {
+              "centipersons": 80715878,
+              "records": 372
+            },
+            "new_job_or_transfer": {
+              "centipersons": 150437323,
+              "records": 606
+            },
+            "other": {
+              "centipersons": 84883077,
+              "records": 340
+            }
+          },
+          "retained": {
+            "centipersons": 314118671,
+            "records": 1295
+          },
+          "total": {
+            "centipersons": 449261909,
+            "records": 1925
+          },
+          "uncertain": {
+            "centipersons": 135143238,
+            "records": 630
+          },
+          "unflagged_reasons": {
+            "cheaper_housing": {
+              "centipersons": 18788719,
+              "records": 80
+            },
+            "employment": {
+              "centipersons": 152292652,
+              "records": 578
+            },
+            "family": {
+              "centipersons": 62949732,
+              "records": 302
+            },
+            "foreclosure_or_eviction": {
+              "centipersons": 144976,
+              "records": 1
+            },
+            "housing": {
+              "centipersons": 41544909,
+              "records": 187
+            },
+            "new_job_or_transfer": {
+              "centipersons": 121614047,
+              "records": 463
+            },
+            "other": {
+              "centipersons": 57331378,
+              "records": 228
+            }
+          },
+          "unknown": {
+            "centipersons": 0,
+            "records": 0
+          }
+        },
+        "intracounty": {
+          "flagged": {
+            "centipersons": 228172320,
+            "records": 944
+          },
+          "reasons": {
+            "cheaper_housing": {
+              "centipersons": 159968443,
+              "records": 568
+            },
+            "employment": {
+              "centipersons": 141509560,
+              "records": 510
+            },
+            "family": {
+              "centipersons": 323943088,
+              "records": 1171
+            },
+            "foreclosure_or_eviction": {
+              "centipersons": 17390396,
+              "records": 81
+            },
+            "housing": {
+              "centipersons": 756260819,
+              "records": 2817
+            },
+            "new_job_or_transfer": {
+              "centipersons": 49918833,
+              "records": 197
+            },
+            "other": {
+              "centipersons": 163351355,
+              "records": 611
+            }
+          },
+          "retained": {
+            "centipersons": 1156892502,
+            "records": 4165
+          },
+          "total": {
+            "centipersons": 1385064822,
+            "records": 5109
+          },
+          "uncertain": {
+            "centipersons": 228172320,
+            "records": 944
+          },
+          "unflagged_reasons": {
+            "cheaper_housing": {
+              "centipersons": 137372435,
+              "records": 468
+            },
+            "employment": {
+              "centipersons": 97448471,
+              "records": 330
+            },
+            "family": {
+              "centipersons": 276562654,
+              "records": 963
+            },
+            "foreclosure_or_eviction": {
+              "centipersons": 14239081,
+              "records": 58
+            },
+            "housing": {
+              "centipersons": 645512079,
+              "records": 2373
+            },
+            "new_job_or_transfer": {
+              "centipersons": 27626469,
+              "records": 102
+            },
+            "other": {
+              "centipersons": 137369298,
+              "records": 499
+            }
+          },
+          "unknown": {
+            "centipersons": 0,
+            "records": 0
+          }
+        }
+      },
+      "record_lengths": {
+        "1:379": 88978,
+        "2:313": 65767,
+        "3:1595": 146133
+      },
+      "scope_codes": {
+        "0": {
+          "centipersons": 0,
+          "records": 0
+        },
+        "1": {
+          "centipersons": 30154294110,
+          "records": 135265
+        },
+        "2": {
+          "centipersons": 1385064822,
+          "records": 5109
+        },
+        "3": {
+          "centipersons": 598699091,
+          "records": 2097
+        },
+        "4": {
+          "centipersons": 151165971,
+          "records": 646
+        },
+        "5": {
+          "centipersons": 73312795,
+          "records": 341
+        },
+        "6": {
+          "centipersons": 224783143,
+          "records": 938
+        },
+        "7": {
+          "centipersons": 129378082,
+          "records": 481
+        },
+        "8": {
+          "centipersons": 346472195,
+          "records": 1256
+        }
+      }
+    },
+    "2026": {
+      "archive_sha256": "06bbbecc4e64bc529c2d7149ad62c56db86f65336b767225627444854a1a263c",
+      "contrasts": {
+        "employment": {
+          "gap": "255655685609791179/1359739489366735631",
+          "predicted_direction": true,
+          "reassignment_gap_bounds": [
+            "-44579229872139558/1359739489366735631",
+            "635504705750648810/1359739489366735631"
+          ],
+          "shares": {
+            "domestic_intercounty": {
+              "all": "287052600/957498223",
+              "reassignment_lower": "217092105/957498223",
+              "reassignment_upper": "525278066/957498223",
+              "unflagged_known": "217092105/649312262"
+            },
+            "intercounty_same_state": {
+              "all": "119116853/556722293",
+              "reassignment_lower": "90214154/556722293",
+              "reassignment_upper": "285208052/556722293",
+              "unflagged_known": "90214154/361728395"
+            },
+            "interstate": {
+              "all": "3168599/7561810",
+              "reassignment_lower": "126877951/400775930",
+              "reassignment_upper": "120035007/200387965",
+              "unflagged_known": "126877951/287583867"
+            },
+            "intracounty": {
+              "all": "158733027/1420096097",
+              "reassignment_lower": "115342904/1420096097",
+              "reassignment_upper": "368534241/1420096097",
+              "unflagged_known": "14417863/145863095"
+            }
+          },
+          "unflagged_known_gap": "22304031097628869/94710696156770890"
+        },
+        "housing": {
+          "gap": "-304505933173642055/1359739489366735631",
+          "predicted_direction": true,
+          "reassignment_gap_bounds": [
+            "-610076213748553011/1359739489366735631",
+            "70007721874235357/1359739489366735631"
+          ],
+          "shares": {
+            "domestic_intercounty": {
+              "all": "273800836/957498223",
+              "reassignment_lower": "156468720/957498223",
+              "reassignment_upper": "464654681/957498223",
+              "unflagged_known": "78234360/324656131"
+            },
+            "intercounty_same_state": {
+              "all": "208379668/556722293",
+              "reassignment_lower": "126221226/556722293",
+              "reassignment_upper": "321215124/556722293",
+              "unflagged_known": "126221226/361728395"
+            },
+            "interstate": {
+              "all": "32710584/200387965",
+              "reassignment_lower": "15123747/200387965",
+              "reassignment_upper": "143439557/400775930",
+              "unflagged_known": "10082498/95861289"
+            },
+            "intracounty": {
+              "all": "724105189/1420096097",
+              "reassignment_lower": "616028900/1420096097",
+              "reassignment_upper": "869220237/1420096097",
+              "unflagged_known": "30801445/58345238"
+            }
+          },
+          "unflagged_known_gap": "-5435275608931615/18942139231354178"
+        }
+      },
+      "groups": {
+        "domestic_intercounty": {
+          "flagged": {
+            "centipersons": 308185961,
+            "records": 1153
+          },
+          "reasons": {
+            "cheaper_housing": {
+              "centipersons": 61605997,
+              "records": 209
+            },
+            "employment": {
+              "centipersons": 287052600,
+              "records": 993
+            },
+            "family": {
+              "centipersons": 236615735,
+              "records": 846
+            },
+            "foreclosure_or_eviction": {
+              "centipersons": 4599619,
+              "records": 19
+            },
+            "housing": {
+              "centipersons": 273800836,
+              "records": 874
+            },
+            "new_job_or_transfer": {
+              "centipersons": 177567122,
+              "records": 619
+            },
+            "other": {
+              "centipersons": 160029052,
+              "records": 563
+            }
+          },
+          "retained": {
+            "centipersons": 649312262,
+            "records": 2123
+          },
+          "total": {
+            "centipersons": 957498223,
+            "records": 3276
+          },
+          "uncertain": {
+            "centipersons": 308185961,
+            "records": 1153
+          },
+          "unflagged_reasons": {
+            "cheaper_housing": {
+              "centipersons": 37944325,
+              "records": 128
+            },
+            "employment": {
+              "centipersons": 217092105,
+              "records": 712
+            },
+            "family": {
+              "centipersons": 158512651,
+              "records": 525
+            },
+            "foreclosure_or_eviction": {
+              "centipersons": 3386686,
+              "records": 13
+            },
+            "housing": {
+              "centipersons": 156468720,
+              "records": 476
+            },
+            "new_job_or_transfer": {
+              "centipersons": 140948362,
+              "records": 457
+            },
+            "other": {
+              "centipersons": 117238786,
+              "records": 410
+            }
+          },
+          "unknown": {
+            "centipersons": 0,
+            "records": 0
+          }
+        },
+        "intercounty_same_state": {
+          "flagged": {
+            "centipersons": 194993898,
+            "records": 670
+          },
+          "reasons": {
+            "cheaper_housing": {
+              "centipersons": 40890380,
+              "records": 132
+            },
+            "employment": {
+              "centipersons": 119116853,
+              "records": 381
+            },
+            "family": {
+              "centipersons": 137328431,
+              "records": 431
+            },
+            "foreclosure_or_eviction": {
+              "centipersons": 3190823,
+              "records": 10
+            },
+            "housing": {
+              "centipersons": 208379668,
+              "records": 632
+            },
+            "new_job_or_transfer": {
+              "centipersons": 55029993,
+              "records": 174
+            },
+            "other": {
+              "centipersons": 91897341,
+              "records": 291
+            }
+          },
+          "retained": {
+            "centipersons": 361728395,
+            "records": 1065
+          },
+          "total": {
+            "centipersons": 556722293,
+            "records": 1735
+          },
+          "uncertain": {
+            "centipersons": 194993898,
+            "records": 670
+          },
+          "unflagged_reasons": {
+            "cheaper_housing": {
+              "centipersons": 26073468,
+              "records": 80
+            },
+            "employment": {
+              "centipersons": 90214154,
+              "records": 270
+            },
+            "family": {
+              "centipersons": 83490976,
+              "records": 241
+            },
+            "foreclosure_or_eviction": {
+              "centipersons": 2285523,
+              "records": 6
+            },
+            "housing": {
+              "centipersons": 126221226,
+              "records": 365
+            },
+            "new_job_or_transfer": {
+              "centipersons": 44788200,
+              "records": 129
+            },
+            "other": {
+              "centipersons": 61802039,
+              "records": 189
+            }
+          },
+          "unknown": {
+            "centipersons": 0,
+            "records": 0
+          }
+        },
+        "interstate": {
+          "flagged": {
+            "centipersons": 113192063,
+            "records": 483
+          },
+          "reasons": {
+            "cheaper_housing": {
+              "centipersons": 20715617,
+              "records": 77
+            },
+            "employment": {
+              "centipersons": 167935747,
+              "records": 612
+            },
+            "family": {
+              "centipersons": 99287304,
+              "records": 415
+            },
+            "foreclosure_or_eviction": {
+              "centipersons": 1408796,
+              "records": 9
+            },
+            "housing": {
+              "centipersons": 65421168,
+              "records": 242
+            },
+            "new_job_or_transfer": {
+              "centipersons": 122537129,
+              "records": 445
+            },
+            "other": {
+              "centipersons": 68131711,
+              "records": 272
+            }
+          },
+          "retained": {
+            "centipersons": 287583867,
+            "records": 1058
+          },
+          "total": {
+            "centipersons": 400775930,
+            "records": 1541
+          },
+          "uncertain": {
+            "centipersons": 113192063,
+            "records": 483
+          },
+          "unflagged_reasons": {
+            "cheaper_housing": {
+              "centipersons": 11870857,
+              "records": 48
+            },
+            "employment": {
+              "centipersons": 126877951,
+              "records": 442
+            },
+            "family": {
+              "centipersons": 75021675,
+              "records": 284
+            },
+            "foreclosure_or_eviction": {
+              "centipersons": 1101163,
+              "records": 7
+            },
+            "housing": {
+              "centipersons": 30247494,
+              "records": 111
+            },
+            "new_job_or_transfer": {
+              "centipersons": 96160162,
+              "records": 328
+            },
+            "other": {
+              "centipersons": 55436747,
+              "records": 221
+            }
+          },
+          "unknown": {
+            "centipersons": 0,
+            "records": 0
+          }
+        },
+        "intracounty": {
+          "flagged": {
+            "centipersons": 253191337,
+            "records": 949
+          },
+          "reasons": {
+            "cheaper_housing": {
+              "centipersons": 166520129,
+              "records": 518
+            },
+            "employment": {
+              "centipersons": 158733027,
+              "records": 495
+            },
+            "family": {
+              "centipersons": 325387846,
+              "records": 1081
+            },
+            "foreclosure_or_eviction": {
+              "centipersons": 13917911,
+              "records": 43
+            },
+            "housing": {
+              "centipersons": 724105189,
+              "records": 2369
+            },
+            "new_job_or_transfer": {
+              "centipersons": 60621026,
+              "records": 211
+            },
+            "other": {
+              "centipersons": 211870035,
+              "records": 634
+            }
+          },
+          "retained": {
+            "centipersons": 1166904760,
+            "records": 3630
+          },
+          "total": {
+            "centipersons": 1420096097,
+            "records": 4579
+          },
+          "uncertain": {
+            "centipersons": 253191337,
+            "records": 949
+          },
+          "unflagged_reasons": {
+            "cheaper_housing": {
+              "centipersons": 134104382,
+              "records": 410
+            },
+            "employment": {
+              "centipersons": 115342904,
+              "records": 338
+            },
+            "family": {
+              "centipersons": 267852986,
+              "records": 845
+            },
+            "foreclosure_or_eviction": {
+              "centipersons": 12834708,
+              "records": 39
+            },
+            "housing": {
+              "centipersons": 616028900,
+              "records": 1962
+            },
+            "new_job_or_transfer": {
+              "centipersons": 36143102,
+              "records": 115
+            },
+            "other": {
+              "centipersons": 167679970,
+              "records": 485
+            }
+          },
+          "unknown": {
+            "centipersons": 0,
+            "records": 0
+          }
+        }
+      },
+      "record_lengths": {
+        "1:400": 88026,
+        "2:313": 61133,
+        "3:1614": 134729
+      },
+      "scope_codes": {
+        "0": {
+          "centipersons": 0,
+          "records": 0
+        },
+        "1": {
+          "centipersons": 31029311373,
+          "records": 125465
+        },
+        "2": {
+          "centipersons": 1420096097,
+          "records": 4579
+        },
+        "3": {
+          "centipersons": 556722293,
+          "records": 1735
+        },
+        "4": {
+          "centipersons": 118416847,
+          "records": 502
+        },
+        "5": {
+          "centipersons": 73559996,
+          "records": 283
+        },
+        "6": {
+          "centipersons": 208799087,
+          "records": 756
+        },
+        "7": {
+          "centipersons": 106719278,
+          "records": 341
+        },
+        "8": {
+          "centipersons": 341864383,
+          "records": 1068
+        }
+      }
+    }
+  }
+}
