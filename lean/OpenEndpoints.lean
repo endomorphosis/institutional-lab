@@ -428,4 +428,17 @@ theorem whole_sponsor_funded_iff (origin host service intake : Nat) :
     · exact ⟨service, intake, rfl, Or.inl rfl, ho, hh⟩
     · exact ⟨0, service + intake, by simp, Or.inr rfl, Nat.zero_le _, hh⟩
 
+/-- When both the pledge and the later draw fit separately, a draw reaching
+    beyond unpledged cash exactly prevents payment from an unsecured quote. -/
+theorem earmark_priority_interval (cash pledge draw : Nat) (backed : pledge ≤ cash) :
+    (draw ≤ cash ∧ cash - draw < pledge) ↔
+    (cash - pledge < draw ∧ draw ≤ cash) := by
+  omega
+
+/-- Releasing a full hold refunds the pledge, not a competing valid debit. -/
+theorem earmark_refund_after_draw (cash pledge draw : Nat)
+    (backed : pledge ≤ cash) (affordable : draw ≤ cash - pledge) :
+    cash - pledge - draw + pledge = cash - draw := by
+  omega
+
 end OpenEndpoints

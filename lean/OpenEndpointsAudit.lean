@@ -42,3 +42,5 @@ import OpenEndpoints
 #print axioms OpenEndpoints.terminal_stock_reversal_iff
 #print axioms OpenEndpoints.status_overlap_iff
 #print axioms OpenEndpoints.whole_sponsor_funded_iff
+#print axioms OpenEndpoints.earmark_priority_interval
+#print axioms OpenEndpoints.earmark_refund_after_draw

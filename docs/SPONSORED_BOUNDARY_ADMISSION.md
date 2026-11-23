@@ -62,3 +62,6 @@ backing so a model need not treat denied continuation of a service as
 a lack of private ability or willingness to exit.
 
 Replay: `python -m validation.sponsored_boundary_admission.assay`.
+
+A separate [funded-hold fixture](SPONSORED_ADMISSION_HOLD.md) tests
+whether the payer's cash is still available when a quoted move occurs.
