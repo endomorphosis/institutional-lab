@@ -65,3 +65,8 @@ equilibrium, real migration, or a verified real-world incentive.
 python -m validation.native_diversion_incentives.assay
 python -m unittest discover -s empirical/tests -p test_native_diversion_incentives.py -v
 ```
+
+**Follow-up:** The [fixed-incumbent stock audit](NATIVE_INCUMBENT_STOCK.md)
+replays these same matched paths. Focal cash is not the incumbent's full food
+balance: the cap-5 open-exit fiscal loss coexists with higher terminal private
+food after other journal flows, meals and inherited net changes are counted.

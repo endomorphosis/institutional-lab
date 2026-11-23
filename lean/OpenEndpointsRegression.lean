@@ -18,3 +18,7 @@ example : openPolicyScore 56 4 9 6 < 0 := by decide
 example : ∀ hi : Int, 6 ≤ hi → openPolicyScore 56 4 9 hi < 0 := by
   intro hi h
   exact open_policy_reform_persists 56 4 9 6 hi (by decide) h (by decide)
+
+-- The cap-five open-exit aggregate loses narrow cash but gains final food.
+example : (-22 : Int) < 0 ∧ (0 : Int) < 58 :=
+  (terminal_stock_reversal_iff (-22) 40 42 2 58 (by decide)).2 (by decide)

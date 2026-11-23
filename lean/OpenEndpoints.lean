@@ -375,4 +375,25 @@ theorem diversion_selected_gain_iff
       titleLoss + rebateLoss + taxIncrease < captured + extraStipend := by
   omega
 
+/-- Tick-level net food changes telescope on a fixed account, including
+    measured net changes not assigned to transaction categories. -/
+theorem fixed_account_rollforward (opening : Int) (net : List Int) :
+    net.foldl (fun stock flow => stock + flow) opening = opening + net.sum := by
+  induction net generalizing opening with
+  | nil => simp
+  | cons head tail ih =>
+    simp only [List.foldl_cons, List.sum_cons]
+    rw [ih]
+    omega
+
+/-- If an intervention reduced selected fiscal receipts, the terminal
+    private stock can still rise. The other net stock components must
+    exceed the selected fiscal loss plus the change in meals eaten. -/
+theorem terminal_stock_reversal_iff
+    (cash other nonmeal meals terminal : Int)
+    (balance : terminal = cash + other + nonmeal - meals) :
+    (cash < 0 ∧ 0 < terminal) ↔
+      (cash < 0 ∧ -cash + meals < other + nonmeal) := by
+  omega
+
 end OpenEndpoints
