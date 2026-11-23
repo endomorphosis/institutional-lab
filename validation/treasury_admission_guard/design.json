@@ -1,0 +1,9 @@
+{
+  "seeds": [739, 743],
+  "environments": ["abundant", "constrained"],
+  "placements": "all six initial regime permutations",
+  "horizon": 8,
+  "per_bank_cap": 8,
+  "arms": ["baseline", "unguarded", "guarded", "matched_outside"],
+  "guard": "Use the original treasury plan in its original order. Accept each whole-household grant only if its above-buffer part does not exceed the remaining nonnegative public headroom at its own origin bank. No backfill beyond the original plan."
+}
