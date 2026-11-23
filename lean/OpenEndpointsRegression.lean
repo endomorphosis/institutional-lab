@@ -29,3 +29,8 @@ example :
       627030 = 15313 + lo ∧ 47705 = 15313 + ro ∧
       659422 = 15313 + lo + ro + neither :=
   (status_overlap_iff 659422 627030 47705 15313).2 (by decide)
+
+example : 3 + 1 ≤ (2 : Nat) + 3 ∧
+    ¬ (∃ a b : Nat, a+b=3+1 ∧ (a=3 ∨ a=0) ∧ a≤2 ∧ b≤3) :=
+  ⟨by decide, fun h => (by decide : ¬ ((3≤(2:Nat) ∧ 1≤3) ∨ 3+1≤3))
+    ((whole_sponsor_funded_iff 2 3 3 1).1 h)⟩

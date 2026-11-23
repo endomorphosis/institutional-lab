@@ -410,4 +410,22 @@ theorem status_overlap_iff (total left right both : Nat) :
     rcases h with ⟨hLow, hHigh⟩
     refine ⟨left - both, right - both, total - (left + right - both), ?_, ?_, ?_⟩ <;> omega
 
+/-- A named origin can pay the whole service, while the host always pays
+    intake, or the host can pay both. Pooling all cash is not this contract. -/
+theorem whole_sponsor_funded_iff (origin host service intake : Nat) :
+    (∃ a b : Nat, a + b = service + intake ∧ (a = service ∨ a = 0)
+      ∧ a ≤ origin ∧ b ≤ host) ↔
+    (service ≤ origin ∧ intake ≤ host) ∨ service + intake ≤ host := by
+  constructor
+  · rintro ⟨a, b, hsum, hmode, ha, hb⟩
+    rcases hmode with h | h
+    · left
+      omega
+    · right
+      omega
+  · intro h
+    rcases h with ⟨ho, hh⟩ | hh
+    · exact ⟨service, intake, rfl, Or.inl rfl, ho, hh⟩
+    · exact ⟨0, service + intake, by simp, Or.inr rfl, Nat.zero_le _, hh⟩
+
 end OpenEndpoints

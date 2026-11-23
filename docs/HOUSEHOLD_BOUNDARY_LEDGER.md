@@ -52,3 +52,7 @@ bash lean/check.sh
 
 The [boundary claim-channel fixture](BOUNDARY_CLAIM_CHANNEL.md) adds an
 explicit, optional funded payment between the two accounting crossings.
+
+The optional [sponsored admission fixture](SPONSORED_BOUNDARY_ADMISSION.md)
+adds separate public service and intake funding on an authorized inbound
+route. It does not change this accounting-only projection or native admission.

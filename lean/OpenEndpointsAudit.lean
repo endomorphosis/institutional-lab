@@ -41,3 +41,4 @@ import OpenEndpoints
 #print axioms OpenEndpoints.fixed_account_rollforward
 #print axioms OpenEndpoints.terminal_stock_reversal_iff
 #print axioms OpenEndpoints.status_overlap_iff
+#print axioms OpenEndpoints.whole_sponsor_funded_iff
