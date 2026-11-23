@@ -20,7 +20,10 @@ to remain on the application date, with allowable absences.
 Those are distinct institutional examples, not equivalent legal rights.
 Our hypothetical residence gate is tested at each pending delivery
 attempt; it is not Alaska's actual eligibility rule. The sources
-provide no migration effect or distribution parameter.
+provide no migration effect or distribution parameter. The separate
+[Alaska year-end payment audit](ALASKA_PFD_SETTLEMENT.md) bounds
+the gap between recorded eligibility and recipient-directed issuance
+without linking it to migration or using it to fit this fixture.
 
 ## Matched fixture
 

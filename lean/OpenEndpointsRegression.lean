@@ -22,3 +22,10 @@ example : ∀ hi : Int, 6 ≤ hi → openPolicyScore 56 4 9 hi < 0 := by
 -- The cap-five open-exit aggregate loses narrow cash but gains final food.
 example : (-22 : Int) < 0 ∧ (0 : Int) < 58 :=
   (terminal_stock_reversal_iff (-22) 40 42 2 58 (by decide)).2 (by decide)
+
+-- Alaska PFD 2024: eligible ∩ not applicant-directed, sharp lower edge.
+example :
+    ∃ lo ro neither : Nat,
+      627030 = 15313 + lo ∧ 47705 = 15313 + ro ∧
+      659422 = 15313 + lo + ro + neither :=
+  (status_overlap_iff 659422 627030 47705 15313).2 (by decide)

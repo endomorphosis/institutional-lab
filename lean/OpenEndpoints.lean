@@ -396,4 +396,18 @@ theorem terminal_stock_reversal_iff
       (cash < 0 ∧ -cash + meals < other + nonmeal) := by
   omega
 
+/-- The overlap of two reported margins is attainable precisely when
+    all four cells can be filled with nonnegative population counts. -/
+theorem status_overlap_iff (total left right both : Nat) :
+    (∃ leftOnly rightOnly neither : Nat,
+      left = both + leftOnly ∧ right = both + rightOnly ∧
+      total = both + leftOnly + rightOnly + neither) ↔
+    left + right ≤ total + both ∧ both ≤ min left right := by
+  constructor
+  · rintro ⟨leftOnly, rightOnly, neither, hLeft, hRight, hTotal⟩
+    omega
+  · intro h
+    rcases h with ⟨hLow, hHigh⟩
+    refine ⟨left - both, right - both, total - (left + right - both), ?_, ?_, ?_⟩ <;> omega
+
 end OpenEndpoints

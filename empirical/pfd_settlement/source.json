@@ -1,0 +1,58 @@
+{
+  "schema": "institutional-lab/alaska-pfd-yearend-source/v1",
+  "sources": {
+    "report2024": {
+      "publisher": "State of Alaska Department of Revenue, Permanent Fund Dividend Division",
+      "url": "https://pfd.alaska.gov/docs/permanentfunddividendlibraries/annual-reports/2024-pfd-annual-report.pdf",
+      "printed_pages": [16, 17, 18]
+    },
+    "report2023": {
+      "publisher": "State of Alaska Department of Revenue, Permanent Fund Dividend Division",
+      "url": "https://pfd.alaska.gov/docs/permanentfunddividendlibraries/annual-reports/2023-pfd-annual-report.pdf",
+      "printed_pages": [16, 17, 18]
+    }
+  },
+  "snapshots": [
+    {
+      "year": 2021,
+      "as_of": "2021-12-31",
+      "report": "report2023",
+      "applicants": 668043,
+      "application_status": {"eligible": 637427, "denied_not_appealing": 29968, "in_review": 570, "denied_in_appeal": 78},
+      "payment_status": {"direct_deposit": 557910, "warrant": 44070, "multiple_methods": 11906, "fully_reduced": 9770, "not_paid": 44387}
+    },
+    {
+      "year": 2022,
+      "as_of": "2022-12-31",
+      "report": "report2024",
+      "cross_check_report": "report2023",
+      "applicants": 657800,
+      "application_status": {"eligible": 626396, "denied_not_appealing": 18214, "in_review": 12180, "denied_in_appeal": 1010},
+      "payment_status": {"direct_deposit": 565546, "warrant": 46174, "multiple_methods": 8106, "fully_reduced": 2046, "not_paid": 35928}
+    },
+    {
+      "year": 2023,
+      "as_of": "2023-12-31",
+      "report": "report2024",
+      "cross_check_report": "report2023",
+      "applicants": 666086,
+      "application_status": {"eligible": 628406, "denied_not_appealing": 24247, "in_review": 13038, "denied_in_appeal": 395},
+      "payment_status": {"direct_deposit": 562518, "warrant": 44670, "multiple_methods": 10506, "fully_reduced": 2788, "not_paid": 45604}
+    },
+    {
+      "year": 2024,
+      "as_of": "2024-12-31",
+      "report": "report2024",
+      "applicants": 659422,
+      "application_status": {"eligible": 627030, "denied_not_appealing": 23629, "in_review": 8317, "denied_in_appeal": 446},
+      "payment_status": {"direct_deposit": 560829, "warrant": 41565, "multiple_methods": 9323, "fully_reduced": 10185, "not_paid": 37520}
+    }
+  ],
+  "later_issuance_counts_unlinked": [
+    {"dividend_year": 2021, "payment_year": 2023, "dividends": 561, "report": "report2023"},
+    {"dividend_year": 2021, "payment_year": 2024, "dividends": 288, "report": "report2024"},
+    {"dividend_year": 2022, "payment_year": 2023, "dividends": 10751, "report": "report2023"},
+    {"dividend_year": 2022, "payment_year": 2024, "dividends": 549, "report": "report2024"},
+    {"dividend_year": 2023, "payment_year": 2024, "dividends": 11948, "report": "report2024"}
+  ]
+}
