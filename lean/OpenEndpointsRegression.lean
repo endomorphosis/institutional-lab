@@ -41,3 +41,11 @@ example : (2 : Nat) ≤ 4 ∧ 4 - 2 < 3 :=
 -- Open-minus-closed stock effects in the fixed opening census.
 example : (12 : Int) + (-213) < -24 :=
   (fixed_cohort_incidence_iff 24 12 (-213) (-177) (by decide)).1 (by decide)
+
+-- Conservative enclosures on a scale of 100,000 for 2023 employment
+-- shares: intra ≤ 10.23%, inter ≥ 33.81%. An 11.789-pp common allowance fails.
+example (a b t : Int) (ha : a ≤ 10230) (hb : 33810 ≤ b) :
+    ¬ (t - a ≤ 11789 ∧ b - t ≤ 11789) := by
+  intro h
+  have bound := common_target_error_floor a 10230 33810 b t 11789 ha hb h.1 h.2
+  omega

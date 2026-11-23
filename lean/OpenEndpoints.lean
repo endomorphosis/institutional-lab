@@ -449,4 +449,14 @@ theorem fixed_cohort_incidence_iff (actor focalOther elsewhere total : Int)
     total < 0 ↔ focalOther + elsewhere < -actor := by
   omega
 
+/-- A common prediction cannot be within an error allowance of both scopes
+    when the two rounding enclosures are separated by more than twice it.
+    Inputs are on a common integer scale; this does not address survey error. -/
+theorem common_target_error_floor
+    (actualA upperA lowerB actualB target allowance : Int)
+    (a : actualA ≤ upperA) (b : lowerB ≤ actualB)
+    (errA : target - actualA ≤ allowance) (errB : actualB - target ≤ allowance) :
+    lowerB - upperA ≤ 2 * allowance := by
+  omega
+
 end OpenEndpoints
