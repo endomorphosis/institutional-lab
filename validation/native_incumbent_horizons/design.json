@@ -1,0 +1,15 @@
+{
+  "schema": "institutional-lab/native-incumbent-horizons-design/v1",
+  "seed_selection": "first eight consecutive integers from the next whole hundred after development seed 523, excluding the round hundred itself",
+  "seeds": [601, 602, 603, 604, 605, 606, 607, 608],
+  "environments": ["abundant", "constrained"],
+  "gates": [false, true],
+  "horizons": [1, 7, 14, 21],
+  "distribution_cash_limit": 5,
+  "protect_claim_block": false,
+  "audit_effective": false,
+  "request": "one unit at tick one; no repeated diversion",
+  "estimand": "unconditional request-minus-control for the original person, and open-minus-closed of that paired contrast",
+  "outcomes": ["focal_cash", "other_adapter", "nonjournal_nonmeal", "meals", "final_food", "alive"],
+  "first_stage": "record actual first-stage settlement; no conditioning on its realization, office, residence, or survival"
+}
