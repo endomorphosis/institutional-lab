@@ -1,0 +1,33 @@
+{
+  "vintage": "2024 ACS 1-year",
+  "sources": {
+    "vacancy_status": "https://data.census.gov/table/ACSDT1Y2024.B25004?q=vacancy",
+    "size_and_county": "https://www2.census.gov/library/publications/2026/demo/acs-64.pdf"
+  },
+  "status": {
+    "total": [14003818,145175],
+    "for_rent": [2800315,43832],
+    "rented_not_occupied": [488747,17223],
+    "for_sale_only": [849448,21718],
+    "sold_not_occupied": [556882,19579],
+    "seasonal": [4342127,49611],
+    "migrant_workers": [50042,4465],
+    "other": [4916257,69999]
+  },
+  "national_table_2": {
+    "all": [2800000,43830,57,1],
+    "multifamily": [2026000,37460,63,1],
+    "single_family_detached": [561600,16480,47,1],
+    "studio": [290200,14820,81,4],
+    "one_bedroom": [777200,22150,62,2],
+    "two_bedrooms": [1032000,23650,55,1],
+    "three_bedrooms": [511700,16130,47,1],
+    "four_plus": [189300,8914,54,3]
+  },
+  "county_table_6_and_appendix_2": {
+    "metro_division": {"all":[8454,218,54,2],"three_plus":[1612,91,41,3]},
+    "metro_central": {"all":[2945,57,57,2],"three_plus":[736,25,48,2]},
+    "metro_outlying": {"all":[1032,92,52,6],"three_plus":[362,47,47,6]},
+    "micro_and_nonmetro": {"all":[504,37,48,4],"three_plus":[187,25,49,6]}
+  }
+}

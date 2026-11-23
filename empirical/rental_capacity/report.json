@@ -1,0 +1,89 @@
+{
+  "schema": "institutional-lab/acs-rental-capacity/v1",
+  "vintage": "2024 ACS 1-year",
+  "sources": {
+    "vacancy_status": "https://data.census.gov/table/ACSDT1Y2024.B25004?q=vacancy",
+    "size_and_county": "https://www2.census.gov/library/publications/2026/demo/acs-64.pdf"
+  },
+  "national": {
+    "total_vacancies": 14003818,
+    "vacant_for_rent": 2800315,
+    "for_rent_share_exact": "2800315/14003818",
+    "gross_to_for_rent_multiplier_exact": "14003818/2800315",
+    "for_rent_three_plus": 701000,
+    "three_plus_share_of_for_rent_exact": "701/2800",
+    "for_rent_joint_size_building_given_published_points": {
+      "multifamily": {
+        "low": 0,
+        "high": 701000,
+        "witness_low": [
+          0,
+          701000,
+          2026000,
+          73000
+        ],
+        "witness_high": [
+          701000,
+          0,
+          1325000,
+          774000
+        ]
+      },
+      "single_family_detached": {
+        "low": 0,
+        "high": 561600,
+        "witness_low": [
+          0,
+          701000,
+          561600,
+          1537400
+        ],
+        "witness_high": [
+          561600,
+          139400,
+          0,
+          2099000
+        ]
+      }
+    },
+    "studio_minus_three_bedroom_rate_in_tenths_pp": {
+      "point": 34,
+      "marginal_rectangle": [
+        29,
+        39
+      ]
+    }
+  },
+  "county": {
+    "metro_division_to_micro_three_plus_average_count_ratio_exact": "1612/187",
+    "division_minus_micro_all_rate_in_tenths_pp": {
+      "point": 6,
+      "marginal_rectangle": [
+        0,
+        12
+      ]
+    },
+    "division_minus_micro_three_plus_rate_in_tenths_pp": {
+      "point": -8,
+      "marginal_rectangle": [
+        -17,
+        1
+      ]
+    },
+    "division_minus_central_three_plus_average_count": {
+      "point": 876,
+      "marginal_rectangle": [
+        760,
+        992
+      ]
+    },
+    "division_minus_central_three_plus_rate_in_tenths_pp": {
+      "point": -7,
+      "marginal_rectangle": [
+        -12,
+        -2
+      ]
+    }
+  },
+  "scope": "Stock estimates, not people, flows, contactable listings, affordability or actual acceptance. Published marginal margins are not joint confidence intervals. Partial identification holds conditional on chosen rounded point margins, not all rounded table cells."
+}
