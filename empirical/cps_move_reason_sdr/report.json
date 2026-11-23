@@ -1,0 +1,138 @@
+{
+  "audit": {
+    "any_negative_replicate_weight": 0,
+    "domestic_intercounty/all": 3276,
+    "domestic_intercounty/known_unflagged": 2123,
+    "individual_negative_replicate_weights": 0,
+    "intracounty/all": 4579,
+    "intracounty/known_unflagged": 3630,
+    "matched": 134729,
+    "max_abs_full_weight_delta_1e4": 50
+  },
+  "method": {
+    "fay_scaling": 0.025,
+    "replicates": 160,
+    "uncertainty": "design sampling only, approximate pointwise 95% normal intervals",
+    "unit": "share; multiply by 100 for percent or percentage points"
+  },
+  "official_weight_totals_verified": 161,
+  "results": {
+    "all": {
+      "employment": {
+        "cross": {
+          "normal95": [
+            0.2718970050455056,
+            0.32769178395635135
+          ],
+          "point": 0.2997943945009285,
+          "se": 0.014233623513224679
+        },
+        "cross_minus_local": {
+          "normal95": [
+            0.15528547302677873,
+            0.22075080099341074
+          ],
+          "point": 0.18801813701009473,
+          "se": 0.016700645645280777
+        },
+        "local": {
+          "normal95": [
+            0.09419603815739395,
+            0.12935647682427354
+          ],
+          "point": 0.11177625749083374,
+          "se": 0.008969664479607948
+        },
+        "scope_covariance": 2.069677111863623e-06
+      },
+      "housing": {
+        "cross": {
+          "normal95": [
+            0.2574807830388558,
+            0.3144280297882569
+          ],
+          "point": 0.28595440641355635,
+          "se": 0.014527625813176601
+        },
+        "cross_minus_local": {
+          "normal95": [
+            -0.26244786770369477,
+            -0.18544076913431906
+          ],
+          "point": -0.22394431841900692,
+          "se": 0.019645028984409386
+        },
+        "local": {
+          "normal95": [
+            0.48289977223309677,
+            0.5368976774320298
+          ],
+          "point": 0.5098987248325633,
+          "se": 0.01377522893911867
+        },
+        "scope_covariance": 7.440840147261351e-06
+      }
+    },
+    "known_unflagged": {
+      "employment": {
+        "cross": {
+          "normal95": [
+            0.2964132373200807,
+            0.37226997630449127
+          ],
+          "point": 0.334341606812286,
+          "se": 0.019351564514133633
+        },
+        "cross_minus_local": {
+          "normal95": [
+            0.19397992234611183,
+            0.2770129433532361
+          ],
+          "point": 0.23549643284967398,
+          "se": 0.02118228234347114
+        },
+        "local": {
+          "normal95": [
+            0.08197272835174646,
+            0.11571761957347754
+          ],
+          "point": 0.098845173962612,
+          "se": 0.008608548801892912
+        },
+        "scope_covariance": -4.9461829640521866e-08
+      },
+      "housing": {
+        "cross": {
+          "normal95": [
+            0.2087438527127257,
+            0.27320829622112575
+          ],
+          "point": 0.24097607446692573,
+          "se": 0.016445313285572433
+        },
+        "cross_minus_local": {
+          "normal95": [
+            -0.32921757304274674,
+            -0.24466434626389819
+          ],
+          "point": -0.28694095965332245,
+          "se": 0.021570097064485268
+        },
+        "local": {
+          "normal95": [
+            0.499399743014801,
+            0.5564343252256952
+          ],
+          "point": 0.5279170341202482,
+          "se": 0.014549905677036873
+        },
+        "scope_covariance": 8.4394984499894e-06
+      }
+    }
+  },
+  "schema": "institutional-lab/cps-move-reason-sdr/v1",
+  "sources": {
+    "person": "06bbbecc4e64bc529c2d7149ad62c56db86f65336b767225627444854a1a263c",
+    "replicate": "cf85597dc247466c8549f85a28b4dc2afb4cc629f80674d97947b9f736572d8b"
+  }
+}
