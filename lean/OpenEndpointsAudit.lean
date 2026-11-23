@@ -35,3 +35,4 @@ import OpenEndpoints
 #print axioms OpenEndpoints.claim_block_after_priority_iff
 #print axioms OpenEndpoints.reserved_claim_conservation
 #print axioms OpenEndpoints.funded_claim_unlocks_return
+#print axioms OpenEndpoints.cash_service_claim_exclusive_iff

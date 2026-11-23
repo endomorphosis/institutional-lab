@@ -60,3 +60,7 @@ residence restriction alone does not fund a settlement.
 python -m validation.native_claim_receipts.assay
 python -m unittest discover -s empirical/tests -p test_native_claim_receipts.py -v
 ```
+
+The [native service frontier](NATIVE_SERVICE_FRONTIER.md) uses fixed
+post-tax budget states to check when protecting a block could displace
+a hypothetical useful service rather than native diversion.

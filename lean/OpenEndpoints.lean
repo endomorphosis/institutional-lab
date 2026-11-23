@@ -350,4 +350,13 @@ theorem funded_claim_unlocks_return (food n fee buffer : Nat)
       eligible = true ∧ reachable = true := by
   cases eligible <;> cases reachable <;> simp [reservedClaim, enough] <;> omega
 
+/-- A window admits each request alone but no block after service
+    precisely on the half-open interval between max and sum. -/
+theorem cash_service_claim_exclusive_iff (cash service claim : Nat) (hc : 0 < claim) :
+    (service ≤ cash ∧ claim ≤ cash ∧
+      (¬ 0 < (cash - service) / claim)) ↔
+    max service claim ≤ cash ∧ cash < service + claim := by
+  have h := claim_block_after_priority_iff cash service claim hc
+  omega
+
 end OpenEndpoints
