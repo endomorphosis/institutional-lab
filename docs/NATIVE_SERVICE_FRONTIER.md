@@ -66,3 +66,7 @@ not evidence that more budget is available in a different run.
 python -m validation.native_service_frontier.assay
 python -m unittest discover -s empirical/tests -p test_native_service_frontier.py -v
 ```
+
+For actual feedback under the opt-in rule, see the
+[native block-protection experiment](NATIVE_BLOCK_PROTECTION.md).
+It uses a resident cash rebate, rather than the hypothetical service.

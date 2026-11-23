@@ -335,11 +335,12 @@ class IntegratedSocietyWorld(EnforcementBridgeMixin, FinanceMixin, MigrationMixi
             raise ValueError('one action per site required')
         clean=[]
         for action in actions:
-            if not isinstance(action,dict) or set(action)-{'rebate','divert','restrict_exit','divert_actor','protect_resource'}:
+            if not isinstance(action,dict) or set(action)-{'rebate','divert','restrict_exit','divert_actor','protect_resource','protect_claim_block'}:
                 raise ValueError('invalid action keys')
             row=dict(rebate=0,divert=False,restrict_exit=False,protect_resource=False);row.update(action)
             if type(row['rebate']) is not int or row['rebate'] not in (0,1,2):raise ValueError('rebate must be 0, 1 or 2')
             if type(row['divert']) is not bool or type(row['restrict_exit']) is not bool or type(row['protect_resource']) is not bool:raise ValueError('action switches must be bool')
+            if type(row.get('protect_claim_block',False)) is not bool:raise ValueError('claim protection must be bool')
             if row['protect_resource'] and not self.config.public_resource_reserve_enabled:raise ValueError('public resource reserve disabled')
             if row['restrict_exit'] and not self.config.owner_exit_restriction_enabled:raise ValueError('exit restriction disabled')
             if row['divert'] and 'divert_actor' not in row:
@@ -485,12 +486,19 @@ class IntegratedSocietyWorld(EnforcementBridgeMixin, FinanceMixin, MigrationMixi
             valid=executive is not None and self.people[executive].alive and self.people[executive].group==gi
             if valid and available:
                 self._transfer_food(gi,executive,1,'executive_stipend');available-=1
+            # One representable block has priority after the stipend, before
+            # discretionary uses. It remains cash in this issuer's bank until
+            # the ordinary exact settlement path allocates it.
+            reserved_block = (book.denominator_block if action.get('protect_claim_block',False)
+                              and available >= book.denominator_block else 0)
+            available -= reserved_block
             if valid and available and action['divert'] and action.get('divert_actor',executive)==executive:
                 self._transfer_food(gi,executive,1,'executive_diversion');available-=1
                 if self.config.audit_effective:self.pending_removals[gi]=dict(pid=executive,effective_tick=self.tick+1)
             residents=sorted(self.living(group=gi),key=lambda p:p.pid)
             for p in residents[:min(action['rebate'],available)]:
                 self._transfer_food(gi,p.pid,1,'resident_rebate');available-=1
+            available += reserved_block
             block,amounts,remainder=book.allocation(available)
             for slot in book.slots:
                 amount=amounts[slot.slot_id]

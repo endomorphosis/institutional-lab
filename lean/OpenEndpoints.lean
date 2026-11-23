@@ -359,4 +359,12 @@ theorem cash_service_claim_exclusive_iff (cash service claim : Nat) (hc : 0 < cl
   have h := claim_block_after_priority_iff cash service claim hc
   omega
 
+/-- Protecting a complete block before other draws guarantees that the
+    exact allocator can still disburse a block. No additional cash is made. -/
+theorem funded_claim_floor_survives_later_draws
+    (cash block draws : Nat) (positive : 0 < block) (funded : block ≤ cash)
+    (constrained : draws ≤ cash - block) :
+    0 < (cash - draws) / block := by
+  exact (claim_block_after_priority_iff cash draws block positive).2 (by omega)
+
 end OpenEndpoints
