@@ -63,3 +63,7 @@ and a separate arithmetic expectation each window.
 python -m validation.native_block_protection.assay
 python -m unittest discover -s empirical/tests -p test_native_block_protection.py -v
 ```
+
+The [next matched experiment](NATIVE_DIVERSION_INCENTIVES.md) holds
+the initial diversion request fixed and measures the incumbent's
+selected net cash, not just the captured unit.

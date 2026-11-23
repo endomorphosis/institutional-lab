@@ -367,4 +367,12 @@ theorem funded_claim_floor_survives_later_draws
     0 < (cash - draws) / block := by
   exact (claim_block_after_priority_iff cash draws block positive).2 (by omega)
 
+/-- Counting only a captured unit overstates the incumbent's selected
+    cash gain when own title/other receipts fall or own taxes rise. -/
+theorem diversion_selected_gain_iff
+    (captured titleLoss rebateLoss taxIncrease extraStipend : Int) :
+    0 < captured - titleLoss - rebateLoss - taxIncrease + extraStipend ↔
+      titleLoss + rebateLoss + taxIncrease < captured + extraStipend := by
+  omega
+
 end OpenEndpoints

@@ -37,3 +37,4 @@ import OpenEndpoints
 #print axioms OpenEndpoints.funded_claim_unlocks_return
 #print axioms OpenEndpoints.cash_service_claim_exclusive_iff
 #print axioms OpenEndpoints.funded_claim_floor_survives_later_draws
+#print axioms OpenEndpoints.diversion_selected_gain_iff
