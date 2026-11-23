@@ -57,3 +57,17 @@ example : ∀ c l : Nat, c ≤ 20 → l ≤ 10 → (10 + l) * 100 < (30 + c) * 1
 -- In the 2026 employment data, the adverse endpoint is nonpositive.
 example : ¬ ((115342904 + 253191337) * (957498223 : Nat) <
     217092105 * 1420096097) := by decide
+
+-- NLIHC rounded margins: the smallest almost-mover union remains
+-- at least 207 half-tenths of a percentage point above the largest mover union.
+example (a b c d x y : Nat) (ha : 1399 ≤ a) (hc : c ≤ 809)
+    (hd : d ≤ 383) (hx : x ≤ min a b) :
+    c + d - y + 207 ≤ a + b - x := by
+  omega
+
+-- Both union extrema are attained by compatible overlap tables.
+example :
+    (∃ l r n : Nat, 1399 = 779 + l ∧ 779 = 779 + r ∧ 2000 = 779 + l + r + n) ∧
+    (∃ l r n : Nat, 809 = 0 + l ∧ 383 = 0 + r ∧ 2000 = 0 + l + r + n) :=
+  ⟨(status_overlap_iff 2000 1399 779 779).2 (by decide),
+   (status_overlap_iff 2000 809 383 0).2 (by decide)⟩
