@@ -49,3 +49,6 @@ option in the main experiment.
 python -m unittest discover -s empirical/tests -p test_household_boundary_ledger.py -v
 bash lean/check.sh
 ```
+
+The [boundary claim-channel fixture](BOUNDARY_CLAIM_CHANNEL.md) adds an
+explicit, optional funded payment between the two accounting crossings.

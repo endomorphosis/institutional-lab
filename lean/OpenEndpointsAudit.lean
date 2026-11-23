@@ -33,3 +33,5 @@ import OpenEndpoints
 #print axioms OpenEndpoints.household_fees_balance
 #print axioms OpenEndpoints.funded_roundtrip_debits_both
 #print axioms OpenEndpoints.claim_block_after_priority_iff
+#print axioms OpenEndpoints.reserved_claim_conservation
+#print axioms OpenEndpoints.funded_claim_unlocks_return

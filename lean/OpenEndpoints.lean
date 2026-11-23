@@ -329,4 +329,25 @@ theorem claim_block_after_priority_iff (authorized senior block : Nat)
   · intro enough
     exact Nat.div_pos (by omega) positive
 
+/-- Retain reserved cash only if the payee remains eligible and cannot
+    yet receive it. The three entries are (receipt, held reserve, returned). -/
+def reservedClaim (amount : Nat) (eligible reachable : Bool) : Nat × Nat × Nat :=
+  if eligible then
+    if reachable then (amount, 0, 0) else (0, amount, 0)
+  else (0, 0, amount)
+
+theorem reserved_claim_conservation (n : Nat) (eligible reachable : Bool) :
+    let (paid, held, returned) := reservedClaim n eligible reachable
+    paid + held + returned = n := by
+  cases eligible <;> cases reachable <;> simp [reservedClaim]
+
+/-- A payment delivered from an existing reserve is available immediately.
+    An approved but undelivered payment cannot fund the current return fee. -/
+theorem funded_claim_unlocks_return (food n fee buffer : Nat)
+    (eligible reachable : Bool) (short : food < buffer + fee)
+    (enough : buffer + fee ≤ food + n) :
+    buffer + fee ≤ food + (reservedClaim n eligible reachable).1 ↔
+      eligible = true ∧ reachable = true := by
+  cases eligible <;> cases reachable <;> simp [reservedClaim, enough] <;> omega
+
 end OpenEndpoints
