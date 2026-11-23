@@ -1,0 +1,8 @@
+import TreasuryAdmission
+
+#print axioms TreasuryAdmission.credit_bounds
+#print axioms TreasuryAdmission.total_credit_bounds
+#print axioms TreasuryAdmission.own_treasury_slack_loss
+#print axioms TreasuryAdmission.matched_external_flip_iff
+#print axioms TreasuryAdmission.adequately_funded_need_zero
+#print axioms TreasuryAdmission.funded_move_preserves_needs
