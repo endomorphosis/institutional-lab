@@ -32,3 +32,4 @@ import OpenEndpoints
 #print axioms OpenEndpoints.whole_household_exit_reclassifies_food
 #print axioms OpenEndpoints.household_fees_balance
 #print axioms OpenEndpoints.funded_roundtrip_debits_both
+#print axioms OpenEndpoints.claim_block_after_priority_iff

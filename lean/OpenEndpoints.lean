@@ -314,4 +314,19 @@ theorem funded_roundtrip_debits_both (food outward inward : Nat)
     food - outward - inward + (outward + inward) = food := by
   omega
 
+/-- The stipend and other senior debits occur before dividends. A complete
+    representable block remains precisely when authorized cash covers both. -/
+theorem claim_block_after_priority_iff (authorized senior block : Nat)
+    (positive : 0 < block) :
+    0 < (authorized - senior) / block ↔ senior + block ≤ authorized := by
+  constructor
+  · intro nonzero
+    by_cases enough : senior + block ≤ authorized
+    · exact enough
+    · have insufficient : authorized - senior < block := by omega
+      rw [Nat.div_eq_of_lt insufficient] at nonzero
+      omega
+  · intro enough
+    exact Nat.div_pos (by omega) positive
+
 end OpenEndpoints

@@ -64,3 +64,6 @@ python -m validation.native_route_ledger.independent_review
 
 See the separate [household boundary ledger](HOUSEHOLD_BOUNDARY_LEDGER.md)
 for an accounting-only exit/re-entry projection built on these distinctions.
+
+The [native claim receipt assay](NATIVE_CLAIM_RECEIPTS.md) separately
+follows payments by the original issuer on later settlement ticks.
