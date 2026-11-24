@@ -1,0 +1,189 @@
+{
+  "assignment_unit": "precinct; separate matched-pair experiments per flier",
+  "paper": "https://doi.org/10.1017/S0007123421000727",
+  "replication_deposit": "https://doi.org/10.7910/DVN/PQ4JEZ",
+  "results_by_named_candidate": {
+    "kassab": {
+      "adjusted_hc2": {
+        "blank_per_registered": {
+          "effect_pp": -0.09173323,
+          "normal_95_pp": [
+            -0.35327671,
+            0.16981026
+          ],
+          "se_pp": 0.13344055
+        },
+        "named_share_of_cast_ballots": {
+          "effect_pp": 1.45251475,
+          "normal_95_pp": [
+            -0.49476396,
+            3.39979347
+          ],
+          "se_pp": 0.99350955
+        },
+        "turnout": {
+          "effect_pp": 0.02752098,
+          "normal_95_pp": [
+            -0.77019004,
+            0.82523201
+          ],
+          "se_pp": 0.40699542
+        }
+      },
+      "ballot_accounting_diagnostic": {
+        "by_assignment": {
+          "control": {
+            "max_absolute_gap_pp": 20.79689257,
+            "rows": 100,
+            "rows_not_reconciling": 1,
+            "rows_with_gap_over_one_pp": 1
+          },
+          "treated": {
+            "max_absolute_gap_pp": 3.84360196,
+            "rows": 100,
+            "rows_not_reconciling": 1,
+            "rows_with_gap_over_one_pp": 1
+          }
+        },
+        "tolerance_fraction": 1e-08
+      },
+      "unadjusted_paired": {
+        "n_pairs": 100,
+        "outcomes": {
+          "blank_per_registered": {
+            "effect_pp": -0.04767325,
+            "normal_95_pp": [
+              -0.27423612,
+              0.17888962
+            ],
+            "se_pp": 0.1155933
+          },
+          "named_share_of_cast_ballots": {
+            "effect_pp": 1.85309522,
+            "normal_95_pp": [
+              -1.8040172,
+              5.51020764
+            ],
+            "se_pp": 1.86587368
+          },
+          "null_per_registered": {
+            "effect_pp": -0.15184971,
+            "normal_95_pp": [
+              -0.45493464,
+              0.15123522
+            ],
+            "se_pp": 0.15463517
+          },
+          "opponent_share_of_cast_ballots": {
+            "effect_pp": -1.81528723,
+            "normal_95_pp": [
+              -5.65200158,
+              2.02142713
+            ],
+            "se_pp": 1.95750732
+          },
+          "turnout": {
+            "effect_pp": 0.12395095,
+            "normal_95_pp": [
+              -0.70003088,
+              0.94793278
+            ],
+            "se_pp": 0.42039889
+          }
+        }
+      }
+    },
+    "marta": {
+      "adjusted_hc2": {
+        "blank_per_registered": {
+          "effect_pp": 0.01406389,
+          "normal_95_pp": [
+            -0.14288241,
+            0.1710102
+          ],
+          "se_pp": 0.08007464
+        },
+        "named_share_of_cast_ballots": {
+          "effect_pp": -2.5528104,
+          "normal_95_pp": [
+            -4.37800695,
+            -0.72761385
+          ],
+          "se_pp": 0.93122273
+        },
+        "turnout": {
+          "effect_pp": -1.81617887,
+          "normal_95_pp": [
+            -2.70389018,
+            -0.92846756
+          ],
+          "se_pp": 0.45291393
+        }
+      },
+      "ballot_accounting_diagnostic": {
+        "by_assignment": {
+          "control": {
+            "max_absolute_gap_pp": 10.80928928,
+            "rows": 100,
+            "rows_not_reconciling": 4,
+            "rows_with_gap_over_one_pp": 3
+          },
+          "treated": {
+            "max_absolute_gap_pp": 8.44790735,
+            "rows": 100,
+            "rows_not_reconciling": 97,
+            "rows_with_gap_over_one_pp": 68
+          }
+        },
+        "tolerance_fraction": 1e-08
+      },
+      "unadjusted_paired": {
+        "n_pairs": 100,
+        "outcomes": {
+          "blank_per_registered": {
+            "effect_pp": 0.02868909,
+            "normal_95_pp": [
+              -0.12974611,
+              0.18712429
+            ],
+            "se_pp": 0.08083429
+          },
+          "named_share_of_cast_ballots": {
+            "effect_pp": -2.57453277,
+            "normal_95_pp": [
+              -6.48443959,
+              1.33537406
+            ],
+            "se_pp": 1.99485042
+          },
+          "null_per_registered": {
+            "effect_pp": 0.07774435,
+            "normal_95_pp": [
+              -0.32329506,
+              0.47878375
+            ],
+            "se_pp": 0.20461194
+          },
+          "opponent_share_of_cast_ballots": {
+            "effect_pp": 2.10341378,
+            "normal_95_pp": [
+              -1.80762545,
+              6.01445301
+            ],
+            "se_pp": 1.99542818
+          },
+          "turnout": {
+            "effect_pp": -1.78430635,
+            "normal_95_pp": [
+              -2.6917608,
+              -0.8768519
+            ],
+            "se_pp": 0.46298696
+          }
+        }
+      }
+    }
+  },
+  "source_sha256": "d5892c914d79337463321aeb5b4bffb08283ef8f5ddcc248146cc4c8f1a5dc0e",
+  "source_url": "https://dataverse.harvard.edu/api/access/datafile/5256832"
+}
