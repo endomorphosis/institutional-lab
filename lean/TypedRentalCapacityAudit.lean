@@ -1,0 +1,5 @@
+import TypedRentalCapacity
+
+#print axioms TypedRentalCapacity.allocation_le_cuts
+#print axioms TypedRentalCapacity.sharp_cuts
+#print axioms TypedRentalCapacity.unmatched_ge_large_shortfall
