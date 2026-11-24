@@ -1,0 +1,7 @@
+import AuditSignalDiscipline
+
+#print axioms AuditSignalDiscipline.differential_bound
+#print axioms AuditSignalDiscipline.differential_bound_attained
+#print axioms AuditSignalDiscipline.strict_deterrence_possible_iff
+#print axioms AuditSignalDiscipline.uninformative_signal
+#print axioms AuditSignalDiscipline.reversed_flags_can_reward_misconduct
