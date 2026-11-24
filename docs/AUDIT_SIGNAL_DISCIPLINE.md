@@ -74,3 +74,6 @@ evidence or random verification is needed before assigning t or f;
 the observed fraction of audits with findings is neither rate.
 This control does not itself estimate error rates, deterrence in the
 field, welfare effects, or a ranking of regimes.
+
+The [two-channel follow-up](DUAL_AUDIT_SIGNALS.md) compares how different
+rules combine signals on the same case when their errors can overlap.

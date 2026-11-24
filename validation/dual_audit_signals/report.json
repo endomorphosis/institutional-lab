@@ -1,0 +1,332 @@
+{
+  "cases": {
+    "conditional_independence": {
+      "pattern_mass_compliance": [
+        "18/25",
+        "9/50",
+        "2/25",
+        "1/50"
+      ],
+      "pattern_mass_misconduct": [
+        "3/25",
+        "9/50",
+        "7/25",
+        "21/50"
+      ],
+      "rules": {
+        "both": {
+          "charge_gap": "2/5",
+          "charge_if_compliance": "1/50",
+          "charge_if_misconduct": "21/50",
+          "charge_patterns": [
+            "11"
+          ],
+          "choice": "misconduct",
+          "deviation_margin": "1"
+        },
+        "either": {
+          "charge_gap": "3/5",
+          "charge_if_compliance": "7/25",
+          "charge_if_misconduct": "22/25",
+          "charge_patterns": [
+            "01",
+            "10",
+            "11"
+          ],
+          "choice": "compliance",
+          "deviation_margin": "-1"
+        },
+        "first": {
+          "charge_gap": "3/5",
+          "charge_if_compliance": "1/10",
+          "charge_if_misconduct": "7/10",
+          "charge_patterns": [
+            "10",
+            "11"
+          ],
+          "choice": "compliance",
+          "deviation_margin": "-1"
+        },
+        "optimal_known_law": {
+          "charge_gap": "3/5",
+          "charge_if_compliance": "1/10",
+          "charge_if_misconduct": "7/10",
+          "charge_patterns": [
+            "10",
+            "11"
+          ],
+          "choice": "compliance",
+          "deviation_margin": "-1"
+        },
+        "second": {
+          "charge_gap": "2/5",
+          "charge_if_compliance": "1/5",
+          "charge_if_misconduct": "3/5",
+          "charge_patterns": [
+            "01",
+            "11"
+          ],
+          "choice": "misconduct",
+          "deviation_margin": "1"
+        }
+      }
+    },
+    "least_overlap_misconduct_nested_false_alarms": {
+      "pattern_mass_compliance": [
+        "4/5",
+        "1/10",
+        "0",
+        "1/10"
+      ],
+      "pattern_mass_misconduct": [
+        "0",
+        "3/10",
+        "2/5",
+        "3/10"
+      ],
+      "rules": {
+        "both": {
+          "charge_gap": "1/5",
+          "charge_if_compliance": "1/10",
+          "charge_if_misconduct": "3/10",
+          "charge_patterns": [
+            "11"
+          ],
+          "choice": "misconduct",
+          "deviation_margin": "3"
+        },
+        "either": {
+          "charge_gap": "4/5",
+          "charge_if_compliance": "1/5",
+          "charge_if_misconduct": "1",
+          "charge_patterns": [
+            "01",
+            "10",
+            "11"
+          ],
+          "choice": "compliance",
+          "deviation_margin": "-3"
+        },
+        "first": {
+          "charge_gap": "3/5",
+          "charge_if_compliance": "1/10",
+          "charge_if_misconduct": "7/10",
+          "charge_patterns": [
+            "10",
+            "11"
+          ],
+          "choice": "compliance",
+          "deviation_margin": "-1"
+        },
+        "optimal_known_law": {
+          "charge_gap": "4/5",
+          "charge_if_compliance": "1/5",
+          "charge_if_misconduct": "1",
+          "charge_patterns": [
+            "01",
+            "10",
+            "11"
+          ],
+          "choice": "compliance",
+          "deviation_margin": "-3"
+        },
+        "second": {
+          "charge_gap": "2/5",
+          "charge_if_compliance": "1/5",
+          "charge_if_misconduct": "3/5",
+          "charge_patterns": [
+            "01",
+            "11"
+          ],
+          "choice": "misconduct",
+          "deviation_margin": "1"
+        }
+      }
+    },
+    "nested_misconduct_disjoint_false_alarms": {
+      "pattern_mass_compliance": [
+        "7/10",
+        "1/5",
+        "1/10",
+        "0"
+      ],
+      "pattern_mass_misconduct": [
+        "3/10",
+        "0",
+        "1/10",
+        "3/5"
+      ],
+      "rules": {
+        "both": {
+          "charge_gap": "3/5",
+          "charge_if_compliance": "0",
+          "charge_if_misconduct": "3/5",
+          "charge_patterns": [
+            "11"
+          ],
+          "choice": "compliance",
+          "deviation_margin": "-1"
+        },
+        "either": {
+          "charge_gap": "2/5",
+          "charge_if_compliance": "3/10",
+          "charge_if_misconduct": "7/10",
+          "charge_patterns": [
+            "01",
+            "10",
+            "11"
+          ],
+          "choice": "misconduct",
+          "deviation_margin": "1"
+        },
+        "first": {
+          "charge_gap": "3/5",
+          "charge_if_compliance": "1/10",
+          "charge_if_misconduct": "7/10",
+          "charge_patterns": [
+            "10",
+            "11"
+          ],
+          "choice": "compliance",
+          "deviation_margin": "-1"
+        },
+        "optimal_known_law": {
+          "charge_gap": "3/5",
+          "charge_if_compliance": "0",
+          "charge_if_misconduct": "3/5",
+          "charge_patterns": [
+            "11"
+          ],
+          "choice": "compliance",
+          "deviation_margin": "-1"
+        },
+        "second": {
+          "charge_gap": "2/5",
+          "charge_if_compliance": "1/5",
+          "charge_if_misconduct": "3/5",
+          "charge_patterns": [
+            "01",
+            "11"
+          ],
+          "choice": "misconduct",
+          "deviation_margin": "1"
+        }
+      }
+    },
+    "second_is_garbling_of_first": {
+      "pattern_mass_compliance": [
+        "39/50",
+        "3/25",
+        "1/50",
+        "2/25"
+      ],
+      "pattern_mass_misconduct": [
+        "13/50",
+        "1/25",
+        "7/50",
+        "14/25"
+      ],
+      "rules": {
+        "both": {
+          "charge_gap": "12/25",
+          "charge_if_compliance": "2/25",
+          "charge_if_misconduct": "14/25",
+          "charge_patterns": [
+            "11"
+          ],
+          "choice": "misconduct",
+          "deviation_margin": "1/5"
+        },
+        "either": {
+          "charge_gap": "13/25",
+          "charge_if_compliance": "11/50",
+          "charge_if_misconduct": "37/50",
+          "charge_patterns": [
+            "01",
+            "10",
+            "11"
+          ],
+          "choice": "compliance",
+          "deviation_margin": "-1/5"
+        },
+        "first": {
+          "charge_gap": "3/5",
+          "charge_if_compliance": "1/10",
+          "charge_if_misconduct": "7/10",
+          "charge_patterns": [
+            "10",
+            "11"
+          ],
+          "choice": "compliance",
+          "deviation_margin": "-1"
+        },
+        "optimal_known_law": {
+          "charge_gap": "3/5",
+          "charge_if_compliance": "1/10",
+          "charge_if_misconduct": "7/10",
+          "charge_patterns": [
+            "10",
+            "11"
+          ],
+          "choice": "compliance",
+          "deviation_margin": "-1"
+        },
+        "second": {
+          "charge_gap": "2/5",
+          "charge_if_compliance": "1/5",
+          "charge_if_misconduct": "3/5",
+          "charge_patterns": [
+            "01",
+            "11"
+          ],
+          "choice": "misconduct",
+          "deviation_margin": "1"
+        }
+      }
+    }
+  },
+  "compliance_marginals": [
+    "1/10",
+    "1/5"
+  ],
+  "gain": "5",
+  "kind": "synthetic_exact_assay",
+  "misconduct_marginals": [
+    "7/10",
+    "3/5"
+  ],
+  "pattern_order": [
+    "00",
+    "01",
+    "10",
+    "11"
+  ],
+  "penalty": "10",
+  "robust_fixed_rule_gap": "3/5",
+  "robust_fixed_rules": [
+    [
+      "10",
+      "11"
+    ]
+  ],
+  "sharp_charge_gap_bounds": {
+    "both": [
+      "1/5",
+      "3/5"
+    ],
+    "either": [
+      "2/5",
+      "4/5"
+    ]
+  },
+  "sharp_overlap_bounds": {
+    "compliance": [
+      "0",
+      "1/10"
+    ],
+    "misconduct": [
+      "3/10",
+      "3/5"
+    ]
+  }
+}
