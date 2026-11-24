@@ -1,0 +1,9 @@
+import ScoreExitCapacity
+
+#print axioms ScoreExitCapacity.residual_capacity
+#print axioms ScoreExitCapacity.saturated_both_actions
+#print axioms ScoreExitCapacity.no_independent_observers
+#print axioms ScoreExitCapacity.settled_payoff_difference
+#print axioms ScoreExitCapacity.service_weakly_preferred_iff
+#print axioms ScoreExitCapacity.display_persists_at_saturation
+#print axioms ScoreExitCapacity.pinned_switch

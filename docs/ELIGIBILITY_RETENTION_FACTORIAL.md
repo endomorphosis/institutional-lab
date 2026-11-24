@@ -81,4 +81,6 @@ The U.S. governor estimates do not calibrate these costs,
 passing probabilities, or continuity values. A richer experiment should
 measure how resident exit, estate values, or external review affect the
 relative visibility of real service and display, and should allow those
-incentives and successor quality to vary separately.
+incentives and successor quality to vary separately. A separate
+[three-jurisdiction mechanism check](SCORE_EXIT_CAPACITY.md) tests resident
+information and receiving capacity with the renewal rule held fixed.
