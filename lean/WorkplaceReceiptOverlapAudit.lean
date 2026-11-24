@@ -1,0 +1,8 @@
+import WorkplaceReceiptOverlap
+
+#print axioms WorkplaceReceiptOverlap.overlap_iff
+#print axioms WorkplaceReceiptOverlap.loss_identity
+#print axioms WorkplaceReceiptOverlap.loss_mono
+#print axioms WorkplaceReceiptOverlap.sharp_endpoints
+#print axioms WorkplaceReceiptOverlap.no_credit_invariance
+#print axioms WorkplaceReceiptOverlap.matched_margins_reversal
