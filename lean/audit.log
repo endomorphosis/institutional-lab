@@ -676,3 +676,10 @@
 'PriorityBookingCapacity.unique_full_build_when_profitable' depends on axioms: [propext, Classical.choice, Quot.sound]
 'PriorityBookingCapacity.asymmetric_build_when_full_loses' depends on axioms: [propext, Classical.choice, Quot.sound]
 'PriorityBookingCapacity.pinned_overlap_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NoisyExitCapacity.clippedLower' depends on axioms: [propext, Quot.sound]
+'NoisyExitCapacity.clippedUpper' depends on axioms: [propext]
+'NoisyExitCapacity.weightedEnvelopes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NoisyExitCapacity.exampleGapBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NoisyExitCapacity.boundsAttained' does not depend on any axioms
+'NoisyExitCapacity.matchedPairwiseBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NoisyExitCapacity.equalPairwiseOppositeIncentives' does not depend on any axioms

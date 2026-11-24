@@ -82,3 +82,6 @@ allows the two destinations to choose whether to add slots.
 Replay: `python -m validation.score_exit_capacity.assay`.
 [Exact cell results](../validation/score_exit_capacity/report.json)
 include every action, even the ones not chosen.
+
+The [noisy information follow-up](NOISY_EXIT_CAPACITY.md) holds reachable
+capacity fixed and allows false alarms and dependent resident signals.

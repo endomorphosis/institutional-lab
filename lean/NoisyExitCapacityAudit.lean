@@ -1,0 +1,9 @@
+import NoisyExitCapacity
+
+#print axioms NoisyExitCapacity.clippedLower
+#print axioms NoisyExitCapacity.clippedUpper
+#print axioms NoisyExitCapacity.weightedEnvelopes
+#print axioms NoisyExitCapacity.exampleGapBounds
+#print axioms NoisyExitCapacity.boundsAttained
+#print axioms NoisyExitCapacity.matchedPairwiseBounds
+#print axioms NoisyExitCapacity.equalPairwiseOppositeIncentives
