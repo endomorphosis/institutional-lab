@@ -62,7 +62,8 @@ fixed, then vary selection and experience holding eligibility fixed.
 Compare spending, borrowing and service outcomes separately. Lower
 spending or taxes alone does not establish higher welfare. Governors
 are not sovereign owners; these data neither rank regime types nor
-calibrate an owner discount factor.
+calibrate an owner discount factor. A separate [synthetic bounds assay](ELIGIBILITY_SELECTION_BOUNDS.md)
+shows what pooled outcomes can hide when the starting type mix changes.
 
 ## Reproduce
 

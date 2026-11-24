@@ -1,0 +1,9 @@
+import EligibilitySelection
+
+#print axioms EligibilitySelection.feasible_interval
+#print axioms EligibilitySelection.endpoints_feasible
+#print axioms EligibilitySelection.contrast_affine
+#print axioms EligibilitySelection.contrast_monotone
+#print axioms EligibilitySelection.contrast_antitone
+#print axioms EligibilitySelection.antitone_bounds_attained
+#print axioms EligibilitySelection.identical_mix
