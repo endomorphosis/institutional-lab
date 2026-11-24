@@ -1,0 +1,237 @@
+{
+  "actions": [
+    "idle",
+    "service",
+    "display"
+  ],
+  "continuity_welfare_relative_to_replacement": {
+    "capable": 2,
+    "costly": -2
+  },
+  "current_welfare": [
+    0,
+    4,
+    -1
+  ],
+  "cutoff_out_of": 8,
+  "gameable_capable_rent_sweep": {
+    "0": "idle",
+    "1": "idle",
+    "2": "idle",
+    "3": "service",
+    "4": "service",
+    "5": "display",
+    "6": "display"
+  },
+  "private_costs": {
+    "capable": [
+      0,
+      1,
+      "3/2"
+    ],
+    "costly": [
+      0,
+      4,
+      "3/2"
+    ]
+  },
+  "rent": 6,
+  "results": {
+    "gameable": {
+      "cells": {
+        "screened": {
+          "eligible": {
+            "continuity_welfare": "7/8",
+            "current_welfare": "-1",
+            "display": "1",
+            "retained": "7/8",
+            "service": "0",
+            "total_welfare": "-1/8"
+          },
+          "ineligible": {
+            "continuity_welfare": "0",
+            "current_welfare": "0",
+            "display": "0",
+            "retained": "0",
+            "service": "0",
+            "total_welfare": "0"
+          }
+        },
+        "unselected": {
+          "eligible": {
+            "continuity_welfare": "-7/8",
+            "current_welfare": "-1",
+            "display": "1",
+            "retained": "7/8",
+            "service": "0",
+            "total_welfare": "-15/8"
+          },
+          "ineligible": {
+            "continuity_welfare": "0",
+            "current_welfare": "0",
+            "display": "0",
+            "retained": "0",
+            "service": "0",
+            "total_welfare": "0"
+          }
+        }
+      },
+      "eligibility_effect": {
+        "screened": {
+          "continuity_welfare": "7/8",
+          "current_welfare": "-1",
+          "display": "1",
+          "retained": "7/8",
+          "service": "0",
+          "total_welfare": "-1/8"
+        },
+        "unselected": {
+          "continuity_welfare": "-7/8",
+          "current_welfare": "-1",
+          "display": "1",
+          "retained": "7/8",
+          "service": "0",
+          "total_welfare": "-15/8"
+        }
+      },
+      "interaction": {
+        "continuity_welfare": "7/4",
+        "current_welfare": "0",
+        "display": "0",
+        "retained": "0",
+        "service": "0",
+        "total_welfare": "7/4"
+      },
+      "roster_effect": {
+        "eligible": {
+          "continuity_welfare": "7/4",
+          "current_welfare": "0",
+          "display": "0",
+          "retained": "0",
+          "service": "0",
+          "total_welfare": "7/4"
+        },
+        "ineligible": {
+          "continuity_welfare": "0",
+          "current_welfare": "0",
+          "display": "0",
+          "retained": "0",
+          "service": "0",
+          "total_welfare": "0"
+        }
+      }
+    },
+    "service_aligned": {
+      "cells": {
+        "screened": {
+          "eligible": {
+            "continuity_welfare": "1",
+            "current_welfare": "3",
+            "display": "0",
+            "retained": "5/8",
+            "service": "3/4",
+            "total_welfare": "4"
+          },
+          "ineligible": {
+            "continuity_welfare": "0",
+            "current_welfare": "0",
+            "display": "0",
+            "retained": "0",
+            "service": "0",
+            "total_welfare": "0"
+          }
+        },
+        "unselected": {
+          "eligible": {
+            "continuity_welfare": "0",
+            "current_welfare": "1",
+            "display": "0",
+            "retained": "3/8",
+            "service": "1/4",
+            "total_welfare": "1"
+          },
+          "ineligible": {
+            "continuity_welfare": "0",
+            "current_welfare": "0",
+            "display": "0",
+            "retained": "0",
+            "service": "0",
+            "total_welfare": "0"
+          }
+        }
+      },
+      "eligibility_effect": {
+        "screened": {
+          "continuity_welfare": "1",
+          "current_welfare": "3",
+          "display": "0",
+          "retained": "5/8",
+          "service": "3/4",
+          "total_welfare": "4"
+        },
+        "unselected": {
+          "continuity_welfare": "0",
+          "current_welfare": "1",
+          "display": "0",
+          "retained": "3/8",
+          "service": "1/4",
+          "total_welfare": "1"
+        }
+      },
+      "interaction": {
+        "continuity_welfare": "1",
+        "current_welfare": "2",
+        "display": "0",
+        "retained": "1/4",
+        "service": "1/2",
+        "total_welfare": "3"
+      },
+      "roster_effect": {
+        "eligible": {
+          "continuity_welfare": "1",
+          "current_welfare": "2",
+          "display": "0",
+          "retained": "1/4",
+          "service": "1/2",
+          "total_welfare": "3"
+        },
+        "ineligible": {
+          "continuity_welfare": "0",
+          "current_welfare": "0",
+          "display": "0",
+          "retained": "0",
+          "service": "0",
+          "total_welfare": "0"
+        }
+      }
+    }
+  },
+  "rosters": {
+    "screened": [
+      "capable",
+      "capable",
+      "capable",
+      "costly"
+    ],
+    "unselected": [
+      "capable",
+      "costly",
+      "costly",
+      "costly"
+    ]
+  },
+  "schema": "institutional-lab/eligibility-retention/v1",
+  "scope": "synthetic exact expectation across common score draws, not an empirical estimate",
+  "score_cutoffs": {
+    "gameable": [
+      2,
+      6,
+      7
+    ],
+    "service_aligned": [
+      2,
+      6,
+      2
+    ]
+  }
+}

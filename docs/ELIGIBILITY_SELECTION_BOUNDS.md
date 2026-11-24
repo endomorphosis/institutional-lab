@@ -74,7 +74,8 @@ report the eligibility effect for each roster, the roster effect at
 each eligibility setting, and their interaction. Log stratum-specific
 outcomes and starting weights. The pooled-only bound is a check on what
 can be recovered if those outputs are missing, not a substitute for
-the crossed experiment.
+the crossed experiment. The [two-period retention experiment](ELIGIBILITY_RETENTION_FACTORIAL.md)
+implements the four cells under two different score rules.
 
 A standardized association is a causal eligibility effect only under
 additional within-stratum comparability and intervention assumptions.

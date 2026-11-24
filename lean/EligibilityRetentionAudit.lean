@@ -1,0 +1,6 @@
+import EligibilityRetention
+
+#print axioms EligibilityRetention.policy_maximizes
+#print axioms EligibilityRetention.ineligible_stays_idle
+#print axioms EligibilityRetention.aligned_capable_threshold
+#print axioms EligibilityRetention.gameable_capable_switch
