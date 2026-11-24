@@ -76,7 +76,8 @@ example has no adverse information noise, relationship costs,
 strategic destination responses, congestion prices or endogenous
 investment in receiving capacity, and does not rank regime types.
 The reported resident utility sum excludes incumbent payoff and
-effects on existing residents of B and C.
+effects on existing residents of B and C. A [follow-up capacity game](STRATEGIC_RECEIVING_CAPACITY.md)
+allows the two destinations to choose whether to add slots.
 
 Replay: `python -m validation.score_exit_capacity.assay`.
 [Exact cell results](../validation/score_exit_capacity/report.json)

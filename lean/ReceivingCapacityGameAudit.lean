@@ -1,0 +1,7 @@
+import ReceivingCapacityGame
+
+#print axioms ReceivingCapacityGame.pure_asymmetric_only
+#print axioms ReceivingCapacityGame.full_build_iff_rewards_cover_cost
+#print axioms ReceivingCapacityGame.no_arrival_only_reward_stabilizes_full_build
+#print axioms ReceivingCapacityGame.mixed_indifference_numerator
+#print axioms ReceivingCapacityGame.strictly_interior_probability
