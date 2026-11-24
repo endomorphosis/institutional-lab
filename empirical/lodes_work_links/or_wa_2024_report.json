@@ -1,0 +1,90 @@
+{
+  "bilateral_primary_jobs": 135587,
+  "by_workplace_state": {
+    "or": {
+      "corridor_pair_jobs": 57859,
+      "corridor_pair_share_of_bilateral_direction": "57859/93872",
+      "corridor_workplace_jobs": 960680,
+      "in_state_home_jobs": 1724137,
+      "opposite_corridor_home_share_of_corridor_workplace_jobs": "57859/960680",
+      "other_out_of_state_home_jobs": 27527,
+      "out_of_state_home_share_of_workplace_jobs": "121399/1845536",
+      "partner_home_jobs": 93872,
+      "partner_home_share_of_out_of_state_home_jobs": "93872/121399",
+      "partner_home_share_of_workplace_jobs": "5867/115346",
+      "workplace_jobs": 1845536
+    },
+    "wa": {
+      "corridor_pair_jobs": 15434,
+      "corridor_pair_share_of_bilateral_direction": "15434/41715",
+      "corridor_workplace_jobs": 170713,
+      "in_state_home_jobs": 3177495,
+      "opposite_corridor_home_share_of_corridor_workplace_jobs": "15434/170713",
+      "other_out_of_state_home_jobs": 58523,
+      "out_of_state_home_share_of_workplace_jobs": "100238/3277733",
+      "partner_home_jobs": 41715,
+      "partner_home_share_of_out_of_state_home_jobs": "41715/100238",
+      "partner_home_share_of_workplace_jobs": "41715/3277733",
+      "workplace_jobs": 3277733
+    }
+  },
+  "corridor_county_fips": {
+    "or": [
+      "41005",
+      "41051",
+      "41067"
+    ],
+    "wa": [
+      "53011"
+    ]
+  },
+  "evidence_class": "partially_synthetic_census_point_in_time_workplace_home_links",
+  "grouped_by": "workplace_state",
+  "job_type": "JT01",
+  "or_work_wa_home_minus_wa_work_or_home": 52157,
+  "schema": "institutional-lab/lodes-or-wa-primary-job-links/v1",
+  "scope": "Covered primary job links; no residential transitions, physical commutes, unobserved workplace states, or occupation-specific permissions.",
+  "source_components": {
+    "or_aux": {
+      "census_checksum_url": "https://lehd.ces.census.gov/data/lodes/LODES8/or/od/or_od_aux_JT01_2024.csv.sha256sum",
+      "corridor_pair_jobs": 57859,
+      "corridor_workplace_jobs": 80986,
+      "csv_rows": 117879,
+      "decompressed_sha256": "7510b75fdb2426a34207b0fdf3cf6c37b9b2d65190ae7c0883960dc9770624c5",
+      "jobs": 121399,
+      "partner_home_jobs": 93872,
+      "source_url": "https://lehd.ces.census.gov/data/lodes/LODES8/or/od/or_od_aux_JT01_2024.csv.gz"
+    },
+    "or_main": {
+      "census_checksum_url": "https://lehd.ces.census.gov/data/lodes/LODES8/or/od/or_od_main_JT01_2024.csv.sha256sum",
+      "corridor_pair_jobs": 0,
+      "corridor_workplace_jobs": 879694,
+      "csv_rows": 1576568,
+      "decompressed_sha256": "e77ecd18449bacf5f09e5f1a586a45937369dd83bb3b6f0fe25b40bde5333748",
+      "jobs": 1724137,
+      "partner_home_jobs": 0,
+      "source_url": "https://lehd.ces.census.gov/data/lodes/LODES8/or/od/or_od_main_JT01_2024.csv.gz"
+    },
+    "wa_aux": {
+      "census_checksum_url": "https://lehd.ces.census.gov/data/lodes/LODES8/wa/od/wa_od_aux_JT01_2024.csv.sha256sum",
+      "corridor_pair_jobs": 15434,
+      "corridor_workplace_jobs": 19358,
+      "csv_rows": 98060,
+      "decompressed_sha256": "b28baaf39e51893de7d68e6a9b19ec128d786c3c92d7de3a0db82c7834375a91",
+      "jobs": 100238,
+      "partner_home_jobs": 41715,
+      "source_url": "https://lehd.ces.census.gov/data/lodes/LODES8/wa/od/wa_od_aux_JT01_2024.csv.gz"
+    },
+    "wa_main": {
+      "census_checksum_url": "https://lehd.ces.census.gov/data/lodes/LODES8/wa/od/wa_od_main_JT01_2024.csv.sha256sum",
+      "corridor_pair_jobs": 0,
+      "corridor_workplace_jobs": 151355,
+      "csv_rows": 2769716,
+      "decompressed_sha256": "16605084c25449f6d895c5ba08c6aaa5411c89b9084da5cc00248eee4f4b6afb",
+      "jobs": 3177495,
+      "partner_home_jobs": 0,
+      "source_url": "https://lehd.ces.census.gov/data/lodes/LODES8/wa/od/wa_od_main_JT01_2024.csv.gz"
+    }
+  },
+  "year": 2024
+}
