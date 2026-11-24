@@ -1,0 +1,7 @@
+import PriorityBookingCapacity
+
+#print axioms PriorityBookingCapacity.sharp_quiet_bounds
+#print axioms PriorityBookingCapacity.full_build_iff
+#print axioms PriorityBookingCapacity.unique_full_build_when_profitable
+#print axioms PriorityBookingCapacity.asymmetric_build_when_full_loses
+#print axioms PriorityBookingCapacity.pinned_overlap_threshold

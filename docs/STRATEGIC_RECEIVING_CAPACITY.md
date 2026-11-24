@@ -80,4 +80,6 @@ ranking or calibrated result. Existing admission slots are sunk;
 destinations have no pricing, reciprocal flow, future demand, or
 supply beyond one binary investment each. The capacity incentive can
 change if destinations value retention of residents in A, arrivals
-arrive from other origins, or unused inventory has option value.
+arrive from other origins, or unused inventory has option value. The
+[priority booking extension](PRIORITY_BOOKING_CAPACITY.md) tests base demand
+from another source while holding these choices fixed.
