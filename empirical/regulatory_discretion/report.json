@@ -1,0 +1,235 @@
+{
+  "contrast_inference": "asymptotic, unknown covariance and printed rounding; four-comparison Bonferroni critical value rounded upward",
+  "contrasts_in_scope": "separate contrasts of adjusted plant-level count outcomes; not transitions",
+  "evidence": "published_table_cells_not_microdata",
+  "schema": "institutional-lab/regulatory-discretion-report/v1",
+  "scope": "random assignment to additional random inspections atop discretionary baseline, not randomized discretion in isolation",
+  "selected_table_ii": {
+    "any_above_limit": {
+      "adjusted_itt": "0.22",
+      "control": "0.34",
+      "nominal_wald_95": [
+        "0.15924",
+        "0.28076"
+      ],
+      "panel": "C",
+      "se": "0.031",
+      "treatment": "0.55"
+    },
+    "any_reading": {
+      "adjusted_itt": "0.21",
+      "control": "0.38",
+      "nominal_wald_95": [
+        "0.14728",
+        "0.27272"
+      ],
+      "panel": "C",
+      "se": "0.032",
+      "treatment": "0.60"
+    },
+    "bank_guarantees": {
+      "adjusted_itt": "0.0042",
+      "control": "0.060",
+      "nominal_wald_95": [
+        "-0.02912",
+        "0.03752"
+      ],
+      "panel": "C",
+      "se": "0.017",
+      "treatment": "0.065"
+    },
+    "citations": {
+      "adjusted_itt": "0.20",
+      "control": "0.15",
+      "nominal_wald_95": [
+        "0.12748",
+        "0.27252"
+      ],
+      "panel": "C",
+      "se": "0.037",
+      "treatment": "0.35"
+    },
+    "closure_directions": {
+      "adjusted_itt": "0.042",
+      "control": "0.16",
+      "nominal_wald_95": [
+        "-0.02268",
+        "0.10668"
+      ],
+      "panel": "C",
+      "se": "0.033",
+      "treatment": "0.20"
+    },
+    "closure_warnings": {
+      "adjusted_itt": "0.077",
+      "control": "0.094",
+      "nominal_wald_95": [
+        "0.02408",
+        "0.12992"
+      ],
+      "panel": "C",
+      "se": "0.027",
+      "treatment": "0.17"
+    },
+    "equipment_mandates": {
+      "adjusted_itt": "0.013",
+      "control": "0.027",
+      "nominal_wald_95": [
+        "-0.01444",
+        "0.04044"
+      ],
+      "panel": "C",
+      "se": "0.014",
+      "treatment": "0.040"
+    },
+    "perceived_inspections_2010": {
+      "adjusted_itt": "0.71",
+      "control": "2.92",
+      "nominal_wald_95": [
+        "0.4944",
+        "0.9256"
+      ],
+      "panel": "B",
+      "se": "0.11",
+      "treatment": "3.62"
+    },
+    "total_inspections": {
+      "adjusted_itt": "1.71",
+      "control": "1.40",
+      "nominal_wald_95": [
+        "1.4944",
+        "1.9256"
+      ],
+      "panel": "A",
+      "se": "0.11",
+      "treatment": "3.11"
+    },
+    "utility_disconnections": {
+      "adjusted_itt": "0.0021",
+      "control": "0.040",
+      "nominal_wald_95": [
+        "-0.02338",
+        "0.02758"
+      ],
+      "panel": "C",
+      "se": "0.013",
+      "treatment": "0.042"
+    }
+  },
+  "table_ii_citation_minus_each_penalty": {
+    "bank_guarantees": {
+      "adjusted_itt_difference": "0.1958",
+      "family_95_four_contrasts_envelope": [
+        "0.053250",
+        "0.338350"
+      ],
+      "nominal_95_unknown_covariance_rounding_envelope": [
+        "0.082950",
+        "0.308650"
+      ],
+      "strictly_positive_family_lower_bound": true
+    },
+    "closure_directions": {
+      "adjusted_itt_difference": "0.158",
+      "family_95_four_contrasts_envelope": [
+        "-0.025000",
+        "0.341000"
+      ],
+      "nominal_95_unknown_covariance_rounding_envelope": [
+        "0.013340",
+        "0.302660"
+      ],
+      "strictly_positive_family_lower_bound": false
+    },
+    "equipment_mandates": {
+      "adjusted_itt_difference": "0.187",
+      "family_95_four_contrasts_envelope": [
+        "0.051500",
+        "0.322500"
+      ],
+      "nominal_95_unknown_covariance_rounding_envelope": [
+        "0.079580",
+        "0.294420"
+      ],
+      "strictly_positive_family_lower_bound": true
+    },
+    "utility_disconnections": {
+      "adjusted_itt_difference": "0.1979",
+      "family_95_four_contrasts_envelope": [
+        "0.065350",
+        "0.330450"
+      ],
+      "nominal_95_unknown_covariance_rounding_envelope": [
+        "0.092890",
+        "0.302910"
+      ],
+      "strictly_positive_family_lower_bound": true
+    }
+  },
+  "table_iii_b_factorial": {
+    "compliance_indicator": {
+      "additive_no_interaction_point_only": "0.0654",
+      "control_mean": "0.614",
+      "joint_vs_neither_point_only": "0.0289",
+      "n_plant_pollutants": 4168,
+      "terms": {
+        "audit": {
+          "adjusted_itt": "0.0288",
+          "nominal_wald_95": [
+            "-0.021768",
+            "0.079368"
+          ],
+          "plant_cluster_se": "0.0258"
+        },
+        "inspection": {
+          "adjusted_itt": "0.0366",
+          "nominal_wald_95": [
+            "-0.005148",
+            "0.078348"
+          ],
+          "plant_cluster_se": "0.0213"
+        },
+        "interaction": {
+          "adjusted_itt": "-0.0365",
+          "nominal_wald_95": [
+            "-0.105688",
+            "0.032688"
+          ],
+          "plant_cluster_se": "0.0353"
+        }
+      }
+    },
+    "pollution_standardized": {
+      "additive_no_interaction_point_only": "-0.292",
+      "control_mean": "0.682",
+      "joint_vs_neither_point_only": "-0.006",
+      "n_plant_pollutants": 4168,
+      "terms": {
+        "audit": {
+          "adjusted_itt": "-0.187",
+          "nominal_wald_95": [
+            "-0.353404",
+            "-0.020596"
+          ],
+          "plant_cluster_se": "0.0849"
+        },
+        "inspection": {
+          "adjusted_itt": "-0.105",
+          "nominal_wald_95": [
+            "-0.269444",
+            "0.059444"
+          ],
+          "plant_cluster_se": "0.0839"
+        },
+        "interaction": {
+          "adjusted_itt": "0.286",
+          "nominal_wald_95": [
+            "0.00768",
+            "0.56432"
+          ],
+          "plant_cluster_se": "0.142"
+        }
+      }
+    }
+  }
+}

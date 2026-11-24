@@ -79,3 +79,7 @@ Neither the trial nor the shape bounds can rank constitutional regimes.
 
 Run `python -m empirical.audit_monitoring.olken` for the source constants,
 estimator labels, and exact rational shape bounds at 25% and 50%.
+
+A [separate Gujarat benchmark](REGULATORY_DISCRETION_BENCHMARK.md) follows
+additional inspections through citations, costly enforcement actions, and
+independently measured end-line pollution.
