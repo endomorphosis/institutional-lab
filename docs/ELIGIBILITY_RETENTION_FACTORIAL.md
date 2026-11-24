@@ -75,7 +75,9 @@ all factorial cells and the interactions. Replay with
 enumeration against a separate expected-value calculation.
 
 The proof verifies this decision kernel, not model fidelity or empirical
-prevalence. The U.S. governor estimates do not calibrate these costs,
+prevalence. The [digital-testing replay](DIGITAL_TESTING_AUDIT_BENCHMARK.md) separately
+benchmarks the divergence of an official score from an external measure.
+The U.S. governor estimates do not calibrate these costs,
 passing probabilities, or continuity values. A richer experiment should
 measure how resident exit, estate values, or external review affect the
 relative visibility of real service and display, and should allow those
