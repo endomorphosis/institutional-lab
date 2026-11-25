@@ -1,0 +1,5 @@
+import WaitPlacementSensitivity
+
+#print axioms WaitPlacementSensitivity.possible_iff_upper_crosses
+#print axioms WaitPlacementSensitivity.open_lower_guarantees
+#print axioms WaitPlacementSensitivity.five_year_threshold

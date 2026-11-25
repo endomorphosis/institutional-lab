@@ -78,3 +78,7 @@ bash lean/check.sh
 ```
 
 The [NSW receiving-side replay](NSW_HOUSING_REGISTER_BENCHMARK.md) shows why active registers, administrative removal, offer records and realized placement waits need distinct denominators.
+
+The [joint placement and timing sensitivity](WAIT_PLACEMENT_SENSITIVITY.md)
+relaxes this assay's assumption that both moves eventually place and gives
+strict thresholds on the eventual placement rate.

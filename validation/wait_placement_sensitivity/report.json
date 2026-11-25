@@ -1,0 +1,249 @@
+{
+ "conditional_moments": {
+  "deadline_years": "3",
+  "mean_years": "239/100",
+  "second_moment_years_squared": "7873/1000"
+ },
+ "likelihood": "P(timely placement) = P(eventual placement) * P(timely | eventual)",
+ "scenarios": [
+  {
+   "any_feasible_eventual_probability_allows_deterrence": false,
+   "any_feasible_eventual_probability_guarantees_deterrence": false,
+   "assumed_max_wait_years": "4",
+   "conditional_timely_infimum_open": "3143/12000",
+   "conditional_timely_maximum_attained": "3297/4000",
+   "eventual_probability_floor_for_guarantee": "74400/22001",
+   "eventual_probability_must_exceed_for_possibility": "24800/23079",
+   "paired_conditional_laws_for_all_mixed_probes": null,
+   "probe_probabilities": [
+    {
+     "eventual_placement_probability": "1",
+     "strict_deterrence_guaranteed": false,
+     "strict_deterrence_possible": false,
+     "timely_probability_attained_maximum": "3297/4000",
+     "timely_probability_infimum": "3143/12000",
+     "timely_probability_infimum_attained": false
+    }
+   ]
+  },
+  {
+   "any_feasible_eventual_probability_allows_deterrence": true,
+   "any_feasible_eventual_probability_guarantees_deterrence": false,
+   "assumed_max_wait_years": "9/2",
+   "conditional_timely_infimum_open": "862/3375",
+   "conditional_timely_maximum_attained": "6047/6750",
+   "eventual_probability_floor_for_guarantee": "20925/6034",
+   "eventual_probability_must_exceed_for_possibility": "41850/42329",
+   "paired_conditional_laws_for_all_mixed_probes": {
+    "no_strict_deterrence": {
+     "cdf_at_deadline": "345011/1350450",
+     "mean": "239/100",
+     "second_moment": "7873/1000",
+     "years_and_mass": [
+      [
+       "0",
+       "345011/1350450"
+      ],
+      [
+       "3001/1000",
+       "2882000/4498499"
+      ],
+      [
+       "9/2",
+       "70061/674550"
+      ]
+     ]
+    },
+    "strict_deterrence": {
+     "cdf_at_deadline": "6047/6750",
+     "mean": "239/100",
+     "second_moment": "7873/1000",
+     "years_and_mass": [
+      [
+       "0",
+       "862/3375"
+      ],
+      [
+       "3",
+       "1441/2250"
+      ],
+      [
+       "9/2",
+       "703/6750"
+      ]
+     ]
+    }
+   },
+   "probe_probabilities": [
+    {
+     "eventual_placement_probability": "41850/42329",
+     "strict_deterrence_guaranteed": false,
+     "strict_deterrence_possible": false,
+     "timely_probability_attained_maximum": "31/35",
+     "timely_probability_infimum": "53444/211645",
+     "timely_probability_infimum_attained": false
+    },
+    {
+     "eventual_placement_probability": "1",
+     "strict_deterrence_guaranteed": false,
+     "strict_deterrence_possible": true,
+     "timely_probability_attained_maximum": "6047/6750",
+     "timely_probability_infimum": "862/3375",
+     "timely_probability_infimum_attained": false
+    }
+   ]
+  },
+  {
+   "any_feasible_eventual_probability_allows_deterrence": true,
+   "any_feasible_eventual_probability_guarantees_deterrence": false,
+   "assumed_max_wait_years": "5",
+   "conditional_timely_infimum_open": "1251/5000",
+   "conditional_timely_maximum_attained": "9297/10000",
+   "eventual_probability_floor_for_guarantee": "31000/8757",
+   "eventual_probability_must_exceed_for_possibility": "62000/65079",
+   "paired_conditional_laws_for_all_mixed_probes": {
+    "no_strict_deterrence": {
+     "cdf_at_deadline": "375561/1500500",
+     "mean": "239/100",
+     "second_moment": "7873/1000",
+     "years_and_mass": [
+      [
+       "0",
+       "375561/1500500"
+      ],
+      [
+       "3001/1000",
+       "4077000/5998999"
+      ],
+      [
+       "5",
+       "70061/999500"
+      ]
+     ]
+    },
+    "strict_deterrence": {
+     "cdf_at_deadline": "9297/10000",
+     "mean": "239/100",
+     "second_moment": "7873/1000",
+     "years_and_mass": [
+      [
+       "0",
+       "1251/5000"
+      ],
+      [
+       "3",
+       "1359/2000"
+      ],
+      [
+       "5",
+       "703/10000"
+      ]
+     ]
+    }
+   },
+   "probe_probabilities": [
+    {
+     "eventual_placement_probability": "19/20",
+     "strict_deterrence_guaranteed": false,
+     "strict_deterrence_possible": false,
+     "timely_probability_attained_maximum": "176643/200000",
+     "timely_probability_infimum": "23769/100000",
+     "timely_probability_infimum_attained": false
+    },
+    {
+     "eventual_placement_probability": "62000/65079",
+     "strict_deterrence_guaranteed": false,
+     "strict_deterrence_possible": false,
+     "timely_probability_attained_maximum": "31/35",
+     "timely_probability_infimum": "8618/36155",
+     "timely_probability_infimum_attained": false
+    },
+    {
+     "eventual_placement_probability": "24/25",
+     "strict_deterrence_guaranteed": false,
+     "strict_deterrence_possible": true,
+     "timely_probability_attained_maximum": "27891/31250",
+     "timely_probability_infimum": "3753/15625",
+     "timely_probability_infimum_attained": false
+    },
+    {
+     "eventual_placement_probability": "1",
+     "strict_deterrence_guaranteed": false,
+     "strict_deterrence_possible": true,
+     "timely_probability_attained_maximum": "9297/10000",
+     "timely_probability_infimum": "1251/5000",
+     "timely_probability_infimum_attained": false
+    }
+   ]
+  },
+  {
+   "any_feasible_eventual_probability_allows_deterrence": true,
+   "any_feasible_eventual_probability_guarantees_deterrence": false,
+   "assumed_max_wait_years": "10",
+   "conditional_timely_infimum_open": "6803/30000",
+   "conditional_timely_maximum_attained": "69297/70000",
+   "eventual_probability_floor_for_guarantee": "186000/47621",
+   "eventual_probability_must_exceed_for_possibility": "62000/69297",
+   "paired_conditional_laws_for_all_mixed_probes": {
+    "no_strict_deterrence": {
+     "cdf_at_deadline": "681061/3001000",
+     "mean": "239/100",
+     "second_moment": "7873/1000",
+     "years_and_mass": [
+      [
+       "0",
+       "681061/3001000"
+      ],
+      [
+       "3001/1000",
+       "16027000/21003999"
+      ],
+      [
+       "10",
+       "70061/6999000"
+      ]
+     ]
+    },
+    "strict_deterrence": {
+     "cdf_at_deadline": "69297/70000",
+     "mean": "239/100",
+     "second_moment": "7873/1000",
+     "years_and_mass": [
+      [
+       "0",
+       "6803/30000"
+      ],
+      [
+       "3",
+       "16027/21000"
+      ],
+      [
+       "10",
+       "703/70000"
+      ]
+     ]
+    }
+   },
+   "probe_probabilities": [
+    {
+     "eventual_placement_probability": "62000/69297",
+     "strict_deterrence_guaranteed": false,
+     "strict_deterrence_possible": false,
+     "timely_probability_attained_maximum": "31/35",
+     "timely_probability_infimum": "210893/1039455",
+     "timely_probability_infimum_attained": false
+    },
+    {
+     "eventual_placement_probability": "1",
+     "strict_deterrence_guaranteed": false,
+     "strict_deterrence_possible": true,
+     "timely_probability_attained_maximum": "69297/70000",
+     "timely_probability_infimum": "6803/30000",
+     "timely_probability_infimum_attained": false
+    }
+   ]
+  }
+ ],
+ "scope": "hypothetical common p and q under both ruler actions and for each move",
+ "timely_probability_strict_cutoff": "31/35"
+}
