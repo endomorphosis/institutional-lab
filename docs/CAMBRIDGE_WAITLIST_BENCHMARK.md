@@ -69,3 +69,5 @@ affect settled moves under fixed vacancies.
 python -m empirical.cambridge_waitlist.replay
 python -m unittest empirical.tests.test_cambridge_waitlist -v
 ```
+
+The [deadline bounds follow-up](WAIT_DEADLINE_BOUNDS.md) finds the full range of timely-placement probabilities compatible with these moments under an explicit support ceiling.

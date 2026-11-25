@@ -1,0 +1,6 @@
+import WaitDeadlineBounds
+
+#print axioms WaitDeadlineBounds.upper_excess_certificate
+#print axioms WaitDeadlineBounds.upper_tail_certificate
+#print axioms WaitDeadlineBounds.five_year_maximum_witness
+#print axioms WaitDeadlineBounds.ceiling_can_change_possibility
