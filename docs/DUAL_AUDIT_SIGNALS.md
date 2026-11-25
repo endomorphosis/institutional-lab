@@ -78,3 +78,6 @@ coefficients do not identify the conditional alert probabilities here.
 
 Replay: `python -m validation.dual_audit_signals.assay`.
 [Exact cases](../validation/dual_audit_signals/report.json).
+
+A [separate follow-up](AUDIT_ACTION_SUBSTITUTION.md) allows the actor to
+switch between deviations and compares audit objectives under a wrongful-charge cap.

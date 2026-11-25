@@ -1,0 +1,256 @@
+{
+  "actions": [
+    "compliance",
+    "visible_deviation",
+    "quiet_deviation"
+  ],
+  "at_15_percent": {
+    "deterministic_worst_deviation": {
+      "best_responses": [
+        "quiet_deviation"
+      ],
+      "charge_rates_by_action": [
+        "1/10",
+        "7/10",
+        "1/10"
+      ],
+      "charge_rule": [
+        "0",
+        "1",
+        "0"
+      ],
+      "relative_payoffs": [
+        "0",
+        "-3",
+        "3/2"
+      ],
+      "worst_deviation": "3/2"
+    },
+    "equal_weight_mean": {
+      "best_responses": [
+        "quiet_deviation"
+      ],
+      "charge_rates_by_action": [
+        "3/20",
+        "3/4",
+        "11/40"
+      ],
+      "charge_rule": [
+        "0",
+        "1",
+        "1/2"
+      ],
+      "relative_payoffs": [
+        "0",
+        "-3",
+        "1/4"
+      ],
+      "worst_deviation": "1/4"
+    },
+    "no_charges": {
+      "best_responses": [
+        "visible_deviation"
+      ],
+      "charge_rates_by_action": [
+        "0",
+        "0",
+        "0"
+      ],
+      "charge_rule": [
+        "0",
+        "0",
+        "0"
+      ],
+      "relative_payoffs": [
+        "0",
+        "3",
+        "3/2"
+      ],
+      "worst_deviation": "3"
+    },
+    "only_original_deviation": {
+      "best_responses": [
+        "quiet_deviation"
+      ],
+      "charge_rates_by_action": [
+        "1/10",
+        "7/10",
+        "1/10"
+      ],
+      "charge_rule": [
+        "0",
+        "1",
+        "0"
+      ],
+      "relative_payoffs": [
+        "0",
+        "-3",
+        "3/2"
+      ],
+      "worst_deviation": "3/2"
+    },
+    "randomized_worst_deviation": {
+      "best_responses": [
+        "compliance"
+      ],
+      "charge_rates_by_action": [
+        "3/20",
+        "177/340",
+        "63/170"
+      ],
+      "charge_rule": [
+        "0",
+        "21/34",
+        "15/17"
+      ],
+      "relative_payoffs": [
+        "0",
+        "-12/17",
+        "-12/17"
+      ],
+      "worst_deviation": "-12/17"
+    }
+  },
+  "charge_cost": "10",
+  "false_charge_cap": "3/20",
+  "frontier": {
+    "1/10": {
+      "best_responses": [
+        "visible_deviation",
+        "quiet_deviation"
+      ],
+      "charge_rates_by_action": [
+        "1/10",
+        "13/34",
+        "79/340"
+      ],
+      "charge_rule": [
+        "0",
+        "8/17",
+        "9/17"
+      ],
+      "relative_payoffs": [
+        "0",
+        "3/17",
+        "3/17"
+      ],
+      "worst_deviation": "3/17"
+    },
+    "1/5": {
+      "best_responses": [
+        "compliance"
+      ],
+      "charge_rates_by_action": [
+        "1/6",
+        "17/30",
+        "5/12"
+      ],
+      "charge_rule": [
+        "0",
+        "2/3",
+        "1"
+      ],
+      "relative_payoffs": [
+        "0",
+        "-1",
+        "-1"
+      ],
+      "worst_deviation": "-1"
+    },
+    "11/100": {
+      "best_responses": [
+        "compliance",
+        "visible_deviation",
+        "quiet_deviation"
+      ],
+      "charge_rates_by_action": [
+        "11/100",
+        "41/100",
+        "13/50"
+      ],
+      "charge_rule": [
+        "0",
+        "1/2",
+        "3/5"
+      ],
+      "relative_payoffs": [
+        "0",
+        "0",
+        "0"
+      ],
+      "worst_deviation": "0"
+    },
+    "3/20": {
+      "best_responses": [
+        "compliance"
+      ],
+      "charge_rates_by_action": [
+        "3/20",
+        "177/340",
+        "63/170"
+      ],
+      "charge_rule": [
+        "0",
+        "21/34",
+        "15/17"
+      ],
+      "relative_payoffs": [
+        "0",
+        "-12/17",
+        "-12/17"
+      ],
+      "worst_deviation": "-12/17"
+    },
+    "3/25": {
+      "best_responses": [
+        "compliance"
+      ],
+      "charge_rates_by_action": [
+        "3/25",
+        "186/425",
+        "489/1700"
+      ],
+      "charge_rule": [
+        "0",
+        "9/17",
+        "57/85"
+      ],
+      "relative_payoffs": [
+        "0",
+        "-3/17",
+        "-3/17"
+      ],
+      "worst_deviation": "-3/17"
+    }
+  },
+  "kind": "synthetic_exact_assay",
+  "private_gain_by_action": [
+    "0",
+    "3",
+    "3/2"
+  ],
+  "randomized_weak_minimum_cap": "11/100",
+  "signal_probabilities_by_action": [
+    [
+      "4/5",
+      "1/10",
+      "1/10"
+    ],
+    [
+      "1/5",
+      "7/10",
+      "1/10"
+    ],
+    [
+      "11/20",
+      "1/10",
+      "7/20"
+    ]
+  ],
+  "signals": [
+    "ordinary",
+    "visible_marker",
+    "quiet_marker"
+  ],
+  "strict_deterministic_minimum_cap": "1/5"
+}

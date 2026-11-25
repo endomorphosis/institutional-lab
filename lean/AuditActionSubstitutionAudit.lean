@@ -1,0 +1,13 @@
+import AuditActionSubstitution
+
+#print axioms AuditActionSubstitution.ordinaryDominated
+#print axioms AuditActionSubstitution.weakBudgetNecessary
+#print axioms AuditActionSubstitution.strictBudgetNecessary
+#print axioms AuditActionSubstitution.weakBudgetAttained
+#print axioms AuditActionSubstitution.strictBudgetSufficient
+#print axioms AuditActionSubstitution.worstLowerAt15
+#print axioms AuditActionSubstitution.worstAttainedAt15
+#print axioms AuditActionSubstitution.meanLowerAt15
+#print axioms AuditActionSubstitution.meanAttainedWithSubstitution
+#print axioms AuditActionSubstitution.deterministicBudgetNecessary
+#print axioms AuditActionSubstitution.deterministicBudgetAttained
