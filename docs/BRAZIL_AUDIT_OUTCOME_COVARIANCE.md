@@ -79,3 +79,7 @@ python -m unittest empirical.tests.test_brazil_audit_covariance -v
 
 Replaying the external NPZ uses NumPy without pickle support. Neither
 the third-party archive nor its code is redistributed here.
+
+The [2004 election disclosure benchmark](BRAZIL_ELECTION_DISCLOSURE.md)
+covers a different response and shows how to bound uncertainty when
+the paired covariance is not released.
