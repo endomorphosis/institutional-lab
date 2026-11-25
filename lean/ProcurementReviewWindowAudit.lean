@@ -1,0 +1,6 @@
+import ProcurementReviewWindow
+
+#print axioms ProcurementReviewWindow.contrast
+#print axioms ProcurementReviewWindow.pathMass
+#print axioms ProcurementReviewWindow.selectiveThreshold
+#print axioms ProcurementReviewWindow.preservedContrast

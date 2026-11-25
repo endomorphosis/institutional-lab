@@ -31,3 +31,8 @@ bash lean/check.sh
 The [shared-stake extension](SHARED_RECEIPT_STAKE.md) replaces the separate
 cash penalty with early removal from office. If both channels hit the same
 continuation stake, their overlap can reverse the ruler's modeled choice.
+
+The [review-window extension](PROCUREMENT_REVIEW_WINDOW.md) keeps the
+separate cash penalty and tests what happens when residents cannot act
+until a finding is confirmed, even though a late confirmation can still
+trigger a fine.

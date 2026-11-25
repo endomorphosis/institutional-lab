@@ -1,0 +1,535 @@
+{
+ "charge": 4,
+ "gain": "5/2",
+ "initial_flag_rates": [
+  "1/20",
+  "2/5"
+ ],
+ "scope": "synthetic matched appeal and disclosure window; no regime estimates",
+ "trace": {
+  "choice": "split",
+  "fragmented": {
+   "events": {
+    "late_confirmation": {
+     "mass": "9/100",
+     "trace": {
+      "applicants": [],
+      "blocked": [],
+      "destination_receipts": {
+       "B": 0,
+       "C": 0
+      },
+      "moves": [],
+      "penalty_paid": 4,
+      "proposals": [],
+      "remaining_vacancies": {
+       "B": 1,
+       "C": 1
+      },
+      "source_loss": 0,
+      "source_receipts": 6
+     }
+    },
+    "no_finding": {
+     "mass": "3/5",
+     "trace": {
+      "applicants": [],
+      "blocked": [],
+      "destination_receipts": {
+       "B": 0,
+       "C": 0
+      },
+      "moves": [],
+      "penalty_paid": 0,
+      "proposals": [],
+      "remaining_vacancies": {
+       "B": 1,
+       "C": 1
+      },
+      "source_loss": 0,
+      "source_receipts": 6
+     }
+    },
+    "reversed": {
+     "mass": "1/25",
+     "trace": {
+      "applicants": [],
+      "blocked": [],
+      "destination_receipts": {
+       "B": 0,
+       "C": 0
+      },
+      "moves": [],
+      "penalty_paid": 0,
+      "proposals": [],
+      "remaining_vacancies": {
+       "B": 1,
+       "C": 1
+      },
+      "source_loss": 0,
+      "source_receipts": 6
+     }
+    },
+    "timely_confirmation": {
+     "mass": "27/100",
+     "trace": {
+      "applicants": [
+       "h1",
+       "h2",
+       "h3"
+      ],
+      "blocked": [
+       "h3"
+      ],
+      "destination_receipts": {
+       "B": 2,
+       "C": 2
+      },
+      "moves": [
+       [
+        "h1",
+        "B"
+       ],
+       [
+        "h2",
+        "C"
+       ]
+      ],
+      "penalty_paid": 4,
+      "proposals": [
+       [
+        "h1",
+        "B",
+        true
+       ],
+       [
+        "h2",
+        "C",
+        true
+       ],
+       [
+        "h3",
+        "B",
+        false
+       ]
+      ],
+      "remaining_vacancies": {
+       "B": 0,
+       "C": 0
+      },
+      "source_loss": 4,
+      "source_receipts": 2
+     }
+    }
+   },
+   "expected_applicants": "81/100",
+   "expected_moves": "27/50",
+   "expected_payoff": "-1/50",
+   "expected_penalty": "36/25",
+   "expected_source_loss": "27/25"
+  },
+  "lawful": {
+   "events": {
+    "late_confirmation": {
+     "mass": "1/400",
+     "trace": {
+      "applicants": [],
+      "blocked": [],
+      "destination_receipts": {
+       "B": 0,
+       "C": 0
+      },
+      "moves": [],
+      "penalty_paid": 4,
+      "proposals": [],
+      "remaining_vacancies": {
+       "B": 1,
+       "C": 1
+      },
+      "source_loss": 0,
+      "source_receipts": 6
+     }
+    },
+    "no_finding": {
+     "mass": "19/20",
+     "trace": {
+      "applicants": [],
+      "blocked": [],
+      "destination_receipts": {
+       "B": 0,
+       "C": 0
+      },
+      "moves": [],
+      "penalty_paid": 0,
+      "proposals": [],
+      "remaining_vacancies": {
+       "B": 1,
+       "C": 1
+      },
+      "source_loss": 0,
+      "source_receipts": 6
+     }
+    },
+    "reversed": {
+     "mass": "1/25",
+     "trace": {
+      "applicants": [],
+      "blocked": [],
+      "destination_receipts": {
+       "B": 0,
+       "C": 0
+      },
+      "moves": [],
+      "penalty_paid": 0,
+      "proposals": [],
+      "remaining_vacancies": {
+       "B": 1,
+       "C": 1
+      },
+      "source_loss": 0,
+      "source_receipts": 6
+     }
+    },
+    "timely_confirmation": {
+     "mass": "3/400",
+     "trace": {
+      "applicants": [
+       "h1",
+       "h2",
+       "h3"
+      ],
+      "blocked": [
+       "h3"
+      ],
+      "destination_receipts": {
+       "B": 2,
+       "C": 2
+      },
+      "moves": [
+       [
+        "h1",
+        "B"
+       ],
+       [
+        "h2",
+        "C"
+       ]
+      ],
+      "penalty_paid": 4,
+      "proposals": [
+       [
+        "h1",
+        "B",
+        true
+       ],
+       [
+        "h2",
+        "C",
+        true
+       ],
+       [
+        "h3",
+        "B",
+        false
+       ]
+      ],
+      "remaining_vacancies": {
+       "B": 0,
+       "C": 0
+      },
+      "source_loss": 4,
+      "source_receipts": 2
+     }
+    }
+   },
+   "expected_applicants": "9/400",
+   "expected_moves": "3/200",
+   "expected_payoff": "-7/100",
+   "expected_penalty": "1/25",
+   "expected_source_loss": "3/100"
+  },
+  "split_advantage": "1/20"
+ },
+ "windows": [
+  {
+   "case": "immediate",
+   "charge_stage": "initial",
+   "choice": "lawful",
+   "confirm": [
+    1,
+    1
+   ],
+   "lawful_expected_moves": "1/10",
+   "lawful_expected_penalty": "1/5",
+   "lawful_expected_receipt_loss": "1/5",
+   "split_advantage": "-3/10",
+   "split_expected_moves": "4/5",
+   "split_expected_penalty": "8/5",
+   "split_expected_receipt_loss": "8/5",
+   "timely": [
+    1,
+    1
+   ]
+  },
+  {
+   "case": "immediate",
+   "charge_stage": "confirmed",
+   "choice": "lawful",
+   "confirm": [
+    1,
+    1
+   ],
+   "lawful_expected_moves": "1/10",
+   "lawful_expected_penalty": "1/5",
+   "lawful_expected_receipt_loss": "1/5",
+   "split_advantage": "-3/10",
+   "split_expected_moves": "4/5",
+   "split_expected_penalty": "8/5",
+   "split_expected_receipt_loss": "8/5",
+   "timely": [
+    1,
+    1
+   ]
+  },
+  {
+   "case": "selective_no_delay",
+   "charge_stage": "initial",
+   "choice": "lawful",
+   "confirm": [
+    "1/5",
+    "9/10"
+   ],
+   "lawful_expected_moves": "1/50",
+   "lawful_expected_penalty": "1/5",
+   "lawful_expected_receipt_loss": "1/25",
+   "split_advantage": "-3/10",
+   "split_expected_moves": "18/25",
+   "split_expected_penalty": "8/5",
+   "split_expected_receipt_loss": "36/25",
+   "timely": [
+    1,
+    1
+   ]
+  },
+  {
+   "case": "selective_no_delay",
+   "charge_stage": "confirmed",
+   "choice": "lawful",
+   "confirm": [
+    "1/5",
+    "9/10"
+   ],
+   "lawful_expected_moves": "1/50",
+   "lawful_expected_penalty": "1/25",
+   "lawful_expected_receipt_loss": "1/25",
+   "split_advantage": "-3/10",
+   "split_expected_moves": "18/25",
+   "split_expected_penalty": "36/25",
+   "split_expected_receipt_loss": "36/25",
+   "timely": [
+    1,
+    1
+   ]
+  },
+  {
+   "case": "selective_exact_tie",
+   "charge_stage": "initial",
+   "choice": "tie",
+   "confirm": [
+    "1/5",
+    "9/10"
+   ],
+   "lawful_expected_moves": "11/700",
+   "lawful_expected_penalty": "1/5",
+   "lawful_expected_receipt_loss": "11/350",
+   "split_advantage": "0",
+   "split_expected_moves": "99/175",
+   "split_expected_penalty": "8/5",
+   "split_expected_receipt_loss": "198/175",
+   "timely": [
+    "11/14",
+    "11/14"
+   ]
+  },
+  {
+   "case": "selective_exact_tie",
+   "charge_stage": "confirmed",
+   "choice": "tie",
+   "confirm": [
+    "1/5",
+    "9/10"
+   ],
+   "lawful_expected_moves": "11/700",
+   "lawful_expected_penalty": "1/25",
+   "lawful_expected_receipt_loss": "11/350",
+   "split_advantage": "0",
+   "split_expected_moves": "99/175",
+   "split_expected_penalty": "36/25",
+   "split_expected_receipt_loss": "198/175",
+   "timely": [
+    "11/14",
+    "11/14"
+   ]
+  },
+  {
+   "case": "selective_75pct_on_time",
+   "charge_stage": "initial",
+   "choice": "split",
+   "confirm": [
+    "1/5",
+    "9/10"
+   ],
+   "lawful_expected_moves": "3/200",
+   "lawful_expected_penalty": "1/5",
+   "lawful_expected_receipt_loss": "3/100",
+   "split_advantage": "1/20",
+   "split_expected_moves": "27/50",
+   "split_expected_penalty": "8/5",
+   "split_expected_receipt_loss": "27/25",
+   "timely": [
+    "3/4",
+    "3/4"
+   ]
+  },
+  {
+   "case": "selective_75pct_on_time",
+   "charge_stage": "confirmed",
+   "choice": "split",
+   "confirm": [
+    "1/5",
+    "9/10"
+   ],
+   "lawful_expected_moves": "3/200",
+   "lawful_expected_penalty": "1/25",
+   "lawful_expected_receipt_loss": "3/100",
+   "split_advantage": "1/20",
+   "split_expected_moves": "27/50",
+   "split_expected_penalty": "36/25",
+   "split_expected_receipt_loss": "27/25",
+   "timely": [
+    "3/4",
+    "3/4"
+   ]
+  },
+  {
+   "case": "selective_80pct_on_time",
+   "charge_stage": "initial",
+   "choice": "lawful",
+   "confirm": [
+    "1/5",
+    "9/10"
+   ],
+   "lawful_expected_moves": "2/125",
+   "lawful_expected_penalty": "1/5",
+   "lawful_expected_receipt_loss": "4/125",
+   "split_advantage": "-1/50",
+   "split_expected_moves": "72/125",
+   "split_expected_penalty": "8/5",
+   "split_expected_receipt_loss": "144/125",
+   "timely": [
+    "4/5",
+    "4/5"
+   ]
+  },
+  {
+   "case": "selective_80pct_on_time",
+   "charge_stage": "confirmed",
+   "choice": "lawful",
+   "confirm": [
+    "1/5",
+    "9/10"
+   ],
+   "lawful_expected_moves": "2/125",
+   "lawful_expected_penalty": "1/25",
+   "lawful_expected_receipt_loss": "4/125",
+   "split_advantage": "-1/50",
+   "split_expected_moves": "72/125",
+   "split_expected_penalty": "36/25",
+   "split_expected_receipt_loss": "144/125",
+   "timely": [
+    "4/5",
+    "4/5"
+   ]
+  },
+  {
+   "case": "lossy_no_delay",
+   "charge_stage": "initial",
+   "choice": "lawful",
+   "confirm": [
+    "2/5",
+    "4/5"
+   ],
+   "lawful_expected_moves": "1/25",
+   "lawful_expected_penalty": "1/5",
+   "lawful_expected_receipt_loss": "2/25",
+   "split_advantage": "-1/10",
+   "split_expected_moves": "16/25",
+   "split_expected_penalty": "8/5",
+   "split_expected_receipt_loss": "32/25",
+   "timely": [
+    1,
+    1
+   ]
+  },
+  {
+   "case": "lossy_no_delay",
+   "charge_stage": "confirmed",
+   "choice": "split",
+   "confirm": [
+    "2/5",
+    "4/5"
+   ],
+   "lawful_expected_moves": "1/25",
+   "lawful_expected_penalty": "2/25",
+   "lawful_expected_receipt_loss": "2/25",
+   "split_advantage": "1/10",
+   "split_expected_moves": "16/25",
+   "split_expected_penalty": "32/25",
+   "split_expected_receipt_loss": "32/25",
+   "timely": [
+    1,
+    1
+   ]
+  },
+  {
+   "case": "targeted_delay",
+   "charge_stage": "initial",
+   "choice": "split",
+   "confirm": [
+    "1/5",
+    "9/10"
+   ],
+   "lawful_expected_moves": "1/50",
+   "lawful_expected_penalty": "1/5",
+   "lawful_expected_receipt_loss": "1/25",
+   "split_advantage": "3/50",
+   "split_expected_moves": "27/50",
+   "split_expected_penalty": "8/5",
+   "split_expected_receipt_loss": "27/25",
+   "timely": [
+    1,
+    "3/4"
+   ]
+  },
+  {
+   "case": "targeted_delay",
+   "charge_stage": "confirmed",
+   "choice": "split",
+   "confirm": [
+    "1/5",
+    "9/10"
+   ],
+   "lawful_expected_moves": "1/50",
+   "lawful_expected_penalty": "1/25",
+   "lawful_expected_receipt_loss": "1/25",
+   "split_advantage": "3/50",
+   "split_expected_moves": "27/50",
+   "split_expected_penalty": "36/25",
+   "split_expected_receipt_loss": "27/25",
+   "timely": [
+    1,
+    "3/4"
+   ]
+  }
+ ]
+}
