@@ -91,3 +91,7 @@ using district officials' survey responses rather than audited transactions.
 The [Chile procurement benchmark](CHILE_AUDIT_DISTORTION_BENCHMARK.md)
 tests whether increased audit exposure shifts spending between procedures,
 and separates scrutiny from detected infractions and eventual sanctions.
+
+The [Guatemala procurement replay](GUATEMALA_PROCUREMENT_THRESHOLD.md)
+separates price bunching at a legal procedure cutoff from evidence of
+political favoritism.
