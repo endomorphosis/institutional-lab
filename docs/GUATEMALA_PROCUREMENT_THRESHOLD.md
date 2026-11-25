@@ -26,3 +26,7 @@ python -m empirical.guatemala_procurement_threshold.replay gt-bid.tab > /tmp/gt-
 diff -u empirical/guatemala_procurement_threshold/report.json /tmp/gt-threshold.json
 python -m unittest empirical.tests.test_guatemala_procurement_threshold -v
 ```
+
+The [project-link assay](PROCUREMENT_PROJECT_LINK.md) gives a formal example
+of why the same eligible line amounts can represent either lawful projects
+or fragmented awards, and tests the value of project-level evidence.

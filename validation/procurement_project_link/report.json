@@ -1,0 +1,100 @@
+{
+  "cap": 90,
+  "coverage_budget": {
+    "noisier_link": {
+      "max_coverage_under_false_budget": "1/6",
+      "min_weak_coverage": "3/5",
+      "strict_feasible": false,
+      "weak_feasible": false
+    },
+    "project_link": {
+      "max_coverage_under_false_budget": "1/2",
+      "min_weak_coverage": "3/7",
+      "strict_feasible": true,
+      "weak_feasible": true
+    },
+    "public_ledger_only": {
+      "max_coverage_under_false_budget": "1/6",
+      "min_weak_coverage": null,
+      "strict_feasible": false,
+      "weak_feasible": false
+    }
+  },
+  "distinct_projects": {
+    "line_eligible": true,
+    "project_eligible": true,
+    "project_totals": [
+      90,
+      60
+    ]
+  },
+  "false_charge_budget": "1/20",
+  "fragmented_project": {
+    "line_eligible": true,
+    "project_eligible": false,
+    "project_totals": [
+      150
+    ]
+  },
+  "gain": 3,
+  "penalty": 10,
+  "policies": {
+    "project_link_deters": {
+      "honest_payoff": "-1/2",
+      "parameters": {
+        "conditional_false_flag": "1/10",
+        "conditional_true_flag": "4/5",
+        "coverage": "1/2"
+      },
+      "response": "honest",
+      "split_advantage": "-1/2",
+      "split_payoff": "-1",
+      "unconditional_honest_charge": "1/20",
+      "unconditional_split_charge": "2/5"
+    },
+    "project_link_tie": {
+      "honest_payoff": "-3/7",
+      "parameters": {
+        "conditional_false_flag": "1/10",
+        "conditional_true_flag": "4/5",
+        "coverage": "3/7"
+      },
+      "response": "tie",
+      "split_advantage": "0",
+      "split_payoff": "-3/7",
+      "unconditional_honest_charge": "3/70",
+      "unconditional_split_charge": "12/35"
+    },
+    "public_ledger_only": {
+      "honest_payoff": "-3/2",
+      "parameters": {
+        "conditional_false_flag": "3/10",
+        "conditional_true_flag": "3/10",
+        "coverage": "1/2"
+      },
+      "response": "split",
+      "split_advantage": "3",
+      "split_payoff": "3/2",
+      "unconditional_honest_charge": "3/20",
+      "unconditional_split_charge": "3/20"
+    },
+    "same_detection_noisier_link": {
+      "honest_payoff": "-3/2",
+      "parameters": {
+        "conditional_false_flag": "3/10",
+        "conditional_true_flag": "4/5",
+        "coverage": "1/2"
+      },
+      "response": "split",
+      "split_advantage": "1/2",
+      "split_payoff": "-1",
+      "unconditional_honest_charge": "3/20",
+      "unconditional_split_charge": "2/5"
+    }
+  },
+  "public_ledger_both_worlds": [
+    90,
+    60
+  ],
+  "scope": "synthetic two-award comparison; no estimated causal rate"
+}

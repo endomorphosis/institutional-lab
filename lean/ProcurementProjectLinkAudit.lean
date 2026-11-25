@@ -1,0 +1,9 @@
+import ProcurementProjectLink
+
+#print axioms ProcurementProjectLink.samePublicLedger
+#print axioms ProcurementProjectLink.linksDistinguish
+#print axioms ProcurementProjectLink.publicRuleSame
+#print axioms ProcurementProjectLink.utilityGap
+#print axioms ProcurementProjectLink.weakDeterrence
+#print axioms ProcurementProjectLink.strictDeterrence
+#print axioms ProcurementProjectLink.noPublicDeterrence
