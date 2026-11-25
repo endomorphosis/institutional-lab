@@ -36,3 +36,7 @@ The [review-window extension](PROCUREMENT_REVIEW_WINDOW.md) keeps the
 separate cash penalty and tests what happens when residents cannot act
 until a finding is confirmed, even though a late confirmation can still
 trigger a fine.
+
+The [informative-silence extension](INFORMATIVE_AUDIT_SILENCE.md)
+distinguishes a favorable released finding from no report at all.
+With a known selective release rule, silence can itself induce exit.

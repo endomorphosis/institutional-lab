@@ -1,0 +1,360 @@
+{
+ "controls": [
+  {
+   "applied_on": [
+    "adverse"
+   ],
+   "capacity": [
+    1,
+    1
+   ],
+   "choice": "split",
+   "control": "higher_moving_threshold",
+   "rule": "uniform",
+   "split_advantage": "1/10",
+   "threshold": "13/20"
+  },
+  {
+   "applied_on": [
+    "adverse"
+   ],
+   "capacity": [
+    1,
+    1
+   ],
+   "choice": "split",
+   "control": "threshold_exactly_selective_silence",
+   "rule": "uniform",
+   "split_advantage": "1/10",
+   "threshold": "19/31"
+  },
+  {
+   "applied_on": [
+    "adverse"
+   ],
+   "capacity": [
+    0,
+    0
+   ],
+   "choice": "split",
+   "control": "no_vacancies",
+   "rule": "uniform",
+   "split_advantage": "4/5",
+   "threshold": "11/20"
+  },
+  {
+   "applied_on": [
+    "adverse"
+   ],
+   "capacity": [
+    1,
+    1
+   ],
+   "choice": "split",
+   "control": "silence_treated_as_prior",
+   "rule": "uniform",
+   "split_advantage": "1/10",
+   "threshold": "11/20"
+  },
+  {
+   "applied_on": [],
+   "capacity": [
+    1,
+    1
+   ],
+   "choice": "split",
+   "control": "higher_moving_threshold",
+   "rule": "favorable_only",
+   "split_advantage": "4/5",
+   "threshold": "13/20"
+  },
+  {
+   "applied_on": [],
+   "capacity": [
+    1,
+    1
+   ],
+   "choice": "split",
+   "control": "threshold_exactly_selective_silence",
+   "rule": "favorable_only",
+   "split_advantage": "4/5",
+   "threshold": "19/31"
+  },
+  {
+   "applied_on": [
+    "silence"
+   ],
+   "capacity": [
+    0,
+    0
+   ],
+   "choice": "split",
+   "control": "no_vacancies",
+   "rule": "favorable_only",
+   "split_advantage": "4/5",
+   "threshold": "11/20"
+  },
+  {
+   "applied_on": [],
+   "capacity": [
+    1,
+    1
+   ],
+   "choice": "split",
+   "control": "silence_treated_as_prior",
+   "rule": "favorable_only",
+   "split_advantage": "4/5",
+   "threshold": "11/20"
+  }
+ ],
+ "matched_case": {
+  "favorable_only": {
+   "choice": "lawful",
+   "expected_loss": {
+    "lawful": "48/31",
+    "split": "76/31"
+   },
+   "expected_moves": {
+    "lawful": "24/31",
+    "split": "38/31"
+   },
+   "reference_report_rate": "1/2",
+   "signals": {
+    "adverse": {
+     "allocation": {
+      "applicants": [],
+      "blocked": [],
+      "destination_receipts": {
+       "B": 0,
+       "C": 0
+      },
+      "moves": [],
+      "proposals": [],
+      "remaining_vacancies": {
+       "B": 1,
+       "C": 1
+      },
+      "source_receipts": 6
+     },
+     "apply": false,
+     "belief_used_for_decision": null,
+     "lawful_likelihood": "0",
+     "posterior_split": null,
+     "receipt_loss": 0,
+     "split_likelihood": "0"
+    },
+    "favorable": {
+     "allocation": {
+      "applicants": [],
+      "blocked": [],
+      "destination_receipts": {
+       "B": 0,
+       "C": 0
+      },
+      "moves": [],
+      "proposals": [],
+      "remaining_vacancies": {
+       "B": 1,
+       "C": 1
+      },
+      "source_receipts": 6
+     },
+     "apply": false,
+     "belief_used_for_decision": "12/31",
+     "lawful_likelihood": "19/31",
+     "posterior_split": "12/31",
+     "receipt_loss": 0,
+     "split_likelihood": "12/31"
+    },
+    "silence": {
+     "allocation": {
+      "applicants": [
+       "h1",
+       "h2",
+       "h3"
+      ],
+      "blocked": [
+       "h3"
+      ],
+      "destination_receipts": {
+       "B": 2,
+       "C": 2
+      },
+      "moves": [
+       [
+        "h1",
+        "B"
+       ],
+       [
+        "h2",
+        "C"
+       ]
+      ],
+      "proposals": [
+       [
+        "h1",
+        "B",
+        true
+       ],
+       [
+        "h2",
+        "C",
+        true
+       ],
+       [
+        "h3",
+        "B",
+        false
+       ]
+      ],
+      "remaining_vacancies": {
+       "B": 0,
+       "C": 0
+      },
+      "source_receipts": 2
+     },
+     "apply": true,
+     "belief_used_for_decision": "19/31",
+     "lawful_likelihood": "12/31",
+     "posterior_split": "19/31",
+     "receipt_loss": 4,
+     "split_likelihood": "19/31"
+    }
+   },
+   "split_advantage": "-16/155"
+  },
+  "uniform": {
+   "choice": "split",
+   "expected_loss": {
+    "lawful": "1/10",
+    "split": "4/5"
+   },
+   "expected_moves": {
+    "lawful": "1/20",
+    "split": "2/5"
+   },
+   "reference_report_rate": "1/2",
+   "signals": {
+    "adverse": {
+     "allocation": {
+      "applicants": [
+       "h1",
+       "h2",
+       "h3"
+      ],
+      "blocked": [
+       "h3"
+      ],
+      "destination_receipts": {
+       "B": 2,
+       "C": 2
+      },
+      "moves": [
+       [
+        "h1",
+        "B"
+       ],
+       [
+        "h2",
+        "C"
+       ]
+      ],
+      "proposals": [
+       [
+        "h1",
+        "B",
+        true
+       ],
+       [
+        "h2",
+        "C",
+        true
+       ],
+       [
+        "h3",
+        "B",
+        false
+       ]
+      ],
+      "remaining_vacancies": {
+       "B": 0,
+       "C": 0
+      },
+      "source_receipts": 2
+     },
+     "apply": true,
+     "belief_used_for_decision": "8/9",
+     "lawful_likelihood": "1/40",
+     "posterior_split": "8/9",
+     "receipt_loss": 4,
+     "split_likelihood": "1/5"
+    },
+    "favorable": {
+     "allocation": {
+      "applicants": [],
+      "blocked": [],
+      "destination_receipts": {
+       "B": 0,
+       "C": 0
+      },
+      "moves": [],
+      "proposals": [],
+      "remaining_vacancies": {
+       "B": 1,
+       "C": 1
+      },
+      "source_receipts": 6
+     },
+     "apply": false,
+     "belief_used_for_decision": "12/31",
+     "lawful_likelihood": "19/40",
+     "posterior_split": "12/31",
+     "receipt_loss": 0,
+     "split_likelihood": "3/10"
+    },
+    "silence": {
+     "allocation": {
+      "applicants": [],
+      "blocked": [],
+      "destination_receipts": {
+       "B": 0,
+       "C": 0
+      },
+      "moves": [],
+      "proposals": [],
+      "remaining_vacancies": {
+       "B": 1,
+       "C": 1
+      },
+      "source_receipts": 6
+     },
+     "apply": false,
+     "belief_used_for_decision": "1/2",
+     "lawful_likelihood": "1/2",
+     "posterior_split": "1/2",
+     "receipt_loss": 0,
+     "split_likelihood": "1/2"
+    }
+   },
+   "split_advantage": "1/10"
+  }
+ },
+ "prior_split": "1/2",
+ "private_split_gain": "4/5",
+ "release_rates_adverse_favorable": {
+  "favorable_only": [
+   "0",
+   "20/31"
+  ],
+  "uniform": [
+   "1/2",
+   "1/2"
+  ]
+ },
+ "scope": "fixed reference prior, synthetic; not a Bayesian equilibrium or field estimate",
+ "threshold": "11/20",
+ "underlying_adverse_rates_lawful_split": [
+  "1/20",
+  "2/5"
+ ]
+}
