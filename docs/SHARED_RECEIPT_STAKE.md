@@ -34,3 +34,6 @@ python -m validation.shared_receipt_stake.assay
 python -m unittest empirical.tests.test_shared_receipt_stake -v
 bash lean/check.sh
 ```
+
+The [retained-title sensitivity](RETAINED_OWNERSHIP.md) lets a removed officeholder
+keep part of the same future receipts while holding settlement paths fixed.

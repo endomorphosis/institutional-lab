@@ -1,0 +1,8 @@
+import RetainedOwnership
+
+#print axioms RetainedOwnership.officesAndTitles
+#print axioms RetainedOwnership.fullTitleIndependentOfRemoval
+#print axioms RetainedOwnership.orderedRetention
+#print axioms RetainedOwnership.exampleAffine
+#print axioms RetainedOwnership.exampleThresholds
+#print axioms RetainedOwnership.exampleSharpBounds
