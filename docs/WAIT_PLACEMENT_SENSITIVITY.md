@@ -63,3 +63,6 @@ the earlier moment bounds and verifies the modeled witness comparisons.
 python -m validation.wait_placement_sensitivity.assay
 python -m unittest empirical.tests.test_wait_placement_sensitivity
 ```
+
+The [action-dependent placement test](ACTION_DEPENDENT_WAIT.md) examines
+what happens when the two ruler choices need not share the same wait law.
