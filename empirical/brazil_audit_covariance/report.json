@@ -1,0 +1,304 @@
+{
+  "contrast_weights": {
+    "legal_action_minus_conviction": [
+      0,
+      -1,
+      1
+    ],
+    "legal_action_minus_crackdown": [
+      -1,
+      0,
+      1
+    ],
+    "mean_conviction_and_legal_action": [
+      0,
+      0.5,
+      0.5
+    ]
+  },
+  "diagnostic_not_calibrated": [
+    "original raw outcome effects",
+    "event overlap",
+    "conditional sanctions",
+    "regime effects"
+  ],
+  "estimators": {
+    "BJS": {
+      "contrasts": {
+        "legal_action_minus_conviction": {
+          "draw_se": 0.004304949236,
+          "normal_95_pointwise": [
+            -0.001691151904,
+            0.015184249103
+          ],
+          "paired_se": 0.004304949236,
+          "point": 0.006746548599,
+          "zero_offdiagonal_se_diagnostic": 0.020087031594,
+          "zero_offdiagonal_to_paired_se_ratio": 4.666032162248
+        },
+        "legal_action_minus_crackdown": {
+          "draw_se": 0.016061178415,
+          "normal_95_pointwise": [
+            -0.018636290119,
+            0.044323529269
+          ],
+          "paired_se": 0.016061178415,
+          "point": 0.012843619575,
+          "zero_offdiagonal_se_diagnostic": 0.018285674883,
+          "zero_offdiagonal_to_paired_se_ratio": 1.13850144804
+        },
+        "mean_conviction_and_legal_action": {
+          "draw_se": 0.014039632194,
+          "normal_95_pointwise": [
+            0.00693148381,
+            0.061966842012
+          ],
+          "paired_se": 0.014039632194,
+          "point": 0.034449162911,
+          "zero_offdiagonal_se_diagnostic": 0.010043515797,
+          "zero_offdiagonal_to_paired_se_ratio": 0.715368868508
+        }
+      },
+      "coordinate_ids": [
+        "S05-B01-C0005",
+        "S05-B01-C0011",
+        "S05-B01-C0017"
+      ],
+      "correlation": [
+        [
+          1.0,
+          -0.0623429926,
+          0.231334122995
+        ],
+        [
+          -0.0623429926,
+          1.0,
+          0.954916564967
+        ],
+        [
+          0.231334122995,
+          0.954916564967,
+          1.0
+        ]
+      ],
+      "covariance": [
+        [
+          0.000141118908,
+          -1.0738406e-05,
+          3.8202227e-05
+        ],
+        [
+          -1.0738406e-05,
+          0.000210241841,
+          0.000192478125
+        ],
+        [
+          3.8202227e-05,
+          0.000192478125,
+          0.000193246997
+        ]
+      ],
+      "point": [
+        0.024978817635,
+        0.031075888611,
+        0.03782243721
+      ],
+      "standard_errors": [
+        0.011879347983,
+        0.014499718646,
+        0.013901330779
+      ]
+    },
+    "CSA": {
+      "contrasts": {
+        "legal_action_minus_conviction": {
+          "draw_se": 0.006316127363,
+          "normal_95_pointwise": [
+            -0.006358448246,
+            0.018400771017
+          ],
+          "paired_se": 0.006316127363,
+          "point": 0.006021161386,
+          "zero_offdiagonal_se_diagnostic": 0.027126609757,
+          "zero_offdiagonal_to_paired_se_ratio": 4.294816775861
+        },
+        "legal_action_minus_crackdown": {
+          "draw_se": 0.021842030093,
+          "normal_95_pointwise": [
+            -0.033165658097,
+            0.052455099867
+          ],
+          "paired_se": 0.021842030093,
+          "point": 0.009644720885,
+          "zero_offdiagonal_se_diagnostic": 0.025773114501,
+          "zero_offdiagonal_to_paired_se_ratio": 1.179977977845
+        },
+        "mean_conviction_and_legal_action": {
+          "draw_se": 0.01891964884,
+          "normal_95_pointwise": [
+            -0.00776785801,
+            0.066397165443
+          ],
+          "paired_se": 0.01891964884,
+          "point": 0.029314653717,
+          "zero_offdiagonal_se_diagnostic": 0.013563304878,
+          "zero_offdiagonal_to_paired_se_ratio": 0.716889884851
+        }
+      },
+      "coordinate_ids": [
+        "S05-B01-C0002",
+        "S05-B01-C0008",
+        "S05-B01-C0014"
+      ],
+      "correlation": [
+        [
+          1.0,
+          -0.040463228906,
+          0.282739578721
+        ],
+        [
+          -0.040463228906,
+          1.0,
+          0.946043649489
+        ],
+        [
+          0.282739578721,
+          0.946043649489,
+          1.0
+        ]
+      ],
+      "covariance": [
+        [
+          0.000304911717,
+          -1.3709972e-05,
+          9.3589576e-05
+        ],
+        [
+          -1.3709972e-05,
+          0.000376511243,
+          0.000347979746
+        ],
+        [
+          9.3589576e-05,
+          0.000347979746,
+          0.000359341714
+        ]
+      ],
+      "point": [
+        0.022680513525,
+        0.026304073024,
+        0.032325234409
+      ],
+      "standard_errors": [
+        0.017461721487,
+        0.019403897627,
+        0.018956310659
+      ]
+    },
+    "TWFE": {
+      "contrasts": {
+        "legal_action_minus_conviction": {
+          "draw_se": 0.005794746053,
+          "normal_95_pointwise": [
+            -0.005925640896,
+            0.01678976363
+          ],
+          "paired_se": 0.005794746053,
+          "point": 0.005432061367,
+          "zero_offdiagonal_se_diagnostic": 0.021398139056,
+          "zero_offdiagonal_to_paired_se_ratio": 3.692679344766
+        },
+        "legal_action_minus_crackdown": {
+          "draw_se": 0.018006343007,
+          "normal_95_pointwise": [
+            -0.025071980483,
+            0.045512884106
+          ],
+          "paired_se": 0.018006343007,
+          "point": 0.010220451812,
+          "zero_offdiagonal_se_diagnostic": 0.022419753009,
+          "zero_offdiagonal_to_paired_se_ratio": 1.245103072856
+        },
+        "mean_conviction_and_legal_action": {
+          "draw_se": 0.014850771262,
+          "normal_95_pointwise": [
+            0.001629992743,
+            0.059845016091
+          ],
+          "paired_se": 0.014850771262,
+          "point": 0.030737504417,
+          "zero_offdiagonal_se_diagnostic": 0.010699069528,
+          "zero_offdiagonal_to_paired_se_ratio": 0.720438645187
+        }
+      },
+      "coordinate_ids": [
+        "S05-B01-C0001",
+        "S05-B01-C0007",
+        "S05-B01-C0013"
+      ],
+      "correlation": [
+        [
+          1.0,
+          -0.009759971074,
+          0.356474853442
+        ],
+        [
+          -0.009759971074,
+          1.0,
+          0.926669635325
+        ],
+        [
+          0.356474853442,
+          0.926669635325,
+          1.0
+        ]
+      ],
+      "covariance": [
+        [
+          0.000274498619,
+          -2.45093e-06,
+          8.9208468e-05
+        ],
+        [
+          -2.45093e-06,
+          0.000229733649,
+          0.000212150637
+        ],
+        [
+          8.9208468e-05,
+          0.000212150637,
+          0.000228146706
+        ]
+      ],
+      "point": [
+        0.023233083288,
+        0.028021473733,
+        0.0334535351
+      ],
+      "standard_errors": [
+        0.016567999858,
+        0.015156967024,
+        0.015104526001
+      ]
+    }
+  },
+  "outcomes_in_matrix_order": [
+    "crackdown",
+    "conviction",
+    "legal_action"
+  ],
+  "source": {
+    "archive_path": "data/covariance/S05-B01.npz",
+    "archive_sha256": "38011064cbc6f4af2b896c063279113fd82d0192629fdd6d1a44c001a89016df",
+    "block": "S05-B01",
+    "bootstrap_draws": 999,
+    "commit": "7bb57ee4d523612be2a95fc1648efb7b5e1b0911",
+    "repository": "peterdhull/twfe-replication"
+  },
+  "source_specifications_in_matrix_order": [
+    "AUDITS-T4-C1-CRACKDOWN",
+    "AUDITS-T4-C3-CONVICTION",
+    "AUDITS-T4-C5-LEGAL-ACTION"
+  ],
+  "unit": "each outcome's own archived standard deviation"
+}

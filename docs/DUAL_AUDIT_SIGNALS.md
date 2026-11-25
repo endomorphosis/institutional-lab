@@ -81,3 +81,8 @@ Replay: `python -m validation.dual_audit_signals.assay`.
 
 A [separate follow-up](AUDIT_ACTION_SUBSTITUTION.md) allows the actor to
 switch between deviations and compares audit objectives under a wrongful-charge cap.
+
+The [Brazil enforcement benchmark](BRAZIL_AUDIT_OUTCOME_COVARIANCE.md)
+illustrates a separate kind of dependence: published effect estimates
+can have strongly correlated sampling errors. That covariance is not
+the probability that both signals fire in the same case.
