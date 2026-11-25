@@ -82,3 +82,6 @@ denominator-free stage identity, the fixed-approval ceiling, and the
 specific Riverside-versus-Orange inequality. Lean proves properties of
 the stated counts and assumptions; it neither verifies the source data
 nor identifies policy effects.
+
+The [CMTO destination benchmark](CMTO_DESTINATION_BENCHMARK.md) distinguishes
+where issued vouchers are used from whether they are used at all.

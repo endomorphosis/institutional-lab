@@ -1,0 +1,76 @@
+{
+  "per_thousand": {
+    "any_to_no_lease_bounds": [
+      0,
+      127
+    ],
+    "any_voucher_lease_difference": 5,
+    "control": [
+      154,
+      714,
+      132
+    ],
+    "estimated_effect_standard_error_any": 33,
+    "estimated_effect_standard_error_high": 42,
+    "high_opportunity_difference": 378,
+    "no_lease_to_any_bounds": [
+      5,
+      132
+    ],
+    "other_to_high_lower_witness": [
+      [
+        154,
+        0,
+        0
+      ],
+      [
+        246,
+        341,
+        127
+      ],
+      [
+        132,
+        0,
+        0
+      ]
+    ],
+    "other_to_high_rounding_only_lower_floor": "489/2",
+    "other_to_high_sharp_bounds": [
+      246,
+      532
+    ],
+    "other_to_high_upper_witness": [
+      [
+        0,
+        154,
+        0
+      ],
+      [
+        532,
+        182,
+        0
+      ],
+      [
+        0,
+        5,
+        127
+      ]
+    ],
+    "treatment": [
+      532,
+      341,
+      127
+    ]
+  },
+  "scope": "rounded plug-in counterfactual marginals, not individual transitions or confidence bounds",
+  "sources": {
+    "article": "https://doi.org/10.1257/aer.20200407",
+    "author_pdf": "https://opportunityinsights.org/wp-content/uploads/2019/08/cmto_paper.pdf",
+    "figure": "3A and 3B, Phase 1"
+  },
+  "states": [
+    "high_opportunity_lease",
+    "other_voucher_lease",
+    "no_voucher_lease"
+  ]
+}
