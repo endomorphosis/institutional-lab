@@ -74,3 +74,7 @@ python -m validation.procurement_review_window.assay
 python -m unittest empirical.tests.test_procurement_review_window -v
 bash lean/check.sh
 ```
+
+The [physical hold extension](PROCUREMENT_WINDOW_HOLD.md) separates
+preserving eligibility during review from preserving a receiving
+vacancy, and accounts for outside applicants displaced by the hold.

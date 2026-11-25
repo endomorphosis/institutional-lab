@@ -1,0 +1,8 @@
+import ProcurementWindowHold
+
+#print axioms ProcurementWindowHold.holdAloneCannotRestore
+#print axioms ProcurementWindowHold.quietSeatNeedsNoHold
+#print axioms ProcurementWindowHold.contestedSeatNeedsBoth
+#print axioms ProcurementWindowHold.eligibleLateGainEqualsOutsideDisplacement
+#print axioms ProcurementWindowHold.threshold
+#print axioms ProcurementWindowHold.marginalValue

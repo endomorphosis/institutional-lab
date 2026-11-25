@@ -1,0 +1,414 @@
+{
+ "cases": [
+  {
+   "choice": "split",
+   "fragmented": {
+    "expected_a_moves": "27/50",
+    "expected_a_receipts_lost": "27/25",
+    "expected_fine": "36/25",
+    "expected_outside_blocked_by_hold": "0",
+    "expected_outside_moves": "73/50",
+    "expected_unused_held": "0"
+   },
+   "lawful": {
+    "expected_a_moves": "3/200",
+    "expected_a_receipts_lost": "3/100",
+    "expected_fine": "1/25",
+    "expected_outside_blocked_by_hold": "0",
+    "expected_outside_moves": "397/200",
+    "expected_unused_held": "0"
+   },
+   "market": "both_arrive",
+   "policy": "baseline",
+   "split_advantage": "1/20"
+  },
+  {
+   "choice": "split",
+   "fragmented": {
+    "expected_a_moves": "27/50",
+    "expected_a_receipts_lost": "27/25",
+    "expected_fine": "36/25",
+    "expected_outside_blocked_by_hold": "0",
+    "expected_outside_moves": "73/100",
+    "expected_unused_held": "0"
+   },
+   "lawful": {
+    "expected_a_moves": "3/200",
+    "expected_a_receipts_lost": "3/100",
+    "expected_fine": "1/25",
+    "expected_outside_blocked_by_hold": "0",
+    "expected_outside_moves": "397/400",
+    "expected_unused_held": "0"
+   },
+   "market": "only_B_arrives",
+   "policy": "baseline",
+   "split_advantage": "1/20"
+  },
+  {
+   "choice": "split",
+   "fragmented": {
+    "expected_a_moves": "27/50",
+    "expected_a_receipts_lost": "27/25",
+    "expected_fine": "36/25",
+    "expected_outside_blocked_by_hold": "0",
+    "expected_outside_moves": "0",
+    "expected_unused_held": "0"
+   },
+   "lawful": {
+    "expected_a_moves": "3/200",
+    "expected_a_receipts_lost": "3/100",
+    "expected_fine": "1/25",
+    "expected_outside_blocked_by_hold": "0",
+    "expected_outside_moves": "0",
+    "expected_unused_held": "0"
+   },
+   "market": "quiet",
+   "policy": "baseline",
+   "split_advantage": "1/20"
+  },
+  {
+   "choice": "split",
+   "fragmented": {
+    "expected_a_moves": "27/50",
+    "expected_a_receipts_lost": "27/25",
+    "expected_fine": "36/25",
+    "expected_outside_blocked_by_hold": "0",
+    "expected_outside_moves": "73/50",
+    "expected_unused_held": "0"
+   },
+   "lawful": {
+    "expected_a_moves": "3/200",
+    "expected_a_receipts_lost": "3/100",
+    "expected_fine": "1/25",
+    "expected_outside_blocked_by_hold": "0",
+    "expected_outside_moves": "397/200",
+    "expected_unused_held": "0"
+   },
+   "market": "both_arrive",
+   "policy": "extend_only",
+   "split_advantage": "1/20"
+  },
+  {
+   "choice": "lawful",
+   "fragmented": {
+    "expected_a_moves": "63/100",
+    "expected_a_receipts_lost": "63/50",
+    "expected_fine": "36/25",
+    "expected_outside_blocked_by_hold": "0",
+    "expected_outside_moves": "73/100",
+    "expected_unused_held": "0"
+   },
+   "lawful": {
+    "expected_a_moves": "7/400",
+    "expected_a_receipts_lost": "7/200",
+    "expected_fine": "1/25",
+    "expected_outside_blocked_by_hold": "0",
+    "expected_outside_moves": "397/400",
+    "expected_unused_held": "0"
+   },
+   "market": "only_B_arrives",
+   "policy": "extend_only",
+   "split_advantage": "-1/8"
+  },
+  {
+   "choice": "lawful",
+   "fragmented": {
+    "expected_a_moves": "18/25",
+    "expected_a_receipts_lost": "36/25",
+    "expected_fine": "36/25",
+    "expected_outside_blocked_by_hold": "0",
+    "expected_outside_moves": "0",
+    "expected_unused_held": "0"
+   },
+   "lawful": {
+    "expected_a_moves": "1/50",
+    "expected_a_receipts_lost": "1/25",
+    "expected_fine": "1/25",
+    "expected_outside_blocked_by_hold": "0",
+    "expected_outside_moves": "0",
+    "expected_unused_held": "0"
+   },
+   "market": "quiet",
+   "policy": "extend_only",
+   "split_advantage": "-3/10"
+  },
+  {
+   "choice": "split",
+   "fragmented": {
+    "expected_a_moves": "27/50",
+    "expected_a_receipts_lost": "27/25",
+    "expected_fine": "36/25",
+    "expected_outside_blocked_by_hold": "1/10",
+    "expected_outside_moves": "34/25",
+    "expected_unused_held": "1/10"
+   },
+   "lawful": {
+    "expected_a_moves": "3/200",
+    "expected_a_receipts_lost": "3/100",
+    "expected_fine": "1/25",
+    "expected_outside_blocked_by_hold": "1/80",
+    "expected_outside_moves": "789/400",
+    "expected_unused_held": "1/80"
+   },
+   "market": "both_arrive",
+   "policy": "hold_B_only",
+   "split_advantage": "1/20"
+  },
+  {
+   "choice": "split",
+   "fragmented": {
+    "expected_a_moves": "27/50",
+    "expected_a_receipts_lost": "27/25",
+    "expected_fine": "36/25",
+    "expected_outside_blocked_by_hold": "1/10",
+    "expected_outside_moves": "63/100",
+    "expected_unused_held": "1/10"
+   },
+   "lawful": {
+    "expected_a_moves": "3/200",
+    "expected_a_receipts_lost": "3/100",
+    "expected_fine": "1/25",
+    "expected_outside_blocked_by_hold": "1/80",
+    "expected_outside_moves": "49/50",
+    "expected_unused_held": "1/80"
+   },
+   "market": "only_B_arrives",
+   "policy": "hold_B_only",
+   "split_advantage": "1/20"
+  },
+  {
+   "choice": "split",
+   "fragmented": {
+    "expected_a_moves": "27/50",
+    "expected_a_receipts_lost": "27/25",
+    "expected_fine": "36/25",
+    "expected_outside_blocked_by_hold": "0",
+    "expected_outside_moves": "0",
+    "expected_unused_held": "1/10"
+   },
+   "lawful": {
+    "expected_a_moves": "3/200",
+    "expected_a_receipts_lost": "3/100",
+    "expected_fine": "1/25",
+    "expected_outside_blocked_by_hold": "0",
+    "expected_outside_moves": "0",
+    "expected_unused_held": "1/80"
+   },
+   "market": "quiet",
+   "policy": "hold_B_only",
+   "split_advantage": "1/20"
+  },
+  {
+   "choice": "lawful",
+   "fragmented": {
+    "expected_a_moves": "63/100",
+    "expected_a_receipts_lost": "63/50",
+    "expected_fine": "36/25",
+    "expected_outside_blocked_by_hold": "1/10",
+    "expected_outside_moves": "34/25",
+    "expected_unused_held": "1/100"
+   },
+   "lawful": {
+    "expected_a_moves": "7/400",
+    "expected_a_receipts_lost": "7/200",
+    "expected_fine": "1/25",
+    "expected_outside_blocked_by_hold": "1/80",
+    "expected_outside_moves": "789/400",
+    "expected_unused_held": "1/100"
+   },
+   "market": "both_arrive",
+   "policy": "extend_and_hold_B",
+   "split_advantage": "-1/8"
+  },
+  {
+   "choice": "lawful",
+   "fragmented": {
+    "expected_a_moves": "18/25",
+    "expected_a_receipts_lost": "36/25",
+    "expected_fine": "36/25",
+    "expected_outside_blocked_by_hold": "1/10",
+    "expected_outside_moves": "63/100",
+    "expected_unused_held": "1/100"
+   },
+   "lawful": {
+    "expected_a_moves": "1/50",
+    "expected_a_receipts_lost": "1/25",
+    "expected_fine": "1/25",
+    "expected_outside_blocked_by_hold": "1/80",
+    "expected_outside_moves": "49/50",
+    "expected_unused_held": "1/100"
+   },
+   "market": "only_B_arrives",
+   "policy": "extend_and_hold_B",
+   "split_advantage": "-3/10"
+  },
+  {
+   "choice": "lawful",
+   "fragmented": {
+    "expected_a_moves": "18/25",
+    "expected_a_receipts_lost": "36/25",
+    "expected_fine": "36/25",
+    "expected_outside_blocked_by_hold": "0",
+    "expected_outside_moves": "0",
+    "expected_unused_held": "1/100"
+   },
+   "lawful": {
+    "expected_a_moves": "1/50",
+    "expected_a_receipts_lost": "1/25",
+    "expected_fine": "1/25",
+    "expected_outside_blocked_by_hold": "0",
+    "expected_outside_moves": "0",
+    "expected_unused_held": "1/100"
+   },
+   "market": "quiet",
+   "policy": "extend_and_hold_B",
+   "split_advantage": "-3/10"
+  },
+  {
+   "choice": "lawful",
+   "fragmented": {
+    "expected_a_moves": "18/25",
+    "expected_a_receipts_lost": "36/25",
+    "expected_fine": "36/25",
+    "expected_outside_blocked_by_hold": "1/5",
+    "expected_outside_moves": "63/50",
+    "expected_unused_held": "1/50"
+   },
+   "lawful": {
+    "expected_a_moves": "1/50",
+    "expected_a_receipts_lost": "1/25",
+    "expected_fine": "1/25",
+    "expected_outside_blocked_by_hold": "1/40",
+    "expected_outside_moves": "49/25",
+    "expected_unused_held": "1/50"
+   },
+   "market": "both_arrive",
+   "policy": "extend_and_hold_both",
+   "split_advantage": "-3/10"
+  },
+  {
+   "choice": "lawful",
+   "fragmented": {
+    "expected_a_moves": "18/25",
+    "expected_a_receipts_lost": "36/25",
+    "expected_fine": "36/25",
+    "expected_outside_blocked_by_hold": "1/10",
+    "expected_outside_moves": "63/100",
+    "expected_unused_held": "1/50"
+   },
+   "lawful": {
+    "expected_a_moves": "1/50",
+    "expected_a_receipts_lost": "1/25",
+    "expected_fine": "1/25",
+    "expected_outside_blocked_by_hold": "1/80",
+    "expected_outside_moves": "49/50",
+    "expected_unused_held": "1/50"
+   },
+   "market": "only_B_arrives",
+   "policy": "extend_and_hold_both",
+   "split_advantage": "-3/10"
+  },
+  {
+   "choice": "lawful",
+   "fragmented": {
+    "expected_a_moves": "18/25",
+    "expected_a_receipts_lost": "36/25",
+    "expected_fine": "36/25",
+    "expected_outside_blocked_by_hold": "0",
+    "expected_outside_moves": "0",
+    "expected_unused_held": "1/50"
+   },
+   "lawful": {
+    "expected_a_moves": "1/50",
+    "expected_a_receipts_lost": "1/25",
+    "expected_fine": "1/25",
+    "expected_outside_blocked_by_hold": "0",
+    "expected_outside_moves": "0",
+    "expected_unused_held": "1/50"
+   },
+   "market": "quiet",
+   "policy": "extend_and_hold_both",
+   "split_advantage": "-3/10"
+  }
+ ],
+ "confirm_given_flag": [
+  "1/5",
+  "9/10"
+ ],
+ "early_given_flag": "3/4",
+ "initial_rates": [
+  "1/20",
+  "2/5"
+ ],
+ "scope": "synthetic window and physical capacity; no field effect or welfare estimate",
+ "slow_confirmed_one_hold": {
+  "a_receipts_remaining": 4,
+  "a_receipts_shifted_by_place": {
+   "B": 2,
+   "C": 0
+  },
+  "early_moves": [],
+  "fine": 4,
+  "held": [
+   "B"
+  ],
+  "late_applicants": [
+   "h1",
+   "h2",
+   "h3"
+  ],
+  "late_moves": [
+   [
+    "h1",
+    "B"
+   ]
+  ],
+  "origin_moves": [
+   [
+    "h1",
+    "B"
+   ]
+  ],
+  "outside_admitted": [
+   "C"
+  ],
+  "outside_blocked_by_hold": [
+   "B"
+  ],
+  "pending_at_deadline": true,
+  "unused_held": [],
+  "vacant_at_end": {
+   "B": 0,
+   "C": 0
+  }
+ },
+ "slow_reversed_one_hold": {
+  "a_receipts_remaining": 6,
+  "a_receipts_shifted_by_place": {
+   "B": 0,
+   "C": 0
+  },
+  "early_moves": [],
+  "fine": 0,
+  "held": [
+   "B"
+  ],
+  "late_applicants": [],
+  "late_moves": [],
+  "origin_moves": [],
+  "outside_admitted": [
+   "C"
+  ],
+  "outside_blocked_by_hold": [
+   "B"
+  ],
+  "pending_at_deadline": true,
+  "unused_held": [
+   "B"
+  ],
+  "vacant_at_end": {
+   "B": 1,
+   "C": 0
+  }
+ }
+}
