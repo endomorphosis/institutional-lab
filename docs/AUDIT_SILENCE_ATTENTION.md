@@ -69,3 +69,5 @@ python -m validation.audit_silence_attention.assay
 python -m unittest empirical.tests.test_audit_silence_attention -v
 bash lean/check.sh
 ```
+
+The [within-market application follow-up](AUDIT_EXIT_JOINT_DEMAND.md) tests how joint demand and priority change those results when households apply individually.

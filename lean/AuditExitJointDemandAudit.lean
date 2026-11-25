@@ -1,0 +1,8 @@
+import AuditExitJointDemand
+
+#print axioms AuditExitJointDemand.flexible_first_identity
+#print axioms AuditExitJointDemand.restricted_first_identity
+#print axioms AuditExitJointDemand.overlap_iff_joint_atoms
+#print axioms AuditExitJointDemand.move_bounds
+#print axioms AuditExitJointDemand.possible_deterrence
+#print axioms AuditExitJointDemand.guaranteed_deterrence
