@@ -27,3 +27,7 @@ python -m validation.procurement_exit.assay
 python -m unittest empirical.tests.test_procurement_exit -v
 bash lean/check.sh
 ```
+
+The [shared-stake extension](SHARED_RECEIPT_STAKE.md) replaces the separate
+cash penalty with early removal from office. If both channels hit the same
+continuation stake, their overlap can reverse the ruler's modeled choice.

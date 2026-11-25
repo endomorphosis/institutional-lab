@@ -1,0 +1,86 @@
+{
+  "coincident": {
+    "additive_counterfactual": "-3/10",
+    "choice": "fragmented",
+    "fragmented": {
+      "double_count_if_treated_as_separate": "8/5",
+      "exit_loss_of_incumbent_if_retained": "0",
+      "incumbent_total_loss": "8/5",
+      "removal_loss": "8/5",
+      "source_receipt_shift": "8/5"
+    },
+    "lawful": {
+      "double_count_if_treated_as_separate": "1/5",
+      "exit_loss_of_incumbent_if_retained": "0",
+      "incumbent_total_loss": "1/5",
+      "removal_loss": "1/5",
+      "source_receipt_shift": "1/5"
+    },
+    "overlaps_lawful_fragmented": [
+      "1/20",
+      "2/5"
+    ],
+    "split_advantage": "11/10"
+  },
+  "disjoint": {
+    "additive_counterfactual": "-3/10",
+    "choice": "lawful",
+    "fragmented": {
+      "double_count_if_treated_as_separate": "0",
+      "exit_loss_of_incumbent_if_retained": "8/5",
+      "incumbent_total_loss": "16/5",
+      "removal_loss": "8/5",
+      "source_receipt_shift": "8/5"
+    },
+    "lawful": {
+      "double_count_if_treated_as_separate": "0",
+      "exit_loss_of_incumbent_if_retained": "1/5",
+      "incumbent_total_loss": "2/5",
+      "removal_loss": "1/5",
+      "source_receipt_shift": "1/5"
+    },
+    "overlaps_lawful_fragmented": [
+      "0",
+      "0"
+    ],
+    "split_advantage": "-3/10"
+  },
+  "full_destinations_control": [
+    "11/10",
+    "11/10"
+  ],
+  "gain": "5/2",
+  "independent": {
+    "additive_counterfactual": "-3/10",
+    "choice": "fragmented",
+    "fragmented": {
+      "double_count_if_treated_as_separate": "16/25",
+      "exit_loss_of_incumbent_if_retained": "24/25",
+      "incumbent_total_loss": "64/25",
+      "removal_loss": "8/5",
+      "source_receipt_shift": "8/5"
+    },
+    "lawful": {
+      "double_count_if_treated_as_separate": "1/100",
+      "exit_loss_of_incumbent_if_retained": "19/100",
+      "incumbent_total_loss": "39/100",
+      "removal_loss": "1/5",
+      "source_receipt_shift": "1/5"
+    },
+    "overlaps_lawful_fragmented": [
+      "1/400",
+      "4/25"
+    ],
+    "split_advantage": "33/100"
+  },
+  "marginal_rates_lawful_fragmented": [
+    "1/20",
+    "2/5"
+  ],
+  "scope": "synthetic incumbent continuation stake; disclosed exits can still settle after removal",
+  "sharp_advantage_bounds": [
+    "-1/2",
+    "13/10"
+  ],
+  "stake": 4
+}
