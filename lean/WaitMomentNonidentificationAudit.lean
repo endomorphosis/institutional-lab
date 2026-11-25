@@ -1,0 +1,3 @@
+import WaitMomentNonidentification
+
+#print axioms WaitMomentNonidentification.different_timely_placement_same_moments

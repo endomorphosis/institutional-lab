@@ -1,0 +1,305 @@
+{
+ "mean_wait_diagnostics": {
+  "equal_development_weight_mae_years": "1057/650",
+  "equal_development_weight_mean_error_years": "901/650",
+  "equal_development_weight_mse_years_squared": "72909/16250",
+  "equal_development_weight_rmse_years": 2.118185,
+  "errors_sim_minus_data_years": {
+   "Corcoran Park": "21/100",
+   "East Cambridge": "169/100",
+   "Jackson Gardens": "22/5",
+   "Jefferson Park": "-16/25",
+   "Lincoln Way": "18/25",
+   "Mid Cambridge": "207/100",
+   "Newtowne Court": "9/50",
+   "Putnam Gardens": "21/20",
+   "River Howard Homes": "141/50",
+   "Roosevelt Low-Rise": "-49/100",
+   "Roosevelt Mid-Rise": "377/100",
+   "Washington Elms": "-43/100",
+   "Woodrow Wilson": "267/100"
+  },
+  "mean_shift_leave_one_development_out_mae_years": "5917/3900",
+  "mean_wait_screen": {
+   "data": [
+    "Corcoran Park",
+    "Jackson Gardens",
+    "Jefferson Park",
+    "Newtowne Court",
+    "Putnam Gardens",
+    "Roosevelt Mid-Rise",
+    "Woodrow Wilson"
+   ],
+   "disagrees": [
+    "Corcoran Park",
+    "Jackson Gardens",
+    "Putnam Gardens",
+    "Roosevelt Low-Rise",
+    "Roosevelt Mid-Rise",
+    "Washington Elms",
+    "Woodrow Wilson"
+   ],
+   "simulated": [
+    "Jefferson Park",
+    "Newtowne Court",
+    "Roosevelt Low-Rise",
+    "Washington Elms"
+   ],
+   "years": "3"
+  },
+  "pairwise_counts": {
+   "concordant": 47,
+   "reversed": 28,
+   "tied_as_published": 3
+  },
+  "strict_reversals": [
+   [
+    "Corcoran Park",
+    "Jackson Gardens"
+   ],
+   [
+    "Corcoran Park",
+    "Putnam Gardens"
+   ],
+   [
+    "Corcoran Park",
+    "Roosevelt Low-Rise"
+   ],
+   [
+    "Corcoran Park",
+    "Washington Elms"
+   ],
+   [
+    "Corcoran Park",
+    "Woodrow Wilson"
+   ],
+   [
+    "Corcoran Park",
+    "Roosevelt Mid-Rise"
+   ],
+   [
+    "East Cambridge",
+    "Jackson Gardens"
+   ],
+   [
+    "East Cambridge",
+    "Roosevelt Mid-Rise"
+   ],
+   [
+    "Jackson Gardens",
+    "Lincoln Way"
+   ],
+   [
+    "Jackson Gardens",
+    "Mid Cambridge"
+   ],
+   [
+    "Jackson Gardens",
+    "Putnam Gardens"
+   ],
+   [
+    "Jackson Gardens",
+    "River Howard Homes"
+   ],
+   [
+    "Jackson Gardens",
+    "Roosevelt Low-Rise"
+   ],
+   [
+    "Jackson Gardens",
+    "Washington Elms"
+   ],
+   [
+    "Lincoln Way",
+    "Woodrow Wilson"
+   ],
+   [
+    "Lincoln Way",
+    "Roosevelt Mid-Rise"
+   ],
+   [
+    "Newtowne Court",
+    "Woodrow Wilson"
+   ],
+   [
+    "Newtowne Court",
+    "Roosevelt Mid-Rise"
+   ],
+   [
+    "Putnam Gardens",
+    "Roosevelt Low-Rise"
+   ],
+   [
+    "Putnam Gardens",
+    "Washington Elms"
+   ],
+   [
+    "Putnam Gardens",
+    "Woodrow Wilson"
+   ],
+   [
+    "Putnam Gardens",
+    "Roosevelt Mid-Rise"
+   ],
+   [
+    "Roosevelt Low-Rise",
+    "Washington Elms"
+   ],
+   [
+    "Roosevelt Low-Rise",
+    "Woodrow Wilson"
+   ],
+   [
+    "Roosevelt Low-Rise",
+    "Roosevelt Mid-Rise"
+   ],
+   [
+    "Washington Elms",
+    "Woodrow Wilson"
+   ],
+   [
+    "Washington Elms",
+    "Roosevelt Mid-Rise"
+   ],
+   [
+    "Woodrow Wilson",
+    "Roosevelt Mid-Rise"
+   ]
+  ]
+ },
+ "nonidentification_example": {
+  "deadline_years": 3,
+  "development": "Jackson Gardens",
+  "scope": "hypothetical population laws matching two rounded published moments, not fitted distributions",
+  "witnesses": [
+   {
+    "chance_by_deadline": "4/5",
+    "law_years_and_probability": [
+     [
+      "331/200",
+      "4/5"
+     ],
+     [
+      "533/100",
+      "1/5"
+     ]
+    ],
+    "mean_years": "239/100",
+    "variance_years_squared": "21609/10000"
+   },
+   {
+    "chance_by_deadline": "4/13",
+    "law_years_and_probability": [
+     [
+      "37/200",
+      "4/13"
+     ],
+     [
+      "337/100",
+      "9/13"
+     ]
+    ],
+    "mean_years": "239/100",
+    "variance_years_squared": "21609/10000"
+   }
+  ]
+ },
+ "published_development_waits_years": {
+  "Corcoran Park": {
+   "data_mean": "2.85",
+   "data_sd": "1.57",
+   "sim_mean": "3.06",
+   "sim_sd": "0.97"
+  },
+  "East Cambridge": {
+   "data_mean": "3.91",
+   "data_sd": "1.05",
+   "sim_mean": "5.60",
+   "sim_sd": "1.99"
+  },
+  "Jackson Gardens": {
+   "data_mean": "2.39",
+   "data_sd": "1.47",
+   "sim_mean": "6.79",
+   "sim_sd": "1.63"
+  },
+  "Jefferson Park": {
+   "data_mean": "1.79",
+   "data_sd": "1.23",
+   "sim_mean": "1.15",
+   "sim_sd": "0.52"
+  },
+  "Lincoln Way": {
+   "data_mean": "3.54",
+   "data_sd": null,
+   "sim_mean": "4.26",
+   "sim_sd": "1.25"
+  },
+  "Mid Cambridge": {
+   "data_mean": "3.91",
+   "data_sd": "1.05",
+   "sim_mean": "5.98",
+   "sim_sd": "2.20"
+  },
+  "Newtowne Court": {
+   "data_mean": "2.18",
+   "data_sd": "1.65",
+   "sim_mean": "2.36",
+   "sim_sd": "0.77"
+  },
+  "Putnam Gardens": {
+   "data_mean": "2.62",
+   "data_sd": "2.10",
+   "sim_mean": "3.67",
+   "sim_sd": "1.04"
+  },
+  "River Howard Homes": {
+   "data_mean": "3.91",
+   "data_sd": "1.05",
+   "sim_mean": "6.73",
+   "sim_sd": "2.16"
+  },
+  "Roosevelt Low-Rise": {
+   "data_mean": "3.04",
+   "data_sd": "1.33",
+   "sim_mean": "2.55",
+   "sim_sd": "0.78"
+  },
+  "Roosevelt Mid-Rise": {
+   "data_mean": "1.88",
+   "data_sd": "0.09",
+   "sim_mean": "5.65",
+   "sim_sd": "2.12"
+  },
+  "Washington Elms": {
+   "data_mean": "3.01",
+   "data_sd": "2.03",
+   "sim_mean": "2.58",
+   "sim_sd": "0.78"
+  },
+  "Woodrow Wilson": {
+   "data_mean": "1.98",
+   "data_sd": "0.64",
+   "sim_mean": "4.65",
+   "sim_sd": "1.70"
+  }
+ },
+ "published_estimation_sample_stages": {
+  "final_choice": 573,
+  "initial_choice": 1725,
+  "predicted_eligible": 6818,
+  "received_offer": 163
+ },
+ "sources": {
+  "archive": "https://doi.org/10.3886/E131162V1",
+  "article": "https://doi.org/10.1257/aer.20190516",
+  "stages_table11": "https://www.aeaweb.org/content/file?id=15000#page=26",
+  "waits_table14": "https://www.aeaweb.org/content/file?id=15000#page=27"
+ },
+ "stage_count_ratios_not_transition_estimates": {
+  "final_per_initial": "191/575",
+  "initial_per_predicted_eligible": "1725/6818",
+  "offer_per_final": "163/573",
+  "offer_per_initial": "163/1725"
+ }
+}

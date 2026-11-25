@@ -71,3 +71,5 @@ python -m validation.audit_exit_joint_demand.assay
 python -m unittest empirical.tests.test_audit_exit_joint_demand -v
 bash lean/check.sh
 ```
+
+The [Cambridge waitlist benchmark](CAMBRIDGE_WAITLIST_BENCHMARK.md) checks what published receiving-side aggregates say about the gap between applications, offers and timely placements.
