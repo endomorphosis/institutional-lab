@@ -84,3 +84,8 @@ python -m empirical.nsw_housing_register.replay
 python -m unittest empirical.tests.test_nsw_housing_register -v
 bash lean/check.sh
 ```
+
+The [California voucher funnel](CALIFORNIA_VOUCHER_FUNNEL.md) is a separate
+nested-cohort replay: it distinguishes approval after evaluation from
+observed housing after approval, but does not identify success from
+initial waitlist entry.

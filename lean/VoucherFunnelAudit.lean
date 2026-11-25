@@ -1,0 +1,5 @@
+import VoucherFunnel
+
+#print axioms VoucherFunnel.nested_stage_product
+#print axioms VoucherFunnel.fixed_approval_ceiling
+#print axioms VoucherFunnel.riverside_cannot_close_at_fixed_approval

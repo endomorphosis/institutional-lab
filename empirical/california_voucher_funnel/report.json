@@ -1,0 +1,81 @@
+{
+  "cohorts": {
+    "orange": {
+      "approved_not_observed_housed": 278,
+      "approved_per_evaluated": "333/497",
+      "counts": {
+        "approved": 999,
+        "evaluated": 1491,
+        "housed": 721
+      },
+      "housed_per_approved": "721/999",
+      "housed_per_evaluated": "103/213",
+      "housed_per_evaluated_at_common_72pct_downstream": "5994/12425",
+      "not_approved": 492
+    },
+    "riverside": {
+      "approved_not_observed_housed": 593,
+      "approved_per_evaluated": "125/911",
+      "counts": {
+        "approved": 2125,
+        "evaluated": 15487,
+        "housed": 1532
+      },
+      "housed_per_approved": "1532/2125",
+      "housed_per_evaluated": "1532/15487",
+      "housed_per_evaluated_at_common_72pct_downstream": "90/911",
+      "not_approved": 13362
+    }
+  },
+  "conditional_placement_assumed_in_common_rate_sensitivity": "18/25",
+  "fixed_riverside_approval_sensitivity": {
+    "max_housed_per_evaluated_at_perfect_placement": "125/911",
+    "remaining_gap_to_orange_at_perfect_placement": "67208/194043"
+  },
+  "orange_minus_riverside": {
+    "exact_gap_decomposition": {
+      "approval_first": {
+        "approval": "369576616/962129875",
+        "placement_given_approval": "1657/3168375"
+      },
+      "placement_first": {
+        "approval": "24847514/64616319",
+        "placement_given_approval": "1657/15471513"
+      },
+      "symmetric": {
+        "approval": "369406905067/961167745125",
+        "placement_given_approval": "302806808/961167745125"
+      }
+    },
+    "housed_per_approved": "1657/2122875",
+    "housed_per_evaluated": "1268845/3298731"
+  },
+  "scope": {
+    "cohort": "HCV applications evaluated after waitlist selection during 2022–2024",
+    "data_reliability": "undetermined for application and outcome statistics",
+    "interpretation": "descriptive, not a causal estimate or a waitlist-entry success rate",
+    "placement_observation_end": "2024-12-31",
+    "sacramento": "excluded; evaluation outcomes not consistently recorded",
+    "source": "California State Auditor Report 2024-104, published 2026-03-19",
+    "sources": {
+      "figure_9": "https://www.auditor.ca.gov/reports/2024-104/",
+      "orange_placement_table_A5": "https://www.auditor.ca.gov/wp-content/uploads/2026/03/2024-104-WP-table-A5.pdf",
+      "riverside_placement_table_B1": "https://www.auditor.ca.gov/wp-content/uploads/2026/03/2024-104-WP-table-B1.pdf",
+      "stage_timing_table_6": "https://www.auditor.ca.gov/wp-content/uploads/2026/03/2024-104-WP-table-6.pdf"
+    }
+  },
+  "separate_stage_timing_not_end_to_end": {
+    "orange": {
+      "evaluate_mean_days": 219,
+      "evaluate_median_days": 185,
+      "obtain_housing_mean_days": 88,
+      "obtain_housing_median_days": 67
+    },
+    "riverside": {
+      "evaluate_mean_days": 94,
+      "evaluate_median_days": 92,
+      "obtain_housing_mean_days": 160,
+      "obtain_housing_median_days": 58
+    }
+  }
+}
