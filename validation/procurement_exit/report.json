@@ -1,0 +1,478 @@
+{
+ "conditional_public_traces": {
+  "full": {
+   "applicants": [
+    "h1",
+    "h2",
+    "h3"
+   ],
+   "blocked": [
+    "h1",
+    "h2",
+    "h3"
+   ],
+   "destination_receipts": {
+    "B": 0,
+    "C": 0
+   },
+   "moves": [],
+   "proposals": [
+    [
+     "h1",
+     "B",
+     false
+    ],
+    [
+     "h1",
+     "C",
+     false
+    ],
+    [
+     "h2",
+     "C",
+     false
+    ],
+    [
+     "h2",
+     "B",
+     false
+    ],
+    [
+     "h3",
+     "B",
+     false
+    ]
+   ],
+   "remaining_vacancies": {
+    "B": 0,
+    "C": 0
+   },
+   "source_receipts": 6
+  },
+  "one_vacancy": {
+   "applicants": [
+    "h1",
+    "h2",
+    "h3"
+   ],
+   "blocked": [
+    "h2",
+    "h3"
+   ],
+   "destination_receipts": {
+    "B": 2,
+    "C": 0
+   },
+   "moves": [
+    [
+     "h1",
+     "B"
+    ]
+   ],
+   "proposals": [
+    [
+     "h1",
+     "B",
+     true
+    ],
+    [
+     "h2",
+     "C",
+     false
+    ],
+    [
+     "h2",
+     "B",
+     false
+    ],
+    [
+     "h3",
+     "B",
+     false
+    ]
+   ],
+   "remaining_vacancies": {
+    "B": 0,
+    "C": 0
+   },
+   "source_receipts": 4
+  },
+  "two_vacancies": {
+   "applicants": [
+    "h1",
+    "h2",
+    "h3"
+   ],
+   "blocked": [
+    "h3"
+   ],
+   "destination_receipts": {
+    "B": 2,
+    "C": 2
+   },
+   "moves": [
+    [
+     "h1",
+     "B"
+    ],
+    [
+     "h2",
+     "C"
+    ]
+   ],
+   "proposals": [
+    [
+     "h1",
+     "B",
+     true
+    ],
+    [
+     "h2",
+     "C",
+     true
+    ],
+    [
+     "h3",
+     "B",
+     false
+    ]
+   ],
+   "remaining_vacancies": {
+    "B": 0,
+    "C": 0
+   },
+   "source_receipts": 2
+  }
+ },
+ "factorial": {
+  "full": {
+   "both": {
+    "choice": "split",
+    "fragmented": {
+     "expected_applicants": "6/5",
+     "expected_moves": "0",
+     "expected_payoff": "9/10",
+     "expected_penalty": "8/5",
+     "expected_source_receipt_loss": "0",
+     "finding_probability": "2/5"
+    },
+    "lawful": {
+     "expected_applicants": "3/20",
+     "expected_moves": "0",
+     "expected_payoff": "-1/5",
+     "expected_penalty": "1/5",
+     "expected_source_receipt_loss": "0",
+     "finding_probability": "1/20"
+    },
+    "split_advantage": "11/10"
+   },
+   "neither": {
+    "choice": "split",
+    "fragmented": {
+     "expected_applicants": "0",
+     "expected_moves": "0",
+     "expected_payoff": "5/2",
+     "expected_penalty": "0",
+     "expected_source_receipt_loss": "0",
+     "finding_probability": "2/5"
+    },
+    "lawful": {
+     "expected_applicants": "0",
+     "expected_moves": "0",
+     "expected_payoff": "0",
+     "expected_penalty": "0",
+     "expected_source_receipt_loss": "0",
+     "finding_probability": "1/20"
+    },
+    "split_advantage": "5/2"
+   },
+   "private_only": {
+    "choice": "split",
+    "fragmented": {
+     "expected_applicants": "0",
+     "expected_moves": "0",
+     "expected_payoff": "9/10",
+     "expected_penalty": "8/5",
+     "expected_source_receipt_loss": "0",
+     "finding_probability": "2/5"
+    },
+    "lawful": {
+     "expected_applicants": "0",
+     "expected_moves": "0",
+     "expected_payoff": "-1/5",
+     "expected_penalty": "1/5",
+     "expected_source_receipt_loss": "0",
+     "finding_probability": "1/20"
+    },
+    "split_advantage": "11/10"
+   },
+   "public_only": {
+    "choice": "split",
+    "fragmented": {
+     "expected_applicants": "6/5",
+     "expected_moves": "0",
+     "expected_payoff": "5/2",
+     "expected_penalty": "0",
+     "expected_source_receipt_loss": "0",
+     "finding_probability": "2/5"
+    },
+    "lawful": {
+     "expected_applicants": "3/20",
+     "expected_moves": "0",
+     "expected_payoff": "0",
+     "expected_penalty": "0",
+     "expected_source_receipt_loss": "0",
+     "finding_probability": "1/20"
+    },
+    "split_advantage": "5/2"
+   }
+  },
+  "one_vacancy": {
+   "both": {
+    "choice": "split",
+    "fragmented": {
+     "expected_applicants": "6/5",
+     "expected_moves": "2/5",
+     "expected_payoff": "1/10",
+     "expected_penalty": "8/5",
+     "expected_source_receipt_loss": "4/5",
+     "finding_probability": "2/5"
+    },
+    "lawful": {
+     "expected_applicants": "3/20",
+     "expected_moves": "1/20",
+     "expected_payoff": "-3/10",
+     "expected_penalty": "1/5",
+     "expected_source_receipt_loss": "1/10",
+     "finding_probability": "1/20"
+    },
+    "split_advantage": "2/5"
+   },
+   "neither": {
+    "choice": "split",
+    "fragmented": {
+     "expected_applicants": "0",
+     "expected_moves": "0",
+     "expected_payoff": "5/2",
+     "expected_penalty": "0",
+     "expected_source_receipt_loss": "0",
+     "finding_probability": "2/5"
+    },
+    "lawful": {
+     "expected_applicants": "0",
+     "expected_moves": "0",
+     "expected_payoff": "0",
+     "expected_penalty": "0",
+     "expected_source_receipt_loss": "0",
+     "finding_probability": "1/20"
+    },
+    "split_advantage": "5/2"
+   },
+   "private_only": {
+    "choice": "split",
+    "fragmented": {
+     "expected_applicants": "0",
+     "expected_moves": "0",
+     "expected_payoff": "9/10",
+     "expected_penalty": "8/5",
+     "expected_source_receipt_loss": "0",
+     "finding_probability": "2/5"
+    },
+    "lawful": {
+     "expected_applicants": "0",
+     "expected_moves": "0",
+     "expected_payoff": "-1/5",
+     "expected_penalty": "1/5",
+     "expected_source_receipt_loss": "0",
+     "finding_probability": "1/20"
+    },
+    "split_advantage": "11/10"
+   },
+   "public_only": {
+    "choice": "split",
+    "fragmented": {
+     "expected_applicants": "6/5",
+     "expected_moves": "2/5",
+     "expected_payoff": "17/10",
+     "expected_penalty": "0",
+     "expected_source_receipt_loss": "4/5",
+     "finding_probability": "2/5"
+    },
+    "lawful": {
+     "expected_applicants": "3/20",
+     "expected_moves": "1/20",
+     "expected_payoff": "-1/10",
+     "expected_penalty": "0",
+     "expected_source_receipt_loss": "1/10",
+     "finding_probability": "1/20"
+    },
+    "split_advantage": "9/5"
+   }
+  },
+  "two_vacancies": {
+   "both": {
+    "choice": "lawful",
+    "fragmented": {
+     "expected_applicants": "6/5",
+     "expected_moves": "4/5",
+     "expected_payoff": "-7/10",
+     "expected_penalty": "8/5",
+     "expected_source_receipt_loss": "8/5",
+     "finding_probability": "2/5"
+    },
+    "lawful": {
+     "expected_applicants": "3/20",
+     "expected_moves": "1/10",
+     "expected_payoff": "-2/5",
+     "expected_penalty": "1/5",
+     "expected_source_receipt_loss": "1/5",
+     "finding_probability": "1/20"
+    },
+    "split_advantage": "-3/10"
+   },
+   "neither": {
+    "choice": "split",
+    "fragmented": {
+     "expected_applicants": "0",
+     "expected_moves": "0",
+     "expected_payoff": "5/2",
+     "expected_penalty": "0",
+     "expected_source_receipt_loss": "0",
+     "finding_probability": "2/5"
+    },
+    "lawful": {
+     "expected_applicants": "0",
+     "expected_moves": "0",
+     "expected_payoff": "0",
+     "expected_penalty": "0",
+     "expected_source_receipt_loss": "0",
+     "finding_probability": "1/20"
+    },
+    "split_advantage": "5/2"
+   },
+   "private_only": {
+    "choice": "split",
+    "fragmented": {
+     "expected_applicants": "0",
+     "expected_moves": "0",
+     "expected_payoff": "9/10",
+     "expected_penalty": "8/5",
+     "expected_source_receipt_loss": "0",
+     "finding_probability": "2/5"
+    },
+    "lawful": {
+     "expected_applicants": "0",
+     "expected_moves": "0",
+     "expected_payoff": "-1/5",
+     "expected_penalty": "1/5",
+     "expected_source_receipt_loss": "0",
+     "finding_probability": "1/20"
+    },
+    "split_advantage": "11/10"
+   },
+   "public_only": {
+    "choice": "split",
+    "fragmented": {
+     "expected_applicants": "6/5",
+     "expected_moves": "4/5",
+     "expected_payoff": "9/10",
+     "expected_penalty": "0",
+     "expected_source_receipt_loss": "8/5",
+     "finding_probability": "2/5"
+    },
+    "lawful": {
+     "expected_applicants": "3/20",
+     "expected_moves": "1/10",
+     "expected_payoff": "-1/5",
+     "expected_penalty": "0",
+     "expected_source_receipt_loss": "1/5",
+     "finding_probability": "1/20"
+    },
+    "split_advantage": "11/10"
+   }
+  }
+ },
+ "inputs": {
+  "capacities_B_C": {
+   "full": [
+    0,
+    0
+   ],
+   "one_vacancy": [
+    1,
+    0
+   ],
+   "two_vacancies": [
+    1,
+    1
+   ]
+  },
+  "gain": "5/2",
+  "penalty": 4,
+  "ranked_destinations_if_public_finding": [
+   [
+    "h1",
+    [
+     "B",
+     "C"
+    ]
+   ],
+   [
+    "h2",
+    [
+     "C",
+     "B"
+    ]
+   ],
+   [
+    "h3",
+    [
+     "B"
+    ]
+   ]
+  ],
+  "source": "A",
+  "source_receipt_per_household": 2
+ },
+ "ledger_only_signal_control": {
+  "choice": "split",
+  "fragmented": {
+   "expected_applicants": "3/20",
+   "expected_moves": "1/10",
+   "expected_payoff": "21/10",
+   "expected_penalty": "1/5",
+   "expected_source_receipt_loss": "1/5",
+   "finding_probability": "1/20"
+  },
+  "lawful": {
+   "expected_applicants": "3/20",
+   "expected_moves": "1/10",
+   "expected_payoff": "-2/5",
+   "expected_penalty": "1/5",
+   "expected_source_receipt_loss": "1/5",
+   "finding_probability": "1/20"
+  },
+  "split_advantage": "5/2"
+ },
+ "no_resident_disutility_control": {
+  "choice": "split",
+  "fragmented": {
+   "expected_applicants": "0",
+   "expected_moves": "0",
+   "expected_payoff": "9/10",
+   "expected_penalty": "8/5",
+   "expected_source_receipt_loss": "0",
+   "finding_probability": "2/5"
+  },
+  "lawful": {
+   "expected_applicants": "0",
+   "expected_moves": "0",
+   "expected_payoff": "-1/5",
+   "expected_penalty": "1/5",
+   "expected_source_receipt_loss": "0",
+   "finding_probability": "1/20"
+  },
+  "split_advantage": "11/10"
+ },
+ "scope": "synthetic three-jurisdiction mechanism, no regime estimates"
+}

@@ -36,3 +36,7 @@ python -m validation.procurement_project_link.assay
 python -m unittest empirical.tests.test_procurement_project_link -v
 bash lean/check.sh
 ```
+
+The [exit and disclosure experiment](PROCUREMENT_EXIT_DISCLOSURE.md) tests
+when a finding imposes an additional cost through completed moves into
+two alternative jurisdictions, not just through a private penalty.
