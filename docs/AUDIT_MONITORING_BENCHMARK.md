@@ -83,3 +83,7 @@ estimator labels, and exact rational shape bounds at 25% and 50%.
 A [separate Gujarat benchmark](REGULATORY_DISCRETION_BENCHMARK.md) follows
 additional inspections through citations, costly enforcement actions, and
 independently measured end-line pollution.
+
+The [Ghana audit timing replay](GHANA_AUDIT_TIMING_BENCHMARK.md) compares
+treated and control trajectories before and after release of audit findings,
+using district officials' survey responses rather than audited transactions.

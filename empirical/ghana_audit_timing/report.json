@@ -1,0 +1,172 @@
+{
+  "bootstrap": {
+    "draws_per_design": 10000,
+    "independent_wave_samples": {
+      "baseline_to_endline": {
+        "normal_95_interval": [
+          -0.77803259,
+          0.06650968
+        ],
+        "se": 0.21544446
+      },
+      "baseline_to_midline": {
+        "normal_95_interval": [
+          -0.6426714,
+          0.30138774
+        ],
+        "se": 0.24083141
+      },
+      "early_minus_late": {
+        "normal_95_interval": [
+          -0.80587683,
+          0.83483241
+        ],
+        "se": 0.41854828
+      },
+      "midline_to_endline": {
+        "normal_95_interval": [
+          -0.63549213,
+          0.26525288
+        ],
+        "se": 0.22978189
+      }
+    },
+    "same_triplet_sample_all_waves": {
+      "baseline_to_endline": {
+        "normal_95_interval": [
+          -0.80915933,
+          0.09763642
+        ],
+        "se": 0.23132545
+      },
+      "baseline_to_midline": {
+        "normal_95_interval": [
+          -0.63841902,
+          0.29713535
+        ],
+        "se": 0.23866183
+      },
+      "early_minus_late": {
+        "normal_95_interval": [
+          -0.71601654,
+          0.74497212
+        ],
+        "se": 0.37270119
+      },
+      "midline_to_endline": {
+        "normal_95_interval": [
+          -0.57342402,
+          0.20318478
+        ],
+        "se": 0.19811449
+      }
+    },
+    "seed": 1,
+    "triplets_per_wave": 50
+  },
+  "difference_in_differences": {
+    "baseline_to_endline": {
+      "exact": "-149351897491/419809104000",
+      "percentage_points": -35.57614546
+    },
+    "baseline_to_midline": {
+      "exact": "-29207435/171162222",
+      "percentage_points": -17.06418312
+    },
+    "early_minus_late": {
+      "exact": "22421406084299/1548675784656000",
+      "percentage_points": 1.44777921
+    },
+    "midline_to_endline": {
+      "exact": "-37073616703/200268432000",
+      "percentage_points": -18.51196234
+    }
+  },
+  "source": {
+    "archive_version": "1.0",
+    "doi": "10.7910/DVN/3IFDXB",
+    "rows_all_arms": 2016,
+    "sha256": "10eed82953bf1f6fb726cabf5cfd2d77c82d8f08e9581b3ed9fd37e2c0d16887",
+    "url": "https://dataverse.harvard.edu/api/access/datafile/7101208"
+  },
+  "waves": {
+    "baseline": {
+      "control": {
+        "estimate": "2081/4736",
+        "list0": {
+          "n": 128,
+          "sum": 307
+        },
+        "list1": {
+          "n": 111,
+          "sum": 315
+        },
+        "survey_rows": 244
+      },
+      "gas": {
+        "estimate": "751/1254",
+        "list0": {
+          "n": 132,
+          "sum": 310
+        },
+        "list1": {
+          "n": 114,
+          "sum": 336
+        },
+        "survey_rows": 248
+      }
+    },
+    "endline": {
+      "control": {
+        "estimate": "2817/7250",
+        "list0": {
+          "n": 116,
+          "sum": 186
+        },
+        "list1": {
+          "n": 125,
+          "sum": 249
+        },
+        "survey_rows": 247
+      },
+      "gas": {
+        "estimate": "2812/14625",
+        "list0": {
+          "n": 117,
+          "sum": 175
+        },
+        "list1": {
+          "n": 125,
+          "sum": 211
+        },
+        "survey_rows": 242
+      }
+    },
+    "midline": {
+      "control": {
+        "estimate": "3099/14756",
+        "list0": {
+          "n": 124,
+          "sum": 223
+        },
+        "list1": {
+          "n": 119,
+          "sum": 239
+        },
+        "survey_rows": 244
+      },
+      "gas": {
+        "estimate": "3029/15232",
+        "list0": {
+          "n": 119,
+          "sum": 232
+        },
+        "list1": {
+          "n": 128,
+          "sum": 275
+        },
+        "survey_rows": 249
+      }
+    }
+  }
+}
