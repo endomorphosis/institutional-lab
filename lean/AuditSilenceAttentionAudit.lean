@@ -1,0 +1,7 @@
+import AuditSilenceAttention
+
+#print axioms AuditSilenceAttention.attention_cutoff
+#print axioms AuditSilenceAttention.exact_attention_boundary
+#print axioms AuditSilenceAttention.deterrence_cutoff
+#print axioms AuditSilenceAttention.tie_at_mass_boundary
+#print axioms AuditSilenceAttention.same_mean_opposite_choices

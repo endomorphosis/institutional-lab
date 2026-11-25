@@ -72,3 +72,5 @@ bash lean/check.sh
 ```
 
 The [endogenous-belief follow-up](AUDIT_BELIEF_EQUILIBRIUM.md) checks what happens when the prior equals the ruler’s actual splitting probability.
+
+The [partial-attention follow-up](AUDIT_SILENCE_ATTENTION.md) varies the response to silence and separates synthetic thresholds from published disclosure-game evidence.
