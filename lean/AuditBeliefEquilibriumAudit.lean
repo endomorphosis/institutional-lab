@@ -1,0 +1,7 @@
+import AuditBeliefEquilibrium
+
+#print axioms AuditBeliefEquilibrium.uniform_margins
+#print axioms AuditBeliefEquilibrium.selective_margins
+#print axioms AuditBeliefEquilibrium.uniform_characterization
+#print axioms AuditBeliefEquilibrium.selective_characterization
+#print axioms AuditBeliefEquilibrium.witness_profiles

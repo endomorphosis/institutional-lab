@@ -70,3 +70,5 @@ python -m validation.informative_audit_silence.assay
 python -m unittest empirical.tests.test_informative_audit_silence -v
 bash lean/check.sh
 ```
+
+The [endogenous-belief follow-up](AUDIT_BELIEF_EQUILIBRIUM.md) checks what happens when the prior equals the ruler’s actual splitting probability.

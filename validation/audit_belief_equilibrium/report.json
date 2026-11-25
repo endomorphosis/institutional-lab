@@ -1,0 +1,377 @@
+{
+ "main": {
+  "favorable_only": {
+   "equilibria": [
+    {
+     "apply_probability_by_signal": {
+      "favorable": "0",
+      "silence": "31/35"
+     },
+     "moves_conditional_on_lawful": "24/35",
+     "posterior_split_by_signal": {
+      "favorable": "176/537",
+      "silence": "11/20"
+     },
+     "publication_probability": "1611/3131",
+     "receipt_loss_conditional_on_lawful": "48/35",
+     "receipt_loss_conditional_on_split": "76/35",
+     "split_advantage": "0",
+     "split_probability": "44/101"
+    },
+    {
+     "apply_probability_by_signal": {
+      "favorable": "4/35",
+      "silence": "1"
+     },
+     "moves_conditional_on_lawful": "32/35",
+     "posterior_split_by_signal": {
+      "favorable": "11/20",
+      "silence": "3971/5267"
+     },
+     "publication_probability": "4560/9827",
+     "receipt_loss_conditional_on_lawful": "64/35",
+     "receipt_loss_conditional_on_split": "92/35",
+     "split_advantage": "0",
+     "split_probability": "209/317"
+    },
+    {
+     "apply_probability_by_signal": {
+      "favorable": "1",
+      "silence": "1"
+     },
+     "moves_conditional_on_lawful": "2",
+     "posterior_split_by_signal": {
+      "favorable": "1",
+      "silence": "1"
+     },
+     "publication_probability": "12/31",
+     "receipt_loss_conditional_on_lawful": "4",
+     "receipt_loss_conditional_on_split": "4",
+     "split_advantage": "4/5",
+     "split_probability": "1"
+    }
+   ],
+   "moves_if_apply": 2,
+   "open_regions": [
+    {
+     "open_prior_interval": [
+      "0",
+      "44/101"
+     ],
+     "split_advantage": "4/5"
+    },
+    {
+     "open_prior_interval": [
+      "44/101",
+      "209/317"
+     ],
+     "split_advantage": "-16/155"
+    },
+    {
+     "open_prior_interval": [
+      "209/317",
+      "1"
+     ],
+     "split_advantage": "4/5"
+    }
+   ],
+   "prior_thresholds": {
+    "favorable": "209/317",
+    "silence": "44/101"
+   },
+   "receipt_loss_if_apply": 4
+  },
+  "uniform": {
+   "equilibria": [
+    {
+     "apply_probability_by_signal": {
+      "adverse": "1",
+      "favorable": "1",
+      "silence": "1"
+     },
+     "moves_conditional_on_lawful": "2",
+     "posterior_split_by_signal": {
+      "adverse": "1",
+      "favorable": "1",
+      "silence": "1"
+     },
+     "publication_probability": "1/2",
+     "receipt_loss_conditional_on_lawful": "4",
+     "receipt_loss_conditional_on_split": "4",
+     "split_advantage": "4/5",
+     "split_probability": "1"
+    }
+   ],
+   "moves_if_apply": 2,
+   "open_regions": [
+    {
+     "open_prior_interval": [
+      "0",
+      "11/83"
+     ],
+     "split_advantage": "4/5"
+    },
+    {
+     "open_prior_interval": [
+      "11/83",
+      "11/20"
+     ],
+     "split_advantage": "1/10"
+    },
+    {
+     "open_prior_interval": [
+      "11/20",
+      "209/317"
+     ],
+     "split_advantage": "1/10"
+    },
+    {
+     "open_prior_interval": [
+      "209/317",
+      "1"
+     ],
+     "split_advantage": "4/5"
+    }
+   ],
+   "prior_thresholds": {
+    "adverse": "11/83",
+    "favorable": "209/317",
+    "silence": "11/20"
+   },
+   "receipt_loss_if_apply": 4
+  }
+ },
+ "no_tie_lottery": {
+  "favorable_only": {
+   "equilibria": [
+    {
+     "apply_probability_by_signal": {
+      "favorable": "1",
+      "silence": "1"
+     },
+     "moves_conditional_on_lawful": "2",
+     "posterior_split_by_signal": {
+      "favorable": "1",
+      "silence": "1"
+     },
+     "publication_probability": "12/31",
+     "receipt_loss_conditional_on_lawful": "4",
+     "receipt_loss_conditional_on_split": "4",
+     "split_advantage": "4/5",
+     "split_probability": "1"
+    }
+   ],
+   "moves_if_apply": 2,
+   "open_regions": [
+    {
+     "open_prior_interval": [
+      "0",
+      "44/101"
+     ],
+     "split_advantage": "4/5"
+    },
+    {
+     "open_prior_interval": [
+      "44/101",
+      "209/317"
+     ],
+     "split_advantage": "-16/155"
+    },
+    {
+     "open_prior_interval": [
+      "209/317",
+      "1"
+     ],
+     "split_advantage": "4/5"
+    }
+   ],
+   "prior_thresholds": {
+    "favorable": "209/317",
+    "silence": "44/101"
+   },
+   "receipt_loss_if_apply": 4
+  },
+  "uniform": {
+   "equilibria": [
+    {
+     "apply_probability_by_signal": {
+      "adverse": "1",
+      "favorable": "1",
+      "silence": "1"
+     },
+     "moves_conditional_on_lawful": "2",
+     "posterior_split_by_signal": {
+      "adverse": "1",
+      "favorable": "1",
+      "silence": "1"
+     },
+     "publication_probability": "1/2",
+     "receipt_loss_conditional_on_lawful": "4",
+     "receipt_loss_conditional_on_split": "4",
+     "split_advantage": "4/5",
+     "split_probability": "1"
+    }
+   ],
+   "moves_if_apply": 2,
+   "open_regions": [
+    {
+     "open_prior_interval": [
+      "0",
+      "11/83"
+     ],
+     "split_advantage": "4/5"
+    },
+    {
+     "open_prior_interval": [
+      "11/83",
+      "11/20"
+     ],
+     "split_advantage": "1/10"
+    },
+    {
+     "open_prior_interval": [
+      "11/20",
+      "209/317"
+     ],
+     "split_advantage": "1/10"
+    },
+    {
+     "open_prior_interval": [
+      "209/317",
+      "1"
+     ],
+     "split_advantage": "4/5"
+    }
+   ],
+   "prior_thresholds": {
+    "adverse": "11/83",
+    "favorable": "209/317",
+    "silence": "11/20"
+   },
+   "receipt_loss_if_apply": 4
+  }
+ },
+ "no_vacancies": {
+  "favorable_only": {
+   "equilibria": [
+    {
+     "apply_probability_by_signal": {
+      "favorable": "1",
+      "silence": "1"
+     },
+     "moves_conditional_on_lawful": "0",
+     "posterior_split_by_signal": {
+      "favorable": "1",
+      "silence": "1"
+     },
+     "publication_probability": "12/31",
+     "receipt_loss_conditional_on_lawful": "0",
+     "receipt_loss_conditional_on_split": "0",
+     "split_advantage": "4/5",
+     "split_probability": "1"
+    }
+   ],
+   "moves_if_apply": 0,
+   "open_regions": [
+    {
+     "open_prior_interval": [
+      "0",
+      "44/101"
+     ],
+     "split_advantage": "4/5"
+    },
+    {
+     "open_prior_interval": [
+      "44/101",
+      "209/317"
+     ],
+     "split_advantage": "4/5"
+    },
+    {
+     "open_prior_interval": [
+      "209/317",
+      "1"
+     ],
+     "split_advantage": "4/5"
+    }
+   ],
+   "prior_thresholds": {
+    "favorable": "209/317",
+    "silence": "44/101"
+   },
+   "receipt_loss_if_apply": 0
+  },
+  "uniform": {
+   "equilibria": [
+    {
+     "apply_probability_by_signal": {
+      "adverse": "1",
+      "favorable": "1",
+      "silence": "1"
+     },
+     "moves_conditional_on_lawful": "0",
+     "posterior_split_by_signal": {
+      "adverse": "1",
+      "favorable": "1",
+      "silence": "1"
+     },
+     "publication_probability": "1/2",
+     "receipt_loss_conditional_on_lawful": "0",
+     "receipt_loss_conditional_on_split": "0",
+     "split_advantage": "4/5",
+     "split_probability": "1"
+    }
+   ],
+   "moves_if_apply": 0,
+   "open_regions": [
+    {
+     "open_prior_interval": [
+      "0",
+      "11/83"
+     ],
+     "split_advantage": "4/5"
+    },
+    {
+     "open_prior_interval": [
+      "11/83",
+      "11/20"
+     ],
+     "split_advantage": "4/5"
+    },
+    {
+     "open_prior_interval": [
+      "11/20",
+      "209/317"
+     ],
+     "split_advantage": "4/5"
+    },
+    {
+     "open_prior_interval": [
+      "209/317",
+      "1"
+     ],
+     "split_advantage": "4/5"
+    }
+   ],
+   "prior_thresholds": {
+    "adverse": "11/83",
+    "favorable": "209/317",
+    "silence": "11/20"
+   },
+   "receipt_loss_if_apply": 0
+  }
+ },
+ "private_split_gain": "4/5",
+ "release_rates_adverse_favorable": {
+  "favorable_only": [
+   "0",
+   "20/31"
+  ],
+  "uniform": [
+   "1/2",
+   "1/2"
+  ]
+ },
+ "resident_exit_threshold": "11/20",
+ "scope": "synthetic one-period game with common public randomizer at ties"
+}
