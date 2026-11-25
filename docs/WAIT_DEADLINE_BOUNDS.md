@@ -76,3 +76,5 @@ python -m validation.wait_deadline_bounds.assay
 python -m unittest empirical.tests.test_wait_deadline_bounds -v
 bash lean/check.sh
 ```
+
+The [NSW receiving-side replay](NSW_HOUSING_REGISTER_BENCHMARK.md) shows why active registers, administrative removal, offer records and realized placement waits need distinct denominators.

@@ -1,0 +1,123 @@
+{
+ "age_stock": {
+  "source_wording_over_counts_by_years_already_waited": {
+   "5": 18800,
+   "10": 6000,
+   "20": 750
+  },
+  "strict_lower_share_of_active_register": {
+   "5": "4700/14083",
+   "10": "1500/14083",
+   "20": "375/28166"
+  }
+ },
+ "bridge_by_category": {
+  "general": {
+   "additions": 9688,
+   "ending_active": 46904,
+   "housed_divided_by_opening_plus_additions": "1979/57995",
+   "net_other_reductions": 9112,
+   "new_tenancies": 1979,
+   "opening_active": 48307
+  },
+  "priority": {
+   "additions": 8657,
+   "ending_active": 9428,
+   "housed_divided_by_opening_plus_additions": "3139/8115",
+   "net_other_reductions": 524,
+   "new_tenancies": 6278,
+   "opening_active": 7573
+  }
+ },
+ "bridge_total": {
+  "additions": 18345,
+  "ending_active": 56332,
+  "housed_divided_by_opening_plus_additions": "8257/74225",
+  "net_other_reductions": 9636,
+  "new_tenancies": 8257,
+  "opening_active": 55880
+ },
+ "compatible_simplified_accounting": {
+  "endpoints_and_no_net_reclassification": [
+   {
+    "net_general_to_priority": -524,
+    "other_general_reductions": 9636,
+    "other_priority_reductions": 0,
+    "overall_other_reductions": 9636
+   },
+   {
+    "net_general_to_priority": 0,
+    "other_general_reductions": 9112,
+    "other_priority_reductions": 524,
+    "overall_other_reductions": 9636
+   },
+   {
+    "net_general_to_priority": 9112,
+    "other_general_reductions": 0,
+    "other_priority_reductions": 9636,
+    "overall_other_reductions": 9636
+   }
+  ],
+  "scope": "only nonnegative other removals and net category changes; not observed causes",
+  "signed_net_general_to_priority_range": [
+   -524,
+   9112
+  ]
+ },
+ "new_tenancies_general_priority_by_year": {
+  "2020\u201321": [
+   3719,
+   5635
+  ],
+  "2021\u201322": [
+   2978,
+   5330
+  ],
+  "2022\u201323": [
+   2486,
+   5732
+  ],
+  "2023\u201324": [
+   1979,
+   6278
+  ]
+ },
+ "offer_records_separate_denominator": {
+  "accepted_published_rounded_percent": 60,
+  "duplicate_offers_possible": true,
+  "internal_benchmark_days": 9,
+  "june_2024_mean_shortlist_to_signing_days": "32.7",
+  "refused": 4478,
+  "withdrawn": 3280
+ },
+ "period": "NSW financial year 2023\u201324; stock dates 30 June 2023 and 30 June 2024",
+ "published_median_wait_among_new_tenancies_months": {
+  "general": "20.1",
+  "priority": "3.5"
+ },
+ "sources": {
+  "audit": "https://www.audit.nsw.gov.au/sites/default/files/documents/Final%20report%20-%20Social%20Housing.pdf",
+  "opening": "https://csi.nsw.gov.au/content/dam/dcj/dcj-website/documents/about-us/facsiar/research-seminars/past-seminars/2024/Peter-Reily-Slides-.pdf"
+ },
+ "tenancy_mix_arithmetic": {
+  "all_tenancies_change": -1097,
+  "general_share_baseline_end": [
+   "3719/9354",
+   "1979/8257"
+  ],
+  "general_tenancy_change": -1740,
+  "mix_first_volume_and_mix": [
+   "-2170963/8257",
+   "-12196217/8257"
+  ],
+  "priority_tenancy_change": 643,
+  "symmetric_volume_and_mix": [
+   "-53993625853/154471956",
+   "-214787577587/154471956"
+  ],
+  "volume_first_volume_and_mix": [
+   "-4079743/9354",
+   "-12196217/9354"
+  ]
+ }
+}
