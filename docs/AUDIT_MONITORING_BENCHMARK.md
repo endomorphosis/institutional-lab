@@ -87,3 +87,7 @@ independently measured end-line pollution.
 The [Ghana audit timing replay](GHANA_AUDIT_TIMING_BENCHMARK.md) compares
 treated and control trajectories before and after release of audit findings,
 using district officials' survey responses rather than audited transactions.
+
+The [Chile procurement benchmark](CHILE_AUDIT_DISTORTION_BENCHMARK.md)
+tests whether increased audit exposure shifts spending between procedures,
+and separates scrutiny from detected infractions and eventual sanctions.

@@ -1,0 +1,115 @@
+{
+  "additional_audits_descriptive_only": {
+    "adjusted_check_gap_fraction_in_award_stage": "1427/1583",
+    "adjusted_followup_95_normal_envelope": [
+      "-43/2500",
+      "643/2500"
+    ],
+    "adjusted_followup_probability_difference": "3/25",
+    "adjusted_infraction_gap_fraction_in_award_stage": "112/135",
+    "unadjusted_checks_per_auction_vs_direct_ratio": "5065/1891",
+    "unadjusted_detected_infractions_per_auction_vs_direct_ratio": "390/179"
+  },
+  "paper_doi": "10.1257/app.20220512",
+  "paper_pdf_sha256": "a398462c470bf1b832821637b53ec3d81fc7a38f5ae603df39ce661be155c82e",
+  "rd_columns": {
+    "3": {
+      "bonferroni_95_both_expected_signs": false,
+      "direct_minus_auction": {
+        "95_envelope": [
+          "31/2500",
+          "619/2500"
+        ],
+        "estimate": "13/100"
+      },
+      "direct_plus_auction": {
+        "95_envelope": [
+          "-157/1250",
+          "137/1250"
+        ],
+        "estimate": "-1/125"
+      },
+      "first_stage_squared_z": "32761/4761",
+      "individual_95_normal_envelopes": {
+        "auction_T4A": [
+          "-3293/25000",
+          "-157/25000"
+        ],
+        "audit_T3": [
+          "143/3125",
+          "3953/12500"
+        ],
+        "direct_T4B": [
+          "153/25000",
+          "2897/25000"
+        ]
+      },
+      "ratio_sensitivity": {
+        "auction": {
+          "raw_wald_point": "-69/181",
+          "unknown_covariance_normal_inversion": [
+            "-3293/1144",
+            "-157/7906"
+          ]
+        },
+        "direct": {
+          "raw_wald_point": "61/181",
+          "unknown_covariance_normal_inversion": [
+            "153/7906",
+            "2897/1144"
+          ]
+        }
+      }
+    },
+    "6": {
+      "bonferroni_95_both_expected_signs": true,
+      "direct_minus_auction": {
+        "95_envelope": [
+          "701/12500",
+          "3249/12500"
+        ],
+        "estimate": "79/500"
+      },
+      "direct_plus_auction": {
+        "95_envelope": [
+          "-356/3125",
+          "281/3125"
+        ],
+        "estimate": "-3/250"
+      },
+      "first_stage_squared_z": "37249/7056",
+      "individual_95_normal_envelopes": {
+        "auction_T4A": [
+          "-431/3125",
+          "-401/12500"
+        ],
+        "audit_T3": [
+          "709/25000",
+          "8941/25000"
+        ],
+        "direct_T4B": [
+          "3/125",
+          "61/500"
+        ]
+      },
+      "ratio_sensitivity": {
+        "auction": {
+          "raw_wald_point": "-85/193",
+          "unknown_covariance_normal_inversion": [
+            "-3448/709",
+            "-802/8941"
+          ]
+        },
+        "direct": {
+          "raw_wald_point": "73/193",
+          "unknown_covariance_normal_inversion": [
+            "600/8941",
+            "3050/709"
+          ]
+        }
+      }
+    }
+  },
+  "z_individual": "49/25",
+  "z_two_contrasts_bonferroni": "1121/500"
+}
