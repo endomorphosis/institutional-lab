@@ -62,3 +62,7 @@ Replay: `python -m empirical.regional_tax_base.replay`.
 The [historical contribution-floor test](REGIONAL_CONTRIBUTION_FLOOR.md)
 shows how an in-region move can still shrink the pool if the receiving
 municipality starts below its own qualifying base.
+
+The [three-jurisdiction routing experiment](REGIONAL_EXIT_ROUTING.md)
+puts that distinction into an owner-incentive comparison, with exit count
+and total slots held fixed and an explicit assumed link to private value.

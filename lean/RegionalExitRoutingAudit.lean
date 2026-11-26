@@ -1,0 +1,7 @@
+import RegionalExitRouting
+#print axioms RegionalExitRouting.feasible_iff_interval
+#print axioms RegionalExitRouting.endpoint_routes
+#print axioms RegionalExitRouting.loss_bounds
+#print axioms RegionalExitRouting.robust_restraint_iff
+#print axioms RegionalExitRouting.robust_deviation_iff
+#print axioms RegionalExitRouting.zero_premium_invariance

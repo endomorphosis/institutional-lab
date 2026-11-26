@@ -1,0 +1,193 @@
+{
+  "documented_pool_rule_not_private_value": {
+    "contribution_rate_of_eligible_ci_growth": "2/5",
+    "house_research": "https://www.house.mn.gov/hrd/pubs/fiscaldis.pdf#page=16",
+    "manual": "https://www.revenue.state.mn.us/sites/default/files/2025-09/manual-september-2025.pdf#page=302"
+  },
+  "scenarios": {
+    "either_outcome_feasible": {
+      "classification": "routing_dependent",
+      "completed_incremental_moves": 100,
+      "endpoint_allocations_inside_outside": [
+        [
+          50,
+          50
+        ],
+        [
+          20,
+          80
+        ]
+      ],
+      "inside_outside_slots": [
+        50,
+        80
+      ],
+      "minimum_feasible_outside_moves_for_strict_restraint": 67,
+      "origin_public_capacity_loss_bounds": [
+        "135/2",
+        "72"
+      ],
+      "outside_moves_bounds": [
+        50,
+        80
+      ],
+      "owner_continuation_loss_bounds": [
+        "135/2",
+        "72"
+      ],
+      "owner_deviation_advantage_bounds": [
+        "-2",
+        "5/2"
+      ]
+    },
+    "mostly_inside_feasible": {
+      "classification": "strict_deviation",
+      "completed_incremental_moves": 100,
+      "endpoint_allocations_inside_outside": [
+        [
+          80,
+          20
+        ],
+        [
+          50,
+          50
+        ]
+      ],
+      "inside_outside_slots": [
+        80,
+        50
+      ],
+      "minimum_feasible_outside_moves_for_strict_restraint": null,
+      "origin_public_capacity_loss_bounds": [
+        "63",
+        "135/2"
+      ],
+      "outside_moves_bounds": [
+        20,
+        50
+      ],
+      "owner_continuation_loss_bounds": [
+        "63",
+        "135/2"
+      ],
+      "owner_deviation_advantage_bounds": [
+        "5/2",
+        "7"
+      ]
+    },
+    "mostly_outside_required": {
+      "classification": "strict_restraint",
+      "completed_incremental_moves": 100,
+      "endpoint_allocations_inside_outside": [
+        [
+          20,
+          80
+        ],
+        [
+          0,
+          100
+        ]
+      ],
+      "inside_outside_slots": [
+        20,
+        110
+      ],
+      "minimum_feasible_outside_moves_for_strict_restraint": 80,
+      "origin_public_capacity_loss_bounds": [
+        "72",
+        "75"
+      ],
+      "outside_moves_bounds": [
+        80,
+        100
+      ],
+      "owner_continuation_loss_bounds": [
+        "72",
+        "75"
+      ],
+      "owner_deviation_advantage_bounds": [
+        "-5",
+        "-2"
+      ]
+    },
+    "no_pool_control": {
+      "classification": "strict_restraint",
+      "completed_incremental_moves": 100,
+      "endpoint_allocations_inside_outside": [
+        [
+          50,
+          50
+        ],
+        [
+          20,
+          80
+        ]
+      ],
+      "inside_outside_slots": [
+        50,
+        80
+      ],
+      "minimum_feasible_outside_moves_for_strict_restraint": 50,
+      "origin_public_capacity_loss_bounds": [
+        "100",
+        "100"
+      ],
+      "outside_moves_bounds": [
+        50,
+        80
+      ],
+      "owner_continuation_loss_bounds": [
+        "100",
+        "100"
+      ],
+      "owner_deviation_advantage_bounds": [
+        "-30",
+        "-30"
+      ]
+    },
+    "zero_private_link_control": {
+      "classification": "strict_deviation",
+      "completed_incremental_moves": 100,
+      "endpoint_allocations_inside_outside": [
+        [
+          50,
+          50
+        ],
+        [
+          20,
+          80
+        ]
+      ],
+      "inside_outside_slots": [
+        50,
+        80
+      ],
+      "minimum_feasible_outside_moves_for_strict_restraint": null,
+      "origin_public_capacity_loss_bounds": [
+        "135/2",
+        "72"
+      ],
+      "outside_moves_bounds": [
+        50,
+        80
+      ],
+      "owner_continuation_loss_bounds": [
+        "0",
+        "0"
+      ],
+      "owner_deviation_advantage_bounds": [
+        "70",
+        "70"
+      ]
+    }
+  },
+  "scope": "Three jurisdictions; fixed incremental completed moves; no estimated private value or household exit response.",
+  "synthetic_inputs": {
+    "exposure_per_move": 1,
+    "gain": 70,
+    "nonfiscal_loss_per_move": 0,
+    "origin_weight": "3/8",
+    "owner_value_per_capacity": 1,
+    "pool_share": "2/5"
+  }
+}
