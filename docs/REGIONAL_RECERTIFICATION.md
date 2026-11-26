@@ -56,3 +56,6 @@ weight vintage. A comparison that reuses pre-move weights is
 not generally valid after the distribution inputs are recertified.
 
 Replay: `python -m empirical.regional_tax_base.recertification`.
+
+To convert capacity to an apportioned levy, rather than treating it as
+revenue, see [regional levy apportionment](REGIONAL_LEVY_APPORTIONMENT.md).
