@@ -66,3 +66,7 @@ from aggregate turnover.
 Replay: `python -m empirical.irs_route_margins.replay`.
 To check the original extract against both IRS downloads, pass
 `--verify-raw PATH_TO_OUTFLOW PATH_TO_INFLOW` in that order.
+
+The [one-route follow-up](IRS_ONE_DIRECTED_ROUTE.md) asks how much
+additional data is enough to recover the score and protect its sign
+from bounded count error.
