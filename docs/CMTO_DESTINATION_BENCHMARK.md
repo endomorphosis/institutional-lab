@@ -63,3 +63,6 @@ witnesses.
 python -m empirical.cmto_destination.replay
 python -m unittest empirical.tests.test_cmto_destination
 ```
+
+The [Phase 2 replication](CMTO_PHASE_TWO_BENCHMARK.md) checks where the same
+accounting generalizes and where the overall lease-up response differs.

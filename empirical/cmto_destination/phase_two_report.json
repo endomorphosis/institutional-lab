@@ -1,0 +1,272 @@
+{
+ "analysis_sample_n": 287,
+ "control_outcomes_per_thousand": [
+  125,
+  533,
+  342
+ ],
+ "full_services_joint_lower_frontier": {
+  "endpoint_witnesses": [
+   [
+    [
+     125,
+     0,
+     0
+    ],
+    [
+     169,
+     364,
+     0
+    ],
+    [
+     239,
+     0,
+     103
+    ]
+   ],
+   [
+    [
+     125,
+     0,
+     0
+    ],
+    [
+     66,
+     364,
+     103
+    ],
+    [
+     342,
+     0,
+     0
+    ]
+   ]
+  ],
+  "gain_any_range_per_thousand": [
+   239,
+   342
+  ],
+  "sum_floor_per_thousand": 408
+ },
+ "full_services_phase_two_minus_phase_one_point_effects_per_thousand": {
+  "any": 234,
+  "high": 30
+ },
+ "scope": "two separate experiments; rounded point-estimate bounds are not intervals for sampling uncertainty",
+ "source_panels": {
+  "any": "Appendix Figure 10A",
+  "high": "Figure 8"
+ },
+ "source_pdf": "https://opportunityinsights.org/wp-content/uploads/2019/08/cmto_paper.pdf",
+ "states": [
+  "high_opportunity_lease",
+  "other_voucher_lease",
+  "no_voucher_lease"
+ ],
+ "versus_phase_two_control": {
+  "full_services": {
+   "any_to_no_lease_sharp_bounds": [
+    0,
+    103
+   ],
+   "effects_per_thousand": {
+    "any": 239,
+    "high": 408,
+    "other": -169
+   },
+   "no_lease_to_any_sharp_bounds": [
+    239,
+    342
+   ],
+   "no_lease_to_high_sharp_bounds": [
+    0,
+    342
+   ],
+   "other_to_high_endpoint_witnesses": [
+    [
+     [
+      125,
+      0,
+      0
+     ],
+     [
+      66,
+      364,
+      103
+     ],
+     [
+      342,
+      0,
+      0
+     ]
+    ],
+    [
+     [
+      0,
+      125,
+      0
+     ],
+     [
+      533,
+      0,
+      0
+     ],
+     [
+      0,
+      239,
+      103
+     ]
+    ]
+   ],
+   "other_to_high_sharp_bounds": [
+    66,
+    533
+   ],
+   "outcomes_per_thousand": [
+    533,
+    364,
+    103
+   ],
+   "published_effect_standard_errors_per_thousand": {
+    "any": 66,
+    "high": 69
+   }
+  },
+  "incentivized_information": {
+   "any_to_no_lease_sharp_bounds": [
+    0,
+    107
+   ],
+   "effects_per_thousand": {
+    "any": 235,
+    "high": 89,
+    "other": 146
+   },
+   "no_lease_to_any_sharp_bounds": [
+    235,
+    342
+   ],
+   "no_lease_to_high_sharp_bounds": [
+    0,
+    214
+   ],
+   "other_to_high_endpoint_witnesses": [
+    [
+     [
+      125,
+      0,
+      0
+     ],
+     [
+      0,
+      533,
+      0
+     ],
+     [
+      89,
+      146,
+      107
+     ]
+    ],
+    [
+     [
+      0,
+      125,
+      0
+     ],
+     [
+      214,
+      319,
+      0
+     ],
+     [
+      0,
+      235,
+      107
+     ]
+    ]
+   ],
+   "other_to_high_sharp_bounds": [
+    0,
+    214
+   ],
+   "outcomes_per_thousand": [
+    214,
+    679,
+    107
+   ],
+   "published_effect_standard_errors_per_thousand": {
+    "any": 68,
+    "high": 64
+   }
+  },
+  "reduced_services": {
+   "any_to_no_lease_sharp_bounds": [
+    0,
+    177
+   ],
+   "effects_per_thousand": {
+    "any": 165,
+    "high": 138,
+    "other": 27
+   },
+   "no_lease_to_any_sharp_bounds": [
+    165,
+    342
+   ],
+   "no_lease_to_high_sharp_bounds": [
+    0,
+    263
+   ],
+   "other_to_high_endpoint_witnesses": [
+    [
+     [
+      125,
+      0,
+      0
+     ],
+     [
+      0,
+      533,
+      0
+     ],
+     [
+      138,
+      27,
+      177
+     ]
+    ],
+    [
+     [
+      0,
+      125,
+      0
+     ],
+     [
+      263,
+      270,
+      0
+     ],
+     [
+      0,
+      165,
+      177
+     ]
+    ]
+   ],
+   "other_to_high_sharp_bounds": [
+    0,
+    263
+   ],
+   "outcomes_per_thousand": [
+    263,
+    560,
+    177
+   ],
+   "published_effect_standard_errors_per_thousand": {
+    "any": 72,
+    "high": 65
+   }
+  }
+ }
+}
