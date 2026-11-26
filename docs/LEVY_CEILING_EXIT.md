@@ -50,3 +50,7 @@ Replay: `python -m empirical.regional_tax_base.levy_ceiling_exit`.
 An actual cap can apply at a finer level than the jurisdiction.
 See [Oregon parcel compression](OREGON_PARCEL_COMPRESSION.md) for the result
 of applying limits parcel by parcel when levies overlap.
+
+[Fixed-target levy support under typed exit routing](ROUTED_LEVY_SUPPORT.md)
+compares the supported levy across matched route assignments, including when
+the restraint baseline already cannot meet the target.

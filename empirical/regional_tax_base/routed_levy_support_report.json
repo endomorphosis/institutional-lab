@@ -1,0 +1,448 @@
+{
+  "cases": {
+    "baseline_already_short": {
+      "baseline_levy_limit": "200",
+      "baseline_levy_supported": "200",
+      "baseline_target_shortfall": "15",
+      "deviation_levy_limit_loss_bounds": [
+        "2703/100",
+        "2901/100"
+      ],
+      "deviation_levy_supported_bounds": [
+        "17099/100",
+        "17297/100"
+      ],
+      "deviation_target_shortfall_bounds": [
+        "4203/100",
+        "4401/100"
+      ],
+      "distributed_capacity_loss_bounds": [
+        "303/40",
+        "501/40"
+      ],
+      "incremental_levy_support_loss_bounds": [
+        "2703/100",
+        "2901/100"
+      ],
+      "local_capacity_loss": "60",
+      "local_ceiling": "0.40",
+      "other_private_loss": "0",
+      "outcome": "strict_restraint",
+      "outside_allocation_lowest_then_highest_exposure": [
+        [
+          50,
+          17
+        ],
+        [
+          17,
+          50
+        ]
+      ],
+      "owner_continuation_loss_bounds": [
+        "2703/100",
+        "2901/100"
+      ],
+      "owner_deviation_advantage_bounds": [
+        "-2801/100",
+        "-2603/100"
+      ],
+      "prior_rate": "0.40",
+      "sum_capacity_loss_bounds": [
+        "2703/40",
+        "2901/40"
+      ]
+    },
+    "equal_rate_boundary": {
+      "baseline_levy_limit": "250",
+      "baseline_levy_supported": "215",
+      "baseline_target_shortfall": "0",
+      "deviation_levy_limit_loss_bounds": [
+        "2703/80",
+        "2901/80"
+      ],
+      "deviation_levy_supported_bounds": [
+        "17099/80",
+        "215"
+      ],
+      "deviation_target_shortfall_bounds": [
+        "0",
+        "101/80"
+      ],
+      "distributed_capacity_loss_bounds": [
+        "303/40",
+        "501/40"
+      ],
+      "incremental_levy_support_loss_bounds": [
+        "0",
+        "101/80"
+      ],
+      "local_capacity_loss": "60",
+      "local_ceiling": "0.50",
+      "other_private_loss": "0",
+      "outcome": "routing_dependent",
+      "outside_allocation_lowest_then_highest_exposure": [
+        [
+          50,
+          17
+        ],
+        [
+          17,
+          50
+        ]
+      ],
+      "owner_continuation_loss_bounds": [
+        "0",
+        "101/80"
+      ],
+      "owner_deviation_advantage_bounds": [
+        "-21/80",
+        "1"
+      ],
+      "prior_rate": "0.50",
+      "sum_capacity_loss_bounds": [
+        "2703/40",
+        "2901/40"
+      ]
+    },
+    "equal_rate_loose": {
+      "baseline_levy_limit": "255",
+      "baseline_levy_supported": "215",
+      "baseline_target_shortfall": "0",
+      "deviation_levy_limit_loss_bounds": [
+        "137853/4000",
+        "147951/4000"
+      ],
+      "deviation_levy_supported_bounds": [
+        "215",
+        "215"
+      ],
+      "deviation_target_shortfall_bounds": [
+        "0",
+        "0"
+      ],
+      "distributed_capacity_loss_bounds": [
+        "303/40",
+        "501/40"
+      ],
+      "incremental_levy_support_loss_bounds": [
+        "0",
+        "0"
+      ],
+      "local_capacity_loss": "60",
+      "local_ceiling": "0.51",
+      "other_private_loss": "0",
+      "outcome": "strict_deviation",
+      "outside_allocation_lowest_then_highest_exposure": [
+        [
+          50,
+          17
+        ],
+        [
+          17,
+          50
+        ]
+      ],
+      "owner_continuation_loss_bounds": [
+        "0",
+        "0"
+      ],
+      "owner_deviation_advantage_bounds": [
+        "1",
+        "1"
+      ],
+      "prior_rate": "0.51",
+      "sum_capacity_loss_bounds": [
+        "2703/40",
+        "2901/40"
+      ]
+    },
+    "equal_rate_tight": {
+      "baseline_levy_limit": "245",
+      "baseline_levy_supported": "215",
+      "baseline_target_shortfall": "0",
+      "deviation_levy_limit_loss_bounds": [
+        "132447/4000",
+        "142149/4000"
+      ],
+      "deviation_levy_supported_bounds": [
+        "837851/4000",
+        "847553/4000"
+      ],
+      "deviation_target_shortfall_bounds": [
+        "12447/4000",
+        "22149/4000"
+      ],
+      "distributed_capacity_loss_bounds": [
+        "303/40",
+        "501/40"
+      ],
+      "incremental_levy_support_loss_bounds": [
+        "12447/4000",
+        "22149/4000"
+      ],
+      "local_capacity_loss": "60",
+      "local_ceiling": "0.49",
+      "other_private_loss": "0",
+      "outcome": "strict_restraint",
+      "outside_allocation_lowest_then_highest_exposure": [
+        [
+          50,
+          17
+        ],
+        [
+          17,
+          50
+        ]
+      ],
+      "owner_continuation_loss_bounds": [
+        "12447/4000",
+        "22149/4000"
+      ],
+      "owner_deviation_advantage_bounds": [
+        "-18149/4000",
+        "-8447/4000"
+      ],
+      "prior_rate": "0.49",
+      "sum_capacity_loss_bounds": [
+        "2703/40",
+        "2901/40"
+      ]
+    },
+    "independent_private_loss": {
+      "baseline_levy_limit": "255",
+      "baseline_levy_supported": "215",
+      "baseline_target_shortfall": "0",
+      "deviation_levy_limit_loss_bounds": [
+        "137853/4000",
+        "147951/4000"
+      ],
+      "deviation_levy_supported_bounds": [
+        "215",
+        "215"
+      ],
+      "deviation_target_shortfall_bounds": [
+        "0",
+        "0"
+      ],
+      "distributed_capacity_loss_bounds": [
+        "303/40",
+        "501/40"
+      ],
+      "incremental_levy_support_loss_bounds": [
+        "0",
+        "0"
+      ],
+      "local_capacity_loss": "60",
+      "local_ceiling": "0.51",
+      "nonfiscal_per_move": "1/50",
+      "other_private_loss": "2",
+      "outcome": "strict_restraint",
+      "outside_allocation_lowest_then_highest_exposure": [
+        [
+          50,
+          17
+        ],
+        [
+          17,
+          50
+        ]
+      ],
+      "owner_continuation_loss_bounds": [
+        "2",
+        "2"
+      ],
+      "owner_deviation_advantage_bounds": [
+        "-1",
+        "-1"
+      ],
+      "prior_rate": "0.51",
+      "sum_capacity_loss_bounds": [
+        "2703/40",
+        "2901/40"
+      ]
+    },
+    "null_owner_exposure": {
+      "baseline_levy_limit": "245",
+      "baseline_levy_supported": "215",
+      "baseline_target_shortfall": "0",
+      "deviation_levy_limit_loss_bounds": [
+        "132447/4000",
+        "142149/4000"
+      ],
+      "deviation_levy_supported_bounds": [
+        "837851/4000",
+        "847553/4000"
+      ],
+      "deviation_target_shortfall_bounds": [
+        "12447/4000",
+        "22149/4000"
+      ],
+      "distributed_capacity_loss_bounds": [
+        "303/40",
+        "501/40"
+      ],
+      "incremental_levy_support_loss_bounds": [
+        "12447/4000",
+        "22149/4000"
+      ],
+      "local_capacity_loss": "60",
+      "local_ceiling": "0.49",
+      "other_private_loss": "0",
+      "outcome": "strict_deviation",
+      "outside_allocation_lowest_then_highest_exposure": [
+        [
+          50,
+          17
+        ],
+        [
+          17,
+          50
+        ]
+      ],
+      "owner_continuation_loss_bounds": [
+        "0",
+        "0"
+      ],
+      "owner_deviation_advantage_bounds": [
+        "1",
+        "1"
+      ],
+      "owner_per_levy": 0,
+      "prior_rate": "0.49",
+      "sum_capacity_loss_bounds": [
+        "2703/40",
+        "2901/40"
+      ]
+    },
+    "same_headroom_local_high": {
+      "baseline_levy_limit": "250",
+      "baseline_levy_supported": "215",
+      "baseline_target_shortfall": "0",
+      "deviation_levy_limit_loss_bounds": [
+        "14703/400",
+        "14901/400"
+      ],
+      "deviation_levy_supported_bounds": [
+        "85099/400",
+        "85297/400"
+      ],
+      "deviation_target_shortfall_bounds": [
+        "703/400",
+        "901/400"
+      ],
+      "distributed_capacity_loss_bounds": [
+        "303/40",
+        "501/40"
+      ],
+      "incremental_levy_support_loss_bounds": [
+        "703/400",
+        "901/400"
+      ],
+      "local_capacity_loss": "60",
+      "local_ceiling": "0.60",
+      "other_private_loss": "0",
+      "outcome": "strict_restraint",
+      "outside_allocation_lowest_then_highest_exposure": [
+        [
+          50,
+          17
+        ],
+        [
+          17,
+          50
+        ]
+      ],
+      "owner_continuation_loss_bounds": [
+        "703/400",
+        "901/400"
+      ],
+      "owner_deviation_advantage_bounds": [
+        "-501/400",
+        "-303/400"
+      ],
+      "prior_rate": "0.10",
+      "sum_capacity_loss_bounds": [
+        "2703/40",
+        "2901/40"
+      ]
+    },
+    "same_headroom_local_low": {
+      "baseline_levy_limit": "250",
+      "baseline_levy_supported": "215",
+      "baseline_target_shortfall": "0",
+      "deviation_levy_limit_loss_bounds": [
+        "12327/400",
+        "14109/400"
+      ],
+      "deviation_levy_supported_bounds": [
+        "85891/400",
+        "215"
+      ],
+      "deviation_target_shortfall_bounds": [
+        "0",
+        "109/400"
+      ],
+      "distributed_capacity_loss_bounds": [
+        "303/40",
+        "501/40"
+      ],
+      "incremental_levy_support_loss_bounds": [
+        "0",
+        "109/400"
+      ],
+      "local_capacity_loss": "60",
+      "local_ceiling": "0.40",
+      "other_private_loss": "0",
+      "outcome": "strict_deviation",
+      "outside_allocation_lowest_then_highest_exposure": [
+        [
+          50,
+          17
+        ],
+        [
+          17,
+          50
+        ]
+      ],
+      "owner_continuation_loss_bounds": [
+        "0",
+        "109/400"
+      ],
+      "owner_deviation_advantage_bounds": [
+        "291/400",
+        "1"
+      ],
+      "prior_rate": "0.90",
+      "sum_capacity_loss_bounds": [
+        "2703/40",
+        "2901/40"
+      ]
+    }
+  },
+  "common_inputs": {
+    "distributed_base": 100,
+    "gain": 1,
+    "local_base": 400,
+    "nonfiscal_per_move": 0,
+    "origin_weight": "3/8",
+    "owner_per_levy": 1,
+    "pool_share": "2/5",
+    "target": 215
+  },
+  "mover_class_counts_and_exposure": [
+    [
+      50,
+      "1/2"
+    ],
+    [
+      50,
+      "3/2"
+    ]
+  ],
+  "observed_outside_moves": 67,
+  "scope": "Synthetic matched routes and rate ceilings, not statutory limits, receipts, or owner exposures.",
+  "slots_inside_outside": [
+    50,
+    80
+  ]
+}

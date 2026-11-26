@@ -65,3 +65,7 @@ eligible commercial-industrial capacity or owner PV in this ledger.
 
 [Exact report](../empirical/regional_tax_base/regional_exit_composition_report.json):
 `python -m empirical.regional_tax_base.regional_exit_composition`.
+
+[Fixed-target levy support](ROUTED_LEVY_SUPPORT.md) applies component-specific
+rates and a funding threshold to these same route endpoints, rather than
+equating lost capacity with lost levy or owner value.

@@ -1,0 +1,8 @@
+import RoutedLevySupport
+
+#print axioms RoutedLevySupport.shortfall_increase
+#print axioms RoutedLevySupport.no_loss_iff
+#print axioms RoutedLevySupport.incremental_is_loss_above_available_headroom
+#print axioms RoutedLevySupport.incremental_monotone
+#print axioms RoutedLevySupport.bounded_by_attainable_extrema
+#print axioms RoutedLevySupport.private_gain_bounds
