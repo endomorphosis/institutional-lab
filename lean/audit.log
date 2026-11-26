@@ -838,3 +838,8 @@
 'LaggedLocalRate.below_one_contracts' depends on axioms: [propext, Classical.choice, Quot.sound]
 'LaggedLocalRate.unit_ratio_reflects' depends on axioms: [propext]
 'LaggedLocalRate.above_one_expands' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LevyCeilingExit.loss_reduces_ceiling' depends on axioms: [propext, Quot.sound]
+'LevyCeilingExit.funding_gap_iff_above_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LevyCeilingExit.funding_gap_equals_weighted_loss_less_slack' depends on axioms: [propext, Quot.sound]
+'LevyCeilingExit.reserves_and_unfunded_split_gap' depends on axioms: [propext, Quot.sound]
+'LevyCeilingExit.unfunded_iff_beyond_reserves' depends on axioms: [propext, Classical.choice, Quot.sound]

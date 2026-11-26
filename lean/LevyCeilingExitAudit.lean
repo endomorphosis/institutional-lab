@@ -1,0 +1,7 @@
+import LevyCeilingExit
+
+#print axioms LevyCeilingExit.loss_reduces_ceiling
+#print axioms LevyCeilingExit.funding_gap_iff_above_ceiling
+#print axioms LevyCeilingExit.funding_gap_equals_weighted_loss_less_slack
+#print axioms LevyCeilingExit.reserves_and_unfunded_split_gap
+#print axioms LevyCeilingExit.unfunded_iff_beyond_reserves

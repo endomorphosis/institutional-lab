@@ -57,3 +57,6 @@ should separately report this lagged tax-rate response, any change in fiscal
 resources, and any strategic response by leaders or taxpayers.
 
 Replay: `python -m empirical.regional_tax_base.lagged_local_rate`.
+
+For what happens when a modeled rate ceiling prevents the target levy
+from being sustained, see [levy ceiling and exit](LEVY_CEILING_EXIT.md).
