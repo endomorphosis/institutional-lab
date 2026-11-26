@@ -1,0 +1,5 @@
+import RecipientLossAnchor
+#print axioms RecipientLossAnchor.old_bill_from_recipient
+#print axioms RecipientLossAnchor.identifies_increment
+#print axioms RecipientLossAnchor.displacement_reduces_increment
+#print axioms RecipientLossAnchor.payment_envelope

@@ -79,3 +79,8 @@ assessor data or the statutory model. The
 retains observed amounts, the model interval and synthetic populations as
 separate entries. Regenerate with
 `python -m empirical.regional_tax_base.same_roll_levy_bounds`.
+
+A comparable same-roll measurement of one unchanged levy’s loss can narrow
+or identify the rate effect. See [the recipient-loss identity](RECIPIENT_LOSS_ANCHOR.md)
+for the evidence needed to use that observation and why a budget transfer
+does not suffice.
