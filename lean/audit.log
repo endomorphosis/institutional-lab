@@ -793,3 +793,7 @@
 'RecurringVoucherPayer.full_billing' depends on axioms: [propext]
 'RecurringVoucherPayer.no_billing' depends on axioms: [propext]
 'RecurringVoucherPayer.host_burden_swap' depends on axioms: [propext, Quot.sound]
+'RecurringVoucherLiquidity.feasible_iff_prefix_balances' depends on axioms: [propext, Quot.sound]
+'RecurringVoucherLiquidity.required_nonnegative' depends on axioms: [propext]
+'RecurringVoucherLiquidity.feasible_iff_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecurringVoucherLiquidity.sharp_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]

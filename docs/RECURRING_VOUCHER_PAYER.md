@@ -68,3 +68,6 @@ strengthens discipline depends on the institution's other incentives
 and capacity, which this accounting result does not identify.
 
 Replay: `python -m empirical.voucher_portability.recurring`.
+
+The [liquidity follow-up](RECURRING_VOUCHER_LIQUIDITY.md) holds settled
+liability fixed and varies when the host receives reimbursements.

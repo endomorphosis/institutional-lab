@@ -1,0 +1,6 @@
+import RecurringVoucherLiquidity
+
+#print axioms RecurringVoucherLiquidity.feasible_iff_prefix_balances
+#print axioms RecurringVoucherLiquidity.required_nonnegative
+#print axioms RecurringVoucherLiquidity.feasible_iff_minimum
+#print axioms RecurringVoucherLiquidity.sharp_threshold

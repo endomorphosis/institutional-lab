@@ -1,0 +1,92 @@
+{
+ "all_after_third": {
+  "feasible_without_credit": false,
+  "first_infeasible_event_1_based": 2,
+  "host_disbursement_cents": 265000,
+  "offered_opening_headroom_cents": 100000,
+  "origin_reimbursement_cents": 265000,
+  "prefixes": [
+   {
+    "host_prefix_deficit_cents": 80000,
+    "kind": "disburse",
+    "period": 0
+   },
+   {
+    "host_prefix_deficit_cents": 175000,
+    "kind": "disburse",
+    "period": 1
+   },
+   {
+    "host_prefix_deficit_cents": 265000,
+    "kind": "disburse",
+    "period": 2
+   },
+   {
+    "host_prefix_deficit_cents": 185000,
+    "kind": "reimburse",
+    "period": 0
+   },
+   {
+    "host_prefix_deficit_cents": 90000,
+    "kind": "reimburse",
+    "period": 1
+   },
+   {
+    "host_prefix_deficit_cents": 0,
+    "kind": "reimburse",
+    "period": 2
+   }
+  ],
+  "required_opening_host_headroom_cents": 265000,
+  "settled_host_net_cents": 0
+ },
+ "completed_geographic_moves_held_fixed_each": 1,
+ "hap_cents_by_period_each": [
+  80000,
+  95000,
+  90000
+ ],
+ "immediate_after_each": {
+  "feasible_without_credit": true,
+  "first_infeasible_event_1_based": null,
+  "host_disbursement_cents": 265000,
+  "offered_opening_headroom_cents": 100000,
+  "origin_reimbursement_cents": 265000,
+  "prefixes": [
+   {
+    "host_prefix_deficit_cents": 80000,
+    "kind": "disburse",
+    "period": 0
+   },
+   {
+    "host_prefix_deficit_cents": 0,
+    "kind": "reimburse",
+    "period": 0
+   },
+   {
+    "host_prefix_deficit_cents": 95000,
+    "kind": "disburse",
+    "period": 1
+   },
+   {
+    "host_prefix_deficit_cents": 0,
+    "kind": "reimburse",
+    "period": 1
+   },
+   {
+    "host_prefix_deficit_cents": 90000,
+    "kind": "disburse",
+    "period": 2
+   },
+   {
+    "host_prefix_deficit_cents": 0,
+    "kind": "reimburse",
+    "period": 2
+   }
+  ],
+  "required_opening_host_headroom_cents": 95000,
+  "settled_host_net_cents": 0
+ },
+ "process_reference": "https://www.hud.gov/sites/dfiles/PIH/documents/HCV_Guidebook_Moves_and_Portability.pdf#page=27",
+ "scope": "synthetic matched schedules; not observed lags or a compliance determination"
+}
