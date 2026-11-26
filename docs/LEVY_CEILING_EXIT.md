@@ -46,3 +46,7 @@ avoiding it. The test separates one fiscal pathway through which exit
 could create pressure from cases in which taxes or reserves absorb it.
 
 Replay: `python -m empirical.regional_tax_base.levy_ceiling_exit`.
+
+An actual cap can apply at a finer level than the jurisdiction.
+See [Oregon parcel compression](OREGON_PARCEL_COMPRESSION.md) for the result
+of applying limits parcel by parcel when levies overlap.

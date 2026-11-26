@@ -1,0 +1,6 @@
+import OregonParcelCompression
+
+#print axioms OregonParcelCompression.reimbursement_leaves_only_joint_increment
+#print axioms OregonParcelCompression.binding_both_times_yields_zero
+#print axioms OregonParcelCompression.parcel_limits_no_more_than_aggregate
+#print axioms OregonParcelCompression.after_equal_claims_uneven_can_waste_headroom
