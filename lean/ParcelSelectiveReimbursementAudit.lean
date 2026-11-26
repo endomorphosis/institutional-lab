@@ -1,0 +1,6 @@
+import ParcelSelectiveReimbursement
+#print axioms ParcelSelectiveReimbursement.partition
+#print axioms ParcelSelectiveReimbursement.net_equals_tax_plus_residual
+#print axioms ParcelSelectiveReimbursement.posttransfer_conservation
+#print axioms ParcelSelectiveReimbursement.residual_zero_iff_full
+#print axioms ParcelSelectiveReimbursement.binding_gain_iff_shortpayment

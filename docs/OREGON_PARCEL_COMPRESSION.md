@@ -56,3 +56,7 @@ Replay: `python -m empirical.regional_tax_base.oregon_parcel_compression`.
 
 When only total headroom is known, see the [sharp parcel headroom
 bounds](PARCEL_HEADROOM_BOUNDS.md) for what can still be inferred.
+
+When more than two funds compete on the same parcel, see
+[selective reimbursement](PARCEL_SELECTIVE_REIMBURSEMENT.md) for how the
+initiating fund can gain without any increase in combined local-option tax.
