@@ -1,0 +1,8 @@
+import HennepinLevyCalibration
+
+#print axioms HennepinLevyCalibration.residual_criterion
+#print axioms HennepinLevyCalibration.ceiling_reaches_ratio
+#print axioms HennepinLevyCalibration.extra_rate_covers_weighted_loss
+#print axioms HennepinLevyCalibration.endpoints_bound_required_local_levy
+#print axioms HennepinLevyCalibration.funded_at_high_loss_implies_all_funded
+#print axioms HennepinLevyCalibration.short_at_low_loss_implies_all_short

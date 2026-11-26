@@ -1,0 +1,253 @@
+{
+  "city_rows": {
+    "Bloomington": {
+      "accounting_replay": {
+        "certified_levy": "9399546859/100",
+        "current_local_rate_implied_by_published_levy": "8743112659/18553890900",
+        "current_local_rate_published": "11781/25000",
+        "distribution_capacity": 14939670,
+        "distribution_levy_published": 6564342,
+        "distribution_levy_replayed_nearest_dollar": 6564342,
+        "distribution_levy_unrounded": "65643416013/10000",
+        "local_capacity": 185538909,
+        "local_levy_matches": true,
+        "local_levy_published": "8743112659/100",
+        "local_levy_replayed": "8743112659/100",
+        "prior_local_rate": "43939/100000",
+        "published_minus_implied_rate_bps": "111444358/927694545",
+        "published_rate_times_capacity_minus_local_levy": "55722179/25000",
+        "rounding_matches": true
+      },
+      "synthetic_stress": {
+        "100_bps": {
+          "baseline_local_rate_unrounded_model": "874311269887/1855389090000",
+          "breakeven_distribution_loss_fraction_unclipped": "137503418459/937763085900",
+          "classification": "always_funded",
+          "levy_shortfall_bounds": [
+            0,
+            0
+          ],
+          "local_rate_ceiling": "892865160787/1855389090000",
+          "modeled_local_capacity_remaining": "18368351991/100",
+          "required_extra_rate_bps_bounds": [
+            "79482842717/1669850181",
+            "1399458597991/18368351991"
+          ],
+          "required_rate_bounds": [
+            "79482842717/166985018100",
+            "21989068579201/45920879977500"
+          ]
+        },
+        "50_bps": {
+          "baseline_local_rate_unrounded_model": "874311269887/1855389090000",
+          "breakeven_distribution_loss_fraction_unclipped": "44106329663/6564341601300",
+          "classification": "depends_on_distribution_loss",
+          "levy_shortfall_bounds": [
+            0,
+            "481040998441/1000000"
+          ],
+          "local_rate_ceiling": "883588215337/1855389090000",
+          "modeled_local_capacity_remaining": "18368351991/100",
+          "required_extra_rate_bps_bounds": [
+            "79482842717/1669850181",
+            "1399458597991/18368351991"
+          ],
+          "required_rate_bounds": [
+            "79482842717/166985018100",
+            "21989068579201/45920879977500"
+          ]
+        }
+      }
+    },
+    "Brooklyn Center": {
+      "accounting_replay": {
+        "certified_levy": "27633372",
+        "current_local_rate_implied_by_published_levy": "10432565/16496631",
+        "current_local_rate_published": "63241/100000",
+        "distribution_capacity": 11128316,
+        "distribution_levy_published": 6768242,
+        "distribution_levy_replayed_nearest_dollar": 6768242,
+        "distribution_levy_unrounded": "8460302239/1250",
+        "local_capacity": 32993262,
+        "local_levy_matches": true,
+        "local_levy_published": "20865130",
+        "local_levy_replayed": "20865130",
+        "prior_local_rate": "3041/5000",
+        "published_minus_implied_rate_bps": "6941071/164966310",
+        "published_rate_times_capacity_minus_local_levy": "6941071/50000",
+        "rounding_matches": true
+      },
+      "synthetic_stress": {
+        "100_bps": {
+          "baseline_local_rate_unrounded_model": "26081412761/41241577500",
+          "breakeven_distribution_loss_fraction_unclipped": "3686937241/211507555975",
+          "classification": "depends_on_distribution_loss",
+          "levy_shortfall_bounds": [
+            0,
+            "13233667237/31250"
+          ],
+          "local_rate_ceiling": "6623457134/10310394375",
+          "modeled_local_capacity_remaining": "1633166469/50",
+          "required_extra_rate_bps_bounds": [
+            "104325651044/1633166469",
+            "375055322692/1633166469"
+          ],
+          "required_rate_bounds": [
+            "26081412761/40829161725",
+            "668955923503/1020729043125"
+          ]
+        },
+        "50_bps": {
+          "baseline_local_rate_unrounded_model": "26081412761/41241577500",
+          "breakeven_distribution_loss_fraction_unclipped": "-11333663797/1692060447800",
+          "classification": "always_short",
+          "levy_shortfall_bounds": [
+            "11333663797/250000",
+            "146698499621/250000"
+          ],
+          "local_rate_ceiling": "52575241297/82483155000",
+          "modeled_local_capacity_remaining": "1633166469/50",
+          "required_extra_rate_bps_bounds": [
+            "104325651044/1633166469",
+            "375055322692/1633166469"
+          ],
+          "required_rate_bounds": [
+            "26081412761/40829161725",
+            "668955923503/1020729043125"
+          ]
+        }
+      }
+    },
+    "Edina": {
+      "accounting_replay": {
+        "certified_levy": "63427673",
+        "current_local_rate_implied_by_published_levy": "30934361/96152534",
+        "current_local_rate_published": "32173/100000",
+        "distribution_capacity": 5155942,
+        "distribution_levy_published": 1558951,
+        "distribution_levy_replayed_nearest_dollar": 1558951,
+        "distribution_levy_unrounded": "19486882789/12500",
+        "local_capacity": 192305068,
+        "local_levy_matches": true,
+        "local_levy_published": "61868722",
+        "local_levy_replayed": "61868722",
+        "prior_local_rate": "7559/25000",
+        "published_minus_implied_rate_bps": "39688191/480762670",
+        "published_rate_times_capacity_minus_local_levy": "39688191/25000",
+        "rounding_matches": true
+      },
+      "synthetic_stress": {
+        "100_bps": {
+          "baseline_local_rate_unrounded_model": "773359029711/2403813350000",
+          "breakeven_distribution_loss_fraction_unclipped": "1606416186789/1948688278900",
+          "classification": "always_funded",
+          "levy_shortfall_bounds": [
+            0,
+            0
+          ],
+          "local_rate_ceiling": "797397163211/2403813350000",
+          "modeled_local_capacity_remaining": "4759550433/25",
+          "required_extra_rate_bps_bounds": [
+            "85928781079/2644194685",
+            "929254092023/23797752165"
+          ],
+          "required_rate_bounds": [
+            "85928781079/264419468500",
+            "19372949508353/59494380412500"
+          ]
+        },
+        "50_bps": {
+          "baseline_local_rate_unrounded_model": "773359029711/2403813350000",
+          "breakeven_distribution_loss_fraction_unclipped": "416528578539/1948688278900",
+          "classification": "always_funded",
+          "levy_shortfall_bounds": [
+            0,
+            0
+          ],
+          "local_rate_ceiling": "785378096461/2403813350000",
+          "modeled_local_capacity_remaining": "4759550433/25",
+          "required_extra_rate_bps_bounds": [
+            "85928781079/2644194685",
+            "929254092023/23797752165"
+          ],
+          "required_rate_bounds": [
+            "85928781079/264419468500",
+            "19372949508353/59494380412500"
+          ]
+        }
+      }
+    },
+    "Minneapolis": {
+      "accounting_replay": {
+        "certified_levy": "537912733",
+        "current_local_rate_implied_by_published_levy": "480102740/676965569",
+        "current_local_rate_published": "35461/50000",
+        "distribution_capacity": 87318359,
+        "distribution_levy_published": 57809993,
+        "distribution_levy_replayed_nearest_dollar": 57809993,
+        "distribution_levy_unrounded": "2890499637977/50000",
+        "local_capacity": 676965569,
+        "local_levy_matches": true,
+        "local_levy_published": "480102740",
+        "local_levy_replayed": "480102740",
+        "prior_local_rate": "33103/50000",
+        "published_minus_implied_rate_bps": "739042309/3384827845",
+        "published_rate_times_capacity_minus_local_levy": "739042309/50000",
+        "rounding_matches": true
+      },
+      "synthetic_stress": {
+        "100_bps": {
+          "baseline_local_rate_unrounded_model": "24005137012023/33848278450000",
+          "breakeven_distribution_loss_fraction_unclipped": "9504658653477/289049963797700",
+          "classification": "depends_on_distribution_loss",
+          "levy_shortfall_bounds": [
+            0,
+            "13619338450339/5000000"
+          ],
+          "local_rate_ceiling": "24343619796523/33848278450000",
+          "modeled_local_capacity_remaining": "67019591331/100",
+          "required_extra_rate_bps_bounds": [
+            "8001712337341/111699318885",
+            "47129134115839/335097956655"
+          ],
+          "required_rate_bounds": [
+            "8001712337341/11169931888500",
+            "605909424576529/837744891637500"
+          ]
+        },
+        "50_bps": {
+          "baseline_local_rate_unrounded_model": "24005137012023/33848278450000",
+          "breakeven_distribution_loss_fraction_unclipped": "-7250239179273/289049963797700",
+          "classification": "always_short",
+          "levy_shortfall_bounds": [
+            "7250239179273/5000000",
+            "30374236283089/5000000"
+          ],
+          "local_rate_ceiling": "24174378404273/33848278450000",
+          "modeled_local_capacity_remaining": "67019591331/100",
+          "required_extra_rate_bps_bounds": [
+            "8001712337341/111699318885",
+            "47129134115839/335097956655"
+          ],
+          "required_rate_bounds": [
+            "8001712337341/11169931888500",
+            "605909424576529/837744891637500"
+          ]
+        }
+      }
+    }
+  },
+  "common_stress_distribution_loss_fraction_bounds": [
+    "0",
+    "2/25"
+  ],
+  "common_stress_local_fraction_lost": "1/100",
+  "scope": "Four selected payable-2026 city rows; stress exposures and ceilings are hypothetical.",
+  "sources_page_one_each": {
+    "apportionment_rule": "https://www.revisor.mn.gov/statutes/2026/cite/473F.08#stat.473F.08.3",
+    "capacity_2026": "https://www.hennepincounty.gov/-/media/Hennepin-Headless/Hennepin-Gov/services/property/property-taxes/taxing-district-information/2026-tax-capacity-values-city-town.pdf?hash=5533A24551F8D43A6C372E6B7C5472E3&rev=b857a243af0a40f780ab41e374f37c8d#page=1",
+    "levy_2026": "https://www.hennepincounty.gov/-/media/Hennepin-Headless/Hennepin-Gov/services/property/property-taxes/taxing-district-information/2026-tax-levies-city.pdf?hash=E645D4486838B65798150E3396B0638D&rev=05895be670a040d2911b79f5d6088a59#page=1",
+    "rate_2025": "https://www.hennepincounty.gov/-/media/Hennepin-Headless/Hennepin-Gov/services/property/property-taxes/taxing-district-information/2025-property-tax-rate-breakdown.pdf?hash=B3146CA697B902AAEF15448D606CEBB0&rev=36f0d2e6df31468e8bde4d108270e25c#page=1",
+    "rate_2026": "https://www.hennepincounty.gov/-/media/Hennepin-Headless/Hennepin-Gov/services/property/property-taxes/taxing-district-information/2026-property-tax-rate-breakdown.pdf?hash=D90E7FDC4F2A279F5B74BD15FD4ACCE8&rev=b7b60b29350947458a6e3fde09ab8cb0#page=1"
+  }
+}

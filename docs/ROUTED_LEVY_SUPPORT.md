@@ -69,3 +69,7 @@ the result.
 
 [Exact report](../empirical/regional_tax_base/routed_levy_support_report.json):
 `python -m empirical.regional_tax_base.routed_levy_support`.
+
+[Hennepin County's final city levies](HENNEPIN_LEVY_CALIBRATION.md) supply
+observed baseline inputs for a separate rate-headroom stress test. Its shocks
+and ceilings remain hypothetical.
