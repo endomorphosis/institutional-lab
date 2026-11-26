@@ -71,3 +71,7 @@ service cuts, who bears any shortfall, or how a ruler values it.
 [The recurring ceiling test](CAPPED_LAGGED_LEVY.md) applies the same shock and
 updates the prior rate across simulated periods, separating the first gap
 from any persistent shortfall.
+
+[The two-vintage bridge](HENNEPIN_RATE_BRIDGE.md) adds the observed
+payable-2025 roll and separates the change in the certified target from
+changes in tax capacity and the preceding local rate.

@@ -1,0 +1,6 @@
+import HennepinRateBridge
+
+#print axioms HennepinRateBridge.distribution_change_with_interaction
+#print axioms HennepinRateBridge.anchored_rate_change
+#print axioms HennepinRateBridge.telescoping_four
+#print axioms HennepinRateBridge.target_freeze_residual
