@@ -1,0 +1,5 @@
+import IntegerRouteCirculation
+
+#print axioms IntegerRouteCirculation.necessary_lattice
+#print axioms IntegerRouteCirculation.sufficient_with_slack
+#print axioms IntegerRouteCirculation.exact_support

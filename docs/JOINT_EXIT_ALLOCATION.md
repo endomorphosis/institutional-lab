@@ -122,3 +122,8 @@ ranking or evolutionary stability claim is made.
 fixed serial priority and an exact uniform random-order lottery to the same
 feasible graph. It shows why maximum feasible count and rule-produced departure
 count can differ, without changing simulator admission behavior.
+
+A separate [integer route diagnostic](INTEGER_ROUTE_CIRCULATION.md)
+uses unlinked endpoint stocks and an exact total of movers. It shows
+when a fractional route model can reverse a threshold conclusion
+under synthetic direction-dependent weights.
