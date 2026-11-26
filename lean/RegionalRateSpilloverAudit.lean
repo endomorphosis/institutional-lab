@@ -1,0 +1,6 @@
+import RegionalRateSpillover
+
+#print axioms RegionalRateSpillover.reallocation_changes_levy
+#print axioms RegionalRateSpillover.increasing_rate_gap_increases_levy
+#print axioms RegionalRateSpillover.equal_rates_leave_levy_unchanged
+#print axioms RegionalRateSpillover.parcel_slice_change

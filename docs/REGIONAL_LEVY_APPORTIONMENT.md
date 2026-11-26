@@ -47,3 +47,7 @@ accounting method, not evidence that relocation caused a revenue change or that
 one regime reacts more strongly to exit.
 
 Replay: `python -m empirical.regional_tax_base.levy_apportionment`.
+
+See [regional rate spillovers](REGIONAL_RATE_SPILLOVER.md) for how changes
+in distribution levies feed back into the shared tax rate even when the
+regional pool of capacity stays fixed.
