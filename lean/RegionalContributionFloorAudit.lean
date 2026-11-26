@@ -1,0 +1,7 @@
+import RegionalContributionFloor
+
+#print axioms RegionalContributionFloor.pool_loss_exact
+#print axioms RegionalContributionFloor.origin_loss_exact
+#print axioms RegionalContributionFloor.internal_conservation
+#print axioms RegionalContributionFloor.saturates_at_outside
+#print axioms RegionalContributionFloor.threshold_100_70

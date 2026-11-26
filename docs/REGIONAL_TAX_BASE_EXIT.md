@@ -58,3 +58,7 @@ boundary from taking taxable capacity out of the shared fiscal
 region before assigning an origin loss.
 
 Replay: `python -m empirical.regional_tax_base.replay`.
+
+The [historical contribution-floor test](REGIONAL_CONTRIBUTION_FLOOR.md)
+shows how an in-region move can still shrink the pool if the receiving
+municipality starts below its own qualifying base.
