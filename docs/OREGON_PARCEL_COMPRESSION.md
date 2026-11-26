@@ -53,3 +53,6 @@ can determine which replacement revenue is available. It does not
 estimate a relocation response or any leader's incentives.
 
 Replay: `python -m empirical.regional_tax_base.oregon_parcel_compression`.
+
+When only total headroom is known, see the [sharp parcel headroom
+bounds](PARCEL_HEADROOM_BOUNDS.md) for what can still be inferred.

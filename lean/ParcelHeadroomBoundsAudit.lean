@@ -1,0 +1,8 @@
+import ParcelHeadroomBounds
+
+#print axioms ParcelHeadroomBounds.lower_bound
+#print axioms ParcelHeadroomBounds.upper_bound
+#print axioms ParcelHeadroomBounds.packed_length
+#print axioms ParcelHeadroomBounds.packed_sum
+#print axioms ParcelHeadroomBounds.upper_attained
+#print axioms ParcelHeadroomBounds.concentrated_attains_lower
