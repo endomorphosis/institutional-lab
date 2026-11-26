@@ -60,3 +60,7 @@ bounds](PARCEL_HEADROOM_BOUNDS.md) for what can still be inferred.
 When more than two funds compete on the same parcel, see
 [selective reimbursement](PARCEL_SELECTIVE_REIMBURSEMENT.md) for how the
 initiating fund can gain without any increase in combined local-option tax.
+
+For a direct comparison with the published FY 2026–27 assessment totals, see
+[the same-roll levy bounds](SAME_ROLL_LEVY_BOUNDS.md). The historical change
+in taxes imposed is not the effect of changing only the rate.
