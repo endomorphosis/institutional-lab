@@ -1,0 +1,98 @@
+{
+ "city_packet_static_rates_not_a_fitted_time_series": {
+  "preliminary_payable_years": [
+   2026
+  ],
+  "rows": {
+   "2024": {
+    "city_rate_percent_printed": "45.322",
+    "contribution_capacity": 494523,
+    "distribution_levy": 194881,
+    "gross_capacity": 3935068,
+    "levy_as_listed": 1754201,
+    "rate_percent_exact_replay": "31186400/688109",
+    "residual_levy": 1559320,
+    "taxable_capacity": 3440545
+   },
+   "2025": {
+    "city_rate_percent_printed": "53.480",
+    "contribution_capacity": 679937,
+    "distribution_levy": 186209,
+    "gross_capacity": 3859140,
+    "levy_as_listed": 1886434,
+    "rate_percent_exact_replay": "170022500/3179203",
+    "residual_levy": 1700225,
+    "taxable_capacity": 3179203
+   },
+   "2026": {
+    "city_rate_percent_printed": "56.695",
+    "contribution_capacity": 681330,
+    "distribution_levy": 186209,
+    "gross_capacity": 3875618,
+    "levy_as_listed": 1997220,
+    "rate_percent_exact_replay": "45275275/798572",
+    "residual_levy": 1811011,
+    "taxable_capacity": 3194288
+   }
+  },
+  "source": "https://mccmeetings.blob.core.usgovcloudapi.net/mplplainmn-pubu/MEET-Packet-1284ac9a02f94003825d6ea37c945ca7.pdf#page=4"
+ },
+ "house_hypothetical_plus_frozen_input_extensions": {
+  "baseline": {
+   "first_negative_step": null,
+   "rates": [
+    "7/20",
+    "337/1000",
+    "16967/50000",
+    "847297/2500000",
+    "42374327/125000000"
+   ]
+  },
+  "baseline_distribution_capacity": 3600000,
+  "fixed_point": "20/59",
+  "levy": 8000000,
+  "one_year_distribution_capacity_reduction": {
+   "first_negative_step": null,
+   "rates": [
+    "7/20",
+    "139/400",
+    "6749/20000",
+    "339259/1000000",
+    "16946669/50000000"
+   ]
+  },
+  "retained_capacity": 20000000,
+  "shock_minus_baseline_rate_path": [
+   "0",
+   "21/2000",
+   "-189/100000",
+   "1701/5000000",
+   "-15309/250000000"
+  ],
+  "source_steps_7_and_10": "https://www.house.mn.gov/hrd/pubs/fiscaldis.pdf#page=12"
+ },
+ "source_rule_subdivisions_3_and_4": "https://www.revisor.mn.gov/statutes/2026/cite/473F.08",
+ "synthetic_boundary_checks": {
+  "above_one_can_become_infeasible": {
+   "first_negative_step": 5,
+   "rates": [
+    "1/2",
+    "1/4",
+    "5/8",
+    "1/16",
+    "29/32",
+    "-23/64"
+   ]
+  },
+  "equal_capacity_ratio": {
+   "first_negative_step": null,
+   "rates": [
+    "3/5",
+    "2/5",
+    "3/5",
+    "2/5",
+    "3/5"
+   ]
+  }
+ }
+}

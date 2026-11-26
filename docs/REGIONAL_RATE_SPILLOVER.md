@@ -51,3 +51,6 @@ should distinguish from shifts in the fiscal resources of the origin and
 destination; it does not establish how taxpayers or rulers respond.
 
 Replay: `python -m empirical.regional_tax_base.rate_spillover`.
+
+For the next-period effect when local rates are recalculated, see
+[lagged local-rate feedback](LAGGED_LOCAL_RATE.md).
