@@ -71,3 +71,7 @@ Replay: `python -m empirical.voucher_portability.recurring`.
 
 The [liquidity follow-up](RECURRING_VOUCHER_LIQUIDITY.md) holds settled
 liability fixed and varies when the host receives reimbursements.
+
+The [regional tax-base comparison](REGIONAL_TAX_BASE_EXIT.md) covers
+a separate fiscal exposure: how much usable base leaves the region
+when eligible capacity leaves a member jurisdiction.
