@@ -1,0 +1,10 @@
+import CappedLaggedLevy
+
+#print axioms CappedLaggedLevy.step_rate_within_cap
+#print axioms CappedLaggedLevy.shortfall_forces_cap
+#print axioms CappedLaggedLevy.limit_at_cap_recovers_iff
+#print axioms CappedLaggedLevy.below_steady_requirement_forces_cap
+#print axioms CappedLaggedLevy.persistent_gap_fixed_after_first
+#print axioms CappedLaggedLevy.next_ceiling_suffices_after_step
+#print axioms CappedLaggedLevy.full_when_ceiling_suffices
+#print axioms CappedLaggedLevy.no_second_or_later_gap

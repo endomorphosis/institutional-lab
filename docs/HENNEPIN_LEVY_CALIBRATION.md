@@ -67,3 +67,7 @@ service cuts, who bears any shortfall, or how a ruler values it.
 
 [Exact report](../empirical/regional_tax_base/hennepin_levy_calibration_report.json):
 `python -m empirical.regional_tax_base.hennepin_levy_calibration`.
+
+[The recurring ceiling test](CAPPED_LAGGED_LEVY.md) applies the same shock and
+updates the prior rate across simulated periods, separating the first gap
+from any persistent shortfall.

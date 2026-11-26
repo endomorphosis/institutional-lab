@@ -889,3 +889,11 @@
 'HennepinLevyCalibration.endpoints_bound_required_local_levy' depends on axioms: [propext, Classical.choice, Quot.sound]
 'HennepinLevyCalibration.funded_at_high_loss_implies_all_funded' depends on axioms: [propext, Quot.sound]
 'HennepinLevyCalibration.short_at_low_loss_implies_all_short' depends on axioms: [propext, Quot.sound]
+'CappedLaggedLevy.step_rate_within_cap' does not depend on any axioms
+'CappedLaggedLevy.shortfall_forces_cap' depends on axioms: [propext]
+'CappedLaggedLevy.limit_at_cap_recovers_iff' depends on axioms: [propext]
+'CappedLaggedLevy.below_steady_requirement_forces_cap' depends on axioms: [propext, Quot.sound]
+'CappedLaggedLevy.persistent_gap_fixed_after_first' depends on axioms: [propext, Quot.sound]
+'CappedLaggedLevy.next_ceiling_suffices_after_step' depends on axioms: [propext, Quot.sound]
+'CappedLaggedLevy.full_when_ceiling_suffices' depends on axioms: [propext, Quot.sound]
+'CappedLaggedLevy.no_second_or_later_gap' depends on axioms: [propext, Quot.sound]

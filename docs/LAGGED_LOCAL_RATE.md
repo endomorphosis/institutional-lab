@@ -60,3 +60,6 @@ Replay: `python -m empirical.regional_tax_base.lagged_local_rate`.
 
 For what happens when a modeled rate ceiling prevents the target levy
 from being sustained, see [levy ceiling and exit](LEVY_CEILING_EXIT.md).
+
+[The capped lagged-rate model](CAPPED_LAGGED_LEVY.md) combines this feedback
+with a recurring ceiling and characterizes which first-period gaps persist.
