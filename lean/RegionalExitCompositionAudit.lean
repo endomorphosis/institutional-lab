@@ -1,0 +1,5 @@
+import RegionalExitComposition
+#print axioms RegionalExitComposition.composition_iff
+#print axioms RegionalExitComposition.composition_endpoints
+#print axioms RegionalExitComposition.weighted_bounds
+#print axioms RegionalExitComposition.equal_weight_invariance

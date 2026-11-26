@@ -66,3 +66,7 @@ shared pool before and after. Neither proves the private conversion,
 behavioral response, or governance result outside the model.
 [Replay output](../empirical/regional_tax_base/regional_exit_routing_report.json):
 `python -m empirical.regional_tax_base.regional_exit_routing`.
+
+When movers carry different amounts of eligible capacity, the same route
+count can support opposite incentives. See
+[the typed exposure experiment](REGIONAL_EXIT_COMPOSITION.md).
