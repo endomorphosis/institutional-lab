@@ -67,3 +67,7 @@ the default simulator or measure the empirical prevalence of
 directional exit.
 
 Replay: `python -m validation.integer_route_circulation.assay`.
+
+The [IRS route holdback](IRS_ROUTE_MARGINS.md) extends the calculation
+to unequal endpoint stocks and checks what is lost when direct
+California, Oregon and Washington route counts are hidden.

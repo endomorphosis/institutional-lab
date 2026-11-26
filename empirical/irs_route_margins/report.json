@@ -1,0 +1,93 @@
+{
+ "destination_totals": [
+  15342852,
+  1670873,
+  3114571
+ ],
+ "forward_and_reverse_matches": [
+  49975,
+  47206
+ ],
+ "gross_between_state": 97181,
+ "guide": "https://www.irs.gov/pub/irs-soi/2223inpublicmigdoc.pdf",
+ "matched_returns": [
+  [
+   15314612,
+   16765,
+   24625
+  ],
+  [
+   10369,
+   1641896,
+   15339
+  ],
+  [
+   17871,
+   12212,
+   3074607
+  ]
+ ],
+ "observed_directional_difference": 2769,
+ "order": [
+  "California",
+  "Oregon",
+  "Washington"
+ ],
+ "origin_totals": [
+  15356002,
+  1667604,
+  3104690
+ ],
+ "scope": "IRS matched tax returns, both reported addresses within the specified trio",
+ "sharp_support_without_route_cells": {
+  "max": 97179,
+  "max_witness": [
+   [
+    15318135,
+    37867,
+    0
+   ],
+   [
+    1,
+    1633006,
+    34597
+   ],
+   [
+    24716,
+    0,
+    3079974
+   ]
+  ],
+  "min": -97179,
+  "min_witness": [
+   [
+    15315931,
+    1,
+    40070
+   ],
+   [
+    26921,
+    1640683,
+    0
+   ],
+   [
+    0,
+    30189,
+    3074501
+   ]
+  ],
+  "step": 6,
+  "support_size": 32394
+ },
+ "source": "https://www.irs.gov/statistics/soi-tax-stats-migration-data-2022-2023",
+ "source_files_and_sha256": {
+  "in": [
+   "stateinflow2223.csv",
+   "ea95debe27153e2a60aeb67e386250ad67d3ebe7ce226e02b540ca9b7ab01d73"
+  ],
+  "out": [
+   "stateoutflow2223.csv",
+   "59d594df259ecb5b97ec832f8e4069bca4b8fce56e989d44ce511f3151332ceb"
+  ]
+ }
+}
