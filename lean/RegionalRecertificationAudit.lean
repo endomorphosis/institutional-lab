@@ -1,0 +1,6 @@
+import RegionalRecertification
+
+#print axioms RegionalRecertification.positive_denominator
+#print axioms RegionalRecertification.normalized_loss
+#print axioms RegionalRecertification.no_loss_cutoff
+#print axioms RegionalRecertification.strict_gain_cutoff

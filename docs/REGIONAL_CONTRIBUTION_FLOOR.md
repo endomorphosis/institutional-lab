@@ -60,3 +60,7 @@ region. Fixed shares and aligned assessment inputs are assumptions,
 not evidence of timing or a causal effect on governance.
 
 Replay: `python -m empirical.regional_tax_base.contribution_floor`.
+
+The [recertification follow-up](REGIONAL_RECERTIFICATION.md) examines
+a separate assumption: how changing distribution weights after
+certification can offset local capacity loss.
