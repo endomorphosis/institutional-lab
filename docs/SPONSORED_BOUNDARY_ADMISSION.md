@@ -65,3 +65,6 @@ Replay: `python -m validation.sponsored_boundary_admission.assay`.
 
 A separate [funded-hold fixture](SPONSORED_ADMISSION_HOLD.md) tests
 whether the payer's cash is still available when a quoted move occurs.
+
+The [recurring payer fixture](RECURRING_VOUCHER_PAYER.md) separates
+geographic exit from who bears the ongoing cost after a completed move.

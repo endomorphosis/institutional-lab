@@ -1,0 +1,8 @@
+import RecurringVoucherPayer
+
+#print axioms RecurringVoucherPayer.combined_net_eq_hap
+#print axioms RecurringVoucherPayer.host_cash_minus_transfer_eq_absorbed
+#print axioms RecurringVoucherPayer.matched_hap
+#print axioms RecurringVoucherPayer.full_billing
+#print axioms RecurringVoucherPayer.no_billing
+#print axioms RecurringVoucherPayer.host_burden_swap
