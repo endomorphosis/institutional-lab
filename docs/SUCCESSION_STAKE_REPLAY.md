@@ -73,3 +73,6 @@ to modern fiscal periods.
 
 [Exact report](../empirical/succession/succession_stake_report.json):
 `python -m empirical.succession.succession_stake_replay`.
+
+[One-successor clock](SUCCESSOR_CLOCK.md): end the assumed stake when
+the next linked ruler departs rather than carrying it to the cap.
