@@ -1,0 +1,250 @@
+{
+  "common_loss_open_intervals_for_selective_reversal": [
+    {
+      "discount": "0",
+      "exclusive_lower_loss": null,
+      "exclusive_upper_loss": null,
+      "nonempty_selective_reversal_interval": false
+    },
+    {
+      "discount": "1/2",
+      "exclusive_lower_loss": "52",
+      "exclusive_upper_loss": "128",
+      "nonempty_selective_reversal_interval": true
+    },
+    {
+      "discount": "3/4",
+      "exclusive_lower_loss": "3088/2187",
+      "exclusive_upper_loss": "16384/2187",
+      "nonempty_selective_reversal_interval": true
+    },
+    {
+      "discount": "9/10",
+      "exclusive_lower_loss": "846100/4782969",
+      "exclusive_upper_loss": "10000000/4782969",
+      "nonempty_selective_reversal_interval": true
+    },
+    {
+      "discount": "19/20",
+      "exclusive_lower_loss": "58368400/893871739",
+      "exclusive_upper_loss": "1280000000/893871739",
+      "nonempty_selective_reversal_interval": true
+    },
+    {
+      "discount": "1",
+      "exclusive_lower_loss": "0",
+      "exclusive_upper_loss": "1",
+      "nonempty_selective_reversal_interval": true
+    }
+  ],
+  "conditions": [
+    {
+      "audit_effective": false,
+      "exit_gate": false,
+      "request_minus_restraint_cash_by_tick": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "thresholds": [
+        {
+          "dated_cash_gain": "1",
+          "discount": "0",
+          "terminal_claim_loss_at_tie": null,
+          "terminal_weight": "0"
+        },
+        {
+          "dated_cash_gain": "1",
+          "discount": "1/2",
+          "terminal_claim_loss_at_tie": "128",
+          "terminal_weight": "1/128"
+        },
+        {
+          "dated_cash_gain": "1",
+          "discount": "3/4",
+          "terminal_claim_loss_at_tie": "16384/2187",
+          "terminal_weight": "2187/16384"
+        },
+        {
+          "dated_cash_gain": "1",
+          "discount": "9/10",
+          "terminal_claim_loss_at_tie": "10000000/4782969",
+          "terminal_weight": "4782969/10000000"
+        },
+        {
+          "dated_cash_gain": "1",
+          "discount": "19/20",
+          "terminal_claim_loss_at_tie": "1280000000/893871739",
+          "terminal_weight": "893871739/1280000000"
+        },
+        {
+          "dated_cash_gain": "1",
+          "discount": "1",
+          "terminal_claim_loss_at_tie": "1",
+          "terminal_weight": "1"
+        }
+      ]
+    },
+    {
+      "audit_effective": false,
+      "exit_gate": true,
+      "request_minus_restraint_cash_by_tick": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "thresholds": [
+        {
+          "dated_cash_gain": "1",
+          "discount": "0",
+          "terminal_claim_loss_at_tie": null,
+          "terminal_weight": "0"
+        },
+        {
+          "dated_cash_gain": "1",
+          "discount": "1/2",
+          "terminal_claim_loss_at_tie": "128",
+          "terminal_weight": "1/128"
+        },
+        {
+          "dated_cash_gain": "1",
+          "discount": "3/4",
+          "terminal_claim_loss_at_tie": "16384/2187",
+          "terminal_weight": "2187/16384"
+        },
+        {
+          "dated_cash_gain": "1",
+          "discount": "9/10",
+          "terminal_claim_loss_at_tie": "10000000/4782969",
+          "terminal_weight": "4782969/10000000"
+        },
+        {
+          "dated_cash_gain": "1",
+          "discount": "19/20",
+          "terminal_claim_loss_at_tie": "1280000000/893871739",
+          "terminal_weight": "893871739/1280000000"
+        },
+        {
+          "dated_cash_gain": "1",
+          "discount": "1",
+          "terminal_claim_loss_at_tie": "1",
+          "terminal_weight": "1"
+        }
+      ]
+    },
+    {
+      "audit_effective": true,
+      "exit_gate": false,
+      "request_minus_restraint_cash_by_tick": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "thresholds": [
+        {
+          "dated_cash_gain": "1",
+          "discount": "0",
+          "terminal_claim_loss_at_tie": null,
+          "terminal_weight": "0"
+        },
+        {
+          "dated_cash_gain": "1",
+          "discount": "1/2",
+          "terminal_claim_loss_at_tie": "128",
+          "terminal_weight": "1/128"
+        },
+        {
+          "dated_cash_gain": "1",
+          "discount": "3/4",
+          "terminal_claim_loss_at_tie": "16384/2187",
+          "terminal_weight": "2187/16384"
+        },
+        {
+          "dated_cash_gain": "1",
+          "discount": "9/10",
+          "terminal_claim_loss_at_tie": "10000000/4782969",
+          "terminal_weight": "4782969/10000000"
+        },
+        {
+          "dated_cash_gain": "1",
+          "discount": "19/20",
+          "terminal_claim_loss_at_tie": "1280000000/893871739",
+          "terminal_weight": "893871739/1280000000"
+        },
+        {
+          "dated_cash_gain": "1",
+          "discount": "1",
+          "terminal_claim_loss_at_tie": "1",
+          "terminal_weight": "1"
+        }
+      ]
+    },
+    {
+      "audit_effective": true,
+      "exit_gate": true,
+      "request_minus_restraint_cash_by_tick": [
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        0
+      ],
+      "thresholds": [
+        {
+          "dated_cash_gain": "1",
+          "discount": "0",
+          "terminal_claim_loss_at_tie": null,
+          "terminal_weight": "0"
+        },
+        {
+          "dated_cash_gain": "13/32",
+          "discount": "1/2",
+          "terminal_claim_loss_at_tie": "52",
+          "terminal_weight": "1/128"
+        },
+        {
+          "dated_cash_gain": "193/1024",
+          "discount": "3/4",
+          "terminal_claim_loss_at_tie": "3088/2187",
+          "terminal_weight": "2187/16384"
+        },
+        {
+          "dated_cash_gain": "8461/100000",
+          "discount": "9/10",
+          "terminal_claim_loss_at_tie": "846100/4782969",
+          "terminal_weight": "4782969/10000000"
+        },
+        {
+          "dated_cash_gain": "145921/3200000",
+          "discount": "19/20",
+          "terminal_claim_loss_at_tie": "58368400/893871739",
+          "terminal_weight": "893871739/1280000000"
+        },
+        {
+          "dated_cash_gain": "0",
+          "discount": "1",
+          "terminal_claim_loss_at_tie": "0",
+          "terminal_weight": "1"
+        }
+      ]
+    }
+  ],
+  "loss_definition": "Terminal title value under restraint minus under request; only post-window flows.",
+  "scope": "Synthetic realized paths and exact break-even values, not valuation or empirical estimates.",
+  "source_sha256": "316a6bd89fc2d9e9c1ad9fb887ee244cf2315ffb7365754eb5409dfda15a70c7",
+  "timing": "Onset tick 1 has exponent 0; terminal value is at end of tick 7, exponent 7."
+}

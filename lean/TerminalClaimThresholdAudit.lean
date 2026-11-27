@@ -1,0 +1,6 @@
+import TerminalClaimThreshold
+
+#print axioms TerminalClaimThreshold.strict_restraint_iff
+#print axioms TerminalClaimThreshold.restraint_for_all_iff
+#print axioms TerminalClaimThreshold.request_for_all_iff
+#print axioms TerminalClaimThreshold.selective_reversal_iff
