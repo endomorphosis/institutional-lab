@@ -58,3 +58,7 @@ and honored. Sample unflagged opportunities as well as flagged ones, keep
 missing or unadjudicated outputs distinct from negatives, and retain the rule
 and timing actually used to trigger cutoff. Report the full two-by-two table
 within each true-action stratum before assuming conditional independence.
+
+An [observed two-reader cohort](../empirical/paired_reader_overlap/README.md)
+checks aggregate independence using linked signals as a cross-domain example.
+Its rates are not transferred into the pact.
