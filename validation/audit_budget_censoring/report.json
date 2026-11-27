@@ -1,0 +1,71 @@
+{
+  "observed_source_report_sha256": "1ba67b799ae3210799edb957ed829b6a15478ac0533adbb36bd65cbe955e7c6a",
+  "paired_observation_experiment": {
+    "fixed_sample_size": 100,
+    "full_review_control": {
+      "a_expected_flag_rate": "83759/102400",
+      "b_expected_flag_rate": "81/100",
+      "reviewed_cases": 409600,
+      "reviewed_heavy_cases": 335036
+    },
+    "hard_caps": [
+      {
+        "a_expected_flag_rate": "16929/21134",
+        "b_expected_flag_rate": "81/100",
+        "budget": 250,
+        "full_draws": 0,
+        "reviewed_cases": 21134,
+        "reviewed_heavy_cases": 16929,
+        "work_spent": 925780
+      },
+      {
+        "a_expected_flag_rate": "73522/90197",
+        "b_expected_flag_rate": "81/100",
+        "budget": 1000,
+        "full_draws": 0,
+        "reviewed_cases": 90197,
+        "reviewed_heavy_cases": 73522,
+        "work_spent": 4000468
+      },
+      {
+        "a_expected_flag_rate": "328051/401395",
+        "b_expected_flag_rate": "81/100",
+        "budget": 4400,
+        "full_draws": 1455,
+        "reviewed_cases": 401395,
+        "reviewed_heavy_cases": 328051,
+        "work_spent": 17832965
+      },
+      {
+        "a_expected_flag_rate": "330491/404290",
+        "b_expected_flag_rate": "81/100",
+        "budget": 4450,
+        "full_draws": 2098,
+        "reviewed_cases": 404290,
+        "reviewed_heavy_cases": 330491,
+        "work_spent": 17964199
+      },
+      {
+        "a_expected_flag_rate": "334947/409504",
+        "b_expected_flag_rate": "81/100",
+        "budget": 4700,
+        "full_draws": 4030,
+        "reviewed_cases": 409504,
+        "reviewed_heavy_cases": 334947,
+        "work_spent": 18203314
+      }
+    ],
+    "heavy_threshold_comparison_rows_inclusive": 30,
+    "per_case_overhead_assumed": 10,
+    "per_comparison_work_assumed": 1,
+    "population": {
+      "a_expected_flag_rate": "4543/5553",
+      "b_expected_flag_rate": "81/100",
+      "case_count": 5553,
+      "heavy_case_count": 4543
+    },
+    "seed": 2322026,
+    "trials": 4096
+  },
+  "scope": "Observed workload mix; synthetic costs, caps, and workload-linked flags. No election or regime inference."
+}
