@@ -77,3 +77,6 @@ reconstruction from that pinned extract.
 
 [Marginal fiscal incidence](BORROWIT_CT_MARGINAL_INCIDENCE.md) adds one
 hypothetical loan at both endpoints and reprices the fixed pools.
+
+[Accounting-unit sensitivity](BORROWIT_CT_AGGREGATION.md) holds loans fixed
+and moves the positive-net floor from library row to displayed town label.

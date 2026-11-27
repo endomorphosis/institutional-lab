@@ -1,0 +1,9 @@
+import LibraryLoanAggregation
+
+#print axioms LibraryLoanAggregation.floor_after_add_le
+#print axioms LibraryLoanAggregation.floor_after_group_le
+#print axioms LibraryLoanAggregation.weight_removed_is_overlap
+#print axioms LibraryLoanAggregation.bonus_delta_numerator
+#print axioms LibraryLoanAggregation.fixed_pool_delta_cancels
+#print axioms LibraryLoanAggregation.gross_additive_numerator
+#print axioms LibraryLoanAggregation.unchanged_positive_weight_gains
