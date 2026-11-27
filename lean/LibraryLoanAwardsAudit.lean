@@ -1,0 +1,5 @@
+import LibraryLoanAwards
+
+#print axioms LibraryLoanAwards.inferred_count_unique
+#print axioms LibraryLoanAwards.own_weight_share_strict
+#print axioms LibraryLoanAwards.matching_pool_numerators

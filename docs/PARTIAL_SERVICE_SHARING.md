@@ -69,3 +69,7 @@ the time required, and the resources used, not just admission totals.
 
 [Exact report](../validation/partial_service_sharing/report.json):
 `python -m validation.partial_service_sharing.assay`.
+
+[Connecticut reciprocal borrowing](BORROWIT_CT_AWARD_AUDIT.md) supplies an
+observed transaction and expected reimbursement ledger, not a direct
+estimate of service-sharing costs or capacity.
