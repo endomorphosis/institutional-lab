@@ -61,3 +61,6 @@ explicit sensitivity test rather than historical calibration of the tail.
 
 [Exact report](../empirical/regional_tax_base/levy_discipline_horizon_report.json):
 `python -m empirical.regional_tax_base.levy_discipline_horizon`.
+
+[Exposure-duration follow-up](LEVY_EXPOSURE_HORIZON.md): a deterministic
+horizon can overstate restraint even when it matches expected tenure.
