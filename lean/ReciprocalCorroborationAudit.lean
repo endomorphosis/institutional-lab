@@ -1,0 +1,7 @@
+import ReciprocalCorroboration
+
+#print axioms ReciprocalCorroboration.feasible_iff
+#print axioms ReciprocalCorroboration.lower_attained
+#print axioms ReciprocalCorroboration.upper_attained
+#print axioms ReciprocalCorroboration.robust_honor_iff
+#print axioms ReciprocalCorroboration.possible_honor_iff

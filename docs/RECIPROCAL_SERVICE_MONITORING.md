@@ -58,3 +58,6 @@ discount, or any effect of actual political institutions. Measuring `f` and
 and refusal, including unflagged opportunities; a log of sanctions alone
 cannot estimate them. This is a sensitivity test for the enforcement mechanism,
 not evidence for or against neomonarchy as a regime.
+
+The [corroboration follow-up](RECIPROCAL_CORROBORATION.md) shows what two
+monitors’ individual accuracy rates can and cannot identify about a joint cutoff.

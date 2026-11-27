@@ -1,0 +1,114 @@
+{
+  "common_draw_probability_sensitivity": {
+    "0": {
+      "honor_minus_refuse": "12179/26",
+      "joint_false_flag_probability": "1/25",
+      "joint_refusal_detection_probability": "6241/10000"
+    },
+    "1": {
+      "honor_minus_refuse": "-190/3",
+      "joint_false_flag_probability": "1/5",
+      "joint_refusal_detection_probability": "79/100"
+    },
+    "641/741": {
+      "honor_minus_refuse": "0",
+      "joint_false_flag_probability": "661/3705",
+      "joint_refusal_detection_probability": "948/1235"
+    },
+    "9/10": {
+      "honor_minus_refuse": "-133/8",
+      "joint_false_flag_probability": "23/125",
+      "joint_refusal_detection_probability": "77341/100000"
+    }
+  },
+  "each_monitors_false_flag_probability": "1/5",
+  "each_monitors_refusal_detection_probability": "79/100",
+  "immediate_cutoff_sharp_range": {
+    "grace_periods": 0,
+    "joint_detection_interval": [
+      "29/50",
+      "79/100"
+    ],
+    "joint_false_flag_interval": [
+      "0",
+      "1/5"
+    ],
+    "maximum_certificate": {
+      "complying_donor_table": {
+        "both": "0",
+        "left_only": "1/5",
+        "neither": "3/5",
+        "right_only": "1/5"
+      },
+      "honor_minus_refuse": "2204",
+      "refusing_donor_table": {
+        "both": "79/100",
+        "left_only": "0",
+        "neither": "21/100",
+        "right_only": "0"
+      }
+    },
+    "minimum_certificate": {
+      "complying_donor_table": {
+        "both": "1/5",
+        "left_only": "0",
+        "neither": "4/5",
+        "right_only": "0"
+      },
+      "honor_minus_refuse": "-4180/3",
+      "refusing_donor_table": {
+        "both": "29/50",
+        "left_only": "21/100",
+        "neither": "0",
+        "right_only": "21/100"
+      }
+    },
+    "strict_honor_under_all_couplings": false,
+    "strict_honor_under_some_coupling": true
+  },
+  "one_future_grace_period_sharp_range": {
+    "grace_periods": 1,
+    "joint_detection_interval": [
+      "29/50",
+      "79/100"
+    ],
+    "joint_false_flag_interval": [
+      "0",
+      "1/5"
+    ],
+    "maximum_certificate": {
+      "complying_donor_table": {
+        "both": "0",
+        "left_only": "1/5",
+        "neither": "3/5",
+        "right_only": "1/5"
+      },
+      "honor_minus_refuse": "-798",
+      "refusing_donor_table": {
+        "both": "79/100",
+        "left_only": "0",
+        "neither": "21/100",
+        "right_only": "0"
+      }
+    },
+    "minimum_certificate": {
+      "complying_donor_table": {
+        "both": "1/5",
+        "left_only": "0",
+        "neither": "4/5",
+        "right_only": "0"
+      },
+      "honor_minus_refuse": "-7790/3",
+      "refusing_donor_table": {
+        "both": "29/50",
+        "left_only": "21/100",
+        "neither": "0",
+        "right_only": "21/100"
+      }
+    },
+    "strict_honor_under_all_couplings": false,
+    "strict_honor_under_some_coupling": false
+  },
+  "scope": "Synthetic marginals, not measured accuracies or dependence.",
+  "single_monitor_honor_minus_refuse": "-190/3"
+}
