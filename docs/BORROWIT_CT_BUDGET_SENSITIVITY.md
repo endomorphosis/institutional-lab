@@ -66,3 +66,6 @@ political comparisons are outside this assay.
 
 [Exact report](../empirical/borrowit_ct/budget_sensitivity_report.json):
 `python -m empirical.borrowit_ct.budget_sensitivity`.
+
+[Route exposure bounds](BORROWIT_CT_ROUTE_EXPOSURE.md) show what
+the published row and column totals imply about traffic on these pairs.

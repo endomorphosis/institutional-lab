@@ -1,0 +1,89 @@
+{
+  "cases": {
+    "raw": {
+      "distinct_displayed_prefixes": {
+        "affected_lenders_and_reported_supply": {
+          "Darien - Darien Library": 108174,
+          "Manchester - Manchester Public Library": 114009
+        },
+        "allowed_sensitive_pairs": 238,
+        "lower_certificate_cells": 360,
+        "max_sensitive_volume": 222183,
+        "max_share_of_reported_lent": "222183/2626241",
+        "min_sensitive_volume": 0,
+        "reported_borrowed": 2657476,
+        "reported_lent": 2626241,
+        "unclassified_balancing_supply": 31235,
+        "upper_certificate_cells": 360
+      },
+      "distinct_rows": {
+        "affected_lenders_and_reported_supply": {
+          "Darien - Darien Library": 108174,
+          "Manchester - Manchester Public Library": 114009
+        },
+        "allowed_sensitive_pairs": 238,
+        "lower_certificate_cells": 360,
+        "max_sensitive_volume": 222183,
+        "max_share_of_reported_lent": "222183/2626241",
+        "min_sensitive_volume": 0,
+        "reported_borrowed": 2657476,
+        "reported_lent": 2626241,
+        "unclassified_balancing_supply": 31235,
+        "upper_certificate_cells": 360
+      }
+    },
+    "waterbury_sensitivity": {
+      "distinct_displayed_prefixes": {
+        "affected_lenders_and_reported_supply": {
+          "Darien - Darien Library": 108174,
+          "Manchester - Manchester Public Library": 114009
+        },
+        "allowed_sensitive_pairs": 238,
+        "lower_certificate_cells": 361,
+        "max_sensitive_volume": 222183,
+        "max_share_of_reported_lent": "222183/2631574",
+        "min_sensitive_volume": 0,
+        "reported_borrowed": 2657476,
+        "reported_lent": 2631574,
+        "unclassified_balancing_supply": 25902,
+        "upper_certificate_cells": 361
+      },
+      "distinct_rows": {
+        "affected_lenders_and_reported_supply": {
+          "Darien - Darien Library": 108174,
+          "Manchester - Manchester Public Library": 114009
+        },
+        "allowed_sensitive_pairs": 238,
+        "lower_certificate_cells": 361,
+        "max_sensitive_volume": 222183,
+        "max_share_of_reported_lent": "222183/2631574",
+        "min_sensitive_volume": 0,
+        "reported_borrowed": 2657476,
+        "reported_lent": 2631574,
+        "unclassified_balancing_supply": 25902,
+        "upper_certificate_cells": 361
+      }
+    }
+  },
+  "certificate_index_order": {
+    "endpoint": [
+      "lower",
+      "upper"
+    ],
+    "ledger": [
+      "raw",
+      "waterbury_sensitivity"
+    ],
+    "policy": [
+      "distinct_rows",
+      "distinct_displayed_prefixes"
+    ]
+  },
+  "certificate_sha256": "46eceb3a7b0868f85adc567beccaeaf9c823a92f9ea2d367b41d93aefa372d14",
+  "routes_use_zero_based_source_row_order": true,
+  "scope": "Feasible completions under stated graph assumptions, not observed traffic or responses.",
+  "source": "https://libguides.ctstatelibrary.org/ld.php?content_id=72702154",
+  "source_projection_sha256": "783512ab42685a9f5c0a68b069ce04dec0505b563de20c680749de709c70cea8",
+  "synthetic_cost_cents": 35,
+  "unclassified_lender_index": 190
+}

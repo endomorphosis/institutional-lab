@@ -974,3 +974,5 @@
 'LibraryLoanBudget.budget_difference' depends on axioms: [propext]
 'LibraryLoanBudget.reduction_cannot_make_offer_pass' depends on axioms: [propext]
 'LibraryLoanBudget.matched_threshold_witness' does not depend on any axioms
+'LibraryRouteExposure.marked_sum_le_supply' depends on axioms: [propext]
+'LibraryRouteExposure.two_provider_cap' depends on axioms: [propext, Quot.sound]
