@@ -77,3 +77,6 @@ activity and evidence of responses to real financing changes.
 `python -m empirical.borrowit_ct.marginal`. An independent test
 recalculates the allocation of both pools for every row on selected
 endpoint pairs, rather than imposing conservation by construction.
+
+[The FY2027 budget sensitivity](BORROWIT_CT_BUDGET_SENSITIVITY.md)
+applies an unadopted cut to the same fixed-weight loan counterfactual.
