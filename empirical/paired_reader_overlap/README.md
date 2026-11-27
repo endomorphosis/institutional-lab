@@ -61,3 +61,6 @@ Regenerate the exact report with:
 ```sh
 python -m empirical.paired_reader_overlap.audit
 ```
+
+A [verification coverage replay](../verification_coverage/README.md) holds the
+recorded outcomes fixed and tests what a flags-only review would hide.

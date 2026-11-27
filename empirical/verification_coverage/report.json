@@ -1,0 +1,43 @@
+{
+  "fixed_outcome_replay": {
+    "flagged_only_any_flag_share": "1",
+    "flagged_only_both_flag_share": "297/400",
+    "full_recording_any_flag_share": "640/787",
+    "full_recording_both_flag_share": "2376/3935",
+    "outcomes_not_recorded_in_flagged_only_replay": 735,
+    "recorded_outcomes_0_1_2_initial_flags": [
+      735,
+      824,
+      2376
+    ]
+  },
+  "hypothetical_uniform_sample": {
+    "at_least_one_hit_probability_target": "19/20",
+    "checkpoints": [
+      {
+        "draws": 100,
+        "hit_probability_floor_8_decimals": "0.15491316",
+        "meets_target_exactly_or_exceeds_it": false
+      },
+      {
+        "draws": 500,
+        "hit_probability_floor_8_decimals": "0.56913703",
+        "meets_target_exactly_or_exceeds_it": false
+      },
+      {
+        "draws": 1776,
+        "hit_probability_floor_8_decimals": "0.94996547",
+        "meets_target_exactly_or_exceeds_it": false
+      },
+      {
+        "draws": 1777,
+        "hit_probability_floor_8_decimals": "0.95004995",
+        "meets_target_exactly_or_exceeds_it": true
+      }
+    ],
+    "least_fixed_sample_reaching_target": 1777,
+    "marked_with_recorded_interval_diagnosis": 735,
+    "unflagged_population": 437096
+  },
+  "scope": "Fixed recorded outcomes and hypothetical verification; no clinical or governance effect estimated."
+}
