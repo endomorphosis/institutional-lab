@@ -945,3 +945,12 @@
 'LibraryLoanAwards.inferred_count_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
 'LibraryLoanAwards.own_weight_share_strict' depends on axioms: [propext, Quot.sound]
 'LibraryLoanAwards.matching_pool_numerators' depends on axioms: [propext]
+'VoluntaryServiceSharing.payment_cancels' depends on axioms: [propext, Quot.sound]
+'VoluntaryServiceSharing.strict_gain_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VoluntaryServiceSharing.zero_offer' does not depend on any axioms
+'VoluntaryServiceSharing.strict_price_floor' depends on axioms: [propext]
+'VoluntaryServiceSharing.strict_price_ceiling' depends on axioms: [propext]
+'VoluntaryServiceSharing.budget_and_price_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VoluntaryServiceSharing.quoted_budget_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VoluntaryServiceSharing.quoted_boundary_values' does not depend on any axioms
+'VoluntaryServiceSharing.minimum_successful_budget' depends on axioms: [propext, Classical.choice, Quot.sound]

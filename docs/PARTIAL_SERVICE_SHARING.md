@@ -73,3 +73,7 @@ the time required, and the resources used, not just admission totals.
 [Connecticut reciprocal borrowing](BORROWIT_CT_AWARD_AUDIT.md) supplies an
 observed transaction and expected reimbursement ledger, not a direct
 estimate of service-sharing costs or capacity.
+
+[Voluntary service sharing](VOLUNTARY_SERVICE_SHARING.md) tests whether
+that physical opportunity is used under strict local consent and an
+explicit recipient budget at the 50/250 split.

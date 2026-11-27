@@ -1,0 +1,89 @@
+{
+  "headroom": [
+    50,
+    250
+  ],
+  "maximum_roomy_state_transfer": 50,
+  "overload_loss_per_unit": 500,
+  "resource_cost_per_unit": 100,
+  "scenarios": {
+    "costlier_quote_same_budget": {
+      "expected_combined_gain_of_oversight_swap": "-700",
+      "in_state_price_per_unit": 110,
+      "in_state_recipient_budget": 3838,
+      "roomy_state_avoided_overload_loss": 17000,
+      "roomy_state_donor_gain_vs_no_trade": 340,
+      "roomy_state_payment": 3740,
+      "roomy_state_recipient_gain_vs_no_trade": 13260,
+      "roomy_state_resource_cost": 3400,
+      "roomy_state_units_transferred": 34
+    },
+    "indifferent_donor": {
+      "expected_combined_gain_of_oversight_swap": "-7500",
+      "in_state_price_per_unit": 100,
+      "in_state_recipient_budget": 5000,
+      "roomy_state_avoided_overload_loss": 0,
+      "roomy_state_donor_gain_vs_no_trade": 0,
+      "roomy_state_payment": 0,
+      "roomy_state_recipient_gain_vs_no_trade": 0,
+      "roomy_state_resource_cost": 0,
+      "roomy_state_units_transferred": 0
+    },
+    "indifferent_recipient": {
+      "expected_combined_gain_of_oversight_swap": "-7500",
+      "in_state_price_per_unit": 500,
+      "in_state_recipient_budget": 25000,
+      "roomy_state_avoided_overload_loss": 0,
+      "roomy_state_donor_gain_vs_no_trade": 0,
+      "roomy_state_payment": 0,
+      "roomy_state_recipient_gain_vs_no_trade": 0,
+      "roomy_state_resource_cost": 0,
+      "roomy_state_units_transferred": 0
+    },
+    "quoted_budget_first_gain": {
+      "expected_combined_gain_of_oversight_swap": "100",
+      "in_state_price_per_unit": 101,
+      "in_state_recipient_budget": 3838,
+      "roomy_state_avoided_overload_loss": 19000,
+      "roomy_state_donor_gain_vs_no_trade": 38,
+      "roomy_state_payment": 3838,
+      "roomy_state_recipient_gain_vs_no_trade": 15162,
+      "roomy_state_resource_cost": 3800,
+      "roomy_state_units_transferred": 38
+    },
+    "quoted_budget_just_short": {
+      "expected_combined_gain_of_oversight_swap": "-100",
+      "in_state_price_per_unit": 101,
+      "in_state_recipient_budget": 3837,
+      "roomy_state_avoided_overload_loss": 18500,
+      "roomy_state_donor_gain_vs_no_trade": 37,
+      "roomy_state_payment": 3737,
+      "roomy_state_recipient_gain_vs_no_trade": 14763,
+      "roomy_state_resource_cost": 3700,
+      "roomy_state_units_transferred": 37
+    },
+    "quoted_full_sharing": {
+      "expected_combined_gain_of_oversight_swap": "2500",
+      "in_state_price_per_unit": 101,
+      "in_state_recipient_budget": 5050,
+      "roomy_state_avoided_overload_loss": 25000,
+      "roomy_state_donor_gain_vs_no_trade": 50,
+      "roomy_state_payment": 5050,
+      "roomy_state_recipient_gain_vs_no_trade": 19950,
+      "roomy_state_resource_cost": 5000,
+      "roomy_state_units_transferred": 50
+    },
+    "zero_payment": {
+      "expected_combined_gain_of_oversight_swap": "-7500",
+      "in_state_price_per_unit": 0,
+      "in_state_recipient_budget": 5000,
+      "roomy_state_avoided_overload_loss": 0,
+      "roomy_state_donor_gain_vs_no_trade": 0,
+      "roomy_state_payment": 0,
+      "roomy_state_recipient_gain_vs_no_trade": 0,
+      "roomy_state_resource_cost": 0,
+      "roomy_state_units_transferred": 0
+    }
+  },
+  "scope": "Synthetic matched replay; no empirically calibrated prices, budgets, or causal regime ranking."
+}

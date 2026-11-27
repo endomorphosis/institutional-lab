@@ -1,0 +1,11 @@
+import VoluntaryServiceSharing
+
+#print axioms VoluntaryServiceSharing.payment_cancels
+#print axioms VoluntaryServiceSharing.strict_gain_iff
+#print axioms VoluntaryServiceSharing.zero_offer
+#print axioms VoluntaryServiceSharing.strict_price_floor
+#print axioms VoluntaryServiceSharing.strict_price_ceiling
+#print axioms VoluntaryServiceSharing.budget_and_price_iff
+#print axioms VoluntaryServiceSharing.quoted_budget_threshold
+#print axioms VoluntaryServiceSharing.quoted_boundary_values
+#print axioms VoluntaryServiceSharing.minimum_successful_budget
