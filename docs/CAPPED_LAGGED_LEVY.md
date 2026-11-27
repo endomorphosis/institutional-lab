@@ -75,3 +75,7 @@ Yarvin's claim by itself.
 [The horizon comparison](LEVY_DISCIPLINE_HORIZON.md) shows when the smaller
 persistent gap overtakes the transient one, and models a ruler's private
 exposure separately.
+
+[The target-reset test](LEVY_TARGET_RESET.md) lets the first target fall
+while preserving a common benchmark, then tests renewed funding in the
+next vintage.

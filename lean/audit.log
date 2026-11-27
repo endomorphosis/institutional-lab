@@ -907,3 +907,10 @@
 'LevyDisciplineHorizon.larger_tail_preserves_strict_order' does not depend on any axioms
 'LevyDisciplineHorizon.owner_loss_corners' does not depend on any axioms
 'LevyDisciplineHorizon.zero_exposure_leaves_positive_gain' does not depend on any axioms
+'LevyTargetReset.common_gap_reconciles' depends on axioms: [propext, Quot.sound]
+'LevyTargetReset.matching_available_preserves_levy' depends on axioms: [propext]
+'LevyTargetReset.lowering_rate_cannot_improve_restored_support' depends on axioms: [propext, Quot.sound]
+'LevyTargetReset.restored_target_iff_rate_covers_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LevyTargetReset.first_target_threshold_when_funded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LevyTargetReset.cap_already_sufficient_does_not_change_threshold' depends on axioms: [propext, Quot.sound]
+'LevyTargetReset.no_pool_no_rate_carryover' depends on axioms: [propext]

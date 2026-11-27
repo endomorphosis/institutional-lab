@@ -1,0 +1,9 @@
+import LevyTargetReset
+
+#print axioms LevyTargetReset.common_gap_reconciles
+#print axioms LevyTargetReset.matching_available_preserves_levy
+#print axioms LevyTargetReset.lowering_rate_cannot_improve_restored_support
+#print axioms LevyTargetReset.restored_target_iff_rate_covers_residual
+#print axioms LevyTargetReset.first_target_threshold_when_funded
+#print axioms LevyTargetReset.cap_already_sufficient_does_not_change_threshold
+#print axioms LevyTargetReset.no_pool_no_rate_carryover

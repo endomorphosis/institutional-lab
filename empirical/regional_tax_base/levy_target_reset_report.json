@@ -1,0 +1,173 @@
+{
+  "minneapolis_baseline_hypothetical_only": {
+    "hold_target": {
+      "common_benchmark": "537912733",
+      "first_applied_rate": "24343619796523/33848278450000",
+      "first_certified_target": "537912733",
+      "first_gap_to_common_benchmark": "13619338450339/5000000",
+      "first_gap_to_own_target": "13619338450339/5000000",
+      "first_levy_support": "2675944326549661/5000000",
+      "first_rate_limited_ceiling": "2675944326549661/5000000",
+      "first_shared_levy": "66481491673471/1250000",
+      "minimum_permitted_first_target_for_full_second_period": "4174254451953557849487113/8033289028000000",
+      "second_gap_to_restored_target": "0",
+      "second_levy_support_at_restored_target": "537912733",
+      "second_rate_limited_ceiling": "1827058784093424643191757/3384827845000000",
+      "second_shared_levy": "48889833453302952112411/846206961250000"
+    },
+    "inputs": {
+      "benchmark": "537912733",
+      "ceiling": "24343619796523/33848278450000",
+      "distribution": "2008322257/25",
+      "local": "67019591331/100",
+      "prior_rate": "33103/50000"
+    },
+    "last_target_with_full_recovery": {
+      "common_benchmark": "537912733",
+      "first_applied_rate": "279545305144223/401664451400000",
+      "first_certified_target": "4174254451953557849487113/8033289028000000",
+      "first_gap_to_common_benchmark": "146954004076835674512887/8033289028000000",
+      "first_gap_to_own_target": "0",
+      "first_levy_support": "4174254451953557849487113/8033289028000000",
+      "first_rate_limited_ceiling": "2675944326549661/5000000",
+      "first_shared_levy": "66481491673471/1250000",
+      "minimum_permitted_first_target_for_full_second_period": "4174254451953557849487113/8033289028000000",
+      "second_gap_to_restored_target": "0",
+      "second_levy_support_at_restored_target": "537912733",
+      "second_rate_limited_ceiling": "537912733",
+      "second_shared_levy": "279545305144223/5000000"
+    },
+    "match_available_levy": {
+      "common_benchmark": "537912733",
+      "first_applied_rate": "24343619796523/33848278450000",
+      "first_certified_target": "2675944326549661/5000000",
+      "first_gap_to_common_benchmark": "13619338450339/5000000",
+      "first_gap_to_own_target": "0",
+      "first_levy_support": "2675944326549661/5000000",
+      "first_rate_limited_ceiling": "2675944326549661/5000000",
+      "first_shared_levy": "66481491673471/1250000",
+      "minimum_permitted_first_target_for_full_second_period": "4174254451953557849487113/8033289028000000",
+      "second_gap_to_restored_target": "0",
+      "second_levy_support_at_restored_target": "537912733",
+      "second_rate_limited_ceiling": "1827058784093424643191757/3384827845000000",
+      "second_shared_levy": "48889833453302952112411/846206961250000"
+    },
+    "one_million_below_threshold": {
+      "common_benchmark": "537912733",
+      "first_applied_rate": "18694845664125517475530813/26919387385018310813400000",
+      "first_certified_target": "4166221162925557849487113/8033289028000000",
+      "first_gap_to_common_benchmark": "154987293104835674512887/8033289028000000",
+      "first_gap_to_own_target": "0",
+      "first_levy_support": "4166221162925557849487113/8033289028000000",
+      "first_rate_limited_ceiling": "2675944326549661/5000000",
+      "first_shared_levy": "66481491673471/1250000",
+      "minimum_permitted_first_target_for_full_second_period": "4174254451953557849487113/8033289028000000",
+      "second_gap_to_restored_target": "8033289028000000/67019591331",
+      "second_levy_support_at_restored_target": "36042658248373317623/67019591331",
+      "second_rate_limited_ceiling": "36042658248373317623/67019591331",
+      "second_shared_levy": "18694845664125517475530813/335097956655000000"
+    }
+  },
+  "no_pool_control": {
+    "cut_target": {
+      "common_benchmark": "58",
+      "first_applied_rate": "9/20",
+      "first_certified_target": "45",
+      "first_gap_to_common_benchmark": "13",
+      "first_gap_to_own_target": "0",
+      "first_levy_support": "45",
+      "first_rate_limited_ceiling": "50",
+      "first_shared_levy": "0",
+      "minimum_permitted_first_target_for_full_second_period": null,
+      "second_gap_to_restored_target": "8",
+      "second_levy_support_at_restored_target": "50",
+      "second_rate_limited_ceiling": "50",
+      "second_shared_levy": "0"
+    },
+    "hold_target": {
+      "common_benchmark": "58",
+      "first_applied_rate": "1/2",
+      "first_certified_target": "58",
+      "first_gap_to_common_benchmark": "8",
+      "first_gap_to_own_target": "8",
+      "first_levy_support": "50",
+      "first_rate_limited_ceiling": "50",
+      "first_shared_levy": "0",
+      "minimum_permitted_first_target_for_full_second_period": null,
+      "second_gap_to_restored_target": "8",
+      "second_levy_support_at_restored_target": "50",
+      "second_rate_limited_ceiling": "50",
+      "second_shared_levy": "0"
+    }
+  },
+  "scope": "One hypothetical first-period target reset with the identical roll and fixed ceiling.",
+  "synthetic_cases": {
+    "deeper_cut_reopens_gap": {
+      "common_benchmark": "58",
+      "first_applied_rate": "39/100",
+      "first_certified_target": "45",
+      "first_gap_to_common_benchmark": "13",
+      "first_gap_to_own_target": "0",
+      "first_levy_support": "45",
+      "first_rate_limited_ceiling": "56",
+      "first_shared_levy": "6",
+      "minimum_permitted_first_target_for_full_second_period": "46",
+      "second_gap_to_restored_target": "1/5",
+      "second_levy_support_at_restored_target": "289/5",
+      "second_rate_limited_ceiling": "289/5",
+      "second_shared_levy": "39/5"
+    },
+    "hold_target": {
+      "common_benchmark": "58",
+      "first_applied_rate": "1/2",
+      "first_certified_target": "58",
+      "first_gap_to_common_benchmark": "2",
+      "first_gap_to_own_target": "2",
+      "first_levy_support": "56",
+      "first_rate_limited_ceiling": "56",
+      "first_shared_levy": "6",
+      "minimum_permitted_first_target_for_full_second_period": "46",
+      "second_gap_to_restored_target": "0",
+      "second_levy_support_at_restored_target": "58",
+      "second_rate_limited_ceiling": "60",
+      "second_shared_levy": "10"
+    },
+    "last_target_with_full_recovery": {
+      "common_benchmark": "58",
+      "first_applied_rate": "2/5",
+      "first_certified_target": "46",
+      "first_gap_to_common_benchmark": "12",
+      "first_gap_to_own_target": "0",
+      "first_levy_support": "46",
+      "first_rate_limited_ceiling": "56",
+      "first_shared_levy": "6",
+      "minimum_permitted_first_target_for_full_second_period": "46",
+      "second_gap_to_restored_target": "0",
+      "second_levy_support_at_restored_target": "58",
+      "second_rate_limited_ceiling": "58",
+      "second_shared_levy": "8"
+    },
+    "match_available_levy": {
+      "common_benchmark": "58",
+      "first_applied_rate": "1/2",
+      "first_certified_target": "56",
+      "first_gap_to_common_benchmark": "2",
+      "first_gap_to_own_target": "0",
+      "first_levy_support": "56",
+      "first_rate_limited_ceiling": "56",
+      "first_shared_levy": "6",
+      "minimum_permitted_first_target_for_full_second_period": "46",
+      "second_gap_to_restored_target": "0",
+      "second_levy_support_at_restored_target": "58",
+      "second_rate_limited_ceiling": "60",
+      "second_shared_levy": "10"
+    }
+  },
+  "synthetic_inputs": {
+    "benchmark": 58,
+    "ceiling": ".5",
+    "distribution": 20,
+    "local": 100,
+    "prior_rate": ".3"
+  }
+}

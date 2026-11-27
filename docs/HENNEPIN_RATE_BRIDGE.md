@@ -62,3 +62,7 @@ a different target in the real world could also face different rates and bases.
 
 [Exact report](../empirical/regional_tax_base/hennepin_rate_bridge_report.json):
 `python -m empirical.regional_tax_base.hennepin_rate_bridge`.
+
+[The two-period target-reset sensitivity](LEVY_TARGET_RESET.md) changes the
+target under matched synthetic inputs, without attributing the observed
+year-to-year changes above to an exit or any other cause.
