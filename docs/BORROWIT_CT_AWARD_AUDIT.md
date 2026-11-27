@@ -74,3 +74,6 @@ benefit, or a competitive regime effect.
 The transcription keeps the source text-line numbers as navigational
 aids. Independent SQL aggregation and Decimal rounding verify the
 reconstruction from that pinned extract.
+
+[Marginal fiscal incidence](BORROWIT_CT_MARGINAL_INCIDENCE.md) adds one
+hypothetical loan at both endpoints and reprices the fixed pools.

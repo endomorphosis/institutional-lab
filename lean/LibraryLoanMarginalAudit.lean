@@ -1,0 +1,8 @@
+import LibraryLoanMarginal
+
+#print axioms LibraryLoanMarginal.lender_step
+#print axioms LibraryLoanMarginal.home_step
+#print axioms LibraryLoanMarginal.both_weights_change_pool_fixed
+#print axioms LibraryLoanMarginal.lender_base_delta_numerator
+#print axioms LibraryLoanMarginal.other_base_delta_numerator
+#print axioms LibraryLoanMarginal.reallocation_cancels
