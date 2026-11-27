@@ -60,3 +60,6 @@ burden assumptions, and neither comparison ranks actual regimes.
 
 [Exact report](../validation/receiving_headroom_welfare/report.json):
 `python -m validation.receiving_headroom_welfare.assay`.
+
+[Partial-sharing follow-up](PARTIAL_SERVICE_SHARING.md): allow
+bounded transfers of unused capacity and charge their actual cost.

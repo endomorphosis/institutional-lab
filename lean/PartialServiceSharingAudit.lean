@@ -1,0 +1,10 @@
+import PartialServiceSharing
+
+#print axioms PartialServiceSharing.residual_tight
+#print axioms PartialServiceSharing.residual_roomy
+#print axioms PartialServiceSharing.residual_gap_eq
+#print axioms PartialServiceSharing.free_helps_iff
+#print axioms PartialServiceSharing.priced_worst_at_zero
+#print axioms PartialServiceSharing.priced_gap_decomposes
+#print axioms PartialServiceSharing.full_sharing_cost_floor
+#print axioms PartialServiceSharing.extreme_price_identity

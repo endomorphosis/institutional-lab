@@ -1,0 +1,159 @@
+{
+  "minimum_strict_uniform_cap_by_price": {
+    "0": 81,
+    "100": 88,
+    "199": 100,
+    "200": null,
+    "250": null
+  },
+  "overload_loss_per_unit": 500,
+  "scope": "Synthetic fixed-admissions comparison, not evidence of actual service sharing.",
+  "total_headroom": 300,
+  "witnesses": {
+    "50_250_first_free_gain": {
+      "arms": {
+        "same_state_oversight": {
+          "combined_accounted_loss": "190000",
+          "host_overload_loss": "0",
+          "mean_residual_overload": "0",
+          "mean_service_units_sent": "0",
+          "origin_loss": "190000",
+          "oversight_resource_cost_separate": "45/2",
+          "shared_service_resource_loss": "0"
+        },
+        "swapped_oversight": {
+          "combined_accounted_loss": "189750",
+          "host_overload_loss": "29750",
+          "mean_residual_overload": "119/2",
+          "mean_service_units_sent": "31/2",
+          "origin_loss": "160000",
+          "oversight_resource_cost_separate": "45/2",
+          "shared_service_resource_loss": "0"
+        }
+      },
+      "cap": 31,
+      "headroom": [
+        50,
+        250
+      ],
+      "price": 0,
+      "swap_loss_reduction": "250"
+    },
+    "50_250_free_tie": {
+      "arms": {
+        "same_state_oversight": {
+          "combined_accounted_loss": "190000",
+          "host_overload_loss": "0",
+          "mean_residual_overload": "0",
+          "mean_service_units_sent": "0",
+          "origin_loss": "190000",
+          "oversight_resource_cost_separate": "45/2",
+          "shared_service_resource_loss": "0"
+        },
+        "swapped_oversight": {
+          "combined_accounted_loss": "190000",
+          "host_overload_loss": "30000",
+          "mean_residual_overload": "60",
+          "mean_service_units_sent": "15",
+          "origin_loss": "160000",
+          "oversight_resource_cost_separate": "45/2",
+          "shared_service_resource_loss": "0"
+        }
+      },
+      "cap": 30,
+      "headroom": [
+        50,
+        250
+      ],
+      "price": 0,
+      "swap_loss_reduction": "0"
+    },
+    "extreme_split_costly_first_uniform_gain": {
+      "arms": {
+        "same_state_oversight": {
+          "combined_accounted_loss": "192500",
+          "host_overload_loss": "0",
+          "mean_residual_overload": "0",
+          "mean_service_units_sent": "25",
+          "origin_loss": "190000",
+          "oversight_resource_cost_separate": "45/2",
+          "shared_service_resource_loss": "2500"
+        },
+        "swapped_oversight": {
+          "combined_accounted_loss": "192400",
+          "host_overload_loss": "28000",
+          "mean_residual_overload": "56",
+          "mean_service_units_sent": "44",
+          "origin_loss": "160000",
+          "oversight_resource_cost_separate": "45/2",
+          "shared_service_resource_loss": "4400"
+        }
+      },
+      "cap": 88,
+      "headroom": [
+        0,
+        300
+      ],
+      "price": 100,
+      "swap_loss_reduction": "100"
+    },
+    "extreme_split_full_sharing_tie": {
+      "arms": {
+        "same_state_oversight": {
+          "combined_accounted_loss": "195000",
+          "host_overload_loss": "0",
+          "mean_residual_overload": "0",
+          "mean_service_units_sent": "25",
+          "origin_loss": "190000",
+          "oversight_resource_cost_separate": "45/2",
+          "shared_service_resource_loss": "5000"
+        },
+        "swapped_oversight": {
+          "combined_accounted_loss": "195000",
+          "host_overload_loss": "25000",
+          "mean_residual_overload": "50",
+          "mean_service_units_sent": "50",
+          "origin_loss": "160000",
+          "oversight_resource_cost_separate": "45/2",
+          "shared_service_resource_loss": "10000"
+        }
+      },
+      "cap": 100,
+      "headroom": [
+        0,
+        300
+      ],
+      "price": 200,
+      "swap_loss_reduction": "0"
+    },
+    "original_50_250_no_sharing": {
+      "arms": {
+        "same_state_oversight": {
+          "combined_accounted_loss": "190000",
+          "host_overload_loss": "0",
+          "mean_residual_overload": "0",
+          "mean_service_units_sent": "0",
+          "origin_loss": "190000",
+          "oversight_resource_cost_separate": "45/2",
+          "shared_service_resource_loss": "0"
+        },
+        "swapped_oversight": {
+          "combined_accounted_loss": "197500",
+          "host_overload_loss": "37500",
+          "mean_residual_overload": "75",
+          "mean_service_units_sent": "0",
+          "origin_loss": "160000",
+          "oversight_resource_cost_separate": "45/2",
+          "shared_service_resource_loss": "0"
+        }
+      },
+      "cap": 0,
+      "headroom": [
+        50,
+        250
+      ],
+      "price": 0,
+      "swap_loss_reduction": "-7500"
+    }
+  }
+}
