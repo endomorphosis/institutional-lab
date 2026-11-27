@@ -49,3 +49,6 @@ evidence about event frequency and nonresponse. The clinical rates are not
 imported into a governance or library enforcement model.
 
 Regenerate with `python -m empirical.verification_coverage.audit`.
+
+The [Colorado export reconciliation](../colorado_audit_exports/README.md)
+illustrates why audit sampling units and comparison rows must also be kept separate.
