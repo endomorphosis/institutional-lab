@@ -59,3 +59,6 @@ nor the private exposure multiplier is measured by the city data.
 
 [Exact report](../empirical/regional_tax_base/levy_exposure_horizon_report.json):
 `python -m empirical.regional_tax_base.levy_exposure_horizon`.
+
+[Historical-duration replay](REIGN_EXPOSURE_REPLAY.md): transport a
+distribution of nominal reign lengths without assuming it measures exposure.
