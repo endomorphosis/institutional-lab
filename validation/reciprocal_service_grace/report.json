@@ -1,0 +1,108 @@
+{
+  "avoided_overload_if_recipient": 19000,
+  "cases": {
+    "alternating_roles": {
+      "discount": "11/20",
+      "same_donor_probability": 0,
+      "witnesses": [
+        {
+          "conditional_removed_continuation_value_at_cutoff": "6764000/279",
+          "discounted_removed_continuation_value": "3720200/279",
+          "donor_probability_at_first_removed_period": "0",
+          "first_period_without_service_after_refusal": 1,
+          "future_periods_with_service_after_refusal": 0,
+          "gain_from_honoring": "2660000/279",
+          "honor_value": "2660000/279",
+          "refusal_value": "0",
+          "strictly_prefers_honor": true
+        },
+        {
+          "conditional_removed_continuation_value_at_cutoff": "2660000/279",
+          "discounted_removed_continuation_value": "804650/279",
+          "donor_probability_at_first_removed_period": "1",
+          "first_period_without_service_after_refusal": 2,
+          "future_periods_with_service_after_refusal": 1,
+          "gain_from_honoring": "-255550/279",
+          "honor_value": "2660000/279",
+          "refusal_value": "10450",
+          "strictly_prefers_honor": false
+        },
+        {
+          "conditional_removed_continuation_value_at_cutoff": "6764000/279",
+          "discounted_removed_continuation_value": "2250721/558",
+          "donor_probability_at_first_removed_period": "0",
+          "first_period_without_service_after_refusal": 3,
+          "future_periods_with_service_after_refusal": 2,
+          "gain_from_honoring": "130321/558",
+          "honor_value": "2660000/279",
+          "refusal_value": "18601/2",
+          "strictly_prefers_honor": true
+        },
+        {
+          "conditional_removed_continuation_value_at_cutoff": "2660000/279",
+          "discounted_removed_continuation_value": "1947253/2232",
+          "donor_probability_at_first_removed_period": "1",
+          "first_period_without_service_after_refusal": 4,
+          "future_periods_with_service_after_refusal": 3,
+          "gain_from_honoring": "-6534347/2232",
+          "honor_value": "2660000/279",
+          "refusal_value": "99693/8",
+          "strictly_prefers_honor": false
+        }
+      ]
+    },
+    "fair_role_reset": {
+      "discount": "1/2",
+      "same_donor_probability": "1/2",
+      "witnesses": [
+        {
+          "conditional_removed_continuation_value_at_cutoff": "15200",
+          "discounted_removed_continuation_value": "7600",
+          "donor_probability_at_first_removed_period": "1/2",
+          "first_period_without_service_after_refusal": 1,
+          "future_periods_with_service_after_refusal": 0,
+          "gain_from_honoring": "3800",
+          "honor_value": "3800",
+          "refusal_value": "0",
+          "strictly_prefers_honor": true
+        },
+        {
+          "conditional_removed_continuation_value_at_cutoff": "15200",
+          "discounted_removed_continuation_value": "3800",
+          "donor_probability_at_first_removed_period": "1/2",
+          "first_period_without_service_after_refusal": 2,
+          "future_periods_with_service_after_refusal": 1,
+          "gain_from_honoring": "0",
+          "honor_value": "3800",
+          "refusal_value": "3800",
+          "strictly_prefers_honor": false
+        },
+        {
+          "conditional_removed_continuation_value_at_cutoff": "15200",
+          "discounted_removed_continuation_value": "1900",
+          "donor_probability_at_first_removed_period": "1/2",
+          "first_period_without_service_after_refusal": 3,
+          "future_periods_with_service_after_refusal": 2,
+          "gain_from_honoring": "-1900",
+          "honor_value": "3800",
+          "refusal_value": "5700",
+          "strictly_prefers_honor": false
+        },
+        {
+          "conditional_removed_continuation_value_at_cutoff": "15200",
+          "discounted_removed_continuation_value": "950",
+          "donor_probability_at_first_removed_period": "1/2",
+          "first_period_without_service_after_refusal": 4,
+          "future_periods_with_service_after_refusal": 3,
+          "gain_from_honoring": "-2850",
+          "honor_value": "3800",
+          "refusal_value": "6650",
+          "strictly_prefers_honor": false
+        }
+      ]
+    }
+  },
+  "period_transfer_units": 38,
+  "resource_cost_if_donor": 3800,
+  "scope": "Synthetic one-refusal comparison, not actual contract enforcement, timing or outcomes."
+}

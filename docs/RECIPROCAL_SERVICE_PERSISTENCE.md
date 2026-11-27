@@ -69,3 +69,6 @@ identify any regime-level effect.
 
 [Exact report](../validation/reciprocal_service_persistence/report.json):
 `python -m validation.reciprocal_service_persistence.assay`.
+
+[The service grace-period test](RECIPROCAL_SERVICE_GRACE.md) varies
+when future rights and obligations are lost after a modeled refusal.

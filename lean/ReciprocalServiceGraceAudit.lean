@@ -1,0 +1,7 @@
+import ReciprocalServiceGrace
+
+#print axioms ReciprocalServiceGrace.no_delay_strict
+#print axioms ReciprocalServiceGrace.one_period_ties
+#print axioms ReciprocalServiceGrace.two_or_more_strictly_reverse
+#print axioms ReciprocalServiceGrace.strict_honor_iff_immediate
+#print axioms ReciprocalServiceGrace.longer_grace_can_restore_strict_gain
