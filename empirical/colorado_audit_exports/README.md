@@ -49,3 +49,6 @@ python -m empirical.colorado_audit_exports.audit round1.csv round2.csv
 
 The input hashes are pinned in code and report. The command refuses later
 versions with different bytes rather than treating revisions as the same data.
+
+A [fixed-budget workload experiment](../../docs/AUDIT_WORKLOAD_BUDGET.md)
+uses the retained histogram with explicitly synthetic costs and sampling.

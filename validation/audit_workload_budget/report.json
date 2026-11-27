@@ -1,0 +1,37 @@
+{
+  "fixed_random_draw_experiment": {
+    "budget_checks": [
+      {
+        "budget": 4400,
+        "mean_only_proxy_fits_budget": false,
+        "simulated_draws_fitting_budget": 1455
+      },
+      {
+        "budget": 4450,
+        "mean_only_proxy_fits_budget": true,
+        "simulated_draws_fitting_budget": 2098
+      },
+      {
+        "budget": 4700,
+        "mean_only_proxy_fits_budget": true,
+        "simulated_draws_fitting_budget": 4030
+      }
+    ],
+    "fixed_sample_size": 100,
+    "per_case_overhead_assumed": 10,
+    "per_comparison_work_assumed": 1,
+    "seed": 2322026,
+    "simulated_mean_total_cost": "568999/128",
+    "synthetic_moments_and_support": {
+      "expected_total_cost": "24689300/5553",
+      "greatest_possible_total_cost": 5809,
+      "least_possible_total_cost": 1120,
+      "variance_total_cost": "164278553036500/10700025723"
+    },
+    "trials": 4096
+  },
+  "observed_comparison_rows": 191363,
+  "observed_roster_size": 5553,
+  "observed_source_report_sha256": "1ba67b799ae3210799edb957ed829b6a15478ac0533adbb36bd65cbe955e7c6a",
+  "scope": "Observed workload mix with synthetic cost, budget and sampling; no election or regime inference."
+}
