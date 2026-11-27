@@ -71,3 +71,7 @@ Yarvin's claim by itself.
 
 [Exact report](../empirical/regional_tax_base/capped_lagged_levy_report.json):
 `python -m empirical.regional_tax_base.capped_lagged_levy`.
+
+[The horizon comparison](LEVY_DISCIPLINE_HORIZON.md) shows when the smaller
+persistent gap overtakes the transient one, and models a ruler's private
+exposure separately.

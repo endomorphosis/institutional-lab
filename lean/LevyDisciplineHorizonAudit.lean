@@ -1,0 +1,8 @@
+import LevyDisciplineHorizon
+
+#print axioms LevyDisciplineHorizon.infinite_crossover
+#print axioms LevyDisciplineHorizon.infinite_crossover_tie
+#print axioms LevyDisciplineHorizon.finite_tail_monotone
+#print axioms LevyDisciplineHorizon.larger_tail_preserves_strict_order
+#print axioms LevyDisciplineHorizon.owner_loss_corners
+#print axioms LevyDisciplineHorizon.zero_exposure_leaves_positive_gain
