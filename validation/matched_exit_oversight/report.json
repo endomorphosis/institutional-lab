@@ -1,0 +1,285 @@
+{
+  "arms": {
+    "residual_ownership": {
+      "extraction_probability": "1/2",
+      "mean_capacity_denied_bounds": [
+        "290",
+        "595/2"
+      ],
+      "mean_departure_mass": "50",
+      "mean_oversight_resource_cost": "0",
+      "mean_private_consequence_if_extraction": "500",
+      "mean_resident_loss": "190000",
+      "mean_resident_loss_per_origin_adult": "190",
+      "worlds": {
+        "roomy": {
+          "audit": null,
+          "capacity_denied": [
+            "0",
+            "0"
+          ],
+          "departures": "0",
+          "executive_choice": "restrain",
+          "extraction_advantage": "-300",
+          "liquidity_excluded": [
+            "0",
+            "0"
+          ],
+          "private_consequence_if_extraction": "800",
+          "resident_loss": "0",
+          "resource_cost": "0"
+        },
+        "tight": {
+          "audit": null,
+          "capacity_denied": [
+            "580",
+            "595"
+          ],
+          "departures": "100",
+          "executive_choice": "extract",
+          "extraction_advantage": "300",
+          "liquidity_excluded": [
+            "305",
+            "320"
+          ],
+          "private_consequence_if_extraction": "200",
+          "resident_loss": "380000",
+          "resource_cost": "0"
+        }
+      }
+    },
+    "same_state_oversight": {
+      "extraction_probability": "1/2",
+      "mean_capacity_denied_bounds": [
+        "290",
+        "595/2"
+      ],
+      "mean_departure_mass": "50",
+      "mean_oversight_resource_cost": "45/2",
+      "mean_private_consequence_if_extraction": "500",
+      "mean_resident_loss": "190000",
+      "mean_resident_loss_per_origin_adult": "190",
+      "worlds": {
+        "roomy": {
+          "audit": {
+            "detection": "4/5",
+            "expected_response_cost_if_extraction": "20",
+            "fixed_monitoring_cost": 20,
+            "implemented_if_extraction": "4/5",
+            "private_expected_penalty": "800"
+          },
+          "capacity_denied": [
+            "0",
+            "0"
+          ],
+          "departures": "0",
+          "executive_choice": "restrain",
+          "extraction_advantage": "-300",
+          "liquidity_excluded": [
+            "0",
+            "0"
+          ],
+          "private_consequence_if_extraction": "800",
+          "resident_loss": "0",
+          "resource_cost": "20"
+        },
+        "tight": {
+          "audit": {
+            "detection": "4/5",
+            "expected_response_cost_if_extraction": "5",
+            "fixed_monitoring_cost": 20,
+            "implemented_if_extraction": "1/5",
+            "private_expected_penalty": "200"
+          },
+          "capacity_denied": [
+            "580",
+            "595"
+          ],
+          "departures": "100",
+          "executive_choice": "extract",
+          "extraction_advantage": "300",
+          "liquidity_excluded": [
+            "305",
+            "320"
+          ],
+          "private_consequence_if_extraction": "200",
+          "resident_loss": "380000",
+          "resource_cost": "25"
+        }
+      }
+    },
+    "swapped_oversight": {
+      "extraction_probability": "1/2",
+      "mean_capacity_denied_bounds": [
+        "140",
+        "295/2"
+      ],
+      "mean_departure_mass": "200",
+      "mean_oversight_resource_cost": "45/2",
+      "mean_private_consequence_if_extraction": "500",
+      "mean_resident_loss": "160000",
+      "mean_resident_loss_per_origin_adult": "160",
+      "worlds": {
+        "roomy": {
+          "audit": {
+            "detection": "4/5",
+            "expected_response_cost_if_extraction": "5",
+            "fixed_monitoring_cost": 20,
+            "implemented_if_extraction": "1/5",
+            "private_expected_penalty": "200"
+          },
+          "capacity_denied": [
+            "280",
+            "295"
+          ],
+          "departures": "400",
+          "executive_choice": "extract",
+          "extraction_advantage": "300",
+          "liquidity_excluded": [
+            "305",
+            "320"
+          ],
+          "private_consequence_if_extraction": "200",
+          "resident_loss": "320000",
+          "resource_cost": "25"
+        },
+        "tight": {
+          "audit": {
+            "detection": "4/5",
+            "expected_response_cost_if_extraction": "20",
+            "fixed_monitoring_cost": 20,
+            "implemented_if_extraction": "4/5",
+            "private_expected_penalty": "800"
+          },
+          "capacity_denied": [
+            "0",
+            "0"
+          ],
+          "departures": "0",
+          "executive_choice": "restrain",
+          "extraction_advantage": "-300",
+          "liquidity_excluded": [
+            "0",
+            "0"
+          ],
+          "private_consequence_if_extraction": "800",
+          "resident_loss": "0",
+          "resource_cost": "20"
+        }
+      }
+    },
+    "swapped_oversight_budget_shortfall": {
+      "extraction_probability": "1",
+      "mean_capacity_denied_bounds": [
+        "430",
+        "445"
+      ],
+      "mean_departure_mass": "250",
+      "mean_oversight_resource_cost": "20",
+      "mean_private_consequence_if_extraction": "0",
+      "mean_resident_loss": "350000",
+      "mean_resident_loss_per_origin_adult": "350",
+      "worlds": {
+        "roomy": {
+          "audit": {
+            "detection": "4/5",
+            "expected_response_cost_if_extraction": "0",
+            "fixed_monitoring_cost": 20,
+            "implemented_if_extraction": "0",
+            "private_expected_penalty": "0"
+          },
+          "capacity_denied": [
+            "280",
+            "295"
+          ],
+          "departures": "400",
+          "executive_choice": "extract",
+          "extraction_advantage": "500",
+          "liquidity_excluded": [
+            "305",
+            "320"
+          ],
+          "private_consequence_if_extraction": "0",
+          "resident_loss": "320000",
+          "resource_cost": "20"
+        },
+        "tight": {
+          "audit": {
+            "detection": "4/5",
+            "expected_response_cost_if_extraction": "0",
+            "fixed_monitoring_cost": 20,
+            "implemented_if_extraction": "0",
+            "private_expected_penalty": "0"
+          },
+          "capacity_denied": [
+            "580",
+            "595"
+          ],
+          "departures": "100",
+          "executive_choice": "extract",
+          "extraction_advantage": "500",
+          "liquidity_excluded": [
+            "305",
+            "320"
+          ],
+          "private_consequence_if_extraction": "0",
+          "resident_loss": "380000",
+          "resource_cost": "20"
+        }
+      }
+    }
+  },
+  "gain": 500,
+  "matched_oversight_budget": 45,
+  "matched_worlds": {
+    "roomy": {
+      "capacity_denied_if_extraction": [
+        "280",
+        "295"
+      ],
+      "departures_if_extraction": "400",
+      "destination_masses_if_extraction": {
+        "b": "200",
+        "c": "200"
+      },
+      "liquidity_excluded_if_extraction": [
+        "305",
+        "320"
+      ],
+      "mass": 1000,
+      "owner_loss_if_extraction": "800",
+      "resident_loss_if_extraction": "320000",
+      "survey_capacity_share_bounds": [
+        "17/25",
+        "139/200"
+      ]
+    },
+    "tight": {
+      "capacity_denied_if_extraction": [
+        "580",
+        "595"
+      ],
+      "departures_if_extraction": "100",
+      "destination_masses_if_extraction": {
+        "b": "50",
+        "c": "50"
+      },
+      "liquidity_excluded_if_extraction": [
+        "305",
+        "320"
+      ],
+      "mass": 1000,
+      "owner_loss_if_extraction": "200",
+      "resident_loss_if_extraction": "380000",
+      "survey_capacity_share_bounds": [
+        "17/25",
+        "139/200"
+      ]
+    }
+  },
+  "monitoring_commitment_cost": 20,
+  "nominal_penalty": 1000,
+  "per_implementation_cost": 25,
+  "scope": "Conditional matched mechanism test; not a regime comparison or calibration.",
+  "shortfall_budget": 44
+}

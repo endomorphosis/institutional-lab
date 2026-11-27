@@ -146,3 +146,8 @@ an agent that has learned a norm.
 prediction exercise. It still cannot affirm or deny the broad comparative
 conclusions of neomonarchism. It can make the conditions required for those
 conclusions more explicit and experimentally vulnerable to failure.
+
+The [matched exit and oversight assay](MATCHED_EXIT_OVERSIGHT.md) tests
+a narrow N1/N2/N3 comparison without assigning either mechanism to an
+actual regime. Equal average penalties and extraction rates need not
+protect the same resident cohorts.
