@@ -1,0 +1,6 @@
+import SuccessionStakeReplay
+
+#print axioms SuccessionStakeReplay.cost_mono_horizon
+#print axioms SuccessionStakeReplay.cost_le_full
+#print axioms SuccessionStakeReplay.cost_ge_unretained
+#print axioms SuccessionStakeReplay.strict_choice_on_bounds

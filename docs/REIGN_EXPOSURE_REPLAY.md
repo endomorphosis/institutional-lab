@@ -79,3 +79,6 @@ regime. It isolates an approximation that can flip the answer.
 
 [Exact report](../empirical/succession/reign_exposure_report.json):
 `python -m empirical.succession.reign_exposure_replay`.
+
+[Succession-linked stake follow-up](SUCCESSION_STAKE_REPLAY.md):
+allow a hypothetical family financial stake to persist after a reign.
