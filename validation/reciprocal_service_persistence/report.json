@@ -1,0 +1,63 @@
+{
+  "cases_at_half_discount": {
+    "alternate": {
+      "conditional_donor_value_if_honored": "7600",
+      "conditional_donor_value_if_refused": "0",
+      "conditional_recipient_value_if_honored": "22800",
+      "discount": "1/2",
+      "donor_indifferent": false,
+      "donor_prefers_honor_strictly": true,
+      "same_donor_probability": "0",
+      "stationary_donor_probability": "1/2",
+      "stationary_payoff_per_host_per_period_if_honored": "7600"
+    },
+    "independent": {
+      "conditional_donor_value_if_honored": "3800",
+      "conditional_donor_value_if_refused": "0",
+      "conditional_recipient_value_if_honored": "26600",
+      "discount": "1/2",
+      "donor_indifferent": false,
+      "donor_prefers_honor_strictly": true,
+      "same_donor_probability": "1/2",
+      "stationary_donor_probability": "1/2",
+      "stationary_payoff_per_host_per_period_if_honored": "7600"
+    },
+    "indifferent": {
+      "conditional_donor_value_if_honored": "0",
+      "conditional_donor_value_if_refused": "0",
+      "conditional_recipient_value_if_honored": "30400",
+      "discount": "1/2",
+      "donor_indifferent": true,
+      "donor_prefers_honor_strictly": false,
+      "same_donor_probability": "3/4",
+      "stationary_donor_probability": "1/2",
+      "stationary_payoff_per_host_per_period_if_honored": "7600"
+    },
+    "permanent_assignment": {
+      "conditional_donor_value_if_honored": "-7600",
+      "conditional_donor_value_if_refused": "0",
+      "conditional_recipient_value_if_honored": "38000",
+      "discount": "1/2",
+      "donor_indifferent": false,
+      "donor_prefers_honor_strictly": false,
+      "same_donor_probability": "1",
+      "stationary_donor_probability": "1/2",
+      "stationary_payoff_per_host_per_period_if_honored": "7600"
+    },
+    "persistent": {
+      "conditional_donor_value_if_honored": "-3800",
+      "conditional_donor_value_if_refused": "0",
+      "conditional_recipient_value_if_honored": "34200",
+      "discount": "1/2",
+      "donor_indifferent": false,
+      "donor_prefers_honor_strictly": false,
+      "same_donor_probability": "9/10",
+      "stationary_donor_probability": "1/2",
+      "stationary_payoff_per_host_per_period_if_honored": "7600"
+    }
+  },
+  "donor_resource_cost": 3800,
+  "recipient_avoided_overload_loss": 19000,
+  "scope": "Synthetic no-cash bilateral pact; not a calibrated trigger, cost, or political comparison.",
+  "transfer_units_each_period": 38
+}

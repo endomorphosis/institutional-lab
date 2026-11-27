@@ -74,3 +74,6 @@ independent way to measure the reciprocal benefits or commitments.
 
 [Exact report](../validation/voluntary_service_sharing/report.json):
 `python -m validation.voluntary_service_sharing.assay`.
+
+[Reciprocal service persistence](RECIPROCAL_SERVICE_PERSISTENCE.md) tests
+when future access can sustain service without a cash payment.

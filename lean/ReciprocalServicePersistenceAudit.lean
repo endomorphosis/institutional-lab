@@ -1,0 +1,6 @@
+import ReciprocalServicePersistence
+
+#print axioms ReciprocalServicePersistence.donor_threshold
+#print axioms ReciprocalServicePersistence.equal_roles_preserved
+#print axioms ReciprocalServicePersistence.coefficient_domain
+#print axioms ReciprocalServicePersistence.half_discount_threshold
