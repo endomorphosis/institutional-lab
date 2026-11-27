@@ -1,0 +1,9 @@
+import ReciprocalServiceMonitoring
+
+#print axioms ReciprocalServiceMonitoring.positive_denominator
+#print axioms ReciprocalServiceMonitoring.immediate_strict_iff
+#print axioms ReciprocalServiceMonitoring.immediate_false_flag_ceiling
+#print axioms ReciprocalServiceMonitoring.immediate_perfect_detection_iff
+#print axioms ReciprocalServiceMonitoring.positive_grace_never_strict
+#print axioms ReciprocalServiceMonitoring.one_grace_tie_iff
+#print axioms ReciprocalServiceMonitoring.two_grace_strictly_negative

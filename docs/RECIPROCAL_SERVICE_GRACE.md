@@ -66,3 +66,6 @@ compliance, welfare or comparative regime effects here.
 
 [Exact report](../validation/reciprocal_service_grace/report.json):
 `python -m validation.reciprocal_service_grace.assay`.
+
+The [noisy monitoring follow-up](RECIPROCAL_SERVICE_MONITORING.md) keeps the
+matching fair-reset fixture and varies false flags and refusal detection.
