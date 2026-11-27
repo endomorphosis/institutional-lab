@@ -1,0 +1,8 @@
+import ReceivingHeadroomWelfare
+
+#print axioms ReceivingHeadroomWelfare.pooled_overflow_le
+#print axioms ReceivingHeadroomWelfare.fixed_headroom_envelope
+#print axioms ReceivingHeadroomWelfare.balanced_attains_lower
+#print axioms ReceivingHeadroomWelfare.uneven_attains_upper
+#print axioms ReceivingHeadroomWelfare.helps_at_500_iff_split
+#print axioms ReceivingHeadroomWelfare.swap_advantage

@@ -1,0 +1,192 @@
+{
+  "all_splits_at_500": {
+    "headroom_attaining_loss_reduction_bounds": [
+      [
+        0,
+        300
+      ],
+      [
+        200,
+        100
+      ]
+    ],
+    "number_of_splits": 301,
+    "swap_additional_overload_bounds": [
+      "50",
+      "75"
+    ],
+    "swap_combined_loss_reduction_bounds": [
+      "-7500",
+      "5000"
+    ],
+    "swap_sign_counts": {
+      "increases": 160,
+      "reduces": 139,
+      "ties": 2
+    }
+  },
+  "illustrative_common_overload_burden": 500,
+  "scope": "Synthetic host-service burden stress test; no measured host costs or strategic feedback.",
+  "strict_swap_advantage_all_splits_below_burden": "400",
+  "strict_swap_disadvantage_all_splits_above_burden": "600",
+  "swap_origin_loss_reduction": "30000",
+  "total_headroom": 300,
+  "witnesses_at_500": {
+    "balanced": {
+      "arms": {
+        "same_state_oversight": {
+          "combined_resident_loss": "190000",
+          "mean_host_incumbent_loss": {
+            "b": "0",
+            "c": "0"
+          },
+          "mean_host_overload": {
+            "b": "0",
+            "c": "0"
+          },
+          "mean_origin_resident_loss": "190000",
+          "oversight_resource_cost_separate": "45/2",
+          "states": {
+            "roomy": {
+              "incoming": {
+                "b": "0",
+                "c": "0"
+              },
+              "overload": {
+                "b": "0",
+                "c": "0"
+              }
+            },
+            "tight": {
+              "incoming": {
+                "b": "50",
+                "c": "50"
+              },
+              "overload": {
+                "b": "0",
+                "c": "0"
+              }
+            }
+          }
+        },
+        "swapped_oversight": {
+          "combined_resident_loss": "185000",
+          "mean_host_incumbent_loss": {
+            "b": "12500",
+            "c": "12500"
+          },
+          "mean_host_overload": {
+            "b": "25",
+            "c": "25"
+          },
+          "mean_origin_resident_loss": "160000",
+          "oversight_resource_cost_separate": "45/2",
+          "states": {
+            "roomy": {
+              "incoming": {
+                "b": "200",
+                "c": "200"
+              },
+              "overload": {
+                "b": "50",
+                "c": "50"
+              }
+            },
+            "tight": {
+              "incoming": {
+                "b": "0",
+                "c": "0"
+              },
+              "overload": {
+                "b": "0",
+                "c": "0"
+              }
+            }
+          }
+        }
+      },
+      "headroom": [
+        150,
+        150
+      ]
+    },
+    "uneven": {
+      "arms": {
+        "same_state_oversight": {
+          "combined_resident_loss": "190000",
+          "mean_host_incumbent_loss": {
+            "b": "0",
+            "c": "0"
+          },
+          "mean_host_overload": {
+            "b": "0",
+            "c": "0"
+          },
+          "mean_origin_resident_loss": "190000",
+          "oversight_resource_cost_separate": "45/2",
+          "states": {
+            "roomy": {
+              "incoming": {
+                "b": "0",
+                "c": "0"
+              },
+              "overload": {
+                "b": "0",
+                "c": "0"
+              }
+            },
+            "tight": {
+              "incoming": {
+                "b": "50",
+                "c": "50"
+              },
+              "overload": {
+                "b": "0",
+                "c": "0"
+              }
+            }
+          }
+        },
+        "swapped_oversight": {
+          "combined_resident_loss": "197500",
+          "mean_host_incumbent_loss": {
+            "b": "37500",
+            "c": "0"
+          },
+          "mean_host_overload": {
+            "b": "75",
+            "c": "0"
+          },
+          "mean_origin_resident_loss": "160000",
+          "oversight_resource_cost_separate": "45/2",
+          "states": {
+            "roomy": {
+              "incoming": {
+                "b": "200",
+                "c": "200"
+              },
+              "overload": {
+                "b": "150",
+                "c": "0"
+              }
+            },
+            "tight": {
+              "incoming": {
+                "b": "0",
+                "c": "0"
+              },
+              "overload": {
+                "b": "0",
+                "c": "0"
+              }
+            }
+          }
+        }
+      },
+      "headroom": [
+        50,
+        250
+      ]
+    }
+  }
+}

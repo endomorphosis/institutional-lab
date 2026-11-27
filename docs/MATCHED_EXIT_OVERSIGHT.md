@@ -69,3 +69,7 @@ credible oversight and affordable exit, not just marginal rates.
 
 [Exact report](../validation/matched_exit_oversight/report.json):
 `python -m validation.matched_exit_oversight.assay`.
+
+[Receiving-side follow-up](RECEIVING_HEADROOM_WELFARE.md): the same
+origin gains can coexist with greater combined resident loss when
+service headroom is unevenly divided between B and C.
