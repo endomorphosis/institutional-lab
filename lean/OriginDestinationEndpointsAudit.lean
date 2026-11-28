@@ -1,0 +1,5 @@
+import OriginDestinationEndpoints
+
+#print axioms OriginDestinationEndpoints.reconcile
+#print axioms OriginDestinationEndpoints.gross_bounds_net
+#print axioms OriginDestinationEndpoints.offsetting_flow
