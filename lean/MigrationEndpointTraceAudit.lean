@@ -1,0 +1,5 @@
+import MigrationEndpointTrace
+
+#print axioms MigrationEndpointTrace.changed_needs_crossing
+#print axioms MigrationEndpointTrace.return_needs_two
+#print axioms MigrationEndpointTrace.crossing_gap
