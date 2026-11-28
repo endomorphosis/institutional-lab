@@ -1,0 +1,4 @@
+import RegimePlacement
+#print axioms RegimePlacement.balanced
+#print axioms RegimePlacement.interaction_eq_differential_exit
+#print axioms RegimePlacement.interaction_reverses_orientation

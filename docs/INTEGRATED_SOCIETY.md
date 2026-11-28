@@ -85,3 +85,12 @@ initial states with household exit disabled/enabled. They retain mortality,
 fixed-initial-person consumption, survivor-selected averages, entrants and actual
 movement separately, with explicit post-divergence RNG limitations. The retained
 synthetic paths show mixed outcomes, not an institutional or welfare ranking.
+
+## Regime placement × household exit
+
+The [balanced placement assay](REGIME_PLACEMENT_EXIT.md) crosses all six
+assignments of the three regimes with system-wide household exit on/off.
+For each held hereditary location it compares a neo-monarchy/resident-vote
+swap, retaining fixed-founder meals and survival separately from the changing
+resident stock. In this synthetic panel the founder-meal gap changes sign
+on average, but individual swaps disagree. No new empirical calibration.
