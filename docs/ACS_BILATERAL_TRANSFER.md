@@ -50,7 +50,9 @@ superiority. The intervals cover suppressed allocation conditional on
 fixed 2024 point estimates, not survey sampling, nonsampling error,
 or training uncertainty. Ages, return histories and migration
 opportunity are not inferred. The criterion is pooled over movers,
-not an equal-origin, demographic fairness or welfare score.
+not a demographic fairness or welfare score. A [separate
+origin-balanced audit](ACS_BILATERAL_ORIGIN_BALANCE.md) holds the forecasts fixed
+and uses different geographic weights.
 
 **Formal:** Lean checks the constant loss of a uniform one-hot
 forecast and that a negative upper paired bound establishes a strict

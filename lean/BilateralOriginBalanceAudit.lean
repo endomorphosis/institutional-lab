@@ -1,0 +1,4 @@
+import BilateralOriginBalance
+
+#print axioms BilateralOriginBalance.outer_enclosure
+#print axioms BilateralOriginBalance.shared_total_excludes_dual_min
