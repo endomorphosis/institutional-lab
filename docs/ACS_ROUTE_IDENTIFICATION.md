@@ -25,8 +25,9 @@ these extrema cannot be tightened using just the stated constraints.
   50 states and DC. The witness packet verifies and records the exact input hash.
   The separate [Census bilateral workbook index][bilateral] is the
   appropriate source for route observations; its latest workbook at
-  this audit was 2024 and includes Puerto Rico. Its geography and
-  reference periods must be aligned before comparison.
+  this audit was 2024 and includes Puerto Rico. The [2024 bilateral
+  benchmark](ACS_BILATERAL_2024.md) reconciles the state/DC scope and
+  keeps published routes distinct from suppressed ones.
 - **Constructive result:** Reserve both directed cells, subtract their
   mass from their respective margins, and fill the residual bipartite
   transport network by integer augmenting paths. The released sparse

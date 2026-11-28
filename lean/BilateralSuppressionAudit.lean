@@ -1,0 +1,6 @@
+import BilateralSuppression
+
+#print axioms BilateralSuppression.mass_partition
+#print axioms BilateralSuppression.residual_mass
+#print axioms BilateralSuppression.published_zero_fixes_cell
+#print axioms BilateralSuppression.suppressed_preserves_agreement
