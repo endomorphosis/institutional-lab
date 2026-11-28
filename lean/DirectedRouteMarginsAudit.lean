@@ -1,0 +1,5 @@
+import DirectedRouteMargins
+
+#print axioms DirectedRouteMargins.cell_bounded
+#print axioms DirectedRouteMargins.net_bounded
+#print axioms DirectedRouteMargins.net_extrema_attained

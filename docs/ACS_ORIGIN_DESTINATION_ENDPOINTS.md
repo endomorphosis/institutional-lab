@@ -48,7 +48,9 @@ model's *observed endpoints* once its observation rules match the survey.
 B07401 is not a census of everyone who used to live in a state. It does
 not follow people who died or left the survey universe, resolve repeated
 moves or returns, identify destinations from these marginals, or measure
-feasible or political exit. No covariance is inferred from the shared
+feasible or political exit. A [fixed-margin witness assay](ACS_ROUTE_IDENTIFICATION.md)
+shows that even the sign of Oregon’s net exchange with Washington is
+undetermined by the 2025 state/DC margins. No covariance is inferred from the shared
 count identities; thus no confidence interval for gross, net, or shares.
 
 **Formal:** Lean proves the count identity conditional on shared
