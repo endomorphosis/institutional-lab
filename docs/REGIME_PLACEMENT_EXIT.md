@@ -83,3 +83,11 @@ python -m validation.regime_placement_exit.assay --with-trace \
 
 [design]: ../validation/regime_placement_exit/design.json
 [report]: ../validation/regime_placement_exit/report.json
+
+## Paired treatment levels
+
+The [role and whole-world levels](REGIME_EXIT_LEVELS.md) pair each ordered
+placement with itself across exit off/on. The relative founder-meal reversal
+is driven mostly by a decline for the resident-vote origin cohort. Pooled
+founder meals fall across all three cohorts combined; the role-specific
+changes differ by ecology.

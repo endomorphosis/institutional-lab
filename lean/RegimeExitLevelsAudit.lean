@@ -1,0 +1,3 @@
+import RegimeExitLevels
+#print axioms RegimeExitLevels.cohort_changes_sum_to_world_change
+#print axioms RegimeExitLevels.relative_improvement_can_coexist_with_aggregate_decline
