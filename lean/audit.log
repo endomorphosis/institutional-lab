@@ -1031,3 +1031,6 @@
 'RestatementFilingLineage.observed_positive_not_erased' depends on axioms: [propext]
 'RestatementFilingLineage.unchecked_amendment_preserves_history' depends on axioms: [propext]
 'RestatementFilingLineage.future_filing_noninterference' depends on axioms: [propext]
+'PartialRecovery.partial_conserves_gross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartialRecovery.tranche_weight_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartialRecovery.endpoint_attained' depends on axioms: [propext]

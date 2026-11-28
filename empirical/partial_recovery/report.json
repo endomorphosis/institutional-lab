@@ -1,0 +1,97 @@
+{
+  "accounting_only_receivables": [
+    {
+      "accessions": [
+        "0001999371-26-025091",
+        "0001999371-26-025093"
+      ],
+      "accounting_period_end": "2026-09-30",
+      "amount_usd": 111000,
+      "cik": "0000883107",
+      "restatement_date": "2026-08-17"
+    }
+  ],
+  "balance_snapshots": [
+    {
+      "asserted_balances": [
+        {
+          "accessions": [
+            "0001999371-26-025091",
+            "0001999371-26-025093",
+            "0001999371-26-025533"
+          ],
+          "gross_usd": 252785,
+          "outstanding_usd": 158447,
+          "recovered_usd": 94338
+        }
+      ],
+      "cik": "0000883107",
+      "collection_date": null,
+      "conditional_timing_sensitivity": {
+        "assumption": "reported recovered amount is paid in tranches within offsets 0 through horizon",
+        "horizon_days": 53,
+        "value_milli_usd": [
+          89338086,
+          94338000
+        ],
+        "weight_rule": "(1000 - offset_days) / 1000"
+      },
+      "days_since_restatement": 53,
+      "days_until_first_pinned_filing": 32,
+      "first_visible_in_pinned_sources": "2026-11-10",
+      "observed_as_of": "2026-10-09",
+      "restatement_date": "2026-08-17",
+      "status": "reported_partial"
+    }
+  ],
+  "calibration_status": "one selected case; no transfer dates, eventual collection, or frequency inferred",
+  "input_sha256": "07b5da3dfa265ec7564cb5326462a897843a94ea25fd6657eba42963289c1daa",
+  "known_by_filing_date": "2026-11-16",
+  "restatement_events": [
+    {
+      "accessions": [
+        "0001999371-26-018231",
+        "0001999371-26-025091",
+        "0001999371-26-025093",
+        "0001999371-26-025533"
+      ],
+      "cik": "0000883107",
+      "restatement_date": "2026-08-17"
+    }
+  ],
+  "schema": "institutional-lab/partial-recovery/v1",
+  "sources": {
+    "0001999371-26-018231": {
+      "cik": "0000883107",
+      "filed_on": "2026-08-19",
+      "filing_index": "https://www.sec.gov/Archives/edgar/data/883107/000199937126018231/0001999371-26-018231-index.htm",
+      "form": "10-Q",
+      "issuer": "Sol\u00e9sence",
+      "primary": "https://www.sec.gov/Archives/edgar/data/883107/000199937126018231/slsn-10q_063026.htm"
+    },
+    "0001999371-26-025091": {
+      "cik": "0000883107",
+      "filed_on": "2026-11-10",
+      "filing_index": "https://www.sec.gov/Archives/edgar/data/883107/000199937126025091/0001999371-26-025091-index.htm",
+      "form": "10-K/A",
+      "issuer": "Sol\u00e9sence",
+      "primary": "https://www.sec.gov/Archives/edgar/data/883107/000199937126025091/solesence-10ka_123124.htm"
+    },
+    "0001999371-26-025093": {
+      "cik": "0000883107",
+      "filed_on": "2026-11-10",
+      "filing_index": "https://www.sec.gov/Archives/edgar/data/883107/000199937126025093/0001999371-26-025093-index.htm",
+      "form": "10-K/A",
+      "issuer": "Sol\u00e9sence",
+      "primary": "https://www.sec.gov/Archives/edgar/data/883107/000199937126025093/solesence-10ka_123125.htm"
+    },
+    "0001999371-26-025533": {
+      "cik": "0000883107",
+      "filed_on": "2026-11-16",
+      "filing_index": "https://www.sec.gov/Archives/edgar/data/883107/000199937126025533/0001999371-26-025533-index.htm",
+      "form": "DEF 14A",
+      "issuer": "Sol\u00e9sence",
+      "primary": "https://www.sec.gov/Archives/edgar/data/883107/000199937126025533/slsn-def14a_121626.htm"
+    }
+  }
+}

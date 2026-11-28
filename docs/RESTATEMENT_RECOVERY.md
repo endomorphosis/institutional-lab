@@ -28,7 +28,9 @@ pending observation on that date. Neither the filing date nor the excess
 determination is a recovery date. A null recovered amount means no
 affirmative amount in the fixture; the separate determination field
 distinguishes no recovery required from uncertainty. The fixture omits
-dates of cash transfer, and does not model partial recovery.
+dates of cash transfer, and does not model partial recovery. A separate
+[partial-recovery companion](PARTIAL_RECOVERY.md) tests a dated balance
+with positive collection and positive outstanding amounts.
 
 The assay filters by inclusive filing cutoff, then selects the last
 observed row within each case. It rejects same-day duplicates for a single
