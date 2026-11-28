@@ -1,0 +1,112 @@
+{
+  "actions": [
+    {
+      "id": "stumpf-unvested",
+      "implementation_days_from_decision": [
+        2,
+        2
+      ],
+      "implementation_days_from_employment_end": [
+        -15,
+        -15
+      ],
+      "implementation_days_from_office_end": [
+        -15,
+        -15
+      ],
+      "kind": "unvested_award_forfeiture",
+      "order_vs_employment_end": "before",
+      "order_vs_office_end": "before"
+    },
+    {
+      "id": "stumpf-paid",
+      "implementation_days_from_decision": [
+        0,
+        23
+      ],
+      "implementation_days_from_employment_end": [
+        177,
+        200
+      ],
+      "implementation_days_from_office_end": [
+        177,
+        200
+      ],
+      "kind": "previously_distributed_value_recovery",
+      "order_vs_employment_end": "after",
+      "order_vs_office_end": "after"
+    },
+    {
+      "id": "tolstedt-unvested",
+      "implementation_days_from_decision": [
+        2,
+        2
+      ],
+      "implementation_days_from_employment_end": [
+        0,
+        0
+      ],
+      "implementation_days_from_office_end": [
+        58,
+        58
+      ],
+      "kind": "unvested_award_forfeiture",
+      "order_vs_employment_end": "same_day",
+      "order_vs_office_end": "after"
+    },
+    {
+      "id": "tolstedt-options",
+      "implementation_days_from_decision": [
+        0,
+        23
+      ],
+      "implementation_days_from_employment_end": [
+        192,
+        215
+      ],
+      "implementation_days_from_office_end": [
+        250,
+        273
+      ],
+      "kind": "outstanding_option_forfeiture",
+      "order_vs_employment_end": "after",
+      "order_vs_office_end": "after"
+    }
+  ],
+  "counts_by_employment_clock": {
+    "after": 2,
+    "before": 1,
+    "same_day": 1
+  },
+  "counts_by_office_clock": {
+    "after": 3,
+    "before": 1
+  },
+  "executive_clocks": {
+    "stumpf": {
+      "employment_end": "2016-10-12",
+      "name": "John Stumpf",
+      "office_end": "2016-10-12",
+      "sources": [
+        "board_report",
+        "proxy_2017"
+      ],
+      "temporary_exercise_restriction_start": null
+    },
+    "tolstedt": {
+      "employment_end": "2016-09-27",
+      "name": "Carrie Tolstedt",
+      "office_end": "2016-07-31",
+      "sources": [
+        "board_report",
+        "proxy_2017",
+        "exercise_restriction"
+      ],
+      "temporary_exercise_restriction_start": "2016-09-27"
+    }
+  },
+  "fixture_sha256": "a3fcaf931bedcff9e8bf2a2b4b4ca4e390fbe19788f522cd689837208f7a3740",
+  "issuer": "Wells Fargo & Company",
+  "scope": "Documented action implementation, not asset repricing dates or a rate sample.",
+  "selection": "Four reported combined compensation actions involving two executives in one sales-practices investigation; not a cohort or population."
+}

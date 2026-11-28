@@ -1,0 +1,67 @@
+{
+  "schema": "institutional-lab/claim-event-clocks/v1",
+  "issuer": "Wells Fargo & Company",
+  "selection": "Four reported combined compensation actions involving two executives in one sales-practices investigation; not a cohort or population.",
+  "sources": {
+    "board_report": "https://www.sec.gov/Archives/edgar/data/72971/000119312517118654/d375947ddefa14a.htm",
+    "proxy_2017": "https://www.sec.gov/Archives/edgar/data/72971/000119312517083591/d305364ddef14a.htm",
+    "sec_stumpf_order": "https://www.sec.gov/files/litigation/admin/2020/33-10887.pdf",
+    "proxy_2018": "https://www.sec.gov/Archives/edgar/data/72971/000119312518082312/d522023ddef14a.htm",
+    "april_decision": "https://www.sec.gov/Archives/edgar/data/72971/000119312517119979/d376276d8k.htm",
+    "exercise_restriction": "https://www.sec.gov/Archives/edgar/data/72971/000119312516722259/d266244dex10a.htm"
+  },
+  "executives": {
+    "stumpf": {
+      "name": "John Stumpf",
+      "office_end": "2016-10-12",
+      "employment_end": "2016-10-12",
+      "temporary_exercise_restriction_start": null,
+      "sources": ["board_report", "proxy_2017"]
+    },
+    "tolstedt": {
+      "name": "Carrie Tolstedt",
+      "office_end": "2016-07-31",
+      "employment_end": "2016-09-27",
+      "temporary_exercise_restriction_start": "2016-09-27",
+      "sources": ["board_report", "proxy_2017", "exercise_restriction"]
+    }
+  },
+  "actions": [
+    {
+      "id": "stumpf-unvested",
+      "executive": "stumpf",
+      "kind": "unvested_award_forfeiture",
+      "decision_date": "2016-09-25",
+      "implementation_window": ["2016-09-27", "2016-09-27"],
+      "implementation_basis": "2017 proxy states effective forfeiture date.",
+      "sources": ["board_report", "proxy_2017"]
+    },
+    {
+      "id": "stumpf-paid",
+      "executive": "stumpf",
+      "kind": "previously_distributed_value_recovery",
+      "decision_date": "2017-04-07",
+      "implementation_window": ["2017-04-07", "2017-04-30"],
+      "implementation_basis": "2018 proxy records clawback under April actions; April 7 decision clips the month-level lower bound. Exact recovery dates and mechanism are not supplied.",
+      "sources": ["board_report", "april_decision", "proxy_2018", "sec_stumpf_order"]
+    },
+    {
+      "id": "tolstedt-unvested",
+      "executive": "tolstedt",
+      "kind": "unvested_award_forfeiture",
+      "decision_date": "2016-09-25",
+      "implementation_window": ["2016-09-27", "2016-09-27"],
+      "implementation_basis": "2017 proxy states effective forfeiture date.",
+      "sources": ["board_report", "proxy_2017"]
+    },
+    {
+      "id": "tolstedt-options",
+      "executive": "tolstedt",
+      "kind": "outstanding_option_forfeiture",
+      "decision_date": "2017-04-07",
+      "implementation_window": ["2017-04-07", "2017-04-30"],
+      "implementation_basis": "Board report connects April 7 decision with option forfeiture; 2018 proxy records it under April actions. The April 7 stock-price reference is not used as a separate settlement timestamp.",
+      "sources": ["board_report", "april_decision", "proxy_2017", "proxy_2018", "exercise_restriction"]
+    }
+  ]
+}
