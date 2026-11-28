@@ -1,0 +1,50 @@
+{
+  "assumed_loss_amount_if_incurred": 1,
+  "baseline_report_sha256": "03ecb65750114eef3b837fcd06612a74b97901a2f9cbe0a881d657f7d4024107",
+  "dated_cash_advantage_before_loss": "8461/100000",
+  "discount": "9/10",
+  "early_economic_loss_exponent": 7,
+  "late_economic_loss_exponent": 11,
+  "matched_marginal_experiment": {
+    "early_probability": "1/4",
+    "joint_early_loss_at_tie_when_slope_positive": "2462940391/65794521564",
+    "joint_early_loss_bounds": [
+      "0",
+      "1/4"
+    ],
+    "loss_probability": "1/4",
+    "opposite_strict_preferences_feasible": true,
+    "request_advantage_bounds": [
+      "-1398569/40000000",
+      "2462940391/400000000000"
+    ],
+    "scenarios": {
+      "independent": {
+        "loss_early": "1/16",
+        "loss_late": "3/16",
+        "no_loss_early": "3/16",
+        "no_loss_late": "9/16",
+        "request_advantage": "-6596868827/1600000000000",
+        "terminal_equivalent_loss": "29683/160000"
+      },
+      "maximum_early_loss_overlap": {
+        "loss_early": "1/4",
+        "loss_late": "0",
+        "no_loss_early": "0",
+        "no_loss_late": "3/4",
+        "request_advantage": "-1398569/40000000",
+        "terminal_equivalent_loss": "1/4"
+      },
+      "minimum_early_loss_overlap": {
+        "loss_early": "0",
+        "loss_late": "1/4",
+        "no_loss_early": "1/4",
+        "no_loss_late": "1/2",
+        "request_advantage": "2462940391/400000000000",
+        "terminal_equivalent_loss": "6561/40000"
+      }
+    }
+  },
+  "restraint_additional_loss_assumed": 0,
+  "scope": "Pinned simulated cash and synthetic loss schedules; not observed risk or behavior."
+}
