@@ -56,3 +56,6 @@ python -m validation.acs_mobility_2025.independent_review
 
 [packet]: ../validation/acs_mobility_2025/packet.json
 [release]: https://www.census.gov/programs-surveys/acs/news/data-releases/2025/release-schedule.html
+
+The [later outcome report](RESIDENTIAL_MOBILITY_2025_RESULTS.md) evaluates
+this unchanged packet on the separately retrieved 2025 release.
