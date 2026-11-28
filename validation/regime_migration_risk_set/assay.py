@@ -131,12 +131,16 @@ def score_case(case, snapshots):
     return result
 
 
-def report():
+def simulate_panel(seeds):
+    """Run the pinned observer without requiring a particular fresh seed block."""
     design = pinned.get_design()
-    if set(SEEDS) & (set(base.SEEDS) | set(pinned.FRESH_SEEDS) | set(PRIOR_LANDMARK_SEEDS)):
-        raise ValueError("test seeds overlap earlier destination panels")
+    seeds = tuple(seeds)
+    seen = set(base.SEEDS) | set(pinned.FRESH_SEEDS) | set(PRIOR_LANDMARK_SEEDS)
+    if (not seeds or any(type(x) is not int for x in seeds)
+            or len(set(seeds)) != len(seeds) or set(seeds) & seen):
+        raise ValueError("invalid or overlapping pre-queue risk-set seeds")
     cells = []
-    for env, seed in product(base.ENVIRONMENTS, SEEDS):
+    for env, seed in product(base.ENVIRONMENTS, seeds):
         cfg = IntegratedConfig(**design["settings"], horizon=design["ticks"], environment=env,
                                exit_enabled=True)
         openings = set()
@@ -158,6 +162,12 @@ def report():
                               rows=score_case(traced, worlds[0].snapshots)))
         if len(openings) != 1:
             raise ArithmeticError("declared opening state differs across regimes")
+
+    return cells
+
+
+def report():
+    cells = simulate_panel(SEEDS)
 
     def groups(subset):
         return {str(t): summarize([c["rows"][str(t)] for c in subset]) for t in LANDMARKS}
