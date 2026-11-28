@@ -1,0 +1,92 @@
+{
+  "calibration_status": "descriptive fixtures only; no outcome frequencies or transfer times",
+  "filing_sources": {
+    "buzzfeed_2026_proxy": {
+      "cik": "0001828972",
+      "evidence_url": "https://www.sec.gov/Archives/edgar/data/1828972/000182897226000045/R2.htm",
+      "filed_on": "2026-04-23",
+      "index_url": "https://www.sec.gov/Archives/edgar/data/1828972/000182897226000045/0001828972-26-000045-index.htm",
+      "issuer": "BuzzFeed"
+    },
+    "n-able_2026_10ka": {
+      "cik": "0001834488",
+      "evidence_url": "https://www.sec.gov/Archives/edgar/data/1834488/000183448826000046/R28.htm",
+      "filed_on": "2026-08-10",
+      "index_url": "https://www.sec.gov/Archives/edgar/data/1834488/000183448826000046/0001834488-26-000046-index.htm",
+      "issuer": "N-able"
+    },
+    "trubridge_2026_10ka": {
+      "cik": "0001169445",
+      "evidence_url": "https://www.sec.gov/Archives/edgar/data/1169445/000119312526194311/d12986d10ka.htm",
+      "filed_on": "2026-04-30",
+      "index_url": "https://www.sec.gov/Archives/edgar/data/1169445/000119312526194311/0001193125-26-194311-index.htm",
+      "issuer": "TruBridge"
+    }
+  },
+  "input_sha256": "96e22d3fd82658c33ae3b1e38c0294f5aaf26f5ebaaf0b839e1c618726b7d2ed",
+  "known_by_filing_date": "2026-08-10",
+  "last_disclosed_observations": [
+    {
+      "amount_undetermined_as_of": null,
+      "cik": "0001169445",
+      "collection": "reported_full",
+      "collection_date": null,
+      "determination": "positive",
+      "evidence": "Under the 2024 Form 10-K analysis, the issuer reports full recovery of the 2023 cash bonus excess. No recovery day is given.",
+      "excess_usd": 162621,
+      "expects_no_recovery": false,
+      "filed_on": "2026-04-30",
+      "filing_days_from_restatement": 409,
+      "reported_recovered_usd": 162621,
+      "restatement_date": "2025-03-17",
+      "source": "trubridge_2026_10ka"
+    },
+    {
+      "amount_undetermined_as_of": "2025-12-31",
+      "cik": "0001169445",
+      "collection": "not_documented",
+      "collection_date": null,
+      "determination": "positive",
+      "evidence": "Under the original 2025 Form 10-K analysis, the issuer quantifies excess 2024 cash bonuses without documenting collection for this determination.",
+      "excess_usd": 28988,
+      "expects_no_recovery": false,
+      "filed_on": "2026-04-30",
+      "filing_days_from_restatement": 33,
+      "reported_recovered_usd": null,
+      "restatement_date": "2026-03-28",
+      "source": "trubridge_2026_10ka"
+    },
+    {
+      "amount_undetermined_as_of": null,
+      "cik": "0001828972",
+      "collection": "not_documented",
+      "collection_date": null,
+      "determination": "pending",
+      "evidence": "The proxy describes a future committee review and expects no recovery.",
+      "excess_usd": null,
+      "expects_no_recovery": true,
+      "filed_on": "2026-04-23",
+      "filing_days_from_restatement": 113,
+      "reported_recovered_usd": null,
+      "restatement_date": "2025-12-31",
+      "source": "buzzfeed_2026_proxy"
+    },
+    {
+      "amount_undetermined_as_of": null,
+      "cik": "0001834488",
+      "collection": "not_documented",
+      "collection_date": null,
+      "determination": "no_recovery_required",
+      "evidence": "The recovery analysis found no affected financial measure used for covered incentive compensation.",
+      "excess_usd": 0,
+      "expects_no_recovery": false,
+      "filed_on": "2026-08-10",
+      "filing_days_from_restatement": 0,
+      "reported_recovered_usd": null,
+      "restatement_date": "2026-08-10",
+      "source": "n-able_2026_10ka"
+    }
+  ],
+  "schema": "institutional-lab/restatement-recovery/v1",
+  "selection": "Purposive examples of distinct Item 402(w) disclosure states, not an exhaustive review of the issuers or a population sample."
+}

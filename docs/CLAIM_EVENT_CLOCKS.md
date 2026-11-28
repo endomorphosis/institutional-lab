@@ -56,7 +56,9 @@ origin. It checks the shifted same-day and opposite-order examples.
 Python parses the dated fixture; an independent SQLite test computes
 every endpoint and ordering from the raw dates. The formal statements
 do not prove the source coding. Future empirical work needs a defined
-cohort including unchanged and unresolved awards; dates of decision,
+cohort including unchanged and unresolved awards. A separate
+[restatement-recovery disclosure pilot](RESTATEMENT_RECOVERY.md) tests how
+to preserve these distinctions before defining such a cohort. Dates of decision,
 restriction, legal implementation, market repricing and observed
 delivery should not silently substitute for each other. This corporate
 episode is not evidence about any political regime.

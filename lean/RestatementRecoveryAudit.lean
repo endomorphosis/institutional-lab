@@ -1,0 +1,6 @@
+import RestatementRecovery
+
+#print axioms RestatementRecovery.reported_recovery_has_same_positive_excess
+#print axioms RestatementRecovery.visible_evidence_is_local_and_public
+#print axioms RestatementRecovery.other_case_cannot_change_visible
+#print axioms RestatementRecovery.later_filing_cannot_change_visible
