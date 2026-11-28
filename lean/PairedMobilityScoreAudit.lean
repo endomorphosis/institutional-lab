@@ -1,0 +1,5 @@
+import PairedMobilityScore
+
+#print axioms PairedMobilityScore.contrast_affine
+#print axioms PairedMobilityScore.aggregate_signed_weights
+#print axioms PairedMobilityScore.merge_preserves_total
