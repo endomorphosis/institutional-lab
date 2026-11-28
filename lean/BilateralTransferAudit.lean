@@ -1,0 +1,4 @@
+import BilateralTransfer
+
+#print axioms BilateralTransfer.uniform_anchor
+#print axioms BilateralTransfer.beats_when_upper_negative

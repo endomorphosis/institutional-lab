@@ -38,7 +38,8 @@ compatible with the same published table. An independent linear
 program over the same mask attained both bounds, and its integer
 solutions were checked against the exact margins. The example was
 chosen to illustrate ambiguity, not fitted, held out, or used to
-recommend either forecast.
+recommend either forecast. The [2023-to-2024 transfer](ACS_BILATERAL_TRANSFER.md)
+applies the same scoring contract to historical forecasts.
 
 ## Interpretation
 
