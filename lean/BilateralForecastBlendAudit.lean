@@ -1,0 +1,3 @@
+import BilateralForecastBlend
+
+#print axioms BilateralForecastBlend.squared_error_mix
