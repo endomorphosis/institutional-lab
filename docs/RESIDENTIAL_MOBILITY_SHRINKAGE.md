@@ -179,3 +179,10 @@ clipping and degeneracy, exact convexity/endpoints, malformed inputs, source
 integrity, target-replacement invariance, unchanged earlier scores, unfavorable
 outcomes, complete coverage, output guards and retained-report reproduction.
 `make check` includes these tests.
+
+## Later-year transfer protocol
+
+The [2025 freeze](RESIDENTIAL_MOBILITY_2025_FREEZE.md) commits the exact
+2024-origin prediction digest, the earlier state/national coefficient and
+scoring rules before retrieving 2025 outcomes for this evaluation. It is a
+new evaluation design, not a prospective forecast before public release.

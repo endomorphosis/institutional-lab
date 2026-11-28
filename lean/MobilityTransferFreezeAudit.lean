@@ -1,0 +1,3 @@
+import MobilityTransferFreeze
+#print axioms MobilityTransferFreeze.two_category_blend_preserves_mass
+#print axioms MobilityTransferFreeze.zero_support_cannot_appear_if_both_inputs_zero
