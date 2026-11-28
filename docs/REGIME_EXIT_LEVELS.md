@@ -62,3 +62,7 @@ python -m validation.regime_exit_levels.independent_review
 
 [source]: ../validation/regime_placement_exit/report.json
 [levels]: ../validation/regime_exit_levels/report.json
+
+The [meal-phase replay](REGIME_MEAL_EXPOSURE.md) separates reach of the
+consumption phase from intake conditional on reaching it, without using
+endpoint survival as a denominator.

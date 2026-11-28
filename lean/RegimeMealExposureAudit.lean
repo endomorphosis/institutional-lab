@@ -1,0 +1,3 @@
+import RegimeMealExposure
+#print axioms RegimeMealExposure.nested_count_partition
+#print axioms RegimeMealExposure.twice_change_is_sum_of_symmetric_terms

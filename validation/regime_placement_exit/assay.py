@@ -33,8 +33,9 @@ def opening_digest(world):
                                       world.initial_reproductive_trait_hash]))
 
 
-def run_cell(config, seed, placement):
-    world = IntegratedSocietyWorld(seed=seed, config=config, regimes=placement)
+def run_cell(config, seed, placement, *, world_type=IntegratedSocietyWorld, on_tick=None):
+    """Run an untouched cell; optional observers must not modify state."""
+    world = world_type(seed=seed, config=config, regimes=placement)
     digest = opening_digest(world)
     founders = {p.pid: p.group for p in world.living()}
     meals = Counter()
@@ -60,6 +61,8 @@ def run_cell(config, seed, placement):
         if (sum(m["cost"] for m in moves) != world.outflows["migration"] - before_cost
                 or (moves and not config.exit_enabled)):
             raise ArithmeticError("Invalid migration accounting")
+        if on_tick is not None:
+            on_tick(world, rows)
         for r in rows:
             if r["pid"] in founders:
                 meals[r["pid"]] += r["consumption"]
