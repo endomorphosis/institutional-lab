@@ -53,6 +53,8 @@ enumerate covered restatement reviews for a fixed issuer universe and
 filing window, trace amendments and incorporated compensation
 disclosures, and retain censored and explicit-zero cases. Audit how
 coverage varies by filing route before fitting any transition weights.
+The [fixed February filing frame](RESTATEMENT_FILING_FRAME.md) starts
+that work by separating the filing count from the recovery denominator.
 
 ```sh
 python -m empirical.restatement_recovery.assay
