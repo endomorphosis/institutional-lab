@@ -51,6 +51,8 @@ explains why a cover-only screen cannot find all reviews. A next stage
 should fix an issuer/time window, add original reports and proxy routes,
 and deduplicate by issuer and restatement determination before looking at
 recovery outcomes. No simulation values change.
+The [paired filing-lineage audit](RESTATEMENT_FILING_LINEAGE.md)
+traces originals and proxies for these same five amendments.
 
 ```sh
 python -m empirical.restatement_filing_frame.assay
