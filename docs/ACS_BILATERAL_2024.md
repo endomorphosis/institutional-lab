@@ -49,7 +49,8 @@ match. A score that masks suppressed routes must acknowledge selective
 coverage, not silently renormalize them to zero. The estimates are
 survey-weighted endpoints, not event histories, migration capacity, or
 political exit. No covariance or uncertainty model for missing routes
-is inferred from these data.
+is inferred from these data. The [paired destination score assay](ACS_BILATERAL_BRIER.md)
+bounds a forecast comparison over all fixed-margin completions.
 
 **Formal:** Lean proves that a completion agreeing with published
 counts fixes published zeros and puts the aggregate residual on

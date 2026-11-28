@@ -1,0 +1,4 @@
+import BilateralBrierBounds
+
+#print axioms BilateralBrierBounds.scaled_contrast
+#print axioms BilateralBrierBounds.positive_scale_preserves_order
