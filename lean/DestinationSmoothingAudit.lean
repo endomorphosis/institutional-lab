@@ -1,0 +1,5 @@
+import DestinationSmoothing
+
+#print axioms DestinationSmoothing.binary_support
+#print axioms DestinationSmoothing.add_one_preserves_preference
+#print axioms DestinationSmoothing.binary_count_loss
