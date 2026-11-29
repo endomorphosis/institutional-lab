@@ -52,7 +52,7 @@ The same gate settings can select different people when earlier
 applications change the live state. This does not isolate which gate is
 causally responsible, generalize to all orderings, estimate moving
 costs in real societies, or establish an effect on ruler incentives.
-The default simulator order is unchanged.
+The default simulator order is unchanged. See the [live gate audit](REGIME_QUEUE_GATE_AUDIT.md) for the matched request receipts.
 
 ```sh
 python -m validation.regime_queue_reversal.assay
