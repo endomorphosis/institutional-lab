@@ -1,0 +1,68 @@
+{
+  "schema": "institutional-lab/regime-single-queue-forecast-freeze/v1",
+  "design_sha256": "34738fde4bdfeeb44d612392bca382600ce538edd51966411c25ca77ad988a5c",
+  "development_commit": "23e1b8b125d9b1fb927164857cb1f33c53ebe0f5",
+  "development_report_sha256": "b85756984629261081d6ccd5f23f88552b2893f07c28b26b1aff391204892b5f",
+  "training_seeds": [
+    904,
+    905,
+    906,
+    907
+  ],
+  "target_seeds": [
+    908,
+    909,
+    910,
+    911
+  ],
+  "smoothing": "(crossings + 1) / (exposures + 2)",
+  "counts": {
+    "2": {
+      "baseline": {
+        "all": [
+          640,
+          60
+        ]
+      },
+      "current_screen": {
+        "off": [
+          559,
+          8
+        ],
+        "on": [
+          81,
+          52
+        ]
+      }
+    },
+    "3": {
+      "baseline": {
+        "all": [
+          576,
+          12
+        ]
+      },
+      "stale_screen": {
+        "off": [
+          547,
+          9
+        ],
+        "on": [
+          29,
+          3
+        ]
+      },
+      "current_screen": {
+        "off": [
+          537,
+          0
+        ],
+        "on": [
+          39,
+          12
+        ]
+      }
+    }
+  },
+  "primary": "At queue 3 compare current_screen vs stale_screen on the identical linked risk cohort using exposure-weighted crossing-only binary Brier loss. Queue 2 and baseline contrasts, seed and environment splits are diagnostics."
+}
