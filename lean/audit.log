@@ -927,6 +927,8 @@
 'SuccessorClock.shared_year_count' depends on axioms: [propext, Quot.sound]
 'SuccessorClock.paired_cover_increment' depends on axioms: [propext, Quot.sound]
 'SuccessorClock.two_coverage_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SuccessorClock.recurring_weight_mono' depends on axioms: [propext]
+'SuccessorClock.per_period_le_one_time' does not depend on any axioms
 'MatchedExitOversight.swap_preserves_sum_switches_state' depends on axioms: [propext, Classical.choice, Quot.sound]
 'MatchedExitOversight.more_exit_reduces_loss' depends on axioms: [propext, Quot.sound]
 'MatchedExitOversight.funds_signal_not_response' depends on axioms: [propext, Classical.choice, Quot.sound]

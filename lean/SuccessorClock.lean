@@ -38,4 +38,31 @@ theorem two_coverage_bounds (bLo b bHi fLo f fHi oLo o oHi sf so : Int)
   have hoh := Int.mul_le_mul_of_nonneg_left hoHi hso
   omega
 
+/-- A common-denominator numerator with nonnegative exposure weights.
+The first post-office period uses power one, even if its offset is zero. -/
+def recurringWeight (p : Nat) : List (Nat × Nat) → Nat
+  | [] => 0
+  | (weight, offset) :: rest =>
+      weight * p ^ (offset + 1) + recurringWeight p rest
+
+/-- With fixed histories, increasing the persistence parameter cannot
+decrease modeled continuing exposure. Denominators are included in the
+fixed weights for this common-scale comparison. -/
+theorem recurring_weight_mono {p q : Nat} (hpq : p ≤ q) (terms : List (Nat × Nat)) :
+    recurringWeight p terms ≤ recurringWeight q terms := by
+  induction terms with
+  | nil => simp [recurringWeight]
+  | cons t rest ih =>
+    rcases t with ⟨w, age⟩
+    exact Nat.add_le_add
+      (Nat.mul_le_mul_left w (Nat.pow_le_pow_left hpq (age + 1))) ih
+
+/-- For a survival fraction p/scale in [0,1], recurring loss of the claim
+can never leave a period's expected coverage above one-time realization.
+Both sides are cleared of that period's common denominator. -/
+theorem per_period_le_one_time {p scale : Nat} (h : p ≤ scale) (offset : Nat) :
+    p ^ (offset + 1) ≤ scale ^ offset * p := by
+  rw [Nat.pow_succ]
+  exact Nat.mul_le_mul_right p (Nat.pow_le_pow_left h offset)
+
 end SuccessorClock
