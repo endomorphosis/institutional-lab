@@ -925,6 +925,8 @@
 'SuccessionStakeReplay.strict_choice_on_bounds' depends on axioms: [propext]
 'SuccessorClock.shorter_stake_le' depends on axioms: [propext, Quot.sound]
 'SuccessorClock.shared_year_count' depends on axioms: [propext, Quot.sound]
+'SuccessorClock.paired_cover_increment' depends on axioms: [propext, Quot.sound]
+'SuccessorClock.two_coverage_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
 'MatchedExitOversight.swap_preserves_sum_switches_state' depends on axioms: [propext, Classical.choice, Quot.sound]
 'MatchedExitOversight.more_exit_reduces_loss' depends on axioms: [propext, Quot.sound]
 'MatchedExitOversight.funds_signal_not_response' depends on axioms: [propext, Classical.choice, Quot.sound]

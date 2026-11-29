@@ -33,4 +33,15 @@ example : costNum baseLower stakeLower 7 < gainNum := by decide
 example : gainNum < costNum baseUpper stakeUpper 7 := by decide
 example : gainNum < costNum baseLower stakeLower 12 := by decide
 
+-- Independent code-zero lower clock counts, on the same calendar bins.
+def otherLower : List Nat :=
+  [14, 32, 38, 51, 56, 58, 64, 66, 69, 67, 70, 67, 62, 60, 60, 59, 60, 59, 56, 56, 55, 53, 56, 54, 54, 54, 55, 54, 53, 49, 47, 47, 45, 44, 45, 44, 43, 43, 42, 43, 39, 35, 34, 33]
+
+-- At nine percent, modeled family-only loss straddles the gain.
+example : costNum baseLower stakeLower 9 < gainNum := by decide
+example : gainNum < costNum baseUpper stakeUpper 9 := by decide
+-- With that same share on both terminal strata, the lower endpoint clears it.
+example : gainNum < costNum baseLower stakeLower 9 + 9 * tailGap * weighted 1 otherLower :=
+  by decide
+
 end SuccessorClockRegression
