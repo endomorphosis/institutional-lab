@@ -322,3 +322,7 @@ neighbors. It does not certify a survey variance estimate or model validity.
 `MobilityTripleCount.lean` proves the falling-factorial identity for the
 chronological triple count of Boolean positives. It is counting only, not
 a stochastic mobility model or a statement about survey data.
+
+`MobilityAgreement.lean` proves the attainable agreement-count bounds
+under arbitrary binary completions of unknown labels. This is not a
+proof about feasible linked address histories or survey uncertainty.

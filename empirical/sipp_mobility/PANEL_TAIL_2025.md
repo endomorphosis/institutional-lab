@@ -78,3 +78,7 @@ The code checks point count-distribution parity and all 241 former
 aggregate rows plus the join audit. The new [receipt](../../validation/sipp_panel_tail_2025/report.json)
 stores 241 aggregate count/status rows in the old exact weight units.
 No individual identifiers or history rows are saved.
+
+The [residence/status follow-up](PANEL_RESIDENCE_2025.md) finds that all
+eligible transitions, flagged or not, have AMOVER=7. This label does not
+distinguish the repeat-tail group from the rest of this cohort.
