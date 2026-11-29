@@ -62,3 +62,5 @@ Replay with CPython 3.12:
 `python -m validation.audit_budget_censoring.assay`.
 Independent check (NumPy):
 `python -m validation.audit_budget_censoring.independent_review`.
+
+The [reserved quota experiment](AUDIT_BUDGET_RESERVED_QUOTA.md) changes the sampling design to remove within-draw selection bias under known work costs.
