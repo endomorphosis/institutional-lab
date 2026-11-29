@@ -58,3 +58,5 @@ Download the four linked IRS state inflow/outflow CSVs into one folder,
 using the published filenames. Source bytes are pinned. Replay:
 
     python3 -m empirical.irs_state_income_mix.assay /path/to/csvs
+
+See the [frozen route-income holdout](IRS_ROUTE_INCOME_HOLDOUT.md) for an out-of-time common-support benchmark conditional on observed mobility counts.
