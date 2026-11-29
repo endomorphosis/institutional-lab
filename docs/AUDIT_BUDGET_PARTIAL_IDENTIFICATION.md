@@ -72,3 +72,5 @@ separate when calibrating a model's audit observation layer.
 python -m validation.audit_budget_partial_identification.assay
 python -m unittest discover -s tests -p 'test_audit_budget_partial_identification.py'
 ```
+
+See also [linkage-error sensitivity](AUDIT_BUDGET_NOISY_LINKAGE.md), which relaxes perfect reuse on the same occurrence target.
