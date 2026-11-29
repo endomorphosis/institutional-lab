@@ -1,0 +1,150 @@
+{
+  "archigos_sha256": "3e3b4092a7ac5a7e78cd86df6e6287c69027bf6fe60c9396adf136a39b1943ad",
+  "evaluation": {
+    "held_out": {
+      "linkage": {
+        "no_calibration_crosswalk": 770,
+        "no_exact_candidate": 85,
+        "unique": 99
+      },
+      "linked_same_end_date": 81,
+      "n": 954
+    },
+    "right_edge": {
+      "linkage": {
+        "no_calibration_crosswalk": 168,
+        "no_exact_candidate": 9,
+        "unique": 19
+      },
+      "linked_same_end_date": 6,
+      "n": 196
+    }
+  },
+  "hdata_csv": "https://www.su.se/download/18.7d392a0b19b2c02e51839b4/1767948924669/Leadership%20Survival%20Dataset_last%20update%2020250224.csv",
+  "hdata_sha256": "2a32ca2236ca931c7c74839dec7dd406881de931d17676af6869bf8624437c1b",
+  "polity_pairs": 27,
+  "prior_sha256": "57ea84a977c1eef3f96fcda001320be2f727e92c8aff87eb04bb5d1c82bde526",
+  "schema": "institutional-lab/archigos-hdata-continuation-audit/v1",
+  "scores": [
+    {
+      "archigos_only": {
+        "brier_gap_pooled_minus_entry": [
+          "-881628834764627/127990978322359824",
+          "373592343746071/127990978322359824"
+        ],
+        "n": 196,
+        "unresolved": 21
+      },
+      "conditional_continuation": {
+        "brier_gap_pooled_minus_entry": [
+          "-821856397692689/127990978322359824",
+          "373592343746071/127990978322359824"
+        ],
+        "n": 196,
+        "unresolved": 20
+      },
+      "conditionally_filled_by_entry": {
+        "Irregular": 0,
+        "Regular": 1
+      },
+      "endpoint": "strict",
+      "holdout_continuation_conflicts": 0,
+      "holdout_linked_label_counts": {
+        "arch_0_hdata_0": 98,
+        "arch_1_hdata_1": 1
+      },
+      "years": 1
+    },
+    {
+      "archigos_only": {
+        "brier_gap_pooled_minus_entry": [
+          "-53425631231045/7999436145147489",
+          "55480210049405/15998872290294978"
+        ],
+        "n": 196,
+        "unresolved": 21
+      },
+      "conditional_continuation": {
+        "brier_gap_pooled_minus_entry": [
+          "-99121192342495/15998872290294978",
+          "55480210049405/15998872290294978"
+        ],
+        "n": 196,
+        "unresolved": 20
+      },
+      "conditionally_filled_by_entry": {
+        "Irregular": 0,
+        "Regular": 1
+      },
+      "endpoint": "broad",
+      "holdout_continuation_conflicts": 0,
+      "holdout_linked_label_counts": {
+        "arch_0_hdata_0": 98,
+        "arch_1_hdata_1": 1
+      },
+      "years": 1
+    },
+    {
+      "archigos_only": {
+        "brier_gap_pooled_minus_entry": [
+          "-6498871993378973/127990978322359824",
+          "1930975623852769/127990978322359824"
+        ],
+        "n": 196,
+        "unresolved": 97
+      },
+      "conditional_continuation": {
+        "brier_gap_pooled_minus_entry": [
+          "-6082382722625183/127990978322359824",
+          "1930975623852769/127990978322359824"
+        ],
+        "n": 196,
+        "unresolved": 92
+      },
+      "conditionally_filled_by_entry": {
+        "Irregular": 0,
+        "Regular": 5
+      },
+      "endpoint": "strict",
+      "holdout_continuation_conflicts": 0,
+      "holdout_linked_label_counts": {
+        "arch_0_hdata_0": 89,
+        "arch_0_hdata_1": 2,
+        "arch_0_hdata_None": 4,
+        "arch_1_hdata_1": 4
+      },
+      "years": 5
+    },
+    {
+      "archigos_only": {
+        "brier_gap_pooled_minus_entry": [
+          "-411318527254745/7999436145147489",
+          "514511979928375/31997744580589956"
+        ],
+        "n": 196,
+        "unresolved": 97
+      },
+      "conditional_continuation": {
+        "brier_gap_pooled_minus_entry": [
+          "-1538566636474505/31997744580589956",
+          "514511979928375/31997744580589956"
+        ],
+        "n": 196,
+        "unresolved": 92
+      },
+      "conditionally_filled_by_entry": {
+        "Irregular": 0,
+        "Regular": 5
+      },
+      "endpoint": "broad",
+      "holdout_continuation_conflicts": 0,
+      "holdout_linked_label_counts": {
+        "arch_0_hdata_0": 89,
+        "arch_0_hdata_1": 2,
+        "arch_0_hdata_None": 4,
+        "arch_1_hdata_1": 4
+      },
+      "years": 5
+    }
+  ]
+}

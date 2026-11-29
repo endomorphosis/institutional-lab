@@ -79,3 +79,5 @@ pins its SHA-256, stores only aggregates from the archive, and is regenerated
 with Python plus pandas 2.2.3:
 
     python3 -m empirical.archigos_spell_clocks.assay /path/to/Archigos_4.1_stata14.dta
+
+See the [H-DATA follow-up](ARCHIGOS_HDATA_FOLLOWUP.md) for an overlap audit and conditional five-year continuation sensitivity without relabeling this benchmark.
