@@ -81,3 +81,5 @@ with Python plus pandas 2.2.3:
     python3 -m empirical.archigos_spell_clocks.assay /path/to/Archigos_4.1_stata14.dta
 
 See the [H-DATA follow-up](ARCHIGOS_HDATA_FOLLOWUP.md) for an overlap audit and conditional five-year continuation sensitivity without relabeling this benchmark.
+
+The [state-code concentration audit](ARCHIGOS_POLITY_CONCENTRATION.md) checks whether the frozen holdout score gains survive different weights and adverse block deletion.
