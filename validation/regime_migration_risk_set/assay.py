@@ -21,12 +21,14 @@ OUTCOMES = ("cross_first_option", "cross_second_option", "death_before_cross", "
 
 class LandmarkWorld(IntegratedSocietyWorld):
     """Record past committed crossings and pre-queue options; never intervene."""
+    snapshot_ticks = (1, *LANDMARKS)
+
     def __init__(self, *args, **kwargs):
         super().__init__(*args, **kwargs)
         self.snapshots = {}
 
     def _migration_phase(self):
-        if self.tick in (1, *LANDMARKS):
+        if self.tick in self.snapshot_ticks:
             if self.tick in self.snapshots:
                 raise ArithmeticError("duplicate forecast landmark")
             prior = set()
@@ -131,15 +133,14 @@ def score_case(case, snapshots):
     return result
 
 
-def simulate_panel(seeds):
-    """Run the pinned observer without requiring a particular fresh seed block."""
+def observed_panel(seeds, observer=LandmarkWorld):
+    """Yield unchanged placement replays with the requested observer snapshots."""
     design = pinned.get_design()
     seeds = tuple(seeds)
     seen = set(base.SEEDS) | set(pinned.FRESH_SEEDS) | set(PRIOR_LANDMARK_SEEDS)
     if (not seeds or any(type(x) is not int for x in seeds)
             or len(set(seeds)) != len(seeds) or set(seeds) & seen):
         raise ValueError("invalid or overlapping pre-queue risk-set seeds")
-    cells = []
     for env, seed in product(base.ENVIRONMENTS, seeds):
         cfg = IntegratedConfig(**design["settings"], horizon=design["ticks"], environment=env,
                                exit_enabled=True)
@@ -148,22 +149,25 @@ def simulate_panel(seeds):
             worlds = []
 
             def factory(**kwargs):
-                w = LandmarkWorld(**kwargs)
+                w = observer(**kwargs)
                 worlds.append(w)
                 return w
 
             traced = placement.run_cell(cfg, seed, p, world_type=factory)
             control = placement.run_cell(cfg, seed, p)
-            if traced != control or len(worlds) != 1 or set(worlds[0].snapshots) != {1, *LANDMARKS}:
+            if traced != control or len(worlds) != 1 or set(worlds[0].snapshots) != set(observer.snapshot_ticks):
                 raise ArithmeticError("observer changed replay or did not reach each landmark")
             openings.add(traced["opening_sha256"])
-            cells.append(dict(environment=env, seed=seed, placement=list(p),
-                              trace_sha256=traced["trace_sha256"],
-                              rows=score_case(traced, worlds[0].snapshots)))
+            yield env, seed, p, traced, worlds[0].snapshots
         if len(openings) != 1:
             raise ArithmeticError("declared opening state differs across regimes")
 
-    return cells
+
+def simulate_panel(seeds):
+    """Run the pinned default observer on the requested synthetic seeds."""
+    return [dict(environment=env, seed=seed, placement=list(p),
+                 trace_sha256=traced["trace_sha256"], rows=score_case(traced, snapshots))
+            for env, seed, p, traced, snapshots in observed_panel(seeds)]
 
 
 def report():
