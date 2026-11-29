@@ -1,0 +1,3 @@
+import SuccessorPolityWeight
+#print axioms SuccessorPolityWeight.omission_positive_iff
+#print axioms SuccessorPolityWeight.nonnegative_weighted_margin

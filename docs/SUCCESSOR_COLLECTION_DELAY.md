@@ -61,7 +61,7 @@ the outputs of the Python sensitivity.
 The retained stake and comparative payouts are model assumptions,
 not observed ownership, delay, enforcement, ruler behavior or regime
 effects. The records provide clock counts and terminal codes only.
-The experiment has no default simulator effect.
+The experiment has no default simulator effect. A [composition check](SUCCESSOR_POLITY_SENSITIVITY.md) tests whether the cutoffs survive changes in polity weighting.
 
 ```sh
 python -m empirical.succession.successor_collection_delay
