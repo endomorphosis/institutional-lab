@@ -53,3 +53,5 @@ A clean incentive test still needs an explicitly defined extraction intervention
 ## Bounded extraction counterfactual prototype
 
 [The audited diversion × exit-gate factorial](DIVERSION_EXIT_FACTORIAL.md) uses actual source cash transfers with no fiscal grants as the mobility toggle. It explicitly reports a weak realized-extraction first stage rather than calling unfulfilled requests evidence of deterrence.
+
+For published statewide IRS data, see the [matched mover count and AGI comparison](IRS_STATE_INCOME_MIX.md). It preserves their separate units and shows why net counts cannot proxy for fiscal composition.

@@ -1,0 +1,2131 @@
+{
+  "flow_units": [
+    "matched returns",
+    "individuals as published",
+    "year-two reported AGI in thousands of dollars"
+  ],
+  "schema": "institutional-lab/irs-state-mobility-income-mix/v1",
+  "sign_disagreement_in_both_waves": [
+    "DC",
+    "RI",
+    "VA",
+    "VT",
+    "WA"
+  ],
+  "sources": {
+    "https://www.irs.gov/pub/irs-soi/stateinflow2223.csv": "ea95debe27153e2a60aeb67e386250ad67d3ebe7ce226e02b540ca9b7ab01d73",
+    "https://www.irs.gov/pub/irs-soi/stateinflow2324.csv": "da98fc3bf695ab6da8215f0e60f6345b40163def055da0fa910a2a5aa5c54224",
+    "https://www.irs.gov/pub/irs-soi/stateoutflow2223.csv": "59d594df259ecb5b97ec832f8e4069bca4b8fce56e989d44ce511f3151332ceb",
+    "https://www.irs.gov/pub/irs-soi/stateoutflow2324.csv": "362b99905718aa09207d6e8b63dae4d063fde730a99ea79294ad4963cdc2119a"
+  },
+  "waves": {
+    "2223": {
+      "both_directions_domestic_totals": {
+        "agi_thousands": [
+          335230472,
+          335230474
+        ],
+        "persons": [
+          6590871,
+          6590871
+        ],
+        "returns": [
+          3966932,
+          3966932
+        ]
+      },
+      "endpoints": [
+        {
+          "agi_thousands": [
+            3680222,
+            3140151
+          ],
+          "income_per_return_term": "123325550742380/907442541",
+          "income_volume_term": "366757849818031/907442541",
+          "net_agi_thousands": 540071,
+          "net_returns": 6202,
+          "opposite_sign": false,
+          "persons": [
+            102902,
+            86565
+          ],
+          "returns": [
+            55369,
+            49167
+          ],
+          "state": "AL"
+        },
+        {
+          "agi_thousands": [
+            925909,
+            1135840
+          ],
+          "income_per_return_term": "-27352340204853/234327322",
+          "income_volume_term": "-21840228829929/234327322",
+          "net_agi_thousands": -209931,
+          "net_returns": -1389,
+          "opposite_sign": false,
+          "persons": [
+            25599,
+            29748
+          ],
+          "returns": [
+            14629,
+            16018
+          ],
+          "state": "AK"
+        },
+        {
+          "agi_thousands": [
+            10646219,
+            7888820
+          ],
+          "income_per_return_term": "17083264910790057/12697881325",
+          "income_volume_term": "17929860356883618/12697881325",
+          "net_agi_thousands": 2757399,
+          "net_returns": 17316,
+          "opposite_sign": false,
+          "persons": [
+            202429,
+            175302
+          ],
+          "returns": [
+            121675,
+            104359
+          ],
+          "state": "AZ"
+        },
+        {
+          "agi_thousands": [
+            2330149,
+            1882656
+          ],
+          "income_per_return_term": "6125607352375/48910034",
+          "income_volume_term": "15761290492387/48910034",
+          "net_agi_thousands": 447493,
+          "net_returns": 5269,
+          "opposite_sign": false,
+          "persons": [
+            68449,
+            57238
+          ],
+          "returns": [
+            36997,
+            31728
+          ],
+          "state": "AR"
+        },
+        {
+          "agi_thousands": [
+            24154333,
+            36074839
+          ],
+          "income_per_return_term": "-357147272694694671/178652766760",
+          "income_volume_term": "-1772484105384485889/178652766760",
+          "net_agi_thousands": -11920506,
+          "net_returns": -100397,
+          "opposite_sign": false,
+          "persons": [
+            389700,
+            590247
+          ],
+          "returns": [
+            252863,
+            353260
+          ],
+          "state": "CA"
+        },
+        {
+          "agi_thousands": [
+            10018545,
+            9303527
+          ],
+          "income_per_return_term": "-1241637084834835/5343539244",
+          "income_volume_term": "5062363828001227/5343539244",
+          "net_agi_thousands": 715018,
+          "net_returns": 11341,
+          "opposite_sign": false,
+          "persons": [
+            187420,
+            180132
+          ],
+          "returns": [
+            121390,
+            110049
+          ],
+          "state": "CO"
+        },
+        {
+          "agi_thousands": [
+            5314233,
+            5774217
+          ],
+          "income_per_return_term": "411162587279100/2571575531",
+          "income_volume_term": "-1594046186330604/2571575531",
+          "net_agi_thousands": -459984,
+          "net_returns": -5674,
+          "opposite_sign": false,
+          "persons": [
+            76966,
+            81733
+          ],
+          "returns": [
+            47953,
+            53627
+          ],
+          "state": "CT"
+        },
+        {
+          "agi_thousands": [
+            1881907,
+            1317828
+          ],
+          "income_per_return_term": "14036560547321/61094880",
+          "income_volume_term": "20425778268199/61094880",
+          "net_agi_thousands": 564079,
+          "net_returns": 4054,
+          "opposite_sign": false,
+          "persons": [
+            35759,
+            27956
+          ],
+          "returns": [
+            21280,
+            17226
+          ],
+          "state": "DE"
+        },
+        {
+          "agi_thousands": [
+            2825041,
+            3652385
+          ],
+          "income_per_return_term": "-408503736394803/409614560",
+          "income_volume_term": "69611587866163/409614560",
+          "net_agi_thousands": -827344,
+          "net_returns": 1673,
+          "opposite_sign": true,
+          "persons": [
+            41301,
+            43869
+          ],
+          "returns": [
+            32848,
+            31175
+          ],
+          "state": "DC"
+        },
+        {
+          "agi_thousands": [
+            43392569,
+            22745871
+          ],
+          "income_per_return_term": "291390470865541875/19235556992",
+          "income_volume_term": "105760265210070541/19235556992",
+          "net_agi_thousands": 20646698,
+          "net_returns": 55349,
+          "opposite_sign": false,
+          "persons": [
+            605238,
+            493496
+          ],
+          "returns": [
+            354112,
+            298763
+          ],
+          "state": "FL"
+        },
+        {
+          "agi_thousands": [
+            10402156,
+            9655795
+          ],
+          "income_per_return_term": "-1478358809895708/4950348953",
+          "income_volume_term": "5173106204805741/4950348953",
+          "net_agi_thousands": 746361,
+          "net_returns": 14671,
+          "opposite_sign": false,
+          "persons": [
+            265330,
+            229794
+          ],
+          "returns": [
+            148244,
+            133573
+          ],
+          "state": "GA"
+        },
+        {
+          "agi_thousands": [
+            1954096,
+            1957454
+          ],
+          "income_per_return_term": "65689499240149/345646599",
+          "income_volume_term": "-66850180519591/345646599",
+          "net_agi_thousands": -3358,
+          "net_returns": -2597,
+          "opposite_sign": false,
+          "persons": [
+            45031,
+            51856
+          ],
+          "returns": [
+            25026,
+            27623
+          ],
+          "state": "HI"
+        },
+        {
+          "agi_thousands": [
+            2911192,
+            1923115
+          ],
+          "income_per_return_term": "243475515491805/430258648",
+          "income_volume_term": "181653158648091/430258648",
+          "net_agi_thousands": 988077,
+          "net_returns": 5811,
+          "opposite_sign": false,
+          "persons": [
+            66095,
+            53356
+          ],
+          "returns": [
+            35831,
+            30020
+          ],
+          "state": "ID"
+        },
+        {
+          "agi_thousands": [
+            9245327,
+            15238855
+          ],
+          "income_per_return_term": "-115420646464614619/34228672164",
+          "income_volume_term": "-89729858553139973/34228672164",
+          "net_agi_thousands": -5993528,
+          "net_returns": -28609,
+          "opposite_sign": false,
+          "persons": [
+            179622,
+            233804
+          ],
+          "returns": [
+            117297,
+            145906
+          ],
+          "state": "IL"
+        },
+        {
+          "agi_thousands": [
+            4464010,
+            4790403
+          ],
+          "income_per_return_term": "-148606728642887/612554760",
+          "income_volume_term": "-51326857137793/612554760",
+          "net_agi_thousands": -326393,
+          "net_returns": -1268,
+          "opposite_sign": false,
+          "persons": [
+            121307,
+            116470
+          ],
+          "returns": [
+            69372,
+            70640
+          ],
+          "state": "IN"
+        },
+        {
+          "agi_thousands": [
+            2066584,
+            2333053
+          ],
+          "income_per_return_term": "-17157013339045/150771894",
+          "income_volume_term": "-23019022483241/150771894",
+          "net_agi_thousands": -266469,
+          "net_returns": -2414,
+          "opposite_sign": false,
+          "persons": [
+            57011,
+            58478
+          ],
+          "returns": [
+            33544,
+            35958
+          ],
+          "state": "IA"
+        },
+        {
+          "agi_thousands": [
+            2573264,
+            2934720
+          ],
+          "income_per_return_term": "-246525921984432/1711531913",
+          "income_volume_term": "-372117557160896/1711531913",
+          "net_agi_thousands": -361456,
+          "net_returns": -3272,
+          "opposite_sign": false,
+          "persons": [
+            70469,
+            74517
+          ],
+          "returns": [
+            39767,
+            43039
+          ],
+          "state": "KS"
+        },
+        {
+          "agi_thousands": [
+            2955148,
+            3067028
+          ],
+          "income_per_return_term": "-565885024645120/2281764159",
+          "income_volume_term": "310601250536200/2281764159",
+          "net_agi_thousands": -111880,
+          "net_returns": 2158,
+          "opposite_sign": true,
+          "persons": [
+            86522,
+            80661
+          ],
+          "returns": [
+            48859,
+            46701
+          ],
+          "state": "KY"
+        },
+        {
+          "agi_thousands": [
+            2154168,
+            2953573
+          ],
+          "income_per_return_term": "-54530327539111/290909330",
+          "income_volume_term": "-178024045409539/290909330",
+          "net_agi_thousands": -799405,
+          "net_returns": -10129,
+          "opposite_sign": false,
+          "persons": [
+            65960,
+            83293
+          ],
+          "returns": [
+            37020,
+            47149
+          ],
+          "state": "LA"
+        },
+        {
+          "agi_thousands": [
+            1734127,
+            1231885
+          ],
+          "income_per_return_term": "141289794685987/674768160",
+          "income_volume_term": "197607115528733/674768160",
+          "net_agi_thousands": 502242,
+          "net_returns": 3671,
+          "opposite_sign": false,
+          "persons": [
+            31675,
+            25178
+          ],
+          "returns": [
+            20295,
+            16624
+          ],
+          "state": "ME"
+        },
+        {
+          "agi_thousands": [
+            6730827,
+            8552303
+          ],
+          "income_per_return_term": "-5402693746078000/8070678429",
+          "income_volume_term": "-9297853316063204/8070678429",
+          "net_agi_thousands": -1821476,
+          "net_returns": -13628,
+          "opposite_sign": false,
+          "persons": [
+            135223,
+            155335
+          ],
+          "returns": [
+            83281,
+            96909
+          ],
+          "state": "MD"
+        },
+        {
+          "agi_thousands": [
+            7487438,
+            11506235
+          ],
+          "income_per_return_term": "-4995256044066945/2054787376",
+          "income_volume_term": "-3262517298239727/2054787376",
+          "net_agi_thousands": -4018797,
+          "net_returns": -15378,
+          "opposite_sign": false,
+          "persons": [
+            116816,
+            145183
+          ],
+          "returns": [
+            83296,
+            98674
+          ],
+          "state": "MA"
+        },
+        {
+          "agi_thousands": [
+            5323631,
+            6279884
+          ],
+          "income_per_return_term": "-33476788395261/115698520",
+          "income_volume_term": "-77160268450299/115698520",
+          "net_agi_thousands": -956253,
+          "net_returns": -8770,
+          "opposite_sign": false,
+          "persons": [
+            119409,
+            127851
+          ],
+          "returns": [
+            71800,
+            80570
+          ],
+          "state": "MI"
+        },
+        {
+          "agi_thousands": [
+            3758551,
+            5225731
+          ],
+          "income_per_return_term": "-366692274220424/346278183",
+          "income_volume_term": "-141360150313516/346278183",
+          "net_agi_thousands": -1467180,
+          "net_returns": -5106,
+          "opposite_sign": false,
+          "persons": [
+            84839,
+            92400
+          ],
+          "returns": [
+            53331,
+            58437
+          ],
+          "state": "MN"
+        },
+        {
+          "agi_thousands": [
+            1726697,
+            1793061
+          ],
+          "income_per_return_term": "71954123103911/677651276",
+          "income_volume_term": "-116925772384375/677651276",
+          "net_agi_thousands": -66364,
+          "net_returns": -3125,
+          "opposite_sign": false,
+          "persons": [
+            56470,
+            59612
+          ],
+          "returns": [
+            30358,
+            33483
+          ],
+          "state": "MS"
+        },
+        {
+          "agi_thousands": [
+            4771083,
+            4985688
+          ],
+          "income_per_return_term": "-684424970144396/1683661149",
+          "income_volume_term": "323102869263251/1683661149",
+          "net_agi_thousands": -214605,
+          "net_returns": 2794,
+          "opposite_sign": true,
+          "persons": [
+            124978,
+            116139
+          ],
+          "returns": [
+            72481,
+            69687
+          ],
+          "state": "MO"
+        },
+        {
+          "agi_thousands": [
+            1692169,
+            1192111
+          ],
+          "income_per_return_term": "3007873800762/10869685",
+          "income_volume_term": "2427599140968/10869685",
+          "net_agi_thousands": 500058,
+          "net_returns": 3096,
+          "opposite_sign": false,
+          "persons": [
+            35226,
+            29894
+          ],
+          "returns": [
+            21390,
+            18294
+          ],
+          "state": "MT"
+        },
+        {
+          "agi_thousands": [
+            1316437,
+            1560326
+          ],
+          "income_per_return_term": "-77496405349203/516147797",
+          "income_volume_term": "-48386364713330/516147797",
+          "net_agi_thousands": -243889,
+          "net_returns": -1484,
+          "opposite_sign": false,
+          "persons": [
+            38081,
+            39983
+          ],
+          "returns": [
+            21989,
+            23473
+          ],
+          "state": "NE"
+        },
+        {
+          "agi_thousands": [
+            5827031,
+            4313770
+          ],
+          "income_per_return_term": "1214706774988881/1544133404",
+          "income_volume_term": "1121970084081563/1544133404",
+          "net_agi_thousands": 1513261,
+          "net_returns": 8977,
+          "opposite_sign": false,
+          "persons": [
+            111121,
+            99563
+          ],
+          "returns": [
+            66782,
+            57805
+          ],
+          "state": "NV"
+        },
+        {
+          "agi_thousands": [
+            2905242,
+            2148963
+          ],
+          "income_per_return_term": "916139067124/1689237",
+          "income_volume_term": "361395401999/1689237",
+          "net_agi_thousands": 756279,
+          "net_returns": 2168,
+          "opposite_sign": false,
+          "persons": [
+            40918,
+            36723
+          ],
+          "returns": [
+            26576,
+            24408
+          ],
+          "state": "NH"
+        },
+        {
+          "agi_thousands": [
+            11001009,
+            13556817
+          ],
+          "income_per_return_term": "-14360795150196/26971217",
+          "income_volume_term": "-54572457028140/26971217",
+          "net_agi_thousands": -2555808,
+          "net_returns": -19370,
+          "opposite_sign": false,
+          "persons": [
+            173739,
+            203610
+          ],
+          "returns": [
+            107653,
+            127023
+          ],
+          "state": "NJ"
+        },
+        {
+          "agi_thousands": [
+            2020860,
+            2113994
+          ],
+          "income_per_return_term": "-37072658202019/470579510",
+          "income_volume_term": "-6754293882321/470579510",
+          "net_agi_thousands": -93134,
+          "net_returns": -213,
+          "opposite_sign": false,
+          "persons": [
+            51817,
+            53741
+          ],
+          "returns": [
+            30572,
+            30785
+          ],
+          "state": "NM"
+        },
+        {
+          "agi_thousands": [
+            18109373,
+            28003486
+          ],
+          "income_per_return_term": "-273152066194332523/101589996960",
+          "income_volume_term": "-731990843397563957/101589996960",
+          "net_agi_thousands": -9894113,
+          "net_returns": -71987,
+          "opposite_sign": false,
+          "persons": [
+            268427,
+            426397
+          ],
+          "returns": [
+            192240,
+            264227
+          ],
+          "state": "NY"
+        },
+        {
+          "agi_thousands": [
+            13687711,
+            9778778
+          ],
+          "income_per_return_term": "19960116828773720/22476466383",
+          "income_volume_term": "67898884339125619/22476466383",
+          "net_agi_thousands": 3908933,
+          "net_returns": 39118,
+          "opposite_sign": false,
+          "persons": [
+            295243,
+            226135
+          ],
+          "returns": [
+            170751,
+            131633
+          ],
+          "state": "NC"
+        },
+        {
+          "agi_thousands": [
+            752395,
+            896043
+          ],
+          "income_per_return_term": "-8949606760024/63516629",
+          "income_volume_term": "-174429962568/63516629",
+          "net_agi_thousands": -143648,
+          "net_returns": -46,
+          "opposite_sign": false,
+          "persons": [
+            23095,
+            23852
+          ],
+          "returns": [
+            13781,
+            13827
+          ],
+          "state": "ND"
+        },
+        {
+          "agi_thousands": [
+            6231810,
+            7863764
+          ],
+          "income_per_return_term": "-84544980284661/80441722",
+          "income_volume_term": "-46732209700127/80441722",
+          "net_agi_thousands": -1631954,
+          "net_returns": -7994,
+          "opposite_sign": false,
+          "persons": [
+            155049,
+            161361
+          ],
+          "returns": [
+            92684,
+            100678
+          ],
+          "state": "OH"
+        },
+        {
+          "agi_thousands": [
+            2689994,
+            2428627
+          ],
+          "income_per_return_term": "-113541591841196/1831709607",
+          "income_volume_term": "592290036693965/1831709607",
+          "net_agi_thousands": 261367,
+          "net_returns": 5414,
+          "opposite_sign": false,
+          "persons": [
+            85394,
+            72805
+          ],
+          "returns": [
+            45591,
+            40177
+          ],
+          "state": "OK"
+        },
+        {
+          "agi_thousands": [
+            4814939,
+            5291313
+          ],
+          "income_per_return_term": "-48433830848013/102430972",
+          "income_volume_term": "-361621007515/102430972",
+          "net_agi_thousands": -476374,
+          "net_returns": -45,
+          "opposite_sign": false,
+          "persons": [
+            98688,
+            103462
+          ],
+          "returns": [
+            64386,
+            64431
+          ],
+          "state": "OR"
+        },
+        {
+          "agi_thousands": [
+            9440727,
+            11623357
+          ],
+          "income_per_return_term": "-1614599401658053/1342270800",
+          "income_volume_term": "-1315081114545947/1342270800",
+          "net_agi_thousands": -2182630,
+          "net_returns": -12095,
+          "opposite_sign": false,
+          "persons": [
+            199298,
+            214178
+          ],
+          "returns": [
+            123625,
+            135720
+          ],
+          "state": "PA"
+        },
+        {
+          "agi_thousands": [
+            1486471,
+            1448884
+          ],
+          "income_per_return_term": "248906964379/5177994",
+          "income_volume_term": "-54281703901/5177994",
+          "net_agi_thousands": 37587,
+          "net_returns": -129,
+          "opposite_sign": true,
+          "persons": [
+            27055,
+            28123
+          ],
+          "returns": [
+            17997,
+            18126
+          ],
+          "state": "RI"
+        },
+        {
+          "agi_thousands": [
+            8828025,
+            4697355
+          ],
+          "income_per_return_term": "2627593668525552/1408181027",
+          "income_volume_term": "3189137454272538/1408181027",
+          "net_agi_thousands": 4130670,
+          "net_returns": 29214,
+          "opposite_sign": false,
+          "persons": [
+            178163,
+            119061
+          ],
+          "returns": [
+            99779,
+            70565
+          ],
+          "state": "SC"
+        },
+        {
+          "agi_thousands": [
+            1178849,
+            923047
+          ],
+          "income_per_return_term": "69235140765713/461899484",
+          "income_volume_term": "48919671040455/461899484",
+          "net_agi_thousands": 255802,
+          "net_returns": 1539,
+          "opposite_sign": false,
+          "persons": [
+            26881,
+            24469
+          ],
+          "returns": [
+            15986,
+            14447
+          ],
+          "state": "SD"
+        },
+        {
+          "agi_thousands": [
+            9038162,
+            6284702
+          ],
+          "income_per_return_term": "606949661385072/637810187",
+          "income_volume_term": "1149235176111948/637810187",
+          "net_agi_thousands": 2753460,
+          "net_returns": 24104,
+          "opposite_sign": false,
+          "persons": [
+            198430,
+            155531
+          ],
+          "returns": [
+            113788,
+            89684
+          ],
+          "state": "TN"
+        },
+        {
+          "agi_thousands": [
+            25695193,
+            20151443
+          ],
+          "income_per_return_term": "8277446812149881/9064194480",
+          "income_volume_term": "41972181336350119/9064194480",
+          "net_agi_thousands": 5543750,
+          "net_returns": 56473,
+          "opposite_sign": false,
+          "persons": [
+            553369,
+            440888
+          ],
+          "returns": [
+            307240,
+            250767
+          ],
+          "state": "TX"
+        },
+        {
+          "agi_thousands": [
+            3674960,
+            3197599
+          ],
+          "income_per_return_term": "454572543714943/1958304237",
+          "income_volume_term": "480245525163614/1958304237",
+          "net_agi_thousands": 477361,
+          "net_returns": 3164,
+          "opposite_sign": false,
+          "persons": [
+            80211,
+            79014
+          ],
+          "returns": [
+            45863,
+            42699
+          ],
+          "state": "UT"
+        },
+        {
+          "agi_thousands": [
+            925835,
+            832731
+          ],
+          "income_per_return_term": "30320411383469/261085104",
+          "income_volume_term": "-6012343860653/261085104",
+          "net_agi_thousands": 93104,
+          "net_returns": -299,
+          "opposite_sign": true,
+          "persons": [
+            16939,
+            16855
+          ],
+          "returns": [
+            11277,
+            11576
+          ],
+          "state": "VT"
+        },
+        {
+          "agi_thousands": [
+            11164308,
+            12076054
+          ],
+          "income_per_return_term": "-340729361483477/359464892",
+          "income_volume_term": "12988684062045/359464892",
+          "net_agi_thousands": -911746,
+          "net_returns": 421,
+          "opposite_sign": true,
+          "persons": [
+            230220,
+            230262
+          ],
+          "returns": [
+            135609,
+            135188
+          ],
+          "state": "VA"
+        },
+        {
+          "agi_thousands": [
+            10983098,
+            11248232
+          ],
+          "income_per_return_term": "-16470717660786731/13726761480",
+          "income_volume_term": "12831286482548411/13726761480",
+          "net_agi_thousands": -265134,
+          "net_returns": 9839,
+          "opposite_sign": true,
+          "persons": [
+            192628,
+            192657
+          ],
+          "returns": [
+            122184,
+            112345
+          ],
+          "state": "WA"
+        },
+        {
+          "agi_thousands": [
+            1221973,
+            1211188
+          ],
+          "income_per_return_term": "-34722433261593/836386820",
+          "income_volume_term": "43742865115293/836386820",
+          "net_agi_thousands": 10785,
+          "net_returns": 879,
+          "opposite_sign": false,
+          "persons": [
+            36521,
+            33384
+          ],
+          "returns": [
+            20894,
+            20015
+          ],
+          "state": "WV"
+        },
+        {
+          "agi_thousands": [
+            4101735,
+            4177449
+          ],
+          "income_per_return_term": "-72299358241914/636562265",
+          "income_volume_term": "24102682909704/636562265",
+          "net_agi_thousands": -75714,
+          "net_returns": 516,
+          "opposite_sign": true,
+          "persons": [
+            89800,
+            87047
+          ],
+          "returns": [
+            56675,
+            56159
+          ],
+          "state": "WI"
+        },
+        {
+          "agi_thousands": [
+            1014740,
+            865524
+          ],
+          "income_per_return_term": "10752435824921/79482765",
+          "income_volume_term": "1107664437319/79482765",
+          "net_agi_thousands": 149216,
+          "net_returns": 187,
+          "opposite_sign": false,
+          "persons": [
+            22038,
+            21663
+          ],
+          "returns": [
+            12702,
+            12515
+          ],
+          "state": "WY"
+        }
+      ],
+      "negative_returns_positive_agi": [
+        "RI",
+        "VT"
+      ],
+      "positive_returns_negative_agi": [
+        "DC",
+        "KY",
+        "MO",
+        "VA",
+        "WA",
+        "WI"
+      ],
+      "published_named_routes": 2544,
+      "states": 51,
+      "unlisted_directed_state_pairs": 6
+    },
+    "2324": {
+      "both_directions_domestic_totals": {
+        "agi_thousands": [
+          332967428,
+          332967428
+        ],
+        "persons": [
+          6354876,
+          6354876
+        ],
+        "returns": [
+          3810095,
+          3810095
+        ]
+      },
+      "endpoints": [
+        {
+          "agi_thousands": [
+            3854032,
+            3267199
+          ],
+          "income_per_return_term": "929142428725/11027424",
+          "income_volume_term": "5542113879467/11027424",
+          "net_agi_thousands": 586833,
+          "net_returns": 7194,
+          "opposite_sign": false,
+          "persons": [
+            102657,
+            83603
+          ],
+          "returns": [
+            54522,
+            47328
+          ],
+          "state": "AL"
+        },
+        {
+          "agi_thousands": [
+            970776,
+            1186849
+          ],
+          "income_per_return_term": "-22915920618563/221136597",
+          "income_volume_term": "-24865727305018/221136597",
+          "net_agi_thousands": -216073,
+          "net_returns": -1556,
+          "opposite_sign": false,
+          "persons": [
+            25142,
+            29636
+          ],
+          "returns": [
+            14113,
+            15669
+          ],
+          "state": "AK"
+        },
+        {
+          "agi_thousands": [
+            10855602,
+            7947259
+          ],
+          "income_per_return_term": "18917989903504913/11638524685",
+          "income_volume_term": "14930831894442042/11638524685",
+          "net_agi_thousands": 2908343,
+          "net_returns": 14844,
+          "opposite_sign": false,
+          "persons": [
+            193761,
+            169272
+          ],
+          "returns": [
+            115559,
+            100715
+          ],
+          "state": "AZ"
+        },
+        {
+          "agi_thousands": [
+            2429967,
+            1914797
+          ],
+          "income_per_return_term": "670165546960/3382111",
+          "income_volume_term": "1072196576910/3382111",
+          "net_agi_thousands": 515170,
+          "net_returns": 4860,
+          "opposite_sign": false,
+          "persons": [
+            66233,
+            55989
+          ],
+          "returns": [
+            35622,
+            30762
+          ],
+          "state": "AR"
+        },
+        {
+          "agi_thousands": [
+            22144937,
+            36432369
+          ],
+          "income_per_return_term": "-628435861471109075/156490397852",
+          "income_volume_term": "-1607410056492286989/156490397852",
+          "net_agi_thousands": -14287432,
+          "net_returns": -100911,
+          "opposite_sign": false,
+          "persons": [
+            364865,
+            556782
+          ],
+          "returns": [
+            233782,
+            334693
+          ],
+          "state": "CA"
+        },
+        {
+          "agi_thousands": [
+            9929144,
+            9664388
+          ],
+          "income_per_return_term": "-288318555581280/3103684111",
+          "income_volume_term": "1110037546073196/3103684111",
+          "net_agi_thousands": 264756,
+          "net_returns": 4068,
+          "opposite_sign": false,
+          "persons": [
+            175789,
+            178910
+          ],
+          "returns": [
+            113474,
+            109406
+          ],
+          "state": "CO"
+        },
+        {
+          "agi_thousands": [
+            5167599,
+            5668745
+          ],
+          "income_per_return_term": "184076005593352/2320232755",
+          "income_volume_term": "-1346851369830582/2320232755",
+          "net_agi_thousands": -501146,
+          "net_returns": -5166,
+          "opposite_sign": false,
+          "persons": [
+            72593,
+            77391
+          ],
+          "returns": [
+            45655,
+            50821
+          ],
+          "state": "CT"
+        },
+        {
+          "agi_thousands": [
+            1948405,
+            1350313
+          ],
+          "income_per_return_term": "4534592152713/15437752",
+          "income_volume_term": "4698603816471/15437752",
+          "net_agi_thousands": 598092,
+          "net_returns": 3483,
+          "opposite_sign": false,
+          "persons": [
+            34319,
+            27639
+          ],
+          "returns": [
+            20460,
+            16977
+          ],
+          "state": "DE"
+        },
+        {
+          "agi_thousands": [
+            2747765,
+            3677390
+          ],
+          "income_per_return_term": "-969022699664140/951170007",
+          "income_volume_term": "84791281906765/951170007",
+          "net_agi_thousands": -929625,
+          "net_returns": 854,
+          "opposite_sign": true,
+          "persons": [
+            39667,
+            42850
+          ],
+          "returns": [
+            31271,
+            30417
+          ],
+          "state": "DC"
+        },
+        {
+          "agi_thousands": [
+            39460873,
+            23643796
+          ],
+          "income_per_return_term": "1305791366772090853/95918492985",
+          "income_volume_term": "211358822495613992/95918492985",
+          "net_agi_thousands": 15817077,
+          "net_returns": 21808,
+          "opposite_sign": false,
+          "persons": [
+            548573,
+            498777
+          ],
+          "returns": [
+            320803,
+            298995
+          ],
+          "state": "FL"
+        },
+        {
+          "agi_thousands": [
+            10392898,
+            9475933
+          ],
+          "income_per_return_term": "119827579236027/492738548",
+          "income_volume_term": "331996423430793/492738548",
+          "net_agi_thousands": 916965,
+          "net_returns": 9042,
+          "opposite_sign": false,
+          "persons": [
+            247859,
+            225922
+          ],
+          "returns": [
+            137784,
+            128742
+          ],
+          "state": "GA"
+        },
+        {
+          "agi_thousands": [
+            1909026,
+            2013586
+          ],
+          "income_per_return_term": "64770594160512/635700575",
+          "income_volume_term": "-131239446282512/635700575",
+          "net_agi_thousands": -104560,
+          "net_returns": -2654,
+          "opposite_sign": false,
+          "persons": [
+            43151,
+            50296
+          ],
+          "returns": [
+            23921,
+            26575
+          ],
+          "state": "HI"
+        },
+        {
+          "agi_thousands": [
+            3106041,
+            1929431
+          ],
+          "income_per_return_term": "1156475311760505/2073613552",
+          "income_volume_term": "1283359129658215/2073613552",
+          "net_agi_thousands": 1176610,
+          "net_returns": 8089,
+          "opposite_sign": false,
+          "persons": [
+            67104,
+            50527
+          ],
+          "returns": [
+            36497,
+            28408
+          ],
+          "state": "ID"
+        },
+        {
+          "agi_thousands": [
+            9229367,
+            14956132
+          ],
+          "income_per_return_term": "-54172195738516832/15804518487",
+          "income_volume_term": "-36336567574687723/15804518487",
+          "net_agi_thousands": -5726765,
+          "net_returns": -24346,
+          "opposite_sign": false,
+          "persons": [
+            176297,
+            220830
+          ],
+          "returns": [
+            114131,
+            138477
+          ],
+          "state": "IL"
+        },
+        {
+          "agi_thousands": [
+            4606107,
+            4832527
+          ],
+          "income_per_return_term": "-683556931284235/2270227068",
+          "income_volume_term": "169532118547675/2270227068",
+          "net_agi_thousands": -226420,
+          "net_returns": 1066,
+          "opposite_sign": true,
+          "persons": [
+            118520,
+            111569
+          ],
+          "returns": [
+            67918,
+            66852
+          ],
+          "state": "IN"
+        },
+        {
+          "agi_thousands": [
+            2183263,
+            2364548
+          ],
+          "income_per_return_term": "-8783780855152/72275767",
+          "income_volume_term": "-4318731565443/72275767",
+          "net_agi_thousands": -181285,
+          "net_returns": -894,
+          "opposite_sign": false,
+          "persons": [
+            57518,
+            57050
+          ],
+          "returns": [
+            33562,
+            34456
+          ],
+          "state": "IA"
+        },
+        {
+          "agi_thousands": [
+            2701405,
+            2924604
+          ],
+          "income_per_return_term": "-29627973461608/406457703",
+          "income_volume_term": "-61092979390289/406457703",
+          "net_agi_thousands": -223199,
+          "net_returns": -2156,
+          "opposite_sign": false,
+          "persons": [
+            69478,
+            72745
+          ],
+          "returns": [
+            39258,
+            41414
+          ],
+          "state": "KS"
+        },
+        {
+          "agi_thousands": [
+            3134341,
+            3041434
+          ],
+          "income_per_return_term": "-287515831238019/4380307616",
+          "income_volume_term": "694477070917731/4380307616",
+          "net_agi_thousands": 92907,
+          "net_returns": 2403,
+          "opposite_sign": false,
+          "persons": [
+            85944,
+            80017
+          ],
+          "returns": [
+            48016,
+            45613
+          ],
+          "state": "KY"
+        },
+        {
+          "agi_thousands": [
+            2156104,
+            2886119
+          ],
+          "income_per_return_term": "-705564271113065/3067284972",
+          "income_volume_term": "-1533599767721515/3067284972",
+          "net_agi_thousands": -730015,
+          "net_returns": -7841,
+          "opposite_sign": false,
+          "persons": [
+            64219,
+            77743
+          ],
+          "returns": [
+            35437,
+            43278
+          ],
+          "state": "LA"
+        },
+        {
+          "agi_thousands": [
+            1791764,
+            1270792
+          ],
+          "income_per_return_term": "3107170611639/12569437",
+          "income_volume_term": "3441154121125/12569437",
+          "net_agi_thousands": 520972,
+          "net_returns": 3269,
+          "opposite_sign": false,
+          "persons": [
+            30700,
+            25178
+          ],
+          "returns": [
+            19786,
+            16517
+          ],
+          "state": "ME"
+        },
+        {
+          "agi_thousands": [
+            6954204,
+            8488229
+          ],
+          "income_per_return_term": "-2024509479663525/2528116823",
+          "income_volume_term": "-1853684929739050/2528116823",
+          "net_agi_thousands": -1534025,
+          "net_returns": -8300,
+          "opposite_sign": false,
+          "persons": [
+            134199,
+            146949
+          ],
+          "returns": [
+            83037,
+            91337
+          ],
+          "state": "MD"
+        },
+        {
+          "agi_thousands": [
+            7540634,
+            11011727
+          ],
+          "income_per_return_term": "-26383140138699575/15463257888",
+          "income_volume_term": "-27291266073532009/15463257888",
+          "net_agi_thousands": -3471093,
+          "net_returns": -16957,
+          "opposite_sign": false,
+          "persons": [
+            112283,
+            141314
+          ],
+          "returns": [
+            79859,
+            96816
+          ],
+          "state": "MA"
+        },
+        {
+          "agi_thousands": [
+            5668109,
+            6009778
+          ],
+          "income_per_return_term": "-311877745483437/1380692648",
+          "income_volume_term": "-159862130866075/1380692648",
+          "net_agi_thousands": -341669,
+          "net_returns": -1474,
+          "opposite_sign": false,
+          "persons": [
+            129475,
+            118677
+          ],
+          "returns": [
+            73582,
+            75056
+          ],
+          "state": "MI"
+        },
+        {
+          "agi_thousands": [
+            4126039,
+            5079571
+          ],
+          "income_per_return_term": "-3035800866388488/3004240423",
+          "income_volume_term": "171161487364452/3004240423",
+          "net_agi_thousands": -953532,
+          "net_returns": 678,
+          "opposite_sign": true,
+          "persons": [
+            88580,
+            85102
+          ],
+          "returns": [
+            55151,
+            54473
+          ],
+          "state": "MN"
+        },
+        {
+          "agi_thousands": [
+            1774913,
+            1766070
+          ],
+          "income_per_return_term": "12097814599197/131577215",
+          "income_volume_term": "-10934277286952/131577215",
+          "net_agi_thousands": 8843,
+          "net_returns": -1424,
+          "opposite_sign": true,
+          "persons": [
+            55714,
+            56180
+          ],
+          "returns": [
+            29645,
+            31069
+          ],
+          "state": "MS"
+        },
+        {
+          "agi_thousands": [
+            4986348,
+            4881205
+          ],
+          "income_per_return_term": "-45293334882433/172522810",
+          "income_volume_term": "63432900694263/172522810",
+          "net_agi_thousands": 105143,
+          "net_returns": 5178,
+          "opposite_sign": false,
+          "persons": [
+            124773,
+            113200
+          ],
+          "returns": [
+            72140,
+            66962
+          ],
+          "state": "MO"
+        },
+        {
+          "agi_thousands": [
+            1663412,
+            1245322
+          ],
+          "income_per_return_term": "76111713319801/370687350",
+          "income_volume_term": "78868960841699/370687350",
+          "net_agi_thousands": 418090,
+          "net_returns": 2839,
+          "opposite_sign": false,
+          "persons": [
+            33759,
+            29183
+          ],
+          "returns": [
+            20725,
+            17886
+          ],
+          "state": "MT"
+        },
+        {
+          "agi_thousands": [
+            1392024,
+            1612690
+          ],
+          "income_per_return_term": "-196513156014/1366559",
+          "income_volume_term": "-105039952280/1366559",
+          "net_agi_thousands": -220666,
+          "net_returns": -1160,
+          "opposite_sign": false,
+          "persons": [
+            38340,
+            39975
+          ],
+          "returns": [
+            22065,
+            23225
+          ],
+          "state": "NE"
+        },
+        {
+          "agi_thousands": [
+            6204708,
+            4147128
+          ],
+          "income_per_return_term": "167610638783412/147399883",
+          "income_volume_term": "135676412479728/147399883",
+          "net_agi_thousands": 2057580,
+          "net_returns": 10726,
+          "opposite_sign": false,
+          "persons": [
+            109283,
+            93939
+          ],
+          "returns": [
+            65082,
+            54356
+          ],
+          "state": "NV"
+        },
+        {
+          "agi_thousands": [
+            3027209,
+            2131182
+          ],
+          "income_per_return_term": "121521743617136/211912805",
+          "income_volume_term": "68357851308599/211912805",
+          "net_agi_thousands": 896027,
+          "net_returns": 3182,
+          "opposite_sign": false,
+          "persons": [
+            41216,
+            35601
+          ],
+          "returns": [
+            26855,
+            23673
+          ],
+          "state": "NH"
+        },
+        {
+          "agi_thousands": [
+            10805831,
+            13033301
+          ],
+          "income_per_return_term": "-12991676923425105/24948975272",
+          "income_volume_term": "-42581417025696735/24948975272",
+          "net_agi_thousands": -2227470,
+          "net_returns": -16059,
+          "opposite_sign": false,
+          "persons": [
+            165202,
+            192820
+          ],
+          "returns": [
+            103948,
+            120007
+          ],
+          "state": "NJ"
+        },
+        {
+          "agi_thousands": [
+            1987757,
+            2198523
+          ],
+          "income_per_return_term": "-46205188868762/289862679",
+          "income_volume_term": "-14888008533352/289862679",
+          "net_agi_thousands": -210766,
+          "net_returns": -724,
+          "opposite_sign": false,
+          "persons": [
+            49622,
+            52029
+          ],
+          "returns": [
+            29129,
+            29853
+          ],
+          "state": "NM"
+        },
+        {
+          "agi_thousands": [
+            18694659,
+            25980997
+          ],
+          "income_per_return_term": "-74745938471886968/44751774291",
+          "income_volume_term": "-251330615112049390/44751774291",
+          "net_agi_thousands": -7286338,
+          "net_returns": -53870,
+          "opposite_sign": false,
+          "persons": [
+            263012,
+            383245
+          ],
+          "returns": [
+            186319,
+            240189
+          ],
+          "state": "NY"
+        },
+        {
+          "agi_thousands": [
+            14031069,
+            9736318
+          ],
+          "income_per_return_term": "25931231838250779/21498753164",
+          "income_volume_term": "66400559811591385/21498753164",
+          "net_agi_thousands": 4294751,
+          "net_returns": 38695,
+          "opposite_sign": false,
+          "persons": [
+            290836,
+            222606
+          ],
+          "returns": [
+            167243,
+            128548
+          ],
+          "state": "NC"
+        },
+        {
+          "agi_thousands": [
+            845511,
+            937975
+          ],
+          "income_per_return_term": "-115796322301/1128168",
+          "income_volume_term": "11481396349/1128168",
+          "net_agi_thousands": -92464,
+          "net_returns": 158,
+          "opposite_sign": true,
+          "persons": [
+            23328,
+            24170
+          ],
+          "returns": [
+            13928,
+            13770
+          ],
+          "state": "ND"
+        },
+        {
+          "agi_thousands": [
+            6525098,
+            7553990
+          ],
+          "income_per_return_term": "-7607374175652435/8605823776",
+          "income_volume_term": "-1247089060883757/8605823776",
+          "net_agi_thousands": -1028892,
+          "net_returns": -1911,
+          "opposite_sign": false,
+          "persons": [
+            153792,
+            151336
+          ],
+          "returns": [
+            91817,
+            93728
+          ],
+          "state": "OH"
+        },
+        {
+          "agi_thousands": [
+            2766551,
+            2512770
+          ],
+          "income_per_return_term": "-111890377353062/1695987555",
+          "income_volume_term": "542299795048517/1695987555",
+          "net_agi_thousands": 253781,
+          "net_returns": 4994,
+          "opposite_sign": false,
+          "persons": [
+            82803,
+            71258
+          ],
+          "returns": [
+            43755,
+            38761
+          ],
+          "state": "OK"
+        },
+        {
+          "agi_thousands": [
+            4645272,
+            5115933
+          ],
+          "income_per_return_term": "-164191449645307/305465480",
+          "income_volume_term": "20420761363027/305465480",
+          "net_agi_thousands": -470661,
+          "net_returns": 829,
+          "opposite_sign": true,
+          "persons": [
+            93950,
+            95116
+          ],
+          "returns": [
+            60960,
+            60131
+          ],
+          "state": "OR"
+        },
+        {
+          "agi_thousands": [
+            9578292,
+            11171643
+          ],
+          "income_per_return_term": "-588787690526398/569195673",
+          "income_volume_term": "-318140804243825/569195673",
+          "net_agi_thousands": -1593351,
+          "net_returns": -6690,
+          "opposite_sign": false,
+          "persons": [
+            193917,
+            201089
+          ],
+          "returns": [
+            120669,
+            127359
+          ],
+          "state": "PA"
+        },
+        {
+          "agi_thousands": [
+            1514608,
+            1513642
+          ],
+          "income_per_return_term": "1762145611711/308932596",
+          "income_volume_term": "-1463716723975/308932596",
+          "net_agi_thousands": 966,
+          "net_returns": -55,
+          "opposite_sign": true,
+          "persons": [
+            26202,
+            27135
+          ],
+          "returns": [
+            17549,
+            17604
+          ],
+          "state": "RI"
+        },
+        {
+          "agi_thousands": [
+            9046385,
+            4960915
+          ],
+          "income_per_return_term": "24149569478575625/13679250108",
+          "income_volume_term": "31736596460155135/13679250108",
+          "net_agi_thousands": 4085470,
+          "net_returns": 28403,
+          "opposite_sign": false,
+          "persons": [
+            174090,
+            118655
+          ],
+          "returns": [
+            98114,
+            69711
+          ],
+          "state": "SC"
+        },
+        {
+          "agi_thousands": [
+            1177106,
+            973941
+          ],
+          "income_per_return_term": "415882836572/4113295",
+          "income_volume_term": "419794742103/4113295",
+          "net_agi_thousands": 203165,
+          "net_returns": 1419,
+          "opposite_sign": false,
+          "persons": [
+            26704,
+            24076
+          ],
+          "returns": [
+            15630,
+            14211
+          ],
+          "state": "SD"
+        },
+        {
+          "agi_thousands": [
+            9380700,
+            6459554
+          ],
+          "income_per_return_term": "1221255819109637/1089377958",
+          "income_volume_term": "1960976245390231/1089377958",
+          "net_agi_thousands": 2921146,
+          "net_returns": 22839,
+          "opposite_sign": false,
+          "persons": [
+            193310,
+            154257
+          ],
+          "returns": [
+            111093,
+            88254
+          ],
+          "state": "TN"
+        },
+        {
+          "agi_thousands": [
+            24230439,
+            20925784
+          ],
+          "income_per_return_term": "25498619575487279/71451977113",
+          "income_volume_term": "210625513850873736/71451977113",
+          "net_agi_thousands": 3304655,
+          "net_returns": 34992,
+          "opposite_sign": false,
+          "persons": [
+            513195,
+            447839
+          ],
+          "returns": [
+            285373,
+            250381
+          ],
+          "state": "TX"
+        },
+        {
+          "agi_thousands": [
+            3744250,
+            3243988
+          ],
+          "income_per_return_term": "323357917841592/976665889",
+          "income_volume_term": "165230913121326/976665889",
+          "net_agi_thousands": 500262,
+          "net_returns": 2143,
+          "opposite_sign": false,
+          "persons": [
+            79140,
+            78055
+          ],
+          "returns": [
+            45281,
+            43138
+          ],
+          "state": "UT"
+        },
+        {
+          "agi_thousands": [
+            927441,
+            882291
+          ],
+          "income_per_return_term": "237747873503/2305280",
+          "income_volume_term": "-133664481503/2305280",
+          "net_agi_thousands": 45150,
+          "net_returns": -714,
+          "opposite_sign": true,
+          "persons": [
+            15928,
+            16708
+          ],
+          "returns": [
+            10806,
+            11520
+          ],
+          "state": "VT"
+        },
+        {
+          "agi_thousands": [
+            11607230,
+            11857186
+          ],
+          "income_per_return_term": "-636388530541092/1078304705",
+          "income_volume_term": "366859799698112/1078304705",
+          "net_agi_thousands": -249956,
+          "net_returns": 3808,
+          "opposite_sign": true,
+          "persons": [
+            226373,
+            221807
+          ],
+          "returns": [
+            133268,
+            129460
+          ],
+          "state": "VA"
+        },
+        {
+          "agi_thousands": [
+            10670745,
+            10855433
+          ],
+          "income_per_return_term": "-12259694272534096/12457061463",
+          "income_volume_term": "9959024505055552/12457061463",
+          "net_agi_thousands": -184688,
+          "net_returns": 8282,
+          "opposite_sign": true,
+          "persons": [
+            183542,
+            183501
+          ],
+          "returns": [
+            115829,
+            107547
+          ],
+          "state": "WA"
+        },
+        {
+          "agi_thousands": [
+            1355574,
+            1210081
+          ],
+          "income_per_return_term": "15480600673375/808266368",
+          "income_volume_term": "102116498006049/808266368",
+          "net_agi_thousands": 145493,
+          "net_returns": 1983,
+          "opposite_sign": false,
+          "persons": [
+            36885,
+            32180
+          ],
+          "returns": [
+            21119,
+            19136
+          ],
+          "state": "WV"
+        },
+        {
+          "agi_thousands": [
+            4367533,
+            4207005
+          ],
+          "income_per_return_term": "-6864617410408/602910971",
+          "income_volume_term": "103648709763096/602910971",
+          "net_agi_thousands": 160528,
+          "net_returns": 2202,
+          "opposite_sign": false,
+          "persons": [
+            89142,
+            83569
+          ],
+          "returns": [
+            56017,
+            53815
+          ],
+          "state": "WI"
+        },
+        {
+          "agi_thousands": [
+            1008361,
+            815045
+          ],
+          "income_per_return_term": "2894126930685/18810268",
+          "income_volume_term": "742198838003/18810268",
+          "net_agi_thousands": 193316,
+          "net_returns": 532,
+          "opposite_sign": false,
+          "persons": [
+            21892,
+            20579
+          ],
+          "returns": [
+            12536,
+            12004
+          ],
+          "state": "WY"
+        }
+      ],
+      "negative_returns_positive_agi": [
+        "MS",
+        "RI",
+        "VT"
+      ],
+      "positive_returns_negative_agi": [
+        "DC",
+        "IN",
+        "MN",
+        "ND",
+        "OR",
+        "VA",
+        "WA"
+      ],
+      "published_named_routes": 2547,
+      "states": 51,
+      "unlisted_directed_state_pairs": 3
+    }
+  }
+}

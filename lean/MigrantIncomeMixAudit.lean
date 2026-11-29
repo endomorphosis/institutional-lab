@@ -1,0 +1,4 @@
+import MigrantIncomeMix
+
+#print axioms MigrantIncomeMix.midpoint_balance
+#print axioms MigrantIncomeMix.negative_balance_dominates_volume
