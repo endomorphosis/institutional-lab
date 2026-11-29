@@ -96,8 +96,8 @@ def incoming_domain(primary):
     return eligible, raw_december, audit
 
 
-def join(eligible, raw_december, december_rows, replicates=REPLICATES):
-    """Return only aggregate moments and audit counts. Identifiers stay in memory."""
+def join(eligible, raw_december, december_rows, replicates=REPLICATES, *, on_match=None):
+    """Return aggregates; an optional observer gets immutable matched in-memory rows."""
     seen = set()
     matched = set()
     total, joint = [0] * (replicates + 1), [0] * (replicates + 1)
@@ -142,6 +142,8 @@ def join(eligible, raw_december, december_rows, replicates=REPLICATES):
             raise ValueError('primary precision above exact weight scale')
         w[0] = scaled_base.numerator
         matched.add(key)
+        if on_match is not None:
+            on_match(key, tuple(flags), tuple(w))
         active = [i for i, flag in enumerate(flags) if flag]
         pairs = len(active) * (len(active) - 1) // 2
         for j, n in enumerate(w):

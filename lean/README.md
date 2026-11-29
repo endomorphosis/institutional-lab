@@ -318,3 +318,7 @@ independence of moves.
 `MobilityMidpoint.lean` proves the exact midpoint boundaries for a middle
 prediction to have strictly smaller absolute error than both ordered
 neighbors. It does not certify a survey variance estimate or model validity.
+
+`MobilityTripleCount.lean` proves the falling-factorial identity for the
+chronological triple count of Boolean positives. It is counting only, not
+a stochastic mobility model or a statement about survey data.

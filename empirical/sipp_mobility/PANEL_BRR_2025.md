@@ -82,3 +82,6 @@ sample, then each of the 240 Census weights in file order); their columns
 are total weight, weight times unordered pair count, and eleven month
 flag masses. This permits metric replay without respondent data. Key
 joins exist only in memory.
+
+For the separate post-hoc tail shape and allocation-status audit, see
+[PANEL_TAIL_2025.md](PANEL_TAIL_2025.md).

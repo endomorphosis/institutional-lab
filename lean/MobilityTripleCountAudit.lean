@@ -1,0 +1,3 @@
+import MobilityTripleCount
+
+#print axioms MobilityTripleCount.sixTriples_fallingFactorial
