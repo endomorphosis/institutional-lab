@@ -87,6 +87,12 @@ def select(records, old_keys):
 
 def complete_histories(keyed_incoming_records):
     """Collapse preselected incoming records to the shared weighted adult domain."""
+    by_key, audit = keyed_complete_histories(keyed_incoming_records)
+    return list(by_key.values()), audit
+
+
+def keyed_complete_histories(keyed_incoming_records):
+    """Preserve in-memory keys for an exact, non-exported replicate-weight join."""
     incoming={}
     for k,r in keyed_incoming_records:
         month=integer(r['MONTHCODE'],range(1,13),'MONTHCODE')
@@ -103,14 +109,14 @@ def complete_histories(keyed_incoming_records):
         flag=None if not valid or mover in (None,0) or allocation in (None,0) else int(mover>=2)
         history[month]=(valid,age,flag,weight(r['WPFINWGT']))
     no_dec=not_adult=incomplete=0
-    rows=[]
-    for m in incoming.values():
+    rows={}
+    for key,m in incoming.items():
         dec=m.get(12)
         if dec is None:no_dec+=1;continue
         if not dec[0] or dec[1] is None or dec[1]<18:not_adult+=1;continue
         if set(m)!=set(range(1,13)) or not all(x[0] for x in m.values()) or any(m[i][2] is None for i in range(2,13)):
             incomplete+=1;continue
-        rows.append(([m[i][2] for i in range(2,13)],dec[3]))
+        rows[key]=([m[i][2] for i in range(2,13)],dec[3])
     return rows,dict(incoming_people=len(incoming),incoming_sample_units=len({k[0] for k in incoming}),
                      no_december=no_dec,outside_december_adult_domain=not_adult,incomplete_history=incomplete,
                      complete_history=len(rows))

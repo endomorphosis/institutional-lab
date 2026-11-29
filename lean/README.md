@@ -314,3 +314,7 @@ historical cases.
 the unordered positive pair count to the second factorial count moment.
 This is accounting only, not a claim about empirical move rates or the
 independence of moves.
+
+`MobilityMidpoint.lean` proves the exact midpoint boundaries for a middle
+prediction to have strictly smaller absolute error than both ordered
+neighbors. It does not certify a survey variance estimate or model validity.

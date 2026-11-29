@@ -84,3 +84,6 @@ as named in the [aggregate receipt](../../validation/sipp_panel_transport_2025/r
 Run `python3 -m empirical.sipp_mobility.panel_transport_2025 INPUT_ROOT`.
 The receipt stores the exact frozen inputs, aggregates, candidate
 distributions and errors. No respondent records or IDs are written.
+
+For the primary ranking's paired target-sample uncertainty, see
+[PANEL_BRR_2025.md](PANEL_BRR_2025.md).

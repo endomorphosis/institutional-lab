@@ -1,0 +1,3 @@
+import MobilityMidpoint
+
+#print axioms MobilityMidpoint.middle_strictly_closest
