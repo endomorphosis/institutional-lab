@@ -1,0 +1,3 @@
+import SuccessorCollectionDelay
+#print axioms SuccessorCollectionDelay.catch_up_sandwiched
+#print axioms SuccessorCollectionDelay.catch_up_difference

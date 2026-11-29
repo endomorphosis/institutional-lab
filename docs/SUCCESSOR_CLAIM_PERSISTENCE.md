@@ -60,7 +60,7 @@ when `0 ≤ p ≤ 1`. The archived histories supply clock counts, not
 financial exposure, enforceability, the relevant discount rate or a
 causal comparison of regimes. The difference between the policies is
 financial persistence, not a change in how historical successors were
-coded.
+coded. The [collection-delay comparison](SUCCESSOR_COLLECTION_DELAY.md) keeps survival fixed and instead varies when retained payments can be collected.
 
 ```sh
 python -m empirical.succession.successor_claim_persistence
