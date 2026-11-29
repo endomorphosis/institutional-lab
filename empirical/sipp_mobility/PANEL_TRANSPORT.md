@@ -80,3 +80,6 @@ The two target input downloads and their SHA256 digests are recorded in the
 report; the old primary source is pinned by the existing ingest manifest.
 No respondent records or IDs are serialized. The tracked report includes exact
 count probabilities, all lag summaries and aggregate key-audit counts.
+
+The next incoming release is checked separately in
+[PANEL_TRANSPORT_2025.md](PANEL_TRANSPORT_2025.md).

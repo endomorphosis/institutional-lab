@@ -59,19 +59,36 @@ def key_for(row):
 
 def select(records, old_keys):
     old_units={k[0] for k in old_keys}
-    incoming={}; continuing=set(); continuing_units=set()
-    for r in records:
-        k=key_for(r)
-        panel=integer(r['SPANEL'],range(2021,2025),'SPANEL')
-        wave=integer(r['SWAVE'],range(1,5),'SWAVE')
-        if panel is None or wave!=2025-panel:
-            raise ValueError('invalid target panel/wave')
-        if panel!=2024:
-            if k in old_keys: continuing.add(k)
-            if k[0] in old_units: continuing_units.add(k[0])
-            continue
-        if k in old_keys or k[0] in old_units:
-            raise ValueError('incoming panel overlaps source release identifiers')
+    continuing=set(); continuing_units=set()
+
+    def incoming_records():
+        for r in records:
+            k=key_for(r)
+            panel=integer(r['SPANEL'],range(2021,2025),'SPANEL')
+            wave=integer(r['SWAVE'],range(1,5),'SWAVE')
+            if panel is None or wave!=2025-panel:
+                raise ValueError('invalid target panel/wave')
+            if panel!=2024:
+                if k in old_keys: continuing.add(k)
+                if k[0] in old_units: continuing_units.add(k[0])
+                continue
+            if k in old_keys or k[0] in old_units:
+                raise ValueError('incoming panel overlaps source release identifiers')
+            yield k,r
+
+    rows,domain=complete_histories(incoming_records())
+    if not continuing or not continuing_units:
+        raise ValueError('no continuing-panel positive control for cross-release key stability')
+    return rows,dict(source_people=len(old_keys), source_sample_units=len(old_units),
+                     incoming_matching_people=0,incoming_matching_sample_units=0,
+                     continuing_matching_people=len(continuing),continuing_matching_sample_units=len(continuing_units),
+                     **domain)
+
+
+def complete_histories(keyed_incoming_records):
+    """Collapse preselected incoming records to the shared weighted adult domain."""
+    incoming={}
+    for k,r in keyed_incoming_records:
         month=integer(r['MONTHCODE'],range(1,13),'MONTHCODE')
         if month is None:raise ValueError('missing month')
         history=incoming.setdefault(k,{})
@@ -85,8 +102,6 @@ def select(records, old_keys):
         valid=(state in DOMESTIC and frame==1 and status in (1,2,3,4))
         flag=None if not valid or mover in (None,0) or allocation in (None,0) else int(mover>=2)
         history[month]=(valid,age,flag,weight(r['WPFINWGT']))
-    if not continuing or not continuing_units:
-        raise ValueError('no continuing-panel positive control for cross-release key stability')
     no_dec=not_adult=incomplete=0
     rows=[]
     for m in incoming.values():
@@ -96,10 +111,7 @@ def select(records, old_keys):
         if set(m)!=set(range(1,13)) or not all(x[0] for x in m.values()) or any(m[i][2] is None for i in range(2,13)):
             incomplete+=1;continue
         rows.append(([m[i][2] for i in range(2,13)],dec[3]))
-    return rows,dict(source_people=len(old_keys), source_sample_units=len(old_units),
-                     incoming_people=len(incoming),incoming_sample_units=len({k[0] for k in incoming}),
-                     incoming_matching_people=0,incoming_matching_sample_units=0,
-                     continuing_matching_people=len(continuing),continuing_matching_sample_units=len(continuing_units),
+    return rows,dict(incoming_people=len(incoming),incoming_sample_units=len({k[0] for k in incoming}),
                      no_december=no_dec,outside_december_adult_domain=not_adult,incomplete_history=incomplete,
                      complete_history=len(rows))
 

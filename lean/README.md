@@ -309,3 +309,8 @@ The `SuccessionChildLinkage` namespace of `SuccessionRetention.lean` proves a
 sharp count interval under a stated necessary measurement implication for two
 proxy flags. It does not assert that this implication holds for undocumented
 historical cases.
+
+`MobilityPairCount.lean` proves the Boolean history identity that connects
+the unordered positive pair count to the second factorial count moment.
+This is accounting only, not a claim about empirical move rates or the
+independence of moves.

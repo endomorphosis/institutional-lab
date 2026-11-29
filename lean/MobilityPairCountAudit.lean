@@ -1,0 +1,3 @@
+import MobilityPairCount
+
+#print axioms MobilityPairCount.twicePairs_add_diagonal
