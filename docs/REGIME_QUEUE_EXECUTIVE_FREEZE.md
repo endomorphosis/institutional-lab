@@ -53,7 +53,7 @@ applications start, identify the first triggering move, remove
 capacity limits, change succession rules, or validate migration
 data. It is not an empirical regime effect or a result about the
 long-term incentives of sovereign owners. Default code and empirical
-calibration inputs are unchanged.
+calibration inputs are unchanged. A [new-seed replication](REGIME_QUEUE_EXECUTIVE_REPLICATION.md) checks whether the two founder scoring effects recur.
 
 ```sh
 python -m validation.regime_queue_executive_freeze.assay

@@ -1,0 +1,3 @@
+import QueueBlockDeletion
+#print axioms QueueBlockDeletion.all_omissions_positive
+#print axioms QueueBlockDeletion.all_omissions_negative
