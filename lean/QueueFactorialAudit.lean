@@ -1,0 +1,3 @@
+import QueueFactorial
+#print axioms QueueFactorial.interaction_also_policy_difference
+#print axioms QueueFactorial.interaction_from_discordances

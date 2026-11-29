@@ -56,7 +56,7 @@ audit does not isolate the first transaction responsible for a later
 change, disable any gate, or estimate what removing a gate or changing
 succession rules would do. It does not validate historical migration
 data, estimate a causal regime effect, or settle Yarvin's thesis. No
-default engine code or calibration inputs change.
+default engine code or calibration inputs change. A [follow-up assay](REGIME_QUEUE_EXECUTIVE_FREEZE.md) holds only the executive scoring flag fixed to test those two differences.
 
 ```sh
 python -m validation.regime_queue_gate_audit.assay
