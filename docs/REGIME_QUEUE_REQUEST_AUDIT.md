@@ -62,3 +62,6 @@ event or that the simulator models real migration.
 python -m validation.regime_queue_request_audit.assay
 python -m unittest discover -s tests -p 'test_regime_queue_request_audit.py'
 ```
+
+For a separate intervention holding the queue opening fixed while reversing
+the household order, see [REGIME_QUEUE_REVERSAL.md](REGIME_QUEUE_REVERSAL.md).

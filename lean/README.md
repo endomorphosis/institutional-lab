@@ -326,3 +326,8 @@ a stochastic mobility model or a statement about survey data.
 `MobilityAgreement.lean` proves the attainable agreement-count bounds
 under arbitrary binary completions of unknown labels. This is not a
 proof about feasible linked address histories or survey uncertainty.
+
+`QueuePairing.lean` proves the crossing-count balance for a common cohort:
+baseline plus gains equals reversed plus losses. Equal totals can mask
+equal numbers of gained and lost crossing opportunities. The theorem
+does not model a queue or establish an empirical order effect.

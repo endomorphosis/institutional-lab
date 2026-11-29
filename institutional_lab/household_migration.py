@@ -374,6 +374,13 @@ class MigrationMixin:
         self._mevent('migration_committed',**result)
         return result
 
+    def _order_migration_queue(self, households):
+        """Return the default rotation of the frozen household roster."""
+        if households:
+            offset=self.tick%len(households)
+            households=households[offset:]+households[:offset]
+        return households
+
     def _migration_phase(self):
         """Fixed rotating applications over a single frozen observation snapshot."""
         if not getattr(self.mechanism_config, 'exit_enabled', False):
@@ -389,9 +396,7 @@ class MigrationMixin:
             self._migration_moved=set()
         households=[h for site in range(len(self.groups))
                     for h in self._migration_household_snapshot[site]]
-        if households:
-            offset=self.tick%len(households)
-            households=households[offset:]+households[:offset]
+        households=self._order_migration_queue(households)
         results=[]
         for household in households:
             if set(household)&self._migration_moved:
