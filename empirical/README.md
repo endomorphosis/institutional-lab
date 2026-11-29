@@ -1,6 +1,6 @@
 # Independent empirical evidence boundary
 
-This optional, standard-library-only component accepts **independently observed** data and reports unadjusted descriptive summaries. No V-Dem, Archigos or other historical dataset has been downloaded or analyzed. No causal effect, institutional superiority or political refutation is established. Unit tests generate temporary, explicitly synthetic fixtures, never historical evidence.
+This optional, standard-library-only component accepts **independently observed** data and reports unadjusted descriptive summaries. The generic analyzer does not fetch or package external data. No causal effect, institutional superiority or political refutation is established. Unit tests generate temporary, explicitly synthetic fixtures, never historical evidence.
 
 ## Run
 
@@ -65,7 +65,7 @@ Before substantive empirical estimation:
 6. Pre-register robustness and sensitivity analyses, inspect heterogeneous effects and uncertain measurements, and use independent holdouts where appropriate.
 7. Keep empirical estimates separate from simulator diagnostics and Lean proofs. Proofs certify their formal statements, not observational identification or prose interpretation.
 
-Potential sources discussed in the originating chat are V-Dem (https://www.v-dem.net/) and Archigos (https://www.rochester.edu/college/faculty/hgoemans/data.htm). These links are starting points, not a claim that a current release has been retrieved, licensed, mapped or verified here.
+For a separate source-pinned historical benchmark, see the [Archigos 4.1 effective-leader spell clocks](../docs/ARCHIGOS_SPELL_CLOCKS.md). Regenerating that report uses pandas; the generic analyzer remains standard-library-only.
 
 ## Added observed demographic check (v0.11)
 

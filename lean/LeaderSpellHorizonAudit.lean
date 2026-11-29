@@ -1,0 +1,5 @@
+import LeaderSpellHorizon
+
+#print axioms LeaderSpellHorizon.event_completion_iff
+#print axioms LeaderSpellHorizon.no_event_completion
+#print axioms LeaderSpellHorizon.completed_count_bounds
