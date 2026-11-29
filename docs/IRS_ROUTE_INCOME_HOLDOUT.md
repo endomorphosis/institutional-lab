@@ -63,3 +63,6 @@ Use the four IRS CSVs linked in [the state benchmark](IRS_STATE_INCOME_MIX.md)
 and replay the source-verified report:
 
     python3 -m empirical.irs_route_income_holdout.assay /path/to/csvs
+
+For a forecast that does not use observed holdout counts, see the
+[joint count and income benchmark](IRS_ROUTE_JOINT_HOLDOUT.md).
