@@ -56,7 +56,7 @@ evidence for or against any regime. It is a check on the measurement layer:
 future comparisons of governance mechanisms should keep the workload
 budget and review protocol matched, report which cases go unreviewed, and
 compare to full simulated ground truth before interpreting a detected-rate
-difference as an institutional effect.
+difference as an institutional effect. The [partial-identification replay](AUDIT_BUDGET_PARTIAL_IDENTIFICATION.md) compares what can be learned with and without stable case linkage.
 
 Replay with CPython 3.12:
 `python -m validation.audit_budget_censoring.assay`.
