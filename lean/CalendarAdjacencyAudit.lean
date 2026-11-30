@@ -1,0 +1,4 @@
+import CalendarAdjacency
+#print axioms CalendarAdjacency.no_pair_count
+#print axioms CalendarAdjacency.sixteenth_day_forces_pair
+#print axioms CalendarAdjacency.pair_needs_two

@@ -72,3 +72,6 @@ for or against a real-world regime. No simulator defaults changed.
 Reproduce:
 
     python3 -m validation.regime_founder_deprivation.assay
+
+The [CPS food-security adjacency audit](CPS_FSS_ADJACENCY.md) shows why a
+survey count of shortfall days is not a calibration of this streak measure.
