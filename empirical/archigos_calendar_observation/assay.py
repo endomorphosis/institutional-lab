@@ -67,8 +67,12 @@ def state_series(records):
     return states
 
 
-def replay(rows, ticks, *, after, refinement=None):
-    """Both endpoints must be observed in one continuous, date-resolution coverage block."""
+def replay(rows, ticks, *, after, refinement=None, on_covered=None):
+    """Both endpoints must be observed in one continuous, date-resolution coverage block.
+
+    Optional callback receives (left date, endpoint change, number of archive ends)
+    once per eligible interval.
+    """
     if len(ticks) < 2 or any(a >= b for a, b in zip(ticks, ticks[1:])):
         raise ValueError("expected increasing distinct snapshot dates")
     positive = [r for r in rows if r.start < r.end]
@@ -107,6 +111,8 @@ def replay(rows, ticks, *, after, refinement=None):
         changed = positive[a].person != positive[b].person
         if changed and not ended:
             raise ArithmeticError("covered endpoint change without archive end")
+        if on_covered is not None:
+            on_covered(ticks[i], changed, len(ended))
         book["endpoint_changes"] += changed
         if refinement is not None:
             lo = bisect_right(refinement, ticks[i])

@@ -3,3 +3,5 @@ import SparseOfficeSnapshots
 #print axioms SparseOfficeSnapshots.snapshot_lower_bound
 #print axioms SparseOfficeSnapshots.gap_accounting
 #print axioms SparseOfficeSnapshots.matched_calendar_refinement
+#print axioms SparseOfficeSnapshots.scaled_calibration_gain
+#print axioms SparseOfficeSnapshots.positive_calibration_gain_iff

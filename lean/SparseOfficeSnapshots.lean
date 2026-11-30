@@ -57,4 +57,35 @@ theorem matched_calendar_refinement (windows : List (Option α × List (Option �
     obtain ⟨start, tail⟩ := window
     exact Nat.add_le_add (snapshot_lower_bound start tail) ih
 
+-- q is a positive scale; p is the added forecast count at that scale.
+def scaledCalibrationGain (q p : Int) : List Int → Int
+  | [] => 0
+  | r :: rest => (q*r)*(q*r) - (q*r-p)*(q*r-p) + scaledCalibrationGain q p rest
+
+theorem scaled_calibration_gain (q p : Int) (misses : List Int) :
+    scaledCalibrationGain q p misses =
+      p * (2*q*misses.sum - (↑misses.length : Int)*p) := by
+  induction misses with
+  | nil => simp [scaledCalibrationGain]
+  | cons r rest ih =>
+    rw [show (2 : Int) = 1 + 1 by decide] at ih ⊢
+    simp only [scaledCalibrationGain, ih, List.sum_cons, List.length_cons,
+      Int.natCast_succ, Int.mul_sub, Int.sub_mul, Int.mul_add,
+      Int.add_mul, Int.one_mul, Int.mul_one]
+    simp only [Int.mul_left_comm, Int.mul_comm, Int.mul_assoc]
+    omega
+
+theorem positive_calibration_gain_iff (q p : Int) (misses : List Int) (hp : 0 < p) :
+    0 < scaledCalibrationGain q p misses ↔ (↑misses.length : Int) * p < 2*q*misses.sum := by
+  rw [scaled_calibration_gain]
+  constructor
+  · intro h
+    by_cases hn : (↑misses.length : Int) * p < 2*q*misses.sum
+    · exact hn
+    have nn : 2*q*misses.sum - (↑misses.length : Int)*p ≤ 0 := by omega
+    have := Int.mul_nonpos_of_nonneg_of_nonpos (Int.le_of_lt hp) nn
+    omega
+  · intro h
+    exact Int.mul_pos hp (Int.sub_pos_of_lt h)
+
 end SparseOfficeSnapshots

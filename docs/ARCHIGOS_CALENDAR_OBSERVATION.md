@@ -85,3 +85,6 @@ parameter, likelihood, or institutional ranking was changed.
 **Reproduce** with Python and pandas 2.2.3:
 
     python3 -m empirical.archigos_calendar_observation.assay /path/to/Archigos_4.1_stata14.dta
+
+The [out-of-time calibration check](ARCHIGOS_SNAPSHOT_CALIBRATION.md) asks
+whether frozen corrections improve interval scores and state-level totals.
