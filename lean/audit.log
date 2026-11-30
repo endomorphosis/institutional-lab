@@ -1200,3 +1200,6 @@
 'DocketReliefLedger.delivered_bounded_by_available_authorizations' depends on axioms: [propext, Quot.sound]
 'DocketReliefLedger.timely_cannot_exceed_delivered' depends on axioms: [propext, Classical.choice, Quot.sound]
 'DocketReliefLedger.extra_nonaged_pending_can_dilute_share' depends on axioms: [propext, Quot.sound]
+'RiskMassDirection.tilt_hit_delta' depends on axioms: [propext, Quot.sound]
+'RiskMassDirection.tilt_miss_delta' depends on axioms: [propext, Quot.sound]
+'RiskMassDirection.tilt_noncross_delta' depends on axioms: [propext, Quot.sound]

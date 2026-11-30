@@ -69,3 +69,7 @@ verification, not empirical human evidence or a verdict on neomonarchy.
 ```sh
 python -m validation.regime_migration_risk_set.assay
 ```
+
+
+The [joint risk-mass replay](REGIME_RISK_MASS.md) measures how fitting the
+total competing-outcome probabilities changes held-seed four-class scores.
