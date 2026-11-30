@@ -77,3 +77,7 @@ occur. This is not empirical evidence for a regime ranking.
 ```sh
 python3 -m validation.noisy_executive_accountability.assay
 ```
+
+[Asymmetric-error follow-up](ASYMMETRIC_EXECUTIVE_SIGNAL.md): the sharp
+resident-harm ranking can reverse at the same average accuracy when the
+state-specific error rates differ.

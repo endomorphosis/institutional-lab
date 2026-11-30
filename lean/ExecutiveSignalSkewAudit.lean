@@ -1,0 +1,6 @@
+import ExecutiveSignalSkew
+#print axioms ExecutiveSignalSkew.centered_private_margin
+#print axioms ExecutiveSignalSkew.separate_rate_and_placement
+#print axioms ExecutiveSignalSkew.sharp_bounds
+#print axioms ExecutiveSignalSkew.sharp_witnesses
+#print axioms ExecutiveSignalSkew.no_negative_beyond_frontier

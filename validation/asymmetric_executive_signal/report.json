@@ -1,0 +1,1009 @@
+{
+  "cases": [
+    {
+      "overall_accuracy": "3/5",
+      "sharp_loss_gap_bounds": [
+        "-274",
+        "286"
+      ],
+      "witnesses": {
+        "max": {
+          "arms": {
+            "aligned_oversight": {
+              "extract_on": [
+                "tight"
+              ],
+              "extraction_given_state": {
+                "roomy": "4/5",
+                "tight": "1"
+              },
+              "extraction_rate": "9/10",
+              "mean_departures": "210",
+              "origin_loss_per_adult": "318",
+              "oversight_resource_cost": "61/2",
+              "private_surplus": "30"
+            },
+            "ownership": {
+              "extract_on": [
+                "tight"
+              ],
+              "extraction_given_state": {
+                "roomy": "4/5",
+                "tight": "1"
+              },
+              "extraction_rate": "9/10",
+              "mean_departures": "210",
+              "origin_loss_per_adult": "318",
+              "oversight_resource_cost": "0",
+              "private_surplus": "30"
+            },
+            "swapped_oversight": {
+              "extract_on": [
+                "roomy"
+              ],
+              "extraction_given_state": {
+                "roomy": "1/5",
+                "tight": "0"
+              },
+              "extraction_rate": "1/10",
+              "mean_departures": "40",
+              "origin_loss_per_adult": "32",
+              "oversight_resource_cost": "41/2",
+              "private_surplus": "30"
+            }
+          },
+          "owner_minus_swapped_extraction": "4/5",
+          "owner_minus_swapped_loss": "286",
+          "roomy_correct": "1/5",
+          "tight_correct": "1"
+        },
+        "min": {
+          "arms": {
+            "aligned_oversight": {
+              "extract_on": [
+                "tight"
+              ],
+              "extraction_given_state": {
+                "roomy": "0",
+                "tight": "1/5"
+              },
+              "extraction_rate": "1/10",
+              "mean_departures": "10",
+              "origin_loss_per_adult": "38",
+              "oversight_resource_cost": "41/2",
+              "private_surplus": "30"
+            },
+            "ownership": {
+              "extract_on": [
+                "tight"
+              ],
+              "extraction_given_state": {
+                "roomy": "0",
+                "tight": "1/5"
+              },
+              "extraction_rate": "1/10",
+              "mean_departures": "10",
+              "origin_loss_per_adult": "38",
+              "oversight_resource_cost": "0",
+              "private_surplus": "30"
+            },
+            "swapped_oversight": {
+              "extract_on": [
+                "roomy"
+              ],
+              "extraction_given_state": {
+                "roomy": "1",
+                "tight": "4/5"
+              },
+              "extraction_rate": "9/10",
+              "mean_departures": "240",
+              "origin_loss_per_adult": "312",
+              "oversight_resource_cost": "61/2",
+              "private_surplus": "30"
+            }
+          },
+          "owner_minus_swapped_extraction": "-4/5",
+          "owner_minus_swapped_loss": "-274",
+          "roomy_correct": "1",
+          "tight_correct": "1/5"
+        },
+        "symmetric": {
+          "arms": {
+            "aligned_oversight": {
+              "extract_on": [
+                "tight"
+              ],
+              "extraction_given_state": {
+                "roomy": "2/5",
+                "tight": "3/5"
+              },
+              "extraction_rate": "1/2",
+              "mean_departures": "110",
+              "origin_loss_per_adult": "178",
+              "oversight_resource_cost": "51/2",
+              "private_surplus": "30"
+            },
+            "ownership": {
+              "extract_on": [
+                "tight"
+              ],
+              "extraction_given_state": {
+                "roomy": "2/5",
+                "tight": "3/5"
+              },
+              "extraction_rate": "1/2",
+              "mean_departures": "110",
+              "origin_loss_per_adult": "178",
+              "oversight_resource_cost": "0",
+              "private_surplus": "30"
+            },
+            "swapped_oversight": {
+              "extract_on": [
+                "roomy"
+              ],
+              "extraction_given_state": {
+                "roomy": "3/5",
+                "tight": "2/5"
+              },
+              "extraction_rate": "1/2",
+              "mean_departures": "140",
+              "origin_loss_per_adult": "172",
+              "oversight_resource_cost": "51/2",
+              "private_surplus": "30"
+            }
+          },
+          "owner_minus_swapped_extraction": "0",
+          "owner_minus_swapped_loss": "6",
+          "roomy_correct": "3/5",
+          "tight_correct": "3/5"
+        }
+      }
+    },
+    {
+      "overall_accuracy": "3/4",
+      "sharp_loss_gap_bounds": [
+        "-160",
+        "190"
+      ],
+      "witnesses": {
+        "max": {
+          "arms": {
+            "aligned_oversight": {
+              "extract_on": [
+                "tight"
+              ],
+              "extraction_given_state": {
+                "roomy": "1/2",
+                "tight": "1"
+              },
+              "extraction_rate": "3/4",
+              "mean_departures": "150",
+              "origin_loss_per_adult": "270",
+              "oversight_resource_cost": "55/2",
+              "private_surplus": "75"
+            },
+            "ownership": {
+              "extract_on": [
+                "tight"
+              ],
+              "extraction_given_state": {
+                "roomy": "1/2",
+                "tight": "1"
+              },
+              "extraction_rate": "3/4",
+              "mean_departures": "150",
+              "origin_loss_per_adult": "270",
+              "oversight_resource_cost": "0",
+              "private_surplus": "75"
+            },
+            "swapped_oversight": {
+              "extract_on": [
+                "roomy"
+              ],
+              "extraction_given_state": {
+                "roomy": "1/2",
+                "tight": "0"
+              },
+              "extraction_rate": "1/4",
+              "mean_departures": "100",
+              "origin_loss_per_adult": "80",
+              "oversight_resource_cost": "85/4",
+              "private_surplus": "75"
+            }
+          },
+          "owner_minus_swapped_extraction": "1/2",
+          "owner_minus_swapped_loss": "190",
+          "roomy_correct": "1/2",
+          "tight_correct": "1"
+        },
+        "min": {
+          "arms": {
+            "aligned_oversight": {
+              "extract_on": [
+                "tight"
+              ],
+              "extraction_given_state": {
+                "roomy": "0",
+                "tight": "1/2"
+              },
+              "extraction_rate": "1/4",
+              "mean_departures": "25",
+              "origin_loss_per_adult": "95",
+              "oversight_resource_cost": "85/4",
+              "private_surplus": "75"
+            },
+            "ownership": {
+              "extract_on": [
+                "tight"
+              ],
+              "extraction_given_state": {
+                "roomy": "0",
+                "tight": "1/2"
+              },
+              "extraction_rate": "1/4",
+              "mean_departures": "25",
+              "origin_loss_per_adult": "95",
+              "oversight_resource_cost": "0",
+              "private_surplus": "75"
+            },
+            "swapped_oversight": {
+              "extract_on": [
+                "roomy"
+              ],
+              "extraction_given_state": {
+                "roomy": "1",
+                "tight": "1/2"
+              },
+              "extraction_rate": "3/4",
+              "mean_departures": "225",
+              "origin_loss_per_adult": "255",
+              "oversight_resource_cost": "55/2",
+              "private_surplus": "75"
+            }
+          },
+          "owner_minus_swapped_extraction": "-1/2",
+          "owner_minus_swapped_loss": "-160",
+          "roomy_correct": "1",
+          "tight_correct": "1/2"
+        },
+        "symmetric": {
+          "arms": {
+            "aligned_oversight": {
+              "extract_on": [
+                "tight"
+              ],
+              "extraction_given_state": {
+                "roomy": "1/4",
+                "tight": "3/4"
+              },
+              "extraction_rate": "1/2",
+              "mean_departures": "175/2",
+              "origin_loss_per_adult": "365/2",
+              "oversight_resource_cost": "195/8",
+              "private_surplus": "75"
+            },
+            "ownership": {
+              "extract_on": [
+                "tight"
+              ],
+              "extraction_given_state": {
+                "roomy": "1/4",
+                "tight": "3/4"
+              },
+              "extraction_rate": "1/2",
+              "mean_departures": "175/2",
+              "origin_loss_per_adult": "365/2",
+              "oversight_resource_cost": "0",
+              "private_surplus": "75"
+            },
+            "swapped_oversight": {
+              "extract_on": [
+                "roomy"
+              ],
+              "extraction_given_state": {
+                "roomy": "3/4",
+                "tight": "1/4"
+              },
+              "extraction_rate": "1/2",
+              "mean_departures": "325/2",
+              "origin_loss_per_adult": "335/2",
+              "oversight_resource_cost": "195/8",
+              "private_surplus": "75"
+            }
+          },
+          "owner_minus_swapped_extraction": "0",
+          "owner_minus_swapped_loss": "15",
+          "roomy_correct": "3/4",
+          "tight_correct": "3/4"
+        }
+      }
+    },
+    {
+      "overall_accuracy": "9/10",
+      "sharp_loss_gap_bounds": [
+        "-46",
+        "94"
+      ],
+      "witnesses": {
+        "max": {
+          "arms": {
+            "aligned_oversight": {
+              "extract_on": [
+                "tight"
+              ],
+              "extraction_given_state": {
+                "roomy": "1/5",
+                "tight": "1"
+              },
+              "extraction_rate": "3/5",
+              "mean_departures": "90",
+              "origin_loss_per_adult": "222",
+              "oversight_resource_cost": "49/2",
+              "private_surplus": "120"
+            },
+            "ownership": {
+              "extract_on": [
+                "tight"
+              ],
+              "extraction_given_state": {
+                "roomy": "1/5",
+                "tight": "1"
+              },
+              "extraction_rate": "3/5",
+              "mean_departures": "90",
+              "origin_loss_per_adult": "222",
+              "oversight_resource_cost": "0",
+              "private_surplus": "120"
+            },
+            "swapped_oversight": {
+              "extract_on": [
+                "roomy"
+              ],
+              "extraction_given_state": {
+                "roomy": "4/5",
+                "tight": "0"
+              },
+              "extraction_rate": "2/5",
+              "mean_departures": "160",
+              "origin_loss_per_adult": "128",
+              "oversight_resource_cost": "22",
+              "private_surplus": "120"
+            }
+          },
+          "owner_minus_swapped_extraction": "1/5",
+          "owner_minus_swapped_loss": "94",
+          "roomy_correct": "4/5",
+          "tight_correct": "1"
+        },
+        "min": {
+          "arms": {
+            "aligned_oversight": {
+              "extract_on": [
+                "tight"
+              ],
+              "extraction_given_state": {
+                "roomy": "0",
+                "tight": "4/5"
+              },
+              "extraction_rate": "2/5",
+              "mean_departures": "40",
+              "origin_loss_per_adult": "152",
+              "oversight_resource_cost": "22",
+              "private_surplus": "120"
+            },
+            "ownership": {
+              "extract_on": [
+                "tight"
+              ],
+              "extraction_given_state": {
+                "roomy": "0",
+                "tight": "4/5"
+              },
+              "extraction_rate": "2/5",
+              "mean_departures": "40",
+              "origin_loss_per_adult": "152",
+              "oversight_resource_cost": "0",
+              "private_surplus": "120"
+            },
+            "swapped_oversight": {
+              "extract_on": [
+                "roomy"
+              ],
+              "extraction_given_state": {
+                "roomy": "1",
+                "tight": "1/5"
+              },
+              "extraction_rate": "3/5",
+              "mean_departures": "210",
+              "origin_loss_per_adult": "198",
+              "oversight_resource_cost": "49/2",
+              "private_surplus": "120"
+            }
+          },
+          "owner_minus_swapped_extraction": "-1/5",
+          "owner_minus_swapped_loss": "-46",
+          "roomy_correct": "1",
+          "tight_correct": "4/5"
+        },
+        "symmetric": {
+          "arms": {
+            "aligned_oversight": {
+              "extract_on": [
+                "tight"
+              ],
+              "extraction_given_state": {
+                "roomy": "1/10",
+                "tight": "9/10"
+              },
+              "extraction_rate": "1/2",
+              "mean_departures": "65",
+              "origin_loss_per_adult": "187",
+              "oversight_resource_cost": "93/4",
+              "private_surplus": "120"
+            },
+            "ownership": {
+              "extract_on": [
+                "tight"
+              ],
+              "extraction_given_state": {
+                "roomy": "1/10",
+                "tight": "9/10"
+              },
+              "extraction_rate": "1/2",
+              "mean_departures": "65",
+              "origin_loss_per_adult": "187",
+              "oversight_resource_cost": "0",
+              "private_surplus": "120"
+            },
+            "swapped_oversight": {
+              "extract_on": [
+                "roomy"
+              ],
+              "extraction_given_state": {
+                "roomy": "9/10",
+                "tight": "1/10"
+              },
+              "extraction_rate": "1/2",
+              "mean_departures": "185",
+              "origin_loss_per_adult": "163",
+              "oversight_resource_cost": "93/4",
+              "private_surplus": "120"
+            }
+          },
+          "owner_minus_swapped_extraction": "0",
+          "owner_minus_swapped_loss": "24",
+          "roomy_correct": "9/10",
+          "tight_correct": "9/10"
+        }
+      }
+    },
+    {
+      "overall_accuracy": "73/76",
+      "sharp_loss_gap_bounds": [
+        "0",
+        "1050/19"
+      ],
+      "witnesses": {
+        "max": {
+          "arms": {
+            "aligned_oversight": {
+              "extract_on": [
+                "tight"
+              ],
+              "extraction_given_state": {
+                "roomy": "3/38",
+                "tight": "1"
+              },
+              "extraction_rate": "41/76",
+              "mean_departures": "1250/19",
+              "origin_loss_per_adult": "3850/19",
+              "oversight_resource_cost": "885/38",
+              "private_surplus": "2625/19"
+            },
+            "ownership": {
+              "extract_on": [
+                "tight"
+              ],
+              "extraction_given_state": {
+                "roomy": "3/38",
+                "tight": "1"
+              },
+              "extraction_rate": "41/76",
+              "mean_departures": "1250/19",
+              "origin_loss_per_adult": "3850/19",
+              "oversight_resource_cost": "0",
+              "private_surplus": "2625/19"
+            },
+            "swapped_oversight": {
+              "extract_on": [
+                "roomy"
+              ],
+              "extraction_given_state": {
+                "roomy": "35/38",
+                "tight": "0"
+              },
+              "extraction_rate": "35/76",
+              "mean_departures": "3500/19",
+              "origin_loss_per_adult": "2800/19",
+              "oversight_resource_cost": "1695/76",
+              "private_surplus": "2625/19"
+            }
+          },
+          "owner_minus_swapped_extraction": "3/38",
+          "owner_minus_swapped_loss": "1050/19",
+          "roomy_correct": "35/38",
+          "tight_correct": "1"
+        },
+        "min": {
+          "arms": {
+            "aligned_oversight": {
+              "extract_on": [
+                "tight"
+              ],
+              "extraction_given_state": {
+                "roomy": "0",
+                "tight": "35/38"
+              },
+              "extraction_rate": "35/76",
+              "mean_departures": "875/19",
+              "origin_loss_per_adult": "175",
+              "oversight_resource_cost": "1695/76",
+              "private_surplus": "2625/19"
+            },
+            "ownership": {
+              "extract_on": [
+                "tight"
+              ],
+              "extraction_given_state": {
+                "roomy": "0",
+                "tight": "35/38"
+              },
+              "extraction_rate": "35/76",
+              "mean_departures": "875/19",
+              "origin_loss_per_adult": "175",
+              "oversight_resource_cost": "0",
+              "private_surplus": "2625/19"
+            },
+            "swapped_oversight": {
+              "extract_on": [
+                "roomy"
+              ],
+              "extraction_given_state": {
+                "roomy": "1",
+                "tight": "3/38"
+              },
+              "extraction_rate": "41/76",
+              "mean_departures": "3875/19",
+              "origin_loss_per_adult": "175",
+              "oversight_resource_cost": "885/38",
+              "private_surplus": "2625/19"
+            }
+          },
+          "owner_minus_swapped_extraction": "-3/38",
+          "owner_minus_swapped_loss": "0",
+          "roomy_correct": "1",
+          "tight_correct": "35/38"
+        },
+        "symmetric": {
+          "arms": {
+            "aligned_oversight": {
+              "extract_on": [
+                "tight"
+              ],
+              "extraction_given_state": {
+                "roomy": "3/76",
+                "tight": "73/76"
+              },
+              "extraction_rate": "1/2",
+              "mean_departures": "2125/38",
+              "origin_loss_per_adult": "7175/38",
+              "oversight_resource_cost": "3465/152",
+              "private_surplus": "2625/19"
+            },
+            "ownership": {
+              "extract_on": [
+                "tight"
+              ],
+              "extraction_given_state": {
+                "roomy": "3/76",
+                "tight": "73/76"
+              },
+              "extraction_rate": "1/2",
+              "mean_departures": "2125/38",
+              "origin_loss_per_adult": "7175/38",
+              "oversight_resource_cost": "0",
+              "private_surplus": "2625/19"
+            },
+            "swapped_oversight": {
+              "extract_on": [
+                "roomy"
+              ],
+              "extraction_given_state": {
+                "roomy": "73/76",
+                "tight": "3/76"
+              },
+              "extraction_rate": "1/2",
+              "mean_departures": "7375/38",
+              "origin_loss_per_adult": "6125/38",
+              "oversight_resource_cost": "3465/152",
+              "private_surplus": "2625/19"
+            }
+          },
+          "owner_minus_swapped_extraction": "0",
+          "owner_minus_swapped_loss": "525/19",
+          "roomy_correct": "73/76",
+          "tight_correct": "73/76"
+        }
+      }
+    },
+    {
+      "overall_accuracy": "39/40",
+      "sharp_loss_gap_bounds": [
+        "11",
+        "46"
+      ],
+      "witnesses": {
+        "max": {
+          "arms": {
+            "aligned_oversight": {
+              "extract_on": [
+                "tight"
+              ],
+              "extraction_given_state": {
+                "roomy": "1/20",
+                "tight": "1"
+              },
+              "extraction_rate": "21/40",
+              "mean_departures": "60",
+              "origin_loss_per_adult": "198",
+              "oversight_resource_cost": "23",
+              "private_surplus": "285/2"
+            },
+            "ownership": {
+              "extract_on": [
+                "tight"
+              ],
+              "extraction_given_state": {
+                "roomy": "1/20",
+                "tight": "1"
+              },
+              "extraction_rate": "21/40",
+              "mean_departures": "60",
+              "origin_loss_per_adult": "198",
+              "oversight_resource_cost": "0",
+              "private_surplus": "285/2"
+            },
+            "swapped_oversight": {
+              "extract_on": [
+                "roomy"
+              ],
+              "extraction_given_state": {
+                "roomy": "19/20",
+                "tight": "0"
+              },
+              "extraction_rate": "19/40",
+              "mean_departures": "190",
+              "origin_loss_per_adult": "152",
+              "oversight_resource_cost": "179/8",
+              "private_surplus": "285/2"
+            }
+          },
+          "owner_minus_swapped_extraction": "1/20",
+          "owner_minus_swapped_loss": "46",
+          "roomy_correct": "19/20",
+          "tight_correct": "1"
+        },
+        "min": {
+          "arms": {
+            "aligned_oversight": {
+              "extract_on": [
+                "tight"
+              ],
+              "extraction_given_state": {
+                "roomy": "0",
+                "tight": "19/20"
+              },
+              "extraction_rate": "19/40",
+              "mean_departures": "95/2",
+              "origin_loss_per_adult": "361/2",
+              "oversight_resource_cost": "179/8",
+              "private_surplus": "285/2"
+            },
+            "ownership": {
+              "extract_on": [
+                "tight"
+              ],
+              "extraction_given_state": {
+                "roomy": "0",
+                "tight": "19/20"
+              },
+              "extraction_rate": "19/40",
+              "mean_departures": "95/2",
+              "origin_loss_per_adult": "361/2",
+              "oversight_resource_cost": "0",
+              "private_surplus": "285/2"
+            },
+            "swapped_oversight": {
+              "extract_on": [
+                "roomy"
+              ],
+              "extraction_given_state": {
+                "roomy": "1",
+                "tight": "1/20"
+              },
+              "extraction_rate": "21/40",
+              "mean_departures": "405/2",
+              "origin_loss_per_adult": "339/2",
+              "oversight_resource_cost": "23",
+              "private_surplus": "285/2"
+            }
+          },
+          "owner_minus_swapped_extraction": "-1/20",
+          "owner_minus_swapped_loss": "11",
+          "roomy_correct": "1",
+          "tight_correct": "19/20"
+        },
+        "symmetric": {
+          "arms": {
+            "aligned_oversight": {
+              "extract_on": [
+                "tight"
+              ],
+              "extraction_given_state": {
+                "roomy": "1/40",
+                "tight": "39/40"
+              },
+              "extraction_rate": "1/2",
+              "mean_departures": "215/4",
+              "origin_loss_per_adult": "757/4",
+              "oversight_resource_cost": "363/16",
+              "private_surplus": "285/2"
+            },
+            "ownership": {
+              "extract_on": [
+                "tight"
+              ],
+              "extraction_given_state": {
+                "roomy": "1/40",
+                "tight": "39/40"
+              },
+              "extraction_rate": "1/2",
+              "mean_departures": "215/4",
+              "origin_loss_per_adult": "757/4",
+              "oversight_resource_cost": "0",
+              "private_surplus": "285/2"
+            },
+            "swapped_oversight": {
+              "extract_on": [
+                "roomy"
+              ],
+              "extraction_given_state": {
+                "roomy": "39/40",
+                "tight": "1/40"
+              },
+              "extraction_rate": "1/2",
+              "mean_departures": "785/4",
+              "origin_loss_per_adult": "643/4",
+              "oversight_resource_cost": "363/16",
+              "private_surplus": "285/2"
+            }
+          },
+          "owner_minus_swapped_extraction": "0",
+          "owner_minus_swapped_loss": "57/2",
+          "roomy_correct": "39/40",
+          "tight_correct": "39/40"
+        }
+      }
+    },
+    {
+      "overall_accuracy": "1",
+      "sharp_loss_gap_bounds": [
+        "30",
+        "30"
+      ],
+      "witnesses": {
+        "max": {
+          "arms": {
+            "aligned_oversight": {
+              "extract_on": [
+                "tight"
+              ],
+              "extraction_given_state": {
+                "roomy": "0",
+                "tight": "1"
+              },
+              "extraction_rate": "1/2",
+              "mean_departures": "50",
+              "origin_loss_per_adult": "190",
+              "oversight_resource_cost": "45/2",
+              "private_surplus": "150"
+            },
+            "ownership": {
+              "extract_on": [
+                "tight"
+              ],
+              "extraction_given_state": {
+                "roomy": "0",
+                "tight": "1"
+              },
+              "extraction_rate": "1/2",
+              "mean_departures": "50",
+              "origin_loss_per_adult": "190",
+              "oversight_resource_cost": "0",
+              "private_surplus": "150"
+            },
+            "swapped_oversight": {
+              "extract_on": [
+                "roomy"
+              ],
+              "extraction_given_state": {
+                "roomy": "1",
+                "tight": "0"
+              },
+              "extraction_rate": "1/2",
+              "mean_departures": "200",
+              "origin_loss_per_adult": "160",
+              "oversight_resource_cost": "45/2",
+              "private_surplus": "150"
+            }
+          },
+          "owner_minus_swapped_extraction": "0",
+          "owner_minus_swapped_loss": "30",
+          "roomy_correct": "1",
+          "tight_correct": "1"
+        },
+        "min": {
+          "arms": {
+            "aligned_oversight": {
+              "extract_on": [
+                "tight"
+              ],
+              "extraction_given_state": {
+                "roomy": "0",
+                "tight": "1"
+              },
+              "extraction_rate": "1/2",
+              "mean_departures": "50",
+              "origin_loss_per_adult": "190",
+              "oversight_resource_cost": "45/2",
+              "private_surplus": "150"
+            },
+            "ownership": {
+              "extract_on": [
+                "tight"
+              ],
+              "extraction_given_state": {
+                "roomy": "0",
+                "tight": "1"
+              },
+              "extraction_rate": "1/2",
+              "mean_departures": "50",
+              "origin_loss_per_adult": "190",
+              "oversight_resource_cost": "0",
+              "private_surplus": "150"
+            },
+            "swapped_oversight": {
+              "extract_on": [
+                "roomy"
+              ],
+              "extraction_given_state": {
+                "roomy": "1",
+                "tight": "0"
+              },
+              "extraction_rate": "1/2",
+              "mean_departures": "200",
+              "origin_loss_per_adult": "160",
+              "oversight_resource_cost": "45/2",
+              "private_surplus": "150"
+            }
+          },
+          "owner_minus_swapped_extraction": "0",
+          "owner_minus_swapped_loss": "30",
+          "roomy_correct": "1",
+          "tight_correct": "1"
+        },
+        "symmetric": {
+          "arms": {
+            "aligned_oversight": {
+              "extract_on": [
+                "tight"
+              ],
+              "extraction_given_state": {
+                "roomy": "0",
+                "tight": "1"
+              },
+              "extraction_rate": "1/2",
+              "mean_departures": "50",
+              "origin_loss_per_adult": "190",
+              "oversight_resource_cost": "45/2",
+              "private_surplus": "150"
+            },
+            "ownership": {
+              "extract_on": [
+                "tight"
+              ],
+              "extraction_given_state": {
+                "roomy": "0",
+                "tight": "1"
+              },
+              "extraction_rate": "1/2",
+              "mean_departures": "50",
+              "origin_loss_per_adult": "190",
+              "oversight_resource_cost": "0",
+              "private_surplus": "150"
+            },
+            "swapped_oversight": {
+              "extract_on": [
+                "roomy"
+              ],
+              "extraction_given_state": {
+                "roomy": "1",
+                "tight": "0"
+              },
+              "extraction_rate": "1/2",
+              "mean_departures": "200",
+              "origin_loss_per_adult": "160",
+              "oversight_resource_cost": "45/2",
+              "private_surplus": "150"
+            }
+          },
+          "owner_minus_swapped_extraction": "0",
+          "owner_minus_swapped_loss": "30",
+          "roomy_correct": "1",
+          "tight_correct": "1"
+        }
+      }
+    }
+  ],
+  "gain": 500,
+  "prior_tight_probability": "1/2",
+  "reversal_possible_below": "73/76",
+  "schema": "institutional-lab/asymmetric-executive-signal/v1",
+  "scope": "Conditional matched mechanism; synthetic classifier, no new evidence or regime ranking.",
+  "worlds": {
+    "roomy": {
+      "capacity_denied_if_extraction": [
+        "280",
+        "295"
+      ],
+      "departures_if_extraction": "400",
+      "destination_masses_if_extraction": {
+        "b": "200",
+        "c": "200"
+      },
+      "liquidity_excluded_if_extraction": [
+        "305",
+        "320"
+      ],
+      "mass": 1000,
+      "owner_loss_if_extraction": "800",
+      "resident_loss_if_extraction": "320000",
+      "survey_capacity_share_bounds": [
+        "17/25",
+        "139/200"
+      ]
+    },
+    "tight": {
+      "capacity_denied_if_extraction": [
+        "580",
+        "595"
+      ],
+      "departures_if_extraction": "100",
+      "destination_masses_if_extraction": {
+        "b": "50",
+        "c": "50"
+      },
+      "liquidity_excluded_if_extraction": [
+        "305",
+        "320"
+      ],
+      "mass": 1000,
+      "owner_loss_if_extraction": "200",
+      "resident_loss_if_extraction": "380000",
+      "survey_capacity_share_bounds": [
+        "17/25",
+        "139/200"
+      ]
+    }
+  }
+}
