@@ -1,0 +1,6 @@
+import IssuedPaymentDeadline
+
+#print axioms IssuedPaymentDeadline.tail_bounds
+#print axioms IssuedPaymentDeadline.tail_every_integer_attainable
+#print axioms IssuedPaymentDeadline.disjoint_intervals_imply_increase
+#print axioms IssuedPaymentDeadline.difference_interval

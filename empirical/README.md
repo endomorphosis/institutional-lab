@@ -110,3 +110,7 @@ exit probabilities, and owner incentives.
   demonstration that the aggregate shares do not identify fixed-horizon risk.
 
 [Provisional ballot adjudication](../docs/EAVS_PROVISIONAL_BALLOTS.md) uses official EAC margins to bound the counted share for reported reasons, retaining local reporting and outcome-definition limits.
+
+[Issued unemployment payment timing](../docs/UI_ISSUED_PAYMENT_LAPSE.md)
+retains official state UI delay histograms and sharp post-deadline shares
+conditional on issuance, not on applying or becoming unemployed.
