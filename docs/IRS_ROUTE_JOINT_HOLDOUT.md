@@ -75,3 +75,6 @@ elasticities, and not a forecast for suppressed/new routes. A simulator that
 generates both counts and filing-unit income should beat both frozen baselines
 on independent later data before any structural interpretation. It should
 also test support changes explicitly.
+
+See the [endpoint holdout](IRS_ENDPOINT_HOLDOUT.md) for the state net test
+against all published domestic totals, without selecting common routes.
