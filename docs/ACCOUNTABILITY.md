@@ -119,3 +119,8 @@ coercion, succession, and exit. A regime can retain power despite low resident
 welfare. Conversely, effective accountability can exist under different succession
 rules. These mechanisms must be measured separately from welfare and demographic
 fitness rather than hidden in a single “regime reward.”
+
+The [ballot voice discipline exercise](BALLOT_VOICE_DISCIPLINE.md) models
+removal as a strict-majority decision conditional on which votes count.
+It isolates the removal-probability difference between diversion and
+compliance rather than treating all removal risk as a sanction.

@@ -1,0 +1,6 @@
+import BallotVoiceDiscipline
+
+#print axioms BallotVoiceDiscipline.margin_mono
+#print axioms BallotVoiceDiscipline.removal_at_all_voices
+#print axioms BallotVoiceDiscipline.advantage_bounds
+#print axioms BallotVoiceDiscipline.equal_removal_cancels
