@@ -1,0 +1,6 @@
+import DeprivationWeightRobustness
+
+#print axioms DeprivationWeightRobustness.blend_bounds
+#print axioms DeprivationWeightRobustness.square_bounds
+#print axioms DeprivationWeightRobustness.corner_zero
+#print axioms DeprivationWeightRobustness.corner_full

@@ -75,3 +75,7 @@ Reproduce:
 
 The [CPS food-security adjacency audit](CPS_FSS_ADJACENCY.md) shows why a
 survey count of shortfall days is not a calibration of this streak measure.
+
+The [ecology and endpoint weighting assay](REGIME_DEPRIVATION_ROBUSTNESS.md)
+reuses these paired matrices to bound separate neo-monarchy-origin contrasts
+against resident vote and hereditary rule across explicitly varied weights.
