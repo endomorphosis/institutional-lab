@@ -86,3 +86,7 @@ The [state-code concentration audit](ARCHIGOS_POLITY_CONCENTRATION.md) checks wh
 
 The [competing-risk benchmark](ARCHIGOS_COMPETING_RISKS.md) distinguishes
 four departure types and continued office, using a paired multiclass score.
+
+The [calendar observation replay](ARCHIGOS_CALENDAR_OBSERVATION.md) measures
+how many archived ends disappear when only sparse incumbent snapshots are
+compared and isolates cadence on common coverage.

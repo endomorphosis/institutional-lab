@@ -43,4 +43,18 @@ theorem snapshot_lower_bound (start : Option α) (tail : List (Option α)) :
 theorem gap_accounting (truthA truthB sparseA sparseB : Int) :
     (truthA - truthB) - (sparseA - sparseB) = (truthA - sparseA) - (truthB - sparseB) := by omega
 
+def calendarCounts : List (Option α × List (Option α)) → Nat × Nat
+  | [] => (0, 0)
+  | (start, tail) :: rest =>
+    let counts := calendarCounts rest
+    (endHere start (finish start tail) + counts.1, endCount start tail + counts.2)
+
+theorem matched_calendar_refinement (windows : List (Option α × List (Option α))) :
+    (calendarCounts windows).1 ≤ (calendarCounts windows).2 := by
+  induction windows with
+  | nil => simp [calendarCounts]
+  | cons window rest ih =>
+    obtain ⟨start, tail⟩ := window
+    exact Nat.add_le_add (snapshot_lower_bound start tail) ih
+
 end SparseOfficeSnapshots
