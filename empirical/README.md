@@ -118,3 +118,7 @@ conditional on issuance, not on applying or becoming unemployed.
 [Quarter-end reserves](../docs/QTAX_QUARTER_END_RESERVES.md) replay official
 state tax collections under stipulated quarterly obligations. The resulting
 cash requirements are model outputs, not observed state balances.
+
+[California funded cash](../docs/CA_FUNDED_CASH.md) reconciles reported
+month-end General Fund cash, cash flows and temporary debt. Its fixed-flow
+loan omission is a separate model replay, not a default estimate.

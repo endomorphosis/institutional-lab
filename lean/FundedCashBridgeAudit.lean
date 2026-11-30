@@ -1,0 +1,6 @@
+import FundedCashBridge
+
+#print axioms FundedCashBridge.signed_rollforward
+#print axioms FundedCashBridge.borrowing_cancels_in_cash_less_debt
+#print axioms FundedCashBridge.endpoint_gap_eq_debt_when_cash_zero
+#print axioms FundedCashBridge.endpoint_gap_le_debt
