@@ -1,0 +1,4 @@
+import SparseOfficeSnapshots
+#print axioms SparseOfficeSnapshots.occupied_unchanged_if_zero
+#print axioms SparseOfficeSnapshots.snapshot_lower_bound
+#print axioms SparseOfficeSnapshots.gap_accounting

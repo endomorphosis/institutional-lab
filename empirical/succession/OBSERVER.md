@@ -12,3 +12,7 @@ Reproduce: `python3 -m validation.succession_observer.independent_review`. The [
 
 The [death-vacancy policy assay](VACANCY_POLICY.md) changes the choice within
 the eligible pool while leaving the incumbent's recorded end fixed.
+
+The [snapshot coarsening audit](../../docs/SUCCESSION_SNAPSHOT_COARSENING.md)
+replays complete traces under sparse observation and checks the paired
+turnover contrasts without changing the underlying worlds.
