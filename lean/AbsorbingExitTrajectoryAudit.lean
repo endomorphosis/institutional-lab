@@ -1,0 +1,5 @@
+import AbsorbingExitTrajectory
+#print axioms AbsorbingExitTrajectory.recover_late
+#print axioms AbsorbingExitTrajectory.cause_monotone
+#print axioms AbsorbingExitTrajectory.determined_by_margins
+#print axioms AbsorbingExitTrajectory.paired_within_outer

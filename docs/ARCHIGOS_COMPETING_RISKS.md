@@ -71,3 +71,7 @@ the censoring interpretation.
 ```sh
 python3 -m empirical.archigos_competing_risks.assay /path/to/Archigos_4.1_stata14.dta
 ```
+
+The [joint trajectory benchmark](ARCHIGOS_JOINT_TRAJECTORIES.md) enforces
+that the same leadership spell cannot exit twice, and checks whether
+coherent trajectories narrow the two-horizon score bounds.
