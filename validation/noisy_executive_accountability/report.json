@@ -1,0 +1,2372 @@
+{
+  "cases": [
+    {
+      "accuracy": "1/2",
+      "arms": {
+        "ownership": {
+          "conditional_cost_if_extract": {
+            "roomy": "800",
+            "tight": "200"
+          },
+          "optimal_pure_policies": [
+            {
+              "extract_on": [],
+              "extraction_by_true_state": {
+                "roomy": "0",
+                "tight": "0"
+              },
+              "extraction_rate": "0",
+              "mean_departures": "0",
+              "oversight_cost": "0",
+              "private_surplus": "0",
+              "resident_loss_per_origin_adult": "0"
+            }
+          ],
+          "optimal_ranges": {
+            "extraction_rate": [
+              "0",
+              "0"
+            ],
+            "mean_departures": [
+              "0",
+              "0"
+            ],
+            "oversight_cost": [
+              "0",
+              "0"
+            ],
+            "resident_loss_per_origin_adult": [
+              "0",
+              "0"
+            ]
+          },
+          "posterior_cost_if_extract": {
+            "roomy": "500",
+            "tight": "500"
+          },
+          "private_optimum": "0"
+        },
+        "state_aligned_oversight": {
+          "conditional_cost_if_extract": {
+            "roomy": "800",
+            "tight": "200"
+          },
+          "optimal_pure_policies": [
+            {
+              "extract_on": [],
+              "extraction_by_true_state": {
+                "roomy": "0",
+                "tight": "0"
+              },
+              "extraction_rate": "0",
+              "mean_departures": "0",
+              "oversight_cost": "20",
+              "private_surplus": "0",
+              "resident_loss_per_origin_adult": "0"
+            }
+          ],
+          "optimal_ranges": {
+            "extraction_rate": [
+              "0",
+              "0"
+            ],
+            "mean_departures": [
+              "0",
+              "0"
+            ],
+            "oversight_cost": [
+              "20",
+              "20"
+            ],
+            "resident_loss_per_origin_adult": [
+              "0",
+              "0"
+            ]
+          },
+          "posterior_cost_if_extract": {
+            "roomy": "500",
+            "tight": "500"
+          },
+          "private_optimum": "0"
+        },
+        "state_swapped_oversight": {
+          "conditional_cost_if_extract": {
+            "roomy": "200",
+            "tight": "800"
+          },
+          "optimal_pure_policies": [
+            {
+              "extract_on": [],
+              "extraction_by_true_state": {
+                "roomy": "0",
+                "tight": "0"
+              },
+              "extraction_rate": "0",
+              "mean_departures": "0",
+              "oversight_cost": "20",
+              "private_surplus": "0",
+              "resident_loss_per_origin_adult": "0"
+            }
+          ],
+          "optimal_ranges": {
+            "extraction_rate": [
+              "0",
+              "0"
+            ],
+            "mean_departures": [
+              "0",
+              "0"
+            ],
+            "oversight_cost": [
+              "20",
+              "20"
+            ],
+            "resident_loss_per_origin_adult": [
+              "0",
+              "0"
+            ]
+          },
+          "posterior_cost_if_extract": {
+            "roomy": "500",
+            "tight": "500"
+          },
+          "private_optimum": "0"
+        }
+      },
+      "gain": 450
+    },
+    {
+      "accuracy": "7/12",
+      "arms": {
+        "ownership": {
+          "conditional_cost_if_extract": {
+            "roomy": "800",
+            "tight": "200"
+          },
+          "optimal_pure_policies": [
+            {
+              "extract_on": [],
+              "extraction_by_true_state": {
+                "roomy": "0",
+                "tight": "0"
+              },
+              "extraction_rate": "0",
+              "mean_departures": "0",
+              "oversight_cost": "0",
+              "private_surplus": "0",
+              "resident_loss_per_origin_adult": "0"
+            },
+            {
+              "extract_on": [
+                "tight"
+              ],
+              "extraction_by_true_state": {
+                "roomy": "5/12",
+                "tight": "7/12"
+              },
+              "extraction_rate": "1/2",
+              "mean_departures": "225/2",
+              "oversight_cost": "0",
+              "private_surplus": "0",
+              "resident_loss_per_origin_adult": "355/2"
+            }
+          ],
+          "optimal_ranges": {
+            "extraction_rate": [
+              "0",
+              "1/2"
+            ],
+            "mean_departures": [
+              "0",
+              "225/2"
+            ],
+            "oversight_cost": [
+              "0",
+              "0"
+            ],
+            "resident_loss_per_origin_adult": [
+              "0",
+              "355/2"
+            ]
+          },
+          "posterior_cost_if_extract": {
+            "roomy": "550",
+            "tight": "450"
+          },
+          "private_optimum": "0"
+        },
+        "state_aligned_oversight": {
+          "conditional_cost_if_extract": {
+            "roomy": "800",
+            "tight": "200"
+          },
+          "optimal_pure_policies": [
+            {
+              "extract_on": [],
+              "extraction_by_true_state": {
+                "roomy": "0",
+                "tight": "0"
+              },
+              "extraction_rate": "0",
+              "mean_departures": "0",
+              "oversight_cost": "20",
+              "private_surplus": "0",
+              "resident_loss_per_origin_adult": "0"
+            },
+            {
+              "extract_on": [
+                "tight"
+              ],
+              "extraction_by_true_state": {
+                "roomy": "5/12",
+                "tight": "7/12"
+              },
+              "extraction_rate": "1/2",
+              "mean_departures": "225/2",
+              "oversight_cost": "205/8",
+              "private_surplus": "0",
+              "resident_loss_per_origin_adult": "355/2"
+            }
+          ],
+          "optimal_ranges": {
+            "extraction_rate": [
+              "0",
+              "1/2"
+            ],
+            "mean_departures": [
+              "0",
+              "225/2"
+            ],
+            "oversight_cost": [
+              "20",
+              "205/8"
+            ],
+            "resident_loss_per_origin_adult": [
+              "0",
+              "355/2"
+            ]
+          },
+          "posterior_cost_if_extract": {
+            "roomy": "550",
+            "tight": "450"
+          },
+          "private_optimum": "0"
+        },
+        "state_swapped_oversight": {
+          "conditional_cost_if_extract": {
+            "roomy": "200",
+            "tight": "800"
+          },
+          "optimal_pure_policies": [
+            {
+              "extract_on": [],
+              "extraction_by_true_state": {
+                "roomy": "0",
+                "tight": "0"
+              },
+              "extraction_rate": "0",
+              "mean_departures": "0",
+              "oversight_cost": "20",
+              "private_surplus": "0",
+              "resident_loss_per_origin_adult": "0"
+            },
+            {
+              "extract_on": [
+                "roomy"
+              ],
+              "extraction_by_true_state": {
+                "roomy": "7/12",
+                "tight": "5/12"
+              },
+              "extraction_rate": "1/2",
+              "mean_departures": "275/2",
+              "oversight_cost": "205/8",
+              "private_surplus": "0",
+              "resident_loss_per_origin_adult": "345/2"
+            }
+          ],
+          "optimal_ranges": {
+            "extraction_rate": [
+              "0",
+              "1/2"
+            ],
+            "mean_departures": [
+              "0",
+              "275/2"
+            ],
+            "oversight_cost": [
+              "20",
+              "205/8"
+            ],
+            "resident_loss_per_origin_adult": [
+              "0",
+              "345/2"
+            ]
+          },
+          "posterior_cost_if_extract": {
+            "roomy": "450",
+            "tight": "550"
+          },
+          "private_optimum": "0"
+        }
+      },
+      "gain": 450
+    },
+    {
+      "accuracy": "3/5",
+      "arms": {
+        "ownership": {
+          "conditional_cost_if_extract": {
+            "roomy": "800",
+            "tight": "200"
+          },
+          "optimal_pure_policies": [
+            {
+              "extract_on": [
+                "tight"
+              ],
+              "extraction_by_true_state": {
+                "roomy": "2/5",
+                "tight": "3/5"
+              },
+              "extraction_rate": "1/2",
+              "mean_departures": "110",
+              "oversight_cost": "0",
+              "private_surplus": "5",
+              "resident_loss_per_origin_adult": "178"
+            }
+          ],
+          "optimal_ranges": {
+            "extraction_rate": [
+              "1/2",
+              "1/2"
+            ],
+            "mean_departures": [
+              "110",
+              "110"
+            ],
+            "oversight_cost": [
+              "0",
+              "0"
+            ],
+            "resident_loss_per_origin_adult": [
+              "178",
+              "178"
+            ]
+          },
+          "posterior_cost_if_extract": {
+            "roomy": "560",
+            "tight": "440"
+          },
+          "private_optimum": "5"
+        },
+        "state_aligned_oversight": {
+          "conditional_cost_if_extract": {
+            "roomy": "800",
+            "tight": "200"
+          },
+          "optimal_pure_policies": [
+            {
+              "extract_on": [
+                "tight"
+              ],
+              "extraction_by_true_state": {
+                "roomy": "2/5",
+                "tight": "3/5"
+              },
+              "extraction_rate": "1/2",
+              "mean_departures": "110",
+              "oversight_cost": "51/2",
+              "private_surplus": "5",
+              "resident_loss_per_origin_adult": "178"
+            }
+          ],
+          "optimal_ranges": {
+            "extraction_rate": [
+              "1/2",
+              "1/2"
+            ],
+            "mean_departures": [
+              "110",
+              "110"
+            ],
+            "oversight_cost": [
+              "51/2",
+              "51/2"
+            ],
+            "resident_loss_per_origin_adult": [
+              "178",
+              "178"
+            ]
+          },
+          "posterior_cost_if_extract": {
+            "roomy": "560",
+            "tight": "440"
+          },
+          "private_optimum": "5"
+        },
+        "state_swapped_oversight": {
+          "conditional_cost_if_extract": {
+            "roomy": "200",
+            "tight": "800"
+          },
+          "optimal_pure_policies": [
+            {
+              "extract_on": [
+                "roomy"
+              ],
+              "extraction_by_true_state": {
+                "roomy": "3/5",
+                "tight": "2/5"
+              },
+              "extraction_rate": "1/2",
+              "mean_departures": "140",
+              "oversight_cost": "51/2",
+              "private_surplus": "5",
+              "resident_loss_per_origin_adult": "172"
+            }
+          ],
+          "optimal_ranges": {
+            "extraction_rate": [
+              "1/2",
+              "1/2"
+            ],
+            "mean_departures": [
+              "140",
+              "140"
+            ],
+            "oversight_cost": [
+              "51/2",
+              "51/2"
+            ],
+            "resident_loss_per_origin_adult": [
+              "172",
+              "172"
+            ]
+          },
+          "posterior_cost_if_extract": {
+            "roomy": "440",
+            "tight": "560"
+          },
+          "private_optimum": "5"
+        }
+      },
+      "gain": 450
+    },
+    {
+      "accuracy": "3/4",
+      "arms": {
+        "ownership": {
+          "conditional_cost_if_extract": {
+            "roomy": "800",
+            "tight": "200"
+          },
+          "optimal_pure_policies": [
+            {
+              "extract_on": [
+                "tight"
+              ],
+              "extraction_by_true_state": {
+                "roomy": "1/4",
+                "tight": "3/4"
+              },
+              "extraction_rate": "1/2",
+              "mean_departures": "175/2",
+              "oversight_cost": "0",
+              "private_surplus": "50",
+              "resident_loss_per_origin_adult": "365/2"
+            }
+          ],
+          "optimal_ranges": {
+            "extraction_rate": [
+              "1/2",
+              "1/2"
+            ],
+            "mean_departures": [
+              "175/2",
+              "175/2"
+            ],
+            "oversight_cost": [
+              "0",
+              "0"
+            ],
+            "resident_loss_per_origin_adult": [
+              "365/2",
+              "365/2"
+            ]
+          },
+          "posterior_cost_if_extract": {
+            "roomy": "650",
+            "tight": "350"
+          },
+          "private_optimum": "50"
+        },
+        "state_aligned_oversight": {
+          "conditional_cost_if_extract": {
+            "roomy": "800",
+            "tight": "200"
+          },
+          "optimal_pure_policies": [
+            {
+              "extract_on": [
+                "tight"
+              ],
+              "extraction_by_true_state": {
+                "roomy": "1/4",
+                "tight": "3/4"
+              },
+              "extraction_rate": "1/2",
+              "mean_departures": "175/2",
+              "oversight_cost": "195/8",
+              "private_surplus": "50",
+              "resident_loss_per_origin_adult": "365/2"
+            }
+          ],
+          "optimal_ranges": {
+            "extraction_rate": [
+              "1/2",
+              "1/2"
+            ],
+            "mean_departures": [
+              "175/2",
+              "175/2"
+            ],
+            "oversight_cost": [
+              "195/8",
+              "195/8"
+            ],
+            "resident_loss_per_origin_adult": [
+              "365/2",
+              "365/2"
+            ]
+          },
+          "posterior_cost_if_extract": {
+            "roomy": "650",
+            "tight": "350"
+          },
+          "private_optimum": "50"
+        },
+        "state_swapped_oversight": {
+          "conditional_cost_if_extract": {
+            "roomy": "200",
+            "tight": "800"
+          },
+          "optimal_pure_policies": [
+            {
+              "extract_on": [
+                "roomy"
+              ],
+              "extraction_by_true_state": {
+                "roomy": "3/4",
+                "tight": "1/4"
+              },
+              "extraction_rate": "1/2",
+              "mean_departures": "325/2",
+              "oversight_cost": "195/8",
+              "private_surplus": "50",
+              "resident_loss_per_origin_adult": "335/2"
+            }
+          ],
+          "optimal_ranges": {
+            "extraction_rate": [
+              "1/2",
+              "1/2"
+            ],
+            "mean_departures": [
+              "325/2",
+              "325/2"
+            ],
+            "oversight_cost": [
+              "195/8",
+              "195/8"
+            ],
+            "resident_loss_per_origin_adult": [
+              "335/2",
+              "335/2"
+            ]
+          },
+          "posterior_cost_if_extract": {
+            "roomy": "350",
+            "tight": "650"
+          },
+          "private_optimum": "50"
+        }
+      },
+      "gain": 450
+    },
+    {
+      "accuracy": "1",
+      "arms": {
+        "ownership": {
+          "conditional_cost_if_extract": {
+            "roomy": "800",
+            "tight": "200"
+          },
+          "optimal_pure_policies": [
+            {
+              "extract_on": [
+                "tight"
+              ],
+              "extraction_by_true_state": {
+                "roomy": "0",
+                "tight": "1"
+              },
+              "extraction_rate": "1/2",
+              "mean_departures": "50",
+              "oversight_cost": "0",
+              "private_surplus": "125",
+              "resident_loss_per_origin_adult": "190"
+            }
+          ],
+          "optimal_ranges": {
+            "extraction_rate": [
+              "1/2",
+              "1/2"
+            ],
+            "mean_departures": [
+              "50",
+              "50"
+            ],
+            "oversight_cost": [
+              "0",
+              "0"
+            ],
+            "resident_loss_per_origin_adult": [
+              "190",
+              "190"
+            ]
+          },
+          "posterior_cost_if_extract": {
+            "roomy": "800",
+            "tight": "200"
+          },
+          "private_optimum": "125"
+        },
+        "state_aligned_oversight": {
+          "conditional_cost_if_extract": {
+            "roomy": "800",
+            "tight": "200"
+          },
+          "optimal_pure_policies": [
+            {
+              "extract_on": [
+                "tight"
+              ],
+              "extraction_by_true_state": {
+                "roomy": "0",
+                "tight": "1"
+              },
+              "extraction_rate": "1/2",
+              "mean_departures": "50",
+              "oversight_cost": "45/2",
+              "private_surplus": "125",
+              "resident_loss_per_origin_adult": "190"
+            }
+          ],
+          "optimal_ranges": {
+            "extraction_rate": [
+              "1/2",
+              "1/2"
+            ],
+            "mean_departures": [
+              "50",
+              "50"
+            ],
+            "oversight_cost": [
+              "45/2",
+              "45/2"
+            ],
+            "resident_loss_per_origin_adult": [
+              "190",
+              "190"
+            ]
+          },
+          "posterior_cost_if_extract": {
+            "roomy": "800",
+            "tight": "200"
+          },
+          "private_optimum": "125"
+        },
+        "state_swapped_oversight": {
+          "conditional_cost_if_extract": {
+            "roomy": "200",
+            "tight": "800"
+          },
+          "optimal_pure_policies": [
+            {
+              "extract_on": [
+                "roomy"
+              ],
+              "extraction_by_true_state": {
+                "roomy": "1",
+                "tight": "0"
+              },
+              "extraction_rate": "1/2",
+              "mean_departures": "200",
+              "oversight_cost": "45/2",
+              "private_surplus": "125",
+              "resident_loss_per_origin_adult": "160"
+            }
+          ],
+          "optimal_ranges": {
+            "extraction_rate": [
+              "1/2",
+              "1/2"
+            ],
+            "mean_departures": [
+              "200",
+              "200"
+            ],
+            "oversight_cost": [
+              "45/2",
+              "45/2"
+            ],
+            "resident_loss_per_origin_adult": [
+              "160",
+              "160"
+            ]
+          },
+          "posterior_cost_if_extract": {
+            "roomy": "200",
+            "tight": "800"
+          },
+          "private_optimum": "125"
+        }
+      },
+      "gain": 450
+    },
+    {
+      "accuracy": "1/2",
+      "arms": {
+        "ownership": {
+          "conditional_cost_if_extract": {
+            "roomy": "800",
+            "tight": "200"
+          },
+          "optimal_pure_policies": [
+            {
+              "extract_on": [],
+              "extraction_by_true_state": {
+                "roomy": "0",
+                "tight": "0"
+              },
+              "extraction_rate": "0",
+              "mean_departures": "0",
+              "oversight_cost": "0",
+              "private_surplus": "0",
+              "resident_loss_per_origin_adult": "0"
+            },
+            {
+              "extract_on": [
+                "roomy"
+              ],
+              "extraction_by_true_state": {
+                "roomy": "1/2",
+                "tight": "1/2"
+              },
+              "extraction_rate": "1/2",
+              "mean_departures": "125",
+              "oversight_cost": "0",
+              "private_surplus": "0",
+              "resident_loss_per_origin_adult": "175"
+            },
+            {
+              "extract_on": [
+                "tight"
+              ],
+              "extraction_by_true_state": {
+                "roomy": "1/2",
+                "tight": "1/2"
+              },
+              "extraction_rate": "1/2",
+              "mean_departures": "125",
+              "oversight_cost": "0",
+              "private_surplus": "0",
+              "resident_loss_per_origin_adult": "175"
+            },
+            {
+              "extract_on": [
+                "tight",
+                "roomy"
+              ],
+              "extraction_by_true_state": {
+                "roomy": "1",
+                "tight": "1"
+              },
+              "extraction_rate": "1",
+              "mean_departures": "250",
+              "oversight_cost": "0",
+              "private_surplus": "0",
+              "resident_loss_per_origin_adult": "350"
+            }
+          ],
+          "optimal_ranges": {
+            "extraction_rate": [
+              "0",
+              "1"
+            ],
+            "mean_departures": [
+              "0",
+              "250"
+            ],
+            "oversight_cost": [
+              "0",
+              "0"
+            ],
+            "resident_loss_per_origin_adult": [
+              "0",
+              "350"
+            ]
+          },
+          "posterior_cost_if_extract": {
+            "roomy": "500",
+            "tight": "500"
+          },
+          "private_optimum": "0"
+        },
+        "state_aligned_oversight": {
+          "conditional_cost_if_extract": {
+            "roomy": "800",
+            "tight": "200"
+          },
+          "optimal_pure_policies": [
+            {
+              "extract_on": [],
+              "extraction_by_true_state": {
+                "roomy": "0",
+                "tight": "0"
+              },
+              "extraction_rate": "0",
+              "mean_departures": "0",
+              "oversight_cost": "20",
+              "private_surplus": "0",
+              "resident_loss_per_origin_adult": "0"
+            },
+            {
+              "extract_on": [
+                "roomy"
+              ],
+              "extraction_by_true_state": {
+                "roomy": "1/2",
+                "tight": "1/2"
+              },
+              "extraction_rate": "1/2",
+              "mean_departures": "125",
+              "oversight_cost": "105/4",
+              "private_surplus": "0",
+              "resident_loss_per_origin_adult": "175"
+            },
+            {
+              "extract_on": [
+                "tight"
+              ],
+              "extraction_by_true_state": {
+                "roomy": "1/2",
+                "tight": "1/2"
+              },
+              "extraction_rate": "1/2",
+              "mean_departures": "125",
+              "oversight_cost": "105/4",
+              "private_surplus": "0",
+              "resident_loss_per_origin_adult": "175"
+            },
+            {
+              "extract_on": [
+                "tight",
+                "roomy"
+              ],
+              "extraction_by_true_state": {
+                "roomy": "1",
+                "tight": "1"
+              },
+              "extraction_rate": "1",
+              "mean_departures": "250",
+              "oversight_cost": "65/2",
+              "private_surplus": "0",
+              "resident_loss_per_origin_adult": "350"
+            }
+          ],
+          "optimal_ranges": {
+            "extraction_rate": [
+              "0",
+              "1"
+            ],
+            "mean_departures": [
+              "0",
+              "250"
+            ],
+            "oversight_cost": [
+              "20",
+              "65/2"
+            ],
+            "resident_loss_per_origin_adult": [
+              "0",
+              "350"
+            ]
+          },
+          "posterior_cost_if_extract": {
+            "roomy": "500",
+            "tight": "500"
+          },
+          "private_optimum": "0"
+        },
+        "state_swapped_oversight": {
+          "conditional_cost_if_extract": {
+            "roomy": "200",
+            "tight": "800"
+          },
+          "optimal_pure_policies": [
+            {
+              "extract_on": [],
+              "extraction_by_true_state": {
+                "roomy": "0",
+                "tight": "0"
+              },
+              "extraction_rate": "0",
+              "mean_departures": "0",
+              "oversight_cost": "20",
+              "private_surplus": "0",
+              "resident_loss_per_origin_adult": "0"
+            },
+            {
+              "extract_on": [
+                "roomy"
+              ],
+              "extraction_by_true_state": {
+                "roomy": "1/2",
+                "tight": "1/2"
+              },
+              "extraction_rate": "1/2",
+              "mean_departures": "125",
+              "oversight_cost": "105/4",
+              "private_surplus": "0",
+              "resident_loss_per_origin_adult": "175"
+            },
+            {
+              "extract_on": [
+                "tight"
+              ],
+              "extraction_by_true_state": {
+                "roomy": "1/2",
+                "tight": "1/2"
+              },
+              "extraction_rate": "1/2",
+              "mean_departures": "125",
+              "oversight_cost": "105/4",
+              "private_surplus": "0",
+              "resident_loss_per_origin_adult": "175"
+            },
+            {
+              "extract_on": [
+                "tight",
+                "roomy"
+              ],
+              "extraction_by_true_state": {
+                "roomy": "1",
+                "tight": "1"
+              },
+              "extraction_rate": "1",
+              "mean_departures": "250",
+              "oversight_cost": "65/2",
+              "private_surplus": "0",
+              "resident_loss_per_origin_adult": "350"
+            }
+          ],
+          "optimal_ranges": {
+            "extraction_rate": [
+              "0",
+              "1"
+            ],
+            "mean_departures": [
+              "0",
+              "250"
+            ],
+            "oversight_cost": [
+              "20",
+              "65/2"
+            ],
+            "resident_loss_per_origin_adult": [
+              "0",
+              "350"
+            ]
+          },
+          "posterior_cost_if_extract": {
+            "roomy": "500",
+            "tight": "500"
+          },
+          "private_optimum": "0"
+        }
+      },
+      "gain": 500
+    },
+    {
+      "accuracy": "7/12",
+      "arms": {
+        "ownership": {
+          "conditional_cost_if_extract": {
+            "roomy": "800",
+            "tight": "200"
+          },
+          "optimal_pure_policies": [
+            {
+              "extract_on": [
+                "tight"
+              ],
+              "extraction_by_true_state": {
+                "roomy": "5/12",
+                "tight": "7/12"
+              },
+              "extraction_rate": "1/2",
+              "mean_departures": "225/2",
+              "oversight_cost": "0",
+              "private_surplus": "25",
+              "resident_loss_per_origin_adult": "355/2"
+            }
+          ],
+          "optimal_ranges": {
+            "extraction_rate": [
+              "1/2",
+              "1/2"
+            ],
+            "mean_departures": [
+              "225/2",
+              "225/2"
+            ],
+            "oversight_cost": [
+              "0",
+              "0"
+            ],
+            "resident_loss_per_origin_adult": [
+              "355/2",
+              "355/2"
+            ]
+          },
+          "posterior_cost_if_extract": {
+            "roomy": "550",
+            "tight": "450"
+          },
+          "private_optimum": "25"
+        },
+        "state_aligned_oversight": {
+          "conditional_cost_if_extract": {
+            "roomy": "800",
+            "tight": "200"
+          },
+          "optimal_pure_policies": [
+            {
+              "extract_on": [
+                "tight"
+              ],
+              "extraction_by_true_state": {
+                "roomy": "5/12",
+                "tight": "7/12"
+              },
+              "extraction_rate": "1/2",
+              "mean_departures": "225/2",
+              "oversight_cost": "205/8",
+              "private_surplus": "25",
+              "resident_loss_per_origin_adult": "355/2"
+            }
+          ],
+          "optimal_ranges": {
+            "extraction_rate": [
+              "1/2",
+              "1/2"
+            ],
+            "mean_departures": [
+              "225/2",
+              "225/2"
+            ],
+            "oversight_cost": [
+              "205/8",
+              "205/8"
+            ],
+            "resident_loss_per_origin_adult": [
+              "355/2",
+              "355/2"
+            ]
+          },
+          "posterior_cost_if_extract": {
+            "roomy": "550",
+            "tight": "450"
+          },
+          "private_optimum": "25"
+        },
+        "state_swapped_oversight": {
+          "conditional_cost_if_extract": {
+            "roomy": "200",
+            "tight": "800"
+          },
+          "optimal_pure_policies": [
+            {
+              "extract_on": [
+                "roomy"
+              ],
+              "extraction_by_true_state": {
+                "roomy": "7/12",
+                "tight": "5/12"
+              },
+              "extraction_rate": "1/2",
+              "mean_departures": "275/2",
+              "oversight_cost": "205/8",
+              "private_surplus": "25",
+              "resident_loss_per_origin_adult": "345/2"
+            }
+          ],
+          "optimal_ranges": {
+            "extraction_rate": [
+              "1/2",
+              "1/2"
+            ],
+            "mean_departures": [
+              "275/2",
+              "275/2"
+            ],
+            "oversight_cost": [
+              "205/8",
+              "205/8"
+            ],
+            "resident_loss_per_origin_adult": [
+              "345/2",
+              "345/2"
+            ]
+          },
+          "posterior_cost_if_extract": {
+            "roomy": "450",
+            "tight": "550"
+          },
+          "private_optimum": "25"
+        }
+      },
+      "gain": 500
+    },
+    {
+      "accuracy": "3/5",
+      "arms": {
+        "ownership": {
+          "conditional_cost_if_extract": {
+            "roomy": "800",
+            "tight": "200"
+          },
+          "optimal_pure_policies": [
+            {
+              "extract_on": [
+                "tight"
+              ],
+              "extraction_by_true_state": {
+                "roomy": "2/5",
+                "tight": "3/5"
+              },
+              "extraction_rate": "1/2",
+              "mean_departures": "110",
+              "oversight_cost": "0",
+              "private_surplus": "30",
+              "resident_loss_per_origin_adult": "178"
+            }
+          ],
+          "optimal_ranges": {
+            "extraction_rate": [
+              "1/2",
+              "1/2"
+            ],
+            "mean_departures": [
+              "110",
+              "110"
+            ],
+            "oversight_cost": [
+              "0",
+              "0"
+            ],
+            "resident_loss_per_origin_adult": [
+              "178",
+              "178"
+            ]
+          },
+          "posterior_cost_if_extract": {
+            "roomy": "560",
+            "tight": "440"
+          },
+          "private_optimum": "30"
+        },
+        "state_aligned_oversight": {
+          "conditional_cost_if_extract": {
+            "roomy": "800",
+            "tight": "200"
+          },
+          "optimal_pure_policies": [
+            {
+              "extract_on": [
+                "tight"
+              ],
+              "extraction_by_true_state": {
+                "roomy": "2/5",
+                "tight": "3/5"
+              },
+              "extraction_rate": "1/2",
+              "mean_departures": "110",
+              "oversight_cost": "51/2",
+              "private_surplus": "30",
+              "resident_loss_per_origin_adult": "178"
+            }
+          ],
+          "optimal_ranges": {
+            "extraction_rate": [
+              "1/2",
+              "1/2"
+            ],
+            "mean_departures": [
+              "110",
+              "110"
+            ],
+            "oversight_cost": [
+              "51/2",
+              "51/2"
+            ],
+            "resident_loss_per_origin_adult": [
+              "178",
+              "178"
+            ]
+          },
+          "posterior_cost_if_extract": {
+            "roomy": "560",
+            "tight": "440"
+          },
+          "private_optimum": "30"
+        },
+        "state_swapped_oversight": {
+          "conditional_cost_if_extract": {
+            "roomy": "200",
+            "tight": "800"
+          },
+          "optimal_pure_policies": [
+            {
+              "extract_on": [
+                "roomy"
+              ],
+              "extraction_by_true_state": {
+                "roomy": "3/5",
+                "tight": "2/5"
+              },
+              "extraction_rate": "1/2",
+              "mean_departures": "140",
+              "oversight_cost": "51/2",
+              "private_surplus": "30",
+              "resident_loss_per_origin_adult": "172"
+            }
+          ],
+          "optimal_ranges": {
+            "extraction_rate": [
+              "1/2",
+              "1/2"
+            ],
+            "mean_departures": [
+              "140",
+              "140"
+            ],
+            "oversight_cost": [
+              "51/2",
+              "51/2"
+            ],
+            "resident_loss_per_origin_adult": [
+              "172",
+              "172"
+            ]
+          },
+          "posterior_cost_if_extract": {
+            "roomy": "440",
+            "tight": "560"
+          },
+          "private_optimum": "30"
+        }
+      },
+      "gain": 500
+    },
+    {
+      "accuracy": "3/4",
+      "arms": {
+        "ownership": {
+          "conditional_cost_if_extract": {
+            "roomy": "800",
+            "tight": "200"
+          },
+          "optimal_pure_policies": [
+            {
+              "extract_on": [
+                "tight"
+              ],
+              "extraction_by_true_state": {
+                "roomy": "1/4",
+                "tight": "3/4"
+              },
+              "extraction_rate": "1/2",
+              "mean_departures": "175/2",
+              "oversight_cost": "0",
+              "private_surplus": "75",
+              "resident_loss_per_origin_adult": "365/2"
+            }
+          ],
+          "optimal_ranges": {
+            "extraction_rate": [
+              "1/2",
+              "1/2"
+            ],
+            "mean_departures": [
+              "175/2",
+              "175/2"
+            ],
+            "oversight_cost": [
+              "0",
+              "0"
+            ],
+            "resident_loss_per_origin_adult": [
+              "365/2",
+              "365/2"
+            ]
+          },
+          "posterior_cost_if_extract": {
+            "roomy": "650",
+            "tight": "350"
+          },
+          "private_optimum": "75"
+        },
+        "state_aligned_oversight": {
+          "conditional_cost_if_extract": {
+            "roomy": "800",
+            "tight": "200"
+          },
+          "optimal_pure_policies": [
+            {
+              "extract_on": [
+                "tight"
+              ],
+              "extraction_by_true_state": {
+                "roomy": "1/4",
+                "tight": "3/4"
+              },
+              "extraction_rate": "1/2",
+              "mean_departures": "175/2",
+              "oversight_cost": "195/8",
+              "private_surplus": "75",
+              "resident_loss_per_origin_adult": "365/2"
+            }
+          ],
+          "optimal_ranges": {
+            "extraction_rate": [
+              "1/2",
+              "1/2"
+            ],
+            "mean_departures": [
+              "175/2",
+              "175/2"
+            ],
+            "oversight_cost": [
+              "195/8",
+              "195/8"
+            ],
+            "resident_loss_per_origin_adult": [
+              "365/2",
+              "365/2"
+            ]
+          },
+          "posterior_cost_if_extract": {
+            "roomy": "650",
+            "tight": "350"
+          },
+          "private_optimum": "75"
+        },
+        "state_swapped_oversight": {
+          "conditional_cost_if_extract": {
+            "roomy": "200",
+            "tight": "800"
+          },
+          "optimal_pure_policies": [
+            {
+              "extract_on": [
+                "roomy"
+              ],
+              "extraction_by_true_state": {
+                "roomy": "3/4",
+                "tight": "1/4"
+              },
+              "extraction_rate": "1/2",
+              "mean_departures": "325/2",
+              "oversight_cost": "195/8",
+              "private_surplus": "75",
+              "resident_loss_per_origin_adult": "335/2"
+            }
+          ],
+          "optimal_ranges": {
+            "extraction_rate": [
+              "1/2",
+              "1/2"
+            ],
+            "mean_departures": [
+              "325/2",
+              "325/2"
+            ],
+            "oversight_cost": [
+              "195/8",
+              "195/8"
+            ],
+            "resident_loss_per_origin_adult": [
+              "335/2",
+              "335/2"
+            ]
+          },
+          "posterior_cost_if_extract": {
+            "roomy": "350",
+            "tight": "650"
+          },
+          "private_optimum": "75"
+        }
+      },
+      "gain": 500
+    },
+    {
+      "accuracy": "1",
+      "arms": {
+        "ownership": {
+          "conditional_cost_if_extract": {
+            "roomy": "800",
+            "tight": "200"
+          },
+          "optimal_pure_policies": [
+            {
+              "extract_on": [
+                "tight"
+              ],
+              "extraction_by_true_state": {
+                "roomy": "0",
+                "tight": "1"
+              },
+              "extraction_rate": "1/2",
+              "mean_departures": "50",
+              "oversight_cost": "0",
+              "private_surplus": "150",
+              "resident_loss_per_origin_adult": "190"
+            }
+          ],
+          "optimal_ranges": {
+            "extraction_rate": [
+              "1/2",
+              "1/2"
+            ],
+            "mean_departures": [
+              "50",
+              "50"
+            ],
+            "oversight_cost": [
+              "0",
+              "0"
+            ],
+            "resident_loss_per_origin_adult": [
+              "190",
+              "190"
+            ]
+          },
+          "posterior_cost_if_extract": {
+            "roomy": "800",
+            "tight": "200"
+          },
+          "private_optimum": "150"
+        },
+        "state_aligned_oversight": {
+          "conditional_cost_if_extract": {
+            "roomy": "800",
+            "tight": "200"
+          },
+          "optimal_pure_policies": [
+            {
+              "extract_on": [
+                "tight"
+              ],
+              "extraction_by_true_state": {
+                "roomy": "0",
+                "tight": "1"
+              },
+              "extraction_rate": "1/2",
+              "mean_departures": "50",
+              "oversight_cost": "45/2",
+              "private_surplus": "150",
+              "resident_loss_per_origin_adult": "190"
+            }
+          ],
+          "optimal_ranges": {
+            "extraction_rate": [
+              "1/2",
+              "1/2"
+            ],
+            "mean_departures": [
+              "50",
+              "50"
+            ],
+            "oversight_cost": [
+              "45/2",
+              "45/2"
+            ],
+            "resident_loss_per_origin_adult": [
+              "190",
+              "190"
+            ]
+          },
+          "posterior_cost_if_extract": {
+            "roomy": "800",
+            "tight": "200"
+          },
+          "private_optimum": "150"
+        },
+        "state_swapped_oversight": {
+          "conditional_cost_if_extract": {
+            "roomy": "200",
+            "tight": "800"
+          },
+          "optimal_pure_policies": [
+            {
+              "extract_on": [
+                "roomy"
+              ],
+              "extraction_by_true_state": {
+                "roomy": "1",
+                "tight": "0"
+              },
+              "extraction_rate": "1/2",
+              "mean_departures": "200",
+              "oversight_cost": "45/2",
+              "private_surplus": "150",
+              "resident_loss_per_origin_adult": "160"
+            }
+          ],
+          "optimal_ranges": {
+            "extraction_rate": [
+              "1/2",
+              "1/2"
+            ],
+            "mean_departures": [
+              "200",
+              "200"
+            ],
+            "oversight_cost": [
+              "45/2",
+              "45/2"
+            ],
+            "resident_loss_per_origin_adult": [
+              "160",
+              "160"
+            ]
+          },
+          "posterior_cost_if_extract": {
+            "roomy": "200",
+            "tight": "800"
+          },
+          "private_optimum": "150"
+        }
+      },
+      "gain": 500
+    },
+    {
+      "accuracy": "1/2",
+      "arms": {
+        "ownership": {
+          "conditional_cost_if_extract": {
+            "roomy": "800",
+            "tight": "200"
+          },
+          "optimal_pure_policies": [
+            {
+              "extract_on": [
+                "tight",
+                "roomy"
+              ],
+              "extraction_by_true_state": {
+                "roomy": "1",
+                "tight": "1"
+              },
+              "extraction_rate": "1",
+              "mean_departures": "250",
+              "oversight_cost": "0",
+              "private_surplus": "50",
+              "resident_loss_per_origin_adult": "350"
+            }
+          ],
+          "optimal_ranges": {
+            "extraction_rate": [
+              "1",
+              "1"
+            ],
+            "mean_departures": [
+              "250",
+              "250"
+            ],
+            "oversight_cost": [
+              "0",
+              "0"
+            ],
+            "resident_loss_per_origin_adult": [
+              "350",
+              "350"
+            ]
+          },
+          "posterior_cost_if_extract": {
+            "roomy": "500",
+            "tight": "500"
+          },
+          "private_optimum": "50"
+        },
+        "state_aligned_oversight": {
+          "conditional_cost_if_extract": {
+            "roomy": "800",
+            "tight": "200"
+          },
+          "optimal_pure_policies": [
+            {
+              "extract_on": [
+                "tight",
+                "roomy"
+              ],
+              "extraction_by_true_state": {
+                "roomy": "1",
+                "tight": "1"
+              },
+              "extraction_rate": "1",
+              "mean_departures": "250",
+              "oversight_cost": "65/2",
+              "private_surplus": "50",
+              "resident_loss_per_origin_adult": "350"
+            }
+          ],
+          "optimal_ranges": {
+            "extraction_rate": [
+              "1",
+              "1"
+            ],
+            "mean_departures": [
+              "250",
+              "250"
+            ],
+            "oversight_cost": [
+              "65/2",
+              "65/2"
+            ],
+            "resident_loss_per_origin_adult": [
+              "350",
+              "350"
+            ]
+          },
+          "posterior_cost_if_extract": {
+            "roomy": "500",
+            "tight": "500"
+          },
+          "private_optimum": "50"
+        },
+        "state_swapped_oversight": {
+          "conditional_cost_if_extract": {
+            "roomy": "200",
+            "tight": "800"
+          },
+          "optimal_pure_policies": [
+            {
+              "extract_on": [
+                "tight",
+                "roomy"
+              ],
+              "extraction_by_true_state": {
+                "roomy": "1",
+                "tight": "1"
+              },
+              "extraction_rate": "1",
+              "mean_departures": "250",
+              "oversight_cost": "65/2",
+              "private_surplus": "50",
+              "resident_loss_per_origin_adult": "350"
+            }
+          ],
+          "optimal_ranges": {
+            "extraction_rate": [
+              "1",
+              "1"
+            ],
+            "mean_departures": [
+              "250",
+              "250"
+            ],
+            "oversight_cost": [
+              "65/2",
+              "65/2"
+            ],
+            "resident_loss_per_origin_adult": [
+              "350",
+              "350"
+            ]
+          },
+          "posterior_cost_if_extract": {
+            "roomy": "500",
+            "tight": "500"
+          },
+          "private_optimum": "50"
+        }
+      },
+      "gain": 550
+    },
+    {
+      "accuracy": "7/12",
+      "arms": {
+        "ownership": {
+          "conditional_cost_if_extract": {
+            "roomy": "800",
+            "tight": "200"
+          },
+          "optimal_pure_policies": [
+            {
+              "extract_on": [
+                "tight"
+              ],
+              "extraction_by_true_state": {
+                "roomy": "5/12",
+                "tight": "7/12"
+              },
+              "extraction_rate": "1/2",
+              "mean_departures": "225/2",
+              "oversight_cost": "0",
+              "private_surplus": "50",
+              "resident_loss_per_origin_adult": "355/2"
+            },
+            {
+              "extract_on": [
+                "tight",
+                "roomy"
+              ],
+              "extraction_by_true_state": {
+                "roomy": "1",
+                "tight": "1"
+              },
+              "extraction_rate": "1",
+              "mean_departures": "250",
+              "oversight_cost": "0",
+              "private_surplus": "50",
+              "resident_loss_per_origin_adult": "350"
+            }
+          ],
+          "optimal_ranges": {
+            "extraction_rate": [
+              "1/2",
+              "1"
+            ],
+            "mean_departures": [
+              "225/2",
+              "250"
+            ],
+            "oversight_cost": [
+              "0",
+              "0"
+            ],
+            "resident_loss_per_origin_adult": [
+              "355/2",
+              "350"
+            ]
+          },
+          "posterior_cost_if_extract": {
+            "roomy": "550",
+            "tight": "450"
+          },
+          "private_optimum": "50"
+        },
+        "state_aligned_oversight": {
+          "conditional_cost_if_extract": {
+            "roomy": "800",
+            "tight": "200"
+          },
+          "optimal_pure_policies": [
+            {
+              "extract_on": [
+                "tight"
+              ],
+              "extraction_by_true_state": {
+                "roomy": "5/12",
+                "tight": "7/12"
+              },
+              "extraction_rate": "1/2",
+              "mean_departures": "225/2",
+              "oversight_cost": "205/8",
+              "private_surplus": "50",
+              "resident_loss_per_origin_adult": "355/2"
+            },
+            {
+              "extract_on": [
+                "tight",
+                "roomy"
+              ],
+              "extraction_by_true_state": {
+                "roomy": "1",
+                "tight": "1"
+              },
+              "extraction_rate": "1",
+              "mean_departures": "250",
+              "oversight_cost": "65/2",
+              "private_surplus": "50",
+              "resident_loss_per_origin_adult": "350"
+            }
+          ],
+          "optimal_ranges": {
+            "extraction_rate": [
+              "1/2",
+              "1"
+            ],
+            "mean_departures": [
+              "225/2",
+              "250"
+            ],
+            "oversight_cost": [
+              "205/8",
+              "65/2"
+            ],
+            "resident_loss_per_origin_adult": [
+              "355/2",
+              "350"
+            ]
+          },
+          "posterior_cost_if_extract": {
+            "roomy": "550",
+            "tight": "450"
+          },
+          "private_optimum": "50"
+        },
+        "state_swapped_oversight": {
+          "conditional_cost_if_extract": {
+            "roomy": "200",
+            "tight": "800"
+          },
+          "optimal_pure_policies": [
+            {
+              "extract_on": [
+                "roomy"
+              ],
+              "extraction_by_true_state": {
+                "roomy": "7/12",
+                "tight": "5/12"
+              },
+              "extraction_rate": "1/2",
+              "mean_departures": "275/2",
+              "oversight_cost": "205/8",
+              "private_surplus": "50",
+              "resident_loss_per_origin_adult": "345/2"
+            },
+            {
+              "extract_on": [
+                "tight",
+                "roomy"
+              ],
+              "extraction_by_true_state": {
+                "roomy": "1",
+                "tight": "1"
+              },
+              "extraction_rate": "1",
+              "mean_departures": "250",
+              "oversight_cost": "65/2",
+              "private_surplus": "50",
+              "resident_loss_per_origin_adult": "350"
+            }
+          ],
+          "optimal_ranges": {
+            "extraction_rate": [
+              "1/2",
+              "1"
+            ],
+            "mean_departures": [
+              "275/2",
+              "250"
+            ],
+            "oversight_cost": [
+              "205/8",
+              "65/2"
+            ],
+            "resident_loss_per_origin_adult": [
+              "345/2",
+              "350"
+            ]
+          },
+          "posterior_cost_if_extract": {
+            "roomy": "450",
+            "tight": "550"
+          },
+          "private_optimum": "50"
+        }
+      },
+      "gain": 550
+    },
+    {
+      "accuracy": "3/5",
+      "arms": {
+        "ownership": {
+          "conditional_cost_if_extract": {
+            "roomy": "800",
+            "tight": "200"
+          },
+          "optimal_pure_policies": [
+            {
+              "extract_on": [
+                "tight"
+              ],
+              "extraction_by_true_state": {
+                "roomy": "2/5",
+                "tight": "3/5"
+              },
+              "extraction_rate": "1/2",
+              "mean_departures": "110",
+              "oversight_cost": "0",
+              "private_surplus": "55",
+              "resident_loss_per_origin_adult": "178"
+            }
+          ],
+          "optimal_ranges": {
+            "extraction_rate": [
+              "1/2",
+              "1/2"
+            ],
+            "mean_departures": [
+              "110",
+              "110"
+            ],
+            "oversight_cost": [
+              "0",
+              "0"
+            ],
+            "resident_loss_per_origin_adult": [
+              "178",
+              "178"
+            ]
+          },
+          "posterior_cost_if_extract": {
+            "roomy": "560",
+            "tight": "440"
+          },
+          "private_optimum": "55"
+        },
+        "state_aligned_oversight": {
+          "conditional_cost_if_extract": {
+            "roomy": "800",
+            "tight": "200"
+          },
+          "optimal_pure_policies": [
+            {
+              "extract_on": [
+                "tight"
+              ],
+              "extraction_by_true_state": {
+                "roomy": "2/5",
+                "tight": "3/5"
+              },
+              "extraction_rate": "1/2",
+              "mean_departures": "110",
+              "oversight_cost": "51/2",
+              "private_surplus": "55",
+              "resident_loss_per_origin_adult": "178"
+            }
+          ],
+          "optimal_ranges": {
+            "extraction_rate": [
+              "1/2",
+              "1/2"
+            ],
+            "mean_departures": [
+              "110",
+              "110"
+            ],
+            "oversight_cost": [
+              "51/2",
+              "51/2"
+            ],
+            "resident_loss_per_origin_adult": [
+              "178",
+              "178"
+            ]
+          },
+          "posterior_cost_if_extract": {
+            "roomy": "560",
+            "tight": "440"
+          },
+          "private_optimum": "55"
+        },
+        "state_swapped_oversight": {
+          "conditional_cost_if_extract": {
+            "roomy": "200",
+            "tight": "800"
+          },
+          "optimal_pure_policies": [
+            {
+              "extract_on": [
+                "roomy"
+              ],
+              "extraction_by_true_state": {
+                "roomy": "3/5",
+                "tight": "2/5"
+              },
+              "extraction_rate": "1/2",
+              "mean_departures": "140",
+              "oversight_cost": "51/2",
+              "private_surplus": "55",
+              "resident_loss_per_origin_adult": "172"
+            }
+          ],
+          "optimal_ranges": {
+            "extraction_rate": [
+              "1/2",
+              "1/2"
+            ],
+            "mean_departures": [
+              "140",
+              "140"
+            ],
+            "oversight_cost": [
+              "51/2",
+              "51/2"
+            ],
+            "resident_loss_per_origin_adult": [
+              "172",
+              "172"
+            ]
+          },
+          "posterior_cost_if_extract": {
+            "roomy": "440",
+            "tight": "560"
+          },
+          "private_optimum": "55"
+        }
+      },
+      "gain": 550
+    },
+    {
+      "accuracy": "3/4",
+      "arms": {
+        "ownership": {
+          "conditional_cost_if_extract": {
+            "roomy": "800",
+            "tight": "200"
+          },
+          "optimal_pure_policies": [
+            {
+              "extract_on": [
+                "tight"
+              ],
+              "extraction_by_true_state": {
+                "roomy": "1/4",
+                "tight": "3/4"
+              },
+              "extraction_rate": "1/2",
+              "mean_departures": "175/2",
+              "oversight_cost": "0",
+              "private_surplus": "100",
+              "resident_loss_per_origin_adult": "365/2"
+            }
+          ],
+          "optimal_ranges": {
+            "extraction_rate": [
+              "1/2",
+              "1/2"
+            ],
+            "mean_departures": [
+              "175/2",
+              "175/2"
+            ],
+            "oversight_cost": [
+              "0",
+              "0"
+            ],
+            "resident_loss_per_origin_adult": [
+              "365/2",
+              "365/2"
+            ]
+          },
+          "posterior_cost_if_extract": {
+            "roomy": "650",
+            "tight": "350"
+          },
+          "private_optimum": "100"
+        },
+        "state_aligned_oversight": {
+          "conditional_cost_if_extract": {
+            "roomy": "800",
+            "tight": "200"
+          },
+          "optimal_pure_policies": [
+            {
+              "extract_on": [
+                "tight"
+              ],
+              "extraction_by_true_state": {
+                "roomy": "1/4",
+                "tight": "3/4"
+              },
+              "extraction_rate": "1/2",
+              "mean_departures": "175/2",
+              "oversight_cost": "195/8",
+              "private_surplus": "100",
+              "resident_loss_per_origin_adult": "365/2"
+            }
+          ],
+          "optimal_ranges": {
+            "extraction_rate": [
+              "1/2",
+              "1/2"
+            ],
+            "mean_departures": [
+              "175/2",
+              "175/2"
+            ],
+            "oversight_cost": [
+              "195/8",
+              "195/8"
+            ],
+            "resident_loss_per_origin_adult": [
+              "365/2",
+              "365/2"
+            ]
+          },
+          "posterior_cost_if_extract": {
+            "roomy": "650",
+            "tight": "350"
+          },
+          "private_optimum": "100"
+        },
+        "state_swapped_oversight": {
+          "conditional_cost_if_extract": {
+            "roomy": "200",
+            "tight": "800"
+          },
+          "optimal_pure_policies": [
+            {
+              "extract_on": [
+                "roomy"
+              ],
+              "extraction_by_true_state": {
+                "roomy": "3/4",
+                "tight": "1/4"
+              },
+              "extraction_rate": "1/2",
+              "mean_departures": "325/2",
+              "oversight_cost": "195/8",
+              "private_surplus": "100",
+              "resident_loss_per_origin_adult": "335/2"
+            }
+          ],
+          "optimal_ranges": {
+            "extraction_rate": [
+              "1/2",
+              "1/2"
+            ],
+            "mean_departures": [
+              "325/2",
+              "325/2"
+            ],
+            "oversight_cost": [
+              "195/8",
+              "195/8"
+            ],
+            "resident_loss_per_origin_adult": [
+              "335/2",
+              "335/2"
+            ]
+          },
+          "posterior_cost_if_extract": {
+            "roomy": "350",
+            "tight": "650"
+          },
+          "private_optimum": "100"
+        }
+      },
+      "gain": 550
+    },
+    {
+      "accuracy": "1",
+      "arms": {
+        "ownership": {
+          "conditional_cost_if_extract": {
+            "roomy": "800",
+            "tight": "200"
+          },
+          "optimal_pure_policies": [
+            {
+              "extract_on": [
+                "tight"
+              ],
+              "extraction_by_true_state": {
+                "roomy": "0",
+                "tight": "1"
+              },
+              "extraction_rate": "1/2",
+              "mean_departures": "50",
+              "oversight_cost": "0",
+              "private_surplus": "175",
+              "resident_loss_per_origin_adult": "190"
+            }
+          ],
+          "optimal_ranges": {
+            "extraction_rate": [
+              "1/2",
+              "1/2"
+            ],
+            "mean_departures": [
+              "50",
+              "50"
+            ],
+            "oversight_cost": [
+              "0",
+              "0"
+            ],
+            "resident_loss_per_origin_adult": [
+              "190",
+              "190"
+            ]
+          },
+          "posterior_cost_if_extract": {
+            "roomy": "800",
+            "tight": "200"
+          },
+          "private_optimum": "175"
+        },
+        "state_aligned_oversight": {
+          "conditional_cost_if_extract": {
+            "roomy": "800",
+            "tight": "200"
+          },
+          "optimal_pure_policies": [
+            {
+              "extract_on": [
+                "tight"
+              ],
+              "extraction_by_true_state": {
+                "roomy": "0",
+                "tight": "1"
+              },
+              "extraction_rate": "1/2",
+              "mean_departures": "50",
+              "oversight_cost": "45/2",
+              "private_surplus": "175",
+              "resident_loss_per_origin_adult": "190"
+            }
+          ],
+          "optimal_ranges": {
+            "extraction_rate": [
+              "1/2",
+              "1/2"
+            ],
+            "mean_departures": [
+              "50",
+              "50"
+            ],
+            "oversight_cost": [
+              "45/2",
+              "45/2"
+            ],
+            "resident_loss_per_origin_adult": [
+              "190",
+              "190"
+            ]
+          },
+          "posterior_cost_if_extract": {
+            "roomy": "800",
+            "tight": "200"
+          },
+          "private_optimum": "175"
+        },
+        "state_swapped_oversight": {
+          "conditional_cost_if_extract": {
+            "roomy": "200",
+            "tight": "800"
+          },
+          "optimal_pure_policies": [
+            {
+              "extract_on": [
+                "roomy"
+              ],
+              "extraction_by_true_state": {
+                "roomy": "1",
+                "tight": "0"
+              },
+              "extraction_rate": "1/2",
+              "mean_departures": "200",
+              "oversight_cost": "45/2",
+              "private_surplus": "175",
+              "resident_loss_per_origin_adult": "160"
+            }
+          ],
+          "optimal_ranges": {
+            "extraction_rate": [
+              "1/2",
+              "1/2"
+            ],
+            "mean_departures": [
+              "200",
+              "200"
+            ],
+            "oversight_cost": [
+              "45/2",
+              "45/2"
+            ],
+            "resident_loss_per_origin_adult": [
+              "160",
+              "160"
+            ]
+          },
+          "posterior_cost_if_extract": {
+            "roomy": "200",
+            "tight": "800"
+          },
+          "private_optimum": "175"
+        }
+      },
+      "gain": 550
+    }
+  ],
+  "schema": "institutional-lab/noisy-executive-accountability/v1",
+  "scope": "Conditional model assay. Executive observes a symmetric noisy label; residents and allocator respond to the actual world and action. No new empirical calibration.",
+  "true_state_prior": {
+    "roomy": "1/2",
+    "tight": "1/2"
+  },
+  "worlds": {
+    "roomy": {
+      "capacity_denied_if_extraction": [
+        "280",
+        "295"
+      ],
+      "departures_if_extraction": "400",
+      "destination_masses_if_extraction": {
+        "b": "200",
+        "c": "200"
+      },
+      "liquidity_excluded_if_extraction": [
+        "305",
+        "320"
+      ],
+      "mass": 1000,
+      "owner_loss_if_extraction": "800",
+      "resident_loss_if_extraction": "320000",
+      "survey_capacity_share_bounds": [
+        "17/25",
+        "139/200"
+      ]
+    },
+    "tight": {
+      "capacity_denied_if_extraction": [
+        "580",
+        "595"
+      ],
+      "departures_if_extraction": "100",
+      "destination_masses_if_extraction": {
+        "b": "50",
+        "c": "50"
+      },
+      "liquidity_excluded_if_extraction": [
+        "305",
+        "320"
+      ],
+      "mass": 1000,
+      "owner_loss_if_extraction": "200",
+      "resident_loss_if_extraction": "380000",
+      "survey_capacity_share_bounds": [
+        "17/25",
+        "139/200"
+      ]
+    }
+  }
+}

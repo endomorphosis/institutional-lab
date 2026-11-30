@@ -73,3 +73,7 @@ credible oversight and affordable exit, not just marginal rates.
 [Receiving-side follow-up](RECEIVING_HEADROOM_WELFARE.md): the same
 origin gains can coexist with greater combined resident loss when
 service headroom is unevenly divided between B and C.
+
+[Executive information follow-up](NOISY_EXECUTIVE_ACCOUNTABILITY.md): with
+a fallible capacity label, the resident-harm gap shrinks and the executive's
+strict choice can disappear even with the same state-contingent consequences.

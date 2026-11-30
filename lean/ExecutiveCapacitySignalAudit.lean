@@ -1,0 +1,5 @@
+import ExecutiveCapacitySignal
+#print axioms ExecutiveCapacitySignal.strict_selective_iff
+#print axioms ExecutiveCapacitySignal.central_band_iff
+#print axioms ExecutiveCapacitySignal.shifted_band_iff
+#print axioms ExecutiveCapacitySignal.selective_loss_gap
