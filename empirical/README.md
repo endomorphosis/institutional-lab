@@ -108,3 +108,5 @@ exit probabilities, and owner incentives.
 - [Historical succession/deposition target](succession/DEPOSITION_TARGET.md):
   descriptive 42-state reign data, exact rounding bounds, and a formal
   demonstration that the aggregate shares do not identify fixed-horizon risk.
+
+[Provisional ballot adjudication](../docs/EAVS_PROVISIONAL_BALLOTS.md) uses official EAC margins to bound the counted share for reported reasons, retaining local reporting and outcome-definition limits.

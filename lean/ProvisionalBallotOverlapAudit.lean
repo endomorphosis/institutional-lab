@@ -1,0 +1,6 @@
+import ProvisionalBallotOverlap
+
+#print axioms ProvisionalBallotOverlap.feasible_iff
+#print axioms ProvisionalBallotOverlap.endpoints_attainable
+#print axioms ProvisionalBallotOverlap.pooling_lowers_lower
+#print axioms ProvisionalBallotOverlap.pooling_raises_upper
