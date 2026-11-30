@@ -49,15 +49,7 @@ def _range(values):
                 maximizing_vertex_indices=[i for i, x in enumerate(values) if x == upper])
 
 
-def solve_correlated_policy_game(payoffs):
-    """Enumerate the full CE polytope as the convex hull of exact vertices.
-
-    A mediator draws RR/RX/XR/XX, privately recommends each ruler's own action,
-    and rulers may deviate after seeing only their own recommendation. This is
-    recommendation-contingent correlated equilibrium. For this two-action game,
-    the coarse-CE inequalities happen to coincide. Only int/Fraction
-    payoffs are accepted, with an 8,192-bit input/intermediate arithmetic budget.
-    """
+def _normalize_payoffs(payoffs):
     if type(payoffs) is not dict or set(payoffs) != set(PROFILES):
         raise ValueError('exact RR, RX, XR, XX payoff mapping required')
     values = {}
@@ -66,10 +58,15 @@ def solve_correlated_policy_game(payoffs):
         if type(row) not in (list, tuple) or len(row) != 2:
             raise ValueError('each profile requires two owner payoffs')
         values[profile] = tuple(_bounded(x) for x in row)
-    constraints = []
-    for profile in PROFILES:
-        constraints.append((profile+'_nonnegative',
-                            tuple(Fraction(p == profile) for p in PROFILES)))
+    return values
+
+
+def _probability_constraints():
+    return [(p+'_nonnegative', tuple(Fraction(q == p) for q in PROFILES))
+            for p in PROFILES]
+
+
+def _obedience_constraints(values):
     for owner in (0, 1):
         for recommended in ('R', 'X'):
             coefficients = []
@@ -81,17 +78,36 @@ def solve_correlated_policy_game(payoffs):
                 alternate[owner] = 'X' if recommended == 'R' else 'R'
                 coefficients.append(_bounded(values[profile][owner]
                                              - values[''.join(alternate)][owner]))
-            constraints.append(('owner_'+str(owner)+'_obey_'+recommended, tuple(coefficients)))
+            yield owner, recommended, tuple(coefficients)
+
+
+def _vertices(constraints):
     candidates = set()
     for active in combinations(constraints, 3):
         rows = [(Fraction(1),)*5] + [coefficients+(Fraction(0),) for _, coefficients in active]
         point = _unique_solution(rows)
         if point is not None and all(_dot(coefficients, point) >= 0 for _, coefficients in constraints):
             candidates.add(point)
+    return sorted(candidates)
+
+
+def solve_correlated_policy_game(payoffs):
+    """Enumerate the full CE polytope as the convex hull of exact vertices.
+
+    A mediator draws RR/RX/XR/XX, privately recommends each ruler's own action,
+    and rulers may deviate after seeing only their own recommendation. This is
+    recommendation-contingent correlated equilibrium. For this two-action game,
+    the coarse-CE inequalities happen to coincide. Only int/Fraction
+    payoffs are accepted, with an 8,192-bit input/intermediate arithmetic budget.
+    """
+    values = _normalize_payoffs(payoffs)
+    constraints = _probability_constraints() + [
+        (f'owner_{i}_obey_{a}', gains) for i, a, gains in _obedience_constraints(values)]
+    candidates = _vertices(constraints)
     if not candidates:
         raise RuntimeError('vertex enumeration unexpectedly produced an empty CE set')
     vertices = []
-    for point in sorted(candidates):
+    for point in candidates:
         slacks = {name: _dot(coefficients, point) for name, coefficients in constraints}
         expected = [_dot(point, [values[p][i] for p in PROFILES]) for i in (0, 1)]
         vertices.append(dict(profile_probabilities=dict(zip(PROFILES, point)),

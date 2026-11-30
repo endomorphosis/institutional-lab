@@ -1,0 +1,4094 @@
+{
+  "panels": {
+    "abstract_matching_pennies": {
+      "cases": [
+        {
+          "constraints": {
+            "RR_nonnegative": {
+              "RR": "1",
+              "RX": "0",
+              "XR": "0",
+              "XX": "0"
+            },
+            "RX_nonnegative": {
+              "RR": "0",
+              "RX": "1",
+              "XR": "0",
+              "XX": "0"
+            },
+            "XR_nonnegative": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "1",
+              "XX": "0"
+            },
+            "XX_nonnegative": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "0",
+              "XX": "1"
+            },
+            "owner_0_obey_R_hint_R": {
+              "RR": "1",
+              "RX": "-1",
+              "XR": "0",
+              "XX": "0"
+            },
+            "owner_0_obey_R_hint_X": {
+              "RR": "1",
+              "RX": "-1",
+              "XR": "0",
+              "XX": "0"
+            },
+            "owner_0_obey_X_hint_R": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "-1",
+              "XX": "1"
+            },
+            "owner_0_obey_X_hint_X": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "-1",
+              "XX": "1"
+            },
+            "owner_1_obey_R_hint_R": {
+              "RR": "-1",
+              "RX": "0",
+              "XR": "1",
+              "XX": "0"
+            },
+            "owner_1_obey_R_hint_X": {
+              "RR": "-1",
+              "RX": "0",
+              "XR": "1",
+              "XX": "0"
+            },
+            "owner_1_obey_X_hint_R": {
+              "RR": "0",
+              "RX": "1",
+              "XR": "0",
+              "XX": "-1"
+            },
+            "owner_1_obey_X_hint_X": {
+              "RR": "0",
+              "RX": "1",
+              "XR": "0",
+              "XX": "-1"
+            }
+          },
+          "empirical_data_used": false,
+          "hint_accuracy": [
+            "1/2",
+            "1/2"
+          ],
+          "obedience_feasible": true,
+          "payoff_sha256": "6d8e3019695a9227585d768275f0e974faa661c6883a66afb0b91ee53ad643fe",
+          "payoffs": {
+            "RR": [
+              "1",
+              "-1"
+            ],
+            "RX": [
+              "-1",
+              "1"
+            ],
+            "XR": [
+              "-1",
+              "1"
+            ],
+            "XX": [
+              "1",
+              "-1"
+            ]
+          },
+          "profile_order": [
+            "RR",
+            "RX",
+            "XR",
+            "XX"
+          ],
+          "profile_probability_ranges": {
+            "RR": [
+              "1/4",
+              "1/4"
+            ],
+            "RX": [
+              "1/4",
+              "1/4"
+            ],
+            "XR": [
+              "1/4",
+              "1/4"
+            ],
+            "XX": [
+              "1/4",
+              "1/4"
+            ]
+          },
+          "representation": "Convex hull of the listed vertices, with nonnegative probabilities summing to one.",
+          "schema": "institutional-lab/noisy-policy-recommendations/v1",
+          "vertices": [
+            {
+              "observation_weighted_obedience_slacks": {
+                "owner_0_obey_R_hint_R": "0",
+                "owner_0_obey_R_hint_X": "0",
+                "owner_0_obey_X_hint_R": "0",
+                "owner_0_obey_X_hint_X": "0",
+                "owner_1_obey_R_hint_R": "0",
+                "owner_1_obey_R_hint_X": "0",
+                "owner_1_obey_X_hint_R": "0",
+                "owner_1_obey_X_hint_X": "0"
+              },
+              "profile_probabilities": {
+                "RR": "1/4",
+                "RX": "1/4",
+                "XR": "1/4",
+                "XX": "1/4"
+              }
+            }
+          ],
+          "whole_society_validated": false
+        },
+        {
+          "constraints": {
+            "RR_nonnegative": {
+              "RR": "1",
+              "RX": "0",
+              "XR": "0",
+              "XX": "0"
+            },
+            "RX_nonnegative": {
+              "RR": "0",
+              "RX": "1",
+              "XR": "0",
+              "XX": "0"
+            },
+            "XR_nonnegative": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "1",
+              "XX": "0"
+            },
+            "XX_nonnegative": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "0",
+              "XX": "1"
+            },
+            "owner_0_obey_R_hint_R": {
+              "RR": "51/50",
+              "RX": "-49/50",
+              "XR": "0",
+              "XX": "0"
+            },
+            "owner_0_obey_R_hint_X": {
+              "RR": "49/50",
+              "RX": "-51/50",
+              "XR": "0",
+              "XX": "0"
+            },
+            "owner_0_obey_X_hint_R": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "-51/50",
+              "XX": "49/50"
+            },
+            "owner_0_obey_X_hint_X": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "-49/50",
+              "XX": "51/50"
+            },
+            "owner_1_obey_R_hint_R": {
+              "RR": "-1",
+              "RX": "0",
+              "XR": "1",
+              "XX": "0"
+            },
+            "owner_1_obey_R_hint_X": {
+              "RR": "-1",
+              "RX": "0",
+              "XR": "1",
+              "XX": "0"
+            },
+            "owner_1_obey_X_hint_R": {
+              "RR": "0",
+              "RX": "1",
+              "XR": "0",
+              "XX": "-1"
+            },
+            "owner_1_obey_X_hint_X": {
+              "RR": "0",
+              "RX": "1",
+              "XR": "0",
+              "XX": "-1"
+            }
+          },
+          "empirical_data_used": false,
+          "hint_accuracy": [
+            "51/100",
+            "1/2"
+          ],
+          "obedience_feasible": false,
+          "payoff_sha256": "6d8e3019695a9227585d768275f0e974faa661c6883a66afb0b91ee53ad643fe",
+          "payoffs": {
+            "RR": [
+              "1",
+              "-1"
+            ],
+            "RX": [
+              "-1",
+              "1"
+            ],
+            "XR": [
+              "-1",
+              "1"
+            ],
+            "XX": [
+              "1",
+              "-1"
+            ]
+          },
+          "profile_order": [
+            "RR",
+            "RX",
+            "XR",
+            "XX"
+          ],
+          "profile_probability_ranges": null,
+          "representation": "Convex hull of the listed vertices, with nonnegative probabilities summing to one.",
+          "schema": "institutional-lab/noisy-policy-recommendations/v1",
+          "vertices": [],
+          "whole_society_validated": false
+        },
+        {
+          "constraints": {
+            "RR_nonnegative": {
+              "RR": "1",
+              "RX": "0",
+              "XR": "0",
+              "XX": "0"
+            },
+            "RX_nonnegative": {
+              "RR": "0",
+              "RX": "1",
+              "XR": "0",
+              "XX": "0"
+            },
+            "XR_nonnegative": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "1",
+              "XX": "0"
+            },
+            "XX_nonnegative": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "0",
+              "XX": "1"
+            },
+            "owner_0_obey_R_hint_R": {
+              "RR": "3/2",
+              "RX": "-1/2",
+              "XR": "0",
+              "XX": "0"
+            },
+            "owner_0_obey_R_hint_X": {
+              "RR": "1/2",
+              "RX": "-3/2",
+              "XR": "0",
+              "XX": "0"
+            },
+            "owner_0_obey_X_hint_R": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "-3/2",
+              "XX": "1/2"
+            },
+            "owner_0_obey_X_hint_X": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "-1/2",
+              "XX": "3/2"
+            },
+            "owner_1_obey_R_hint_R": {
+              "RR": "-3/2",
+              "RX": "0",
+              "XR": "1/2",
+              "XX": "0"
+            },
+            "owner_1_obey_R_hint_X": {
+              "RR": "-1/2",
+              "RX": "0",
+              "XR": "3/2",
+              "XX": "0"
+            },
+            "owner_1_obey_X_hint_R": {
+              "RR": "0",
+              "RX": "3/2",
+              "XR": "0",
+              "XX": "-1/2"
+            },
+            "owner_1_obey_X_hint_X": {
+              "RR": "0",
+              "RX": "1/2",
+              "XR": "0",
+              "XX": "-3/2"
+            }
+          },
+          "empirical_data_used": false,
+          "hint_accuracy": [
+            "3/4",
+            "3/4"
+          ],
+          "obedience_feasible": false,
+          "payoff_sha256": "6d8e3019695a9227585d768275f0e974faa661c6883a66afb0b91ee53ad643fe",
+          "payoffs": {
+            "RR": [
+              "1",
+              "-1"
+            ],
+            "RX": [
+              "-1",
+              "1"
+            ],
+            "XR": [
+              "-1",
+              "1"
+            ],
+            "XX": [
+              "1",
+              "-1"
+            ]
+          },
+          "profile_order": [
+            "RR",
+            "RX",
+            "XR",
+            "XX"
+          ],
+          "profile_probability_ranges": null,
+          "representation": "Convex hull of the listed vertices, with nonnegative probabilities summing to one.",
+          "schema": "institutional-lab/noisy-policy-recommendations/v1",
+          "vertices": [],
+          "whole_society_validated": false
+        },
+        {
+          "constraints": {
+            "RR_nonnegative": {
+              "RR": "1",
+              "RX": "0",
+              "XR": "0",
+              "XX": "0"
+            },
+            "RX_nonnegative": {
+              "RR": "0",
+              "RX": "1",
+              "XR": "0",
+              "XX": "0"
+            },
+            "XR_nonnegative": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "1",
+              "XX": "0"
+            },
+            "XX_nonnegative": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "0",
+              "XX": "1"
+            },
+            "owner_0_obey_R_hint_R": {
+              "RR": "9/5",
+              "RX": "-1/5",
+              "XR": "0",
+              "XX": "0"
+            },
+            "owner_0_obey_R_hint_X": {
+              "RR": "1/5",
+              "RX": "-9/5",
+              "XR": "0",
+              "XX": "0"
+            },
+            "owner_0_obey_X_hint_R": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "-9/5",
+              "XX": "1/5"
+            },
+            "owner_0_obey_X_hint_X": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "-1/5",
+              "XX": "9/5"
+            },
+            "owner_1_obey_R_hint_R": {
+              "RR": "-9/5",
+              "RX": "0",
+              "XR": "1/5",
+              "XX": "0"
+            },
+            "owner_1_obey_R_hint_X": {
+              "RR": "-1/5",
+              "RX": "0",
+              "XR": "9/5",
+              "XX": "0"
+            },
+            "owner_1_obey_X_hint_R": {
+              "RR": "0",
+              "RX": "9/5",
+              "XR": "0",
+              "XX": "-1/5"
+            },
+            "owner_1_obey_X_hint_X": {
+              "RR": "0",
+              "RX": "1/5",
+              "XR": "0",
+              "XX": "-9/5"
+            }
+          },
+          "empirical_data_used": false,
+          "hint_accuracy": [
+            "9/10",
+            "9/10"
+          ],
+          "obedience_feasible": false,
+          "payoff_sha256": "6d8e3019695a9227585d768275f0e974faa661c6883a66afb0b91ee53ad643fe",
+          "payoffs": {
+            "RR": [
+              "1",
+              "-1"
+            ],
+            "RX": [
+              "-1",
+              "1"
+            ],
+            "XR": [
+              "-1",
+              "1"
+            ],
+            "XX": [
+              "1",
+              "-1"
+            ]
+          },
+          "profile_order": [
+            "RR",
+            "RX",
+            "XR",
+            "XX"
+          ],
+          "profile_probability_ranges": null,
+          "representation": "Convex hull of the listed vertices, with nonnegative probabilities summing to one.",
+          "schema": "institutional-lab/noisy-policy-recommendations/v1",
+          "vertices": [],
+          "whole_society_validated": false
+        },
+        {
+          "constraints": {
+            "RR_nonnegative": {
+              "RR": "1",
+              "RX": "0",
+              "XR": "0",
+              "XX": "0"
+            },
+            "RX_nonnegative": {
+              "RR": "0",
+              "RX": "1",
+              "XR": "0",
+              "XX": "0"
+            },
+            "XR_nonnegative": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "1",
+              "XX": "0"
+            },
+            "XX_nonnegative": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "0",
+              "XX": "1"
+            },
+            "owner_0_obey_R_hint_R": {
+              "RR": "99/50",
+              "RX": "-1/50",
+              "XR": "0",
+              "XX": "0"
+            },
+            "owner_0_obey_R_hint_X": {
+              "RR": "1/50",
+              "RX": "-99/50",
+              "XR": "0",
+              "XX": "0"
+            },
+            "owner_0_obey_X_hint_R": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "-99/50",
+              "XX": "1/50"
+            },
+            "owner_0_obey_X_hint_X": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "-1/50",
+              "XX": "99/50"
+            },
+            "owner_1_obey_R_hint_R": {
+              "RR": "-99/50",
+              "RX": "0",
+              "XR": "1/50",
+              "XX": "0"
+            },
+            "owner_1_obey_R_hint_X": {
+              "RR": "-1/50",
+              "RX": "0",
+              "XR": "99/50",
+              "XX": "0"
+            },
+            "owner_1_obey_X_hint_R": {
+              "RR": "0",
+              "RX": "99/50",
+              "XR": "0",
+              "XX": "-1/50"
+            },
+            "owner_1_obey_X_hint_X": {
+              "RR": "0",
+              "RX": "1/50",
+              "XR": "0",
+              "XX": "-99/50"
+            }
+          },
+          "empirical_data_used": false,
+          "hint_accuracy": [
+            "99/100",
+            "99/100"
+          ],
+          "obedience_feasible": false,
+          "payoff_sha256": "6d8e3019695a9227585d768275f0e974faa661c6883a66afb0b91ee53ad643fe",
+          "payoffs": {
+            "RR": [
+              "1",
+              "-1"
+            ],
+            "RX": [
+              "-1",
+              "1"
+            ],
+            "XR": [
+              "-1",
+              "1"
+            ],
+            "XX": [
+              "1",
+              "-1"
+            ]
+          },
+          "profile_order": [
+            "RR",
+            "RX",
+            "XR",
+            "XX"
+          ],
+          "profile_probability_ranges": null,
+          "representation": "Convex hull of the listed vertices, with nonnegative probabilities summing to one.",
+          "schema": "institutional-lab/noisy-policy-recommendations/v1",
+          "vertices": [],
+          "whole_society_validated": false
+        },
+        {
+          "constraints": {
+            "RR_nonnegative": {
+              "RR": "1",
+              "RX": "0",
+              "XR": "0",
+              "XX": "0"
+            },
+            "RX_nonnegative": {
+              "RR": "0",
+              "RX": "1",
+              "XR": "0",
+              "XX": "0"
+            },
+            "XR_nonnegative": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "1",
+              "XX": "0"
+            },
+            "XX_nonnegative": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "0",
+              "XX": "1"
+            },
+            "owner_0_obey_R_hint_R": {
+              "RR": "2",
+              "RX": "0",
+              "XR": "0",
+              "XX": "0"
+            },
+            "owner_0_obey_R_hint_X": {
+              "RR": "0",
+              "RX": "-2",
+              "XR": "0",
+              "XX": "0"
+            },
+            "owner_0_obey_X_hint_R": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "-2",
+              "XX": "0"
+            },
+            "owner_0_obey_X_hint_X": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "0",
+              "XX": "2"
+            },
+            "owner_1_obey_R_hint_R": {
+              "RR": "-2",
+              "RX": "0",
+              "XR": "0",
+              "XX": "0"
+            },
+            "owner_1_obey_R_hint_X": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "2",
+              "XX": "0"
+            },
+            "owner_1_obey_X_hint_R": {
+              "RR": "0",
+              "RX": "2",
+              "XR": "0",
+              "XX": "0"
+            },
+            "owner_1_obey_X_hint_X": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "0",
+              "XX": "-2"
+            }
+          },
+          "empirical_data_used": false,
+          "hint_accuracy": [
+            "1",
+            "1"
+          ],
+          "obedience_feasible": false,
+          "payoff_sha256": "6d8e3019695a9227585d768275f0e974faa661c6883a66afb0b91ee53ad643fe",
+          "payoffs": {
+            "RR": [
+              "1",
+              "-1"
+            ],
+            "RX": [
+              "-1",
+              "1"
+            ],
+            "XR": [
+              "-1",
+              "1"
+            ],
+            "XX": [
+              "1",
+              "-1"
+            ]
+          },
+          "profile_order": [
+            "RR",
+            "RX",
+            "XR",
+            "XX"
+          ],
+          "profile_probability_ranges": null,
+          "representation": "Convex hull of the listed vertices, with nonnegative probabilities summing to one.",
+          "schema": "institutional-lab/noisy-policy-recommendations/v1",
+          "vertices": [],
+          "whole_society_validated": false
+        }
+      ]
+    },
+    "costly_arrivals": {
+      "cases": [
+        {
+          "constraints": {
+            "RR_nonnegative": {
+              "RR": "1",
+              "RX": "0",
+              "XR": "0",
+              "XX": "0"
+            },
+            "RX_nonnegative": {
+              "RR": "0",
+              "RX": "1",
+              "XR": "0",
+              "XX": "0"
+            },
+            "XR_nonnegative": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "1",
+              "XX": "0"
+            },
+            "XX_nonnegative": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "0",
+              "XX": "1"
+            },
+            "owner_0_obey_R_hint_R": {
+              "RR": "1/4",
+              "RX": "-11/4",
+              "XR": "0",
+              "XX": "0"
+            },
+            "owner_0_obey_R_hint_X": {
+              "RR": "1/4",
+              "RX": "-11/4",
+              "XR": "0",
+              "XX": "0"
+            },
+            "owner_0_obey_X_hint_R": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "-1/4",
+              "XX": "11/4"
+            },
+            "owner_0_obey_X_hint_X": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "-1/4",
+              "XX": "11/4"
+            },
+            "owner_1_obey_R_hint_R": {
+              "RR": "1/4",
+              "RX": "0",
+              "XR": "-11/4",
+              "XX": "0"
+            },
+            "owner_1_obey_R_hint_X": {
+              "RR": "1/4",
+              "RX": "0",
+              "XR": "-11/4",
+              "XX": "0"
+            },
+            "owner_1_obey_X_hint_R": {
+              "RR": "0",
+              "RX": "-1/4",
+              "XR": "0",
+              "XX": "11/4"
+            },
+            "owner_1_obey_X_hint_X": {
+              "RR": "0",
+              "RX": "-1/4",
+              "XR": "0",
+              "XX": "11/4"
+            }
+          },
+          "empirical_data_used": false,
+          "hint_accuracy": [
+            "1/2",
+            "1/2"
+          ],
+          "obedience_feasible": true,
+          "payoff_sha256": "1a004ecec658b5863cd33f178c23dfb82f7a4f51f26905284cc891bdc504faec",
+          "payoffs": {
+            "RR": [
+              "3",
+              "3"
+            ],
+            "RX": [
+              "5/4",
+              "5/2"
+            ],
+            "XR": [
+              "5/2",
+              "5/4"
+            ],
+            "XX": [
+              "27/4",
+              "27/4"
+            ]
+          },
+          "profile_order": [
+            "RR",
+            "RX",
+            "XR",
+            "XX"
+          ],
+          "profile_probability_ranges": {
+            "RR": [
+              "0",
+              "1"
+            ],
+            "RX": [
+              "0",
+              "11/133"
+            ],
+            "XR": [
+              "0",
+              "11/133"
+            ],
+            "XX": [
+              "0",
+              "1"
+            ]
+          },
+          "representation": "Convex hull of the listed vertices, with nonnegative probabilities summing to one.",
+          "resident_expected_net_utility_ranges": {
+            "resident_0": [
+              "0",
+              "4"
+            ],
+            "resident_1": [
+              "0",
+              "4"
+            ]
+          },
+          "schema": "institutional-lab/noisy-policy-recommendations/v1",
+          "vertices": [
+            {
+              "observation_weighted_obedience_slacks": {
+                "owner_0_obey_R_hint_R": "0",
+                "owner_0_obey_R_hint_X": "0",
+                "owner_0_obey_X_hint_R": "11/4",
+                "owner_0_obey_X_hint_X": "11/4",
+                "owner_1_obey_R_hint_R": "0",
+                "owner_1_obey_R_hint_X": "0",
+                "owner_1_obey_X_hint_R": "11/4",
+                "owner_1_obey_X_hint_X": "11/4"
+              },
+              "profile_probabilities": {
+                "RR": "0",
+                "RX": "0",
+                "XR": "0",
+                "XX": "1"
+              }
+            },
+            {
+              "observation_weighted_obedience_slacks": {
+                "owner_0_obey_R_hint_R": "0",
+                "owner_0_obey_R_hint_X": "0",
+                "owner_0_obey_X_hint_R": "0",
+                "owner_0_obey_X_hint_X": "0",
+                "owner_1_obey_R_hint_R": "0",
+                "owner_1_obey_R_hint_X": "0",
+                "owner_1_obey_X_hint_R": "0",
+                "owner_1_obey_X_hint_X": "0"
+              },
+              "profile_probabilities": {
+                "RR": "121/144",
+                "RX": "11/144",
+                "XR": "11/144",
+                "XX": "1/144"
+              }
+            },
+            {
+              "observation_weighted_obedience_slacks": {
+                "owner_0_obey_R_hint_R": "121/532",
+                "owner_0_obey_R_hint_X": "121/532",
+                "owner_0_obey_X_hint_R": "0",
+                "owner_0_obey_X_hint_X": "0",
+                "owner_1_obey_R_hint_R": "0",
+                "owner_1_obey_R_hint_X": "0",
+                "owner_1_obey_X_hint_R": "11/532",
+                "owner_1_obey_X_hint_X": "11/532"
+              },
+              "profile_probabilities": {
+                "RR": "121/133",
+                "RX": "0",
+                "XR": "11/133",
+                "XX": "1/133"
+              }
+            },
+            {
+              "observation_weighted_obedience_slacks": {
+                "owner_0_obey_R_hint_R": "0",
+                "owner_0_obey_R_hint_X": "0",
+                "owner_0_obey_X_hint_R": "11/532",
+                "owner_0_obey_X_hint_X": "11/532",
+                "owner_1_obey_R_hint_R": "121/532",
+                "owner_1_obey_R_hint_X": "121/532",
+                "owner_1_obey_X_hint_R": "0",
+                "owner_1_obey_X_hint_X": "0"
+              },
+              "profile_probabilities": {
+                "RR": "121/133",
+                "RX": "11/133",
+                "XR": "0",
+                "XX": "1/133"
+              }
+            },
+            {
+              "observation_weighted_obedience_slacks": {
+                "owner_0_obey_R_hint_R": "1/4",
+                "owner_0_obey_R_hint_X": "1/4",
+                "owner_0_obey_X_hint_R": "0",
+                "owner_0_obey_X_hint_X": "0",
+                "owner_1_obey_R_hint_R": "1/4",
+                "owner_1_obey_R_hint_X": "1/4",
+                "owner_1_obey_X_hint_R": "0",
+                "owner_1_obey_X_hint_X": "0"
+              },
+              "profile_probabilities": {
+                "RR": "1",
+                "RX": "0",
+                "XR": "0",
+                "XX": "0"
+              }
+            }
+          ],
+          "whole_society_validated": false
+        },
+        {
+          "constraints": {
+            "RR_nonnegative": {
+              "RR": "1",
+              "RX": "0",
+              "XR": "0",
+              "XX": "0"
+            },
+            "RX_nonnegative": {
+              "RR": "0",
+              "RX": "1",
+              "XR": "0",
+              "XX": "0"
+            },
+            "XR_nonnegative": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "1",
+              "XX": "0"
+            },
+            "XX_nonnegative": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "0",
+              "XX": "1"
+            },
+            "owner_0_obey_R_hint_R": {
+              "RR": "3/8",
+              "RX": "-11/8",
+              "XR": "0",
+              "XX": "0"
+            },
+            "owner_0_obey_R_hint_X": {
+              "RR": "1/8",
+              "RX": "-33/8",
+              "XR": "0",
+              "XX": "0"
+            },
+            "owner_0_obey_X_hint_R": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "-3/8",
+              "XX": "11/8"
+            },
+            "owner_0_obey_X_hint_X": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "-1/8",
+              "XX": "33/8"
+            },
+            "owner_1_obey_R_hint_R": {
+              "RR": "3/8",
+              "RX": "0",
+              "XR": "-11/8",
+              "XX": "0"
+            },
+            "owner_1_obey_R_hint_X": {
+              "RR": "1/8",
+              "RX": "0",
+              "XR": "-33/8",
+              "XX": "0"
+            },
+            "owner_1_obey_X_hint_R": {
+              "RR": "0",
+              "RX": "-3/8",
+              "XR": "0",
+              "XX": "11/8"
+            },
+            "owner_1_obey_X_hint_X": {
+              "RR": "0",
+              "RX": "-1/8",
+              "XR": "0",
+              "XX": "33/8"
+            }
+          },
+          "empirical_data_used": false,
+          "hint_accuracy": [
+            "3/4",
+            "3/4"
+          ],
+          "obedience_feasible": true,
+          "payoff_sha256": "1a004ecec658b5863cd33f178c23dfb82f7a4f51f26905284cc891bdc504faec",
+          "payoffs": {
+            "RR": [
+              "3",
+              "3"
+            ],
+            "RX": [
+              "5/4",
+              "5/2"
+            ],
+            "XR": [
+              "5/2",
+              "5/4"
+            ],
+            "XX": [
+              "27/4",
+              "27/4"
+            ]
+          },
+          "profile_order": [
+            "RR",
+            "RX",
+            "XR",
+            "XX"
+          ],
+          "profile_probability_ranges": {
+            "RR": [
+              "0",
+              "1"
+            ],
+            "RX": [
+              "0",
+              "11/377"
+            ],
+            "XR": [
+              "0",
+              "11/377"
+            ],
+            "XX": [
+              "0",
+              "1"
+            ]
+          },
+          "representation": "Convex hull of the listed vertices, with nonnegative probabilities summing to one.",
+          "resident_expected_net_utility_ranges": {
+            "resident_0": [
+              "0",
+              "4"
+            ],
+            "resident_1": [
+              "0",
+              "4"
+            ]
+          },
+          "schema": "institutional-lab/noisy-policy-recommendations/v1",
+          "vertices": [
+            {
+              "observation_weighted_obedience_slacks": {
+                "owner_0_obey_R_hint_R": "0",
+                "owner_0_obey_R_hint_X": "0",
+                "owner_0_obey_X_hint_R": "11/8",
+                "owner_0_obey_X_hint_X": "33/8",
+                "owner_1_obey_R_hint_R": "0",
+                "owner_1_obey_R_hint_X": "0",
+                "owner_1_obey_X_hint_R": "11/8",
+                "owner_1_obey_X_hint_X": "33/8"
+              },
+              "profile_probabilities": {
+                "RR": "0",
+                "RX": "0",
+                "XR": "0",
+                "XX": "1"
+              }
+            },
+            {
+              "observation_weighted_obedience_slacks": {
+                "owner_0_obey_R_hint_R": "121/388",
+                "owner_0_obey_R_hint_X": "0",
+                "owner_0_obey_X_hint_R": "0",
+                "owner_0_obey_X_hint_X": "11/388",
+                "owner_1_obey_R_hint_R": "121/388",
+                "owner_1_obey_R_hint_X": "0",
+                "owner_1_obey_X_hint_R": "0",
+                "owner_1_obey_X_hint_X": "11/388"
+              },
+              "profile_probabilities": {
+                "RR": "363/388",
+                "RX": "11/388",
+                "XR": "11/388",
+                "XX": "3/388"
+              }
+            },
+            {
+              "observation_weighted_obedience_slacks": {
+                "owner_0_obey_R_hint_R": "1089/3016",
+                "owner_0_obey_R_hint_X": "363/3016",
+                "owner_0_obey_X_hint_R": "0",
+                "owner_0_obey_X_hint_X": "11/377",
+                "owner_1_obey_R_hint_R": "121/377",
+                "owner_1_obey_R_hint_X": "0",
+                "owner_1_obey_X_hint_R": "33/3016",
+                "owner_1_obey_X_hint_X": "99/3016"
+              },
+              "profile_probabilities": {
+                "RR": "363/377",
+                "RX": "0",
+                "XR": "11/377",
+                "XX": "3/377"
+              }
+            },
+            {
+              "observation_weighted_obedience_slacks": {
+                "owner_0_obey_R_hint_R": "121/377",
+                "owner_0_obey_R_hint_X": "0",
+                "owner_0_obey_X_hint_R": "33/3016",
+                "owner_0_obey_X_hint_X": "99/3016",
+                "owner_1_obey_R_hint_R": "1089/3016",
+                "owner_1_obey_R_hint_X": "363/3016",
+                "owner_1_obey_X_hint_R": "0",
+                "owner_1_obey_X_hint_X": "11/377"
+              },
+              "profile_probabilities": {
+                "RR": "363/377",
+                "RX": "11/377",
+                "XR": "0",
+                "XX": "3/377"
+              }
+            },
+            {
+              "observation_weighted_obedience_slacks": {
+                "owner_0_obey_R_hint_R": "3/8",
+                "owner_0_obey_R_hint_X": "1/8",
+                "owner_0_obey_X_hint_R": "0",
+                "owner_0_obey_X_hint_X": "0",
+                "owner_1_obey_R_hint_R": "3/8",
+                "owner_1_obey_R_hint_X": "1/8",
+                "owner_1_obey_X_hint_R": "0",
+                "owner_1_obey_X_hint_X": "0"
+              },
+              "profile_probabilities": {
+                "RR": "1",
+                "RX": "0",
+                "XR": "0",
+                "XX": "0"
+              }
+            }
+          ],
+          "whole_society_validated": false
+        },
+        {
+          "constraints": {
+            "RR_nonnegative": {
+              "RR": "1",
+              "RX": "0",
+              "XR": "0",
+              "XX": "0"
+            },
+            "RX_nonnegative": {
+              "RR": "0",
+              "RX": "1",
+              "XR": "0",
+              "XX": "0"
+            },
+            "XR_nonnegative": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "1",
+              "XX": "0"
+            },
+            "XX_nonnegative": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "0",
+              "XX": "1"
+            },
+            "owner_0_obey_R_hint_R": {
+              "RR": "9/20",
+              "RX": "-11/20",
+              "XR": "0",
+              "XX": "0"
+            },
+            "owner_0_obey_R_hint_X": {
+              "RR": "1/20",
+              "RX": "-99/20",
+              "XR": "0",
+              "XX": "0"
+            },
+            "owner_0_obey_X_hint_R": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "-9/20",
+              "XX": "11/20"
+            },
+            "owner_0_obey_X_hint_X": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "-1/20",
+              "XX": "99/20"
+            },
+            "owner_1_obey_R_hint_R": {
+              "RR": "9/20",
+              "RX": "0",
+              "XR": "-11/20",
+              "XX": "0"
+            },
+            "owner_1_obey_R_hint_X": {
+              "RR": "1/20",
+              "RX": "0",
+              "XR": "-99/20",
+              "XX": "0"
+            },
+            "owner_1_obey_X_hint_R": {
+              "RR": "0",
+              "RX": "-9/20",
+              "XR": "0",
+              "XX": "11/20"
+            },
+            "owner_1_obey_X_hint_X": {
+              "RR": "0",
+              "RX": "-1/20",
+              "XR": "0",
+              "XX": "99/20"
+            }
+          },
+          "empirical_data_used": false,
+          "hint_accuracy": [
+            "9/10",
+            "9/10"
+          ],
+          "obedience_feasible": true,
+          "payoff_sha256": "1a004ecec658b5863cd33f178c23dfb82f7a4f51f26905284cc891bdc504faec",
+          "payoffs": {
+            "RR": [
+              "3",
+              "3"
+            ],
+            "RX": [
+              "5/4",
+              "5/2"
+            ],
+            "XR": [
+              "5/2",
+              "5/4"
+            ],
+            "XX": [
+              "27/4",
+              "27/4"
+            ]
+          },
+          "profile_order": [
+            "RR",
+            "RX",
+            "XR",
+            "XX"
+          ],
+          "profile_probability_ranges": {
+            "RR": [
+              "0",
+              "1"
+            ],
+            "RX": [
+              "0",
+              "11/1109"
+            ],
+            "XR": [
+              "0",
+              "11/1109"
+            ],
+            "XX": [
+              "0",
+              "1"
+            ]
+          },
+          "representation": "Convex hull of the listed vertices, with nonnegative probabilities summing to one.",
+          "resident_expected_net_utility_ranges": {
+            "resident_0": [
+              "0",
+              "4"
+            ],
+            "resident_1": [
+              "0",
+              "4"
+            ]
+          },
+          "schema": "institutional-lab/noisy-policy-recommendations/v1",
+          "vertices": [
+            {
+              "observation_weighted_obedience_slacks": {
+                "owner_0_obey_R_hint_R": "0",
+                "owner_0_obey_R_hint_X": "0",
+                "owner_0_obey_X_hint_R": "11/20",
+                "owner_0_obey_X_hint_X": "99/20",
+                "owner_1_obey_R_hint_R": "0",
+                "owner_1_obey_R_hint_X": "0",
+                "owner_1_obey_X_hint_R": "11/20",
+                "owner_1_obey_X_hint_X": "99/20"
+              },
+              "profile_probabilities": {
+                "RR": "0",
+                "RX": "0",
+                "XR": "0",
+                "XX": "1"
+              }
+            },
+            {
+              "observation_weighted_obedience_slacks": {
+                "owner_0_obey_R_hint_R": "121/280",
+                "owner_0_obey_R_hint_X": "0",
+                "owner_0_obey_X_hint_R": "0",
+                "owner_0_obey_X_hint_X": "11/280",
+                "owner_1_obey_R_hint_R": "121/280",
+                "owner_1_obey_R_hint_X": "0",
+                "owner_1_obey_X_hint_R": "0",
+                "owner_1_obey_X_hint_X": "11/280"
+              },
+              "profile_probabilities": {
+                "RR": "1089/1120",
+                "RX": "11/1120",
+                "XR": "11/1120",
+                "XX": "9/1120"
+              }
+            },
+            {
+              "observation_weighted_obedience_slacks": {
+                "owner_0_obey_R_hint_R": "9801/22180",
+                "owner_0_obey_R_hint_X": "1089/22180",
+                "owner_0_obey_X_hint_R": "0",
+                "owner_0_obey_X_hint_X": "44/1109",
+                "owner_1_obey_R_hint_R": "484/1109",
+                "owner_1_obey_R_hint_X": "0",
+                "owner_1_obey_X_hint_R": "99/22180",
+                "owner_1_obey_X_hint_X": "891/22180"
+              },
+              "profile_probabilities": {
+                "RR": "1089/1109",
+                "RX": "0",
+                "XR": "11/1109",
+                "XX": "9/1109"
+              }
+            },
+            {
+              "observation_weighted_obedience_slacks": {
+                "owner_0_obey_R_hint_R": "484/1109",
+                "owner_0_obey_R_hint_X": "0",
+                "owner_0_obey_X_hint_R": "99/22180",
+                "owner_0_obey_X_hint_X": "891/22180",
+                "owner_1_obey_R_hint_R": "9801/22180",
+                "owner_1_obey_R_hint_X": "1089/22180",
+                "owner_1_obey_X_hint_R": "0",
+                "owner_1_obey_X_hint_X": "44/1109"
+              },
+              "profile_probabilities": {
+                "RR": "1089/1109",
+                "RX": "11/1109",
+                "XR": "0",
+                "XX": "9/1109"
+              }
+            },
+            {
+              "observation_weighted_obedience_slacks": {
+                "owner_0_obey_R_hint_R": "9/20",
+                "owner_0_obey_R_hint_X": "1/20",
+                "owner_0_obey_X_hint_R": "0",
+                "owner_0_obey_X_hint_X": "0",
+                "owner_1_obey_R_hint_R": "9/20",
+                "owner_1_obey_R_hint_X": "1/20",
+                "owner_1_obey_X_hint_R": "0",
+                "owner_1_obey_X_hint_X": "0"
+              },
+              "profile_probabilities": {
+                "RR": "1",
+                "RX": "0",
+                "XR": "0",
+                "XX": "0"
+              }
+            }
+          ],
+          "whole_society_validated": false
+        },
+        {
+          "constraints": {
+            "RR_nonnegative": {
+              "RR": "1",
+              "RX": "0",
+              "XR": "0",
+              "XX": "0"
+            },
+            "RX_nonnegative": {
+              "RR": "0",
+              "RX": "1",
+              "XR": "0",
+              "XX": "0"
+            },
+            "XR_nonnegative": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "1",
+              "XX": "0"
+            },
+            "XX_nonnegative": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "0",
+              "XX": "1"
+            },
+            "owner_0_obey_R_hint_R": {
+              "RR": "99/200",
+              "RX": "-11/200",
+              "XR": "0",
+              "XX": "0"
+            },
+            "owner_0_obey_R_hint_X": {
+              "RR": "1/200",
+              "RX": "-1089/200",
+              "XR": "0",
+              "XX": "0"
+            },
+            "owner_0_obey_X_hint_R": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "-99/200",
+              "XX": "11/200"
+            },
+            "owner_0_obey_X_hint_X": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "-1/200",
+              "XX": "1089/200"
+            },
+            "owner_1_obey_R_hint_R": {
+              "RR": "99/200",
+              "RX": "0",
+              "XR": "-11/200",
+              "XX": "0"
+            },
+            "owner_1_obey_R_hint_X": {
+              "RR": "1/200",
+              "RX": "0",
+              "XR": "-1089/200",
+              "XX": "0"
+            },
+            "owner_1_obey_X_hint_R": {
+              "RR": "0",
+              "RX": "-99/200",
+              "XR": "0",
+              "XX": "11/200"
+            },
+            "owner_1_obey_X_hint_X": {
+              "RR": "0",
+              "RX": "-1/200",
+              "XR": "0",
+              "XX": "1089/200"
+            }
+          },
+          "empirical_data_used": false,
+          "hint_accuracy": [
+            "99/100",
+            "99/100"
+          ],
+          "obedience_feasible": true,
+          "payoff_sha256": "1a004ecec658b5863cd33f178c23dfb82f7a4f51f26905284cc891bdc504faec",
+          "payoffs": {
+            "RR": [
+              "3",
+              "3"
+            ],
+            "RX": [
+              "5/4",
+              "5/2"
+            ],
+            "XR": [
+              "5/2",
+              "5/4"
+            ],
+            "XX": [
+              "27/4",
+              "27/4"
+            ]
+          },
+          "profile_order": [
+            "RR",
+            "RX",
+            "XR",
+            "XX"
+          ],
+          "profile_probability_ranges": {
+            "RR": [
+              "0",
+              "1"
+            ],
+            "RX": [
+              "0",
+              "1/1099"
+            ],
+            "XR": [
+              "0",
+              "1/1099"
+            ],
+            "XX": [
+              "0",
+              "1"
+            ]
+          },
+          "representation": "Convex hull of the listed vertices, with nonnegative probabilities summing to one.",
+          "resident_expected_net_utility_ranges": {
+            "resident_0": [
+              "0",
+              "4"
+            ],
+            "resident_1": [
+              "0",
+              "4"
+            ]
+          },
+          "schema": "institutional-lab/noisy-policy-recommendations/v1",
+          "vertices": [
+            {
+              "observation_weighted_obedience_slacks": {
+                "owner_0_obey_R_hint_R": "0",
+                "owner_0_obey_R_hint_X": "0",
+                "owner_0_obey_X_hint_R": "11/200",
+                "owner_0_obey_X_hint_X": "1089/200",
+                "owner_1_obey_R_hint_R": "0",
+                "owner_1_obey_R_hint_X": "0",
+                "owner_1_obey_X_hint_R": "11/200",
+                "owner_1_obey_X_hint_X": "1089/200"
+              },
+              "profile_probabilities": {
+                "RR": "0",
+                "RX": "0",
+                "XR": "0",
+                "XX": "1"
+              }
+            },
+            {
+              "observation_weighted_obedience_slacks": {
+                "owner_0_obey_R_hint_R": "49/100",
+                "owner_0_obey_R_hint_X": "0",
+                "owner_0_obey_X_hint_R": "0",
+                "owner_0_obey_X_hint_X": "49/1100",
+                "owner_1_obey_R_hint_R": "49/100",
+                "owner_1_obey_R_hint_X": "0",
+                "owner_1_obey_X_hint_R": "0",
+                "owner_1_obey_X_hint_X": "49/1100"
+              },
+              "profile_probabilities": {
+                "RR": "99/100",
+                "RX": "1/1100",
+                "XR": "1/1100",
+                "XX": "9/1100"
+              }
+            },
+            {
+              "observation_weighted_obedience_slacks": {
+                "owner_0_obey_R_hint_R": "107811/219800",
+                "owner_0_obey_R_hint_X": "1089/219800",
+                "owner_0_obey_X_hint_R": "0",
+                "owner_0_obey_X_hint_X": "7/157",
+                "owner_1_obey_R_hint_R": "77/157",
+                "owner_1_obey_R_hint_X": "0",
+                "owner_1_obey_X_hint_R": "99/219800",
+                "owner_1_obey_X_hint_X": "9801/219800"
+              },
+              "profile_probabilities": {
+                "RR": "1089/1099",
+                "RX": "0",
+                "XR": "1/1099",
+                "XX": "9/1099"
+              }
+            },
+            {
+              "observation_weighted_obedience_slacks": {
+                "owner_0_obey_R_hint_R": "77/157",
+                "owner_0_obey_R_hint_X": "0",
+                "owner_0_obey_X_hint_R": "99/219800",
+                "owner_0_obey_X_hint_X": "9801/219800",
+                "owner_1_obey_R_hint_R": "107811/219800",
+                "owner_1_obey_R_hint_X": "1089/219800",
+                "owner_1_obey_X_hint_R": "0",
+                "owner_1_obey_X_hint_X": "7/157"
+              },
+              "profile_probabilities": {
+                "RR": "1089/1099",
+                "RX": "1/1099",
+                "XR": "0",
+                "XX": "9/1099"
+              }
+            },
+            {
+              "observation_weighted_obedience_slacks": {
+                "owner_0_obey_R_hint_R": "99/200",
+                "owner_0_obey_R_hint_X": "1/200",
+                "owner_0_obey_X_hint_R": "0",
+                "owner_0_obey_X_hint_X": "0",
+                "owner_1_obey_R_hint_R": "99/200",
+                "owner_1_obey_R_hint_X": "1/200",
+                "owner_1_obey_X_hint_R": "0",
+                "owner_1_obey_X_hint_X": "0"
+              },
+              "profile_probabilities": {
+                "RR": "1",
+                "RX": "0",
+                "XR": "0",
+                "XX": "0"
+              }
+            }
+          ],
+          "whole_society_validated": false
+        },
+        {
+          "constraints": {
+            "RR_nonnegative": {
+              "RR": "1",
+              "RX": "0",
+              "XR": "0",
+              "XX": "0"
+            },
+            "RX_nonnegative": {
+              "RR": "0",
+              "RX": "1",
+              "XR": "0",
+              "XX": "0"
+            },
+            "XR_nonnegative": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "1",
+              "XX": "0"
+            },
+            "XX_nonnegative": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "0",
+              "XX": "1"
+            },
+            "owner_0_obey_R_hint_R": {
+              "RR": "1/2",
+              "RX": "0",
+              "XR": "0",
+              "XX": "0"
+            },
+            "owner_0_obey_R_hint_X": {
+              "RR": "0",
+              "RX": "-11/2",
+              "XR": "0",
+              "XX": "0"
+            },
+            "owner_0_obey_X_hint_R": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "-1/2",
+              "XX": "0"
+            },
+            "owner_0_obey_X_hint_X": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "0",
+              "XX": "11/2"
+            },
+            "owner_1_obey_R_hint_R": {
+              "RR": "1/2",
+              "RX": "0",
+              "XR": "0",
+              "XX": "0"
+            },
+            "owner_1_obey_R_hint_X": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "-11/2",
+              "XX": "0"
+            },
+            "owner_1_obey_X_hint_R": {
+              "RR": "0",
+              "RX": "-1/2",
+              "XR": "0",
+              "XX": "0"
+            },
+            "owner_1_obey_X_hint_X": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "0",
+              "XX": "11/2"
+            }
+          },
+          "empirical_data_used": false,
+          "hint_accuracy": [
+            "1",
+            "1"
+          ],
+          "obedience_feasible": true,
+          "payoff_sha256": "1a004ecec658b5863cd33f178c23dfb82f7a4f51f26905284cc891bdc504faec",
+          "payoffs": {
+            "RR": [
+              "3",
+              "3"
+            ],
+            "RX": [
+              "5/4",
+              "5/2"
+            ],
+            "XR": [
+              "5/2",
+              "5/4"
+            ],
+            "XX": [
+              "27/4",
+              "27/4"
+            ]
+          },
+          "profile_order": [
+            "RR",
+            "RX",
+            "XR",
+            "XX"
+          ],
+          "profile_probability_ranges": {
+            "RR": [
+              "0",
+              "1"
+            ],
+            "RX": [
+              "0",
+              "0"
+            ],
+            "XR": [
+              "0",
+              "0"
+            ],
+            "XX": [
+              "0",
+              "1"
+            ]
+          },
+          "representation": "Convex hull of the listed vertices, with nonnegative probabilities summing to one.",
+          "resident_expected_net_utility_ranges": {
+            "resident_0": [
+              "0",
+              "4"
+            ],
+            "resident_1": [
+              "0",
+              "4"
+            ]
+          },
+          "schema": "institutional-lab/noisy-policy-recommendations/v1",
+          "vertices": [
+            {
+              "observation_weighted_obedience_slacks": {
+                "owner_0_obey_R_hint_R": "0",
+                "owner_0_obey_R_hint_X": "0",
+                "owner_0_obey_X_hint_R": "0",
+                "owner_0_obey_X_hint_X": "11/2",
+                "owner_1_obey_R_hint_R": "0",
+                "owner_1_obey_R_hint_X": "0",
+                "owner_1_obey_X_hint_R": "0",
+                "owner_1_obey_X_hint_X": "11/2"
+              },
+              "profile_probabilities": {
+                "RR": "0",
+                "RX": "0",
+                "XR": "0",
+                "XX": "1"
+              }
+            },
+            {
+              "observation_weighted_obedience_slacks": {
+                "owner_0_obey_R_hint_R": "1/2",
+                "owner_0_obey_R_hint_X": "0",
+                "owner_0_obey_X_hint_R": "0",
+                "owner_0_obey_X_hint_X": "0",
+                "owner_1_obey_R_hint_R": "1/2",
+                "owner_1_obey_R_hint_X": "0",
+                "owner_1_obey_X_hint_R": "0",
+                "owner_1_obey_X_hint_X": "0"
+              },
+              "profile_probabilities": {
+                "RR": "1",
+                "RX": "0",
+                "XR": "0",
+                "XX": "0"
+              }
+            }
+          ],
+          "whole_society_validated": false
+        },
+        {
+          "constraints": {
+            "RR_nonnegative": {
+              "RR": "1",
+              "RX": "0",
+              "XR": "0",
+              "XX": "0"
+            },
+            "RX_nonnegative": {
+              "RR": "0",
+              "RX": "1",
+              "XR": "0",
+              "XX": "0"
+            },
+            "XR_nonnegative": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "1",
+              "XX": "0"
+            },
+            "XX_nonnegative": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "0",
+              "XX": "1"
+            },
+            "owner_0_obey_R_hint_R": {
+              "RR": "3/8",
+              "RX": "-11/8",
+              "XR": "0",
+              "XX": "0"
+            },
+            "owner_0_obey_R_hint_X": {
+              "RR": "1/8",
+              "RX": "-33/8",
+              "XR": "0",
+              "XX": "0"
+            },
+            "owner_0_obey_X_hint_R": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "-3/8",
+              "XX": "11/8"
+            },
+            "owner_0_obey_X_hint_X": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "-1/8",
+              "XX": "33/8"
+            },
+            "owner_1_obey_R_hint_R": {
+              "RR": "1/4",
+              "RX": "0",
+              "XR": "-11/4",
+              "XX": "0"
+            },
+            "owner_1_obey_R_hint_X": {
+              "RR": "1/4",
+              "RX": "0",
+              "XR": "-11/4",
+              "XX": "0"
+            },
+            "owner_1_obey_X_hint_R": {
+              "RR": "0",
+              "RX": "-1/4",
+              "XR": "0",
+              "XX": "11/4"
+            },
+            "owner_1_obey_X_hint_X": {
+              "RR": "0",
+              "RX": "-1/4",
+              "XR": "0",
+              "XX": "11/4"
+            }
+          },
+          "empirical_data_used": false,
+          "hint_accuracy": [
+            "3/4",
+            "1/2"
+          ],
+          "obedience_feasible": true,
+          "payoff_sha256": "1a004ecec658b5863cd33f178c23dfb82f7a4f51f26905284cc891bdc504faec",
+          "payoffs": {
+            "RR": [
+              "3",
+              "3"
+            ],
+            "RX": [
+              "5/4",
+              "5/2"
+            ],
+            "XR": [
+              "5/2",
+              "5/4"
+            ],
+            "XX": [
+              "27/4",
+              "27/4"
+            ]
+          },
+          "profile_order": [
+            "RR",
+            "RX",
+            "XR",
+            "XX"
+          ],
+          "profile_probability_ranges": {
+            "RR": [
+              "0",
+              "1"
+            ],
+            "RX": [
+              "0",
+              "11/375"
+            ],
+            "XR": [
+              "0",
+              "11/135"
+            ],
+            "XX": [
+              "0",
+              "1"
+            ]
+          },
+          "representation": "Convex hull of the listed vertices, with nonnegative probabilities summing to one.",
+          "resident_expected_net_utility_ranges": {
+            "resident_0": [
+              "0",
+              "4"
+            ],
+            "resident_1": [
+              "0",
+              "4"
+            ]
+          },
+          "schema": "institutional-lab/noisy-policy-recommendations/v1",
+          "vertices": [
+            {
+              "observation_weighted_obedience_slacks": {
+                "owner_0_obey_R_hint_R": "0",
+                "owner_0_obey_R_hint_X": "0",
+                "owner_0_obey_X_hint_R": "11/8",
+                "owner_0_obey_X_hint_X": "33/8",
+                "owner_1_obey_R_hint_R": "0",
+                "owner_1_obey_R_hint_X": "0",
+                "owner_1_obey_X_hint_R": "11/4",
+                "owner_1_obey_X_hint_X": "11/4"
+              },
+              "profile_probabilities": {
+                "RR": "0",
+                "RX": "0",
+                "XR": "0",
+                "XX": "1"
+              }
+            },
+            {
+              "observation_weighted_obedience_slacks": {
+                "owner_0_obey_R_hint_R": "121/416",
+                "owner_0_obey_R_hint_X": "0",
+                "owner_0_obey_X_hint_R": "0",
+                "owner_0_obey_X_hint_X": "33/416",
+                "owner_1_obey_R_hint_R": "0",
+                "owner_1_obey_R_hint_X": "0",
+                "owner_1_obey_X_hint_R": "11/208",
+                "owner_1_obey_X_hint_X": "11/208"
+              },
+              "profile_probabilities": {
+                "RR": "363/416",
+                "RX": "11/416",
+                "XR": "33/416",
+                "XX": "9/416"
+              }
+            },
+            {
+              "observation_weighted_obedience_slacks": {
+                "owner_0_obey_R_hint_R": "121/360",
+                "owner_0_obey_R_hint_X": "121/1080",
+                "owner_0_obey_X_hint_R": "0",
+                "owner_0_obey_X_hint_X": "11/135",
+                "owner_1_obey_R_hint_R": "0",
+                "owner_1_obey_R_hint_X": "0",
+                "owner_1_obey_X_hint_R": "11/180",
+                "owner_1_obey_X_hint_X": "11/180"
+              },
+              "profile_probabilities": {
+                "RR": "121/135",
+                "RX": "0",
+                "XR": "11/135",
+                "XX": "1/45"
+              }
+            },
+            {
+              "observation_weighted_obedience_slacks": {
+                "owner_0_obey_R_hint_R": "363/1136",
+                "owner_0_obey_R_hint_X": "0",
+                "owner_0_obey_X_hint_R": "0",
+                "owner_0_obey_X_hint_X": "11/1136",
+                "owner_1_obey_R_hint_R": "121/568",
+                "owner_1_obey_R_hint_X": "121/568",
+                "owner_1_obey_X_hint_R": "0",
+                "owner_1_obey_X_hint_X": "0"
+              },
+              "profile_probabilities": {
+                "RR": "1089/1136",
+                "RX": "33/1136",
+                "XR": "11/1136",
+                "XX": "3/1136"
+              }
+            },
+            {
+              "observation_weighted_obedience_slacks": {
+                "owner_0_obey_R_hint_R": "121/375",
+                "owner_0_obey_R_hint_X": "0",
+                "owner_0_obey_X_hint_R": "11/3000",
+                "owner_0_obey_X_hint_X": "11/1000",
+                "owner_1_obey_R_hint_R": "121/500",
+                "owner_1_obey_R_hint_X": "121/500",
+                "owner_1_obey_X_hint_R": "0",
+                "owner_1_obey_X_hint_X": "0"
+              },
+              "profile_probabilities": {
+                "RR": "121/125",
+                "RX": "11/375",
+                "XR": "0",
+                "XX": "1/375"
+              }
+            },
+            {
+              "observation_weighted_obedience_slacks": {
+                "owner_0_obey_R_hint_R": "3/8",
+                "owner_0_obey_R_hint_X": "1/8",
+                "owner_0_obey_X_hint_R": "0",
+                "owner_0_obey_X_hint_X": "0",
+                "owner_1_obey_R_hint_R": "1/4",
+                "owner_1_obey_R_hint_X": "1/4",
+                "owner_1_obey_X_hint_R": "0",
+                "owner_1_obey_X_hint_X": "0"
+              },
+              "profile_probabilities": {
+                "RR": "1",
+                "RX": "0",
+                "XR": "0",
+                "XX": "0"
+              }
+            }
+          ],
+          "whole_society_validated": false
+        },
+        {
+          "constraints": {
+            "RR_nonnegative": {
+              "RR": "1",
+              "RX": "0",
+              "XR": "0",
+              "XX": "0"
+            },
+            "RX_nonnegative": {
+              "RR": "0",
+              "RX": "1",
+              "XR": "0",
+              "XX": "0"
+            },
+            "XR_nonnegative": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "1",
+              "XX": "0"
+            },
+            "XX_nonnegative": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "0",
+              "XX": "1"
+            },
+            "owner_0_obey_R_hint_R": {
+              "RR": "1/4",
+              "RX": "-11/4",
+              "XR": "0",
+              "XX": "0"
+            },
+            "owner_0_obey_R_hint_X": {
+              "RR": "1/4",
+              "RX": "-11/4",
+              "XR": "0",
+              "XX": "0"
+            },
+            "owner_0_obey_X_hint_R": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "-1/4",
+              "XX": "11/4"
+            },
+            "owner_0_obey_X_hint_X": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "-1/4",
+              "XX": "11/4"
+            },
+            "owner_1_obey_R_hint_R": {
+              "RR": "3/8",
+              "RX": "0",
+              "XR": "-11/8",
+              "XX": "0"
+            },
+            "owner_1_obey_R_hint_X": {
+              "RR": "1/8",
+              "RX": "0",
+              "XR": "-33/8",
+              "XX": "0"
+            },
+            "owner_1_obey_X_hint_R": {
+              "RR": "0",
+              "RX": "-3/8",
+              "XR": "0",
+              "XX": "11/8"
+            },
+            "owner_1_obey_X_hint_X": {
+              "RR": "0",
+              "RX": "-1/8",
+              "XR": "0",
+              "XX": "33/8"
+            }
+          },
+          "empirical_data_used": false,
+          "hint_accuracy": [
+            "1/2",
+            "3/4"
+          ],
+          "obedience_feasible": true,
+          "payoff_sha256": "1a004ecec658b5863cd33f178c23dfb82f7a4f51f26905284cc891bdc504faec",
+          "payoffs": {
+            "RR": [
+              "3",
+              "3"
+            ],
+            "RX": [
+              "5/4",
+              "5/2"
+            ],
+            "XR": [
+              "5/2",
+              "5/4"
+            ],
+            "XX": [
+              "27/4",
+              "27/4"
+            ]
+          },
+          "profile_order": [
+            "RR",
+            "RX",
+            "XR",
+            "XX"
+          ],
+          "profile_probability_ranges": {
+            "RR": [
+              "0",
+              "1"
+            ],
+            "RX": [
+              "0",
+              "11/135"
+            ],
+            "XR": [
+              "0",
+              "11/375"
+            ],
+            "XX": [
+              "0",
+              "1"
+            ]
+          },
+          "representation": "Convex hull of the listed vertices, with nonnegative probabilities summing to one.",
+          "resident_expected_net_utility_ranges": {
+            "resident_0": [
+              "0",
+              "4"
+            ],
+            "resident_1": [
+              "0",
+              "4"
+            ]
+          },
+          "schema": "institutional-lab/noisy-policy-recommendations/v1",
+          "vertices": [
+            {
+              "observation_weighted_obedience_slacks": {
+                "owner_0_obey_R_hint_R": "0",
+                "owner_0_obey_R_hint_X": "0",
+                "owner_0_obey_X_hint_R": "11/4",
+                "owner_0_obey_X_hint_X": "11/4",
+                "owner_1_obey_R_hint_R": "0",
+                "owner_1_obey_R_hint_X": "0",
+                "owner_1_obey_X_hint_R": "11/8",
+                "owner_1_obey_X_hint_X": "33/8"
+              },
+              "profile_probabilities": {
+                "RR": "0",
+                "RX": "0",
+                "XR": "0",
+                "XX": "1"
+              }
+            },
+            {
+              "observation_weighted_obedience_slacks": {
+                "owner_0_obey_R_hint_R": "0",
+                "owner_0_obey_R_hint_X": "0",
+                "owner_0_obey_X_hint_R": "11/208",
+                "owner_0_obey_X_hint_X": "11/208",
+                "owner_1_obey_R_hint_R": "121/416",
+                "owner_1_obey_R_hint_X": "0",
+                "owner_1_obey_X_hint_R": "0",
+                "owner_1_obey_X_hint_X": "33/416"
+              },
+              "profile_probabilities": {
+                "RR": "363/416",
+                "RX": "33/416",
+                "XR": "11/416",
+                "XX": "9/416"
+              }
+            },
+            {
+              "observation_weighted_obedience_slacks": {
+                "owner_0_obey_R_hint_R": "0",
+                "owner_0_obey_R_hint_X": "0",
+                "owner_0_obey_X_hint_R": "11/180",
+                "owner_0_obey_X_hint_X": "11/180",
+                "owner_1_obey_R_hint_R": "121/360",
+                "owner_1_obey_R_hint_X": "121/1080",
+                "owner_1_obey_X_hint_R": "0",
+                "owner_1_obey_X_hint_X": "11/135"
+              },
+              "profile_probabilities": {
+                "RR": "121/135",
+                "RX": "11/135",
+                "XR": "0",
+                "XX": "1/45"
+              }
+            },
+            {
+              "observation_weighted_obedience_slacks": {
+                "owner_0_obey_R_hint_R": "121/568",
+                "owner_0_obey_R_hint_X": "121/568",
+                "owner_0_obey_X_hint_R": "0",
+                "owner_0_obey_X_hint_X": "0",
+                "owner_1_obey_R_hint_R": "363/1136",
+                "owner_1_obey_R_hint_X": "0",
+                "owner_1_obey_X_hint_R": "0",
+                "owner_1_obey_X_hint_X": "11/1136"
+              },
+              "profile_probabilities": {
+                "RR": "1089/1136",
+                "RX": "11/1136",
+                "XR": "33/1136",
+                "XX": "3/1136"
+              }
+            },
+            {
+              "observation_weighted_obedience_slacks": {
+                "owner_0_obey_R_hint_R": "121/500",
+                "owner_0_obey_R_hint_X": "121/500",
+                "owner_0_obey_X_hint_R": "0",
+                "owner_0_obey_X_hint_X": "0",
+                "owner_1_obey_R_hint_R": "121/375",
+                "owner_1_obey_R_hint_X": "0",
+                "owner_1_obey_X_hint_R": "11/3000",
+                "owner_1_obey_X_hint_X": "11/1000"
+              },
+              "profile_probabilities": {
+                "RR": "121/125",
+                "RX": "0",
+                "XR": "11/375",
+                "XX": "1/375"
+              }
+            },
+            {
+              "observation_weighted_obedience_slacks": {
+                "owner_0_obey_R_hint_R": "1/4",
+                "owner_0_obey_R_hint_X": "1/4",
+                "owner_0_obey_X_hint_R": "0",
+                "owner_0_obey_X_hint_X": "0",
+                "owner_1_obey_R_hint_R": "3/8",
+                "owner_1_obey_R_hint_X": "1/8",
+                "owner_1_obey_X_hint_R": "0",
+                "owner_1_obey_X_hint_X": "0"
+              },
+              "profile_probabilities": {
+                "RR": "1",
+                "RX": "0",
+                "XR": "0",
+                "XX": "0"
+              }
+            }
+          ],
+          "whole_society_validated": false
+        },
+        {
+          "constraints": {
+            "RR_nonnegative": {
+              "RR": "1",
+              "RX": "0",
+              "XR": "0",
+              "XX": "0"
+            },
+            "RX_nonnegative": {
+              "RR": "0",
+              "RX": "1",
+              "XR": "0",
+              "XX": "0"
+            },
+            "XR_nonnegative": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "1",
+              "XX": "0"
+            },
+            "XX_nonnegative": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "0",
+              "XX": "1"
+            },
+            "owner_0_obey_R_hint_R": {
+              "RR": "1/2",
+              "RX": "0",
+              "XR": "0",
+              "XX": "0"
+            },
+            "owner_0_obey_R_hint_X": {
+              "RR": "0",
+              "RX": "-11/2",
+              "XR": "0",
+              "XX": "0"
+            },
+            "owner_0_obey_X_hint_R": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "-1/2",
+              "XX": "0"
+            },
+            "owner_0_obey_X_hint_X": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "0",
+              "XX": "11/2"
+            },
+            "owner_1_obey_R_hint_R": {
+              "RR": "1/4",
+              "RX": "0",
+              "XR": "-11/4",
+              "XX": "0"
+            },
+            "owner_1_obey_R_hint_X": {
+              "RR": "1/4",
+              "RX": "0",
+              "XR": "-11/4",
+              "XX": "0"
+            },
+            "owner_1_obey_X_hint_R": {
+              "RR": "0",
+              "RX": "-1/4",
+              "XR": "0",
+              "XX": "11/4"
+            },
+            "owner_1_obey_X_hint_X": {
+              "RR": "0",
+              "RX": "-1/4",
+              "XR": "0",
+              "XX": "11/4"
+            }
+          },
+          "empirical_data_used": false,
+          "hint_accuracy": [
+            "1",
+            "1/2"
+          ],
+          "obedience_feasible": true,
+          "payoff_sha256": "1a004ecec658b5863cd33f178c23dfb82f7a4f51f26905284cc891bdc504faec",
+          "payoffs": {
+            "RR": [
+              "3",
+              "3"
+            ],
+            "RX": [
+              "5/4",
+              "5/2"
+            ],
+            "XR": [
+              "5/2",
+              "5/4"
+            ],
+            "XX": [
+              "27/4",
+              "27/4"
+            ]
+          },
+          "profile_order": [
+            "RR",
+            "RX",
+            "XR",
+            "XX"
+          ],
+          "profile_probability_ranges": {
+            "RR": [
+              "0",
+              "1"
+            ],
+            "RX": [
+              "0",
+              "0"
+            ],
+            "XR": [
+              "0",
+              "0"
+            ],
+            "XX": [
+              "0",
+              "1"
+            ]
+          },
+          "representation": "Convex hull of the listed vertices, with nonnegative probabilities summing to one.",
+          "resident_expected_net_utility_ranges": {
+            "resident_0": [
+              "0",
+              "4"
+            ],
+            "resident_1": [
+              "0",
+              "4"
+            ]
+          },
+          "schema": "institutional-lab/noisy-policy-recommendations/v1",
+          "vertices": [
+            {
+              "observation_weighted_obedience_slacks": {
+                "owner_0_obey_R_hint_R": "0",
+                "owner_0_obey_R_hint_X": "0",
+                "owner_0_obey_X_hint_R": "0",
+                "owner_0_obey_X_hint_X": "11/2",
+                "owner_1_obey_R_hint_R": "0",
+                "owner_1_obey_R_hint_X": "0",
+                "owner_1_obey_X_hint_R": "11/4",
+                "owner_1_obey_X_hint_X": "11/4"
+              },
+              "profile_probabilities": {
+                "RR": "0",
+                "RX": "0",
+                "XR": "0",
+                "XX": "1"
+              }
+            },
+            {
+              "observation_weighted_obedience_slacks": {
+                "owner_0_obey_R_hint_R": "1/2",
+                "owner_0_obey_R_hint_X": "0",
+                "owner_0_obey_X_hint_R": "0",
+                "owner_0_obey_X_hint_X": "0",
+                "owner_1_obey_R_hint_R": "1/4",
+                "owner_1_obey_R_hint_X": "1/4",
+                "owner_1_obey_X_hint_R": "0",
+                "owner_1_obey_X_hint_X": "0"
+              },
+              "profile_probabilities": {
+                "RR": "1",
+                "RX": "0",
+                "XR": "0",
+                "XX": "0"
+              }
+            }
+          ],
+          "whole_society_validated": false
+        },
+        {
+          "constraints": {
+            "RR_nonnegative": {
+              "RR": "1",
+              "RX": "0",
+              "XR": "0",
+              "XX": "0"
+            },
+            "RX_nonnegative": {
+              "RR": "0",
+              "RX": "1",
+              "XR": "0",
+              "XX": "0"
+            },
+            "XR_nonnegative": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "1",
+              "XX": "0"
+            },
+            "XX_nonnegative": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "0",
+              "XX": "1"
+            },
+            "owner_0_obey_R_hint_R": {
+              "RR": "1/4",
+              "RX": "-11/4",
+              "XR": "0",
+              "XX": "0"
+            },
+            "owner_0_obey_R_hint_X": {
+              "RR": "1/4",
+              "RX": "-11/4",
+              "XR": "0",
+              "XX": "0"
+            },
+            "owner_0_obey_X_hint_R": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "-1/4",
+              "XX": "11/4"
+            },
+            "owner_0_obey_X_hint_X": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "-1/4",
+              "XX": "11/4"
+            },
+            "owner_1_obey_R_hint_R": {
+              "RR": "1/2",
+              "RX": "0",
+              "XR": "0",
+              "XX": "0"
+            },
+            "owner_1_obey_R_hint_X": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "-11/2",
+              "XX": "0"
+            },
+            "owner_1_obey_X_hint_R": {
+              "RR": "0",
+              "RX": "-1/2",
+              "XR": "0",
+              "XX": "0"
+            },
+            "owner_1_obey_X_hint_X": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "0",
+              "XX": "11/2"
+            }
+          },
+          "empirical_data_used": false,
+          "hint_accuracy": [
+            "1/2",
+            "1"
+          ],
+          "obedience_feasible": true,
+          "payoff_sha256": "1a004ecec658b5863cd33f178c23dfb82f7a4f51f26905284cc891bdc504faec",
+          "payoffs": {
+            "RR": [
+              "3",
+              "3"
+            ],
+            "RX": [
+              "5/4",
+              "5/2"
+            ],
+            "XR": [
+              "5/2",
+              "5/4"
+            ],
+            "XX": [
+              "27/4",
+              "27/4"
+            ]
+          },
+          "profile_order": [
+            "RR",
+            "RX",
+            "XR",
+            "XX"
+          ],
+          "profile_probability_ranges": {
+            "RR": [
+              "0",
+              "1"
+            ],
+            "RX": [
+              "0",
+              "0"
+            ],
+            "XR": [
+              "0",
+              "0"
+            ],
+            "XX": [
+              "0",
+              "1"
+            ]
+          },
+          "representation": "Convex hull of the listed vertices, with nonnegative probabilities summing to one.",
+          "resident_expected_net_utility_ranges": {
+            "resident_0": [
+              "0",
+              "4"
+            ],
+            "resident_1": [
+              "0",
+              "4"
+            ]
+          },
+          "schema": "institutional-lab/noisy-policy-recommendations/v1",
+          "vertices": [
+            {
+              "observation_weighted_obedience_slacks": {
+                "owner_0_obey_R_hint_R": "0",
+                "owner_0_obey_R_hint_X": "0",
+                "owner_0_obey_X_hint_R": "11/4",
+                "owner_0_obey_X_hint_X": "11/4",
+                "owner_1_obey_R_hint_R": "0",
+                "owner_1_obey_R_hint_X": "0",
+                "owner_1_obey_X_hint_R": "0",
+                "owner_1_obey_X_hint_X": "11/2"
+              },
+              "profile_probabilities": {
+                "RR": "0",
+                "RX": "0",
+                "XR": "0",
+                "XX": "1"
+              }
+            },
+            {
+              "observation_weighted_obedience_slacks": {
+                "owner_0_obey_R_hint_R": "1/4",
+                "owner_0_obey_R_hint_X": "1/4",
+                "owner_0_obey_X_hint_R": "0",
+                "owner_0_obey_X_hint_X": "0",
+                "owner_1_obey_R_hint_R": "1/2",
+                "owner_1_obey_R_hint_X": "0",
+                "owner_1_obey_X_hint_R": "0",
+                "owner_1_obey_X_hint_X": "0"
+              },
+              "profile_probabilities": {
+                "RR": "1",
+                "RX": "0",
+                "XR": "0",
+                "XX": "0"
+              }
+            }
+          ],
+          "whole_society_validated": false
+        }
+      ],
+      "continuation_input_sha256": "00a38953a0dd18c4b8b9366eb99e1c7611afb64b0d20c1406b6162c6bda1e382"
+    },
+    "valuable_arrivals": {
+      "cases": [
+        {
+          "constraints": {
+            "RR_nonnegative": {
+              "RR": "1",
+              "RX": "0",
+              "XR": "0",
+              "XX": "0"
+            },
+            "RX_nonnegative": {
+              "RR": "0",
+              "RX": "1",
+              "XR": "0",
+              "XX": "0"
+            },
+            "XR_nonnegative": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "1",
+              "XX": "0"
+            },
+            "XX_nonnegative": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "0",
+              "XX": "1"
+            },
+            "owner_0_obey_R_hint_R": {
+              "RR": "-1/4",
+              "RX": "-1/4",
+              "XR": "0",
+              "XX": "0"
+            },
+            "owner_0_obey_R_hint_X": {
+              "RR": "-1/4",
+              "RX": "-1/4",
+              "XR": "0",
+              "XX": "0"
+            },
+            "owner_0_obey_X_hint_R": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "1/4",
+              "XX": "1/4"
+            },
+            "owner_0_obey_X_hint_X": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "1/4",
+              "XX": "1/4"
+            },
+            "owner_1_obey_R_hint_R": {
+              "RR": "-1/4",
+              "RX": "0",
+              "XR": "-1/4",
+              "XX": "0"
+            },
+            "owner_1_obey_R_hint_X": {
+              "RR": "-1/4",
+              "RX": "0",
+              "XR": "-1/4",
+              "XX": "0"
+            },
+            "owner_1_obey_X_hint_R": {
+              "RR": "0",
+              "RX": "1/4",
+              "XR": "0",
+              "XX": "1/4"
+            },
+            "owner_1_obey_X_hint_X": {
+              "RR": "0",
+              "RX": "1/4",
+              "XR": "0",
+              "XX": "1/4"
+            }
+          },
+          "empirical_data_used": false,
+          "hint_accuracy": [
+            "1/2",
+            "1/2"
+          ],
+          "obedience_feasible": true,
+          "payoff_sha256": "23406167df8897c2901fdf62c0a098025a8b1d982b203ac06515e9f76ee48b9f",
+          "payoffs": {
+            "RR": [
+              "3",
+              "3"
+            ],
+            "RX": [
+              "19/4",
+              "7/2"
+            ],
+            "XR": [
+              "7/2",
+              "19/4"
+            ],
+            "XX": [
+              "21/4",
+              "21/4"
+            ]
+          },
+          "profile_order": [
+            "RR",
+            "RX",
+            "XR",
+            "XX"
+          ],
+          "profile_probability_ranges": {
+            "RR": [
+              "0",
+              "0"
+            ],
+            "RX": [
+              "0",
+              "0"
+            ],
+            "XR": [
+              "0",
+              "0"
+            ],
+            "XX": [
+              "1",
+              "1"
+            ]
+          },
+          "representation": "Convex hull of the listed vertices, with nonnegative probabilities summing to one.",
+          "resident_expected_net_utility_ranges": {
+            "resident_0": [
+              "0",
+              "0"
+            ],
+            "resident_1": [
+              "0",
+              "0"
+            ]
+          },
+          "schema": "institutional-lab/noisy-policy-recommendations/v1",
+          "vertices": [
+            {
+              "observation_weighted_obedience_slacks": {
+                "owner_0_obey_R_hint_R": "0",
+                "owner_0_obey_R_hint_X": "0",
+                "owner_0_obey_X_hint_R": "1/4",
+                "owner_0_obey_X_hint_X": "1/4",
+                "owner_1_obey_R_hint_R": "0",
+                "owner_1_obey_R_hint_X": "0",
+                "owner_1_obey_X_hint_R": "1/4",
+                "owner_1_obey_X_hint_X": "1/4"
+              },
+              "profile_probabilities": {
+                "RR": "0",
+                "RX": "0",
+                "XR": "0",
+                "XX": "1"
+              }
+            }
+          ],
+          "whole_society_validated": false
+        },
+        {
+          "constraints": {
+            "RR_nonnegative": {
+              "RR": "1",
+              "RX": "0",
+              "XR": "0",
+              "XX": "0"
+            },
+            "RX_nonnegative": {
+              "RR": "0",
+              "RX": "1",
+              "XR": "0",
+              "XX": "0"
+            },
+            "XR_nonnegative": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "1",
+              "XX": "0"
+            },
+            "XX_nonnegative": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "0",
+              "XX": "1"
+            },
+            "owner_0_obey_R_hint_R": {
+              "RR": "-3/8",
+              "RX": "-1/8",
+              "XR": "0",
+              "XX": "0"
+            },
+            "owner_0_obey_R_hint_X": {
+              "RR": "-1/8",
+              "RX": "-3/8",
+              "XR": "0",
+              "XX": "0"
+            },
+            "owner_0_obey_X_hint_R": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "3/8",
+              "XX": "1/8"
+            },
+            "owner_0_obey_X_hint_X": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "1/8",
+              "XX": "3/8"
+            },
+            "owner_1_obey_R_hint_R": {
+              "RR": "-3/8",
+              "RX": "0",
+              "XR": "-1/8",
+              "XX": "0"
+            },
+            "owner_1_obey_R_hint_X": {
+              "RR": "-1/8",
+              "RX": "0",
+              "XR": "-3/8",
+              "XX": "0"
+            },
+            "owner_1_obey_X_hint_R": {
+              "RR": "0",
+              "RX": "3/8",
+              "XR": "0",
+              "XX": "1/8"
+            },
+            "owner_1_obey_X_hint_X": {
+              "RR": "0",
+              "RX": "1/8",
+              "XR": "0",
+              "XX": "3/8"
+            }
+          },
+          "empirical_data_used": false,
+          "hint_accuracy": [
+            "3/4",
+            "3/4"
+          ],
+          "obedience_feasible": true,
+          "payoff_sha256": "23406167df8897c2901fdf62c0a098025a8b1d982b203ac06515e9f76ee48b9f",
+          "payoffs": {
+            "RR": [
+              "3",
+              "3"
+            ],
+            "RX": [
+              "19/4",
+              "7/2"
+            ],
+            "XR": [
+              "7/2",
+              "19/4"
+            ],
+            "XX": [
+              "21/4",
+              "21/4"
+            ]
+          },
+          "profile_order": [
+            "RR",
+            "RX",
+            "XR",
+            "XX"
+          ],
+          "profile_probability_ranges": {
+            "RR": [
+              "0",
+              "0"
+            ],
+            "RX": [
+              "0",
+              "0"
+            ],
+            "XR": [
+              "0",
+              "0"
+            ],
+            "XX": [
+              "1",
+              "1"
+            ]
+          },
+          "representation": "Convex hull of the listed vertices, with nonnegative probabilities summing to one.",
+          "resident_expected_net_utility_ranges": {
+            "resident_0": [
+              "0",
+              "0"
+            ],
+            "resident_1": [
+              "0",
+              "0"
+            ]
+          },
+          "schema": "institutional-lab/noisy-policy-recommendations/v1",
+          "vertices": [
+            {
+              "observation_weighted_obedience_slacks": {
+                "owner_0_obey_R_hint_R": "0",
+                "owner_0_obey_R_hint_X": "0",
+                "owner_0_obey_X_hint_R": "1/8",
+                "owner_0_obey_X_hint_X": "3/8",
+                "owner_1_obey_R_hint_R": "0",
+                "owner_1_obey_R_hint_X": "0",
+                "owner_1_obey_X_hint_R": "1/8",
+                "owner_1_obey_X_hint_X": "3/8"
+              },
+              "profile_probabilities": {
+                "RR": "0",
+                "RX": "0",
+                "XR": "0",
+                "XX": "1"
+              }
+            }
+          ],
+          "whole_society_validated": false
+        },
+        {
+          "constraints": {
+            "RR_nonnegative": {
+              "RR": "1",
+              "RX": "0",
+              "XR": "0",
+              "XX": "0"
+            },
+            "RX_nonnegative": {
+              "RR": "0",
+              "RX": "1",
+              "XR": "0",
+              "XX": "0"
+            },
+            "XR_nonnegative": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "1",
+              "XX": "0"
+            },
+            "XX_nonnegative": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "0",
+              "XX": "1"
+            },
+            "owner_0_obey_R_hint_R": {
+              "RR": "-9/20",
+              "RX": "-1/20",
+              "XR": "0",
+              "XX": "0"
+            },
+            "owner_0_obey_R_hint_X": {
+              "RR": "-1/20",
+              "RX": "-9/20",
+              "XR": "0",
+              "XX": "0"
+            },
+            "owner_0_obey_X_hint_R": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "9/20",
+              "XX": "1/20"
+            },
+            "owner_0_obey_X_hint_X": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "1/20",
+              "XX": "9/20"
+            },
+            "owner_1_obey_R_hint_R": {
+              "RR": "-9/20",
+              "RX": "0",
+              "XR": "-1/20",
+              "XX": "0"
+            },
+            "owner_1_obey_R_hint_X": {
+              "RR": "-1/20",
+              "RX": "0",
+              "XR": "-9/20",
+              "XX": "0"
+            },
+            "owner_1_obey_X_hint_R": {
+              "RR": "0",
+              "RX": "9/20",
+              "XR": "0",
+              "XX": "1/20"
+            },
+            "owner_1_obey_X_hint_X": {
+              "RR": "0",
+              "RX": "1/20",
+              "XR": "0",
+              "XX": "9/20"
+            }
+          },
+          "empirical_data_used": false,
+          "hint_accuracy": [
+            "9/10",
+            "9/10"
+          ],
+          "obedience_feasible": true,
+          "payoff_sha256": "23406167df8897c2901fdf62c0a098025a8b1d982b203ac06515e9f76ee48b9f",
+          "payoffs": {
+            "RR": [
+              "3",
+              "3"
+            ],
+            "RX": [
+              "19/4",
+              "7/2"
+            ],
+            "XR": [
+              "7/2",
+              "19/4"
+            ],
+            "XX": [
+              "21/4",
+              "21/4"
+            ]
+          },
+          "profile_order": [
+            "RR",
+            "RX",
+            "XR",
+            "XX"
+          ],
+          "profile_probability_ranges": {
+            "RR": [
+              "0",
+              "0"
+            ],
+            "RX": [
+              "0",
+              "0"
+            ],
+            "XR": [
+              "0",
+              "0"
+            ],
+            "XX": [
+              "1",
+              "1"
+            ]
+          },
+          "representation": "Convex hull of the listed vertices, with nonnegative probabilities summing to one.",
+          "resident_expected_net_utility_ranges": {
+            "resident_0": [
+              "0",
+              "0"
+            ],
+            "resident_1": [
+              "0",
+              "0"
+            ]
+          },
+          "schema": "institutional-lab/noisy-policy-recommendations/v1",
+          "vertices": [
+            {
+              "observation_weighted_obedience_slacks": {
+                "owner_0_obey_R_hint_R": "0",
+                "owner_0_obey_R_hint_X": "0",
+                "owner_0_obey_X_hint_R": "1/20",
+                "owner_0_obey_X_hint_X": "9/20",
+                "owner_1_obey_R_hint_R": "0",
+                "owner_1_obey_R_hint_X": "0",
+                "owner_1_obey_X_hint_R": "1/20",
+                "owner_1_obey_X_hint_X": "9/20"
+              },
+              "profile_probabilities": {
+                "RR": "0",
+                "RX": "0",
+                "XR": "0",
+                "XX": "1"
+              }
+            }
+          ],
+          "whole_society_validated": false
+        },
+        {
+          "constraints": {
+            "RR_nonnegative": {
+              "RR": "1",
+              "RX": "0",
+              "XR": "0",
+              "XX": "0"
+            },
+            "RX_nonnegative": {
+              "RR": "0",
+              "RX": "1",
+              "XR": "0",
+              "XX": "0"
+            },
+            "XR_nonnegative": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "1",
+              "XX": "0"
+            },
+            "XX_nonnegative": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "0",
+              "XX": "1"
+            },
+            "owner_0_obey_R_hint_R": {
+              "RR": "-99/200",
+              "RX": "-1/200",
+              "XR": "0",
+              "XX": "0"
+            },
+            "owner_0_obey_R_hint_X": {
+              "RR": "-1/200",
+              "RX": "-99/200",
+              "XR": "0",
+              "XX": "0"
+            },
+            "owner_0_obey_X_hint_R": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "99/200",
+              "XX": "1/200"
+            },
+            "owner_0_obey_X_hint_X": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "1/200",
+              "XX": "99/200"
+            },
+            "owner_1_obey_R_hint_R": {
+              "RR": "-99/200",
+              "RX": "0",
+              "XR": "-1/200",
+              "XX": "0"
+            },
+            "owner_1_obey_R_hint_X": {
+              "RR": "-1/200",
+              "RX": "0",
+              "XR": "-99/200",
+              "XX": "0"
+            },
+            "owner_1_obey_X_hint_R": {
+              "RR": "0",
+              "RX": "99/200",
+              "XR": "0",
+              "XX": "1/200"
+            },
+            "owner_1_obey_X_hint_X": {
+              "RR": "0",
+              "RX": "1/200",
+              "XR": "0",
+              "XX": "99/200"
+            }
+          },
+          "empirical_data_used": false,
+          "hint_accuracy": [
+            "99/100",
+            "99/100"
+          ],
+          "obedience_feasible": true,
+          "payoff_sha256": "23406167df8897c2901fdf62c0a098025a8b1d982b203ac06515e9f76ee48b9f",
+          "payoffs": {
+            "RR": [
+              "3",
+              "3"
+            ],
+            "RX": [
+              "19/4",
+              "7/2"
+            ],
+            "XR": [
+              "7/2",
+              "19/4"
+            ],
+            "XX": [
+              "21/4",
+              "21/4"
+            ]
+          },
+          "profile_order": [
+            "RR",
+            "RX",
+            "XR",
+            "XX"
+          ],
+          "profile_probability_ranges": {
+            "RR": [
+              "0",
+              "0"
+            ],
+            "RX": [
+              "0",
+              "0"
+            ],
+            "XR": [
+              "0",
+              "0"
+            ],
+            "XX": [
+              "1",
+              "1"
+            ]
+          },
+          "representation": "Convex hull of the listed vertices, with nonnegative probabilities summing to one.",
+          "resident_expected_net_utility_ranges": {
+            "resident_0": [
+              "0",
+              "0"
+            ],
+            "resident_1": [
+              "0",
+              "0"
+            ]
+          },
+          "schema": "institutional-lab/noisy-policy-recommendations/v1",
+          "vertices": [
+            {
+              "observation_weighted_obedience_slacks": {
+                "owner_0_obey_R_hint_R": "0",
+                "owner_0_obey_R_hint_X": "0",
+                "owner_0_obey_X_hint_R": "1/200",
+                "owner_0_obey_X_hint_X": "99/200",
+                "owner_1_obey_R_hint_R": "0",
+                "owner_1_obey_R_hint_X": "0",
+                "owner_1_obey_X_hint_R": "1/200",
+                "owner_1_obey_X_hint_X": "99/200"
+              },
+              "profile_probabilities": {
+                "RR": "0",
+                "RX": "0",
+                "XR": "0",
+                "XX": "1"
+              }
+            }
+          ],
+          "whole_society_validated": false
+        },
+        {
+          "constraints": {
+            "RR_nonnegative": {
+              "RR": "1",
+              "RX": "0",
+              "XR": "0",
+              "XX": "0"
+            },
+            "RX_nonnegative": {
+              "RR": "0",
+              "RX": "1",
+              "XR": "0",
+              "XX": "0"
+            },
+            "XR_nonnegative": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "1",
+              "XX": "0"
+            },
+            "XX_nonnegative": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "0",
+              "XX": "1"
+            },
+            "owner_0_obey_R_hint_R": {
+              "RR": "-1/2",
+              "RX": "0",
+              "XR": "0",
+              "XX": "0"
+            },
+            "owner_0_obey_R_hint_X": {
+              "RR": "0",
+              "RX": "-1/2",
+              "XR": "0",
+              "XX": "0"
+            },
+            "owner_0_obey_X_hint_R": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "1/2",
+              "XX": "0"
+            },
+            "owner_0_obey_X_hint_X": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "0",
+              "XX": "1/2"
+            },
+            "owner_1_obey_R_hint_R": {
+              "RR": "-1/2",
+              "RX": "0",
+              "XR": "0",
+              "XX": "0"
+            },
+            "owner_1_obey_R_hint_X": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "-1/2",
+              "XX": "0"
+            },
+            "owner_1_obey_X_hint_R": {
+              "RR": "0",
+              "RX": "1/2",
+              "XR": "0",
+              "XX": "0"
+            },
+            "owner_1_obey_X_hint_X": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "0",
+              "XX": "1/2"
+            }
+          },
+          "empirical_data_used": false,
+          "hint_accuracy": [
+            "1",
+            "1"
+          ],
+          "obedience_feasible": true,
+          "payoff_sha256": "23406167df8897c2901fdf62c0a098025a8b1d982b203ac06515e9f76ee48b9f",
+          "payoffs": {
+            "RR": [
+              "3",
+              "3"
+            ],
+            "RX": [
+              "19/4",
+              "7/2"
+            ],
+            "XR": [
+              "7/2",
+              "19/4"
+            ],
+            "XX": [
+              "21/4",
+              "21/4"
+            ]
+          },
+          "profile_order": [
+            "RR",
+            "RX",
+            "XR",
+            "XX"
+          ],
+          "profile_probability_ranges": {
+            "RR": [
+              "0",
+              "0"
+            ],
+            "RX": [
+              "0",
+              "0"
+            ],
+            "XR": [
+              "0",
+              "0"
+            ],
+            "XX": [
+              "1",
+              "1"
+            ]
+          },
+          "representation": "Convex hull of the listed vertices, with nonnegative probabilities summing to one.",
+          "resident_expected_net_utility_ranges": {
+            "resident_0": [
+              "0",
+              "0"
+            ],
+            "resident_1": [
+              "0",
+              "0"
+            ]
+          },
+          "schema": "institutional-lab/noisy-policy-recommendations/v1",
+          "vertices": [
+            {
+              "observation_weighted_obedience_slacks": {
+                "owner_0_obey_R_hint_R": "0",
+                "owner_0_obey_R_hint_X": "0",
+                "owner_0_obey_X_hint_R": "0",
+                "owner_0_obey_X_hint_X": "1/2",
+                "owner_1_obey_R_hint_R": "0",
+                "owner_1_obey_R_hint_X": "0",
+                "owner_1_obey_X_hint_R": "0",
+                "owner_1_obey_X_hint_X": "1/2"
+              },
+              "profile_probabilities": {
+                "RR": "0",
+                "RX": "0",
+                "XR": "0",
+                "XX": "1"
+              }
+            }
+          ],
+          "whole_society_validated": false
+        },
+        {
+          "constraints": {
+            "RR_nonnegative": {
+              "RR": "1",
+              "RX": "0",
+              "XR": "0",
+              "XX": "0"
+            },
+            "RX_nonnegative": {
+              "RR": "0",
+              "RX": "1",
+              "XR": "0",
+              "XX": "0"
+            },
+            "XR_nonnegative": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "1",
+              "XX": "0"
+            },
+            "XX_nonnegative": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "0",
+              "XX": "1"
+            },
+            "owner_0_obey_R_hint_R": {
+              "RR": "-3/8",
+              "RX": "-1/8",
+              "XR": "0",
+              "XX": "0"
+            },
+            "owner_0_obey_R_hint_X": {
+              "RR": "-1/8",
+              "RX": "-3/8",
+              "XR": "0",
+              "XX": "0"
+            },
+            "owner_0_obey_X_hint_R": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "3/8",
+              "XX": "1/8"
+            },
+            "owner_0_obey_X_hint_X": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "1/8",
+              "XX": "3/8"
+            },
+            "owner_1_obey_R_hint_R": {
+              "RR": "-1/4",
+              "RX": "0",
+              "XR": "-1/4",
+              "XX": "0"
+            },
+            "owner_1_obey_R_hint_X": {
+              "RR": "-1/4",
+              "RX": "0",
+              "XR": "-1/4",
+              "XX": "0"
+            },
+            "owner_1_obey_X_hint_R": {
+              "RR": "0",
+              "RX": "1/4",
+              "XR": "0",
+              "XX": "1/4"
+            },
+            "owner_1_obey_X_hint_X": {
+              "RR": "0",
+              "RX": "1/4",
+              "XR": "0",
+              "XX": "1/4"
+            }
+          },
+          "empirical_data_used": false,
+          "hint_accuracy": [
+            "3/4",
+            "1/2"
+          ],
+          "obedience_feasible": true,
+          "payoff_sha256": "23406167df8897c2901fdf62c0a098025a8b1d982b203ac06515e9f76ee48b9f",
+          "payoffs": {
+            "RR": [
+              "3",
+              "3"
+            ],
+            "RX": [
+              "19/4",
+              "7/2"
+            ],
+            "XR": [
+              "7/2",
+              "19/4"
+            ],
+            "XX": [
+              "21/4",
+              "21/4"
+            ]
+          },
+          "profile_order": [
+            "RR",
+            "RX",
+            "XR",
+            "XX"
+          ],
+          "profile_probability_ranges": {
+            "RR": [
+              "0",
+              "0"
+            ],
+            "RX": [
+              "0",
+              "0"
+            ],
+            "XR": [
+              "0",
+              "0"
+            ],
+            "XX": [
+              "1",
+              "1"
+            ]
+          },
+          "representation": "Convex hull of the listed vertices, with nonnegative probabilities summing to one.",
+          "resident_expected_net_utility_ranges": {
+            "resident_0": [
+              "0",
+              "0"
+            ],
+            "resident_1": [
+              "0",
+              "0"
+            ]
+          },
+          "schema": "institutional-lab/noisy-policy-recommendations/v1",
+          "vertices": [
+            {
+              "observation_weighted_obedience_slacks": {
+                "owner_0_obey_R_hint_R": "0",
+                "owner_0_obey_R_hint_X": "0",
+                "owner_0_obey_X_hint_R": "1/8",
+                "owner_0_obey_X_hint_X": "3/8",
+                "owner_1_obey_R_hint_R": "0",
+                "owner_1_obey_R_hint_X": "0",
+                "owner_1_obey_X_hint_R": "1/4",
+                "owner_1_obey_X_hint_X": "1/4"
+              },
+              "profile_probabilities": {
+                "RR": "0",
+                "RX": "0",
+                "XR": "0",
+                "XX": "1"
+              }
+            }
+          ],
+          "whole_society_validated": false
+        },
+        {
+          "constraints": {
+            "RR_nonnegative": {
+              "RR": "1",
+              "RX": "0",
+              "XR": "0",
+              "XX": "0"
+            },
+            "RX_nonnegative": {
+              "RR": "0",
+              "RX": "1",
+              "XR": "0",
+              "XX": "0"
+            },
+            "XR_nonnegative": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "1",
+              "XX": "0"
+            },
+            "XX_nonnegative": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "0",
+              "XX": "1"
+            },
+            "owner_0_obey_R_hint_R": {
+              "RR": "-1/4",
+              "RX": "-1/4",
+              "XR": "0",
+              "XX": "0"
+            },
+            "owner_0_obey_R_hint_X": {
+              "RR": "-1/4",
+              "RX": "-1/4",
+              "XR": "0",
+              "XX": "0"
+            },
+            "owner_0_obey_X_hint_R": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "1/4",
+              "XX": "1/4"
+            },
+            "owner_0_obey_X_hint_X": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "1/4",
+              "XX": "1/4"
+            },
+            "owner_1_obey_R_hint_R": {
+              "RR": "-3/8",
+              "RX": "0",
+              "XR": "-1/8",
+              "XX": "0"
+            },
+            "owner_1_obey_R_hint_X": {
+              "RR": "-1/8",
+              "RX": "0",
+              "XR": "-3/8",
+              "XX": "0"
+            },
+            "owner_1_obey_X_hint_R": {
+              "RR": "0",
+              "RX": "3/8",
+              "XR": "0",
+              "XX": "1/8"
+            },
+            "owner_1_obey_X_hint_X": {
+              "RR": "0",
+              "RX": "1/8",
+              "XR": "0",
+              "XX": "3/8"
+            }
+          },
+          "empirical_data_used": false,
+          "hint_accuracy": [
+            "1/2",
+            "3/4"
+          ],
+          "obedience_feasible": true,
+          "payoff_sha256": "23406167df8897c2901fdf62c0a098025a8b1d982b203ac06515e9f76ee48b9f",
+          "payoffs": {
+            "RR": [
+              "3",
+              "3"
+            ],
+            "RX": [
+              "19/4",
+              "7/2"
+            ],
+            "XR": [
+              "7/2",
+              "19/4"
+            ],
+            "XX": [
+              "21/4",
+              "21/4"
+            ]
+          },
+          "profile_order": [
+            "RR",
+            "RX",
+            "XR",
+            "XX"
+          ],
+          "profile_probability_ranges": {
+            "RR": [
+              "0",
+              "0"
+            ],
+            "RX": [
+              "0",
+              "0"
+            ],
+            "XR": [
+              "0",
+              "0"
+            ],
+            "XX": [
+              "1",
+              "1"
+            ]
+          },
+          "representation": "Convex hull of the listed vertices, with nonnegative probabilities summing to one.",
+          "resident_expected_net_utility_ranges": {
+            "resident_0": [
+              "0",
+              "0"
+            ],
+            "resident_1": [
+              "0",
+              "0"
+            ]
+          },
+          "schema": "institutional-lab/noisy-policy-recommendations/v1",
+          "vertices": [
+            {
+              "observation_weighted_obedience_slacks": {
+                "owner_0_obey_R_hint_R": "0",
+                "owner_0_obey_R_hint_X": "0",
+                "owner_0_obey_X_hint_R": "1/4",
+                "owner_0_obey_X_hint_X": "1/4",
+                "owner_1_obey_R_hint_R": "0",
+                "owner_1_obey_R_hint_X": "0",
+                "owner_1_obey_X_hint_R": "1/8",
+                "owner_1_obey_X_hint_X": "3/8"
+              },
+              "profile_probabilities": {
+                "RR": "0",
+                "RX": "0",
+                "XR": "0",
+                "XX": "1"
+              }
+            }
+          ],
+          "whole_society_validated": false
+        },
+        {
+          "constraints": {
+            "RR_nonnegative": {
+              "RR": "1",
+              "RX": "0",
+              "XR": "0",
+              "XX": "0"
+            },
+            "RX_nonnegative": {
+              "RR": "0",
+              "RX": "1",
+              "XR": "0",
+              "XX": "0"
+            },
+            "XR_nonnegative": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "1",
+              "XX": "0"
+            },
+            "XX_nonnegative": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "0",
+              "XX": "1"
+            },
+            "owner_0_obey_R_hint_R": {
+              "RR": "-1/2",
+              "RX": "0",
+              "XR": "0",
+              "XX": "0"
+            },
+            "owner_0_obey_R_hint_X": {
+              "RR": "0",
+              "RX": "-1/2",
+              "XR": "0",
+              "XX": "0"
+            },
+            "owner_0_obey_X_hint_R": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "1/2",
+              "XX": "0"
+            },
+            "owner_0_obey_X_hint_X": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "0",
+              "XX": "1/2"
+            },
+            "owner_1_obey_R_hint_R": {
+              "RR": "-1/4",
+              "RX": "0",
+              "XR": "-1/4",
+              "XX": "0"
+            },
+            "owner_1_obey_R_hint_X": {
+              "RR": "-1/4",
+              "RX": "0",
+              "XR": "-1/4",
+              "XX": "0"
+            },
+            "owner_1_obey_X_hint_R": {
+              "RR": "0",
+              "RX": "1/4",
+              "XR": "0",
+              "XX": "1/4"
+            },
+            "owner_1_obey_X_hint_X": {
+              "RR": "0",
+              "RX": "1/4",
+              "XR": "0",
+              "XX": "1/4"
+            }
+          },
+          "empirical_data_used": false,
+          "hint_accuracy": [
+            "1",
+            "1/2"
+          ],
+          "obedience_feasible": true,
+          "payoff_sha256": "23406167df8897c2901fdf62c0a098025a8b1d982b203ac06515e9f76ee48b9f",
+          "payoffs": {
+            "RR": [
+              "3",
+              "3"
+            ],
+            "RX": [
+              "19/4",
+              "7/2"
+            ],
+            "XR": [
+              "7/2",
+              "19/4"
+            ],
+            "XX": [
+              "21/4",
+              "21/4"
+            ]
+          },
+          "profile_order": [
+            "RR",
+            "RX",
+            "XR",
+            "XX"
+          ],
+          "profile_probability_ranges": {
+            "RR": [
+              "0",
+              "0"
+            ],
+            "RX": [
+              "0",
+              "0"
+            ],
+            "XR": [
+              "0",
+              "0"
+            ],
+            "XX": [
+              "1",
+              "1"
+            ]
+          },
+          "representation": "Convex hull of the listed vertices, with nonnegative probabilities summing to one.",
+          "resident_expected_net_utility_ranges": {
+            "resident_0": [
+              "0",
+              "0"
+            ],
+            "resident_1": [
+              "0",
+              "0"
+            ]
+          },
+          "schema": "institutional-lab/noisy-policy-recommendations/v1",
+          "vertices": [
+            {
+              "observation_weighted_obedience_slacks": {
+                "owner_0_obey_R_hint_R": "0",
+                "owner_0_obey_R_hint_X": "0",
+                "owner_0_obey_X_hint_R": "0",
+                "owner_0_obey_X_hint_X": "1/2",
+                "owner_1_obey_R_hint_R": "0",
+                "owner_1_obey_R_hint_X": "0",
+                "owner_1_obey_X_hint_R": "1/4",
+                "owner_1_obey_X_hint_X": "1/4"
+              },
+              "profile_probabilities": {
+                "RR": "0",
+                "RX": "0",
+                "XR": "0",
+                "XX": "1"
+              }
+            }
+          ],
+          "whole_society_validated": false
+        },
+        {
+          "constraints": {
+            "RR_nonnegative": {
+              "RR": "1",
+              "RX": "0",
+              "XR": "0",
+              "XX": "0"
+            },
+            "RX_nonnegative": {
+              "RR": "0",
+              "RX": "1",
+              "XR": "0",
+              "XX": "0"
+            },
+            "XR_nonnegative": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "1",
+              "XX": "0"
+            },
+            "XX_nonnegative": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "0",
+              "XX": "1"
+            },
+            "owner_0_obey_R_hint_R": {
+              "RR": "-1/4",
+              "RX": "-1/4",
+              "XR": "0",
+              "XX": "0"
+            },
+            "owner_0_obey_R_hint_X": {
+              "RR": "-1/4",
+              "RX": "-1/4",
+              "XR": "0",
+              "XX": "0"
+            },
+            "owner_0_obey_X_hint_R": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "1/4",
+              "XX": "1/4"
+            },
+            "owner_0_obey_X_hint_X": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "1/4",
+              "XX": "1/4"
+            },
+            "owner_1_obey_R_hint_R": {
+              "RR": "-1/2",
+              "RX": "0",
+              "XR": "0",
+              "XX": "0"
+            },
+            "owner_1_obey_R_hint_X": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "-1/2",
+              "XX": "0"
+            },
+            "owner_1_obey_X_hint_R": {
+              "RR": "0",
+              "RX": "1/2",
+              "XR": "0",
+              "XX": "0"
+            },
+            "owner_1_obey_X_hint_X": {
+              "RR": "0",
+              "RX": "0",
+              "XR": "0",
+              "XX": "1/2"
+            }
+          },
+          "empirical_data_used": false,
+          "hint_accuracy": [
+            "1/2",
+            "1"
+          ],
+          "obedience_feasible": true,
+          "payoff_sha256": "23406167df8897c2901fdf62c0a098025a8b1d982b203ac06515e9f76ee48b9f",
+          "payoffs": {
+            "RR": [
+              "3",
+              "3"
+            ],
+            "RX": [
+              "19/4",
+              "7/2"
+            ],
+            "XR": [
+              "7/2",
+              "19/4"
+            ],
+            "XX": [
+              "21/4",
+              "21/4"
+            ]
+          },
+          "profile_order": [
+            "RR",
+            "RX",
+            "XR",
+            "XX"
+          ],
+          "profile_probability_ranges": {
+            "RR": [
+              "0",
+              "0"
+            ],
+            "RX": [
+              "0",
+              "0"
+            ],
+            "XR": [
+              "0",
+              "0"
+            ],
+            "XX": [
+              "1",
+              "1"
+            ]
+          },
+          "representation": "Convex hull of the listed vertices, with nonnegative probabilities summing to one.",
+          "resident_expected_net_utility_ranges": {
+            "resident_0": [
+              "0",
+              "0"
+            ],
+            "resident_1": [
+              "0",
+              "0"
+            ]
+          },
+          "schema": "institutional-lab/noisy-policy-recommendations/v1",
+          "vertices": [
+            {
+              "observation_weighted_obedience_slacks": {
+                "owner_0_obey_R_hint_R": "0",
+                "owner_0_obey_R_hint_X": "0",
+                "owner_0_obey_X_hint_R": "1/4",
+                "owner_0_obey_X_hint_X": "1/4",
+                "owner_1_obey_R_hint_R": "0",
+                "owner_1_obey_R_hint_X": "0",
+                "owner_1_obey_X_hint_R": "0",
+                "owner_1_obey_X_hint_X": "1/2"
+              },
+              "profile_probabilities": {
+                "RR": "0",
+                "RX": "0",
+                "XR": "0",
+                "XX": "1"
+              }
+            }
+          ],
+          "whole_society_validated": false
+        }
+      ],
+      "continuation_input_sha256": "21b2d52c2b386ac7d7291a455640d4813b662ac0e466f4be06f2c7aa1906d522"
+    }
+  },
+  "role": "synthetic fixture replay; no information channel fitted",
+  "schema": "institutional-lab/noisy-policy-recommendation-examples/v1"
+}

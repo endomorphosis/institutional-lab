@@ -141,3 +141,7 @@ payoffs arise from the bilateral resident examples.
 No example solves mediator selection, coalitional deviations, repeated games,
 dynamic stability or evolutionary stability. No empirical source, forecast
 packet implementation, historical evidence, dependency or default is changed.
+
+The separate [noisy hint exercise](POLICY_HINT_OBEDIENCE.md) relaxes the
+assumption that rulers see only their own recommendation. It holds the
+movement continuation fixed and isolates the information effect.
