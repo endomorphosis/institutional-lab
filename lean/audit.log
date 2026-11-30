@@ -1196,3 +1196,7 @@
 'CivilDocketOrder.separated_printed_order' depends on axioms: [propext, Quot.sound]
 'CivilDocketOrder.opposite_orders_persist' depends on axioms: [propext, Quot.sound]
 'CivilDocketOrder.one_unit_order_can_tie' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DocketReliefLedger.two_queue_conservation' depends on axioms: [propext, Quot.sound]
+'DocketReliefLedger.delivered_bounded_by_available_authorizations' depends on axioms: [propext, Quot.sound]
+'DocketReliefLedger.timely_cannot_exceed_delivered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DocketReliefLedger.extra_nonaged_pending_can_dilute_share' depends on axioms: [propext, Quot.sound]

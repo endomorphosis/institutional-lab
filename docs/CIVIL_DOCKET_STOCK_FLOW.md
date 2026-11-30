@@ -78,3 +78,7 @@ Run `python3 -m empirical.civil_docket.replay` to reproduce the exact report.
 The offline projection pins the two PDF URLs and digests. Re-extract with
 `python3 -m empirical.civil_docket.extract DIRECTORY`, where the source
 files are named `cmp-2025.pdf` and `cmp-2026.pdf` and Poppler is available.
+
+The [separate docket priority fixture](DOCKET_PRIORITY_FIXTURE.md) stress-tests
+those different denominators and a third, delivered-relief clock using wholly
+synthetic inputs.
