@@ -134,3 +134,6 @@ These examples isolate how rival policy, receiving-owner incentives, admission
 and financial exposure alter this particular conditional game. They neither
 estimate those quantities from SHED/CPS nor establish an actual regime ranking,
 causal effect, empirical probability, whole-society validity or formal refinement.
+
+The [overlapping financial claims exercise](PORTFOLIO_POLICY_COMPETITION.md)
+holds the continuation fixed while adding explicit rival residual claims.

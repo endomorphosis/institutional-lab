@@ -1,0 +1,5 @@
+import PortfolioPolicyCompetition
+#print axioms PortfolioPolicyCompetition.allocation_conserves
+#print axioms PortfolioPolicyCompetition.cross_claim_threshold
+#print axioms PortfolioPolicyCompetition.larger_rival_claim_raises_margin
+#print axioms PortfolioPolicyCompetition.larger_rival_claim_lowers_margin
