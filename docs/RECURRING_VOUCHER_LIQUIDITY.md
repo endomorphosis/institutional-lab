@@ -55,3 +55,7 @@ as separate records before attributing a failed continuation to lack
 of household demand or lack of a willing sponsor.
 
 Replay: `python -m empirical.voucher_portability.liquidity`.
+
+The [deposit rollover exercise](DEPOSIT_ROLLOVER_EXIT.md) separately models
+a preexisting refundable origin deposit, direct settlement, and the cash
+needed at closing. It does not reuse the voucher data or reimbursement clock.

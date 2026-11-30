@@ -1175,3 +1175,7 @@
 'IssuedPaymentDeadline.tail_every_integer_attainable' depends on axioms: [propext, Quot.sound]
 'IssuedPaymentDeadline.disjoint_intervals_imply_increase' depends on axioms: [propext, Quot.sound]
 'IssuedPaymentDeadline.difference_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepositRolloverExit.cannot_worsen_closing' depends on axioms: [propext, Quot.sound]
+'DepositRolloverExit.close_conserves' depends on axioms: [propext, Quot.sound]
+'DepositRolloverExit.cash_advantage_before_refund' depends on axioms: [propext, Quot.sound]
+'DepositRolloverExit.cash_equal_after_refund' depends on axioms: [propext, Quot.sound]

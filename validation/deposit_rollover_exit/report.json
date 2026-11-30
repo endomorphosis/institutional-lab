@@ -1,0 +1,1124 @@
+{
+  "panels": {
+    "both_funded_same_terminal_cash": {
+      "empirical_data_used": false,
+      "inputs": {
+        "daily_net": [
+          0,
+          0,
+          0
+        ],
+        "moving_cost": 50,
+        "new_deposit": 700,
+        "offer_first": 0,
+        "offer_last": 0,
+        "old_deduction": 100,
+        "old_deposit": 700,
+        "opening_cash": 800,
+        "release_delay": 2,
+        "rollover_limit": 600
+      },
+      "no_move": {
+        "all_cash_obligations_covered": true,
+        "cash_required_at_close": null,
+        "close_funded": false,
+        "first_unfunded_day": null,
+        "maintained_through_horizon": false,
+        "move_day": null,
+        "rollover": 0,
+        "rows": [
+          {
+            "cash": 800,
+            "cash_before_move": 800,
+            "day": 0,
+            "deduction_paid": 0,
+            "destination_escrow": 0,
+            "move_cost_paid": 0,
+            "net_flow": 0,
+            "origin_escrow": 700,
+            "refund_claim": 0,
+            "refund_paid": 0
+          },
+          {
+            "cash": 800,
+            "cash_before_move": 800,
+            "day": 1,
+            "deduction_paid": 0,
+            "destination_escrow": 0,
+            "move_cost_paid": 0,
+            "net_flow": 0,
+            "origin_escrow": 700,
+            "refund_claim": 0,
+            "refund_paid": 0
+          },
+          {
+            "cash": 800,
+            "cash_before_move": 800,
+            "day": 2,
+            "deduction_paid": 0,
+            "destination_escrow": 0,
+            "move_cost_paid": 0,
+            "net_flow": 0,
+            "origin_escrow": 700,
+            "refund_claim": 0,
+            "refund_paid": 0
+          }
+        ]
+      },
+      "policies": {
+        "atomic_rollover": {
+          "earliest_maintained_move_day": 0,
+          "eligible_transfer_on_close": 600,
+          "funded_closing_days": [
+            0
+          ],
+          "maintained_move_days": [
+            0
+          ],
+          "trials": [
+            {
+              "all_cash_obligations_covered": true,
+              "cash_required_at_close": 150,
+              "close_funded": true,
+              "first_unfunded_day": null,
+              "maintained_through_horizon": true,
+              "move_day": 0,
+              "rollover": 600,
+              "rows": [
+                {
+                  "cash": 650,
+                  "cash_before_move": 800,
+                  "day": 0,
+                  "deduction_paid": 100,
+                  "destination_escrow": 700,
+                  "move_cost_paid": 50,
+                  "net_flow": 0,
+                  "origin_escrow": 0,
+                  "refund_claim": 0,
+                  "refund_paid": 0
+                },
+                {
+                  "cash": 650,
+                  "cash_before_move": 650,
+                  "day": 1,
+                  "deduction_paid": 100,
+                  "destination_escrow": 700,
+                  "move_cost_paid": 50,
+                  "net_flow": 0,
+                  "origin_escrow": 0,
+                  "refund_claim": 0,
+                  "refund_paid": 0
+                },
+                {
+                  "cash": 650,
+                  "cash_before_move": 650,
+                  "day": 2,
+                  "deduction_paid": 100,
+                  "destination_escrow": 700,
+                  "move_cost_paid": 50,
+                  "net_flow": 0,
+                  "origin_escrow": 0,
+                  "refund_claim": 0,
+                  "refund_paid": 0
+                }
+              ]
+            }
+          ]
+        },
+        "cash_then_delayed_refund": {
+          "earliest_maintained_move_day": 0,
+          "eligible_transfer_on_close": 0,
+          "funded_closing_days": [
+            0
+          ],
+          "maintained_move_days": [
+            0
+          ],
+          "trials": [
+            {
+              "all_cash_obligations_covered": true,
+              "cash_required_at_close": 750,
+              "close_funded": true,
+              "first_unfunded_day": null,
+              "maintained_through_horizon": true,
+              "move_day": 0,
+              "rollover": 0,
+              "rows": [
+                {
+                  "cash": 50,
+                  "cash_before_move": 800,
+                  "day": 0,
+                  "deduction_paid": 100,
+                  "destination_escrow": 700,
+                  "move_cost_paid": 50,
+                  "net_flow": 0,
+                  "origin_escrow": 0,
+                  "refund_claim": 600,
+                  "refund_paid": 0
+                },
+                {
+                  "cash": 50,
+                  "cash_before_move": 50,
+                  "day": 1,
+                  "deduction_paid": 100,
+                  "destination_escrow": 700,
+                  "move_cost_paid": 50,
+                  "net_flow": 0,
+                  "origin_escrow": 0,
+                  "refund_claim": 600,
+                  "refund_paid": 0
+                },
+                {
+                  "cash": 650,
+                  "cash_before_move": 650,
+                  "day": 2,
+                  "deduction_paid": 100,
+                  "destination_escrow": 700,
+                  "move_cost_paid": 50,
+                  "net_flow": 0,
+                  "origin_escrow": 0,
+                  "refund_claim": 0,
+                  "refund_paid": 600
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "schema": "institutional-lab/deposit-rollover-exit/v1",
+      "whole_society_validated": false
+    },
+    "offer_expires_before_cash": {
+      "empirical_data_used": false,
+      "inputs": {
+        "daily_net": [
+          0,
+          0,
+          0,
+          600
+        ],
+        "moving_cost": 50,
+        "new_deposit": 700,
+        "offer_first": 0,
+        "offer_last": 1,
+        "old_deduction": 100,
+        "old_deposit": 700,
+        "opening_cash": 250,
+        "release_delay": 2,
+        "rollover_limit": 600
+      },
+      "no_move": {
+        "all_cash_obligations_covered": true,
+        "cash_required_at_close": null,
+        "close_funded": false,
+        "first_unfunded_day": null,
+        "maintained_through_horizon": false,
+        "move_day": null,
+        "rollover": 0,
+        "rows": [
+          {
+            "cash": 250,
+            "cash_before_move": 250,
+            "day": 0,
+            "deduction_paid": 0,
+            "destination_escrow": 0,
+            "move_cost_paid": 0,
+            "net_flow": 0,
+            "origin_escrow": 700,
+            "refund_claim": 0,
+            "refund_paid": 0
+          },
+          {
+            "cash": 250,
+            "cash_before_move": 250,
+            "day": 1,
+            "deduction_paid": 0,
+            "destination_escrow": 0,
+            "move_cost_paid": 0,
+            "net_flow": 0,
+            "origin_escrow": 700,
+            "refund_claim": 0,
+            "refund_paid": 0
+          },
+          {
+            "cash": 250,
+            "cash_before_move": 250,
+            "day": 2,
+            "deduction_paid": 0,
+            "destination_escrow": 0,
+            "move_cost_paid": 0,
+            "net_flow": 0,
+            "origin_escrow": 700,
+            "refund_claim": 0,
+            "refund_paid": 0
+          },
+          {
+            "cash": 850,
+            "cash_before_move": 850,
+            "day": 3,
+            "deduction_paid": 0,
+            "destination_escrow": 0,
+            "move_cost_paid": 0,
+            "net_flow": 600,
+            "origin_escrow": 700,
+            "refund_claim": 0,
+            "refund_paid": 0
+          }
+        ]
+      },
+      "policies": {
+        "atomic_rollover": {
+          "earliest_maintained_move_day": 0,
+          "eligible_transfer_on_close": 600,
+          "funded_closing_days": [
+            0,
+            1
+          ],
+          "maintained_move_days": [
+            0,
+            1
+          ],
+          "trials": [
+            {
+              "all_cash_obligations_covered": true,
+              "cash_required_at_close": 150,
+              "close_funded": true,
+              "first_unfunded_day": null,
+              "maintained_through_horizon": true,
+              "move_day": 0,
+              "rollover": 600,
+              "rows": [
+                {
+                  "cash": 100,
+                  "cash_before_move": 250,
+                  "day": 0,
+                  "deduction_paid": 100,
+                  "destination_escrow": 700,
+                  "move_cost_paid": 50,
+                  "net_flow": 0,
+                  "origin_escrow": 0,
+                  "refund_claim": 0,
+                  "refund_paid": 0
+                },
+                {
+                  "cash": 100,
+                  "cash_before_move": 100,
+                  "day": 1,
+                  "deduction_paid": 100,
+                  "destination_escrow": 700,
+                  "move_cost_paid": 50,
+                  "net_flow": 0,
+                  "origin_escrow": 0,
+                  "refund_claim": 0,
+                  "refund_paid": 0
+                },
+                {
+                  "cash": 100,
+                  "cash_before_move": 100,
+                  "day": 2,
+                  "deduction_paid": 100,
+                  "destination_escrow": 700,
+                  "move_cost_paid": 50,
+                  "net_flow": 0,
+                  "origin_escrow": 0,
+                  "refund_claim": 0,
+                  "refund_paid": 0
+                },
+                {
+                  "cash": 700,
+                  "cash_before_move": 700,
+                  "day": 3,
+                  "deduction_paid": 100,
+                  "destination_escrow": 700,
+                  "move_cost_paid": 50,
+                  "net_flow": 600,
+                  "origin_escrow": 0,
+                  "refund_claim": 0,
+                  "refund_paid": 0
+                }
+              ]
+            },
+            {
+              "all_cash_obligations_covered": true,
+              "cash_required_at_close": 150,
+              "close_funded": true,
+              "first_unfunded_day": null,
+              "maintained_through_horizon": true,
+              "move_day": 1,
+              "rollover": 600,
+              "rows": [
+                {
+                  "cash": 250,
+                  "cash_before_move": 250,
+                  "day": 0,
+                  "deduction_paid": 0,
+                  "destination_escrow": 0,
+                  "move_cost_paid": 0,
+                  "net_flow": 0,
+                  "origin_escrow": 700,
+                  "refund_claim": 0,
+                  "refund_paid": 0
+                },
+                {
+                  "cash": 100,
+                  "cash_before_move": 250,
+                  "day": 1,
+                  "deduction_paid": 100,
+                  "destination_escrow": 700,
+                  "move_cost_paid": 50,
+                  "net_flow": 0,
+                  "origin_escrow": 0,
+                  "refund_claim": 0,
+                  "refund_paid": 0
+                },
+                {
+                  "cash": 100,
+                  "cash_before_move": 100,
+                  "day": 2,
+                  "deduction_paid": 100,
+                  "destination_escrow": 700,
+                  "move_cost_paid": 50,
+                  "net_flow": 0,
+                  "origin_escrow": 0,
+                  "refund_claim": 0,
+                  "refund_paid": 0
+                },
+                {
+                  "cash": 700,
+                  "cash_before_move": 700,
+                  "day": 3,
+                  "deduction_paid": 100,
+                  "destination_escrow": 700,
+                  "move_cost_paid": 50,
+                  "net_flow": 600,
+                  "origin_escrow": 0,
+                  "refund_claim": 0,
+                  "refund_paid": 0
+                }
+              ]
+            }
+          ]
+        },
+        "cash_then_delayed_refund": {
+          "earliest_maintained_move_day": null,
+          "eligible_transfer_on_close": 0,
+          "funded_closing_days": [],
+          "maintained_move_days": [],
+          "trials": [
+            {
+              "all_cash_obligations_covered": true,
+              "cash_required_at_close": 750,
+              "close_funded": false,
+              "first_unfunded_day": null,
+              "maintained_through_horizon": false,
+              "move_day": 0,
+              "rollover": 0,
+              "rows": [
+                {
+                  "cash": 250,
+                  "cash_before_move": 250,
+                  "day": 0,
+                  "deduction_paid": 0,
+                  "destination_escrow": 0,
+                  "move_cost_paid": 0,
+                  "net_flow": 0,
+                  "origin_escrow": 700,
+                  "refund_claim": 0,
+                  "refund_paid": 0
+                },
+                {
+                  "cash": 250,
+                  "cash_before_move": 250,
+                  "day": 1,
+                  "deduction_paid": 0,
+                  "destination_escrow": 0,
+                  "move_cost_paid": 0,
+                  "net_flow": 0,
+                  "origin_escrow": 700,
+                  "refund_claim": 0,
+                  "refund_paid": 0
+                },
+                {
+                  "cash": 250,
+                  "cash_before_move": 250,
+                  "day": 2,
+                  "deduction_paid": 0,
+                  "destination_escrow": 0,
+                  "move_cost_paid": 0,
+                  "net_flow": 0,
+                  "origin_escrow": 700,
+                  "refund_claim": 0,
+                  "refund_paid": 0
+                },
+                {
+                  "cash": 850,
+                  "cash_before_move": 850,
+                  "day": 3,
+                  "deduction_paid": 0,
+                  "destination_escrow": 0,
+                  "move_cost_paid": 0,
+                  "net_flow": 600,
+                  "origin_escrow": 700,
+                  "refund_claim": 0,
+                  "refund_paid": 0
+                }
+              ]
+            },
+            {
+              "all_cash_obligations_covered": true,
+              "cash_required_at_close": 750,
+              "close_funded": false,
+              "first_unfunded_day": null,
+              "maintained_through_horizon": false,
+              "move_day": 1,
+              "rollover": 0,
+              "rows": [
+                {
+                  "cash": 250,
+                  "cash_before_move": 250,
+                  "day": 0,
+                  "deduction_paid": 0,
+                  "destination_escrow": 0,
+                  "move_cost_paid": 0,
+                  "net_flow": 0,
+                  "origin_escrow": 700,
+                  "refund_claim": 0,
+                  "refund_paid": 0
+                },
+                {
+                  "cash": 250,
+                  "cash_before_move": 250,
+                  "day": 1,
+                  "deduction_paid": 0,
+                  "destination_escrow": 0,
+                  "move_cost_paid": 0,
+                  "net_flow": 0,
+                  "origin_escrow": 700,
+                  "refund_claim": 0,
+                  "refund_paid": 0
+                },
+                {
+                  "cash": 250,
+                  "cash_before_move": 250,
+                  "day": 2,
+                  "deduction_paid": 0,
+                  "destination_escrow": 0,
+                  "move_cost_paid": 0,
+                  "net_flow": 0,
+                  "origin_escrow": 700,
+                  "refund_claim": 0,
+                  "refund_paid": 0
+                },
+                {
+                  "cash": 850,
+                  "cash_before_move": 850,
+                  "day": 3,
+                  "deduction_paid": 0,
+                  "destination_escrow": 0,
+                  "move_cost_paid": 0,
+                  "net_flow": 600,
+                  "origin_escrow": 700,
+                  "refund_claim": 0,
+                  "refund_paid": 0
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "schema": "institutional-lab/deposit-rollover-exit/v1",
+      "whole_society_validated": false
+    },
+    "partial_transfer_holds_residual": {
+      "empirical_data_used": false,
+      "inputs": {
+        "daily_net": [
+          0,
+          0,
+          0
+        ],
+        "moving_cost": 50,
+        "new_deposit": 700,
+        "offer_first": 0,
+        "offer_last": 0,
+        "old_deduction": 100,
+        "old_deposit": 700,
+        "opening_cash": 250,
+        "release_delay": 5,
+        "rollover_limit": 500
+      },
+      "no_move": {
+        "all_cash_obligations_covered": true,
+        "cash_required_at_close": null,
+        "close_funded": false,
+        "first_unfunded_day": null,
+        "maintained_through_horizon": false,
+        "move_day": null,
+        "rollover": 0,
+        "rows": [
+          {
+            "cash": 250,
+            "cash_before_move": 250,
+            "day": 0,
+            "deduction_paid": 0,
+            "destination_escrow": 0,
+            "move_cost_paid": 0,
+            "net_flow": 0,
+            "origin_escrow": 700,
+            "refund_claim": 0,
+            "refund_paid": 0
+          },
+          {
+            "cash": 250,
+            "cash_before_move": 250,
+            "day": 1,
+            "deduction_paid": 0,
+            "destination_escrow": 0,
+            "move_cost_paid": 0,
+            "net_flow": 0,
+            "origin_escrow": 700,
+            "refund_claim": 0,
+            "refund_paid": 0
+          },
+          {
+            "cash": 250,
+            "cash_before_move": 250,
+            "day": 2,
+            "deduction_paid": 0,
+            "destination_escrow": 0,
+            "move_cost_paid": 0,
+            "net_flow": 0,
+            "origin_escrow": 700,
+            "refund_claim": 0,
+            "refund_paid": 0
+          }
+        ]
+      },
+      "policies": {
+        "atomic_rollover": {
+          "earliest_maintained_move_day": 0,
+          "eligible_transfer_on_close": 500,
+          "funded_closing_days": [
+            0
+          ],
+          "maintained_move_days": [
+            0
+          ],
+          "trials": [
+            {
+              "all_cash_obligations_covered": true,
+              "cash_required_at_close": 250,
+              "close_funded": true,
+              "first_unfunded_day": null,
+              "maintained_through_horizon": true,
+              "move_day": 0,
+              "rollover": 500,
+              "rows": [
+                {
+                  "cash": 0,
+                  "cash_before_move": 250,
+                  "day": 0,
+                  "deduction_paid": 100,
+                  "destination_escrow": 700,
+                  "move_cost_paid": 50,
+                  "net_flow": 0,
+                  "origin_escrow": 0,
+                  "refund_claim": 100,
+                  "refund_paid": 0
+                },
+                {
+                  "cash": 0,
+                  "cash_before_move": 0,
+                  "day": 1,
+                  "deduction_paid": 100,
+                  "destination_escrow": 700,
+                  "move_cost_paid": 50,
+                  "net_flow": 0,
+                  "origin_escrow": 0,
+                  "refund_claim": 100,
+                  "refund_paid": 0
+                },
+                {
+                  "cash": 0,
+                  "cash_before_move": 0,
+                  "day": 2,
+                  "deduction_paid": 100,
+                  "destination_escrow": 700,
+                  "move_cost_paid": 50,
+                  "net_flow": 0,
+                  "origin_escrow": 0,
+                  "refund_claim": 100,
+                  "refund_paid": 0
+                }
+              ]
+            }
+          ]
+        },
+        "cash_then_delayed_refund": {
+          "earliest_maintained_move_day": null,
+          "eligible_transfer_on_close": 0,
+          "funded_closing_days": [],
+          "maintained_move_days": [],
+          "trials": [
+            {
+              "all_cash_obligations_covered": true,
+              "cash_required_at_close": 750,
+              "close_funded": false,
+              "first_unfunded_day": null,
+              "maintained_through_horizon": false,
+              "move_day": 0,
+              "rollover": 0,
+              "rows": [
+                {
+                  "cash": 250,
+                  "cash_before_move": 250,
+                  "day": 0,
+                  "deduction_paid": 0,
+                  "destination_escrow": 0,
+                  "move_cost_paid": 0,
+                  "net_flow": 0,
+                  "origin_escrow": 700,
+                  "refund_claim": 0,
+                  "refund_paid": 0
+                },
+                {
+                  "cash": 250,
+                  "cash_before_move": 250,
+                  "day": 1,
+                  "deduction_paid": 0,
+                  "destination_escrow": 0,
+                  "move_cost_paid": 0,
+                  "net_flow": 0,
+                  "origin_escrow": 700,
+                  "refund_claim": 0,
+                  "refund_paid": 0
+                },
+                {
+                  "cash": 250,
+                  "cash_before_move": 250,
+                  "day": 2,
+                  "deduction_paid": 0,
+                  "destination_escrow": 0,
+                  "move_cost_paid": 0,
+                  "net_flow": 0,
+                  "origin_escrow": 700,
+                  "refund_claim": 0,
+                  "refund_paid": 0
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "schema": "institutional-lab/deposit-rollover-exit/v1",
+      "whole_society_validated": false
+    },
+    "rollover_close_then_shortfall": {
+      "empirical_data_used": false,
+      "inputs": {
+        "daily_net": [
+          0,
+          -110,
+          0,
+          600
+        ],
+        "moving_cost": 50,
+        "new_deposit": 700,
+        "offer_first": 0,
+        "offer_last": 0,
+        "old_deduction": 100,
+        "old_deposit": 700,
+        "opening_cash": 250,
+        "release_delay": 2,
+        "rollover_limit": 600
+      },
+      "no_move": {
+        "all_cash_obligations_covered": true,
+        "cash_required_at_close": null,
+        "close_funded": false,
+        "first_unfunded_day": null,
+        "maintained_through_horizon": false,
+        "move_day": null,
+        "rollover": 0,
+        "rows": [
+          {
+            "cash": 250,
+            "cash_before_move": 250,
+            "day": 0,
+            "deduction_paid": 0,
+            "destination_escrow": 0,
+            "move_cost_paid": 0,
+            "net_flow": 0,
+            "origin_escrow": 700,
+            "refund_claim": 0,
+            "refund_paid": 0
+          },
+          {
+            "cash": 140,
+            "cash_before_move": 140,
+            "day": 1,
+            "deduction_paid": 0,
+            "destination_escrow": 0,
+            "move_cost_paid": 0,
+            "net_flow": -110,
+            "origin_escrow": 700,
+            "refund_claim": 0,
+            "refund_paid": 0
+          },
+          {
+            "cash": 140,
+            "cash_before_move": 140,
+            "day": 2,
+            "deduction_paid": 0,
+            "destination_escrow": 0,
+            "move_cost_paid": 0,
+            "net_flow": 0,
+            "origin_escrow": 700,
+            "refund_claim": 0,
+            "refund_paid": 0
+          },
+          {
+            "cash": 740,
+            "cash_before_move": 740,
+            "day": 3,
+            "deduction_paid": 0,
+            "destination_escrow": 0,
+            "move_cost_paid": 0,
+            "net_flow": 600,
+            "origin_escrow": 700,
+            "refund_claim": 0,
+            "refund_paid": 0
+          }
+        ]
+      },
+      "policies": {
+        "atomic_rollover": {
+          "earliest_maintained_move_day": null,
+          "eligible_transfer_on_close": 600,
+          "funded_closing_days": [
+            0
+          ],
+          "maintained_move_days": [],
+          "trials": [
+            {
+              "all_cash_obligations_covered": false,
+              "cash_required_at_close": 150,
+              "close_funded": true,
+              "first_unfunded_day": 1,
+              "maintained_through_horizon": false,
+              "move_day": 0,
+              "rollover": 600,
+              "rows": [
+                {
+                  "cash": 100,
+                  "cash_before_move": 250,
+                  "day": 0,
+                  "deduction_paid": 100,
+                  "destination_escrow": 700,
+                  "move_cost_paid": 50,
+                  "net_flow": 0,
+                  "origin_escrow": 0,
+                  "refund_claim": 0,
+                  "refund_paid": 0
+                },
+                {
+                  "cash": -10,
+                  "cash_before_move": -10,
+                  "day": 1,
+                  "deduction_paid": 100,
+                  "destination_escrow": 700,
+                  "move_cost_paid": 50,
+                  "net_flow": -110,
+                  "origin_escrow": 0,
+                  "refund_claim": 0,
+                  "refund_paid": 0
+                },
+                {
+                  "cash": -10,
+                  "cash_before_move": -10,
+                  "day": 2,
+                  "deduction_paid": 100,
+                  "destination_escrow": 700,
+                  "move_cost_paid": 50,
+                  "net_flow": 0,
+                  "origin_escrow": 0,
+                  "refund_claim": 0,
+                  "refund_paid": 0
+                },
+                {
+                  "cash": 590,
+                  "cash_before_move": 590,
+                  "day": 3,
+                  "deduction_paid": 100,
+                  "destination_escrow": 700,
+                  "move_cost_paid": 50,
+                  "net_flow": 600,
+                  "origin_escrow": 0,
+                  "refund_claim": 0,
+                  "refund_paid": 0
+                }
+              ]
+            }
+          ]
+        },
+        "cash_then_delayed_refund": {
+          "earliest_maintained_move_day": null,
+          "eligible_transfer_on_close": 0,
+          "funded_closing_days": [],
+          "maintained_move_days": [],
+          "trials": [
+            {
+              "all_cash_obligations_covered": true,
+              "cash_required_at_close": 750,
+              "close_funded": false,
+              "first_unfunded_day": null,
+              "maintained_through_horizon": false,
+              "move_day": 0,
+              "rollover": 0,
+              "rows": [
+                {
+                  "cash": 250,
+                  "cash_before_move": 250,
+                  "day": 0,
+                  "deduction_paid": 0,
+                  "destination_escrow": 0,
+                  "move_cost_paid": 0,
+                  "net_flow": 0,
+                  "origin_escrow": 700,
+                  "refund_claim": 0,
+                  "refund_paid": 0
+                },
+                {
+                  "cash": 140,
+                  "cash_before_move": 140,
+                  "day": 1,
+                  "deduction_paid": 0,
+                  "destination_escrow": 0,
+                  "move_cost_paid": 0,
+                  "net_flow": -110,
+                  "origin_escrow": 700,
+                  "refund_claim": 0,
+                  "refund_paid": 0
+                },
+                {
+                  "cash": 140,
+                  "cash_before_move": 140,
+                  "day": 2,
+                  "deduction_paid": 0,
+                  "destination_escrow": 0,
+                  "move_cost_paid": 0,
+                  "net_flow": 0,
+                  "origin_escrow": 700,
+                  "refund_claim": 0,
+                  "refund_paid": 0
+                },
+                {
+                  "cash": 740,
+                  "cash_before_move": 740,
+                  "day": 3,
+                  "deduction_paid": 0,
+                  "destination_escrow": 0,
+                  "move_cost_paid": 0,
+                  "net_flow": 600,
+                  "origin_escrow": 700,
+                  "refund_claim": 0,
+                  "refund_paid": 0
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "schema": "institutional-lab/deposit-rollover-exit/v1",
+      "whole_society_validated": false
+    },
+    "same_terminal_cash_hides_shortfall": {
+      "empirical_data_used": false,
+      "inputs": {
+        "daily_net": [
+          0,
+          -100,
+          0
+        ],
+        "moving_cost": 50,
+        "new_deposit": 700,
+        "offer_first": 0,
+        "offer_last": 0,
+        "old_deduction": 100,
+        "old_deposit": 700,
+        "opening_cash": 800,
+        "release_delay": 2,
+        "rollover_limit": 600
+      },
+      "no_move": {
+        "all_cash_obligations_covered": true,
+        "cash_required_at_close": null,
+        "close_funded": false,
+        "first_unfunded_day": null,
+        "maintained_through_horizon": false,
+        "move_day": null,
+        "rollover": 0,
+        "rows": [
+          {
+            "cash": 800,
+            "cash_before_move": 800,
+            "day": 0,
+            "deduction_paid": 0,
+            "destination_escrow": 0,
+            "move_cost_paid": 0,
+            "net_flow": 0,
+            "origin_escrow": 700,
+            "refund_claim": 0,
+            "refund_paid": 0
+          },
+          {
+            "cash": 700,
+            "cash_before_move": 700,
+            "day": 1,
+            "deduction_paid": 0,
+            "destination_escrow": 0,
+            "move_cost_paid": 0,
+            "net_flow": -100,
+            "origin_escrow": 700,
+            "refund_claim": 0,
+            "refund_paid": 0
+          },
+          {
+            "cash": 700,
+            "cash_before_move": 700,
+            "day": 2,
+            "deduction_paid": 0,
+            "destination_escrow": 0,
+            "move_cost_paid": 0,
+            "net_flow": 0,
+            "origin_escrow": 700,
+            "refund_claim": 0,
+            "refund_paid": 0
+          }
+        ]
+      },
+      "policies": {
+        "atomic_rollover": {
+          "earliest_maintained_move_day": 0,
+          "eligible_transfer_on_close": 600,
+          "funded_closing_days": [
+            0
+          ],
+          "maintained_move_days": [
+            0
+          ],
+          "trials": [
+            {
+              "all_cash_obligations_covered": true,
+              "cash_required_at_close": 150,
+              "close_funded": true,
+              "first_unfunded_day": null,
+              "maintained_through_horizon": true,
+              "move_day": 0,
+              "rollover": 600,
+              "rows": [
+                {
+                  "cash": 650,
+                  "cash_before_move": 800,
+                  "day": 0,
+                  "deduction_paid": 100,
+                  "destination_escrow": 700,
+                  "move_cost_paid": 50,
+                  "net_flow": 0,
+                  "origin_escrow": 0,
+                  "refund_claim": 0,
+                  "refund_paid": 0
+                },
+                {
+                  "cash": 550,
+                  "cash_before_move": 550,
+                  "day": 1,
+                  "deduction_paid": 100,
+                  "destination_escrow": 700,
+                  "move_cost_paid": 50,
+                  "net_flow": -100,
+                  "origin_escrow": 0,
+                  "refund_claim": 0,
+                  "refund_paid": 0
+                },
+                {
+                  "cash": 550,
+                  "cash_before_move": 550,
+                  "day": 2,
+                  "deduction_paid": 100,
+                  "destination_escrow": 700,
+                  "move_cost_paid": 50,
+                  "net_flow": 0,
+                  "origin_escrow": 0,
+                  "refund_claim": 0,
+                  "refund_paid": 0
+                }
+              ]
+            }
+          ]
+        },
+        "cash_then_delayed_refund": {
+          "earliest_maintained_move_day": null,
+          "eligible_transfer_on_close": 0,
+          "funded_closing_days": [
+            0
+          ],
+          "maintained_move_days": [],
+          "trials": [
+            {
+              "all_cash_obligations_covered": false,
+              "cash_required_at_close": 750,
+              "close_funded": true,
+              "first_unfunded_day": 1,
+              "maintained_through_horizon": false,
+              "move_day": 0,
+              "rollover": 0,
+              "rows": [
+                {
+                  "cash": 50,
+                  "cash_before_move": 800,
+                  "day": 0,
+                  "deduction_paid": 100,
+                  "destination_escrow": 700,
+                  "move_cost_paid": 50,
+                  "net_flow": 0,
+                  "origin_escrow": 0,
+                  "refund_claim": 600,
+                  "refund_paid": 0
+                },
+                {
+                  "cash": -50,
+                  "cash_before_move": -50,
+                  "day": 1,
+                  "deduction_paid": 100,
+                  "destination_escrow": 700,
+                  "move_cost_paid": 50,
+                  "net_flow": -100,
+                  "origin_escrow": 0,
+                  "refund_claim": 600,
+                  "refund_paid": 0
+                },
+                {
+                  "cash": 550,
+                  "cash_before_move": 550,
+                  "day": 2,
+                  "deduction_paid": 100,
+                  "destination_escrow": 700,
+                  "move_cost_paid": 50,
+                  "net_flow": 0,
+                  "origin_escrow": 0,
+                  "refund_claim": 0,
+                  "refund_paid": 600
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "schema": "institutional-lab/deposit-rollover-exit/v1",
+      "whole_society_validated": false
+    }
+  },
+  "role": "synthetic transfer timing; no calibrated housing or mobility rates",
+  "schema": "institutional-lab/deposit-rollover-exit-examples/v1"
+}

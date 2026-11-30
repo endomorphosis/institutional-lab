@@ -1,0 +1,6 @@
+import DepositRolloverExit
+
+#print axioms DepositRolloverExit.cannot_worsen_closing
+#print axioms DepositRolloverExit.close_conserves
+#print axioms DepositRolloverExit.cash_advantage_before_refund
+#print axioms DepositRolloverExit.cash_equal_after_refund
