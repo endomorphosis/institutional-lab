@@ -68,3 +68,7 @@ This is one transition and no simulator parameters change.
 ```sh
 python3 -m empirical.irs_endpoint_holdout.assay /path/to/four/pinned/csvs
 ```
+
+For a separate descriptive check of measuring the same mover groups in
+filing-year 1 versus filing-year 2, see the
+[gross migration companion comparison](IRS_FILING_YEAR_AGI.md).

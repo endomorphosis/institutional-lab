@@ -1,0 +1,5661 @@
+{
+  "coverage_note": "Gross table and state migration margins are different published frames. Residuals are descriptive, not missing routes or effects of exclusions.",
+  "pair_order": [
+    "inflow",
+    "outflow"
+  ],
+  "schema": "institutional-lab/irs-filing-year-agi/v1",
+  "sources": {
+    "https://www.irs.gov/pub/irs-soi/2223inmigall.csv": "a4b5bf4b8224a8bbb89bef2c46f3757f3c65964bea4c45d0582516c729c1c295",
+    "https://www.irs.gov/pub/irs-soi/2324inmigall.csv": "7fed0c19b837096a745fed03e1500d38f115f882d6578e21fa68d19fbaf3c85f",
+    "https://www.irs.gov/pub/irs-soi/stateinflow2223.csv": "ea95debe27153e2a60aeb67e386250ad67d3ebe7ce226e02b540ca9b7ab01d73",
+    "https://www.irs.gov/pub/irs-soi/stateinflow2324.csv": "da98fc3bf695ab6da8215f0e60f6345b40163def055da0fa910a2a5aa5c54224",
+    "https://www.irs.gov/pub/irs-soi/stateoutflow2223.csv": "59d594df259ecb5b97ec832f8e4069bca4b8fce56e989d44ce511f3151332ceb",
+    "https://www.irs.gov/pub/irs-soi/stateoutflow2324.csv": "362b99905718aa09207d6e8b63dae4d063fde730a99ea79294ad4963cdc2119a"
+  },
+  "waves": {
+    "2223": {
+      "count_opposes_y1": [
+        "11",
+        "15",
+        "28",
+        "29",
+        "44",
+        "50",
+        "51",
+        "53",
+        "55"
+      ],
+      "count_opposes_y2": [
+        "11",
+        "15",
+        "21",
+        "29",
+        "44",
+        "50",
+        "51",
+        "53",
+        "55"
+      ],
+      "coverage_sums": {
+        "gross_agi_y1_thousands": [
+          355255590,
+          361265366
+        ],
+        "gross_agi_y2_thousands": [
+          343252011,
+          346866706
+        ],
+        "gross_minus_combined_agi_y2_thousands": [
+          1341660,
+          1357624
+        ],
+        "gross_minus_combined_returns": [
+          -48749,
+          -54418
+        ],
+        "gross_minus_domestic_agi_y2_thousands": [
+          8021539,
+          11636232
+        ],
+        "gross_minus_domestic_returns": [
+          29543,
+          50714
+        ],
+        "gross_returns": [
+          3996475,
+          4017646
+        ]
+      },
+      "different_agi_sign_between_years": [
+        "21",
+        "28"
+      ],
+      "different_gross_and_domestic_y2_agi_sign": [
+        "15"
+      ],
+      "endpoints": {
+        "01": {
+          "combined_agi_y2_thousands": [
+            3739204,
+            3193874
+          ],
+          "combined_returns": [
+            56085,
+            49961
+          ],
+          "domestic_agi_y2_thousands": [
+            3680222,
+            3140151
+          ],
+          "domestic_returns": [
+            55369,
+            49167
+          ],
+          "gross_agi_change_thousands": [
+            -48293,
+            -32903
+          ],
+          "gross_agi_y1_thousands": [
+            3798933,
+            3235521
+          ],
+          "gross_agi_y2_thousands": [
+            3750640,
+            3202618
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            11436,
+            8744
+          ],
+          "gross_minus_combined_returns": [
+            -636,
+            -530
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            70418,
+            62467
+          ],
+          "gross_minus_domestic_returns": [
+            80,
+            264
+          ],
+          "gross_returns": [
+            55449,
+            49431
+          ],
+          "net_agi_change_thousands": -15390,
+          "net_agi_y1_thousands": 563412,
+          "net_agi_y2_thousands": 548022,
+          "net_returns": 6018
+        },
+        "02": {
+          "combined_agi_y2_thousands": [
+            955014,
+            1166189
+          ],
+          "combined_returns": [
+            15109,
+            16482
+          ],
+          "domestic_agi_y2_thousands": [
+            925909,
+            1135840
+          ],
+          "domestic_returns": [
+            14629,
+            16018
+          ],
+          "gross_agi_change_thousands": [
+            52881,
+            -16191
+          ],
+          "gross_agi_y1_thousands": [
+            905982,
+            1185997
+          ],
+          "gross_agi_y2_thousands": [
+            958863,
+            1169806
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            3849,
+            3617
+          ],
+          "gross_minus_combined_returns": [
+            -129,
+            -157
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            32954,
+            33966
+          ],
+          "gross_minus_domestic_returns": [
+            351,
+            307
+          ],
+          "gross_returns": [
+            14980,
+            16325
+          ],
+          "net_agi_change_thousands": 69072,
+          "net_agi_y1_thousands": -280015,
+          "net_agi_y2_thousands": -210943,
+          "net_returns": -1345
+        },
+        "04": {
+          "combined_agi_y2_thousands": [
+            10765867,
+            8043964
+          ],
+          "combined_returns": [
+            123310,
+            106457
+          ],
+          "domestic_agi_y2_thousands": [
+            10646219,
+            7888820
+          ],
+          "domestic_returns": [
+            121675,
+            104359
+          ],
+          "gross_agi_change_thousands": [
+            -824638,
+            -116799
+          ],
+          "gross_agi_y1_thousands": [
+            11646714,
+            8199940
+          ],
+          "gross_agi_y2_thousands": [
+            10822076,
+            8083141
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            56209,
+            39177
+          ],
+          "gross_minus_combined_returns": [
+            -1790,
+            -1522
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            175857,
+            194321
+          ],
+          "gross_minus_domestic_returns": [
+            -155,
+            576
+          ],
+          "gross_returns": [
+            121520,
+            104935
+          ],
+          "net_agi_change_thousands": -707839,
+          "net_agi_y1_thousands": 3446774,
+          "net_agi_y2_thousands": 2738935,
+          "net_returns": 16585
+        },
+        "05": {
+          "combined_agi_y2_thousands": [
+            2350837,
+            1905022
+          ],
+          "combined_returns": [
+            37334,
+            32121
+          ],
+          "domestic_agi_y2_thousands": [
+            2330149,
+            1882656
+          ],
+          "domestic_returns": [
+            36997,
+            31728
+          ],
+          "gross_agi_change_thousands": [
+            8606,
+            9553
+          ],
+          "gross_agi_y1_thousands": [
+            2356263,
+            1902300
+          ],
+          "gross_agi_y2_thousands": [
+            2364869,
+            1911853
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            14032,
+            6831
+          ],
+          "gross_minus_combined_returns": [
+            -464,
+            -377
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            34720,
+            29197
+          ],
+          "gross_minus_domestic_returns": [
+            -127,
+            16
+          ],
+          "gross_returns": [
+            36870,
+            31744
+          ],
+          "net_agi_change_thousands": -947,
+          "net_agi_y1_thousands": 453963,
+          "net_agi_y2_thousands": 453016,
+          "net_returns": 5126
+        },
+        "06": {
+          "combined_agi_y2_thousands": [
+            25101602,
+            38038577
+          ],
+          "combined_returns": [
+            262257,
+            368462
+          ],
+          "domestic_agi_y2_thousands": [
+            24154333,
+            36074839
+          ],
+          "domestic_returns": [
+            252863,
+            353260
+          ],
+          "gross_agi_change_thousands": [
+            -973117,
+            -4167788
+          ],
+          "gross_agi_y1_thousands": [
+            26193791,
+            42407911
+          ],
+          "gross_agi_y2_thousands": [
+            25220674,
+            38240123
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            119072,
+            201546
+          ],
+          "gross_minus_combined_returns": [
+            -4022,
+            -6403
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            1066341,
+            2165284
+          ],
+          "gross_minus_domestic_returns": [
+            5372,
+            8799
+          ],
+          "gross_returns": [
+            258235,
+            362059
+          ],
+          "net_agi_change_thousands": 3194671,
+          "net_agi_y1_thousands": -16214120,
+          "net_agi_y2_thousands": -13019449,
+          "net_returns": -103824
+        },
+        "08": {
+          "combined_agi_y2_thousands": [
+            10172691,
+            9501374
+          ],
+          "combined_returns": [
+            123373,
+            112495
+          ],
+          "domestic_agi_y2_thousands": [
+            10018545,
+            9303527
+          ],
+          "domestic_returns": [
+            121390,
+            110049
+          ],
+          "gross_agi_change_thousands": [
+            -411045,
+            -399640
+          ],
+          "gross_agi_y1_thousands": [
+            10616124,
+            9937816
+          ],
+          "gross_agi_y2_thousands": [
+            10205079,
+            9538176
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            32388,
+            36802
+          ],
+          "gross_minus_combined_returns": [
+            -1227,
+            -1527
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            186534,
+            234649
+          ],
+          "gross_minus_domestic_returns": [
+            756,
+            919
+          ],
+          "gross_returns": [
+            122146,
+            110968
+          ],
+          "net_agi_change_thousands": -11405,
+          "net_agi_y1_thousands": 678308,
+          "net_agi_y2_thousands": 666903,
+          "net_returns": 11178
+        },
+        "09": {
+          "combined_agi_y2_thousands": [
+            5408367,
+            5903644
+          ],
+          "combined_returns": [
+            48748,
+            55029
+          ],
+          "domestic_agi_y2_thousands": [
+            5314233,
+            5774217
+          ],
+          "domestic_returns": [
+            47953,
+            53627
+          ],
+          "gross_agi_change_thousands": [
+            -13820,
+            -779529
+          ],
+          "gross_agi_y1_thousands": [
+            5435805,
+            6700160
+          ],
+          "gross_agi_y2_thousands": [
+            5421985,
+            5920631
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            13618,
+            16987
+          ],
+          "gross_minus_combined_returns": [
+            -577,
+            -776
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            107752,
+            146414
+          ],
+          "gross_minus_domestic_returns": [
+            218,
+            626
+          ],
+          "gross_returns": [
+            48171,
+            54253
+          ],
+          "net_agi_change_thousands": 765709,
+          "net_agi_y1_thousands": -1264355,
+          "net_agi_y2_thousands": -498646,
+          "net_returns": -6082
+        },
+        "10": {
+          "combined_agi_y2_thousands": [
+            1900085,
+            1338105
+          ],
+          "combined_returns": [
+            21551,
+            17538
+          ],
+          "domestic_agi_y2_thousands": [
+            1881907,
+            1317828
+          ],
+          "domestic_returns": [
+            21280,
+            17226
+          ],
+          "gross_agi_change_thousands": [
+            17917,
+            -22617
+          ],
+          "gross_agi_y1_thousands": [
+            1888000,
+            1366069
+          ],
+          "gross_agi_y2_thousands": [
+            1905917,
+            1343452
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            5832,
+            5347
+          ],
+          "gross_minus_combined_returns": [
+            -246,
+            -217
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            24010,
+            25624
+          ],
+          "gross_minus_domestic_returns": [
+            25,
+            95
+          ],
+          "gross_returns": [
+            21305,
+            17321
+          ],
+          "net_agi_change_thousands": 40534,
+          "net_agi_y1_thousands": 521931,
+          "net_agi_y2_thousands": 562465,
+          "net_returns": 3984
+        },
+        "11": {
+          "combined_agi_y2_thousands": [
+            2903772,
+            3767887
+          ],
+          "combined_returns": [
+            33508,
+            32142
+          ],
+          "domestic_agi_y2_thousands": [
+            2825041,
+            3652385
+          ],
+          "domestic_returns": [
+            32848,
+            31175
+          ],
+          "gross_agi_change_thousands": [
+            -107528,
+            186908
+          ],
+          "gross_agi_y1_thousands": [
+            3017620,
+            3588713
+          ],
+          "gross_agi_y2_thousands": [
+            2910092,
+            3775621
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            6320,
+            7734
+          ],
+          "gross_minus_combined_returns": [
+            -267,
+            -332
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            85051,
+            123236
+          ],
+          "gross_minus_domestic_returns": [
+            393,
+            635
+          ],
+          "gross_returns": [
+            33241,
+            31810
+          ],
+          "net_agi_change_thousands": -294436,
+          "net_agi_y1_thousands": -571093,
+          "net_agi_y2_thousands": -865529,
+          "net_returns": 1431
+        },
+        "12": {
+          "combined_agi_y2_thousands": [
+            44041297,
+            23426720
+          ],
+          "combined_returns": [
+            363294,
+            308392
+          ],
+          "domestic_agi_y2_thousands": [
+            43392569,
+            22745871
+          ],
+          "domestic_returns": [
+            354112,
+            298763
+          ],
+          "gross_agi_change_thousands": [
+            -5329223,
+            -3147685
+          ],
+          "gross_agi_y1_thousands": [
+            49647759,
+            26730572
+          ],
+          "gross_agi_y2_thousands": [
+            44318536,
+            23582887
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            277239,
+            156167
+          ],
+          "gross_minus_combined_returns": [
+            -5998,
+            -5991
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            925967,
+            837016
+          ],
+          "gross_minus_domestic_returns": [
+            3184,
+            3638
+          ],
+          "gross_returns": [
+            357296,
+            302401
+          ],
+          "net_agi_change_thousands": -2181538,
+          "net_agi_y1_thousands": 22917187,
+          "net_agi_y2_thousands": 20735649,
+          "net_returns": 54895
+        },
+        "13": {
+          "combined_agi_y2_thousands": [
+            10560475,
+            9881998
+          ],
+          "combined_returns": [
+            150619,
+            136552
+          ],
+          "domestic_agi_y2_thousands": [
+            10402156,
+            9655795
+          ],
+          "domestic_returns": [
+            148244,
+            133573
+          ],
+          "gross_agi_change_thousands": [
+            112242,
+            -203953
+          ],
+          "gross_agi_y1_thousands": [
+            10491498,
+            10133817
+          ],
+          "gross_agi_y2_thousands": [
+            10603740,
+            9929864
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            43265,
+            47866
+          ],
+          "gross_minus_combined_returns": [
+            -1883,
+            -1663
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            201584,
+            274069
+          ],
+          "gross_minus_domestic_returns": [
+            492,
+            1316
+          ],
+          "gross_returns": [
+            148736,
+            134889
+          ],
+          "net_agi_change_thousands": 316195,
+          "net_agi_y1_thousands": 357681,
+          "net_agi_y2_thousands": 673876,
+          "net_returns": 13847
+        },
+        "15": {
+          "combined_agi_y2_thousands": [
+            2065742,
+            2054760
+          ],
+          "combined_returns": [
+            26422,
+            28968
+          ],
+          "domestic_agi_y2_thousands": [
+            1954096,
+            1957454
+          ],
+          "domestic_returns": [
+            25026,
+            27623
+          ],
+          "gross_agi_change_thousands": [
+            -129546,
+            -53064
+          ],
+          "gross_agi_y1_thousands": [
+            2205698,
+            2116711
+          ],
+          "gross_agi_y2_thousands": [
+            2076152,
+            2063647
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            10410,
+            8887
+          ],
+          "gross_minus_combined_returns": [
+            -408,
+            -391
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            122056,
+            106193
+          ],
+          "gross_minus_domestic_returns": [
+            988,
+            954
+          ],
+          "gross_returns": [
+            26014,
+            28577
+          ],
+          "net_agi_change_thousands": -76482,
+          "net_agi_y1_thousands": 88987,
+          "net_agi_y2_thousands": 12505,
+          "net_returns": -2563
+        },
+        "16": {
+          "combined_agi_y2_thousands": [
+            2932616,
+            1951997
+          ],
+          "combined_returns": [
+            36230,
+            30438
+          ],
+          "domestic_agi_y2_thousands": [
+            2911192,
+            1923115
+          ],
+          "domestic_returns": [
+            35831,
+            30020
+          ],
+          "gross_agi_change_thousands": [
+            -167400,
+            4670
+          ],
+          "gross_agi_y1_thousands": [
+            3115087,
+            1957019
+          ],
+          "gross_agi_y2_thousands": [
+            2947687,
+            1961689
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            15071,
+            9692
+          ],
+          "gross_minus_combined_returns": [
+            -458,
+            -372
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            36495,
+            38574
+          ],
+          "gross_minus_domestic_returns": [
+            -59,
+            46
+          ],
+          "gross_returns": [
+            35772,
+            30066
+          ],
+          "net_agi_change_thousands": -172070,
+          "net_agi_y1_thousands": 1158068,
+          "net_agi_y2_thousands": 985998,
+          "net_returns": 5706
+        },
+        "17": {
+          "combined_agi_y2_thousands": [
+            9423198,
+            15572309
+          ],
+          "combined_returns": [
+            119608,
+            149114
+          ],
+          "domestic_agi_y2_thousands": [
+            9245327,
+            15238855
+          ],
+          "domestic_returns": [
+            117297,
+            145906
+          ],
+          "gross_agi_change_thousands": [
+            -817683,
+            -356130
+          ],
+          "gross_agi_y1_thousands": [
+            10266916,
+            15977641
+          ],
+          "gross_agi_y2_thousands": [
+            9449233,
+            15621511
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            26035,
+            49202
+          ],
+          "gross_minus_combined_returns": [
+            -1322,
+            -1814
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            203906,
+            382656
+          ],
+          "gross_minus_domestic_returns": [
+            989,
+            1394
+          ],
+          "gross_returns": [
+            118286,
+            147300
+          ],
+          "net_agi_change_thousands": -461553,
+          "net_agi_y1_thousands": -5710725,
+          "net_agi_y2_thousands": -6172278,
+          "net_returns": -29014
+        },
+        "18": {
+          "combined_agi_y2_thousands": [
+            4500882,
+            4854033
+          ],
+          "combined_returns": [
+            70011,
+            71661
+          ],
+          "domestic_agi_y2_thousands": [
+            4464010,
+            4790403
+          ],
+          "domestic_returns": [
+            69372,
+            70640
+          ],
+          "gross_agi_change_thousands": [
+            15052,
+            32192
+          ],
+          "gross_agi_y1_thousands": [
+            4498624,
+            4836560
+          ],
+          "gross_agi_y2_thousands": [
+            4513676,
+            4868752
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            12794,
+            14719
+          ],
+          "gross_minus_combined_returns": [
+            -718,
+            -765
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            49666,
+            78349
+          ],
+          "gross_minus_domestic_returns": [
+            -79,
+            256
+          ],
+          "gross_returns": [
+            69293,
+            70896
+          ],
+          "net_agi_change_thousands": -17140,
+          "net_agi_y1_thousands": -337936,
+          "net_agi_y2_thousands": -355076,
+          "net_returns": -1603
+        },
+        "19": {
+          "combined_agi_y2_thousands": [
+            2084860,
+            2356004
+          ],
+          "combined_returns": [
+            33853,
+            36361
+          ],
+          "domestic_agi_y2_thousands": [
+            2066584,
+            2333053
+          ],
+          "domestic_returns": [
+            33544,
+            35958
+          ],
+          "gross_agi_change_thousands": [
+            43008,
+            105759
+          ],
+          "gross_agi_y1_thousands": [
+            2046908,
+            2256059
+          ],
+          "gross_agi_y2_thousands": [
+            2089916,
+            2361818
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            5056,
+            5814
+          ],
+          "gross_minus_combined_returns": [
+            -343,
+            -322
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            23332,
+            28765
+          ],
+          "gross_minus_domestic_returns": [
+            -34,
+            81
+          ],
+          "gross_returns": [
+            33510,
+            36039
+          ],
+          "net_agi_change_thousands": -62751,
+          "net_agi_y1_thousands": -209151,
+          "net_agi_y2_thousands": -271902,
+          "net_returns": -2529
+        },
+        "20": {
+          "combined_agi_y2_thousands": [
+            2612117,
+            2980727
+          ],
+          "combined_returns": [
+            40364,
+            43741
+          ],
+          "domestic_agi_y2_thousands": [
+            2573264,
+            2934720
+          ],
+          "domestic_returns": [
+            39767,
+            43039
+          ],
+          "gross_agi_change_thousands": [
+            65257,
+            -91060
+          ],
+          "gross_agi_y1_thousands": [
+            2556593,
+            3080578
+          ],
+          "gross_agi_y2_thousands": [
+            2621850,
+            2989518
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            9733,
+            8791
+          ],
+          "gross_minus_combined_returns": [
+            -407,
+            -428
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            48586,
+            54798
+          ],
+          "gross_minus_domestic_returns": [
+            190,
+            274
+          ],
+          "gross_returns": [
+            39957,
+            43313
+          ],
+          "net_agi_change_thousands": 156317,
+          "net_agi_y1_thousands": -523985,
+          "net_agi_y2_thousands": -367668,
+          "net_returns": -3356
+        },
+        "21": {
+          "combined_agi_y2_thousands": [
+            2984972,
+            3106141
+          ],
+          "combined_returns": [
+            49356,
+            47293
+          ],
+          "domestic_agi_y2_thousands": [
+            2955148,
+            3067028
+          ],
+          "domestic_returns": [
+            48859,
+            46701
+          ],
+          "gross_agi_change_thousands": [
+            27092,
+            168476
+          ],
+          "gross_agi_y1_thousands": [
+            2967995,
+            2947174
+          ],
+          "gross_agi_y2_thousands": [
+            2995087,
+            3115650
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            10115,
+            9509
+          ],
+          "gross_minus_combined_returns": [
+            -506,
+            -458
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            39939,
+            48622
+          ],
+          "gross_minus_domestic_returns": [
+            -9,
+            134
+          ],
+          "gross_returns": [
+            48850,
+            46835
+          ],
+          "net_agi_change_thousands": -141384,
+          "net_agi_y1_thousands": 20821,
+          "net_agi_y2_thousands": -120563,
+          "net_returns": 2015
+        },
+        "22": {
+          "combined_agi_y2_thousands": [
+            2187816,
+            2993859
+          ],
+          "combined_returns": [
+            37576,
+            47829
+          ],
+          "domestic_agi_y2_thousands": [
+            2154168,
+            2953573
+          ],
+          "domestic_returns": [
+            37020,
+            47149
+          ],
+          "gross_agi_change_thousands": [
+            12043,
+            152787
+          ],
+          "gross_agi_y1_thousands": [
+            2186505,
+            2853500
+          ],
+          "gross_agi_y2_thousands": [
+            2198548,
+            3006287
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            10732,
+            12428
+          ],
+          "gross_minus_combined_returns": [
+            -455,
+            -498
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            44380,
+            52714
+          ],
+          "gross_minus_domestic_returns": [
+            101,
+            182
+          ],
+          "gross_returns": [
+            37121,
+            47331
+          ],
+          "net_agi_change_thousands": -140744,
+          "net_agi_y1_thousands": -666995,
+          "net_agi_y2_thousands": -807739,
+          "net_returns": -10210
+        },
+        "23": {
+          "combined_agi_y2_thousands": [
+            1750285,
+            1256739
+          ],
+          "combined_returns": [
+            20570,
+            17017
+          ],
+          "domestic_agi_y2_thousands": [
+            1734127,
+            1231885
+          ],
+          "domestic_returns": [
+            20295,
+            16624
+          ],
+          "gross_agi_change_thousands": [
+            -14571,
+            -35721
+          ],
+          "gross_agi_y1_thousands": [
+            1770613,
+            1297914
+          ],
+          "gross_agi_y2_thousands": [
+            1756042,
+            1262193
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            5757,
+            5454
+          ],
+          "gross_minus_combined_returns": [
+            -278,
+            -229
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            21915,
+            30308
+          ],
+          "gross_minus_domestic_returns": [
+            -3,
+            164
+          ],
+          "gross_returns": [
+            20292,
+            16788
+          ],
+          "net_agi_change_thousands": 21150,
+          "net_agi_y1_thousands": 472699,
+          "net_agi_y2_thousands": 493849,
+          "net_returns": 3504
+        },
+        "24": {
+          "combined_agi_y2_thousands": [
+            6890764,
+            8786633
+          ],
+          "combined_returns": [
+            85152,
+            99349
+          ],
+          "domestic_agi_y2_thousands": [
+            6730827,
+            8552303
+          ],
+          "domestic_returns": [
+            83281,
+            96909
+          ],
+          "gross_agi_change_thousands": [
+            4323,
+            -436604
+          ],
+          "gross_agi_y1_thousands": [
+            6903110,
+            9246674
+          ],
+          "gross_agi_y2_thousands": [
+            6907433,
+            8810070
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            16669,
+            23437
+          ],
+          "gross_minus_combined_returns": [
+            -879,
+            -1078
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            176606,
+            257767
+          ],
+          "gross_minus_domestic_returns": [
+            992,
+            1362
+          ],
+          "gross_returns": [
+            84273,
+            98271
+          ],
+          "net_agi_change_thousands": 440927,
+          "net_agi_y1_thousands": -2343564,
+          "net_agi_y2_thousands": -1902637,
+          "net_returns": -13998
+        },
+        "25": {
+          "combined_agi_y2_thousands": [
+            7701622,
+            11877573
+          ],
+          "combined_returns": [
+            85155,
+            102076
+          ],
+          "domestic_agi_y2_thousands": [
+            7487438,
+            11506235
+          ],
+          "domestic_returns": [
+            83296,
+            98674
+          ],
+          "gross_agi_change_thousands": [
+            -752054,
+            -1286775
+          ],
+          "gross_agi_y1_thousands": [
+            8468745,
+            13183785
+          ],
+          "gross_agi_y2_thousands": [
+            7716691,
+            11897010
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            15069,
+            19437
+          ],
+          "gross_minus_combined_returns": [
+            -875,
+            -1332
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            229253,
+            390775
+          ],
+          "gross_minus_domestic_returns": [
+            984,
+            2070
+          ],
+          "gross_returns": [
+            84280,
+            100744
+          ],
+          "net_agi_change_thousands": 534721,
+          "net_agi_y1_thousands": -4715040,
+          "net_agi_y2_thousands": -4180319,
+          "net_returns": -16464
+        },
+        "26": {
+          "combined_agi_y2_thousands": [
+            5428510,
+            6454828
+          ],
+          "combined_returns": [
+            73063,
+            82550
+          ],
+          "domestic_agi_y2_thousands": [
+            5323631,
+            6279884
+          ],
+          "domestic_returns": [
+            71800,
+            80570
+          ],
+          "gross_agi_change_thousands": [
+            -292881,
+            117229
+          ],
+          "gross_agi_y1_thousands": [
+            5734358,
+            6359584
+          ],
+          "gross_agi_y2_thousands": [
+            5441477,
+            6476813
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            12967,
+            21985
+          ],
+          "gross_minus_combined_returns": [
+            -859,
+            -1106
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            117846,
+            196929
+          ],
+          "gross_minus_domestic_returns": [
+            404,
+            874
+          ],
+          "gross_returns": [
+            72204,
+            81444
+          ],
+          "net_agi_change_thousands": -410110,
+          "net_agi_y1_thousands": -625226,
+          "net_agi_y2_thousands": -1035336,
+          "net_returns": -9240
+        },
+        "27": {
+          "combined_agi_y2_thousands": [
+            3812287,
+            5316080
+          ],
+          "combined_returns": [
+            54029,
+            59596
+          ],
+          "domestic_agi_y2_thousands": [
+            3758551,
+            5225731
+          ],
+          "domestic_returns": [
+            53331,
+            58437
+          ],
+          "gross_agi_change_thousands": [
+            79138,
+            75538
+          ],
+          "gross_agi_y1_thousands": [
+            3743306,
+            5253704
+          ],
+          "gross_agi_y2_thousands": [
+            3822444,
+            5329242
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            10157,
+            13162
+          ],
+          "gross_minus_combined_returns": [
+            -521,
+            -638
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            63893,
+            103511
+          ],
+          "gross_minus_domestic_returns": [
+            177,
+            521
+          ],
+          "gross_returns": [
+            53508,
+            58958
+          ],
+          "net_agi_change_thousands": 3600,
+          "net_agi_y1_thousands": -1510398,
+          "net_agi_y2_thousands": -1506798,
+          "net_returns": -5450
+        },
+        "28": {
+          "combined_agi_y2_thousands": [
+            1747324,
+            1812272
+          ],
+          "combined_returns": [
+            30721,
+            33900
+          ],
+          "domestic_agi_y2_thousands": [
+            1726697,
+            1793061
+          ],
+          "domestic_returns": [
+            30358,
+            33483
+          ],
+          "gross_agi_change_thousands": [
+            -2873,
+            108960
+          ],
+          "gross_agi_y1_thousands": [
+            1756640,
+            1709277
+          ],
+          "gross_agi_y2_thousands": [
+            1753767,
+            1818237
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            6443,
+            5965
+          ],
+          "gross_minus_combined_returns": [
+            -363,
+            -330
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            27070,
+            25176
+          ],
+          "gross_minus_domestic_returns": [
+            0,
+            87
+          ],
+          "gross_returns": [
+            30358,
+            33570
+          ],
+          "net_agi_change_thousands": -111833,
+          "net_agi_y1_thousands": 47363,
+          "net_agi_y2_thousands": -64470,
+          "net_returns": -3212
+        },
+        "29": {
+          "combined_agi_y2_thousands": [
+            4825772,
+            5060668
+          ],
+          "combined_returns": [
+            73279,
+            70739
+          ],
+          "domestic_agi_y2_thousands": [
+            4771083,
+            4985688
+          ],
+          "domestic_returns": [
+            72481,
+            69687
+          ],
+          "gross_agi_change_thousands": [
+            12596,
+            114674
+          ],
+          "gross_agi_y1_thousands": [
+            4825246,
+            4961403
+          ],
+          "gross_agi_y2_thousands": [
+            4837842,
+            5076077
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            12070,
+            15409
+          ],
+          "gross_minus_combined_returns": [
+            -828,
+            -785
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            66759,
+            90389
+          ],
+          "gross_minus_domestic_returns": [
+            -30,
+            267
+          ],
+          "gross_returns": [
+            72451,
+            69954
+          ],
+          "net_agi_change_thousands": -102078,
+          "net_agi_y1_thousands": -136157,
+          "net_agi_y2_thousands": -238235,
+          "net_returns": 2497
+        },
+        "30": {
+          "combined_agi_y2_thousands": [
+            1705027,
+            1206435
+          ],
+          "combined_returns": [
+            21606,
+            18571
+          ],
+          "domestic_agi_y2_thousands": [
+            1692169,
+            1192111
+          ],
+          "domestic_returns": [
+            21390,
+            18294
+          ],
+          "gross_agi_change_thousands": [
+            -147798,
+            -14480
+          ],
+          "gross_agi_y1_thousands": [
+            1860306,
+            1227978
+          ],
+          "gross_agi_y2_thousands": [
+            1712508,
+            1213498
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            7481,
+            7063
+          ],
+          "gross_minus_combined_returns": [
+            -308,
+            -257
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            20339,
+            21387
+          ],
+          "gross_minus_domestic_returns": [
+            -92,
+            20
+          ],
+          "gross_returns": [
+            21298,
+            18314
+          ],
+          "net_agi_change_thousands": -133318,
+          "net_agi_y1_thousands": 632328,
+          "net_agi_y2_thousands": 499010,
+          "net_returns": 2984
+        },
+        "31": {
+          "combined_agi_y2_thousands": [
+            1337542,
+            1583143
+          ],
+          "combined_returns": [
+            22343,
+            23834
+          ],
+          "domestic_agi_y2_thousands": [
+            1316437,
+            1560326
+          ],
+          "domestic_returns": [
+            21989,
+            23473
+          ],
+          "gross_agi_change_thousands": [
+            38714,
+            62870
+          ],
+          "gross_agi_y1_thousands": [
+            1303906,
+            1524559
+          ],
+          "gross_agi_y2_thousands": [
+            1342620,
+            1587429
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            5078,
+            4286
+          ],
+          "gross_minus_combined_returns": [
+            -190,
+            -227
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            26183,
+            27103
+          ],
+          "gross_minus_domestic_returns": [
+            164,
+            134
+          ],
+          "gross_returns": [
+            22153,
+            23607
+          ],
+          "net_agi_change_thousands": -24156,
+          "net_agi_y1_thousands": -220653,
+          "net_agi_y2_thousands": -244809,
+          "net_returns": -1454
+        },
+        "32": {
+          "combined_agi_y2_thousands": [
+            5921231,
+            4407444
+          ],
+          "combined_returns": [
+            67834,
+            58906
+          ],
+          "domestic_agi_y2_thousands": [
+            5827031,
+            4313770
+          ],
+          "domestic_returns": [
+            66782,
+            57805
+          ],
+          "gross_agi_change_thousands": [
+            -225641,
+            -388456
+          ],
+          "gross_agi_y1_thousands": [
+            6185425,
+            4827773
+          ],
+          "gross_agi_y2_thousands": [
+            5959784,
+            4439317
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            38553,
+            31873
+          ],
+          "gross_minus_combined_returns": [
+            -1147,
+            -1033
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            132753,
+            125547
+          ],
+          "gross_minus_domestic_returns": [
+            -95,
+            68
+          ],
+          "gross_returns": [
+            66687,
+            57873
+          ],
+          "net_agi_change_thousands": 162815,
+          "net_agi_y1_thousands": 1357652,
+          "net_agi_y2_thousands": 1520467,
+          "net_returns": 8814
+        },
+        "33": {
+          "combined_agi_y2_thousands": [
+            2929286,
+            2185818
+          ],
+          "combined_returns": [
+            26876,
+            24830
+          ],
+          "domestic_agi_y2_thousands": [
+            2905242,
+            2148963
+          ],
+          "domestic_returns": [
+            26576,
+            24408
+          ],
+          "gross_agi_change_thousands": [
+            -185693,
+            -4730
+          ],
+          "gross_agi_y1_thousands": [
+            3120350,
+            2194376
+          ],
+          "gross_agi_y2_thousands": [
+            2934657,
+            2189646
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            5371,
+            3828
+          ],
+          "gross_minus_combined_returns": [
+            -266,
+            -279
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            29415,
+            40683
+          ],
+          "gross_minus_domestic_returns": [
+            34,
+            143
+          ],
+          "gross_returns": [
+            26610,
+            24551
+          ],
+          "net_agi_change_thousands": -180963,
+          "net_agi_y1_thousands": 925974,
+          "net_agi_y2_thousands": 745011,
+          "net_returns": 2059
+        },
+        "34": {
+          "combined_agi_y2_thousands": [
+            11204115,
+            13971106
+          ],
+          "combined_returns": [
+            109470,
+            130460
+          ],
+          "domestic_agi_y2_thousands": [
+            11001009,
+            13556817
+          ],
+          "domestic_returns": [
+            107653,
+            127023
+          ],
+          "gross_agi_change_thousands": [
+            304995,
+            -763747
+          ],
+          "gross_agi_y1_thousands": [
+            10945462,
+            14784804
+          ],
+          "gross_agi_y2_thousands": [
+            11250457,
+            14021057
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            46342,
+            49951
+          ],
+          "gross_minus_combined_returns": [
+            -1262,
+            -1837
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            249448,
+            464240
+          ],
+          "gross_minus_domestic_returns": [
+            555,
+            1600
+          ],
+          "gross_returns": [
+            108208,
+            128623
+          ],
+          "net_agi_change_thousands": 1068742,
+          "net_agi_y1_thousands": -3839342,
+          "net_agi_y2_thousands": -2770600,
+          "net_returns": -20415
+        },
+        "35": {
+          "combined_agi_y2_thousands": [
+            2069725,
+            2155199
+          ],
+          "combined_returns": [
+            31403,
+            31475
+          ],
+          "domestic_agi_y2_thousands": [
+            2020860,
+            2113994
+          ],
+          "domestic_returns": [
+            30572,
+            30785
+          ],
+          "gross_agi_change_thousands": [
+            34392,
+            68646
+          ],
+          "gross_agi_y1_thousands": [
+            2046082,
+            2096249
+          ],
+          "gross_agi_y2_thousands": [
+            2080474,
+            2164895
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            10749,
+            9696
+          ],
+          "gross_minus_combined_returns": [
+            -444,
+            -459
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            59614,
+            50901
+          ],
+          "gross_minus_domestic_returns": [
+            387,
+            231
+          ],
+          "gross_returns": [
+            30959,
+            31016
+          ],
+          "net_agi_change_thousands": -34254,
+          "net_agi_y1_thousands": -50167,
+          "net_agi_y2_thousands": -84421,
+          "net_returns": -57
+        },
+        "36": {
+          "combined_agi_y2_thousands": [
+            18621601,
+            29178851
+          ],
+          "combined_returns": [
+            196988,
+            272975
+          ],
+          "domestic_agi_y2_thousands": [
+            18109373,
+            28003486
+          ],
+          "domestic_returns": [
+            192240,
+            264227
+          ],
+          "gross_agi_change_thousands": [
+            -1852980,
+            -877272
+          ],
+          "gross_agi_y1_thousands": [
+            20532711,
+            30206473
+          ],
+          "gross_agi_y2_thousands": [
+            18679731,
+            29329201
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            58130,
+            150350
+          ],
+          "gross_minus_combined_returns": [
+            -2465,
+            -3970
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            570358,
+            1325715
+          ],
+          "gross_minus_domestic_returns": [
+            2283,
+            4778
+          ],
+          "gross_returns": [
+            194523,
+            269005
+          ],
+          "net_agi_change_thousands": -975708,
+          "net_agi_y1_thousands": -9673762,
+          "net_agi_y2_thousands": -10649470,
+          "net_returns": -74482
+        },
+        "37": {
+          "combined_agi_y2_thousands": [
+            13904373,
+            10016228
+          ],
+          "combined_returns": [
+            173490,
+            134680
+          ],
+          "domestic_agi_y2_thousands": [
+            13687711,
+            9778778
+          ],
+          "domestic_returns": [
+            170751,
+            131633
+          ],
+          "gross_agi_change_thousands": [
+            -217191,
+            73252
+          ],
+          "gross_agi_y1_thousands": [
+            14176538,
+            9970640
+          ],
+          "gross_agi_y2_thousands": [
+            13959347,
+            10043892
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            54974,
+            27664
+          ],
+          "gross_minus_combined_returns": [
+            -1780,
+            -1529
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            271636,
+            265114
+          ],
+          "gross_minus_domestic_returns": [
+            959,
+            1518
+          ],
+          "gross_returns": [
+            171710,
+            133151
+          ],
+          "net_agi_change_thousands": -290443,
+          "net_agi_y1_thousands": 4205898,
+          "net_agi_y2_thousands": 3915455,
+          "net_returns": 38559
+        },
+        "38": {
+          "combined_agi_y2_thousands": [
+            765622,
+            910596
+          ],
+          "combined_returns": [
+            14036,
+            14079
+          ],
+          "domestic_agi_y2_thousands": [
+            752395,
+            896043
+          ],
+          "domestic_returns": [
+            13781,
+            13827
+          ],
+          "gross_agi_change_thousands": [
+            48462,
+            53412
+          ],
+          "gross_agi_y1_thousands": [
+            720142,
+            862230
+          ],
+          "gross_agi_y2_thousands": [
+            768604,
+            915642
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            2982,
+            5046
+          ],
+          "gross_minus_combined_returns": [
+            -104,
+            -131
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            16209,
+            19599
+          ],
+          "gross_minus_domestic_returns": [
+            151,
+            121
+          ],
+          "gross_returns": [
+            13932,
+            13948
+          ],
+          "net_agi_change_thousands": -4950,
+          "net_agi_y1_thousands": -142088,
+          "net_agi_y2_thousands": -147038,
+          "net_returns": -16
+        },
+        "39": {
+          "combined_agi_y2_thousands": [
+            6317423,
+            8000139
+          ],
+          "combined_returns": [
+            94026,
+            102591
+          ],
+          "domestic_agi_y2_thousands": [
+            6231810,
+            7863764
+          ],
+          "domestic_returns": [
+            92684,
+            100678
+          ],
+          "gross_agi_change_thousands": [
+            -76156,
+            141296
+          ],
+          "gross_agi_y1_thousands": [
+            6415659,
+            7879152
+          ],
+          "gross_agi_y2_thousands": [
+            6339503,
+            8020448
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            22080,
+            20309
+          ],
+          "gross_minus_combined_returns": [
+            -929,
+            -1121
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            107693,
+            156684
+          ],
+          "gross_minus_domestic_returns": [
+            413,
+            792
+          ],
+          "gross_returns": [
+            93097,
+            101470
+          ],
+          "net_agi_change_thousands": -217452,
+          "net_agi_y1_thousands": -1463493,
+          "net_agi_y2_thousands": -1680945,
+          "net_returns": -8373
+        },
+        "40": {
+          "combined_agi_y2_thousands": [
+            2731061,
+            2479563
+          ],
+          "combined_returns": [
+            46302,
+            41017
+          ],
+          "domestic_agi_y2_thousands": [
+            2689994,
+            2428627
+          ],
+          "domestic_returns": [
+            45591,
+            40177
+          ],
+          "gross_agi_change_thousands": [
+            -20148,
+            116253
+          ],
+          "gross_agi_y1_thousands": [
+            2765446,
+            2373347
+          ],
+          "gross_agi_y2_thousands": [
+            2745298,
+            2489600
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            14237,
+            10037
+          ],
+          "gross_minus_combined_returns": [
+            -585,
+            -516
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            55304,
+            60973
+          ],
+          "gross_minus_domestic_returns": [
+            126,
+            324
+          ],
+          "gross_returns": [
+            45717,
+            40501
+          ],
+          "net_agi_change_thousands": -136401,
+          "net_agi_y1_thousands": 392099,
+          "net_agi_y2_thousands": 255698,
+          "net_returns": 5216
+        },
+        "41": {
+          "combined_agi_y2_thousands": [
+            4873793,
+            5399717
+          ],
+          "combined_returns": [
+            65092,
+            65726
+          ],
+          "domestic_agi_y2_thousands": [
+            4814939,
+            5291313
+          ],
+          "domestic_returns": [
+            64386,
+            64431
+          ],
+          "gross_agi_change_thousands": [
+            -240955,
+            51090
+          ],
+          "gross_agi_y1_thousands": [
+            5131303,
+            5363968
+          ],
+          "gross_agi_y2_thousands": [
+            4890348,
+            5415058
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            16555,
+            15341
+          ],
+          "gross_minus_combined_returns": [
+            -799,
+            -862
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            75409,
+            123745
+          ],
+          "gross_minus_domestic_returns": [
+            -93,
+            433
+          ],
+          "gross_returns": [
+            64293,
+            64864
+          ],
+          "net_agi_change_thousands": -292045,
+          "net_agi_y1_thousands": -232665,
+          "net_agi_y2_thousands": -524710,
+          "net_returns": -571
+        },
+        "42": {
+          "combined_agi_y2_thousands": [
+            9570963,
+            11863360
+          ],
+          "combined_returns": [
+            125616,
+            138742
+          ],
+          "domestic_agi_y2_thousands": [
+            9440727,
+            11623357
+          ],
+          "domestic_returns": [
+            123625,
+            135720
+          ],
+          "gross_agi_change_thousands": [
+            -128374,
+            -254318
+          ],
+          "gross_agi_y1_thousands": [
+            9725423,
+            12146646
+          ],
+          "gross_agi_y2_thousands": [
+            9597049,
+            11892328
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            26086,
+            28968
+          ],
+          "gross_minus_combined_returns": [
+            -1462,
+            -1818
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            156322,
+            268971
+          ],
+          "gross_minus_domestic_returns": [
+            529,
+            1204
+          ],
+          "gross_returns": [
+            124154,
+            136924
+          ],
+          "net_agi_change_thousands": 125944,
+          "net_agi_y1_thousands": -2421223,
+          "net_agi_y2_thousands": -2295279,
+          "net_returns": -12770
+        },
+        "44": {
+          "combined_agi_y2_thousands": [
+            1502134,
+            1467841
+          ],
+          "combined_returns": [
+            18229,
+            18472
+          ],
+          "domestic_agi_y2_thousands": [
+            1486471,
+            1448884
+          ],
+          "domestic_returns": [
+            17997,
+            18126
+          ],
+          "gross_agi_change_thousands": [
+            -25929,
+            59690
+          ],
+          "gross_agi_y1_thousands": [
+            1531949,
+            1412476
+          ],
+          "gross_agi_y2_thousands": [
+            1506020,
+            1472166
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            3886,
+            4325
+          ],
+          "gross_minus_combined_returns": [
+            -187,
+            -199
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            19549,
+            23282
+          ],
+          "gross_minus_domestic_returns": [
+            45,
+            147
+          ],
+          "gross_returns": [
+            18042,
+            18273
+          ],
+          "net_agi_change_thousands": -85619,
+          "net_agi_y1_thousands": 119473,
+          "net_agi_y2_thousands": 33854,
+          "net_returns": -231
+        },
+        "45": {
+          "combined_agi_y2_thousands": [
+            8904290,
+            4790795
+          ],
+          "combined_returns": [
+            100946,
+            71893
+          ],
+          "domestic_agi_y2_thousands": [
+            8828025,
+            4697355
+          ],
+          "domestic_returns": [
+            99779,
+            70565
+          ],
+          "gross_agi_change_thousands": [
+            -273254,
+            -24445
+          ],
+          "gross_agi_y1_thousands": [
+            9210533,
+            4838852
+          ],
+          "gross_agi_y2_thousands": [
+            8937279,
+            4814407
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            32989,
+            23612
+          ],
+          "gross_minus_combined_returns": [
+            -1067,
+            -781
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            109254,
+            117052
+          ],
+          "gross_minus_domestic_returns": [
+            100,
+            547
+          ],
+          "gross_returns": [
+            99879,
+            71112
+          ],
+          "net_agi_change_thousands": -248809,
+          "net_agi_y1_thousands": 4371681,
+          "net_agi_y2_thousands": 4122872,
+          "net_returns": 28767
+        },
+        "46": {
+          "combined_agi_y2_thousands": [
+            1193836,
+            935406
+          ],
+          "combined_returns": [
+            16187,
+            14674
+          ],
+          "domestic_agi_y2_thousands": [
+            1178849,
+            923047
+          ],
+          "domestic_returns": [
+            15986,
+            14447
+          ],
+          "gross_agi_change_thousands": [
+            -2383,
+            2604
+          ],
+          "gross_agi_y1_thousands": [
+            1201037,
+            935598
+          ],
+          "gross_agi_y2_thousands": [
+            1198654,
+            938202
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            4818,
+            2796
+          ],
+          "gross_minus_combined_returns": [
+            -200,
+            -179
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            19805,
+            15155
+          ],
+          "gross_minus_domestic_returns": [
+            1,
+            48
+          ],
+          "gross_returns": [
+            15987,
+            14495
+          ],
+          "net_agi_change_thousands": -4987,
+          "net_agi_y1_thousands": 265439,
+          "net_agi_y2_thousands": 260452,
+          "net_returns": 1492
+        },
+        "47": {
+          "combined_agi_y2_thousands": [
+            9115221,
+            6376947
+          ],
+          "combined_returns": [
+            114714,
+            90830
+          ],
+          "domestic_agi_y2_thousands": [
+            9038162,
+            6284702
+          ],
+          "domestic_returns": [
+            113788,
+            89684
+          ],
+          "gross_agi_change_thousands": [
+            -246508,
+            -47926
+          ],
+          "gross_agi_y1_thousands": [
+            9402896,
+            6443360
+          ],
+          "gross_agi_y2_thousands": [
+            9156388,
+            6395434
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            41167,
+            18487
+          ],
+          "gross_minus_combined_returns": [
+            -1203,
+            -1011
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            118226,
+            110732
+          ],
+          "gross_minus_domestic_returns": [
+            -277,
+            135
+          ],
+          "gross_returns": [
+            113511,
+            89819
+          ],
+          "net_agi_change_thousands": -198582,
+          "net_agi_y1_thousands": 2959536,
+          "net_agi_y2_thousands": 2760954,
+          "net_returns": 23692
+        },
+        "48": {
+          "combined_agi_y2_thousands": [
+            26354729,
+            21047435
+          ],
+          "combined_returns": [
+            314258,
+            259354
+          ],
+          "domestic_agi_y2_thousands": [
+            25695193,
+            20151443
+          ],
+          "domestic_returns": [
+            307240,
+            250767
+          ],
+          "gross_agi_change_thousands": [
+            592157,
+            -1220817
+          ],
+          "gross_agi_y1_thousands": [
+            25856764,
+            22352811
+          ],
+          "gross_agi_y2_thousands": [
+            26448921,
+            21131994
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            94192,
+            84559
+          ],
+          "gross_minus_combined_returns": [
+            -3732,
+            -3611
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            753728,
+            980551
+          ],
+          "gross_minus_domestic_returns": [
+            3286,
+            4976
+          ],
+          "gross_returns": [
+            310526,
+            255743
+          ],
+          "net_agi_change_thousands": 1812974,
+          "net_agi_y1_thousands": 3503953,
+          "net_agi_y2_thousands": 5316927,
+          "net_returns": 54783
+        },
+        "49": {
+          "combined_agi_y2_thousands": [
+            3723239,
+            3262999
+          ],
+          "combined_returns": [
+            46501,
+            43480
+          ],
+          "domestic_agi_y2_thousands": [
+            3674960,
+            3197599
+          ],
+          "domestic_returns": [
+            45863,
+            42699
+          ],
+          "gross_agi_change_thousands": [
+            -438297,
+            75214
+          ],
+          "gross_agi_y1_thousands": [
+            4177055,
+            3202718
+          ],
+          "gross_agi_y2_thousands": [
+            3738758,
+            3277932
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            15519,
+            14933
+          ],
+          "gross_minus_combined_returns": [
+            -511,
+            -531
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            63798,
+            80333
+          ],
+          "gross_minus_domestic_returns": [
+            127,
+            250
+          ],
+          "gross_returns": [
+            45990,
+            42949
+          ],
+          "net_agi_change_thousands": -513511,
+          "net_agi_y1_thousands": 974337,
+          "net_agi_y2_thousands": 460826,
+          "net_returns": 3041
+        },
+        "50": {
+          "combined_agi_y2_thousands": [
+            934800,
+            847372
+          ],
+          "combined_returns": [
+            11422,
+            11792
+          ],
+          "domestic_agi_y2_thousands": [
+            925835,
+            832731
+          ],
+          "domestic_returns": [
+            11277,
+            11576
+          ],
+          "gross_agi_change_thousands": [
+            -56689,
+            -11839
+          ],
+          "gross_agi_y1_thousands": [
+            994662,
+            861552
+          ],
+          "gross_agi_y2_thousands": [
+            937973,
+            849713
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            3173,
+            2341
+          ],
+          "gross_minus_combined_returns": [
+            -147,
+            -140
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            12138,
+            16982
+          ],
+          "gross_minus_domestic_returns": [
+            -2,
+            76
+          ],
+          "gross_returns": [
+            11275,
+            11652
+          ],
+          "net_agi_change_thousands": -44850,
+          "net_agi_y1_thousands": 133110,
+          "net_agi_y2_thousands": 88260,
+          "net_returns": -377
+        },
+        "51": {
+          "combined_agi_y2_thousands": [
+            11671110,
+            12605997
+          ],
+          "combined_returns": [
+            140704,
+            140246
+          ],
+          "domestic_agi_y2_thousands": [
+            11164308,
+            12076054
+          ],
+          "domestic_returns": [
+            135609,
+            135188
+          ],
+          "gross_agi_change_thousands": [
+            1435,
+            -208009
+          ],
+          "gross_agi_y1_thousands": [
+            11693931,
+            12843159
+          ],
+          "gross_agi_y2_thousands": [
+            11695366,
+            12635150
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            24256,
+            29153
+          ],
+          "gross_minus_combined_returns": [
+            -1320,
+            -1408
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            531058,
+            559096
+          ],
+          "gross_minus_domestic_returns": [
+            3775,
+            3650
+          ],
+          "gross_returns": [
+            139384,
+            138838
+          ],
+          "net_agi_change_thousands": 209444,
+          "net_agi_y1_thousands": -1149228,
+          "net_agi_y2_thousands": -939784,
+          "net_returns": 546
+        },
+        "53": {
+          "combined_agi_y2_thousands": [
+            11318960,
+            11868409
+          ],
+          "combined_returns": [
+            125365,
+            117083
+          ],
+          "domestic_agi_y2_thousands": [
+            10983098,
+            11248232
+          ],
+          "domestic_returns": [
+            122184,
+            112345
+          ],
+          "gross_agi_change_thousands": [
+            650576,
+            -1254189
+          ],
+          "gross_agi_y1_thousands": [
+            10692635,
+            13154957
+          ],
+          "gross_agi_y2_thousands": [
+            11343211,
+            11900768
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            24251,
+            32359
+          ],
+          "gross_minus_combined_returns": [
+            -1201,
+            -1484
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            360113,
+            652536
+          ],
+          "gross_minus_domestic_returns": [
+            1980,
+            3254
+          ],
+          "gross_returns": [
+            124164,
+            115599
+          ],
+          "net_agi_change_thousands": 1904765,
+          "net_agi_y1_thousands": -2462322,
+          "net_agi_y2_thousands": -557557,
+          "net_returns": 8565
+        },
+        "54": {
+          "combined_agi_y2_thousands": [
+            1228975,
+            1219447
+          ],
+          "combined_returns": [
+            21016,
+            20177
+          ],
+          "domestic_agi_y2_thousands": [
+            1221973,
+            1211188
+          ],
+          "domestic_returns": [
+            20894,
+            20015
+          ],
+          "gross_agi_change_thousands": [
+            20133,
+            49374
+          ],
+          "gross_agi_y1_thousands": [
+            1215729,
+            1173869
+          ],
+          "gross_agi_y2_thousands": [
+            1235862,
+            1223243
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            6887,
+            3796
+          ],
+          "gross_minus_combined_returns": [
+            -206,
+            -183
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            13889,
+            12055
+          ],
+          "gross_minus_domestic_returns": [
+            -84,
+            -21
+          ],
+          "gross_returns": [
+            20810,
+            19994
+          ],
+          "net_agi_change_thousands": -29241,
+          "net_agi_y1_thousands": 41860,
+          "net_agi_y2_thousands": 12619,
+          "net_returns": 816
+        },
+        "55": {
+          "combined_agi_y2_thousands": [
+            4141026,
+            4249685
+          ],
+          "combined_returns": [
+            57382,
+            57226
+          ],
+          "domestic_agi_y2_thousands": [
+            4101735,
+            4177449
+          ],
+          "domestic_returns": [
+            56675,
+            56159
+          ],
+          "gross_agi_change_thousands": [
+            -48832,
+            -45397
+          ],
+          "gross_agi_y1_thousands": [
+            4202764,
+            4310035
+          ],
+          "gross_agi_y2_thousands": [
+            4153932,
+            4264638
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            12906,
+            14953
+          ],
+          "gross_minus_combined_returns": [
+            -597,
+            -649
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            52197,
+            87189
+          ],
+          "gross_minus_domestic_returns": [
+            110,
+            418
+          ],
+          "gross_returns": [
+            56785,
+            56577
+          ],
+          "net_agi_change_thousands": -3435,
+          "net_agi_y1_thousands": -107271,
+          "net_agi_y2_thousands": -110706,
+          "net_returns": 208
+        },
+        "56": {
+          "combined_agi_y2_thousands": [
+            1022291,
+            877173
+          ],
+          "combined_returns": [
+            12841,
+            12688
+          ],
+          "domestic_agi_y2_thousands": [
+            1014740,
+            865524
+          ],
+          "domestic_returns": [
+            12702,
+            12515
+          ],
+          "gross_agi_change_thousands": [
+            -73098,
+            32977
+          ],
+          "gross_agi_y1_thousands": [
+            1102049,
+            851385
+          ],
+          "gross_agi_y2_thousands": [
+            1028951,
+            884362
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            6660,
+            7189
+          ],
+          "gross_minus_combined_returns": [
+            -178,
+            -162
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            14211,
+            18838
+          ],
+          "gross_minus_domestic_returns": [
+            -39,
+            11
+          ],
+          "gross_returns": [
+            12663,
+            12526
+          ],
+          "net_agi_change_thousands": -106075,
+          "net_agi_y1_thousands": 250664,
+          "net_agi_y2_thousands": 144589,
+          "net_returns": 137
+        }
+      },
+      "opposite_agi_sign_between_years": [
+        "21",
+        "28"
+      ],
+      "states": 51
+    },
+    "2324": {
+      "count_opposes_y1": [
+        "11",
+        "18",
+        "27",
+        "28",
+        "38",
+        "41",
+        "44",
+        "50",
+        "51",
+        "53"
+      ],
+      "count_opposes_y2": [
+        "11",
+        "18",
+        "27",
+        "28",
+        "38",
+        "41",
+        "50",
+        "51",
+        "53"
+      ],
+      "coverage_sums": {
+        "gross_agi_y1_thousands": [
+          340958375,
+          347097844
+        ],
+        "gross_agi_y2_thousands": [
+          341055113,
+          345186622
+        ],
+        "gross_minus_combined_agi_y2_thousands": [
+          1121696,
+          1129944
+        ],
+        "gross_minus_combined_returns": [
+          -43496,
+          -49163
+        ],
+        "gross_minus_domestic_agi_y2_thousands": [
+          8087685,
+          12219194
+        ],
+        "gross_minus_domestic_returns": [
+          30705,
+          63424
+        ],
+        "gross_returns": [
+          3840800,
+          3873519
+        ]
+      },
+      "different_agi_sign_between_years": [
+        "44"
+      ],
+      "different_gross_and_domestic_y2_agi_sign": [
+        "44"
+      ],
+      "endpoints": {
+        "01": {
+          "combined_agi_y2_thousands": [
+            3908360,
+            3328197
+          ],
+          "combined_returns": [
+            55242,
+            48161
+          ],
+          "domestic_agi_y2_thousands": [
+            3854032,
+            3267199
+          ],
+          "domestic_returns": [
+            54522,
+            47328
+          ],
+          "gross_agi_change_thousands": [
+            -54438,
+            106618
+          ],
+          "gross_agi_y1_thousands": [
+            3975747,
+            3231007
+          ],
+          "gross_agi_y2_thousands": [
+            3921309,
+            3337625
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            12949,
+            9428
+          ],
+          "gross_minus_combined_returns": [
+            -549,
+            -483
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            67277,
+            70426
+          ],
+          "gross_minus_domestic_returns": [
+            171,
+            350
+          ],
+          "gross_returns": [
+            54693,
+            47678
+          ],
+          "net_agi_change_thousands": -161056,
+          "net_agi_y1_thousands": 744740,
+          "net_agi_y2_thousands": 583684,
+          "net_returns": 7015
+        },
+        "02": {
+          "combined_agi_y2_thousands": [
+            1006923,
+            1220128
+          ],
+          "combined_returns": [
+            14607,
+            16210
+          ],
+          "domestic_agi_y2_thousands": [
+            970776,
+            1186849
+          ],
+          "domestic_returns": [
+            14113,
+            15669
+          ],
+          "gross_agi_change_thousands": [
+            60388,
+            8705
+          ],
+          "gross_agi_y1_thousands": [
+            947692,
+            1213738
+          ],
+          "gross_agi_y2_thousands": [
+            1008080,
+            1222443
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            1157,
+            2315
+          ],
+          "gross_minus_combined_returns": [
+            -100,
+            -176
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            37304,
+            35594
+          ],
+          "gross_minus_domestic_returns": [
+            394,
+            365
+          ],
+          "gross_returns": [
+            14507,
+            16034
+          ],
+          "net_agi_change_thousands": 51683,
+          "net_agi_y1_thousands": -266046,
+          "net_agi_y2_thousands": -214363,
+          "net_returns": -1527
+        },
+        "04": {
+          "combined_agi_y2_thousands": [
+            10969877,
+            8117001
+          ],
+          "combined_returns": [
+            117042,
+            102797
+          ],
+          "domestic_agi_y2_thousands": [
+            10855602,
+            7947259
+          ],
+          "domestic_returns": [
+            115559,
+            100715
+          ],
+          "gross_agi_change_thousands": [
+            -275774,
+            -34170
+          ],
+          "gross_agi_y1_thousands": [
+            11291367,
+            8185045
+          ],
+          "gross_agi_y2_thousands": [
+            11015593,
+            8150875
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            45716,
+            33874
+          ],
+          "gross_minus_combined_returns": [
+            -1505,
+            -1378
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            159991,
+            203616
+          ],
+          "gross_minus_domestic_returns": [
+            -22,
+            704
+          ],
+          "gross_returns": [
+            115537,
+            101419
+          ],
+          "net_agi_change_thousands": -241604,
+          "net_agi_y1_thousands": 3106322,
+          "net_agi_y2_thousands": 2864718,
+          "net_returns": 14118
+        },
+        "05": {
+          "combined_agi_y2_thousands": [
+            2448357,
+            1942669
+          ],
+          "combined_returns": [
+            35936,
+            31182
+          ],
+          "domestic_agi_y2_thousands": [
+            2429967,
+            1914797
+          ],
+          "domestic_returns": [
+            35622,
+            30762
+          ],
+          "gross_agi_change_thousands": [
+            -11966,
+            37901
+          ],
+          "gross_agi_y1_thousands": [
+            2467863,
+            1911243
+          ],
+          "gross_agi_y2_thousands": [
+            2455897,
+            1949144
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            7540,
+            6475
+          ],
+          "gross_minus_combined_returns": [
+            -335,
+            -309
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            25930,
+            34347
+          ],
+          "gross_minus_domestic_returns": [
+            -21,
+            111
+          ],
+          "gross_returns": [
+            35601,
+            30873
+          ],
+          "net_agi_change_thousands": -49867,
+          "net_agi_y1_thousands": 556620,
+          "net_agi_y2_thousands": 506753,
+          "net_returns": 4728
+        },
+        "06": {
+          "combined_agi_y2_thousands": [
+            23151366,
+            38531119
+          ],
+          "combined_returns": [
+            242859,
+            350684
+          ],
+          "domestic_agi_y2_thousands": [
+            22144937,
+            36432369
+          ],
+          "domestic_returns": [
+            233782,
+            334693
+          ],
+          "gross_agi_change_thousands": [
+            239919,
+            -1634038
+          ],
+          "gross_agi_y1_thousands": [
+            22989810,
+            40329644
+          ],
+          "gross_agi_y2_thousands": [
+            23229729,
+            38695606
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            78363,
+            164487
+          ],
+          "gross_minus_combined_returns": [
+            -3597,
+            -5696
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            1084792,
+            2263237
+          ],
+          "gross_minus_domestic_returns": [
+            5480,
+            10295
+          ],
+          "gross_returns": [
+            239262,
+            344988
+          ],
+          "net_agi_change_thousands": 1873957,
+          "net_agi_y1_thousands": -17339834,
+          "net_agi_y2_thousands": -15465877,
+          "net_returns": -105726
+        },
+        "08": {
+          "combined_agi_y2_thousands": [
+            10100618,
+            9895596
+          ],
+          "combined_returns": [
+            115291,
+            112133
+          ],
+          "domestic_agi_y2_thousands": [
+            9929144,
+            9664388
+          ],
+          "domestic_returns": [
+            113474,
+            109406
+          ],
+          "gross_agi_change_thousands": [
+            -173551,
+            105047
+          ],
+          "gross_agi_y1_thousands": [
+            10305650,
+            9822739
+          ],
+          "gross_agi_y2_thousands": [
+            10132099,
+            9927786
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            31481,
+            32190
+          ],
+          "gross_minus_combined_returns": [
+            -1201,
+            -1344
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            202955,
+            263398
+          ],
+          "gross_minus_domestic_returns": [
+            616,
+            1383
+          ],
+          "gross_returns": [
+            114090,
+            110789
+          ],
+          "net_agi_change_thousands": -278598,
+          "net_agi_y1_thousands": 482911,
+          "net_agi_y2_thousands": 204313,
+          "net_returns": 3301
+        },
+        "09": {
+          "combined_agi_y2_thousands": [
+            5269302,
+            5828043
+          ],
+          "combined_returns": [
+            46381,
+            52259
+          ],
+          "domestic_agi_y2_thousands": [
+            5167599,
+            5668745
+          ],
+          "domestic_returns": [
+            45655,
+            50821
+          ],
+          "gross_agi_change_thousands": [
+            131862,
+            -272702
+          ],
+          "gross_agi_y1_thousands": [
+            5156069,
+            6114471
+          ],
+          "gross_agi_y2_thousands": [
+            5287931,
+            5841769
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            18629,
+            13726
+          ],
+          "gross_minus_combined_returns": [
+            -493,
+            -672
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            120332,
+            173024
+          ],
+          "gross_minus_domestic_returns": [
+            233,
+            766
+          ],
+          "gross_returns": [
+            45888,
+            51587
+          ],
+          "net_agi_change_thousands": 404564,
+          "net_agi_y1_thousands": -958402,
+          "net_agi_y2_thousands": -553838,
+          "net_returns": -5699
+        },
+        "10": {
+          "combined_agi_y2_thousands": [
+            1962850,
+            1375905
+          ],
+          "combined_returns": [
+            20694,
+            17338
+          ],
+          "domestic_agi_y2_thousands": [
+            1948405,
+            1350313
+          ],
+          "domestic_returns": [
+            20460,
+            16977
+          ],
+          "gross_agi_change_thousands": [
+            42560,
+            7802
+          ],
+          "gross_agi_y1_thousands": [
+            1924047,
+            1371305
+          ],
+          "gross_agi_y2_thousands": [
+            1966607,
+            1379107
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            3757,
+            3202
+          ],
+          "gross_minus_combined_returns": [
+            -226,
+            -215
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            18202,
+            28794
+          ],
+          "gross_minus_domestic_returns": [
+            8,
+            146
+          ],
+          "gross_returns": [
+            20468,
+            17123
+          ],
+          "net_agi_change_thousands": 34758,
+          "net_agi_y1_thousands": 552742,
+          "net_agi_y2_thousands": 587500,
+          "net_returns": 3345
+        },
+        "11": {
+          "combined_agi_y2_thousands": [
+            2820715,
+            3821724
+          ],
+          "combined_returns": [
+            31855,
+            31559
+          ],
+          "domestic_agi_y2_thousands": [
+            2747765,
+            3677390
+          ],
+          "domestic_returns": [
+            31271,
+            30417
+          ],
+          "gross_agi_change_thousands": [
+            -110088,
+            337923
+          ],
+          "gross_agi_y1_thousands": [
+            2938137,
+            3490196
+          ],
+          "gross_agi_y2_thousands": [
+            2828049,
+            3828119
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            7334,
+            6395
+          ],
+          "gross_minus_combined_returns": [
+            -275,
+            -317
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            80284,
+            150729
+          ],
+          "gross_minus_domestic_returns": [
+            309,
+            825
+          ],
+          "gross_returns": [
+            31580,
+            31242
+          ],
+          "net_agi_change_thousands": -448011,
+          "net_agi_y1_thousands": -552059,
+          "net_agi_y2_thousands": -1000070,
+          "net_returns": 338
+        },
+        "12": {
+          "combined_agi_y2_thousands": [
+            40184882,
+            24428536
+          ],
+          "combined_returns": [
+            328970,
+            309753
+          ],
+          "domestic_agi_y2_thousands": [
+            39460873,
+            23643796
+          ],
+          "domestic_returns": [
+            320803,
+            298995
+          ],
+          "gross_agi_change_thousands": [
+            -1600949,
+            -1460459
+          ],
+          "gross_agi_y1_thousands": [
+            41990009,
+            26013258
+          ],
+          "gross_agi_y2_thousands": [
+            40389060,
+            24552799
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            204178,
+            124263
+          ],
+          "gross_minus_combined_returns": [
+            -5057,
+            -5665
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            928187,
+            909003
+          ],
+          "gross_minus_domestic_returns": [
+            3110,
+            5093
+          ],
+          "gross_returns": [
+            323913,
+            304088
+          ],
+          "net_agi_change_thousands": -140490,
+          "net_agi_y1_thousands": 15976751,
+          "net_agi_y2_thousands": 15836261,
+          "net_returns": 19825
+        },
+        "13": {
+          "combined_agi_y2_thousands": [
+            10575598,
+            9728657
+          ],
+          "combined_returns": [
+            139987,
+            131833
+          ],
+          "domestic_agi_y2_thousands": [
+            10392898,
+            9475933
+          ],
+          "domestic_returns": [
+            137784,
+            128742
+          ],
+          "gross_agi_change_thousands": [
+            47116,
+            -64420
+          ],
+          "gross_agi_y1_thousands": [
+            10564133,
+            9825144
+          ],
+          "gross_agi_y2_thousands": [
+            10611249,
+            9760724
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            35651,
+            32067
+          ],
+          "gross_minus_combined_returns": [
+            -1467,
+            -1520
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            218351,
+            284791
+          ],
+          "gross_minus_domestic_returns": [
+            736,
+            1571
+          ],
+          "gross_returns": [
+            138520,
+            130313
+          ],
+          "net_agi_change_thousands": 111536,
+          "net_agi_y1_thousands": 738989,
+          "net_agi_y2_thousands": 850525,
+          "net_returns": 8207
+        },
+        "15": {
+          "combined_agi_y2_thousands": [
+            2015934,
+            2139547
+          ],
+          "combined_returns": [
+            25179,
+            28065
+          ],
+          "domestic_agi_y2_thousands": [
+            1909026,
+            2013586
+          ],
+          "domestic_returns": [
+            23921,
+            26575
+          ],
+          "gross_agi_change_thousands": [
+            54690,
+            25731
+          ],
+          "gross_agi_y1_thousands": [
+            1969422,
+            2125109
+          ],
+          "gross_agi_y2_thousands": [
+            2024112,
+            2150840
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            8178,
+            11293
+          ],
+          "gross_minus_combined_returns": [
+            -304,
+            -373
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            115086,
+            137254
+          ],
+          "gross_minus_domestic_returns": [
+            954,
+            1117
+          ],
+          "gross_returns": [
+            24875,
+            27692
+          ],
+          "net_agi_change_thousands": 28959,
+          "net_agi_y1_thousands": -155687,
+          "net_agi_y2_thousands": -126728,
+          "net_returns": -2817
+        },
+        "16": {
+          "combined_agi_y2_thousands": [
+            3130697,
+            1959536
+          ],
+          "combined_returns": [
+            36848,
+            28856
+          ],
+          "domestic_agi_y2_thousands": [
+            3106041,
+            1929431
+          ],
+          "domestic_returns": [
+            36497,
+            28408
+          ],
+          "gross_agi_change_thousands": [
+            -44518,
+            -15020
+          ],
+          "gross_agi_y1_thousands": [
+            3186775,
+            1983284
+          ],
+          "gross_agi_y2_thousands": [
+            3142257,
+            1968264
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            11560,
+            8728
+          ],
+          "gross_minus_combined_returns": [
+            -402,
+            -365
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            36216,
+            38833
+          ],
+          "gross_minus_domestic_returns": [
+            -51,
+            83
+          ],
+          "gross_returns": [
+            36446,
+            28491
+          ],
+          "net_agi_change_thousands": -29498,
+          "net_agi_y1_thousands": 1203491,
+          "net_agi_y2_thousands": 1173993,
+          "net_returns": 7955
+        },
+        "17": {
+          "combined_agi_y2_thousands": [
+            9404597,
+            15303776
+          ],
+          "combined_returns": [
+            116426,
+            141794
+          ],
+          "domestic_agi_y2_thousands": [
+            9229367,
+            14956132
+          ],
+          "domestic_returns": [
+            114131,
+            138477
+          ],
+          "gross_agi_change_thousands": [
+            53133,
+            162608
+          ],
+          "gross_agi_y1_thousands": [
+            9374469,
+            15181776
+          ],
+          "gross_agi_y2_thousands": [
+            9427602,
+            15344384
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            23005,
+            40608
+          ],
+          "gross_minus_combined_returns": [
+            -1175,
+            -1560
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            198235,
+            388252
+          ],
+          "gross_minus_domestic_returns": [
+            1120,
+            1757
+          ],
+          "gross_returns": [
+            115251,
+            140234
+          ],
+          "net_agi_change_thousands": -109475,
+          "net_agi_y1_thousands": -5807307,
+          "net_agi_y2_thousands": -5916782,
+          "net_returns": -24983
+        },
+        "18": {
+          "combined_agi_y2_thousands": [
+            4644644,
+            4908825
+          ],
+          "combined_returns": [
+            68559,
+            67955
+          ],
+          "domestic_agi_y2_thousands": [
+            4606107,
+            4832527
+          ],
+          "domestic_returns": [
+            67918,
+            66852
+          ],
+          "gross_agi_change_thousands": [
+            93613,
+            42599
+          ],
+          "gross_agi_y1_thousands": [
+            4564694,
+            4880156
+          ],
+          "gross_agi_y2_thousands": [
+            4658307,
+            4922755
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            13663,
+            13930
+          ],
+          "gross_minus_combined_returns": [
+            -673,
+            -689
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            52200,
+            90228
+          ],
+          "gross_minus_domestic_returns": [
+            -32,
+            414
+          ],
+          "gross_returns": [
+            67886,
+            67266
+          ],
+          "net_agi_change_thousands": 51014,
+          "net_agi_y1_thousands": -315462,
+          "net_agi_y2_thousands": -264448,
+          "net_returns": 620
+        },
+        "19": {
+          "combined_agi_y2_thousands": [
+            2197230,
+            2398008
+          ],
+          "combined_returns": [
+            33836,
+            34891
+          ],
+          "domestic_agi_y2_thousands": [
+            2183263,
+            2364548
+          ],
+          "domestic_returns": [
+            33562,
+            34456
+          ],
+          "gross_agi_change_thousands": [
+            37603,
+            66564
+          ],
+          "gross_agi_y1_thousands": [
+            2166092,
+            2336364
+          ],
+          "gross_agi_y2_thousands": [
+            2203695,
+            2402928
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            6465,
+            4920
+          ],
+          "gross_minus_combined_returns": [
+            -353,
+            -317
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            20432,
+            38380
+          ],
+          "gross_minus_domestic_returns": [
+            -79,
+            118
+          ],
+          "gross_returns": [
+            33483,
+            34574
+          ],
+          "net_agi_change_thousands": -28961,
+          "net_agi_y1_thousands": -170272,
+          "net_agi_y2_thousands": -199233,
+          "net_returns": -1091
+        },
+        "20": {
+          "combined_agi_y2_thousands": [
+            2736347,
+            2971307
+          ],
+          "combined_returns": [
+            39810,
+            42114
+          ],
+          "domestic_agi_y2_thousands": [
+            2701405,
+            2924604
+          ],
+          "domestic_returns": [
+            39258,
+            41414
+          ],
+          "gross_agi_change_thousands": [
+            78365,
+            149374
+          ],
+          "gross_agi_y1_thousands": [
+            2666077,
+            2828032
+          ],
+          "gross_agi_y2_thousands": [
+            2744442,
+            2977406
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            8095,
+            6099
+          ],
+          "gross_minus_combined_returns": [
+            -330,
+            -367
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            43037,
+            52802
+          ],
+          "gross_minus_domestic_returns": [
+            222,
+            333
+          ],
+          "gross_returns": [
+            39480,
+            41747
+          ],
+          "net_agi_change_thousands": -71009,
+          "net_agi_y1_thousands": -161955,
+          "net_agi_y2_thousands": -232964,
+          "net_returns": -2267
+        },
+        "21": {
+          "combined_agi_y2_thousands": [
+            3166718,
+            3081723
+          ],
+          "combined_returns": [
+            48447,
+            46258
+          ],
+          "domestic_agi_y2_thousands": [
+            3134341,
+            3041434
+          ],
+          "domestic_returns": [
+            48016,
+            45613
+          ],
+          "gross_agi_change_thousands": [
+            -16880,
+            96067
+          ],
+          "gross_agi_y1_thousands": [
+            3195613,
+            2995583
+          ],
+          "gross_agi_y2_thousands": [
+            3178733,
+            3091650
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            12015,
+            9927
+          ],
+          "gross_minus_combined_returns": [
+            -479,
+            -393
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            44392,
+            50216
+          ],
+          "gross_minus_domestic_returns": [
+            -48,
+            252
+          ],
+          "gross_returns": [
+            47968,
+            45865
+          ],
+          "net_agi_change_thousands": -112947,
+          "net_agi_y1_thousands": 200030,
+          "net_agi_y2_thousands": 87083,
+          "net_returns": 2103
+        },
+        "22": {
+          "combined_agi_y2_thousands": [
+            2184473,
+            2930682
+          ],
+          "combined_returns": [
+            35887,
+            43961
+          ],
+          "domestic_agi_y2_thousands": [
+            2156104,
+            2886119
+          ],
+          "domestic_returns": [
+            35437,
+            43278
+          ],
+          "gross_agi_change_thousands": [
+            -26465,
+            88186
+          ],
+          "gross_agi_y1_thousands": [
+            2219918,
+            2853640
+          ],
+          "gross_agi_y2_thousands": [
+            2193453,
+            2941826
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            8980,
+            11144
+          ],
+          "gross_minus_combined_returns": [
+            -342,
+            -427
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            37349,
+            55707
+          ],
+          "gross_minus_domestic_returns": [
+            108,
+            256
+          ],
+          "gross_returns": [
+            35545,
+            43534
+          ],
+          "net_agi_change_thousands": -114651,
+          "net_agi_y1_thousands": -633722,
+          "net_agi_y2_thousands": -748373,
+          "net_returns": -7989
+        },
+        "23": {
+          "combined_agi_y2_thousands": [
+            1807657,
+            1297137
+          ],
+          "combined_returns": [
+            20084,
+            16907
+          ],
+          "domestic_agi_y2_thousands": [
+            1791764,
+            1270792
+          ],
+          "domestic_returns": [
+            19786,
+            16517
+          ],
+          "gross_agi_change_thousands": [
+            32548,
+            21722
+          ],
+          "gross_agi_y1_thousands": [
+            1780151,
+            1278854
+          ],
+          "gross_agi_y2_thousands": [
+            1812699,
+            1300576
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            5042,
+            3439
+          ],
+          "gross_minus_combined_returns": [
+            -234,
+            -235
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            20935,
+            29784
+          ],
+          "gross_minus_domestic_returns": [
+            64,
+            155
+          ],
+          "gross_returns": [
+            19850,
+            16672
+          ],
+          "net_agi_change_thousands": 10826,
+          "net_agi_y1_thousands": 501297,
+          "net_agi_y2_thousands": 512123,
+          "net_returns": 3178
+        },
+        "24": {
+          "combined_agi_y2_thousands": [
+            7107385,
+            8731033
+          ],
+          "combined_returns": [
+            84837,
+            94021
+          ],
+          "domestic_agi_y2_thousands": [
+            6954204,
+            8488229
+          ],
+          "domestic_returns": [
+            83037,
+            91337
+          ],
+          "gross_agi_change_thousands": [
+            226588,
+            146675
+          ],
+          "gross_agi_y1_thousands": [
+            6899529,
+            8603960
+          ],
+          "gross_agi_y2_thousands": [
+            7126117,
+            8750635
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            18732,
+            19602
+          ],
+          "gross_minus_combined_returns": [
+            -837,
+            -1030
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            171913,
+            262406
+          ],
+          "gross_minus_domestic_returns": [
+            963,
+            1654
+          ],
+          "gross_returns": [
+            84000,
+            92991
+          ],
+          "net_agi_change_thousands": 79913,
+          "net_agi_y1_thousands": -1704431,
+          "net_agi_y2_thousands": -1624518,
+          "net_returns": -8991
+        },
+        "25": {
+          "combined_agi_y2_thousands": [
+            7728054,
+            11370483
+          ],
+          "combined_returns": [
+            81815,
+            100573
+          ],
+          "domestic_agi_y2_thousands": [
+            7540634,
+            11011727
+          ],
+          "domestic_returns": [
+            79859,
+            96816
+          ],
+          "gross_agi_change_thousands": [
+            -96288,
+            -355054
+          ],
+          "gross_agi_y1_thousands": [
+            7835299,
+            11745876
+          ],
+          "gross_agi_y2_thousands": [
+            7739011,
+            11390822
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            10957,
+            20339
+          ],
+          "gross_minus_combined_returns": [
+            -864,
+            -1344
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            198377,
+            379095
+          ],
+          "gross_minus_domestic_returns": [
+            1092,
+            2413
+          ],
+          "gross_returns": [
+            80951,
+            99229
+          ],
+          "net_agi_change_thousands": 258766,
+          "net_agi_y1_thousands": -3910577,
+          "net_agi_y2_thousands": -3651811,
+          "net_returns": -18278
+        },
+        "26": {
+          "combined_agi_y2_thousands": [
+            5775602,
+            6179124
+          ],
+          "combined_returns": [
+            74792,
+            77038
+          ],
+          "domestic_agi_y2_thousands": [
+            5668109,
+            6009778
+          ],
+          "domestic_returns": [
+            73582,
+            75056
+          ],
+          "gross_agi_change_thousands": [
+            69517,
+            14899
+          ],
+          "gross_agi_y1_thousands": [
+            5726715,
+            6177697
+          ],
+          "gross_agi_y2_thousands": [
+            5796232,
+            6192596
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            20630,
+            13472
+          ],
+          "gross_minus_combined_returns": [
+            -861,
+            -971
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            128123,
+            182818
+          ],
+          "gross_minus_domestic_returns": [
+            349,
+            1011
+          ],
+          "gross_returns": [
+            73931,
+            76067
+          ],
+          "net_agi_change_thousands": 54618,
+          "net_agi_y1_thousands": -450982,
+          "net_agi_y2_thousands": -396364,
+          "net_returns": -2136
+        },
+        "27": {
+          "combined_agi_y2_thousands": [
+            4185980,
+            5170377
+          ],
+          "combined_returns": [
+            55822,
+            55697
+          ],
+          "domestic_agi_y2_thousands": [
+            4126039,
+            5079571
+          ],
+          "domestic_returns": [
+            55151,
+            54473
+          ],
+          "gross_agi_change_thousands": [
+            102778,
+            41933
+          ],
+          "gross_agi_y1_thousands": [
+            4094625,
+            5142215
+          ],
+          "gross_agi_y2_thousands": [
+            4197403,
+            5184148
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            11423,
+            13771
+          ],
+          "gross_minus_combined_returns": [
+            -520,
+            -492
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            71364,
+            104577
+          ],
+          "gross_minus_domestic_returns": [
+            151,
+            732
+          ],
+          "gross_returns": [
+            55302,
+            55205
+          ],
+          "net_agi_change_thousands": 60845,
+          "net_agi_y1_thousands": -1047590,
+          "net_agi_y2_thousands": -986745,
+          "net_returns": 97
+        },
+        "28": {
+          "combined_agi_y2_thousands": [
+            1794710,
+            1790170
+          ],
+          "combined_returns": [
+            29983,
+            31512
+          ],
+          "domestic_agi_y2_thousands": [
+            1774913,
+            1766070
+          ],
+          "domestic_returns": [
+            29645,
+            31069
+          ],
+          "gross_agi_change_thousands": [
+            14658,
+            56479
+          ],
+          "gross_agi_y1_thousands": [
+            1791171,
+            1741239
+          ],
+          "gross_agi_y2_thousands": [
+            1805829,
+            1797718
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            11119,
+            7548
+          ],
+          "gross_minus_combined_returns": [
+            -313,
+            -307
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            30916,
+            31648
+          ],
+          "gross_minus_domestic_returns": [
+            25,
+            136
+          ],
+          "gross_returns": [
+            29670,
+            31205
+          ],
+          "net_agi_change_thousands": -41821,
+          "net_agi_y1_thousands": 49932,
+          "net_agi_y2_thousands": 8111,
+          "net_returns": -1535
+        },
+        "29": {
+          "combined_agi_y2_thousands": [
+            5037288,
+            4972687
+          ],
+          "combined_returns": [
+            72858,
+            68160
+          ],
+          "domestic_agi_y2_thousands": [
+            4986348,
+            4881205
+          ],
+          "domestic_returns": [
+            72140,
+            66962
+          ],
+          "gross_agi_change_thousands": [
+            86957,
+            110955
+          ],
+          "gross_agi_y1_thousands": [
+            4962925,
+            4875265
+          ],
+          "gross_agi_y2_thousands": [
+            5049882,
+            4986220
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            12594,
+            13533
+          ],
+          "gross_minus_combined_returns": [
+            -723,
+            -730
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            63534,
+            105015
+          ],
+          "gross_minus_domestic_returns": [
+            -5,
+            468
+          ],
+          "gross_returns": [
+            72135,
+            67430
+          ],
+          "net_agi_change_thousands": -23998,
+          "net_agi_y1_thousands": 87660,
+          "net_agi_y2_thousands": 63662,
+          "net_returns": 4705
+        },
+        "30": {
+          "combined_agi_y2_thousands": [
+            1678055,
+            1262355
+          ],
+          "combined_returns": [
+            20968,
+            18178
+          ],
+          "domestic_agi_y2_thousands": [
+            1663412,
+            1245322
+          ],
+          "domestic_returns": [
+            20725,
+            17886
+          ],
+          "gross_agi_change_thousands": [
+            -50123,
+            46601
+          ],
+          "gross_agi_y1_thousands": [
+            1736010,
+            1221210
+          ],
+          "gross_agi_y2_thousands": [
+            1685887,
+            1267811
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            7832,
+            5456
+          ],
+          "gross_minus_combined_returns": [
+            -262,
+            -213
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            22475,
+            22489
+          ],
+          "gross_minus_domestic_returns": [
+            -19,
+            79
+          ],
+          "gross_returns": [
+            20706,
+            17965
+          ],
+          "net_agi_change_thousands": -96724,
+          "net_agi_y1_thousands": 514800,
+          "net_agi_y2_thousands": 418076,
+          "net_returns": 2741
+        },
+        "31": {
+          "combined_agi_y2_thousands": [
+            1411686,
+            1635328
+          ],
+          "combined_returns": [
+            22373,
+            23634
+          ],
+          "domestic_agi_y2_thousands": [
+            1392024,
+            1612690
+          ],
+          "domestic_returns": [
+            22065,
+            23225
+          ],
+          "gross_agi_change_thousands": [
+            10188,
+            53549
+          ],
+          "gross_agi_y1_thousands": [
+            1409311,
+            1586226
+          ],
+          "gross_agi_y2_thousands": [
+            1419499,
+            1639775
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            7813,
+            4447
+          ],
+          "gross_minus_combined_returns": [
+            -202,
+            -195
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            27475,
+            27085
+          ],
+          "gross_minus_domestic_returns": [
+            106,
+            214
+          ],
+          "gross_returns": [
+            22171,
+            23439
+          ],
+          "net_agi_change_thousands": -43361,
+          "net_agi_y1_thousands": -176915,
+          "net_agi_y2_thousands": -220276,
+          "net_returns": -1268
+        },
+        "32": {
+          "combined_agi_y2_thousands": [
+            6279476,
+            4249043
+          ],
+          "combined_returns": [
+            65981,
+            55485
+          ],
+          "domestic_agi_y2_thousands": [
+            6204708,
+            4147128
+          ],
+          "domestic_returns": [
+            65082,
+            54356
+          ],
+          "gross_agi_change_thousands": [
+            -54575,
+            -244206
+          ],
+          "gross_agi_y1_thousands": [
+            6375682,
+            4520836
+          ],
+          "gross_agi_y2_thousands": [
+            6321107,
+            4276630
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            41631,
+            27587
+          ],
+          "gross_minus_combined_returns": [
+            -977,
+            -876
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            116399,
+            129502
+          ],
+          "gross_minus_domestic_returns": [
+            -78,
+            253
+          ],
+          "gross_returns": [
+            65004,
+            54609
+          ],
+          "net_agi_change_thousands": 189631,
+          "net_agi_y1_thousands": 1854846,
+          "net_agi_y2_thousands": 2044477,
+          "net_returns": 10395
+        },
+        "33": {
+          "combined_agi_y2_thousands": [
+            3051985,
+            2168454
+          ],
+          "combined_returns": [
+            27153,
+            24123
+          ],
+          "domestic_agi_y2_thousands": [
+            3027209,
+            2131182
+          ],
+          "domestic_returns": [
+            26855,
+            23673
+          ],
+          "gross_agi_change_thousands": [
+            120654,
+            11803
+          ],
+          "gross_agi_y1_thousands": [
+            2936722,
+            2161785
+          ],
+          "gross_agi_y2_thousands": [
+            3057376,
+            2173588
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            5391,
+            5134
+          ],
+          "gross_minus_combined_returns": [
+            -260,
+            -274
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            30167,
+            42406
+          ],
+          "gross_minus_domestic_returns": [
+            38,
+            176
+          ],
+          "gross_returns": [
+            26893,
+            23849
+          ],
+          "net_agi_change_thousands": 108851,
+          "net_agi_y1_thousands": 774937,
+          "net_agi_y2_thousands": 883788,
+          "net_returns": 3044
+        },
+        "34": {
+          "combined_agi_y2_thousands": [
+            10998753,
+            13456765
+          ],
+          "combined_returns": [
+            105827,
+            123510
+          ],
+          "domestic_agi_y2_thousands": [
+            10805831,
+            13033301
+          ],
+          "domestic_returns": [
+            103948,
+            120007
+          ],
+          "gross_agi_change_thousands": [
+            644062,
+            -136232
+          ],
+          "gross_agi_y1_thousands": [
+            10384870,
+            13634845
+          ],
+          "gross_agi_y2_thousands": [
+            11028932,
+            13498613
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            30179,
+            41848
+          ],
+          "gross_minus_combined_returns": [
+            -1195,
+            -1564
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            223101,
+            465312
+          ],
+          "gross_minus_domestic_returns": [
+            684,
+            1939
+          ],
+          "gross_returns": [
+            104632,
+            121946
+          ],
+          "net_agi_change_thousands": 780294,
+          "net_agi_y1_thousands": -3249975,
+          "net_agi_y2_thousands": -2469681,
+          "net_returns": -17314
+        },
+        "35": {
+          "combined_agi_y2_thousands": [
+            2023569,
+            2247986
+          ],
+          "combined_returns": [
+            29725,
+            30564
+          ],
+          "domestic_agi_y2_thousands": [
+            1987757,
+            2198523
+          ],
+          "domestic_returns": [
+            29129,
+            29853
+          ],
+          "gross_agi_change_thousands": [
+            18643,
+            55879
+          ],
+          "gross_agi_y1_thousands": [
+            2011646,
+            2199285
+          ],
+          "gross_agi_y2_thousands": [
+            2030289,
+            2255164
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            6720,
+            7178
+          ],
+          "gross_minus_combined_returns": [
+            -353,
+            -401
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            42532,
+            56641
+          ],
+          "gross_minus_domestic_returns": [
+            243,
+            310
+          ],
+          "gross_returns": [
+            29372,
+            30163
+          ],
+          "net_agi_change_thousands": -37236,
+          "net_agi_y1_thousands": -187639,
+          "net_agi_y2_thousands": -224875,
+          "net_returns": -791
+        },
+        "36": {
+          "combined_agi_y2_thousands": [
+            19326855,
+            27269714
+          ],
+          "combined_returns": [
+            191365,
+            249618
+          ],
+          "domestic_agi_y2_thousands": [
+            18694659,
+            25980997
+          ],
+          "domestic_returns": [
+            186319,
+            240189
+          ],
+          "gross_agi_change_thousands": [
+            -742030,
+            793308
+          ],
+          "gross_agi_y1_thousands": [
+            20132983,
+            26592593
+          ],
+          "gross_agi_y2_thousands": [
+            19390953,
+            27385901
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            64098,
+            116187
+          ],
+          "gross_minus_combined_returns": [
+            -2249,
+            -3398
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            696294,
+            1404904
+          ],
+          "gross_minus_domestic_returns": [
+            2797,
+            6031
+          ],
+          "gross_returns": [
+            189116,
+            246220
+          ],
+          "net_agi_change_thousands": -1535338,
+          "net_agi_y1_thousands": -6459610,
+          "net_agi_y2_thousands": -7994948,
+          "net_returns": -57104
+        },
+        "37": {
+          "combined_agi_y2_thousands": [
+            14238054,
+            10001848
+          ],
+          "combined_returns": [
+            169694,
+            131912
+          ],
+          "domestic_agi_y2_thousands": [
+            14031069,
+            9736318
+          ],
+          "domestic_returns": [
+            167243,
+            128548
+          ],
+          "gross_agi_change_thousands": [
+            107518,
+            118062
+          ],
+          "gross_agi_y1_thousands": [
+            14168160,
+            9912005
+          ],
+          "gross_agi_y2_thousands": [
+            14275678,
+            10030067
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            37624,
+            28219
+          ],
+          "gross_minus_combined_returns": [
+            -1556,
+            -1404
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            244609,
+            293749
+          ],
+          "gross_minus_domestic_returns": [
+            895,
+            1960
+          ],
+          "gross_returns": [
+            168138,
+            130508
+          ],
+          "net_agi_change_thousands": -10544,
+          "net_agi_y1_thousands": 4256155,
+          "net_agi_y2_thousands": 4245611,
+          "net_returns": 37630
+        },
+        "38": {
+          "combined_agi_y2_thousands": [
+            855696,
+            952202
+          ],
+          "combined_returns": [
+            14116,
+            14046
+          ],
+          "domestic_agi_y2_thousands": [
+            845511,
+            937975
+          ],
+          "domestic_returns": [
+            13928,
+            13770
+          ],
+          "gross_agi_change_thousands": [
+            56780,
+            46396
+          ],
+          "gross_agi_y1_thousands": [
+            802120,
+            909671
+          ],
+          "gross_agi_y2_thousands": [
+            858900,
+            956067
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            3204,
+            3865
+          ],
+          "gross_minus_combined_returns": [
+            -86,
+            -125
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            13389,
+            18092
+          ],
+          "gross_minus_domestic_returns": [
+            102,
+            151
+          ],
+          "gross_returns": [
+            14030,
+            13921
+          ],
+          "net_agi_change_thousands": 10384,
+          "net_agi_y1_thousands": -107551,
+          "net_agi_y2_thousands": -97167,
+          "net_returns": 109
+        },
+        "39": {
+          "combined_agi_y2_thousands": [
+            6616763,
+            7698161
+          ],
+          "combined_returns": [
+            93032,
+            95635
+          ],
+          "domestic_agi_y2_thousands": [
+            6525098,
+            7553990
+          ],
+          "domestic_returns": [
+            91817,
+            93728
+          ],
+          "gross_agi_change_thousands": [
+            -71113,
+            145787
+          ],
+          "gross_agi_y1_thousands": [
+            6704446,
+            7569953
+          ],
+          "gross_agi_y2_thousands": [
+            6633333,
+            7715740
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            16570,
+            17579
+          ],
+          "gross_minus_combined_returns": [
+            -886,
+            -968
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            108235,
+            161750
+          ],
+          "gross_minus_domestic_returns": [
+            329,
+            939
+          ],
+          "gross_returns": [
+            92146,
+            94667
+          ],
+          "net_agi_change_thousands": -216900,
+          "net_agi_y1_thousands": -865507,
+          "net_agi_y2_thousands": -1082407,
+          "net_returns": -2521
+        },
+        "40": {
+          "combined_agi_y2_thousands": [
+            2803091,
+            2570559
+          ],
+          "combined_returns": [
+            44370,
+            39609
+          ],
+          "domestic_agi_y2_thousands": [
+            2766551,
+            2512770
+          ],
+          "domestic_returns": [
+            43755,
+            38761
+          ],
+          "gross_agi_change_thousands": [
+            -10607,
+            59388
+          ],
+          "gross_agi_y1_thousands": [
+            2822426,
+            2519445
+          ],
+          "gross_agi_y2_thousands": [
+            2811819,
+            2578833
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            8728,
+            8274
+          ],
+          "gross_minus_combined_returns": [
+            -489,
+            -399
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            45268,
+            66063
+          ],
+          "gross_minus_domestic_returns": [
+            126,
+            449
+          ],
+          "gross_returns": [
+            43881,
+            39210
+          ],
+          "net_agi_change_thousands": -69995,
+          "net_agi_y1_thousands": 302981,
+          "net_agi_y2_thousands": 232986,
+          "net_returns": 4671
+        },
+        "41": {
+          "combined_agi_y2_thousands": [
+            4693099,
+            5240252
+          ],
+          "combined_returns": [
+            61647,
+            61431
+          ],
+          "domestic_agi_y2_thousands": [
+            4645272,
+            5115933
+          ],
+          "domestic_returns": [
+            60960,
+            60131
+          ],
+          "gross_agi_change_thousands": [
+            -168282,
+            105038
+          ],
+          "gross_agi_y1_thousands": [
+            4875411,
+            5153509
+          ],
+          "gross_agi_y2_thousands": [
+            4707129,
+            5258547
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            14030,
+            18295
+          ],
+          "gross_minus_combined_returns": [
+            -747,
+            -800
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            61857,
+            142614
+          ],
+          "gross_minus_domestic_returns": [
+            -60,
+            500
+          ],
+          "gross_returns": [
+            60900,
+            60631
+          ],
+          "net_agi_change_thousands": -273320,
+          "net_agi_y1_thousands": -278098,
+          "net_agi_y2_thousands": -551418,
+          "net_returns": 269
+        },
+        "42": {
+          "combined_agi_y2_thousands": [
+            9725571,
+            11396510
+          ],
+          "combined_returns": [
+            122510,
+            130410
+          ],
+          "domestic_agi_y2_thousands": [
+            9578292,
+            11171643
+          ],
+          "domestic_returns": [
+            120669,
+            127359
+          ],
+          "gross_agi_change_thousands": [
+            203165,
+            -532314
+          ],
+          "gross_agi_y1_thousands": [
+            9543739,
+            11956750
+          ],
+          "gross_agi_y2_thousands": [
+            9746904,
+            11424436
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            21333,
+            27926
+          ],
+          "gross_minus_combined_returns": [
+            -1290,
+            -1702
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            168612,
+            252793
+          ],
+          "gross_minus_domestic_returns": [
+            551,
+            1349
+          ],
+          "gross_returns": [
+            121220,
+            128708
+          ],
+          "net_agi_change_thousands": 735479,
+          "net_agi_y1_thousands": -2413011,
+          "net_agi_y2_thousands": -1677532,
+          "net_returns": -7488
+        },
+        "44": {
+          "combined_agi_y2_thousands": [
+            1531029,
+            1540135
+          ],
+          "combined_returns": [
+            17810,
+            17968
+          ],
+          "domestic_agi_y2_thousands": [
+            1514608,
+            1513642
+          ],
+          "domestic_returns": [
+            17549,
+            17604
+          ],
+          "gross_agi_change_thousands": [
+            -5535,
+            83828
+          ],
+          "gross_agi_y1_thousands": [
+            1540737,
+            1459830
+          ],
+          "gross_agi_y2_thousands": [
+            1535202,
+            1543658
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            4173,
+            3523
+          ],
+          "gross_minus_combined_returns": [
+            -188,
+            -173
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            20594,
+            30016
+          ],
+          "gross_minus_domestic_returns": [
+            73,
+            191
+          ],
+          "gross_returns": [
+            17622,
+            17795
+          ],
+          "net_agi_change_thousands": -89363,
+          "net_agi_y1_thousands": 80907,
+          "net_agi_y2_thousands": -8456,
+          "net_returns": -173
+        },
+        "45": {
+          "combined_agi_y2_thousands": [
+            9131050,
+            5063796
+          ],
+          "combined_returns": [
+            99213,
+            71147
+          ],
+          "domestic_agi_y2_thousands": [
+            9046385,
+            4960915
+          ],
+          "domestic_returns": [
+            98114,
+            69711
+          ],
+          "gross_agi_change_thousands": [
+            -187968,
+            9378
+          ],
+          "gross_agi_y1_thousands": [
+            9347091,
+            5071379
+          ],
+          "gross_agi_y2_thousands": [
+            9159123,
+            5080757
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            28073,
+            16961
+          ],
+          "gross_minus_combined_returns": [
+            -1022,
+            -719
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            112738,
+            119842
+          ],
+          "gross_minus_domestic_returns": [
+            77,
+            717
+          ],
+          "gross_returns": [
+            98191,
+            70428
+          ],
+          "net_agi_change_thousands": -197346,
+          "net_agi_y1_thousands": 4275712,
+          "net_agi_y2_thousands": 4078366,
+          "net_returns": 27763
+        },
+        "46": {
+          "combined_agi_y2_thousands": [
+            1193259,
+            988893
+          ],
+          "combined_returns": [
+            15821,
+            14466
+          ],
+          "domestic_agi_y2_thousands": [
+            1177106,
+            973941
+          ],
+          "domestic_returns": [
+            15630,
+            14211
+          ],
+          "gross_agi_change_thousands": [
+            33693,
+            24873
+          ],
+          "gross_agi_y1_thousands": [
+            1164412,
+            970031
+          ],
+          "gross_agi_y2_thousands": [
+            1198105,
+            994904
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            4846,
+            6011
+          ],
+          "gross_minus_combined_returns": [
+            -189,
+            -174
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            20999,
+            20963
+          ],
+          "gross_minus_domestic_returns": [
+            2,
+            81
+          ],
+          "gross_returns": [
+            15632,
+            14292
+          ],
+          "net_agi_change_thousands": 8820,
+          "net_agi_y1_thousands": 194381,
+          "net_agi_y2_thousands": 203201,
+          "net_returns": 1340
+        },
+        "47": {
+          "combined_agi_y2_thousands": [
+            9461577,
+            6566629
+          ],
+          "combined_returns": [
+            112049,
+            89587
+          ],
+          "domestic_agi_y2_thousands": [
+            9380700,
+            6459554
+          ],
+          "domestic_returns": [
+            111093,
+            88254
+          ],
+          "gross_agi_change_thousands": [
+            49591,
+            -160931
+          ],
+          "gross_agi_y1_thousands": [
+            9448626,
+            6746407
+          ],
+          "gross_agi_y2_thousands": [
+            9498217,
+            6585476
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            36640,
+            18847
+          ],
+          "gross_minus_combined_returns": [
+            -1154,
+            -897
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            117517,
+            125922
+          ],
+          "gross_minus_domestic_returns": [
+            -198,
+            436
+          ],
+          "gross_returns": [
+            110895,
+            88690
+          ],
+          "net_agi_change_thousands": 210522,
+          "net_agi_y1_thousands": 2702219,
+          "net_agi_y2_thousands": 2912741,
+          "net_returns": 22205
+        },
+        "48": {
+          "combined_agi_y2_thousands": [
+            24909227,
+            21856962
+          ],
+          "combined_returns": [
+            291999,
+            259427
+          ],
+          "domestic_agi_y2_thousands": [
+            24230439,
+            20925784
+          ],
+          "domestic_returns": [
+            285373,
+            250381
+          ],
+          "gross_agi_change_thousands": [
+            390518,
+            -305953
+          ],
+          "gross_agi_y1_thousands": [
+            24595814,
+            22231215
+          ],
+          "gross_agi_y2_thousands": [
+            24986332,
+            21925262
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            77105,
+            68300
+          ],
+          "gross_minus_combined_returns": [
+            -3290,
+            -3308
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            755893,
+            999478
+          ],
+          "gross_minus_domestic_returns": [
+            3336,
+            5738
+          ],
+          "gross_returns": [
+            288709,
+            256119
+          ],
+          "net_agi_change_thousands": 696471,
+          "net_agi_y1_thousands": 2364599,
+          "net_agi_y2_thousands": 3061070,
+          "net_returns": 32590
+        },
+        "49": {
+          "combined_agi_y2_thousands": [
+            3798161,
+            3321490
+          ],
+          "combined_returns": [
+            45956,
+            44469
+          ],
+          "domestic_agi_y2_thousands": [
+            3744250,
+            3243988
+          ],
+          "domestic_returns": [
+            45281,
+            43138
+          ],
+          "gross_agi_change_thousands": [
+            -386296,
+            123668
+          ],
+          "gross_agi_y1_thousands": [
+            4196118,
+            3209679
+          ],
+          "gross_agi_y2_thousands": [
+            3809822,
+            3333347
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            11661,
+            11857
+          ],
+          "gross_minus_combined_returns": [
+            -531,
+            -578
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            65572,
+            89359
+          ],
+          "gross_minus_domestic_returns": [
+            144,
+            753
+          ],
+          "gross_returns": [
+            45425,
+            43891
+          ],
+          "net_agi_change_thousands": -509964,
+          "net_agi_y1_thousands": 986439,
+          "net_agi_y2_thousands": 476475,
+          "net_returns": 1534
+        },
+        "50": {
+          "combined_agi_y2_thousands": [
+            937209,
+            901886
+          ],
+          "combined_returns": [
+            10964,
+            11803
+          ],
+          "domestic_agi_y2_thousands": [
+            927441,
+            882291
+          ],
+          "domestic_returns": [
+            10806,
+            11520
+          ],
+          "gross_agi_change_thousands": [
+            -4246,
+            16983
+          ],
+          "gross_agi_y1_thousands": [
+            944979,
+            888103
+          ],
+          "gross_agi_y2_thousands": [
+            940733,
+            905086
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            3524,
+            3200
+          ],
+          "gross_minus_combined_returns": [
+            -125,
+            -154
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            13292,
+            22795
+          ],
+          "gross_minus_domestic_returns": [
+            33,
+            129
+          ],
+          "gross_returns": [
+            10839,
+            11649
+          ],
+          "net_agi_change_thousands": -21229,
+          "net_agi_y1_thousands": 56876,
+          "net_agi_y2_thousands": 35647,
+          "net_returns": -810
+        },
+        "51": {
+          "combined_agi_y2_thousands": [
+            12129255,
+            12480426
+          ],
+          "combined_returns": [
+            137954,
+            135103
+          ],
+          "domestic_agi_y2_thousands": [
+            11607230,
+            11857186
+          ],
+          "domestic_returns": [
+            133268,
+            129460
+          ],
+          "gross_agi_change_thousands": [
+            567146,
+            21918
+          ],
+          "gross_agi_y1_thousands": [
+            11582751,
+            12479064
+          ],
+          "gross_agi_y2_thousands": [
+            12149897,
+            12500982
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            20642,
+            20556
+          ],
+          "gross_minus_combined_returns": [
+            -1255,
+            -1233
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            542667,
+            643796
+          ],
+          "gross_minus_domestic_returns": [
+            3431,
+            4410
+          ],
+          "gross_returns": [
+            136699,
+            133870
+          ],
+          "net_agi_change_thousands": 545228,
+          "net_agi_y1_thousands": -896313,
+          "net_agi_y2_thousands": -351085,
+          "net_returns": 2829
+        },
+        "53": {
+          "combined_agi_y2_thousands": [
+            11033856,
+            11445567
+          ],
+          "combined_returns": [
+            119030,
+            112366
+          ],
+          "domestic_agi_y2_thousands": [
+            10670745,
+            10855433
+          ],
+          "domestic_returns": [
+            115829,
+            107547
+          ],
+          "gross_agi_change_thousands": [
+            617372,
+            -108839
+          ],
+          "gross_agi_y1_thousands": [
+            10438635,
+            11581847
+          ],
+          "gross_agi_y2_thousands": [
+            11056007,
+            11473008
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            22151,
+            27441
+          ],
+          "gross_minus_combined_returns": [
+            -1108,
+            -1328
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            385262,
+            617575
+          ],
+          "gross_minus_domestic_returns": [
+            2093,
+            3491
+          ],
+          "gross_returns": [
+            117922,
+            111038
+          ],
+          "net_agi_change_thousands": 726211,
+          "net_agi_y1_thousands": -1143212,
+          "net_agi_y2_thousands": -417001,
+          "net_returns": 6884
+        },
+        "54": {
+          "combined_agi_y2_thousands": [
+            1361881,
+            1221826
+          ],
+          "combined_returns": [
+            21238,
+            19315
+          ],
+          "domestic_agi_y2_thousands": [
+            1355574,
+            1210081
+          ],
+          "domestic_returns": [
+            21119,
+            19136
+          ],
+          "gross_agi_change_thousands": [
+            35760,
+            20545
+          ],
+          "gross_agi_y1_thousands": [
+            1329830,
+            1203866
+          ],
+          "gross_agi_y2_thousands": [
+            1365590,
+            1224411
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            3709,
+            2585
+          ],
+          "gross_minus_combined_returns": [
+            -184,
+            -171
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            10016,
+            14330
+          ],
+          "gross_minus_domestic_returns": [
+            -65,
+            8
+          ],
+          "gross_returns": [
+            21054,
+            19144
+          ],
+          "net_agi_change_thousands": 15215,
+          "net_agi_y1_thousands": 125964,
+          "net_agi_y2_thousands": 141179,
+          "net_returns": 1910
+        },
+        "55": {
+          "combined_agi_y2_thousands": [
+            4410088,
+            4271915
+          ],
+          "combined_returns": [
+            56751,
+            54983
+          ],
+          "domestic_agi_y2_thousands": [
+            4367533,
+            4207005
+          ],
+          "domestic_returns": [
+            56017,
+            53815
+          ],
+          "gross_agi_change_thousands": [
+            -56295,
+            50573
+          ],
+          "gross_agi_y1_thousands": [
+            4476715,
+            4228505
+          ],
+          "gross_agi_y2_thousands": [
+            4420420,
+            4279078
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            10332,
+            7163
+          ],
+          "gross_minus_combined_returns": [
+            -503,
+            -575
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            52887,
+            72073
+          ],
+          "gross_minus_domestic_returns": [
+            231,
+            593
+          ],
+          "gross_returns": [
+            56248,
+            54408
+          ],
+          "net_agi_change_thousands": -106868,
+          "net_agi_y1_thousands": 248210,
+          "net_agi_y2_thousands": 141342,
+          "net_returns": 1840
+        },
+        "56": {
+          "combined_agi_y2_thousands": [
+            1018008,
+            825986
+          ],
+          "combined_returns": [
+            12703,
+            12182
+          ],
+          "domestic_agi_y2_thousands": [
+            1008361,
+            815045
+          ],
+          "domestic_returns": [
+            12536,
+            12004
+          ],
+          "gross_agi_change_thousands": [
+            17340,
+            -2249
+          ],
+          "gross_agi_y1_thousands": [
+            1005142,
+            832965
+          ],
+          "gross_agi_y2_thousands": [
+            1022482,
+            830716
+          ],
+          "gross_minus_combined_agi_y2_thousands": [
+            4474,
+            4730
+          ],
+          "gross_minus_combined_returns": [
+            -180,
+            -159
+          ],
+          "gross_minus_domestic_agi_y2_thousands": [
+            14121,
+            15671
+          ],
+          "gross_minus_domestic_returns": [
+            -13,
+            19
+          ],
+          "gross_returns": [
+            12523,
+            12023
+          ],
+          "net_agi_change_thousands": 19589,
+          "net_agi_y1_thousands": 172177,
+          "net_agi_y2_thousands": 191766,
+          "net_returns": 500
+        }
+      },
+      "opposite_agi_sign_between_years": [
+        "44"
+      ],
+      "states": 51
+    }
+  }
+}
