@@ -122,3 +122,7 @@ cash requirements are model outputs, not observed state balances.
 [California funded cash](../docs/CA_FUNDED_CASH.md) reconciles reported
 month-end General Fund cash, cash flows and temporary debt. Its fixed-flow
 loan omission is a separate model replay, not a default estimate.
+
+[Federal civil docket stock and flow](../docs/CIVIL_DOCKET_STOCK_FLOW.md)
+compares time to disposition among completed civil cases with the separate
+aged share of the still-pending docket.

@@ -1,0 +1,5 @@
+import CivilDocketOrder
+
+#print axioms CivilDocketOrder.separated_printed_order
+#print axioms CivilDocketOrder.opposite_orders_persist
+#print axioms CivilDocketOrder.one_unit_order_can_tie
