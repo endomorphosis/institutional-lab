@@ -77,3 +77,6 @@ set -o pipefail
 python -m validation.regime_meal_exposure.assay --with-trace \
   | python -m validation.regime_meal_exposure.independent_review
 ```
+
+The [paired founder deprivation replay](REGIME_FOUNDER_DEPRIVATION.md) keeps
+individual streaks of zero intake and endpoint survival separate.

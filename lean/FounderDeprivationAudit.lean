@@ -1,0 +1,3 @@
+import FounderDeprivation
+#print axioms FounderDeprivation.union_change
+#print axioms FounderDeprivation.every_weight_nonnegative
