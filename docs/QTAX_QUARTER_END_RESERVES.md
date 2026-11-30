@@ -95,3 +95,7 @@ From the repository root:
 Name downloaded files `2024-q1.xlsx` through `2025-q4.xlsx`; exact pinned
 hashes are required for raw replay. The compact aggregate extract reproduces
 the study offline if Census revises those URLs.
+
+The [capped clearing exercise](QTAX_CAPPED_CLEARING.md) retains these
+collections and same-window obligations, but replaces unrestricted
+pooling with explicit limits on where cash can arrive each quarter.

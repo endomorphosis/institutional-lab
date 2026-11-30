@@ -1,0 +1,5 @@
+import CappedFiscalClearing
+
+#print axioms CappedFiscalClearing.smaller_opening_fails
+#print axioms CappedFiscalClearing.all_paid_needs_opening
+#print axioms CappedFiscalClearing.net_settlement_conserves
