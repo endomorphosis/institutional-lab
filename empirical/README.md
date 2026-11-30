@@ -114,3 +114,7 @@ exit probabilities, and owner incentives.
 [Issued unemployment payment timing](../docs/UI_ISSUED_PAYMENT_LAPSE.md)
 retains official state UI delay histograms and sharp post-deadline shares
 conditional on issuance, not on applying or becoming unemployed.
+
+[Quarter-end reserves](../docs/QTAX_QUARTER_END_RESERVES.md) replay official
+state tax collections under stipulated quarterly obligations. The resulting
+cash requirements are model outputs, not observed state balances.
