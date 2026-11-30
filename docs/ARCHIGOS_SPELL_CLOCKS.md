@@ -83,3 +83,6 @@ with Python plus pandas 2.2.3:
 See the [H-DATA follow-up](ARCHIGOS_HDATA_FOLLOWUP.md) for an overlap audit and conditional five-year continuation sensitivity without relabeling this benchmark.
 
 The [state-code concentration audit](ARCHIGOS_POLITY_CONCENTRATION.md) checks whether the frozen holdout score gains survive different weights and adverse block deletion.
+
+The [competing-risk benchmark](ARCHIGOS_COMPETING_RISKS.md) distinguishes
+four departure types and continued office, using a paired multiclass score.

@@ -1,0 +1,4 @@
+import CompetingExitBounds
+#print axioms CompetingExitBounds.restriction
+#print axioms CompetingExitBounds.sum_bounds
+#print axioms CompetingExitBounds.endpoints_attained
