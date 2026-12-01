@@ -60,3 +60,7 @@ fiscal reserves.
 
 The [ETA 8401 payment ledger](UI_PAYMENT_LEDGER.md) supplies observed monthly
 account totals and shows what even the reported daily average cannot identify.
+
+The [weekly claims benchmark](UI_CLAIM_WEEK_COUPLING.md) uses observed
+arrival counts to contrast calendar-aligned and independent loads under
+a separate hypothetical weekly limit.

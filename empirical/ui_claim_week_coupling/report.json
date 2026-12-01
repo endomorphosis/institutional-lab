@@ -1,0 +1,113 @@
+{
+  "projection_sha256": "60754d089914c5e2df21f94b2b26ba67869fb5cc3407c0ea315c4068b6014ccb",
+  "schema": "institutional-lab/ui-claim-week-coupling/v1",
+  "scope": "regular initial claim arrivals; excess uses hypothetical combined weekly limits",
+  "source": "https://oui.doleta.gov/unemploy/csv/ar539.csv",
+  "source_sha256": "42b270bbfb99f4be006652a14c00cdb31cdc175f9b81cdaff8adad79028b100d",
+  "years": {
+    "2019": {
+      "aligned_weeks": 52,
+      "capacity_sensitivity": {
+        "100000": {
+          "date_aligned": "0",
+          "independent_empirical_product": "0",
+          "observed_weeks_with_excess": 0,
+          "sharp_permutation_range": [
+            "0",
+            "0"
+          ]
+        },
+        "15000": {
+          "date_aligned": "2331/13",
+          "independent_empirical_product": "2759/52",
+          "observed_weeks_with_excess": 6,
+          "sharp_permutation_range": [
+            "263/52",
+            "11961/52"
+          ]
+        },
+        "30000": {
+          "date_aligned": "0",
+          "independent_empirical_product": "0",
+          "observed_weeks_with_excess": 0,
+          "sharp_permutation_range": [
+            "0",
+            "0"
+          ]
+        },
+        "60000": {
+          "date_aligned": "0",
+          "independent_empirical_product": "0",
+          "observed_weeks_with_excess": 0,
+          "sharp_permutation_range": [
+            "0",
+            "0"
+          ]
+        }
+      },
+      "matched_peak_combined_count": 17407,
+      "matched_peak_week": {
+        "OR": 5099,
+        "WA": 12308,
+        "week_ending": "2019-02-16"
+      },
+      "state_initial_claim_totals": {
+        "OR": 217769,
+        "WA": 337465
+      },
+      "sum_of_separate_peaks": 19548
+    },
+    "2020": {
+      "aligned_weeks": 52,
+      "capacity_sensitivity": {
+        "100000": {
+          "date_aligned": "339067/26",
+          "independent_empirical_product": "22458653/2704",
+          "observed_weeks_with_excess": 9,
+          "sharp_permutation_range": [
+            "343237/52",
+            "683031/52"
+          ]
+        },
+        "15000": {
+          "date_aligned": "2053075/52",
+          "independent_empirical_product": "105872415/2704",
+          "observed_weeks_with_excess": 44,
+          "sharp_permutation_range": [
+            "2021583/52",
+            "79117/2"
+          ]
+        },
+        "30000": {
+          "date_aligned": "763351/26",
+          "independent_empirical_product": "37255999/1352",
+          "observed_weeks_with_excess": 24,
+          "sharp_permutation_range": [
+            "628307/26",
+            "1539427/52"
+          ]
+        },
+        "60000": {
+          "date_aligned": "1054797/52",
+          "independent_empirical_product": "21897331/1352",
+          "observed_weeks_with_excess": 10,
+          "sharp_permutation_range": [
+            "174561/13",
+            "265129/13"
+          ]
+        }
+      },
+      "matched_peak_combined_count": 232713,
+      "matched_peak_week": {
+        "OR": 62650,
+        "WA": 170063,
+        "week_ending": "2020-04-04"
+      },
+      "state_initial_claim_totals": {
+        "OR": 753517,
+        "WA": 2048066
+      },
+      "sum_of_separate_peaks": 244625
+    }
+  }
+}

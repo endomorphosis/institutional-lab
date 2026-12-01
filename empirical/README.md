@@ -137,3 +137,7 @@ flows, without equating them with daily liquidity or household receipt.
 
 The [Title XII advance benchmark](../docs/UI_TITLE_XII_ENDPOINT.md) keeps
 gross advances, same-date peak liability and the January 1 stock separate.
+
+The [ETA 539 benchmark](../docs/UI_CLAIM_WEEK_COUPLING.md) freezes matched
+weekly initial claim arrivals and distinguishes calendar-aligned and
+independent excess under the same illustrative processing limit.
