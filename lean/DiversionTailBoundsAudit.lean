@@ -1,0 +1,6 @@
+import DiversionTailBounds
+#print axioms DiversionTailBounds.prefix_shift
+#print axioms DiversionTailBounds.weighted_eq_prefix
+#print axioms DiversionTailBounds.prefixScore_mono
+#print axioms DiversionTailBounds.weighted_mono
+#print axioms DiversionTailBounds.capped_prefix

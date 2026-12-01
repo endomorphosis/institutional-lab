@@ -45,3 +45,7 @@ The original paths remain a single constructed mid-tick restart, synthetic prefe
 
 `python -m institutional_lab.discounted_diversion` emits the exact report.
 `python -m unittest discover -s tests -p test_discounted_diversion.py -v` checks source replay, exact coefficient identity, rational arithmetic, all prefix/component reconciliation and retained negative prefixes. `make check` is the full gate.
+
+The [continuation sensitivity check](DIVERSION_TAIL_BOUNDS.md) bounds the
+sign when the zero-terminal assumption is relaxed under stated cash
+constraints. It uses these same frozen receipts, not additional worlds.

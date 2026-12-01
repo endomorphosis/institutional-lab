@@ -1,0 +1,1333 @@
+{
+  "cases": [
+    {
+      "audit_effective": false,
+      "exit_gate": false,
+      "first_omitted_exponent": 7,
+      "observed_request_minus_no_request_cash": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sensitivity": [
+        {
+          "cap_only_sign_scope": "strict_request_for_every_tail",
+          "cap_only_tail_radius": "0",
+          "discount": "0",
+          "finite_budget_sensitivity": [
+            {
+              "full_value_bounds": [
+                "1",
+                "1"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [],
+              "sign_scope": "strict_request_for_every_tail",
+              "tail_radius": "0",
+              "total_absolute_budget": 0
+            },
+            {
+              "full_value_bounds": [
+                "1",
+                "1"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [
+                1
+              ],
+              "sign_scope": "strict_request_for_every_tail",
+              "tail_radius": "0",
+              "total_absolute_budget": 1
+            },
+            {
+              "full_value_bounds": [
+                "1",
+                "1"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [
+                1,
+                1,
+                1
+              ],
+              "sign_scope": "strict_request_for_every_tail",
+              "tail_radius": "0",
+              "total_absolute_budget": 3
+            },
+            {
+              "full_value_bounds": [
+                "1",
+                "1"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [
+                1,
+                1,
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "sign_scope": "strict_request_for_every_tail",
+              "tail_radius": "0",
+              "total_absolute_budget": 7
+            }
+          ],
+          "first_omitted_tick_loss_to_tie": null,
+          "observed_cash_increment_pv": "1"
+        },
+        {
+          "cap_only_sign_scope": "strict_request_for_every_tail",
+          "cap_only_tail_radius": "1/64",
+          "discount": "1/2",
+          "finite_budget_sensitivity": [
+            {
+              "full_value_bounds": [
+                "1",
+                "1"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [],
+              "sign_scope": "strict_request_for_every_tail",
+              "tail_radius": "0",
+              "total_absolute_budget": 0
+            },
+            {
+              "full_value_bounds": [
+                "127/128",
+                "129/128"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [
+                1
+              ],
+              "sign_scope": "strict_request_for_every_tail",
+              "tail_radius": "1/128",
+              "total_absolute_budget": 1
+            },
+            {
+              "full_value_bounds": [
+                "505/512",
+                "519/512"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [
+                1,
+                1,
+                1
+              ],
+              "sign_scope": "strict_request_for_every_tail",
+              "tail_radius": "7/512",
+              "total_absolute_budget": 3
+            },
+            {
+              "full_value_bounds": [
+                "8065/8192",
+                "8319/8192"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [
+                1,
+                1,
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "sign_scope": "strict_request_for_every_tail",
+              "tail_radius": "127/8192",
+              "total_absolute_budget": 7
+            }
+          ],
+          "first_omitted_tick_loss_to_tie": "128",
+          "observed_cash_increment_pv": "1"
+        },
+        {
+          "cap_only_sign_scope": "both_strict_rankings_attainable",
+          "cap_only_tail_radius": "4782969/1000000",
+          "discount": "9/10",
+          "finite_budget_sensitivity": [
+            {
+              "full_value_bounds": [
+                "1",
+                "1"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [],
+              "sign_scope": "strict_request_for_every_tail",
+              "tail_radius": "0",
+              "total_absolute_budget": 0
+            },
+            {
+              "full_value_bounds": [
+                "5217031/10000000",
+                "14782969/10000000"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [
+                1
+              ],
+              "sign_scope": "strict_request_for_every_tail",
+              "tail_radius": "4782969/10000000",
+              "total_absolute_budget": 1
+            },
+            {
+              "full_value_bounds": [
+                "-296184599/1000000000",
+                "2296184599/1000000000"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [
+                1,
+                1,
+                1
+              ],
+              "sign_scope": "both_strict_rankings_attainable",
+              "tail_radius": "1296184599/1000000000",
+              "total_absolute_budget": 3
+            },
+            {
+              "full_value_bounds": [
+                "-14952897545039/10000000000000",
+                "34952897545039/10000000000000"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [
+                1,
+                1,
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "sign_scope": "both_strict_rankings_attainable",
+              "tail_radius": "24952897545039/10000000000000",
+              "total_absolute_budget": 7
+            }
+          ],
+          "first_omitted_tick_loss_to_tie": "10000000/4782969",
+          "observed_cash_increment_pv": "1"
+        },
+        {
+          "cap_only_sign_scope": "both_strict_rankings_attainable",
+          "cap_only_tail_radius": "93206534790699/1000000000000",
+          "discount": "99/100",
+          "finite_budget_sensitivity": [
+            {
+              "full_value_bounds": [
+                "1",
+                "1"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [],
+              "sign_scope": "strict_request_for_every_tail",
+              "tail_radius": "0",
+              "total_absolute_budget": 0
+            },
+            {
+              "full_value_bounds": [
+                "6793465209301/100000000000000",
+                "193206534790699/100000000000000"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [
+                1
+              ],
+              "sign_scope": "strict_request_for_every_tail",
+              "tail_radius": "93206534790699/100000000000000",
+              "total_absolute_budget": 1
+            },
+            {
+              "full_value_bounds": [
+                "-1768327289818550999/1000000000000000000",
+                "3768327289818550999/1000000000000000000"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [
+                1,
+                1,
+                1
+              ],
+              "sign_scope": "both_strict_rankings_attainable",
+              "tail_radius": "2768327289818550999/1000000000000000000",
+              "total_absolute_budget": 3
+            },
+            {
+              "full_value_bounds": [
+                "-533195351380116920263091399/100000000000000000000000000",
+                "733195351380116920263091399/100000000000000000000000000"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [
+                1,
+                1,
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "sign_scope": "both_strict_rankings_attainable",
+              "tail_radius": "633195351380116920263091399/100000000000000000000000000",
+              "total_absolute_budget": 7
+            }
+          ],
+          "first_omitted_tick_loss_to_tie": "100000000000000/93206534790699",
+          "observed_cash_increment_pv": "1"
+        },
+        {
+          "cap_only_sign_scope": null,
+          "cap_only_tail_radius": null,
+          "discount": "1",
+          "finite_budget_sensitivity": [
+            {
+              "full_value_bounds": [
+                "1",
+                "1"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [],
+              "sign_scope": "strict_request_for_every_tail",
+              "tail_radius": "0",
+              "total_absolute_budget": 0
+            },
+            {
+              "full_value_bounds": [
+                "0",
+                "2"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [
+                1
+              ],
+              "sign_scope": "no_tail_strictly_favors_no_request",
+              "tail_radius": "1",
+              "total_absolute_budget": 1
+            },
+            {
+              "full_value_bounds": [
+                "-2",
+                "4"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [
+                1,
+                1,
+                1
+              ],
+              "sign_scope": "both_strict_rankings_attainable",
+              "tail_radius": "3",
+              "total_absolute_budget": 3
+            },
+            {
+              "full_value_bounds": [
+                "-6",
+                "8"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [
+                1,
+                1,
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "sign_scope": "both_strict_rankings_attainable",
+              "tail_radius": "7",
+              "total_absolute_budget": 7
+            }
+          ],
+          "first_omitted_tick_loss_to_tie": "1",
+          "observed_cash_increment_pv": "1"
+        }
+      ]
+    },
+    {
+      "audit_effective": false,
+      "exit_gate": true,
+      "first_omitted_exponent": 7,
+      "observed_request_minus_no_request_cash": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sensitivity": [
+        {
+          "cap_only_sign_scope": "strict_request_for_every_tail",
+          "cap_only_tail_radius": "0",
+          "discount": "0",
+          "finite_budget_sensitivity": [
+            {
+              "full_value_bounds": [
+                "1",
+                "1"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [],
+              "sign_scope": "strict_request_for_every_tail",
+              "tail_radius": "0",
+              "total_absolute_budget": 0
+            },
+            {
+              "full_value_bounds": [
+                "1",
+                "1"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [
+                1
+              ],
+              "sign_scope": "strict_request_for_every_tail",
+              "tail_radius": "0",
+              "total_absolute_budget": 1
+            },
+            {
+              "full_value_bounds": [
+                "1",
+                "1"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [
+                1,
+                1,
+                1
+              ],
+              "sign_scope": "strict_request_for_every_tail",
+              "tail_radius": "0",
+              "total_absolute_budget": 3
+            },
+            {
+              "full_value_bounds": [
+                "1",
+                "1"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [
+                1,
+                1,
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "sign_scope": "strict_request_for_every_tail",
+              "tail_radius": "0",
+              "total_absolute_budget": 7
+            }
+          ],
+          "first_omitted_tick_loss_to_tie": null,
+          "observed_cash_increment_pv": "1"
+        },
+        {
+          "cap_only_sign_scope": "strict_request_for_every_tail",
+          "cap_only_tail_radius": "1/64",
+          "discount": "1/2",
+          "finite_budget_sensitivity": [
+            {
+              "full_value_bounds": [
+                "1",
+                "1"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [],
+              "sign_scope": "strict_request_for_every_tail",
+              "tail_radius": "0",
+              "total_absolute_budget": 0
+            },
+            {
+              "full_value_bounds": [
+                "127/128",
+                "129/128"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [
+                1
+              ],
+              "sign_scope": "strict_request_for_every_tail",
+              "tail_radius": "1/128",
+              "total_absolute_budget": 1
+            },
+            {
+              "full_value_bounds": [
+                "505/512",
+                "519/512"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [
+                1,
+                1,
+                1
+              ],
+              "sign_scope": "strict_request_for_every_tail",
+              "tail_radius": "7/512",
+              "total_absolute_budget": 3
+            },
+            {
+              "full_value_bounds": [
+                "8065/8192",
+                "8319/8192"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [
+                1,
+                1,
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "sign_scope": "strict_request_for_every_tail",
+              "tail_radius": "127/8192",
+              "total_absolute_budget": 7
+            }
+          ],
+          "first_omitted_tick_loss_to_tie": "128",
+          "observed_cash_increment_pv": "1"
+        },
+        {
+          "cap_only_sign_scope": "both_strict_rankings_attainable",
+          "cap_only_tail_radius": "4782969/1000000",
+          "discount": "9/10",
+          "finite_budget_sensitivity": [
+            {
+              "full_value_bounds": [
+                "1",
+                "1"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [],
+              "sign_scope": "strict_request_for_every_tail",
+              "tail_radius": "0",
+              "total_absolute_budget": 0
+            },
+            {
+              "full_value_bounds": [
+                "5217031/10000000",
+                "14782969/10000000"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [
+                1
+              ],
+              "sign_scope": "strict_request_for_every_tail",
+              "tail_radius": "4782969/10000000",
+              "total_absolute_budget": 1
+            },
+            {
+              "full_value_bounds": [
+                "-296184599/1000000000",
+                "2296184599/1000000000"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [
+                1,
+                1,
+                1
+              ],
+              "sign_scope": "both_strict_rankings_attainable",
+              "tail_radius": "1296184599/1000000000",
+              "total_absolute_budget": 3
+            },
+            {
+              "full_value_bounds": [
+                "-14952897545039/10000000000000",
+                "34952897545039/10000000000000"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [
+                1,
+                1,
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "sign_scope": "both_strict_rankings_attainable",
+              "tail_radius": "24952897545039/10000000000000",
+              "total_absolute_budget": 7
+            }
+          ],
+          "first_omitted_tick_loss_to_tie": "10000000/4782969",
+          "observed_cash_increment_pv": "1"
+        },
+        {
+          "cap_only_sign_scope": "both_strict_rankings_attainable",
+          "cap_only_tail_radius": "93206534790699/1000000000000",
+          "discount": "99/100",
+          "finite_budget_sensitivity": [
+            {
+              "full_value_bounds": [
+                "1",
+                "1"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [],
+              "sign_scope": "strict_request_for_every_tail",
+              "tail_radius": "0",
+              "total_absolute_budget": 0
+            },
+            {
+              "full_value_bounds": [
+                "6793465209301/100000000000000",
+                "193206534790699/100000000000000"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [
+                1
+              ],
+              "sign_scope": "strict_request_for_every_tail",
+              "tail_radius": "93206534790699/100000000000000",
+              "total_absolute_budget": 1
+            },
+            {
+              "full_value_bounds": [
+                "-1768327289818550999/1000000000000000000",
+                "3768327289818550999/1000000000000000000"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [
+                1,
+                1,
+                1
+              ],
+              "sign_scope": "both_strict_rankings_attainable",
+              "tail_radius": "2768327289818550999/1000000000000000000",
+              "total_absolute_budget": 3
+            },
+            {
+              "full_value_bounds": [
+                "-533195351380116920263091399/100000000000000000000000000",
+                "733195351380116920263091399/100000000000000000000000000"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [
+                1,
+                1,
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "sign_scope": "both_strict_rankings_attainable",
+              "tail_radius": "633195351380116920263091399/100000000000000000000000000",
+              "total_absolute_budget": 7
+            }
+          ],
+          "first_omitted_tick_loss_to_tie": "100000000000000/93206534790699",
+          "observed_cash_increment_pv": "1"
+        },
+        {
+          "cap_only_sign_scope": null,
+          "cap_only_tail_radius": null,
+          "discount": "1",
+          "finite_budget_sensitivity": [
+            {
+              "full_value_bounds": [
+                "1",
+                "1"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [],
+              "sign_scope": "strict_request_for_every_tail",
+              "tail_radius": "0",
+              "total_absolute_budget": 0
+            },
+            {
+              "full_value_bounds": [
+                "0",
+                "2"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [
+                1
+              ],
+              "sign_scope": "no_tail_strictly_favors_no_request",
+              "tail_radius": "1",
+              "total_absolute_budget": 1
+            },
+            {
+              "full_value_bounds": [
+                "-2",
+                "4"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [
+                1,
+                1,
+                1
+              ],
+              "sign_scope": "both_strict_rankings_attainable",
+              "tail_radius": "3",
+              "total_absolute_budget": 3
+            },
+            {
+              "full_value_bounds": [
+                "-6",
+                "8"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [
+                1,
+                1,
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "sign_scope": "both_strict_rankings_attainable",
+              "tail_radius": "7",
+              "total_absolute_budget": 7
+            }
+          ],
+          "first_omitted_tick_loss_to_tie": "1",
+          "observed_cash_increment_pv": "1"
+        }
+      ]
+    },
+    {
+      "audit_effective": true,
+      "exit_gate": false,
+      "first_omitted_exponent": 7,
+      "observed_request_minus_no_request_cash": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sensitivity": [
+        {
+          "cap_only_sign_scope": "strict_request_for_every_tail",
+          "cap_only_tail_radius": "0",
+          "discount": "0",
+          "finite_budget_sensitivity": [
+            {
+              "full_value_bounds": [
+                "1",
+                "1"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [],
+              "sign_scope": "strict_request_for_every_tail",
+              "tail_radius": "0",
+              "total_absolute_budget": 0
+            },
+            {
+              "full_value_bounds": [
+                "1",
+                "1"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [
+                1
+              ],
+              "sign_scope": "strict_request_for_every_tail",
+              "tail_radius": "0",
+              "total_absolute_budget": 1
+            },
+            {
+              "full_value_bounds": [
+                "1",
+                "1"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [
+                1,
+                1,
+                1
+              ],
+              "sign_scope": "strict_request_for_every_tail",
+              "tail_radius": "0",
+              "total_absolute_budget": 3
+            },
+            {
+              "full_value_bounds": [
+                "1",
+                "1"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [
+                1,
+                1,
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "sign_scope": "strict_request_for_every_tail",
+              "tail_radius": "0",
+              "total_absolute_budget": 7
+            }
+          ],
+          "first_omitted_tick_loss_to_tie": null,
+          "observed_cash_increment_pv": "1"
+        },
+        {
+          "cap_only_sign_scope": "strict_request_for_every_tail",
+          "cap_only_tail_radius": "1/64",
+          "discount": "1/2",
+          "finite_budget_sensitivity": [
+            {
+              "full_value_bounds": [
+                "1",
+                "1"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [],
+              "sign_scope": "strict_request_for_every_tail",
+              "tail_radius": "0",
+              "total_absolute_budget": 0
+            },
+            {
+              "full_value_bounds": [
+                "127/128",
+                "129/128"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [
+                1
+              ],
+              "sign_scope": "strict_request_for_every_tail",
+              "tail_radius": "1/128",
+              "total_absolute_budget": 1
+            },
+            {
+              "full_value_bounds": [
+                "505/512",
+                "519/512"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [
+                1,
+                1,
+                1
+              ],
+              "sign_scope": "strict_request_for_every_tail",
+              "tail_radius": "7/512",
+              "total_absolute_budget": 3
+            },
+            {
+              "full_value_bounds": [
+                "8065/8192",
+                "8319/8192"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [
+                1,
+                1,
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "sign_scope": "strict_request_for_every_tail",
+              "tail_radius": "127/8192",
+              "total_absolute_budget": 7
+            }
+          ],
+          "first_omitted_tick_loss_to_tie": "128",
+          "observed_cash_increment_pv": "1"
+        },
+        {
+          "cap_only_sign_scope": "both_strict_rankings_attainable",
+          "cap_only_tail_radius": "4782969/1000000",
+          "discount": "9/10",
+          "finite_budget_sensitivity": [
+            {
+              "full_value_bounds": [
+                "1",
+                "1"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [],
+              "sign_scope": "strict_request_for_every_tail",
+              "tail_radius": "0",
+              "total_absolute_budget": 0
+            },
+            {
+              "full_value_bounds": [
+                "5217031/10000000",
+                "14782969/10000000"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [
+                1
+              ],
+              "sign_scope": "strict_request_for_every_tail",
+              "tail_radius": "4782969/10000000",
+              "total_absolute_budget": 1
+            },
+            {
+              "full_value_bounds": [
+                "-296184599/1000000000",
+                "2296184599/1000000000"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [
+                1,
+                1,
+                1
+              ],
+              "sign_scope": "both_strict_rankings_attainable",
+              "tail_radius": "1296184599/1000000000",
+              "total_absolute_budget": 3
+            },
+            {
+              "full_value_bounds": [
+                "-14952897545039/10000000000000",
+                "34952897545039/10000000000000"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [
+                1,
+                1,
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "sign_scope": "both_strict_rankings_attainable",
+              "tail_radius": "24952897545039/10000000000000",
+              "total_absolute_budget": 7
+            }
+          ],
+          "first_omitted_tick_loss_to_tie": "10000000/4782969",
+          "observed_cash_increment_pv": "1"
+        },
+        {
+          "cap_only_sign_scope": "both_strict_rankings_attainable",
+          "cap_only_tail_radius": "93206534790699/1000000000000",
+          "discount": "99/100",
+          "finite_budget_sensitivity": [
+            {
+              "full_value_bounds": [
+                "1",
+                "1"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [],
+              "sign_scope": "strict_request_for_every_tail",
+              "tail_radius": "0",
+              "total_absolute_budget": 0
+            },
+            {
+              "full_value_bounds": [
+                "6793465209301/100000000000000",
+                "193206534790699/100000000000000"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [
+                1
+              ],
+              "sign_scope": "strict_request_for_every_tail",
+              "tail_radius": "93206534790699/100000000000000",
+              "total_absolute_budget": 1
+            },
+            {
+              "full_value_bounds": [
+                "-1768327289818550999/1000000000000000000",
+                "3768327289818550999/1000000000000000000"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [
+                1,
+                1,
+                1
+              ],
+              "sign_scope": "both_strict_rankings_attainable",
+              "tail_radius": "2768327289818550999/1000000000000000000",
+              "total_absolute_budget": 3
+            },
+            {
+              "full_value_bounds": [
+                "-533195351380116920263091399/100000000000000000000000000",
+                "733195351380116920263091399/100000000000000000000000000"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [
+                1,
+                1,
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "sign_scope": "both_strict_rankings_attainable",
+              "tail_radius": "633195351380116920263091399/100000000000000000000000000",
+              "total_absolute_budget": 7
+            }
+          ],
+          "first_omitted_tick_loss_to_tie": "100000000000000/93206534790699",
+          "observed_cash_increment_pv": "1"
+        },
+        {
+          "cap_only_sign_scope": null,
+          "cap_only_tail_radius": null,
+          "discount": "1",
+          "finite_budget_sensitivity": [
+            {
+              "full_value_bounds": [
+                "1",
+                "1"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [],
+              "sign_scope": "strict_request_for_every_tail",
+              "tail_radius": "0",
+              "total_absolute_budget": 0
+            },
+            {
+              "full_value_bounds": [
+                "0",
+                "2"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [
+                1
+              ],
+              "sign_scope": "no_tail_strictly_favors_no_request",
+              "tail_radius": "1",
+              "total_absolute_budget": 1
+            },
+            {
+              "full_value_bounds": [
+                "-2",
+                "4"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [
+                1,
+                1,
+                1
+              ],
+              "sign_scope": "both_strict_rankings_attainable",
+              "tail_radius": "3",
+              "total_absolute_budget": 3
+            },
+            {
+              "full_value_bounds": [
+                "-6",
+                "8"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [
+                1,
+                1,
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "sign_scope": "both_strict_rankings_attainable",
+              "tail_radius": "7",
+              "total_absolute_budget": 7
+            }
+          ],
+          "first_omitted_tick_loss_to_tie": "1",
+          "observed_cash_increment_pv": "1"
+        }
+      ]
+    },
+    {
+      "audit_effective": true,
+      "exit_gate": true,
+      "first_omitted_exponent": 7,
+      "observed_request_minus_no_request_cash": [
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        0
+      ],
+      "sensitivity": [
+        {
+          "cap_only_sign_scope": "strict_request_for_every_tail",
+          "cap_only_tail_radius": "0",
+          "discount": "0",
+          "finite_budget_sensitivity": [
+            {
+              "full_value_bounds": [
+                "1",
+                "1"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [],
+              "sign_scope": "strict_request_for_every_tail",
+              "tail_radius": "0",
+              "total_absolute_budget": 0
+            },
+            {
+              "full_value_bounds": [
+                "1",
+                "1"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [
+                1
+              ],
+              "sign_scope": "strict_request_for_every_tail",
+              "tail_radius": "0",
+              "total_absolute_budget": 1
+            },
+            {
+              "full_value_bounds": [
+                "1",
+                "1"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [
+                1,
+                1,
+                1
+              ],
+              "sign_scope": "strict_request_for_every_tail",
+              "tail_radius": "0",
+              "total_absolute_budget": 3
+            },
+            {
+              "full_value_bounds": [
+                "1",
+                "1"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [
+                1,
+                1,
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "sign_scope": "strict_request_for_every_tail",
+              "tail_radius": "0",
+              "total_absolute_budget": 7
+            }
+          ],
+          "first_omitted_tick_loss_to_tie": null,
+          "observed_cash_increment_pv": "1"
+        },
+        {
+          "cap_only_sign_scope": "strict_request_for_every_tail",
+          "cap_only_tail_radius": "1/64",
+          "discount": "1/2",
+          "finite_budget_sensitivity": [
+            {
+              "full_value_bounds": [
+                "13/32",
+                "13/32"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [],
+              "sign_scope": "strict_request_for_every_tail",
+              "tail_radius": "0",
+              "total_absolute_budget": 0
+            },
+            {
+              "full_value_bounds": [
+                "51/128",
+                "53/128"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [
+                1
+              ],
+              "sign_scope": "strict_request_for_every_tail",
+              "tail_radius": "1/128",
+              "total_absolute_budget": 1
+            },
+            {
+              "full_value_bounds": [
+                "201/512",
+                "215/512"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [
+                1,
+                1,
+                1
+              ],
+              "sign_scope": "strict_request_for_every_tail",
+              "tail_radius": "7/512",
+              "total_absolute_budget": 3
+            },
+            {
+              "full_value_bounds": [
+                "3201/8192",
+                "3455/8192"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [
+                1,
+                1,
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "sign_scope": "strict_request_for_every_tail",
+              "tail_radius": "127/8192",
+              "total_absolute_budget": 7
+            }
+          ],
+          "first_omitted_tick_loss_to_tie": "52",
+          "observed_cash_increment_pv": "13/32"
+        },
+        {
+          "cap_only_sign_scope": "both_strict_rankings_attainable",
+          "cap_only_tail_radius": "4782969/1000000",
+          "discount": "9/10",
+          "finite_budget_sensitivity": [
+            {
+              "full_value_bounds": [
+                "8461/100000",
+                "8461/100000"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [],
+              "sign_scope": "strict_request_for_every_tail",
+              "tail_radius": "0",
+              "total_absolute_budget": 0
+            },
+            {
+              "full_value_bounds": [
+                "-3936869/10000000",
+                "5629069/10000000"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [
+                1
+              ],
+              "sign_scope": "both_strict_rankings_attainable",
+              "tail_radius": "4782969/10000000",
+              "total_absolute_budget": 1
+            },
+            {
+              "full_value_bounds": [
+                "-1211574599/1000000000",
+                "1380794599/1000000000"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [
+                1,
+                1,
+                1
+              ],
+              "sign_scope": "both_strict_rankings_attainable",
+              "tail_radius": "1296184599/1000000000",
+              "total_absolute_budget": 3
+            },
+            {
+              "full_value_bounds": [
+                "-24106797545039/10000000000000",
+                "25798997545039/10000000000000"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [
+                1,
+                1,
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "sign_scope": "both_strict_rankings_attainable",
+              "tail_radius": "24952897545039/10000000000000",
+              "total_absolute_budget": 7
+            }
+          ],
+          "first_omitted_tick_loss_to_tie": "846100/4782969",
+          "observed_cash_increment_pv": "8461/100000"
+        },
+        {
+          "cap_only_sign_scope": "both_strict_rankings_attainable",
+          "cap_only_tail_radius": "93206534790699/1000000000000",
+          "discount": "99/100",
+          "finite_budget_sensitivity": [
+            {
+              "full_value_bounds": [
+                "98049601/10000000000",
+                "98049601/10000000000"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [],
+              "sign_scope": "strict_request_for_every_tail",
+              "tail_radius": "0",
+              "total_absolute_budget": 0
+            },
+            {
+              "full_value_bounds": [
+                "-92226038780699/100000000000000",
+                "94187030800699/100000000000000"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [
+                1
+              ],
+              "sign_scope": "both_strict_rankings_attainable",
+              "tail_radius": "93206534790699/100000000000000",
+              "total_absolute_budget": 1
+            },
+            {
+              "full_value_bounds": [
+                "-2758522329718550999/1000000000000000000",
+                "2778132249918550999/1000000000000000000"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [
+                1,
+                1,
+                1
+              ],
+              "sign_scope": "both_strict_rankings_attainable",
+              "tail_radius": "2768327289818550999/1000000000000000000",
+              "total_absolute_budget": 3
+            },
+            {
+              "full_value_bounds": [
+                "-632214855370116920263091399/100000000000000000000000000",
+                "634175847390116920263091399/100000000000000000000000000"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [
+                1,
+                1,
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "sign_scope": "both_strict_rankings_attainable",
+              "tail_radius": "633195351380116920263091399/100000000000000000000000000",
+              "total_absolute_budget": 7
+            }
+          ],
+          "first_omitted_tick_loss_to_tie": "980496010000/93206534790699",
+          "observed_cash_increment_pv": "98049601/10000000000"
+        },
+        {
+          "cap_only_sign_scope": null,
+          "cap_only_tail_radius": null,
+          "discount": "1",
+          "finite_budget_sensitivity": [
+            {
+              "full_value_bounds": [
+                "0",
+                "0"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [],
+              "sign_scope": "tie_for_every_tail",
+              "tail_radius": "0",
+              "total_absolute_budget": 0
+            },
+            {
+              "full_value_bounds": [
+                "-1",
+                "1"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [
+                1
+              ],
+              "sign_scope": "both_strict_rankings_attainable",
+              "tail_radius": "1",
+              "total_absolute_budget": 1
+            },
+            {
+              "full_value_bounds": [
+                "-3",
+                "3"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [
+                1,
+                1,
+                1
+              ],
+              "sign_scope": "both_strict_rankings_attainable",
+              "tail_radius": "3",
+              "total_absolute_budget": 3
+            },
+            {
+              "full_value_bounds": [
+                "-7",
+                "7"
+              ],
+              "maximum_tail_cash_witness_then_zeros": [
+                1,
+                1,
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "sign_scope": "both_strict_rankings_attainable",
+              "tail_radius": "7",
+              "total_absolute_budget": 7
+            }
+          ],
+          "first_omitted_tick_loss_to_tie": "0",
+          "observed_cash_increment_pv": "0"
+        }
+      ]
+    }
+  ],
+  "evidence": "conditional sensitivity on frozen simulated receipts, not a new simulation",
+  "per_period_absolute_cash_cap": 1,
+  "receipt_source_sha256": "316a6bd89fc2d9e9c1ad9fb887ee244cf2315ffb7365754eb5409dfda15a70c7",
+  "schema": "institutional-lab/diversion_tail_bounds/v1",
+  "tail_unit": "incremental cash to the fixed-onset executive, request minus no request"
+}
