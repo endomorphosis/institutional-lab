@@ -1,0 +1,5 @@
+import CopperRecyclingFlow
+
+#print axioms CopperRecyclingFlow.partition_iff
+#print axioms CopperRecyclingFlow.aggregate_missing
+#print axioms CopperRecyclingFlow.aggregate_output_not_identifying

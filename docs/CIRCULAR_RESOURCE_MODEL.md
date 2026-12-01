@@ -188,3 +188,8 @@ person, non-pair/duplicate parent specifications, missing initial roots and cycl
 No parent links, world state, RNG state, births, resource transactions, controllers
 or parameters are changed by reporting. This extension makes previously blocked
 complete reports available; it supplies no new population-viability evidence.
+
+The [copper accounting benchmark](COPPER_RECYCLING_ACCOUNTING.md) keeps
+published U.S. scrap denominators separate and demonstrates that equal
+returned metal can mask distinct collection and processing constraints
+in this kernel. It supplies no fitted recipe or engine default.

@@ -1,0 +1,50 @@
+{
+  "empirical": {
+    "historic": {
+      "domestic_generation_recovered_share": "193/480",
+      "equation_consumed_minus_figure_sector_sum": 9,
+      "exported_share_of_actual_old_scrap_supply": "211/285",
+      "figure_domestic_sector_sum": 221,
+      "residuals": {
+        "generated_minus_recovered_and_unrecovered": -2,
+        "reported_actual_minus_export_and_domestic_sector_sum": 1,
+        "reported_actual_minus_recovered_imports_and_draw": 0,
+        "reported_theoretical_minus_component_sum": -3
+      },
+      "usgs_old_scrap_efficiency": "863/2003"
+    },
+    "modern": {
+      "apparent_reconstructed_from_printed_components": 2213,
+      "apparent_reported_minus_reconstructed": -13,
+      "manufacturing_share_of_scrap_derived_output": "19/23",
+      "refined_stock_draw_signed": -327,
+      "scrap_derived_output": 920,
+      "scrap_share_of_reconstructed_supply": "920/2973",
+      "supply_reconstructed_from_printed_components": 2973
+    }
+  },
+  "schema": "institutional-lab/copper-recycling-accounting/v1",
+  "synthetic_kernel": {
+    "low_collection": {
+      "collected": "40",
+      "energy_used": "41",
+      "labor_used": "41",
+      "not_collected": "60",
+      "processed": "40",
+      "processing_loss": "0",
+      "retired": "100",
+      "returned_refined": "40"
+    },
+    "low_processing": {
+      "collected": "80",
+      "energy_used": "81",
+      "labor_used": "81",
+      "not_collected": "20",
+      "processed": "80",
+      "processing_loss": "40",
+      "retired": "100",
+      "returned_refined": "40"
+    },
+    "scope": "Two exact transactions per fixture, arbitrary model units; not fitted to USGS."
+  }
+}
