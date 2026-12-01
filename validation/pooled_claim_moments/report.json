@@ -1,0 +1,113 @@
+{
+  "laws": {
+    "even_parity": {
+      "aggregate_claim_count_probability_0_to_4": [
+        "1/8",
+        "0",
+        "3/4",
+        "0",
+        "1/8"
+      ],
+      "each_claim_probability": [
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2"
+      ],
+      "expected_claims": "2",
+      "expected_unpaid_avoided_by_pooling": "1/4",
+      "expected_unpaid_pooled": "1/4",
+      "expected_unpaid_separate": "1/2",
+      "pair_joint_probability": {
+        "0,1": "1/4",
+        "0,2": "1/4",
+        "0,3": "1/4",
+        "1,2": "1/4",
+        "1,3": "1/4",
+        "2,3": "1/4"
+      },
+      "probability_pooled_has_unpaid": "1/8",
+      "variance_of_claim_count": "1"
+    },
+    "independent": {
+      "aggregate_claim_count_probability_0_to_4": [
+        "1/16",
+        "1/4",
+        "3/8",
+        "1/4",
+        "1/16"
+      ],
+      "each_claim_probability": [
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2"
+      ],
+      "expected_claims": "2",
+      "expected_unpaid_avoided_by_pooling": "1/8",
+      "expected_unpaid_pooled": "3/8",
+      "expected_unpaid_separate": "1/2",
+      "pair_joint_probability": {
+        "0,1": "1/4",
+        "0,2": "1/4",
+        "0,3": "1/4",
+        "1,2": "1/4",
+        "1,3": "1/4",
+        "2,3": "1/4"
+      },
+      "probability_pooled_has_unpaid": "5/16",
+      "variance_of_claim_count": "1"
+    },
+    "odd_parity": {
+      "aggregate_claim_count_probability_0_to_4": [
+        "0",
+        "1/2",
+        "0",
+        "1/2",
+        "0"
+      ],
+      "each_claim_probability": [
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2"
+      ],
+      "expected_claims": "2",
+      "expected_unpaid_avoided_by_pooling": "0",
+      "expected_unpaid_pooled": "1/2",
+      "expected_unpaid_separate": "1/2",
+      "pair_joint_probability": {
+        "0,1": "1/4",
+        "0,2": "1/4",
+        "0,3": "1/4",
+        "1,2": "1/4",
+        "1,3": "1/4",
+        "2,3": "1/4"
+      },
+      "probability_pooled_has_unpaid": "1/2",
+      "variance_of_claim_count": "1"
+    }
+  },
+  "per_site_balance": 1,
+  "pooled_balance": 2,
+  "schema": "institutional-lab/pooled-claim-moments/v1",
+  "scope": "synthetic one-period claim settlement; no regime calibration",
+  "sharp_expected_pooled_unpaid_bounds_given_moments": [
+    "1/4",
+    "1/2"
+  ],
+  "sharp_expected_pooling_gain_bounds_given_pair_laws": [
+    "0",
+    "1/4"
+  ],
+  "site_claimant_indices": [
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      3
+    ]
+  ]
+}

@@ -31,3 +31,8 @@ causal effects, or welfare rankings. Empty survivor rosters yield a point mass
 at zero. No division by an empty population is performed.
 
 Run: `python -m unittest discover -s tests -p test_common_shock_moments.py -v`.
+
+
+The [pooled claim fixture](POOLED_CLAIM_MOMENTS.md) shows why matching pairwise
+shock laws need not identify shortfall under a shared settlement cap. It
+uses a separate synthetic fixture, not estimates from the labor model.
