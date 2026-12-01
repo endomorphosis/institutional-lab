@@ -1,0 +1,5 @@
+import ArchigosReturnRouting
+
+#print axioms ArchigosReturnRouting.symmetric_decomposition
+#print axioms ArchigosReturnRouting.agreement_has_zero_routing
+#print axioms ArchigosReturnRouting.interaction_either_order

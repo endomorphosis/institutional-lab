@@ -76,3 +76,6 @@ and launches no new worlds.
 Reproduce with pandas 2.2.3 and the pinned Stata 14 release:
 `python3 -m empirical.archigos_return_clock.assay /path/to/Archigos_4.1_stata14.dta`.
 Exact aggregate results and forecasts are in the [receipt](../empirical/archigos_return_clock/report.json).
+
+The [fit-versus-routing audit](ARCHIGOS_RETURN_ROUTING.md) crosses the
+two definitions to isolate each contribution to the five-year reversal.
