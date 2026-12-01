@@ -1,0 +1,197 @@
+{
+  "empirical_evidence": false,
+  "fixtures": {
+    "mixed": {
+      "blind": {
+        "bins": {
+          "all": {
+            "conditional_diversion_advantage": "1",
+            "probability": "1"
+          }
+        },
+        "indifference_probability": "0",
+        "private_advantage_over_always_compliance": "1",
+        "strict_diversion_probability": "1"
+      },
+      "both_bits": {
+        "bins": {
+          "00": {
+            "conditional_diversion_advantage": "1",
+            "probability": "715/1512"
+          },
+          "01": {
+            "conditional_diversion_advantage": "-2",
+            "probability": "7/36"
+          },
+          "10": {
+            "conditional_diversion_advantage": "4",
+            "probability": "7/36"
+          },
+          "11": {
+            "conditional_diversion_advantage": "1",
+            "probability": "209/1512"
+          }
+        },
+        "indifference_probability": "0",
+        "private_advantage_over_always_compliance": "25/18",
+        "strict_diversion_probability": "29/36"
+      },
+      "compliance_bit": {
+        "bins": {
+          "0": {
+            "conditional_diversion_advantage": "127/1009",
+            "probability": "1009/1512"
+          },
+          "1": {
+            "conditional_diversion_advantage": "1385/503",
+            "probability": "503/1512"
+          }
+        },
+        "indifference_probability": "0",
+        "private_advantage_over_always_compliance": "1",
+        "strict_diversion_probability": "1"
+      },
+      "diversion_bit": {
+        "bins": {
+          "0": {
+            "conditional_diversion_advantage": "1891/1009",
+            "probability": "1009/1512"
+          },
+          "1": {
+            "conditional_diversion_advantage": "-379/503",
+            "probability": "503/1512"
+          }
+        },
+        "indifference_probability": "0",
+        "private_advantage_over_always_compliance": "1891/1512",
+        "strict_diversion_probability": "1009/1512"
+      }
+    },
+    "persistent": {
+      "blind": {
+        "bins": {
+          "all": {
+            "conditional_diversion_advantage": "1",
+            "probability": "1"
+          }
+        },
+        "indifference_probability": "0",
+        "private_advantage_over_always_compliance": "1",
+        "strict_diversion_probability": "1"
+      },
+      "both_bits": {
+        "bins": {
+          "00": {
+            "conditional_diversion_advantage": "1",
+            "probability": "1009/1512"
+          },
+          "11": {
+            "conditional_diversion_advantage": "1",
+            "probability": "503/1512"
+          }
+        },
+        "indifference_probability": "0",
+        "private_advantage_over_always_compliance": "1",
+        "strict_diversion_probability": "1"
+      },
+      "compliance_bit": {
+        "bins": {
+          "0": {
+            "conditional_diversion_advantage": "1",
+            "probability": "1009/1512"
+          },
+          "1": {
+            "conditional_diversion_advantage": "1",
+            "probability": "503/1512"
+          }
+        },
+        "indifference_probability": "0",
+        "private_advantage_over_always_compliance": "1",
+        "strict_diversion_probability": "1"
+      },
+      "diversion_bit": {
+        "bins": {
+          "0": {
+            "conditional_diversion_advantage": "1",
+            "probability": "1009/1512"
+          },
+          "1": {
+            "conditional_diversion_advantage": "1",
+            "probability": "503/1512"
+          }
+        },
+        "indifference_probability": "0",
+        "private_advantage_over_always_compliance": "1",
+        "strict_diversion_probability": "1"
+      }
+    },
+    "switching": {
+      "blind": {
+        "bins": {
+          "all": {
+            "conditional_diversion_advantage": "1",
+            "probability": "1"
+          }
+        },
+        "indifference_probability": "0",
+        "private_advantage_over_always_compliance": "1",
+        "strict_diversion_probability": "1"
+      },
+      "both_bits": {
+        "bins": {
+          "00": {
+            "conditional_diversion_advantage": "1",
+            "probability": "253/756"
+          },
+          "01": {
+            "conditional_diversion_advantage": "-2",
+            "probability": "503/1512"
+          },
+          "10": {
+            "conditional_diversion_advantage": "4",
+            "probability": "503/1512"
+          }
+        },
+        "indifference_probability": "0",
+        "private_advantage_over_always_compliance": "1259/756",
+        "strict_diversion_probability": "1009/1512"
+      },
+      "compliance_bit": {
+        "bins": {
+          "0": {
+            "conditional_diversion_advantage": "-500/1009",
+            "probability": "1009/1512"
+          },
+          "1": {
+            "conditional_diversion_advantage": "4",
+            "probability": "503/1512"
+          }
+        },
+        "indifference_probability": "0",
+        "private_advantage_over_always_compliance": "503/378",
+        "strict_diversion_probability": "503/1512"
+      },
+      "diversion_bit": {
+        "bins": {
+          "0": {
+            "conditional_diversion_advantage": "2518/1009",
+            "probability": "1009/1512"
+          },
+          "1": {
+            "conditional_diversion_advantage": "-2",
+            "probability": "503/1512"
+          }
+        },
+        "indifference_probability": "0",
+        "private_advantage_over_always_compliance": "1259/756",
+        "strict_diversion_probability": "1009/1512"
+      }
+    }
+  },
+  "immediate_gain": 1,
+  "lost_continuation_value": 3,
+  "new_worlds": 0,
+  "schema": "institutional-lab/paired-ballot-partial-information/v1",
+  "scope": "Synthetic pre-action signals, same retained roster law. No model of vote disclosure.",
+  "source_sha256": "8dfa1736817b8aa0d05536b974d8f214e2cc17b03e6e3ce54da75ae86c46dfda"
+}

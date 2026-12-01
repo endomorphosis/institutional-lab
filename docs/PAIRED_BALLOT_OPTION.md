@@ -73,3 +73,6 @@ response. This synthetic check supplies no behavior estimate, changes no
 defaults, launches no new worlds and does not rank institutional regimes.
 
 Reproduce: `python3 -m validation.paired_ballot_option.assay`.
+
+The [partial-information diagnostic](PAIRED_BALLOT_PARTIAL_INFORMATION.md)
+compares seeing just one potential recall result with the two extremes.
