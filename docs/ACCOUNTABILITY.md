@@ -124,3 +124,7 @@ The [ballot voice discipline exercise](BALLOT_VOICE_DISCIPLINE.md) models
 removal as a strict-majority decision conditional on which votes count.
 It isolates the removal-probability difference between diversion and
 compliance rather than treating all removal risk as a sanction.
+
+
+The [shared-collection fixture](SHARED_COLLECTION_STOCK.md) asks when
+two enforcement notices compete for the same collectible balance.

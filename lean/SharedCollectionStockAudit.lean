@@ -1,0 +1,7 @@
+import SharedCollectionStock
+#print axioms SharedCollectionStock.overlap_iff
+#print axioms SharedCollectionStock.joint_shortfall_nonneg
+#print axioms SharedCollectionStock.collection_overlap_identity
+#print axioms SharedCollectionStock.upper_advantage
+#print axioms SharedCollectionStock.fixture_worst_strict_iff
+#print axioms SharedCollectionStock.fixture_capped_worst_strict_iff
