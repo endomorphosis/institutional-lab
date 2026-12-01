@@ -71,3 +71,7 @@ migration rate or an ownership count alone.
 Reproduce from the checkout root:
 
     python3 -m validation.portfolio_policy_competition.assay
+
+
+The [receipt-coupling extension](PORTFOLIO_RECEIPT_COUPLING.md) varies
+the overlap of state-contingent rival claims and receiving values.

@@ -1,0 +1,7 @@
+import PortfolioReceiptCoupling
+#print axioms PortfolioReceiptCoupling.receipt_moment_shift
+#print axioms PortfolioReceiptCoupling.extraction_margin
+#print axioms PortfolioReceiptCoupling.restraint_is_strict_reply_iff
+#print axioms PortfolioReceiptCoupling.extraction_is_strict_reply_iff
+#print axioms PortfolioReceiptCoupling.sharp_margin_range
+#print axioms PortfolioReceiptCoupling.against_X_zero
