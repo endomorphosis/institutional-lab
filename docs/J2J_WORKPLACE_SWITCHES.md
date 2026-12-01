@@ -67,3 +67,7 @@ separation class. It does not identify residential moves, retention of an
 existing cross-border job, policy-induced switch hazards, who lost both
 links, fiscal effects, or a ranking of regimes. No fitted parameter,
 new Lean theorem or default engine change.
+
+The [stability transfer audit](J2J_STABLE_TRANSFER.md) separates the
+continuous/brief-nonemployment mix from stable-to-stable rates and
+compares nested Q1–Q2 forecasts on Q3–Q4 using these same frozen rows.
