@@ -134,3 +134,6 @@ snapshots to measure the sensitivity of aged counts to one case category.
 The [ETA 8401 payment ledger benchmark](../docs/UI_PAYMENT_LEDGER.md)
 reconciles the Oregon and Washington monthly reported balances and check
 flows, without equating them with daily liquidity or household receipt.
+
+The [Title XII advance benchmark](../docs/UI_TITLE_XII_ENDPOINT.md) keeps
+gross advances, same-date peak liability and the January 1 stock separate.

@@ -1,0 +1,158 @@
+{
+  "jan1_larger_than_printed_month_end_peak": {
+    "NEW YORK": 1
+  },
+  "jurisdictions": 53,
+  "missed_by_jan1": [
+    "DELAWARE",
+    "GEORGIA",
+    "INDIANA",
+    "VIRGINIA"
+  ],
+  "missed_group": {
+    "aggregate_observed_peak_when_aligned": 1011878369,
+    "aggregate_peak_outer_bounds": [
+      1011878369,
+      1011878369
+    ],
+    "aligned_peak_date": "2020-11-30",
+    "component_peak_sum": 1011878369,
+    "details": {
+      "DELAWARE": {
+        "date_of_peak": "2020-11-30",
+        "gross_advances_since_2020_start": 32907572,
+        "outstanding_jan1": 0,
+        "page": 15,
+        "peak_month_end": 32907572
+      },
+      "GEORGIA": {
+        "date_of_peak": "2020-11-30",
+        "gross_advances_since_2020_start": 970200000,
+        "outstanding_jan1": 0,
+        "page": 17,
+        "peak_month_end": 814999880
+      },
+      "INDIANA": {
+        "date_of_peak": "2020-11-30",
+        "gross_advances_since_2020_start": 225218996,
+        "outstanding_jan1": 0,
+        "page": 22,
+        "peak_month_end": 94416171
+      },
+      "VIRGINIA": {
+        "date_of_peak": "2020-11-30",
+        "gross_advances_since_2020_start": 121491175,
+        "outstanding_jan1": 0,
+        "page": 53,
+        "peak_month_end": 69554746
+      }
+    },
+    "gross_advances": 1349817743,
+    "outstanding_jan1": 0,
+    "reported_peak_dates": [
+      "2020-11-30"
+    ]
+  },
+  "missed_share_of_positive_peaks": "2/11",
+  "pdf_sha256": "e2bcec83b125466d028e6330afb3a7dd93077420880fe40cc7b50692344600f3",
+  "pdf_url": "https://oui.doleta.gov/unemploy/docs/trustFundSolvReport2021.pdf",
+  "positive_jan1_jurisdictions": [
+    "CALIFORNIA",
+    "COLORADO",
+    "CONNECTICUT",
+    "HAWAII",
+    "ILLINOIS",
+    "KENTUCKY",
+    "LOUISIANA",
+    "MASSACHUSETTS",
+    "MINNESOTA",
+    "NEVADA",
+    "NEW JERSEY",
+    "NEW MEXICO",
+    "NEW YORK",
+    "OHIO",
+    "PENNSYLVANIA",
+    "TEXAS",
+    "VIRGIN ISLANDS",
+    "WEST VIRGINIA"
+  ],
+  "positive_peak_jurisdictions": [
+    "CALIFORNIA",
+    "COLORADO",
+    "CONNECTICUT",
+    "DELAWARE",
+    "GEORGIA",
+    "HAWAII",
+    "ILLINOIS",
+    "INDIANA",
+    "KENTUCKY",
+    "LOUISIANA",
+    "MASSACHUSETTS",
+    "MINNESOTA",
+    "NEVADA",
+    "NEW JERSEY",
+    "NEW MEXICO",
+    "NEW YORK",
+    "OHIO",
+    "PENNSYLVANIA",
+    "TEXAS",
+    "VIRGIN ISLANDS",
+    "VIRGINIA",
+    "WEST VIRGINIA"
+  ],
+  "previous_benchmark_states": {
+    "OREGON": {
+      "outstanding_jan1": 0,
+      "peak_before_2020": 0,
+      "peak_month_end": 0
+    },
+    "WASHINGTON": {
+      "outstanding_jan1": 0,
+      "peak_before_2020": 0,
+      "peak_month_end": 0
+    }
+  },
+  "projection_sha256": "8cfd1f83621f043be2a9f335a7d09ef548678e78391296d6496c52a31c57bbd8",
+  "schema": "institutional-lab/ui-title-xii-endpoint/v1",
+  "scope": "stock and gross advances from the 2021 DOL solvency report, not benefit payments",
+  "synthetic_constant_flow_different_peak": {
+    "alternating": {
+      "closes": [
+        5,
+        0,
+        5,
+        0
+      ],
+      "end": 0,
+      "gross_advances": 10,
+      "gross_repayments": 10,
+      "monthly_net_changes": [
+        5,
+        -5,
+        5,
+        -5
+      ],
+      "opening": 0,
+      "peak": 5
+    },
+    "draws_first": {
+      "closes": [
+        5,
+        10,
+        5,
+        0
+      ],
+      "end": 0,
+      "gross_advances": 10,
+      "gross_repayments": 10,
+      "monthly_net_changes": [
+        5,
+        5,
+        -5,
+        -5
+      ],
+      "opening": 0,
+      "peak": 10
+    }
+  }
+}

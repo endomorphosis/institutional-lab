@@ -1258,3 +1258,6 @@
 'PooledClaimMoments.pooled_shortfall_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BenefitLedgerMinimum.fixed_summary_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BenefitLedgerMinimum.preserve_bridge_residual' depends on axioms: [propext, Quot.sound]
+'AdvanceMonthEnd.sum_upper' depends on axioms: [propext]
+'AdvanceMonthEnd.simultaneous_peaks' depends on axioms: [propext, Quot.sound]
+'AdvanceMonthEnd.interleaved_debt_paths' depends on axioms: [propext, Classical.choice, Quot.sound]

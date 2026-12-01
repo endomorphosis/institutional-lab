@@ -72,3 +72,6 @@ scientific world runs are included.
 `python -m empirical.ui_payment_ledger.replay` reproduces the report.
 `python -m empirical.ui_payment_ledger.freeze PATH_TO_AR8401_CSV` reproduces
 the observation given the raw vintage; a fresh download can differ.
+
+The [Title XII advance benchmark](UI_TITLE_XII_ENDPOINT.md) studies interim
+repayable financing and terminal debt separately from checks issued.
