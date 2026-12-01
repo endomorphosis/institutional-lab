@@ -84,3 +84,7 @@ snapshot; the offline compact version preserves the evaluated counts.
     python3 -m empirical.ui_issued_payment_lapse.lapse
     python3 -m empirical.ui_issued_payment_lapse.lapse --source ar9050.csv --emit-extract
     python3 -m unittest discover -s empirical/tests -p test_ui_issued_payment_lapse.py -v
+
+
+The [issuance exposure extension](UI_ISSUANCE_EXPOSURE.md) bounds
+pre-issuance days accumulated inside a window, beyond threshold counts.

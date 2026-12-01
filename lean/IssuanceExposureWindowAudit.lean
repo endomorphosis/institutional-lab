@@ -1,0 +1,6 @@
+import IssuanceExposureWindow
+#print axioms IssuanceExposureWindow.elapsed_mono
+#print axioms IssuanceExposureWindow.partition
+#print axioms IssuanceExposureWindow.saturated
+#print axioms IssuanceExposureWindow.closed_bin
+#print axioms IssuanceExposureWindow.late_bin_exact
