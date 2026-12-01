@@ -1,0 +1,250 @@
+{
+  "archive_sha256": "3e3b4092a7ac5a7e78cd86df6e6287c69027bf6fe60c9396adf136a39b1943ad",
+  "end_year": 5,
+  "forecasts": {
+    "all_start_diluted_entry": {
+      "Irregular": {
+        "continuing": "116/159",
+        "foreign_exit": "0",
+        "irregular_exit": "8/53",
+        "other_exit": "4/159",
+        "regular_exit": "5/53"
+      },
+      "Regular": {
+        "continuing": "297/493",
+        "foreign_exit": "0",
+        "irregular_exit": "38/493",
+        "other_exit": "20/493",
+        "regular_exit": "138/493"
+      }
+    },
+    "all_start_diluted_pooled": {
+      "continuing": "413/652",
+      "foreign_exit": "0",
+      "irregular_exit": "31/326",
+      "other_exit": "6/163",
+      "regular_exit": "153/652"
+    },
+    "landmark_entry": {
+      "Irregular": {
+        "continuing": "47/90",
+        "foreign_exit": "0",
+        "irregular_exit": "4/15",
+        "other_exit": "2/45",
+        "regular_exit": "1/6"
+      },
+      "Regular": {
+        "continuing": "145/341",
+        "foreign_exit": "0",
+        "irregular_exit": "38/341",
+        "other_exit": "20/341",
+        "regular_exit": "138/341"
+      }
+    },
+    "landmark_pooled": {
+      "continuing": "192/431",
+      "foreign_exit": "0",
+      "irregular_exit": "62/431",
+      "other_exit": "24/431",
+      "regular_exit": "153/431"
+    }
+  },
+  "landmark_year": 1,
+  "schema": "institutional-lab/archigos-landmark/v1",
+  "scope": "Retrospective archive benchmark on selected entry types; no causal regime or simulator fit.",
+  "source_report_sha256": "049e1483c85ee13ebaa68b481071e6d7699082cd03b9a9440d0afb8609531744",
+  "windows": {
+    "held_out": {
+      "by_entry": {
+        "Irregular": {
+          "known_at_risk_resolved_end": 68,
+          "known_at_risk_unresolved_end": 0,
+          "known_early_exit": 38,
+          "unresolved_membership": 0
+        },
+        "Regular": {
+          "known_at_risk_resolved_end": 611,
+          "known_at_risk_unresolved_end": 0,
+          "known_early_exit": 227,
+          "unresolved_membership": 0
+        }
+      },
+      "landmark_size_bounds": [
+        679,
+        679
+      ],
+      "paired_brier_baseline_minus_challenger": {
+        "all_start_diluted_entry_minus_landmark_entry": {
+          "completion_gap": [
+            "7865043898752143288/109156383275066871975",
+            "7865043898752143288/109156383275066871975"
+          ],
+          "documented_at_risk_gap": [
+            "7865043898752143288/109156383275066871975",
+            "7865043898752143288/109156383275066871975"
+          ],
+          "optional_members_at_extrema": [
+            0,
+            0
+          ]
+        },
+        "all_start_diluted_pooled_minus_landmark_pooled": {
+          "completion_gap": [
+            "2244531231657/26809549136888",
+            "2244531231657/26809549136888"
+          ],
+          "documented_at_risk_gap": [
+            "2244531231657/26809549136888",
+            "2244531231657/26809549136888"
+          ],
+          "optional_members_at_extrema": [
+            0,
+            0
+          ]
+        },
+        "landmark_pooled_minus_landmark_entry": {
+          "completion_gap": [
+            "381773336421548/29700112894503975",
+            "381773336421548/29700112894503975"
+          ],
+          "documented_at_risk_gap": [
+            "381773336421548/29700112894503975",
+            "381773336421548/29700112894503975"
+          ],
+          "optional_members_at_extrema": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "right_edge": {
+      "by_entry": {
+        "Irregular": {
+          "known_at_risk_resolved_end": 2,
+          "known_at_risk_unresolved_end": 2,
+          "known_early_exit": 7,
+          "unresolved_membership": 0
+        },
+        "Regular": {
+          "known_at_risk_resolved_end": 53,
+          "known_at_risk_unresolved_end": 74,
+          "known_early_exit": 37,
+          "unresolved_membership": 21
+        }
+      },
+      "landmark_size_bounds": [
+        131,
+        152
+      ],
+      "paired_brier_baseline_minus_challenger": {
+        "all_start_diluted_entry_minus_landmark_entry": {
+          "completion_gap": [
+            "-1090616648802287683/12217798422540621900",
+            "1812639976471152241/6108899211270310950"
+          ],
+          "documented_at_risk_gap": [
+            "-1283205692034364166/21059626228326598275",
+            "6109586645710947364/21059626228326598275"
+          ],
+          "optional_members_at_extrema": [
+            21,
+            21
+          ]
+        },
+        "all_start_diluted_pooled_minus_landmark_pooled": {
+          "completion_gap": [
+            "-57925082345/750193569368",
+            "237253575611/750193569368"
+          ],
+          "documented_at_risk_gap": [
+            "-249912686335/5172387241432",
+            "1600279314049/5172387241432"
+          ],
+          "optional_members_at_extrema": [
+            21,
+            21
+          ]
+        },
+        "landmark_pooled_minus_landmark_entry": {
+          "completion_gap": [
+            "-32578993181077/831078269507475",
+            "59534077256993/831078269507475"
+          ],
+          "documented_at_risk_gap": [
+            "-189888471814916/5730065963446275",
+            "396154997124694/5730065963446275"
+          ],
+          "optional_members_at_extrema": [
+            21,
+            21
+          ]
+        }
+      }
+    },
+    "training": {
+      "by_entry": {
+        "Irregular": {
+          "known_at_risk_resolved_end": 90,
+          "known_at_risk_unresolved_end": 0,
+          "known_early_exit": 69,
+          "unresolved_membership": 0
+        },
+        "Regular": {
+          "known_at_risk_resolved_end": 341,
+          "known_at_risk_unresolved_end": 0,
+          "known_early_exit": 152,
+          "unresolved_membership": 0
+        }
+      },
+      "landmark_size_bounds": [
+        431,
+        431
+      ],
+      "paired_brier_baseline_minus_challenger": {
+        "all_start_diluted_entry_minus_landmark_entry": {
+          "completion_gap": [
+            "231638233219793/4515332544558495",
+            "231638233219793/4515332544558495"
+          ],
+          "documented_at_risk_gap": [
+            "231638233219793/4515332544558495",
+            "231638233219793/4515332544558495"
+          ],
+          "optional_members_at_extrema": [
+            0,
+            0
+          ]
+        },
+        "all_start_diluted_pooled_minus_landmark_pooled": {
+          "completion_gap": [
+            "2074521475/39483872072",
+            "2074521475/39483872072"
+          ],
+          "documented_at_risk_gap": [
+            "2074521475/39483872072",
+            "2074521475/39483872072"
+          ],
+          "optional_members_at_extrema": [
+            0,
+            0
+          ]
+        },
+        "landmark_pooled_minus_landmark_entry": {
+          "completion_gap": [
+            "42555673/2850502545",
+            "42555673/2850502545"
+          ],
+          "documented_at_risk_gap": [
+            "42555673/2850502545",
+            "42555673/2850502545"
+          ],
+          "optional_members_at_extrema": [
+            0,
+            0
+          ]
+        }
+      }
+    }
+  }
+}

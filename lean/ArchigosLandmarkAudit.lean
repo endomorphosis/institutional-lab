@@ -1,0 +1,5 @@
+import ArchigosLandmark
+
+#print axioms ArchigosLandmark.diluted_continuing_mass
+#print axioms ArchigosLandmark.diluted_continuing_strict_iff
+#print axioms ArchigosLandmark.optional_direction

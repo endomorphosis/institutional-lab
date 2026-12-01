@@ -73,3 +73,7 @@ for today's leaders, or a change to the simulator's settings.
 ```sh
 python3 -m empirical.archigos_joint_trajectories.assay /path/to/Archigos_4.1_stata14.dta
 ```
+
+The [year-one landmark benchmark](ARCHIGOS_LANDMARK.md) conditions these
+paths on continued control at the first anniversary and bounds scoring
+when incomplete follow-up also leaves landmark membership unresolved.
