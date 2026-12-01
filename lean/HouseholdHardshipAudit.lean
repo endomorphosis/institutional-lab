@@ -1,0 +1,5 @@
+import HouseholdHardship
+
+#print axioms HouseholdHardship.joint_gap_identity
+#print axioms HouseholdHardship.missing_joint_bounds
+#print axioms HouseholdHardship.completion_witnesses

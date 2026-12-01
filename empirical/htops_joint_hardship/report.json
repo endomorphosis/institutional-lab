@@ -1,0 +1,96 @@
+{
+  "eligible_n": 14044,
+  "missing_only_joint_among_eligible": {
+    "lower": 0.013339589572123665,
+    "upper": 0.09488181744034332
+  },
+  "paired_design_estimates": {
+    "food": {
+      "estimate": 0.060169863335008844,
+      "normal_90_interval": [
+        0.050332304390907655,
+        0.07000742227911003
+      ],
+      "replicate_standard_error": 0.005980278993374583
+    },
+    "independent_product": {
+      "estimate": 0.005599047027196995,
+      "normal_90_interval": [
+        0.00414837737851002,
+        0.00704971667588397
+      ],
+      "replicate_standard_error": 0.0008818660478340275
+    },
+    "joint": {
+      "estimate": 0.014867337982687395,
+      "normal_90_interval": [
+        0.009048076924502744,
+        0.020686599040872045
+      ],
+      "replicate_standard_error": 0.0035375447162216715
+    },
+    "joint_minus_independent": {
+      "estimate": 0.009268290955490399,
+      "normal_90_interval": [
+        0.004096425167602617,
+        0.014440156743378181
+      ],
+      "replicate_standard_error": 0.0031439913604181047
+    },
+    "temperature": {
+      "estimate": 0.09305400938046142,
+      "normal_90_interval": [
+        0.07874925830564926,
+        0.10735876045527358
+      ],
+      "replicate_standard_error": 0.00869589730991621
+    }
+  },
+  "paired_n": 12778,
+  "paired_weight_share": 0.8972412941481017,
+  "panel": "September 2026 cross-section",
+  "response_cells": {
+    "missing/missing": {
+      "n": 912,
+      "weight_scaled": 1038160593231780398240
+    },
+    "missing/no": {
+      "n": 101,
+      "weight_scaled": 96397466589180761530
+    },
+    "missing/yes": {
+      "n": 9,
+      "weight_scaled": 3836846336911958210
+    },
+    "no/missing": {
+      "n": 232,
+      "weight_scaled": 185224006983352759390
+    },
+    "no/no": {
+      "n": 11434,
+      "weight_scaled": 10261936603795781294360
+    },
+    "no/yes": {
+      "n": 898,
+      "weight_scaled": 931181744524624522930
+    },
+    "yes/missing": {
+      "n": 12,
+      "weight_scaled": 40370821002221701070
+    },
+    "yes/no": {
+      "n": 324,
+      "weight_scaled": 539540612674639615620
+    },
+    "yes/yes": {
+      "n": 122,
+      "weight_scaled": 177065904861505633280
+    }
+  },
+  "scaled_weight_unit": "10^-14",
+  "schema": "institutional-lab/htops-joint-hardship/v1",
+  "source_url": "https://www2.census.gov/programs-surveys/demo/datasets/hhp/2026/topical/HTOPS_HPS_2609_CSV.zip",
+  "source_zip_sha256": "eae8f567749b56eeb967ac72073c36030ebab1ff860fe23ecd8d6d7d43b1b0e2",
+  "unit": "reports by occupied households, not people or synchronized events",
+  "weight": "HWEIGHT; HWEIGHT0 reconciled by SCRAMID; HWEIGHT1 through HWEIGHT80"
+}
