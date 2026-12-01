@@ -98,3 +98,7 @@ From the repository root:
 
     python3 -m validation.ballot_voice_discipline.assay
     python3 -m unittest tests.test_ballot_voice_discipline -v
+
+The [paired-roster follow-up](PAIRED_BALLOT_OPTION.md) holds the counted
+roster fixed across counterfactuals and tests what changes if the incumbent
+knows the resulting recall consequences before choosing.

@@ -1,0 +1,5 @@
+import PairedBallotOption
+
+#print axioms PairedBallotOption.clipping_premium
+#print axioms PairedBallotOption.equal_margins_cancel
+#print axioms PairedBallotOption.discordance_cap
