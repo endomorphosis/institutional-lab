@@ -75,3 +75,7 @@ was made here. The report contains aggregate counts and weights only.
 Reproduce from the dates' DOS/Windows supplement archives:
 
     python3 -m empirical.cps_fss_adjacency.assay --release-2023 dec23pub.zip --release-2024 dec24pub.zip
+
+
+The [longest-run extension](CPS_FSS_LONGEST_RUN.md) uses these frozen
+weights to bound persistence beyond adjacency without imputing dates.
