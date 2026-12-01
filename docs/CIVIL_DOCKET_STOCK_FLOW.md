@@ -82,3 +82,6 @@ files are named `cmp-2025.pdf` and `cmp-2026.pdf` and Poppler is available.
 The [separate docket priority fixture](DOCKET_PRIORITY_FIXTURE.md) stress-tests
 those different denominators and a third, delivered-relief clock using wholly
 synthetic inputs.
+
+A [case-weighted burden follow-up](CIVIL_DOCKET_BURDEN.md) bounds the implied
+pending stock and contrasts counts, pooled shares, and equal-district shares.

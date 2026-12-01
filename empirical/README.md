@@ -125,4 +125,5 @@ loan omission is a separate model replay, not a default estimate.
 
 [Federal civil docket stock and flow](../docs/CIVIL_DOCKET_STOCK_FLOW.md)
 compares time to disposition among completed civil cases with the separate
-aged share of the still-pending docket.
+aged share of the still-pending docket. The [case-weighted burden replay](../docs/CIVIL_DOCKET_BURDEN.md) bounds the pending denominator and separates
+pooled aged share from the aged count and equally weighted district share.
