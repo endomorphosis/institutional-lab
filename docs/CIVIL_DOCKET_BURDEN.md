@@ -64,3 +64,7 @@ pooled decline. It does not verify publication accuracy, the rounding
 assumption, the Python analysis, or the behavior of courts.
 
 Reproduce the exact report with `python3 -m empirical.civil_docket.burden`.
+
+The [case-mix follow-up](CIVIL_DOCKET_CASE_MIX.md) uses two separate September
+snapshots to show how excluding a single category can reverse the aged-count
+trend. It does not pool those observations with the June district series.
