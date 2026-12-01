@@ -18,6 +18,7 @@ REPLICATES = "HTOPS_HPS_2609_REPWGT_PUF.csv"
 SCALE = 10**14
 FOOD = {"1.0": False, "2.0": False, "3.0": True, "4.0": True, "-99.0": None}
 TEMPERATURE = {"1.0": True, "2.0": False, "-99.0": None}
+REGIONS = {"1.0": "Northeast", "2.0": "Midwest", "3.0": "South", "4.0": "West"}
 ORDER = (False, True, None)
 PAIRS = tuple((a, b) for a in ORDER for b in ORDER)
 
@@ -48,33 +49,46 @@ def rows(stream, fields):
         yield tuple(r[k] for k in fields)
 
 
-def aggregate(main, replicates, n_replicates=80):
+def aggregate(main, replicates, n_replicates=80, *, stratify_region=False):
     """Uniquely join IDs and retain only aggregate answer/weight cells."""
     by_id = {}
-    counts = Counter()
-    for ident, w, food, temp in rows(main, ("SCRAMID", "HWEIGHT", "FD_SUFF", "HSE_TEMP")):
+    groups = tuple(REGIONS.values()) if stratify_region else (None,)
+    fields = ("SCRAMID", "HWEIGHT", "FD_SUFF", "HSE_TEMP")
+    if stratify_region:
+        fields += ("REGION",)
+    counts = {g: Counter() for g in groups}
+    for ident, w, food, temp, *region in rows(main, fields):
         if not ident or ident in by_id:
             raise ValueError("empty or duplicate response ID")
         if food not in FOOD or temp not in TEMPERATURE:
             raise ValueError("unexpected response code for an all-respondent item")
+        if stratify_region and region[0] not in REGIONS:
+            raise ValueError("unexpected Census region code")
+        group = REGIONS[region[0]] if stratify_region else None
         pair = (FOOD[food], TEMPERATURE[temp])
-        counts[pair] += 1
-        by_id[ident] = (weight(w), pair)
+        counts[group][pair] += 1
+        by_id[ident] = (weight(w), pair, group)
 
-    totals = [{pair: 0 for pair in PAIRS} for _ in range(1 + n_replicates)]
+    totals = {
+        g: [{pair: 0 for pair in PAIRS} for _ in range(1 + n_replicates)]
+        for g in groups
+    }
     columns = tuple(f"HWEIGHT{i}" for i in range(1 + n_replicates))
     for ident, w, *rep in rows(replicates, ("SCRAMID", *columns)):
         if ident not in by_id:
             raise ValueError("duplicate or unmatched replicate ID")
-        primary, pair = by_id.pop(ident)
+        primary, pair, group = by_id.pop(ident)
         if primary != weight(w):
             raise ValueError("full sample and replicate-file base weights differ")
-        totals[0][pair] += primary
+        totals[group][0][pair] += primary
         for i, s in enumerate(rep, start=1):
-            totals[i][pair] += weight(s)
+            totals[group][i][pair] += weight(s)
     if by_id:
         raise ValueError("missing replicate IDs")
-    return counts, totals
+
+    if stratify_region:
+        return counts, totals
+    return counts[None], totals[None]
 
 
 def measures(cells):
@@ -134,12 +148,16 @@ def summarize(counts, tables):
     }
 
 
-def report(path):
+def source_aggregate(path, *, stratify_region=False):
     if sha256(path.read_bytes()).hexdigest() != SHA:
         raise ValueError("unexpected September 2026 Census CSV ZIP bytes")
     with ZipFile(path) as z, TextIOWrapper(z.open(MAIN), encoding="utf-8-sig", newline="") as m, \
             TextIOWrapper(z.open(REPLICATES), encoding="utf-8-sig", newline="") as r:
-        return summarize(*aggregate(m, r))
+        return aggregate(m, r, stratify_region=stratify_region)
+
+
+def report(path):
+    return summarize(*source_aggregate(path))
 
 
 def main():

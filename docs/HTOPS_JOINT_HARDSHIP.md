@@ -80,3 +80,6 @@ real governance regimes.
 Reproduce with `python3 -m empirical.htops_joint_hardship.assay HTOPS_HPS_2609_CSV.zip`.
 The [receipt](../empirical/htops_joint_hardship/report.json) keeps aggregates
 only, not respondent IDs or rows.
+
+See the [Census-region decomposition](HTOPS_HARDSHIP_REGIONS.md) for a
+check of the conditional independence assumption on the same paired data.

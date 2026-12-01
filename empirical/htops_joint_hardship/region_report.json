@@ -1,0 +1,78 @@
+{
+  "national_decomposition": {
+    "between_region": {
+      "estimate": -3.7674879242600505e-05,
+      "normal_90_interval": [
+        -0.00024921345330456936,
+        0.00017386369481936834
+      ],
+      "replicate_standard_error": 0.00012859487784922118
+    },
+    "pooled_gap": {
+      "estimate": 0.009268290955490399,
+      "normal_90_interval": [
+        0.004096425167602617,
+        0.014440156743378181
+      ],
+      "replicate_standard_error": 0.0031439913604181047
+    },
+    "within_region": {
+      "estimate": 0.009305965834732999,
+      "normal_90_interval": [
+        0.004170228702053434,
+        0.014441702967412564
+      ],
+      "replicate_standard_error": 0.0031220286520848416
+    }
+  },
+  "regions": {
+    "Midwest": {
+      "paired_n": 2041,
+      "paired_point_estimates": {
+        "food": 0.05392236208728092,
+        "gap": 0.004121954149268379,
+        "joint": 0.0086451582879908,
+        "temperature": 0.0838836424005495
+      },
+      "paired_weight_share_of_national": 0.2170413667572357,
+      "released_n": 2223
+    },
+    "Northeast": {
+      "paired_n": 2441,
+      "paired_point_estimates": {
+        "food": 0.05578013015911412,
+        "gap": 0.0064346716334481606,
+        "joint": 0.013405784558095858,
+        "temperature": 0.12497484148499538
+      },
+      "paired_weight_share_of_national": 0.1725402946794856,
+      "released_n": 2698
+    },
+    "South": {
+      "paired_n": 5478,
+      "paired_point_estimates": {
+        "food": 0.06444968012319621,
+        "gap": 0.008315308087758572,
+        "joint": 0.012903561697252462,
+        "temperature": 0.0711912549561673
+      },
+      "paired_weight_share_of_national": 0.38531292565543,
+      "released_n": 6039
+    },
+    "West": {
+      "paired_n": 2818,
+      "paired_point_estimates": {
+        "food": 0.06223246738985655,
+        "gap": 0.018200785990521565,
+        "joint": 0.025348274887365126,
+        "temperature": 0.1148514464655237
+      },
+      "paired_weight_share_of_national": 0.2251054129078487,
+      "released_n": 3084
+    }
+  },
+  "schema": "institutional-lab/htops-hardship-regions/v1",
+  "source_url": "https://www2.census.gov/programs-surveys/demo/datasets/hhp/2026/topical/HTOPS_HPS_2609_CSV.zip",
+  "source_zip_sha256": "eae8f567749b56eeb967ac72073c36030ebab1ff860fe23ecd8d6d7d43b1b0e2",
+  "unit": "complete-case occupied household reports; four released Census regions"
+}

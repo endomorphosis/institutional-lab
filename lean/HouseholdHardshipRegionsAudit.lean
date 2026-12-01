@@ -1,0 +1,4 @@
+import HouseholdHardshipRegions
+
+#print axioms HouseholdHardshipRegions.split_gap
+#print axioms HouseholdHardshipRegions.two_stratum_between
