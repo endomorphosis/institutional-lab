@@ -57,3 +57,6 @@ insufficient. The result does not estimate access, welfare, or durable
 fiscal reserves.
 
 `python -m validation.pooled_claim_moments.assay` reproduces the report.
+
+The [ETA 8401 payment ledger](UI_PAYMENT_LEDGER.md) supplies observed monthly
+account totals and shows what even the reported daily average cannot identify.

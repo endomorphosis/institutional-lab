@@ -129,3 +129,8 @@ aged share of the still-pending docket. The [case-weighted burden replay](../doc
 pooled aged share from the aged count and equally weighted district share. The
 [case-mix replay](../docs/CIVIL_DOCKET_CASE_MIX.md) uses two separate September
 snapshots to measure the sensitivity of aged counts to one case category.
+
+
+The [ETA 8401 payment ledger benchmark](../docs/UI_PAYMENT_LEDGER.md)
+reconciles the Oregon and Washington monthly reported balances and check
+flows, without equating them with daily liquidity or household receipt.
