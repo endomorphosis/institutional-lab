@@ -91,3 +91,6 @@ Reproduce: `python3 -m validation.regime_joint_harm.assay`.
 The [HTOPS paired hardship benchmark](HTOPS_JOINT_HARDSHIP.md) tests the
 independence approximation on household food and temperature reports.
 Its survey endpoints are not this simulation's endpoints.
+
+The [founder-incidence audit](REGIME_FOUNDER_INCIDENCE.md) counts newly
+harmed and no-longer-harmed founders separately in the same matrices.
