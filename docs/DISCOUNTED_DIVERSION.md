@@ -49,3 +49,8 @@ The original paths remain a single constructed mid-tick restart, synthetic prefe
 The [continuation sensitivity check](DIVERSION_TAIL_BOUNDS.md) bounds the
 sign when the zero-terminal assumption is relaxed under stated cash
 constraints. It uses these same frozen receipts, not additional worlds.
+
+
+The [all-prefix classification](DIVERSION_PREFIX_CLOCK.md) gives the exact
+tick-3 threshold and Lean-checked polynomial bounds. The evidence and
+zero-terminal-value premise are unchanged.

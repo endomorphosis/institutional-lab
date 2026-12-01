@@ -1,0 +1,138 @@
+{
+  "audited_exit_on_prefix_classes": {
+    "prefix_1_2_4_5_6_7_below_full_patience": "positive",
+    "prefix_1_to_7_at_full_patience": [
+      "1",
+      "0",
+      "-1",
+      "0",
+      "1",
+      "0",
+      "0"
+    ],
+    "prefix_3_below_at_above_root": [
+      "positive",
+      "tie",
+      "negative"
+    ]
+  },
+  "audited_exit_on_receipt_coefficients": [
+    1,
+    -1,
+    -1,
+    1,
+    1,
+    -1,
+    0
+  ],
+  "coefficient_certificates": {
+    "fourth": [
+      1,
+      -1,
+      -1,
+      1
+    ],
+    "sixth_and_seventh_trimmed": [
+      1,
+      -1,
+      -1,
+      1,
+      1,
+      -1
+    ]
+  },
+  "each_of_three_control_receipt_coefficients": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "illustrative_exact_prefix_values": [
+    {
+      "audited_exit_on": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "discount": "0"
+    },
+    {
+      "audited_exit_on": [
+        "1",
+        "1/2",
+        "1/4",
+        "3/8",
+        "7/16",
+        "13/32",
+        "13/32"
+      ],
+      "discount": "1/2"
+    },
+    {
+      "audited_exit_on": [
+        "1",
+        "381967/1000000",
+        "2210911/1000000000000",
+        "236069055406041937/1000000000000000000",
+        "381966155509846190449921/1000000000000000000000000",
+        "291796933041391736277505974607/1000000000000000000000000000000",
+        "291796933041391736277505974607/1000000000000000000000000000000"
+      ],
+      "discount": "618033/1000000"
+    },
+    {
+      "audited_exit_on": [
+        "1",
+        "190983/500000",
+        "-6289/250000000000",
+        "29508495654407913/125000000000000000",
+        "23872875600546083051521/62500000000000000000000",
+        "9118626801638177605189135143/31250000000000000000000000000",
+        "9118626801638177605189135143/31250000000000000000000000000"
+      ],
+      "discount": "309017/500000"
+    },
+    {
+      "audited_exit_on": [
+        "1",
+        "1/10",
+        "-71/100",
+        "19/1000",
+        "6751/10000",
+        "8461/100000",
+        "8461/100000"
+      ],
+      "discount": "9/10"
+    },
+    {
+      "audited_exit_on": [
+        "1",
+        "0",
+        "-1",
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      "discount": "1"
+    }
+  ],
+  "schema": "institutional-lab/diversion-prefix-clock/v1",
+  "scope": "retrospective realized executive cash, zero terminal value at each prefix",
+  "source_sha256": "316a6bd89fc2d9e9c1ad9fb887ee244cf2315ffb7365754eb5409dfda15a70c7",
+  "third_prefix_root": {
+    "exact_expression": "(sqrt(5)-1)/2",
+    "predicate": "1 - discount - discount^2",
+    "strict_rational_bracket": [
+      "618033/1000000",
+      "309017/500000"
+    ]
+  }
+}

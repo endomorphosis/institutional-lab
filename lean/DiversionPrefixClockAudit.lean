@@ -1,0 +1,6 @@
+import DiversionPrefixClock
+
+#print axioms DiversionPrefixClock.third_prefix_decreasing
+#print axioms DiversionPrefixClock.fourth_prefix_positive
+#print axioms DiversionPrefixClock.add_payment_positive
+#print axioms DiversionPrefixClock.final_prefix_positive
