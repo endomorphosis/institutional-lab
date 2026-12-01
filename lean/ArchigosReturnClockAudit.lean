@@ -1,0 +1,6 @@
+import ArchigosReturnClock
+
+#print axioms ArchigosReturnClock.current_or_future_ineligible
+#print axioms ArchigosReturnClock.append_current_or_future
+#print axioms ArchigosReturnClock.terminal_on_boundary_included
+#print axioms ArchigosReturnClock.retain_at_later_clock

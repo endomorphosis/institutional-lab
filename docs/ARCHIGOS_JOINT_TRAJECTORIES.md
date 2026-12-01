@@ -77,3 +77,6 @@ python3 -m empirical.archigos_joint_trajectories.assay /path/to/Archigos_4.1_sta
 The [year-one landmark benchmark](ARCHIGOS_LANDMARK.md) conditions these
 paths on continued control at the first anniversary and bounds scoring
 when incomplete follow-up also leaves landmark membership unresolved.
+
+The [return-clock benchmark](ARCHIGOS_RETURN_CLOCK.md) tests whether
+a previously held spell improves these path forecasts beyond entry type.
