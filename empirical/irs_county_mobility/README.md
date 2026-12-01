@@ -343,3 +343,9 @@ and native simulation remain unchanged.
 Reproduce with `python -m empirical.irs_county_mobility.exposure_frontier`
 and run `python -m empirical.irs_county_mobility.exposure_frontier_review`
 for an independent receipt and response calculation.
+
+For the same panel and four source CSVs, the
+[year-2 reported AGI boundary benchmark](../../docs/IRS_COUNTY_AGI_BALANCE.md)
+keeps mover counts and reported income separate and compares prior-wave
+income rates conditional on observed later volumes. It does not change
+the original N1 benchmark or its holdout.

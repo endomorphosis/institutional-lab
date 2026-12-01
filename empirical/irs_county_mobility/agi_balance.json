@@ -1,0 +1,527 @@
+{
+  "agi_unit": "nominal thousands of dollars, year-2 return",
+  "conditional_transfer": {
+    "condition": "actual evaluation-wave outside-panel N1 in each direction and county",
+    "evaluation_wave": "2023-2024",
+    "reference_wave": "2022-2023",
+    "rules": {
+      "county_by_direction": {
+        "county": {
+          "41051": {
+            "predicted_directional_agi_kusd": {
+              "incoming": "17518868737/11639",
+              "outgoing": "43086387792/22913"
+            },
+            "predicted_net_agi_kusd": "-100072628140207/266684407",
+            "rates_kusd_per_return": {
+              "incoming": "1620467/23278",
+              "outgoing": "2062734/22913"
+            }
+          },
+          "41067": {
+            "predicted_directional_agi_kusd": {
+              "incoming": "13758675425/13553",
+              "outgoing": "71706051/55"
+            },
+            "predicted_net_agi_kusd": "-215104960828/745415",
+            "rates_kusd_per_return": {
+              "incoming": "1064501/13553",
+              "outgoing": "1406001/14630"
+            }
+          },
+          "53011": {
+            "predicted_directional_agi_kusd": {
+              "incoming": "10247522757/11038",
+              "outgoing": "1612125860/1803"
+            },
+            "predicted_net_agi_kusd": "681638288191/19901514",
+            "rates_kusd_per_return": {
+              "incoming": "957981/11038",
+              "outgoing": "155236/1803"
+            }
+          }
+        },
+        "gross_absolute_error_kusd_per_observed_return": "6478693543305104861341061/2945366467512253485680910",
+        "panel_net_absolute_error_kusd": "27818590540454314176426481/359657550732488797470",
+        "panel_net_agi_kusd": "-226428726935603004087078569/359657550732488797470"
+      },
+      "direction_only": {
+        "county": {
+          "41051": {
+            "predicted_directional_agi_kusd": {
+              "incoming": "78767843278/47869",
+              "outgoing": "91910354088/48361"
+            },
+            "predicted_net_agi_kusd": "-590365071071114/2314992709",
+            "rates_kusd_per_return": {
+              "incoming": "3642949/47869",
+              "outgoing": "4400151/48361"
+            }
+          },
+          "41067": {
+            "predicted_directional_agi_kusd": {
+              "incoming": "47085115825/47869",
+              "outgoing": "59692448466/48361"
+            },
+            "predicted_net_agi_kusd": "-580334529206129/2314992709",
+            "rates_kusd_per_return": {
+              "incoming": "3642949/47869",
+              "outgoing": "4400151/48361"
+            }
+          },
+          "53011": {
+            "predicted_directional_agi_kusd": {
+              "incoming": "38968625453/47869",
+              "outgoing": "45695568135/48361"
+            },
+            "predicted_net_agi_kusd": "-302839455521782/2314992709",
+            "rates_kusd_per_return": {
+              "incoming": "3642949/47869",
+              "outgoing": "4400151/48361"
+            }
+          }
+        },
+        "gross_absolute_error_kusd_per_observed_return": "1051855750970952/208541488204847",
+        "panel_net_absolute_error_kusd": "162964015083710/2314992709",
+        "panel_net_agi_kusd": "-1473539055799025/2314992709"
+      },
+      "pooled": {
+        "county": {
+          "41051": {
+            "predicted_directional_agi_kusd": {
+              "incoming": "17390790820/9623",
+              "outgoing": "16800427280/9623"
+            },
+            "predicted_net_agi_kusd": "590363540/9623",
+            "rates_kusd_per_return": {
+              "incoming": "804310/9623",
+              "outgoing": "804310/9623"
+            }
+          },
+          "41067": {
+            "predicted_directional_agi_kusd": {
+              "incoming": "10395706750/9623",
+              "outgoing": "10911269460/9623"
+            },
+            "predicted_net_agi_kusd": "-515562710/9623",
+            "rates_kusd_per_return": {
+              "incoming": "804310/9623",
+              "outgoing": "804310/9623"
+            }
+          },
+          "53011": {
+            "predicted_directional_agi_kusd": {
+              "incoming": "8603704070/9623",
+              "outgoing": "8352759350/9623"
+            },
+            "predicted_net_agi_kusd": "250944720/9623",
+            "rates_kusd_per_return": {
+              "incoming": "804310/9623",
+              "outgoing": "804310/9623"
+            }
+          }
+        },
+        "gross_absolute_error_kusd_per_observed_return": "8297042009/866868709",
+        "panel_net_absolute_error_kusd": "7128388595/9623",
+        "panel_net_agi_kusd": "325745550/9623"
+      }
+    }
+  },
+  "evidence": "retrospective published domestic county endpoint accounting; not a fitted model",
+  "internal_cell_columns": [
+    "origin",
+    "destination",
+    "n1",
+    "agi_kusd"
+  ],
+  "panel": {
+    "41051": "Multnomah County, OR",
+    "41067": "Washington County, OR",
+    "53011": "Clark County, WA"
+  },
+  "schema": "institutional-lab/irs-county-agi-balance/v1",
+  "waves": {
+    "2022-2023": {
+      "counties": {
+        "41051": {
+          "all_domestic_movers": {
+            "composition_kusd_at_midpoint_count": "-8523173089028/11930171",
+            "incoming": {
+              "agi_kusd": 2032134,
+              "n1": 29535
+            },
+            "mean_incoming_kusd_per_return": "677378/9845",
+            "mean_outgoing_kusd_per_return": "2807922/30295",
+            "net": {
+              "agi_kusd": -775788,
+              "n1": -760
+            },
+            "opposite_net_signs": false,
+            "outgoing": {
+              "agi_kusd": 2807922,
+              "n1": 30295
+            },
+            "volume_kusd_at_midpoint_mean": "-732110410720/11930171"
+          },
+          "outside_panel_only": {
+            "composition_kusd_at_midpoint_count": "-502861170607071/1066737628",
+            "incoming": {
+              "agi_kusd": 1620467,
+              "n1": 23278
+            },
+            "mean_incoming_kusd_per_return": "1620467/23278",
+            "mean_outgoing_kusd_per_return": "2062734/22913",
+            "net": {
+              "agi_kusd": -442267,
+              "n1": 365
+            },
+            "opposite_net_signs": true,
+            "outgoing": {
+              "agi_kusd": 2062734,
+              "n1": 22913
+            },
+            "volume_kusd_at_midpoint_mean": "31078320084395/1066737628"
+          }
+        },
+        "41067": {
+          "all_domestic_movers": {
+            "composition_kusd_at_midpoint_count": "-28695115635404/189135213",
+            "incoming": {
+              "agi_kusd": 1574251,
+              "n1": 18769
+            },
+            "mean_incoming_kusd_per_return": "1574251/18769",
+            "mean_outgoing_kusd_per_return": "923767/10077",
+            "net": {
+              "agi_kusd": -273283,
+              "n1": -1385
+            },
+            "opposite_net_signs": false,
+            "outgoing": {
+              "agi_kusd": 1847534,
+              "n1": 20154
+            },
+            "volume_kusd_at_midpoint_mean": "-22992322778875/189135213"
+          },
+          "outside_panel_only": {
+            "composition_kusd_at_midpoint_count": "-98129878235909/396560780",
+            "incoming": {
+              "agi_kusd": 1064501,
+              "n1": 13553
+            },
+            "mean_incoming_kusd_per_return": "1064501/13553",
+            "mean_outgoing_kusd_per_return": "1406001/14630",
+            "net": {
+              "agi_kusd": -341500,
+              "n1": -1077
+            },
+            "opposite_net_signs": false,
+            "outgoing": {
+              "agi_kusd": 1406001,
+              "n1": 14630
+            },
+            "volume_kusd_at_midpoint_mean": "-37295628134091/396560780"
+          }
+        },
+        "53011": {
+          "all_domestic_movers": {
+            "composition_kusd_at_midpoint_count": "15180511321396/101953505",
+            "incoming": {
+              "agi_kusd": 1387386,
+              "n1": 15130
+            },
+            "mean_incoming_kusd_per_return": "693693/7565",
+            "mean_outgoing_kusd_per_return": "1095517/13477",
+            "net": {
+              "agi_kusd": 291869,
+              "n1": 1653
+            },
+            "opposite_net_signs": false,
+            "outgoing": {
+              "agi_kusd": 1095517,
+              "n1": 13477
+            },
+            "volume_kusd_at_midpoint_mean": "14576556229449/101953505"
+          },
+          "outside_panel_only": {
+            "composition_kusd_at_midpoint_count": "75101450600/9950757",
+            "incoming": {
+              "agi_kusd": 957981,
+              "n1": 11038
+            },
+            "mean_incoming_kusd_per_return": "957981/11038",
+            "mean_outgoing_kusd_per_return": "155236/1803",
+            "net": {
+              "agi_kusd": 26565,
+              "n1": 220
+            },
+            "opposite_net_signs": false,
+            "outgoing": {
+              "agi_kusd": 931416,
+              "n1": 10818
+            },
+            "volume_kusd_at_midpoint_mean": "189240409105/9950757"
+          }
+        }
+      },
+      "internal_cells": [
+        [
+          "41051",
+          "41067",
+          4496,
+          462714
+        ],
+        [
+          "41051",
+          "53011",
+          2886,
+          282474
+        ],
+        [
+          "41067",
+          "41051",
+          4318,
+          294602
+        ],
+        [
+          "41067",
+          "53011",
+          1206,
+          146931
+        ],
+        [
+          "53011",
+          "41051",
+          1939,
+          117065
+        ],
+        [
+          "53011",
+          "41067",
+          720,
+          47036
+        ]
+      ],
+      "panel_boundary": {
+        "composition_kusd_at_midpoint_count": "-1657762467977450/2314992709",
+        "incoming": {
+          "agi_kusd": 3642949,
+          "n1": 47869
+        },
+        "mean_incoming_kusd_per_return": "3642949/47869",
+        "mean_outgoing_kusd_per_return": "4400151/48361",
+        "net": {
+          "agi_kusd": -757202,
+          "n1": -492
+        },
+        "opposite_net_signs": false,
+        "outgoing": {
+          "agi_kusd": 4400151,
+          "n1": 48361
+        },
+        "volume_kusd_at_midpoint_mean": "-95154641262768/2314992709"
+      },
+      "sources": {
+        "inflow": {
+          "sha256": "813ba2ef550c6a598a5121ccf98edcc79f61f1af69eb495bf44cd830b1586745",
+          "url": "https://www.irs.gov/pub/irs-soi/countyinflow2223.csv"
+        },
+        "outflow": {
+          "sha256": "364dba518f0db092515ccde03dda987815f6e54bcc8859640001e9185d4c106e",
+          "url": "https://www.irs.gov/pub/irs-soi/countyoutflow2223.csv"
+        }
+      }
+    },
+    "2023-2024": {
+      "counties": {
+        "41051": {
+          "all_domestic_movers": {
+            "composition_kusd_at_midpoint_count": "-426871391231050/785331981",
+            "incoming": {
+              "agi_kusd": 1976952,
+              "n1": 27763
+            },
+            "mean_incoming_kusd_per_return": "1976952/27763",
+            "mean_outgoing_kusd_per_return": "2562902/28287",
+            "net": {
+              "agi_kusd": -585950,
+              "n1": -524
+            },
+            "opposite_net_signs": false,
+            "outgoing": {
+              "agi_kusd": 2562902,
+              "n1": 28287
+            },
+            "volume_kusd_at_midpoint_mean": "-33293883035900/785331981"
+          },
+          "outside_panel_only": {
+            "composition_kusd_at_midpoint_count": "-90383772345945/225820168",
+            "incoming": {
+              "agi_kusd": 1534037,
+              "n1": 21622
+            },
+            "mean_incoming_kusd_per_return": "1534037/21622",
+            "mean_outgoing_kusd_per_return": "1875297/20888",
+            "net": {
+              "agi_kusd": -341260,
+              "n1": 734
+            },
+            "opposite_net_signs": true,
+            "outgoing": {
+              "agi_kusd": 1875297,
+              "n1": 20888
+            },
+            "volume_kusd_at_midpoint_mean": "13320381814265/225820168"
+          }
+        },
+        "41067": {
+          "all_domestic_movers": {
+            "composition_kusd_at_midpoint_count": "-23181671576965/77417588",
+            "incoming": {
+              "agi_kusd": 1472570,
+              "n1": 18357
+            },
+            "mean_incoming_kusd_per_return": "1472570/18357",
+            "mean_outgoing_kusd_per_return": "1826803/18978",
+            "net": {
+              "agi_kusd": -354233,
+              "n1": -621
+            },
+            "opposite_net_signs": false,
+            "outgoing": {
+              "agi_kusd": 1826803,
+              "n1": 18978
+            },
+            "volume_kusd_at_midpoint_mean": "-4242192873039/77417588"
+          },
+          "outside_panel_only": {
+            "composition_kusd_at_midpoint_count": "-57037741290967/175340550",
+            "incoming": {
+              "agi_kusd": 1002361,
+              "n1": 12925
+            },
+            "mean_incoming_kusd_per_return": "1002361/12925",
+            "mean_outgoing_kusd_per_return": "692620/6783",
+            "net": {
+              "agi_kusd": -382879,
+              "n1": -641
+            },
+            "opposite_net_signs": false,
+            "outgoing": {
+              "agi_kusd": 1385240,
+              "n1": 13566
+            },
+            "volume_kusd_at_midpoint_mean": "-10096473152483/175340550"
+          }
+        },
+        "53011": {
+          "all_domestic_movers": {
+            "composition_kusd_at_midpoint_count": "79341189248/838831",
+            "incoming": {
+              "agi_kusd": 1350441,
+              "n1": 14535
+            },
+            "mean_incoming_kusd_per_return": "150049/1615",
+            "mean_outgoing_kusd_per_return": "1117173/12985",
+            "net": {
+              "agi_kusd": 233268,
+              "n1": 1550
+            },
+            "opposite_net_signs": false,
+            "outgoing": {
+              "agi_kusd": 1117173,
+              "n1": 12985
+            },
+            "volume_kusd_at_midpoint_mean": "116331240460/838831"
+          },
+          "outside_panel_only": {
+            "composition_kusd_at_midpoint_count": "-239601483712/22217669",
+            "incoming": {
+              "agi_kusd": 954799,
+              "n1": 10697
+            },
+            "mean_incoming_kusd_per_return": "954799/10697",
+            "mean_outgoing_kusd_per_return": "187515/2077",
+            "net": {
+              "agi_kusd": 17224,
+              "n1": 312
+            },
+            "opposite_net_signs": false,
+            "outgoing": {
+              "agi_kusd": 937575,
+              "n1": 10385
+            },
+            "volume_kusd_at_midpoint_mean": "622278614568/22217669"
+          }
+        }
+      },
+      "internal_cells": [
+        [
+          "41051",
+          "41067",
+          4697,
+          418819
+        ],
+        [
+          "41051",
+          "53011",
+          2702,
+          268786
+        ],
+        [
+          "41067",
+          "41051",
+          4276,
+          314707
+        ],
+        [
+          "41067",
+          "53011",
+          1136,
+          126856
+        ],
+        [
+          "53011",
+          "41051",
+          1865,
+          128208
+        ],
+        [
+          "53011",
+          "41067",
+          735,
+          51390
+        ]
+      ],
+      "panel_boundary": {
+        "composition_kusd_at_midpoint_count": "-3008555734604735/4057391432",
+        "incoming": {
+          "agi_kusd": 3491197,
+          "n1": 45244
+        },
+        "mean_incoming_kusd_per_return": "3491197/45244",
+        "mean_outgoing_kusd_per_return": "4198112/44839",
+        "net": {
+          "agi_kusd": -706915,
+          "n1": 405
+        },
+        "opposite_net_signs": true,
+        "outgoing": {
+          "agi_kusd": 4198112,
+          "n1": 44839
+        },
+        "volume_kusd_at_midpoint_mean": "140324870452455/4057391432"
+      },
+      "sources": {
+        "inflow": {
+          "sha256": "6b92738f43c96fe8c773486d0afb4dcb744e3e78456d499fc7bc7dea17c10b1b",
+          "url": "https://www.irs.gov/pub/irs-soi/countyinflow2324.csv"
+        },
+        "outflow": {
+          "sha256": "1c9b2addef8c29b1b475dfdba8c7311448c9d52ffba73e4954f8c06f1b0b909e",
+          "url": "https://www.irs.gov/pub/irs-soi/countyoutflow2324.csv"
+        }
+      }
+    }
+  }
+}
