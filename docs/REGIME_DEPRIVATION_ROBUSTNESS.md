@@ -59,3 +59,7 @@ and the short window and repeated seeds limit interpretation.
 Replay the retained analysis:
 
     python3 -m validation.regime_deprivation_robustness.assay
+
+The [joint-harm envelope](REGIME_JOINT_HARM.md) allows nonadditive
+scores and distinguishes an advantage in the change from an advantage
+in the exit-open level.

@@ -1,0 +1,359 @@
+{
+  "comparisons": {
+    "hereditary": {
+      "closed_level": {
+        "any_common_ecology_mix": {
+          "classification": "sign_changes",
+          "lower": "-1/80",
+          "upper": "1/40"
+        },
+        "by_ecology": {
+          "abundant": {
+            "corner_values": {
+              "both": "-1/120",
+              "death": "-1/240",
+              "either": "0",
+              "streak": "-1/240"
+            },
+            "envelope": {
+              "classification": "weakly_lower",
+              "lower": "-1/120",
+              "upper": "0"
+            }
+          },
+          "constrained": {
+            "corner_values": {
+              "both": "1/40",
+              "death": "1/40",
+              "either": "-1/80",
+              "streak": "-1/80"
+            },
+            "envelope": {
+              "classification": "sign_changes",
+              "lower": "-1/80",
+              "upper": "1/40"
+            }
+          },
+          "equal_ecology_mix": {
+            "corner_values": {
+              "both": "1/120",
+              "death": "1/96",
+              "either": "-1/160",
+              "streak": "-1/120"
+            },
+            "envelope": {
+              "classification": "sign_changes",
+              "lower": "-1/120",
+              "upper": "1/96"
+            }
+          }
+        },
+        "leave_one_seed_per_ecology_sign_counts": {
+          "sign_changes": 16
+        }
+      },
+      "exit_change": {
+        "any_common_ecology_mix": {
+          "classification": "sign_changes",
+          "lower": "-1/16",
+          "upper": "7/120"
+        },
+        "by_ecology": {
+          "abundant": {
+            "corner_values": {
+              "both": "1/240",
+              "death": "-1/80",
+              "either": "-1/80",
+              "streak": "1/240"
+            },
+            "envelope": {
+              "classification": "sign_changes",
+              "lower": "-1/80",
+              "upper": "1/240"
+            }
+          },
+          "constrained": {
+            "corner_values": {
+              "both": "-3/80",
+              "death": "-1/16",
+              "either": "1/30",
+              "streak": "7/120"
+            },
+            "envelope": {
+              "classification": "sign_changes",
+              "lower": "-1/16",
+              "upper": "7/120"
+            }
+          },
+          "equal_ecology_mix": {
+            "corner_values": {
+              "both": "-1/60",
+              "death": "-3/80",
+              "either": "1/96",
+              "streak": "1/32"
+            },
+            "envelope": {
+              "classification": "sign_changes",
+              "lower": "-3/80",
+              "upper": "1/32"
+            }
+          }
+        },
+        "leave_one_seed_per_ecology_sign_counts": {
+          "sign_changes": 16
+        }
+      },
+      "open_level": {
+        "any_common_ecology_mix": {
+          "classification": "sign_changes",
+          "lower": "-3/80",
+          "upper": "11/240"
+        },
+        "both_if_independent": {
+          "abundant": "-11/7200",
+          "constrained": "17/3200",
+          "equal_ecology_mix": "109/57600"
+        },
+        "by_ecology": {
+          "abundant": {
+            "corner_values": {
+              "both": "-1/240",
+              "death": "-1/60",
+              "either": "-1/80",
+              "streak": "0"
+            },
+            "envelope": {
+              "classification": "weakly_lower",
+              "lower": "-1/60",
+              "upper": "0"
+            }
+          },
+          "constrained": {
+            "corner_values": {
+              "both": "-1/80",
+              "death": "-3/80",
+              "either": "1/48",
+              "streak": "11/240"
+            },
+            "envelope": {
+              "classification": "sign_changes",
+              "lower": "-3/80",
+              "upper": "11/240"
+            }
+          },
+          "equal_ecology_mix": {
+            "corner_values": {
+              "both": "-1/120",
+              "death": "-13/480",
+              "either": "1/240",
+              "streak": "11/480"
+            },
+            "envelope": {
+              "classification": "sign_changes",
+              "lower": "-13/480",
+              "upper": "11/480"
+            }
+          }
+        },
+        "leave_one_seed_per_ecology_sign_counts": {
+          "sign_changes": 16
+        }
+      }
+    },
+    "resident_vote": {
+      "closed_level": {
+        "any_common_ecology_mix": {
+          "classification": "strictly_higher",
+          "lower": "1/30",
+          "upper": "9/80"
+        },
+        "by_ecology": {
+          "abundant": {
+            "corner_values": {
+              "both": "13/240",
+              "death": "1/30",
+              "either": "1/15",
+              "streak": "7/80"
+            },
+            "envelope": {
+              "classification": "strictly_higher",
+              "lower": "1/30",
+              "upper": "7/80"
+            }
+          },
+          "constrained": {
+            "corner_values": {
+              "both": "9/80",
+              "death": "17/240",
+              "either": "3/80",
+              "streak": "19/240"
+            },
+            "envelope": {
+              "classification": "strictly_higher",
+              "lower": "3/80",
+              "upper": "9/80"
+            }
+          },
+          "equal_ecology_mix": {
+            "corner_values": {
+              "both": "1/12",
+              "death": "5/96",
+              "either": "5/96",
+              "streak": "1/12"
+            },
+            "envelope": {
+              "classification": "strictly_higher",
+              "lower": "5/96",
+              "upper": "1/12"
+            }
+          }
+        },
+        "leave_one_seed_per_ecology_sign_counts": {
+          "strictly_higher": 16
+        }
+      },
+      "exit_change": {
+        "any_common_ecology_mix": {
+          "classification": "strictly_lower",
+          "lower": "-9/80",
+          "upper": "-1/20"
+        },
+        "by_ecology": {
+          "abundant": {
+            "corner_values": {
+              "both": "-1/20",
+              "death": "-1/16",
+              "either": "-5/48",
+              "streak": "-11/120"
+            },
+            "envelope": {
+              "classification": "strictly_lower",
+              "lower": "-5/48",
+              "upper": "-1/20"
+            }
+          },
+          "constrained": {
+            "corner_values": {
+              "both": "-9/80",
+              "death": "-7/80",
+              "either": "-1/16",
+              "streak": "-7/80"
+            },
+            "envelope": {
+              "classification": "strictly_lower",
+              "lower": "-9/80",
+              "upper": "-1/16"
+            }
+          },
+          "equal_ecology_mix": {
+            "corner_values": {
+              "both": "-13/160",
+              "death": "-3/40",
+              "either": "-1/12",
+              "streak": "-43/480"
+            },
+            "envelope": {
+              "classification": "strictly_lower",
+              "lower": "-43/480",
+              "upper": "-3/40"
+            }
+          }
+        },
+        "leave_one_seed_per_ecology_sign_counts": {
+          "strictly_lower": 16
+        }
+      },
+      "open_level": {
+        "any_common_ecology_mix": {
+          "classification": "sign_changes",
+          "lower": "-3/80",
+          "upper": "1/240"
+        },
+        "both_if_independent": {
+          "abundant": "-49/11520",
+          "constrained": "-361/28800",
+          "equal_ecology_mix": "-967/115200"
+        },
+        "by_ecology": {
+          "abundant": {
+            "corner_values": {
+              "both": "1/240",
+              "death": "-7/240",
+              "either": "-3/80",
+              "streak": "-1/240"
+            },
+            "envelope": {
+              "classification": "sign_changes",
+              "lower": "-3/80",
+              "upper": "1/240"
+            }
+          },
+          "constrained": {
+            "corner_values": {
+              "both": "0",
+              "death": "-1/60",
+              "either": "-1/40",
+              "streak": "-1/120"
+            },
+            "envelope": {
+              "classification": "weakly_lower",
+              "lower": "-1/40",
+              "upper": "0"
+            }
+          },
+          "equal_ecology_mix": {
+            "corner_values": {
+              "both": "1/480",
+              "death": "-11/480",
+              "either": "-1/32",
+              "streak": "-1/160"
+            },
+            "envelope": {
+              "classification": "sign_changes",
+              "lower": "-1/32",
+              "upper": "1/480"
+            }
+          }
+        },
+        "leave_one_seed_per_ecology_sign_counts": {
+          "sign_changes": 10,
+          "strictly_lower": 2,
+          "weakly_lower": 4
+        }
+      }
+    }
+  },
+  "contrast": "neo-monarchy origin minus comparator origin; the same score and ecology weights apply to both",
+  "empirical_evidence": false,
+  "matched_pairs": 48,
+  "new_worlds": 0,
+  "parent_report_sha256": "d3ba606b7774e8b199c8c1aea6a1aa9aeaad5214446920a93e78305e0232b533",
+  "schema": "institutional-lab/regime-joint-harm-envelope/v1",
+  "score_by_status_at_corners": {
+    "both": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "death": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "either": [
+      0,
+      1,
+      1,
+      1
+    ],
+    "streak": [
+      0,
+      1,
+      0,
+      1
+    ]
+  },
+  "units": "normalized harm per opening founder (exact fractions)"
+}
