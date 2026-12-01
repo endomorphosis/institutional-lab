@@ -1,0 +1,5 @@
+import PlacementMedianDeadline
+
+#print axioms PlacementMedianDeadline.upper_midpoint_by_deadline
+#print axioms PlacementMedianDeadline.lower_midpoint_by_deadline
+#print axioms PlacementMedianDeadline.upper_middle_rank_count

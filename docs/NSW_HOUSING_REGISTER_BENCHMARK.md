@@ -89,3 +89,6 @@ The [California voucher funnel](CALIFORNIA_VOUCHER_FUNNEL.md) is a separate
 nested-cohort replay: it distinguishes approval after evaluation from
 observed housing after approval, but does not identify success from
 initial waitlist entry.
+
+The [median-to-deadline audit](NSW_PLACEMENT_DEADLINES.md) shows how much
+timeliness remains unidentified even among the households who were housed.
