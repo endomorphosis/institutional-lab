@@ -1,0 +1,78 @@
+{
+  "classification": "synthetic one-shot pricing game",
+  "gain": 4,
+  "high": 12,
+  "low": 5,
+  "scenarios": {
+    "both_at_symmetric_threshold": {
+      "equilibria": "all probabilities in [0,1]",
+      "gap_at_extraction": "0",
+      "gap_at_restraint": "0",
+      "reveal_extraction": "3/7",
+      "reveal_restraint": "3/7"
+    },
+    "both_higher": {
+      "equilibria": [
+        {
+          "buyer_expected_profit": "0",
+          "extraction_probability": "0",
+          "silent_price": "12"
+        }
+      ],
+      "gap_at_extraction": "-27/16",
+      "gap_at_restraint": "-27/16",
+      "reveal_extraction": "3/4",
+      "reveal_restraint": "3/4"
+    },
+    "both_lower": {
+      "equilibria": [
+        {
+          "buyer_expected_profit": "0",
+          "extraction_probability": "1",
+          "silent_price": "5"
+        }
+      ],
+      "gap_at_extraction": "15/16",
+      "gap_at_restraint": "15/16",
+      "reveal_extraction": "1/4",
+      "reveal_restraint": "1/4"
+    },
+    "extraction_more_visible": {
+      "equilibria": [
+        {
+          "buyer_expected_profit": "0",
+          "extraction_probability": "0",
+          "silent_price": "12"
+        },
+        {
+          "buyer_expected_profit": "0",
+          "extraction_probability": "27/32",
+          "silent_price": "15/2"
+        },
+        {
+          "buyer_expected_profit": "0",
+          "extraction_probability": "1",
+          "silent_price": "5"
+        }
+      ],
+      "gap_at_extraction": "15/16",
+      "gap_at_restraint": "-27/16",
+      "reveal_extraction": "3/4",
+      "reveal_restraint": "1/4"
+    },
+    "restraint_more_visible": {
+      "equilibria": [
+        {
+          "buyer_expected_profit": "0",
+          "extraction_probability": "5/32",
+          "silent_price": "19/2"
+        }
+      ],
+      "gap_at_extraction": "-27/16",
+      "gap_at_restraint": "15/16",
+      "reveal_extraction": "1/4",
+      "reveal_restraint": "3/4"
+    }
+  },
+  "sold": "3/4"
+}

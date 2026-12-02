@@ -100,3 +100,6 @@ python3 -m unittest discover -s tests -p test_claim_sale_disclosure.py
 ```
 
 [Exact retained report](../validation/claim_sale_disclosure/report.json).
+
+The [asymmetric disclosure assay](ASYMMETRIC_SALE_DISCLOSURE.md)
+relaxes the common rate and prices silence using action-dependent revelation rates.
