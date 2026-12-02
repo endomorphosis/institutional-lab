@@ -1,0 +1,209 @@
+{
+  "interpretation": [
+    "No FEAR cohort columns assume comparable year-end inventories, a common frame across years, and no other flows or revisions.",
+    "Pre-FY 2025 is the literal older-filing label across the source columns; FY 2023\u201324 splits are year-relative sensitivity only.",
+    "No FEAR and the budget table are different reports; gaps are not linked cases."
+  ],
+  "rates": "Exact rational [numerator, denominator]; null if no denominator.",
+  "rows": [
+    {
+      "cbj": {
+        "closing": 4116,
+        "opening": 3503,
+        "receipts": 4343,
+        "resolutions": 3730,
+        "workload": 7846
+      },
+      "cbj_closing_minus_unresolved_workload": 0,
+      "cbj_resolutions_per_receipt_not_a_probability": [
+        3730,
+        4343
+      ],
+      "cbj_workload_minus_opening_and_receipts": 0,
+      "conditional_no_fear_cohorts": {
+        "current_absent": 1059,
+        "current_absent_bounds_without_split": [
+          228,
+          3752
+        ],
+        "current_not_pending_share": [
+          1059,
+          4343
+        ],
+        "current_not_pending_share_bounds_without_split": [
+          [
+            228,
+            4343
+          ],
+          [
+            3752,
+            4343
+          ]
+        ],
+        "current_pending": 3284,
+        "current_share_of_implied_outflow": [
+          1059,
+          3752
+        ],
+        "pooled_not_pending_share": [
+          3752,
+          7867
+        ],
+        "prior_absent": 2693,
+        "prior_not_pending_share": [
+          2693,
+          3524
+        ],
+        "prior_pending": 831
+      },
+      "no_fear_closing": 4115,
+      "no_fear_earlier_row_scope": "heading_interpretation_only",
+      "no_fear_filed": 4343,
+      "no_fear_implied_outflow": 3752,
+      "no_fear_implied_outflow_minus_cbj_resolutions": 22,
+      "no_fear_minus_cbj_common_margins": {
+        "closing": -1,
+        "filed": 0,
+        "opening": 21
+      },
+      "no_fear_opening_proxy": 3524,
+      "no_fear_reported_mean_days": 326,
+      "year": 2023
+    },
+    {
+      "cbj": {
+        "closing": 5186,
+        "opening": 4116,
+        "receipts": 4232,
+        "resolutions": 3162,
+        "workload": 8348
+      },
+      "cbj_closing_minus_unresolved_workload": 0,
+      "cbj_resolutions_per_receipt_not_a_probability": [
+        1581,
+        2116
+      ],
+      "cbj_workload_minus_opening_and_receipts": 0,
+      "conditional_no_fear_cohorts": {
+        "current_absent": 1017,
+        "current_absent_bounds_without_split": [
+          0,
+          3134
+        ],
+        "current_not_pending_share": [
+          1017,
+          4231
+        ],
+        "current_not_pending_share_bounds_without_split": [
+          [
+            0,
+            1
+          ],
+          [
+            3134,
+            4231
+          ]
+        ],
+        "current_pending": 3214,
+        "current_share_of_implied_outflow": [
+          1017,
+          3134
+        ],
+        "pooled_not_pending_share": [
+          1567,
+          4173
+        ],
+        "prior_absent": 2117,
+        "prior_not_pending_share": [
+          2117,
+          4115
+        ],
+        "prior_pending": 1998
+      },
+      "no_fear_closing": 5212,
+      "no_fear_earlier_row_scope": "heading_interpretation_only",
+      "no_fear_filed": 4231,
+      "no_fear_implied_outflow": 3134,
+      "no_fear_implied_outflow_minus_cbj_resolutions": -28,
+      "no_fear_minus_cbj_common_margins": {
+        "closing": 26,
+        "filed": -1,
+        "opening": -1
+      },
+      "no_fear_opening_proxy": 4115,
+      "no_fear_reported_mean_days": 313,
+      "year": 2024
+    },
+    {
+      "cbj": {
+        "closing": 3680,
+        "opening": 5186,
+        "receipts": 3779,
+        "resolutions": 5292,
+        "workload": 8972
+      },
+      "cbj_closing_minus_unresolved_workload": 0,
+      "cbj_resolutions_per_receipt_not_a_probability": [
+        5292,
+        3779
+      ],
+      "cbj_workload_minus_opening_and_receipts": 7,
+      "conditional_no_fear_cohorts": {
+        "current_absent": 1282,
+        "current_absent_bounds_without_split": [
+          99,
+          3779
+        ],
+        "current_not_pending_share": [
+          1282,
+          3779
+        ],
+        "current_not_pending_share_bounds_without_split": [
+          [
+            99,
+            3779
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "current_pending": 2497,
+        "current_share_of_implied_outflow": [
+          1282,
+          5311
+        ],
+        "pooled_not_pending_share": [
+          5311,
+          8991
+        ],
+        "prior_absent": 4029,
+        "prior_not_pending_share": [
+          4029,
+          5212
+        ],
+        "prior_pending": 1183
+      },
+      "no_fear_closing": 3680,
+      "no_fear_earlier_row_scope": "literal_and_heading_agree",
+      "no_fear_filed": 3779,
+      "no_fear_implied_outflow": 5311,
+      "no_fear_implied_outflow_minus_cbj_resolutions": 19,
+      "no_fear_minus_cbj_common_margins": {
+        "closing": 0,
+        "filed": 0,
+        "opening": 26
+      },
+      "no_fear_opening_proxy": 5212,
+      "no_fear_reported_mean_days": 452,
+      "year": 2025
+    }
+  ],
+  "schema": "institutional-lab/eeoc-appeals-cohort-bridge/v1",
+  "scope": "Administrative margins and conditional end-of-fiscal-year stock accounting. No linked case histories, fixed-duration conclusion, payment, or regime effect.",
+  "source_sha256": "e832931de123d7d62cfab7ab7d4c6471dbd46071f8772e7dc22173e73619f4ae",
+  "sources": {
+    "cbj": "https://www.eeoc.gov/fiscal-year-2027-congressional-budget-justification",
+    "no_fear": "https://www.eeoc.gov/no-fear/equal-employment-opportunity-data-posted-pursuant-no-fear-act-appeals"
+  }
+}
