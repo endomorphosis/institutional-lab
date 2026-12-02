@@ -1,0 +1,6 @@
+import FounderJointTransition
+
+#print axioms FounderJointTransition.cover_bound
+#print axioms FounderJointTransition.complement_count
+#print axioms FounderJointTransition.lower_of_complement_cover
+#print axioms FounderJointTransition.saturated_completion
