@@ -1,0 +1,5 @@
+import ClaimSaleDisclosure
+
+#print axioms ClaimSaleDisclosure.pooled_quote_cancels
+#print axioms ClaimSaleDisclosure.sale_conserves_value
+#print axioms ClaimSaleDisclosure.weak_restraint_iff

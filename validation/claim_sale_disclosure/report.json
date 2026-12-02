@@ -1,0 +1,210 @@
+{
+  "comparisons": {
+    "sale_0_reveal_0": {
+      "equilibrium_examples": {
+        "0": {
+          "buyer_expected_net": "0",
+          "buyer_net": {
+            "extract": "0",
+            "restrain": "0"
+          },
+          "extraction_advantage": "-3",
+          "seller_total": {
+            "extract": "9",
+            "restrain": "12"
+          },
+          "silent_quote_per_unit": null
+        }
+      },
+      "extraction_belief_interval": [
+        0,
+        0
+      ]
+    },
+    "sale_1_reveal_0": {
+      "equilibrium_examples": {
+        "1": {
+          "buyer_expected_net": "0",
+          "buyer_net": {
+            "extract": "0",
+            "restrain": "7"
+          },
+          "extraction_advantage": "4",
+          "seller_total": {
+            "extract": "9",
+            "restrain": "5"
+          },
+          "silent_quote_per_unit": "5"
+        }
+      },
+      "extraction_belief_interval": [
+        1,
+        1
+      ]
+    },
+    "sale_1_reveal_1": {
+      "equilibrium_examples": {
+        "0": {
+          "buyer_expected_net": "0",
+          "buyer_net": {
+            "extract": "0",
+            "restrain": "0"
+          },
+          "extraction_advantage": "-3",
+          "seller_total": {
+            "extract": "9",
+            "restrain": "12"
+          },
+          "silent_quote_per_unit": null
+        }
+      },
+      "extraction_belief_interval": [
+        0,
+        0
+      ]
+    },
+    "sale_1_reveal_4/7": {
+      "equilibrium_examples": {
+        "0": {
+          "buyer_expected_net": "0",
+          "buyer_net": {
+            "extract": "-3",
+            "restrain": "0"
+          },
+          "extraction_advantage": "0",
+          "seller_total": {
+            "extract": "12",
+            "restrain": "12"
+          },
+          "silent_quote_per_unit": "12"
+        },
+        "1": {
+          "buyer_expected_net": "0",
+          "buyer_net": {
+            "extract": "0",
+            "restrain": "3"
+          },
+          "extraction_advantage": "0",
+          "seller_total": {
+            "extract": "9",
+            "restrain": "9"
+          },
+          "silent_quote_per_unit": "5"
+        },
+        "1/2": {
+          "buyer_expected_net": "0",
+          "buyer_net": {
+            "extract": "-3/2",
+            "restrain": "3/2"
+          },
+          "extraction_advantage": "0",
+          "seller_total": {
+            "extract": "21/2",
+            "restrain": "21/2"
+          },
+          "silent_quote_per_unit": "17/2"
+        }
+      },
+      "extraction_belief_interval": [
+        0,
+        1
+      ]
+    },
+    "sale_3/4_reveal_0": {
+      "equilibrium_examples": {
+        "1": {
+          "buyer_expected_net": "0",
+          "buyer_net": {
+            "extract": "0",
+            "restrain": "21/4"
+          },
+          "extraction_advantage": "9/4",
+          "seller_total": {
+            "extract": "9",
+            "restrain": "27/4"
+          },
+          "silent_quote_per_unit": "5"
+        }
+      },
+      "extraction_belief_interval": [
+        1,
+        1
+      ]
+    },
+    "sale_3/4_reveal_1": {
+      "equilibrium_examples": {
+        "0": {
+          "buyer_expected_net": "0",
+          "buyer_net": {
+            "extract": "0",
+            "restrain": "0"
+          },
+          "extraction_advantage": "-3",
+          "seller_total": {
+            "extract": "9",
+            "restrain": "12"
+          },
+          "silent_quote_per_unit": null
+        }
+      },
+      "extraction_belief_interval": [
+        0,
+        0
+      ]
+    },
+    "sale_3/4_reveal_3/7": {
+      "equilibrium_examples": {
+        "0": {
+          "buyer_expected_net": "0",
+          "buyer_net": {
+            "extract": "-3",
+            "restrain": "0"
+          },
+          "extraction_advantage": "0",
+          "seller_total": {
+            "extract": "12",
+            "restrain": "12"
+          },
+          "silent_quote_per_unit": "12"
+        },
+        "1": {
+          "buyer_expected_net": "0",
+          "buyer_net": {
+            "extract": "0",
+            "restrain": "3"
+          },
+          "extraction_advantage": "0",
+          "seller_total": {
+            "extract": "9",
+            "restrain": "9"
+          },
+          "silent_quote_per_unit": "5"
+        },
+        "1/2": {
+          "buyer_expected_net": "0",
+          "buyer_net": {
+            "extract": "-3/2",
+            "restrain": "3/2"
+          },
+          "extraction_advantage": "0",
+          "seller_total": {
+            "extract": "21/2",
+            "restrain": "21/2"
+          },
+          "silent_quote_per_unit": "17/2"
+        }
+      },
+      "extraction_belief_interval": [
+        0,
+        1
+      ]
+    }
+  },
+  "fixture": {
+    "extraction_dividend": 5,
+    "private_gain": 4,
+    "restraint_dividend": 12
+  },
+  "schema": "institutional-lab/claim-sale-disclosure/v1",
+  "scope": "synthetic single decision with committed sale and one subsequent dividend"
+}

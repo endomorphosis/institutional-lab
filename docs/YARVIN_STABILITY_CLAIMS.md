@@ -47,6 +47,11 @@ Owner value under strategy sigma is
 
 or the corresponding Bellman value when bounded rewards make it well-defined. Expropriation, conquest and claim cancellation belong in transitions; they must not be silently omitted. Transferable sale value already capitalizes future flows: do not add it again to the same infinite dividend stream. A controller with fraction alpha of the residual claim has that exposure, not an assumed claim on all social benefits.
 
+The [claim sale disclosure assay](CLAIM_SALE_DISCLOSURE.md) separates pricing
+a future dividend from exposing the seller to the consequences of a hidden
+action. An accurately priced pooled purchase does not necessarily discipline
+the incumbent as if the asset were retained.
+
 An informed resident i can move from j to k only if admission and capacity permit, portable resources cover the moving requirement, and departure is enforceably possible. Conditional on those constraints, a simple decision rule is
 
 `U_i(k) - moving_cost_i(j,k) > U_i(j)`.
