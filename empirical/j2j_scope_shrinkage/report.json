@@ -1,0 +1,225 @@
+{
+  "by_destination": {
+    "Oregon": {
+      "partner_state": {
+        "common_weight_across_quarters": {
+          "any_common_positive_weight": false,
+          "strict_cap_before_unit_interval_clipping": null
+        },
+        "fit": {
+          "brief_nonemployment": {
+            "pooled": "3053/5832",
+            "separate_scope": "557/1117"
+          },
+          "continuous": {
+            "pooled": "436/729",
+            "separate_scope": "4261/6794"
+          }
+        },
+        "score_windows": {
+          "Q3": {
+            "break_even_cutoff_before_clipping": "-2273595558654968094478/1133883778976933765821",
+            "curvature": "1133883778976933765821/1454172074104445925583968",
+            "full_scope_minus_pooled_brier": "3407479337631901860299/1454172074104445925583968",
+            "retrospective_minimizing_scope_weight": "0",
+            "retrospective_minimum_delta": "0",
+            "slope": "299594955506711/191618344864359216",
+            "strict_improvement_positive_weight_possible": false,
+            "switch_events": 5939
+          },
+          "Q3-Q4": {
+            "break_even_cutoff_before_clipping": "-5278043755405783120994/4162138260811706407127",
+            "curvature": "4162138260811706407127/5370569165416217701929408",
+            "full_scope_minus_pooled_brier": "9440182016217489528121/5370569165416217701929408",
+            "retrospective_minimizing_scope_weight": "0",
+            "retrospective_minimum_delta": "0",
+            "slope": "8803739416207/8958071141531424",
+            "strict_improvement_positive_weight_possible": false,
+            "switch_events": 10967
+          },
+          "Q4": {
+            "break_even_cutoff_before_clipping": "-27068616225772108594/70161877883623662055",
+            "curvature": "70161877883623662055/91193519155826883361536",
+            "full_scope_minus_pooled_brier": "97230494109395770649/91193519155826883361536",
+            "retrospective_minimizing_scope_weight": "0",
+            "retrospective_minimum_delta": "0",
+            "slope": "3566870476553/12016701127861632",
+            "strict_improvement_positive_weight_possible": false,
+            "switch_events": 5028
+          }
+        }
+      },
+      "same_state": {
+        "common_weight_across_quarters": {
+          "any_common_positive_weight": true,
+          "strict_cap_before_unit_interval_clipping": "43781458097044093492352/2825720945758546318819"
+        },
+        "fit": {
+          "brief_nonemployment": {
+            "pooled": "3053/5832",
+            "separate_scope": "782/1489"
+          },
+          "continuous": {
+            "pooled": "436/729",
+            "separate_scope": "55907/93808"
+          }
+        },
+        "score_windows": {
+          "Q3": {
+            "break_even_cutoff_before_clipping": "45400642426306020666956/1590902146655861573095",
+            "curvature": "1590902146655861573095/405773793638888607847145088",
+            "full_scope_minus_pooled_brier": "-43809740279650159093861/405773793638888607847145088",
+            "retrospective_minimizing_scope_weight": "1",
+            "retrospective_minimum_delta": "-43809740279650159093861/405773793638888607847145088",
+            "slope": "-1300131902136677/11620087865877100896",
+            "strict_improvement_positive_weight_possible": true,
+            "switch_events": 78269
+          },
+          "Q3-Q4": {
+            "break_even_cutoff_before_clipping": "44860914316552044942088/2002508413023423155003",
+            "curvature": "2002508413023423155003/511384162370031203644385280",
+            "full_scope_minus_pooled_brier": "-8571681180705724357417/102276832474006240728877056",
+            "retrospective_minimizing_scope_weight": "1",
+            "retrospective_minimum_delta": "-8571681180705724357417/102276832474006240728877056",
+            "slope": "-642337891546823/7322218675913306880",
+            "strict_improvement_positive_weight_possible": true,
+            "switch_events": 147960
+          },
+          "Q4": {
+            "break_even_cutoff_before_clipping": "43781458097044093492352/2825720945758546318819",
+            "curvature": "2825720945758546318819/722604899832316395238865664",
+            "full_scope_minus_pooled_brier": "-40955737151285547173533/722604899832316395238865664",
+            "retrospective_minimizing_scope_weight": "1",
+            "retrospective_minimum_delta": "-40955737151285547173533/722604899832316395238865664",
+            "slope": "-3013854675499/49743116162802018",
+            "strict_improvement_positive_weight_possible": true,
+            "switch_events": 69691
+          }
+        }
+      }
+    },
+    "Washington": {
+      "partner_state": {
+        "common_weight_across_quarters": {
+          "any_common_positive_weight": true,
+          "strict_cap_before_unit_interval_clipping": "65923108843325269882935432012994/492823219223319186584199142784397"
+        },
+        "fit": {
+          "brief_nonemployment": {
+            "pooled": "44596/83815",
+            "separate_scope": "497/913"
+          },
+          "continuous": {
+            "pooled": "106511/175162",
+            "separate_scope": "4754/7381"
+          }
+        },
+        "score_windows": {
+          "Q3": {
+            "break_even_cutoff_before_clipping": "65923108843325269882935432012994/492823219223319186584199142784397",
+            "curvature": "492823219223319186584199142784397/512698585916925024762290586414201800",
+            "full_scope_minus_pooled_brier": "426900110379993916701263710771403/512698585916925024762290586414201800",
+            "retrospective_minimizing_scope_weight": "32961554421662634941467716006497/492823219223319186584199142784397",
+            "retrospective_minimum_delta": "-2894868049918793460549392638943019767075937894282721/673234999374046143499482420045299612368398804473296847400",
+            "slope": "-53803978012028008973655439/418445427217819951880920718300",
+            "strict_improvement_positive_weight_possible": true,
+            "switch_events": 6338
+          },
+          "Q3-Q4": {
+            "break_even_cutoff_before_clipping": "77023874598113727617156689259603/219260839062798735778605875750964",
+            "curvature": "54815209765699683944651468937741/58505719827140426658145576936584325",
+            "full_scope_minus_pooled_brier": "142236964464685008161449186491361/234022879308561706632582307746337300",
+            "retrospective_minimizing_scope_weight": "77023874598113727617156689259603/438521678125597471557211751501928",
+            "retrospective_minimum_delta": "-15807534110791495741475823380770824011117365805178121/546880938140396875030885397952344609690532814051161307200",
+            "slope": "-1514795378452817365225967/4602427206869078538672849700",
+            "strict_improvement_positive_weight_possible": true,
+            "switch_events": 11572
+          },
+          "Q4": {
+            "break_even_cutoff_before_clipping": "242172389549129640585691325025418/384220137027875756530224360219459",
+            "curvature": "384220137027875756530224360219459/423392931317321801768038644571147400",
+            "full_scope_minus_pooled_brier": "142047747478746115944533035194041/423392931317321801768038644571147400",
+            "retrospective_minimizing_scope_weight": "121086194774564820292845662512709/384220137027875756530224360219459",
+            "retrospective_minimum_delta": "-39066334771065761815095854521863489855542187564936889/433448126569310343930707178290105284759401283375382645400",
+            "slope": "-197652054811139673653855083/345557489122447085538772331900",
+            "strict_improvement_positive_weight_possible": true,
+            "switch_events": 5234
+          }
+        }
+      },
+      "same_state": {
+        "common_weight_across_quarters": {
+          "any_common_positive_weight": true,
+          "strict_cap_before_unit_interval_clipping": "1668554392998484604771603894017019038806/150664656144614575271574305304248899453"
+        },
+        "fit": {
+          "brief_nonemployment": {
+            "pooled": "44596/83815",
+            "separate_scope": "42608/80163"
+          },
+          "continuous": {
+            "pooled": "106511/175162",
+            "separate_scope": "33919/55927"
+          }
+        },
+        "score_windows": {
+          "Q3": {
+            "break_even_cutoff_before_clipping": "3088040361426210447217760570229175194546/221294951867923386873648035629369377227",
+            "curvature": "221294951867923386873648035629369377227/116343641139949634375254806227099165478601680",
+            "full_scope_minus_pooled_brier": "-2866745409558287060344112534599805817319/116343641139949634375254806227099165478601680",
+            "retrospective_minimizing_scope_weight": "1",
+            "retrospective_minimum_delta": "-2866745409558287060344112534599805817319/116343641139949634375254806227099165478601680",
+            "slope": "-344395514781860012776598851973/12975292901768758851559163233776840",
+            "strict_improvement_positive_weight_possible": true,
+            "switch_events": 134276
+          },
+          "Q3-Q4": {
+            "break_even_cutoff_before_clipping": "25451528165121959864718426215247990205566/2010462696207304385997686009972340282853",
+            "curvature": "2010462696207304385997686009972340282853/1084143102700082518572683875134995794552064100",
+            "full_scope_minus_pooled_brier": "-23441065468914655478720740205275649922713/1084143102700082518572683875134995794552064100",
+            "retrospective_minimizing_scope_weight": "1",
+            "retrospective_minimum_delta": "-23441065468914655478720740205275649922713/1084143102700082518572683875134995794552064100",
+            "slope": "-2838496625207286097582062146483/120909696199422463204289263907527050",
+            "strict_improvement_positive_weight_possible": true,
+            "switch_events": 250249
+          },
+          "Q4": {
+            "break_even_cutoff_before_clipping": "1668554392998484604771603894017019038806/150664656144614575271574305304248899453",
+            "curvature": "150664656144614575271574305304248899453/83737482833389057782734973999916661193175950",
+            "full_scope_minus_pooled_brier": "-1517889736853870029500029588712770139353/83737482833389057782734973999916661193175950",
+            "retrospective_minimizing_scope_weight": "1",
+            "retrospective_minimum_delta": "-1517889736853870029500029588712770139353/83737482833389057782734973999916661193175950",
+            "slope": "-558259525648993016849533943309/28016615845289334473246723869321425",
+            "strict_improvement_positive_weight_possible": true,
+            "switch_events": 115973
+          }
+        }
+      }
+    }
+  },
+  "common_weight_across_destinations_and_quarters": {
+    "partner_state": {
+      "any_common_positive_weight": false,
+      "strict_cap_before_unit_interval_clipping": null
+    },
+    "same_state": {
+      "any_common_positive_weight": true,
+      "strict_cap_before_unit_interval_clipping": "1668554392998484604771603894017019038806/150664656144614575271574305304248899453"
+    }
+  },
+  "fit_quarters": [
+    1,
+    2
+  ],
+  "hindsight": "cutoffs and optima use scored observations, not forward validation of a selected weight",
+  "orientation": "score minus pooled anchor; negative improves",
+  "schema": "institutional-lab/j2j-scope-shrinkage/v1",
+  "score_quarters": [
+    3,
+    4
+  ],
+  "source_aggregate_sha256": "766934069e2b7206ee54c18793f8e16219b5ed255597e1580ce4e6eb3a92e841",
+  "source_release": "R2026Q3",
+  "weight": "one common scope-specific weight across classes per evaluated group",
+  "year": 2024
+}

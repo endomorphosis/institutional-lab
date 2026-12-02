@@ -1,0 +1,5 @@
+import J2JScopeShrinkage
+
+#print axioms J2JScopeShrinkage.square_difference
+#print axioms J2JScopeShrinkage.improvement_iff
+#print axioms J2JScopeShrinkage.nonnegative_slope_no_gain
