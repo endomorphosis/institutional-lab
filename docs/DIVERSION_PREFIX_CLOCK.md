@@ -55,3 +55,6 @@ no out-of-sample expectation, welfare claim, empirical estimate or verdict
 on neomonarchy follows.
 
 `python -m validation.diversion_prefix_clock.assay` reproduces the report.
+
+The [cutoff-moment sensitivity](DIVERSION_CUTOFF_MOMENTS.md) shows that
+matching mean and variance of follow-up still need not fix the sign.
