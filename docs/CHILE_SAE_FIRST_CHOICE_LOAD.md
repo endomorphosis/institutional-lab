@@ -90,3 +90,6 @@ python3 -m unittest discover -s empirical/tests -p test_chile_sae_first_choice.p
 The full test suite checks the retained aggregate and bounded fixtures without
 downloading student-level data. A separate raw-data oracle checks the joins
 and observed counts.
+
+For the separately observed post-response stage, see the
+[paired wait-list replay](CHILE_SAE_WAITLIST_TRANSITIONS.md).
