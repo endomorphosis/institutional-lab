@@ -1,0 +1,180 @@
+{
+  "classification": "synthetic static payoff replay",
+  "destination_order": [
+    "A",
+    "B",
+    "C"
+  ],
+  "disclosed_stake_multiset": [
+    "0",
+    "1/4",
+    "1/2"
+  ],
+  "known_half_stake_at": {
+    "A": {
+      "alignments": [
+        {
+          "margin": "-3/2",
+          "stakes_by_destination": [
+            "1/2",
+            "0",
+            "1/4"
+          ]
+        },
+        {
+          "margin": "-7/2",
+          "stakes_by_destination": [
+            "1/2",
+            "1/4",
+            "0"
+          ]
+        }
+      ],
+      "alignments_by_sign": {
+        "extraction": 0,
+        "restraint": 2,
+        "tie": 0
+      },
+      "attained_margins": [
+        "-7/2",
+        "-3/2"
+      ],
+      "max": "-3/2",
+      "min": "-7/2"
+    },
+    "B": {
+      "alignments": [
+        {
+          "margin": "5/2",
+          "stakes_by_destination": [
+            "0",
+            "1/2",
+            "1/4"
+          ]
+        },
+        {
+          "margin": "-3/2",
+          "stakes_by_destination": [
+            "1/4",
+            "1/2",
+            "0"
+          ]
+        }
+      ],
+      "alignments_by_sign": {
+        "extraction": 1,
+        "restraint": 1,
+        "tie": 0
+      },
+      "attained_margins": [
+        "-3/2",
+        "5/2"
+      ],
+      "max": "5/2",
+      "min": "-3/2"
+    },
+    "C": {
+      "alignments": [
+        {
+          "margin": "9/2",
+          "stakes_by_destination": [
+            "0",
+            "1/4",
+            "1/2"
+          ]
+        },
+        {
+          "margin": "5/2",
+          "stakes_by_destination": [
+            "1/4",
+            "0",
+            "1/2"
+          ]
+        }
+      ],
+      "alignments_by_sign": {
+        "extraction": 2,
+        "restraint": 0,
+        "tie": 0
+      },
+      "attained_margins": [
+        "5/2",
+        "9/2"
+      ],
+      "max": "9/2",
+      "min": "5/2"
+    }
+  },
+  "local_extraction_advantage": -1,
+  "mean_if_alignments_equiprobable": "1/2",
+  "signed_receipt_deltas": [
+    -6,
+    2,
+    10
+  ],
+  "unlinked": {
+    "alignments": [
+      {
+        "margin": "9/2",
+        "stakes_by_destination": [
+          "0",
+          "1/4",
+          "1/2"
+        ]
+      },
+      {
+        "margin": "5/2",
+        "stakes_by_destination": [
+          "0",
+          "1/2",
+          "1/4"
+        ]
+      },
+      {
+        "margin": "5/2",
+        "stakes_by_destination": [
+          "1/4",
+          "0",
+          "1/2"
+        ]
+      },
+      {
+        "margin": "-3/2",
+        "stakes_by_destination": [
+          "1/4",
+          "1/2",
+          "0"
+        ]
+      },
+      {
+        "margin": "-3/2",
+        "stakes_by_destination": [
+          "1/2",
+          "0",
+          "1/4"
+        ]
+      },
+      {
+        "margin": "-7/2",
+        "stakes_by_destination": [
+          "1/2",
+          "1/4",
+          "0"
+        ]
+      }
+    ],
+    "alignments_by_sign": {
+      "extraction": 3,
+      "restraint": 3,
+      "tie": 0
+    },
+    "attained_margins": [
+      "-7/2",
+      "-3/2",
+      "5/2",
+      "9/2"
+    ],
+    "max": "9/2",
+    "min": "-7/2"
+  }
+}

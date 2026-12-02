@@ -1,0 +1,5 @@
+import OwnershipAlignment
+#print axioms OwnershipAlignment.swap_delta
+#print axioms OwnershipAlignment.sorted_pair
+#print axioms OwnershipAlignment.sharp_sorted_bounds
+#print axioms OwnershipAlignment.fixed_pair_bounds

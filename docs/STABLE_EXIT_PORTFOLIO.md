@@ -82,3 +82,6 @@ python3 -m unittest discover -s tests -p test_stable_exit_portfolio.py
 ```
 
 [Exact retained report](../validation/stable_exit_portfolio/report.json).
+
+The [ownership alignment assay](OWNERSHIP_ALIGNMENT.md) holds routing
+and receipts fixed and instead varies which disclosed stakes link to them.
