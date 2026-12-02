@@ -92,3 +92,6 @@ using the four linked county CSVs:
 python -m empirical.irs_county_mobility.agi_balance \
   countyoutflow2223.csv countyinflow2223.csv countyoutflow2324.csv countyinflow2324.csv
 ```
+
+The [county volume bridge](IRS_COUNTY_VOLUME_BRIDGE.md) separates the
+frozen-count forecast from diagnostics using observed counts.
