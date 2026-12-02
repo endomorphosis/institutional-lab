@@ -1,0 +1,442 @@
+{
+  "cases": {
+    "costly_arrival": {
+      "capacities": {
+        "A": 1,
+        "B": 1
+      },
+      "gain_before_exit": 10,
+      "has_opposite_strict_signs": false,
+      "maximum_feasible_count": 2,
+      "owner_destination_shares": {
+        "A": "1/2",
+        "B": "0"
+      },
+      "priorities": {
+        "A": [
+          "restricted",
+          "flexible"
+        ],
+        "B": [
+          "flexible",
+          "restricted"
+        ]
+      },
+      "receipts_by_eligible_route": {
+        "flexible": {
+          "A": 0,
+          "B": 0
+        },
+        "restricted": {
+          "A": -4,
+          "B": 0
+        }
+      },
+      "residents": [
+        {
+          "destinations": [
+            "A",
+            "B"
+          ],
+          "id": "flexible",
+          "loss": 4
+        },
+        {
+          "destinations": [
+            "B",
+            "A"
+          ],
+          "id": "restricted",
+          "loss": 7
+        }
+      ],
+      "stable_margin_range": [
+        "-3",
+        "-1"
+      ],
+      "stable_routings": [
+        {
+          "assignment": {
+            "flexible": "A",
+            "restricted": "B"
+          },
+          "cross_receipt_share_value": "0",
+          "departing_ids": [
+            "flexible",
+            "restricted"
+          ],
+          "destination_receipts": {
+            "A": 0,
+            "B": 0
+          },
+          "destination_receipts_origin_owner": {
+            "A": "0",
+            "B": "0"
+          },
+          "destination_receipts_other_owners": {
+            "A": "0",
+            "B": "0"
+          },
+          "origin_loss": 11,
+          "origin_only_extraction_advantage": -1,
+          "portfolio_extraction_advantage": "-1"
+        },
+        {
+          "assignment": {
+            "flexible": "B",
+            "restricted": "A"
+          },
+          "cross_receipt_share_value": "-2",
+          "departing_ids": [
+            "flexible",
+            "restricted"
+          ],
+          "destination_receipts": {
+            "A": -4,
+            "B": 0
+          },
+          "destination_receipts_origin_owner": {
+            "A": "-2",
+            "B": "0"
+          },
+          "destination_receipts_other_owners": {
+            "A": "-2",
+            "B": "0"
+          },
+          "origin_loss": 11,
+          "origin_only_extraction_advantage": -1,
+          "portfolio_extraction_advantage": "-3"
+        }
+      ]
+    },
+    "exact_tie_on_one_route": {
+      "capacities": {
+        "A": 1,
+        "B": 1
+      },
+      "gain_before_exit": 10,
+      "has_opposite_strict_signs": false,
+      "maximum_feasible_count": 2,
+      "owner_destination_shares": {
+        "A": "1/4",
+        "B": "0"
+      },
+      "priorities": {
+        "A": [
+          "restricted",
+          "flexible"
+        ],
+        "B": [
+          "flexible",
+          "restricted"
+        ]
+      },
+      "receipts_by_eligible_route": {
+        "flexible": {
+          "A": 0,
+          "B": 0
+        },
+        "restricted": {
+          "A": 4,
+          "B": 0
+        }
+      },
+      "residents": [
+        {
+          "destinations": [
+            "A",
+            "B"
+          ],
+          "id": "flexible",
+          "loss": 4
+        },
+        {
+          "destinations": [
+            "B",
+            "A"
+          ],
+          "id": "restricted",
+          "loss": 7
+        }
+      ],
+      "stable_margin_range": [
+        "-1",
+        "0"
+      ],
+      "stable_routings": [
+        {
+          "assignment": {
+            "flexible": "A",
+            "restricted": "B"
+          },
+          "cross_receipt_share_value": "0",
+          "departing_ids": [
+            "flexible",
+            "restricted"
+          ],
+          "destination_receipts": {
+            "A": 0,
+            "B": 0
+          },
+          "destination_receipts_origin_owner": {
+            "A": "0",
+            "B": "0"
+          },
+          "destination_receipts_other_owners": {
+            "A": "0",
+            "B": "0"
+          },
+          "origin_loss": 11,
+          "origin_only_extraction_advantage": -1,
+          "portfolio_extraction_advantage": "-1"
+        },
+        {
+          "assignment": {
+            "flexible": "B",
+            "restricted": "A"
+          },
+          "cross_receipt_share_value": "1",
+          "departing_ids": [
+            "flexible",
+            "restricted"
+          ],
+          "destination_receipts": {
+            "A": 4,
+            "B": 0
+          },
+          "destination_receipts_origin_owner": {
+            "A": "1",
+            "B": "0"
+          },
+          "destination_receipts_other_owners": {
+            "A": "3",
+            "B": "0"
+          },
+          "origin_loss": 11,
+          "origin_only_extraction_advantage": -1,
+          "portfolio_extraction_advantage": "0"
+        }
+      ]
+    },
+    "no_cross_ownership": {
+      "capacities": {
+        "A": 1,
+        "B": 1
+      },
+      "gain_before_exit": 10,
+      "has_opposite_strict_signs": false,
+      "maximum_feasible_count": 2,
+      "owner_destination_shares": {
+        "A": "0",
+        "B": "0"
+      },
+      "priorities": {
+        "A": [
+          "restricted",
+          "flexible"
+        ],
+        "B": [
+          "flexible",
+          "restricted"
+        ]
+      },
+      "receipts_by_eligible_route": {
+        "flexible": {
+          "A": 0,
+          "B": 0
+        },
+        "restricted": {
+          "A": 4,
+          "B": 0
+        }
+      },
+      "residents": [
+        {
+          "destinations": [
+            "A",
+            "B"
+          ],
+          "id": "flexible",
+          "loss": 4
+        },
+        {
+          "destinations": [
+            "B",
+            "A"
+          ],
+          "id": "restricted",
+          "loss": 7
+        }
+      ],
+      "stable_margin_range": [
+        "-1",
+        "-1"
+      ],
+      "stable_routings": [
+        {
+          "assignment": {
+            "flexible": "A",
+            "restricted": "B"
+          },
+          "cross_receipt_share_value": "0",
+          "departing_ids": [
+            "flexible",
+            "restricted"
+          ],
+          "destination_receipts": {
+            "A": 0,
+            "B": 0
+          },
+          "destination_receipts_origin_owner": {
+            "A": "0",
+            "B": "0"
+          },
+          "destination_receipts_other_owners": {
+            "A": "0",
+            "B": "0"
+          },
+          "origin_loss": 11,
+          "origin_only_extraction_advantage": -1,
+          "portfolio_extraction_advantage": "-1"
+        },
+        {
+          "assignment": {
+            "flexible": "B",
+            "restricted": "A"
+          },
+          "cross_receipt_share_value": "0",
+          "departing_ids": [
+            "flexible",
+            "restricted"
+          ],
+          "destination_receipts": {
+            "A": 4,
+            "B": 0
+          },
+          "destination_receipts_origin_owner": {
+            "A": "0",
+            "B": "0"
+          },
+          "destination_receipts_other_owners": {
+            "A": "4",
+            "B": "0"
+          },
+          "origin_loss": 11,
+          "origin_only_extraction_advantage": -1,
+          "portfolio_extraction_advantage": "-1"
+        }
+      ]
+    },
+    "opposite_strict_choices": {
+      "capacities": {
+        "A": 1,
+        "B": 1
+      },
+      "gain_before_exit": 10,
+      "has_opposite_strict_signs": true,
+      "maximum_feasible_count": 2,
+      "owner_destination_shares": {
+        "A": "1/2",
+        "B": "0"
+      },
+      "priorities": {
+        "A": [
+          "restricted",
+          "flexible"
+        ],
+        "B": [
+          "flexible",
+          "restricted"
+        ]
+      },
+      "receipts_by_eligible_route": {
+        "flexible": {
+          "A": 0,
+          "B": 0
+        },
+        "restricted": {
+          "A": 4,
+          "B": 0
+        }
+      },
+      "residents": [
+        {
+          "destinations": [
+            "A",
+            "B"
+          ],
+          "id": "flexible",
+          "loss": 4
+        },
+        {
+          "destinations": [
+            "B",
+            "A"
+          ],
+          "id": "restricted",
+          "loss": 7
+        }
+      ],
+      "stable_margin_range": [
+        "-1",
+        "1"
+      ],
+      "stable_routings": [
+        {
+          "assignment": {
+            "flexible": "A",
+            "restricted": "B"
+          },
+          "cross_receipt_share_value": "0",
+          "departing_ids": [
+            "flexible",
+            "restricted"
+          ],
+          "destination_receipts": {
+            "A": 0,
+            "B": 0
+          },
+          "destination_receipts_origin_owner": {
+            "A": "0",
+            "B": "0"
+          },
+          "destination_receipts_other_owners": {
+            "A": "0",
+            "B": "0"
+          },
+          "origin_loss": 11,
+          "origin_only_extraction_advantage": -1,
+          "portfolio_extraction_advantage": "-1"
+        },
+        {
+          "assignment": {
+            "flexible": "B",
+            "restricted": "A"
+          },
+          "cross_receipt_share_value": "2",
+          "departing_ids": [
+            "flexible",
+            "restricted"
+          ],
+          "destination_receipts": {
+            "A": 4,
+            "B": 0
+          },
+          "destination_receipts_origin_owner": {
+            "A": "2",
+            "B": "0"
+          },
+          "destination_receipts_other_owners": {
+            "A": "2",
+            "B": "0"
+          },
+          "origin_loss": 11,
+          "origin_only_extraction_advantage": -1,
+          "portfolio_extraction_advantage": "1"
+        }
+      ]
+    }
+  },
+  "schema": "institutional-lab/stable-exit-portfolio/v1",
+  "scope": "Synthetic two stable continuations, no probability or equilibrium selection."
+}

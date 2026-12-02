@@ -74,3 +74,6 @@ An empirical bridge would need eligible alternatives including refused
 applications, destination-specific priorities/quotas, resident preference
 information, actual offers and accepted departures, and independently
 measured net owner losses under the relevant policy comparison.
+
+With destination stakes, even the same two leavers can produce opposite
+owner incentives; see [stable exit portfolio valuation](STABLE_EXIT_PORTFOLIO.md).

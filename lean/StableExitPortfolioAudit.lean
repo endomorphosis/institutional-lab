@@ -1,0 +1,5 @@
+import StableExitPortfolio
+
+#print axioms StableExitPortfolio.stable_exactly_two
+#print axioms StableExitPortfolio.strict_sign_reversal
+#print axioms StableExitPortfolio.routing_invariant_if_equal
