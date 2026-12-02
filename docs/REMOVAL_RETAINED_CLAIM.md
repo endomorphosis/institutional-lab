@@ -93,3 +93,8 @@ python3 -m unittest discover -s tests -p test_removal_retained_claim.py
 ```
 
 [Retained exact report](../validation/removal_retained_claim/report.json)
+
+The [PayPal disclosure audit](PAYPAL_CEO_EXIT_DISCLOSURE.md) supplies a
+corporate example of a dated office transfer and separate claims and
+accounting measures. It does not supply realized payoff estimates for
+this model.

@@ -157,3 +157,7 @@ and keeps reversal/remand distinct from an implemented remedy.
 The [Fannie Mae warranty status benchmark](../docs/FANNIE_WARRANTY_STATUS.md)
 replays printed post-sale remedy totals and distinguishes reported
 status and listed principal from demand cohorts and collected cash.
+
+The [PayPal CEO handover audit](../docs/PAYPAL_CEO_EXIT_DISCLOSURE.md)
+separates office and employment dates, a conditional separation-package
+valuation, and the issuer's expense adjustment.
