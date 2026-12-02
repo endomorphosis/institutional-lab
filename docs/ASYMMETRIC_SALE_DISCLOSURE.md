@@ -83,3 +83,6 @@ python3 -m unittest discover -s tests -p test_asymmetric_sale_disclosure.py
 ```
 
 [Exact retained report](../validation/asymmetric_sale_disclosure/report.json).
+
+The [funded warranty assay](CLAIM_SALE_WARRANTY.md) separately tests
+whether enforceable post-sale shortfall payments restore discipline.
