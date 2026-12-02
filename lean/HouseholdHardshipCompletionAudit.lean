@@ -1,0 +1,5 @@
+import HouseholdHardshipCompletion
+
+#print axioms HouseholdHardshipCompletion.move_to_neither
+#print axioms HouseholdHardshipCompletion.move_to_both
+#print axioms HouseholdHardshipCompletion.balanced_product
