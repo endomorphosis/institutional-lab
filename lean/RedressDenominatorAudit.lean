@@ -1,0 +1,5 @@
+import RedressDenominator
+
+#print axioms RedressDenominator.gap_decomposition
+#print axioms RedressDenominator.claim_gap_bounds
+#print axioms RedressDenominator.strict_share_order

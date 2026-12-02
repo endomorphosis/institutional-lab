@@ -85,3 +85,6 @@ governance effects. No simulator default or political-regime ranking changes.
 python3 -m empirical.eeoc_appeals.cohort_bridge
 python3 -m unittest discover -s empirical/tests -p test_eeoc_appeals_cohort_bridge.py
 ```
+
+For a distinct recipient-side benchmark after remedies are allocated, see the
+[CFPB redress denominators](CFPB_REDRESS_DENOMINATORS.md).
