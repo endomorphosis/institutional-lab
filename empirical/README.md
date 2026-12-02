@@ -145,3 +145,7 @@ independent excess under the same illustrative processing limit.
 The [BTS common-ownership replay](../docs/AIRLINE_OWNERSHIP.md) keeps
 the same flights, passengers and seats while measuring how separate
 operating labels can understate concentration under common ownership.
+
+The [DOJ FOIA closure benchmark](../docs/FOIA_CLOSURE_GRANTS.md) compares
+closure time with the disposition of the same request, without treating
+a grant decision as proof of delivery or a calendar cutoff as a legal clock.
