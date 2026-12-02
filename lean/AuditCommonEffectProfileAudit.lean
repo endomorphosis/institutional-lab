@@ -1,0 +1,4 @@
+import AuditCommonEffectProfile
+
+#print axioms AuditCommonEffectProfile.profile_identity
+#print axioms AuditCommonEffectProfile.profile_lower_bound
