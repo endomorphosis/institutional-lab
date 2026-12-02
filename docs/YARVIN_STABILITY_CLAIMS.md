@@ -106,6 +106,10 @@ No entries of A have been fabricated here. The present engine does not identify 
 | Institutional selection favors value | Explicit copying/fission/replacement law | N's rare-mutant growth comparisons support it / X invades |
 | Persistent ecological background exists | Recruitment, bounded capacity, extinction risk and viable resident state | Assay estimates selection in declared background / demographic collapse swamps selection |
 
+The [interim escrow assay](INTERIM_ESCROW.md) isolates a related enforcement
+measurement gap: identical final penalties can imply different private
+incentives when early holds and financing affect the alternatives unequally.
+
 None of these empirical assumptions is validated by a unit test or by an unfitted synthetic parameter sweep. All competing institutions receive the same resource constraints and available information unless a tested institutional mechanism explicitly changes them.
 
 ## 6. Minimal extension and finite full-engine stress test

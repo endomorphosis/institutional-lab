@@ -1,0 +1,190 @@
+{
+  "design": {
+    "discount": "1",
+    "extraction_collect": "1/2",
+    "extraction_flag": "3/5",
+    "fee_per_unit": "1",
+    "obligation": 20,
+    "penalty": 20,
+    "restraint_collect": "0"
+  },
+  "scenarios": {
+    "gain_11_restraint_flag_1/10_cash_20": {
+      "arms": {
+        "extraction": {
+          "expected_collection_both_policies": "10",
+          "expected_escrow_fee": "27/5",
+          "flagged_shortfall": 9
+        },
+        "restraint": {
+          "expected_collection_both_policies": "0",
+          "expected_escrow_fee": "2",
+          "flagged_shortfall": 20
+        }
+      },
+      "extraction_advantage": {
+        "escrow": "-12/5",
+        "stay": "1"
+      },
+      "strict_choice_or_tie": {
+        "escrow": "restrain",
+        "stay": "extract"
+      }
+    },
+    "gain_11_restraint_flag_1/10_cash_40": {
+      "arms": {
+        "extraction": {
+          "expected_collection_both_policies": "10",
+          "expected_escrow_fee": "0",
+          "flagged_shortfall": 0
+        },
+        "restraint": {
+          "expected_collection_both_policies": "0",
+          "expected_escrow_fee": "0",
+          "flagged_shortfall": 0
+        }
+      },
+      "extraction_advantage": {
+        "escrow": "1",
+        "stay": "1"
+      },
+      "strict_choice_or_tie": {
+        "escrow": "extract",
+        "stay": "extract"
+      }
+    },
+    "gain_11_restraint_flag_1/2_cash_20": {
+      "arms": {
+        "extraction": {
+          "expected_collection_both_policies": "10",
+          "expected_escrow_fee": "27/5",
+          "flagged_shortfall": 9
+        },
+        "restraint": {
+          "expected_collection_both_policies": "0",
+          "expected_escrow_fee": "10",
+          "flagged_shortfall": 20
+        }
+      },
+      "extraction_advantage": {
+        "escrow": "28/5",
+        "stay": "1"
+      },
+      "strict_choice_or_tie": {
+        "escrow": "extract",
+        "stay": "extract"
+      }
+    },
+    "gain_11_restraint_flag_1/2_cash_40": {
+      "arms": {
+        "extraction": {
+          "expected_collection_both_policies": "10",
+          "expected_escrow_fee": "0",
+          "flagged_shortfall": 0
+        },
+        "restraint": {
+          "expected_collection_both_policies": "0",
+          "expected_escrow_fee": "0",
+          "flagged_shortfall": 0
+        }
+      },
+      "extraction_advantage": {
+        "escrow": "1",
+        "stay": "1"
+      },
+      "strict_choice_or_tie": {
+        "escrow": "extract",
+        "stay": "extract"
+      }
+    },
+    "gain_9_restraint_flag_1/10_cash_20": {
+      "arms": {
+        "extraction": {
+          "expected_collection_both_policies": "10",
+          "expected_escrow_fee": "33/5",
+          "flagged_shortfall": 11
+        },
+        "restraint": {
+          "expected_collection_both_policies": "0",
+          "expected_escrow_fee": "2",
+          "flagged_shortfall": 20
+        }
+      },
+      "extraction_advantage": {
+        "escrow": "-28/5",
+        "stay": "-1"
+      },
+      "strict_choice_or_tie": {
+        "escrow": "restrain",
+        "stay": "restrain"
+      }
+    },
+    "gain_9_restraint_flag_1/10_cash_40": {
+      "arms": {
+        "extraction": {
+          "expected_collection_both_policies": "10",
+          "expected_escrow_fee": "0",
+          "flagged_shortfall": 0
+        },
+        "restraint": {
+          "expected_collection_both_policies": "0",
+          "expected_escrow_fee": "0",
+          "flagged_shortfall": 0
+        }
+      },
+      "extraction_advantage": {
+        "escrow": "-1",
+        "stay": "-1"
+      },
+      "strict_choice_or_tie": {
+        "escrow": "restrain",
+        "stay": "restrain"
+      }
+    },
+    "gain_9_restraint_flag_1/2_cash_20": {
+      "arms": {
+        "extraction": {
+          "expected_collection_both_policies": "10",
+          "expected_escrow_fee": "33/5",
+          "flagged_shortfall": 11
+        },
+        "restraint": {
+          "expected_collection_both_policies": "0",
+          "expected_escrow_fee": "10",
+          "flagged_shortfall": 20
+        }
+      },
+      "extraction_advantage": {
+        "escrow": "12/5",
+        "stay": "-1"
+      },
+      "strict_choice_or_tie": {
+        "escrow": "extract",
+        "stay": "restrain"
+      }
+    },
+    "gain_9_restraint_flag_1/2_cash_40": {
+      "arms": {
+        "extraction": {
+          "expected_collection_both_policies": "10",
+          "expected_escrow_fee": "0",
+          "flagged_shortfall": 0
+        },
+        "restraint": {
+          "expected_collection_both_policies": "0",
+          "expected_escrow_fee": "0",
+          "flagged_shortfall": 0
+        }
+      },
+      "extraction_advantage": {
+        "escrow": "-1",
+        "stay": "-1"
+      },
+      "strict_choice_or_tie": {
+        "escrow": "restrain",
+        "stay": "restrain"
+      }
+    }
+  },
+  "scope": "synthetic risk-neutral comparison; no regime or empirical estimate"
+}
