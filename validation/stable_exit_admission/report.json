@@ -1,0 +1,169 @@
+{
+  "cases": [
+    {
+      "capacities": {
+        "A": 1,
+        "B": 1
+      },
+      "case": "flexible_first_at_A",
+      "feasible_assignments": 5,
+      "gain": 10,
+      "maximum_feasible_count": 2,
+      "maximum_feasible_loss_range": [
+        11,
+        11
+      ],
+      "priorities": {
+        "A": [
+          "flexible",
+          "restricted"
+        ],
+        "B": [
+          "flexible"
+        ]
+      },
+      "residents": [
+        {
+          "destinations": [
+            "A",
+            "B"
+          ],
+          "id": "flexible",
+          "loss": 4
+        },
+        {
+          "destinations": [
+            "A"
+          ],
+          "id": "restricted",
+          "loss": 7
+        }
+      ],
+      "stable_assignments": [
+        {
+          "assignment": {
+            "flexible": "A"
+          },
+          "count": 1,
+          "extraction_advantage": 6,
+          "owner_loss": 4
+        }
+      ]
+    },
+    {
+      "capacities": {
+        "A": 1,
+        "B": 1
+      },
+      "case": "restricted_first_at_A",
+      "feasible_assignments": 5,
+      "gain": 10,
+      "maximum_feasible_count": 2,
+      "maximum_feasible_loss_range": [
+        11,
+        11
+      ],
+      "priorities": {
+        "A": [
+          "restricted",
+          "flexible"
+        ],
+        "B": [
+          "flexible"
+        ]
+      },
+      "residents": [
+        {
+          "destinations": [
+            "A",
+            "B"
+          ],
+          "id": "flexible",
+          "loss": 4
+        },
+        {
+          "destinations": [
+            "A"
+          ],
+          "id": "restricted",
+          "loss": 7
+        }
+      ],
+      "stable_assignments": [
+        {
+          "assignment": {
+            "flexible": "B",
+            "restricted": "A"
+          },
+          "count": 2,
+          "extraction_advantage": -1,
+          "owner_loss": 11
+        }
+      ]
+    },
+    {
+      "capacities": {
+        "A": 1,
+        "B": 1
+      },
+      "case": "different_routes_both_stable",
+      "feasible_assignments": 7,
+      "gain": 10,
+      "maximum_feasible_count": 2,
+      "maximum_feasible_loss_range": [
+        11,
+        11
+      ],
+      "priorities": {
+        "A": [
+          "restricted",
+          "flexible"
+        ],
+        "B": [
+          "flexible",
+          "restricted"
+        ]
+      },
+      "residents": [
+        {
+          "destinations": [
+            "A",
+            "B"
+          ],
+          "id": "flexible",
+          "loss": 4
+        },
+        {
+          "destinations": [
+            "B",
+            "A"
+          ],
+          "id": "restricted",
+          "loss": 7
+        }
+      ],
+      "stable_assignments": [
+        {
+          "assignment": {
+            "flexible": "A",
+            "restricted": "B"
+          },
+          "count": 2,
+          "extraction_advantage": -1,
+          "owner_loss": 11
+        },
+        {
+          "assignment": {
+            "flexible": "B",
+            "restricted": "A"
+          },
+          "count": 2,
+          "extraction_advantage": -1,
+          "owner_loss": 11
+        }
+      ]
+    }
+  ],
+  "schema": "institutional-lab/stable-exit-admission/v1",
+  "scope": "Constructed static eligibility, preferences, capacity and signed losses. Pairwise stability is not empirical validation, welfare, or a world run."
+}

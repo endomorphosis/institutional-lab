@@ -121,3 +121,7 @@ identities and an executable bridge to these four constructed examples.
 now retains real ordered simulator requests and conditional phase-opening/current
 quotes. It preserves the distinction between static feasible allocations and
 funded, preference-screened household moves rather than asserting an equivalence.
+
+[Bilateral stability](STABLE_EXIT_ADMISSION.md) adds destination-specific
+preferences, which can rule out every maximum-count allocation even when
+both departures are jointly feasible.

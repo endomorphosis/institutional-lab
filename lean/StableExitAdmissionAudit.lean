@@ -1,0 +1,5 @@
+import StableExitAdmission
+#print axioms StableExitAdmission.full_feasible_unique
+#print axioms StableExitAdmission.flexible_priority_unique
+#print axioms StableExitAdmission.restricted_priority_unique
+#print axioms StableExitAdmission.strict_payoff_reversal
