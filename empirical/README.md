@@ -149,3 +149,7 @@ operating labels can understate concentration under common ownership.
 The [DOJ FOIA closure benchmark](../docs/FOIA_CLOSURE_GRANTS.md) compares
 closure time with the disposition of the same request, without treating
 a grant decision as proof of delivery or a calendar cutoff as a legal clock.
+
+The [DOJ FOIA appeal bridge](../docs/FOIA_APPEAL_BRIDGE.md) separates
+carry-in from new appeals, follows exact pending keys across years,
+and keeps reversal/remand distinct from an implemented remedy.
