@@ -1,0 +1,5 @@
+import SuccessorDelaySurvival
+
+#print axioms SuccessorDelaySurvival.shared_collection
+#print axioms SuccessorDelaySurvival.later_collection_le
+#print axioms SuccessorDelaySurvival.survival_factor_monotone
