@@ -31,3 +31,7 @@ python -m validation.retained_ownership.assay
 python -m unittest empirical.tests.test_retained_ownership -v
 bash lean/check.sh
 ```
+
+[Replacement-dependent dividends](REMOVAL_RETAINED_CLAIM.md) allow the
+underlying dividend itself to change when a successor takes office and
+separate that operating effect from the incumbent's loss of office return.

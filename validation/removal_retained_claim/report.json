@@ -1,0 +1,471 @@
+{
+  "cases": {
+    "forfeited_on_removal": {
+      "branch_payoffs": {
+        "diversion_replaced": "3",
+        "diversion_stays": "15",
+        "restraint_replaced": "0",
+        "restraint_stays": "16"
+      },
+      "inputs": {
+        "diversion_stay_dividend": "8",
+        "diversion_successor_dividend": "16",
+        "gain": "3",
+        "office_return": "4",
+        "out_share": "0",
+        "restraint_stay_dividend": "12",
+        "restraint_successor_dividend": "12",
+        "stay_share": "1"
+      },
+      "p_diversion_frontier": {
+        "algebraic_tie": "-1/12",
+        "all_ties": false,
+        "gap_at_one": "-13",
+        "gap_at_zero": "-1",
+        "gap_range": [
+          "-13",
+          "-1"
+        ],
+        "gap_slope": "-12",
+        "reachable_choices": [
+          "strict_restraint"
+        ],
+        "reachable_tie": null
+      },
+      "p_restraint": "0",
+      "p_restraint_gap_slope": "16",
+      "rows": [
+        {
+          "choice": "strict_restraint",
+          "diversion_minus_restraint": "-1",
+          "diversion_payoff": "15",
+          "p_diversion": "0",
+          "restraint_payoff": "16"
+        },
+        {
+          "choice": "strict_restraint",
+          "diversion_minus_restraint": "-4",
+          "diversion_payoff": "12",
+          "p_diversion": "1/4",
+          "restraint_payoff": "16"
+        },
+        {
+          "choice": "strict_restraint",
+          "diversion_minus_restraint": "-10",
+          "diversion_payoff": "6",
+          "p_diversion": "3/4",
+          "restraint_payoff": "16"
+        },
+        {
+          "choice": "strict_restraint",
+          "diversion_minus_restraint": "-13",
+          "diversion_payoff": "3",
+          "p_diversion": "1",
+          "restraint_payoff": "16"
+        }
+      ]
+    },
+    "forfeiture_false_removal_control": {
+      "branch_payoffs": {
+        "diversion_replaced": "3",
+        "diversion_stays": "15",
+        "restraint_replaced": "0",
+        "restraint_stays": "16"
+      },
+      "inputs": {
+        "diversion_stay_dividend": "8",
+        "diversion_successor_dividend": "16",
+        "gain": "3",
+        "office_return": "4",
+        "out_share": "0",
+        "restraint_stay_dividend": "12",
+        "restraint_successor_dividend": "12",
+        "stay_share": "1"
+      },
+      "p_diversion_frontier": {
+        "algebraic_tie": "1/12",
+        "all_ties": false,
+        "gap_at_one": "-11",
+        "gap_at_zero": "1",
+        "gap_range": [
+          "-11",
+          "1"
+        ],
+        "gap_slope": "-12",
+        "reachable_choices": [
+          "strict_restraint",
+          "tie",
+          "strict_diversion"
+        ],
+        "reachable_tie": "1/12"
+      },
+      "p_restraint": "1/8",
+      "p_restraint_gap_slope": "16",
+      "rows": [
+        {
+          "choice": "strict_diversion",
+          "diversion_minus_restraint": "1",
+          "diversion_payoff": "15",
+          "p_diversion": "0",
+          "restraint_payoff": "14"
+        },
+        {
+          "choice": "strict_restraint",
+          "diversion_minus_restraint": "-2",
+          "diversion_payoff": "12",
+          "p_diversion": "1/4",
+          "restraint_payoff": "14"
+        },
+        {
+          "choice": "strict_restraint",
+          "diversion_minus_restraint": "-8",
+          "diversion_payoff": "6",
+          "p_diversion": "3/4",
+          "restraint_payoff": "14"
+        },
+        {
+          "choice": "strict_restraint",
+          "diversion_minus_restraint": "-11",
+          "diversion_payoff": "3",
+          "p_diversion": "1",
+          "restraint_payoff": "14"
+        }
+      ]
+    },
+    "intact_false_removal_control": {
+      "branch_payoffs": {
+        "diversion_replaced": "19",
+        "diversion_stays": "15",
+        "restraint_replaced": "12",
+        "restraint_stays": "16"
+      },
+      "inputs": {
+        "diversion_stay_dividend": "8",
+        "diversion_successor_dividend": "16",
+        "gain": "3",
+        "office_return": "4",
+        "out_share": "1",
+        "restraint_stay_dividend": "12",
+        "restraint_successor_dividend": "12",
+        "stay_share": "1"
+      },
+      "p_diversion_frontier": {
+        "algebraic_tie": "1/8",
+        "all_ties": false,
+        "gap_at_one": "7/2",
+        "gap_at_zero": "-1/2",
+        "gap_range": [
+          "-1/2",
+          "7/2"
+        ],
+        "gap_slope": "4",
+        "reachable_choices": [
+          "strict_restraint",
+          "tie",
+          "strict_diversion"
+        ],
+        "reachable_tie": "1/8"
+      },
+      "p_restraint": "1/8",
+      "p_restraint_gap_slope": "4",
+      "rows": [
+        {
+          "choice": "strict_restraint",
+          "diversion_minus_restraint": "-1/2",
+          "diversion_payoff": "15",
+          "p_diversion": "0",
+          "restraint_payoff": "31/2"
+        },
+        {
+          "choice": "strict_diversion",
+          "diversion_minus_restraint": "1/2",
+          "diversion_payoff": "16",
+          "p_diversion": "1/4",
+          "restraint_payoff": "31/2"
+        },
+        {
+          "choice": "strict_diversion",
+          "diversion_minus_restraint": "5/2",
+          "diversion_payoff": "18",
+          "p_diversion": "3/4",
+          "restraint_payoff": "31/2"
+        },
+        {
+          "choice": "strict_diversion",
+          "diversion_minus_restraint": "7/2",
+          "diversion_payoff": "19",
+          "p_diversion": "1",
+          "restraint_payoff": "31/2"
+        }
+      ]
+    },
+    "intact_stake": {
+      "branch_payoffs": {
+        "diversion_replaced": "19",
+        "diversion_stays": "15",
+        "restraint_replaced": "12",
+        "restraint_stays": "16"
+      },
+      "inputs": {
+        "diversion_stay_dividend": "8",
+        "diversion_successor_dividend": "16",
+        "gain": "3",
+        "office_return": "4",
+        "out_share": "1",
+        "restraint_stay_dividend": "12",
+        "restraint_successor_dividend": "12",
+        "stay_share": "1"
+      },
+      "p_diversion_frontier": {
+        "algebraic_tie": "1/4",
+        "all_ties": false,
+        "gap_at_one": "3",
+        "gap_at_zero": "-1",
+        "gap_range": [
+          "-1",
+          "3"
+        ],
+        "gap_slope": "4",
+        "reachable_choices": [
+          "strict_restraint",
+          "tie",
+          "strict_diversion"
+        ],
+        "reachable_tie": "1/4"
+      },
+      "p_restraint": "0",
+      "p_restraint_gap_slope": "4",
+      "rows": [
+        {
+          "choice": "strict_restraint",
+          "diversion_minus_restraint": "-1",
+          "diversion_payoff": "15",
+          "p_diversion": "0",
+          "restraint_payoff": "16"
+        },
+        {
+          "choice": "tie",
+          "diversion_minus_restraint": "0",
+          "diversion_payoff": "16",
+          "p_diversion": "1/4",
+          "restraint_payoff": "16"
+        },
+        {
+          "choice": "strict_diversion",
+          "diversion_minus_restraint": "2",
+          "diversion_payoff": "18",
+          "p_diversion": "3/4",
+          "restraint_payoff": "16"
+        },
+        {
+          "choice": "strict_diversion",
+          "diversion_minus_restraint": "3",
+          "diversion_payoff": "19",
+          "p_diversion": "1",
+          "restraint_payoff": "16"
+        }
+      ]
+    },
+    "intact_zero_slope_control": {
+      "branch_payoffs": {
+        "diversion_replaced": "15",
+        "diversion_stays": "15",
+        "restraint_replaced": "12",
+        "restraint_stays": "16"
+      },
+      "inputs": {
+        "diversion_stay_dividend": "8",
+        "diversion_successor_dividend": "12",
+        "gain": "3",
+        "office_return": "4",
+        "out_share": "1",
+        "restraint_stay_dividend": "12",
+        "restraint_successor_dividend": "12",
+        "stay_share": "1"
+      },
+      "p_diversion_frontier": {
+        "algebraic_tie": null,
+        "all_ties": false,
+        "gap_at_one": "-1",
+        "gap_at_zero": "-1",
+        "gap_range": [
+          "-1",
+          "-1"
+        ],
+        "gap_slope": "0",
+        "reachable_choices": [
+          "strict_restraint"
+        ],
+        "reachable_tie": null
+      },
+      "p_restraint": "0",
+      "p_restraint_gap_slope": "4",
+      "rows": [
+        {
+          "choice": "strict_restraint",
+          "diversion_minus_restraint": "-1",
+          "diversion_payoff": "15",
+          "p_diversion": "0",
+          "restraint_payoff": "16"
+        },
+        {
+          "choice": "strict_restraint",
+          "diversion_minus_restraint": "-1",
+          "diversion_payoff": "15",
+          "p_diversion": "1/4",
+          "restraint_payoff": "16"
+        },
+        {
+          "choice": "strict_restraint",
+          "diversion_minus_restraint": "-1",
+          "diversion_payoff": "15",
+          "p_diversion": "3/4",
+          "restraint_payoff": "16"
+        },
+        {
+          "choice": "strict_restraint",
+          "diversion_minus_restraint": "-1",
+          "diversion_payoff": "15",
+          "p_diversion": "1",
+          "restraint_payoff": "16"
+        }
+      ]
+    },
+    "no_stake": {
+      "branch_payoffs": {
+        "diversion_replaced": "3",
+        "diversion_stays": "7",
+        "restraint_replaced": "0",
+        "restraint_stays": "4"
+      },
+      "inputs": {
+        "diversion_stay_dividend": "8",
+        "diversion_successor_dividend": "16",
+        "gain": "3",
+        "office_return": "4",
+        "out_share": "0",
+        "restraint_stay_dividend": "12",
+        "restraint_successor_dividend": "12",
+        "stay_share": "0"
+      },
+      "p_diversion_frontier": {
+        "algebraic_tie": "3/4",
+        "all_ties": false,
+        "gap_at_one": "-1",
+        "gap_at_zero": "3",
+        "gap_range": [
+          "-1",
+          "3"
+        ],
+        "gap_slope": "-4",
+        "reachable_choices": [
+          "strict_restraint",
+          "tie",
+          "strict_diversion"
+        ],
+        "reachable_tie": "3/4"
+      },
+      "p_restraint": "0",
+      "p_restraint_gap_slope": "4",
+      "rows": [
+        {
+          "choice": "strict_diversion",
+          "diversion_minus_restraint": "3",
+          "diversion_payoff": "7",
+          "p_diversion": "0",
+          "restraint_payoff": "4"
+        },
+        {
+          "choice": "strict_diversion",
+          "diversion_minus_restraint": "2",
+          "diversion_payoff": "6",
+          "p_diversion": "1/4",
+          "restraint_payoff": "4"
+        },
+        {
+          "choice": "tie",
+          "diversion_minus_restraint": "0",
+          "diversion_payoff": "4",
+          "p_diversion": "3/4",
+          "restraint_payoff": "4"
+        },
+        {
+          "choice": "strict_restraint",
+          "diversion_minus_restraint": "-1",
+          "diversion_payoff": "3",
+          "p_diversion": "1",
+          "restraint_payoff": "4"
+        }
+      ]
+    },
+    "no_stake_false_removal_control": {
+      "branch_payoffs": {
+        "diversion_replaced": "3",
+        "diversion_stays": "7",
+        "restraint_replaced": "0",
+        "restraint_stays": "4"
+      },
+      "inputs": {
+        "diversion_stay_dividend": "8",
+        "diversion_successor_dividend": "16",
+        "gain": "3",
+        "office_return": "4",
+        "out_share": "0",
+        "restraint_stay_dividend": "12",
+        "restraint_successor_dividend": "12",
+        "stay_share": "0"
+      },
+      "p_diversion_frontier": {
+        "algebraic_tie": "7/8",
+        "all_ties": false,
+        "gap_at_one": "-1/2",
+        "gap_at_zero": "7/2",
+        "gap_range": [
+          "-1/2",
+          "7/2"
+        ],
+        "gap_slope": "-4",
+        "reachable_choices": [
+          "strict_restraint",
+          "tie",
+          "strict_diversion"
+        ],
+        "reachable_tie": "7/8"
+      },
+      "p_restraint": "1/8",
+      "p_restraint_gap_slope": "4",
+      "rows": [
+        {
+          "choice": "strict_diversion",
+          "diversion_minus_restraint": "7/2",
+          "diversion_payoff": "7",
+          "p_diversion": "0",
+          "restraint_payoff": "7/2"
+        },
+        {
+          "choice": "strict_diversion",
+          "diversion_minus_restraint": "5/2",
+          "diversion_payoff": "6",
+          "p_diversion": "1/4",
+          "restraint_payoff": "7/2"
+        },
+        {
+          "choice": "strict_diversion",
+          "diversion_minus_restraint": "1/2",
+          "diversion_payoff": "4",
+          "p_diversion": "3/4",
+          "restraint_payoff": "7/2"
+        },
+        {
+          "choice": "strict_restraint",
+          "diversion_minus_restraint": "-1/2",
+          "diversion_payoff": "3",
+          "p_diversion": "1",
+          "restraint_payoff": "7/2"
+        }
+      ]
+    }
+  },
+  "classification": "synthetic exact one-shot payoff comparison",
+  "scope": "Assumed choice-conditional replacement risks and personal receipts; no estimated rates, welfare or institutional ranking."
+}

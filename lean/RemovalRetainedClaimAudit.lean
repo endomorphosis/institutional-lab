@@ -1,0 +1,6 @@
+import RemovalRetainedClaim
+
+#print axioms RemovalRetainedClaim.diversion_replacement_delta
+#print axioms RemovalRetainedClaim.compliance_replacement_delta
+#print axioms RemovalRetainedClaim.strict_increase_iff
+#print axioms RemovalRetainedClaim.both_endpoints_restrain
