@@ -153,3 +153,7 @@ a grant decision as proof of delivery or a calendar cutoff as a legal clock.
 The [DOJ FOIA appeal bridge](../docs/FOIA_APPEAL_BRIDGE.md) separates
 carry-in from new appeals, follows exact pending keys across years,
 and keeps reversal/remand distinct from an implemented remedy.
+
+The [Fannie Mae warranty status benchmark](../docs/FANNIE_WARRANTY_STATUS.md)
+replays printed post-sale remedy totals and distinguishes reported
+status and listed principal from demand cohorts and collected cash.

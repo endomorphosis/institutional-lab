@@ -73,3 +73,8 @@ python3 -m unittest discover -s tests -p test_claim_sale_warranty.py
 ```
 
 [Retained exact report](../validation/claim_sale_warranty/report.json).
+
+The [Fannie Mae reporting benchmark](FANNIE_WARRANTY_STATUS.md) is an
+external check on the measurement problem, not a calibration of this game:
+published status totals and principal balances do not establish paid
+indemnity or a cohort-level collection rate.
