@@ -1,0 +1,4 @@
+import DefaultPlanChoice
+
+#print axioms DefaultPlanChoice.count_triangle
+#print axioms DefaultPlanChoice.same_prospective_choices_different_actual

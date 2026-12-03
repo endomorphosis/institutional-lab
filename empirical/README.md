@@ -69,6 +69,8 @@ For a separate source-pinned historical benchmark, see the [Archigos 4.1 effecti
 
 For an agency-to-intermediary ledger and downstream payment sensitivity, see the [EPA IRA bank-custody benchmark](../docs/GAO_BANK_CUSTODY.md).
 
+For active choice versus automatic renewal, see the [CMS Marketplace default-choice benchmark](../docs/CMS_DEFAULT_CHOICE.md).
+
 ## Added observed demographic check (v0.11)
 
 `v11/README.md` describes retained official CDC/NCHS aggregate fertility and
