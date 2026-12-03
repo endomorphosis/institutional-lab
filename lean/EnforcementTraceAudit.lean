@@ -1,0 +1,4 @@
+import EnforcementTrace
+
+#print axioms EnforcementTrace.either_role_mismatch_breaks_retention
+#print axioms EnforcementTrace.same_endpoints_different_retention

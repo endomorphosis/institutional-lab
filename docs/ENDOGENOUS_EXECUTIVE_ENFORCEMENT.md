@@ -11,6 +11,8 @@ python -m unittest tests.test_enforcement_bridge tests.test_enforcement_game -v
 
 The runner saves `validation/v25_enforcement/integrated_trajectories.json`: six seeded **four-full-tick** trajectories, real account/journal records, legal claims, actual controller, treasury custody, all-history executor best responses, and food conservation. It also compares complete disabled-mode reports against repository revision `977beb2716659e236f3f4354164b15d157da8bc4` for seeds 0, 4, and 18 over eight ticks. No report fields are excluded. Imports use isolated Python processes and verified checkout module paths. From a non-git validation copy, pass `--source-repo /path/to/the/git/checkout` for the baseline archive. The runner uses Python 3.10-compatible validated archive extraction.
 
+For a read-only reanalysis of the saved trajectories, see the [enforcement trace audit](ENFORCEMENT_TRACE.md). It separates due audit episodes, observed execution, and follow-up of the named successor’s actual office and treasury custody.
+
 The cases are:
 
 | Case | Deliberate condition | Expected outcome |

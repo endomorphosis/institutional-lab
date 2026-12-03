@@ -1,0 +1,613 @@
+{
+  "cases": [
+    {
+      "captures": [],
+      "case": "no_executor",
+      "diversions": [],
+      "due_episode_exposure_outcomes": {
+        "no_executor": 4
+      },
+      "due_exposure_ticks": 4,
+      "episode_count": 1,
+      "episodes": [
+        {
+          "effective_tick": 1,
+          "exposures": [
+            {
+              "outcome": "no_executor",
+              "tick": 1
+            },
+            {
+              "outcome": "no_executor",
+              "tick": 2
+            },
+            {
+              "outcome": "no_executor",
+              "tick": 3
+            },
+            {
+              "outcome": "no_executor",
+              "tick": 4
+            }
+          ],
+          "legal_execution_tick": null,
+          "target": 0
+        }
+      ],
+      "executions": [],
+      "focal_operation_spent": 0,
+      "horizon_tick": 4,
+      "ticks": [
+        {
+          "actual_controller": 0,
+          "opening_pending_audit": {
+            "effective_tick": 1,
+            "target": 0
+          },
+          "operation_spent": 0,
+          "outcome": "no_executor",
+          "tick": 1,
+          "treasury_custodian": 0
+        },
+        {
+          "actual_controller": 0,
+          "opening_pending_audit": {
+            "effective_tick": 1,
+            "target": 0
+          },
+          "operation_spent": 0,
+          "outcome": "no_executor",
+          "tick": 2,
+          "treasury_custodian": 0
+        },
+        {
+          "actual_controller": 0,
+          "opening_pending_audit": {
+            "effective_tick": 1,
+            "target": 0
+          },
+          "operation_spent": 0,
+          "outcome": "no_executor",
+          "tick": 3,
+          "treasury_custodian": 0
+        },
+        {
+          "actual_controller": 0,
+          "opening_pending_audit": {
+            "effective_tick": 1,
+            "target": 0
+          },
+          "operation_spent": 0,
+          "outcome": "no_executor",
+          "tick": 4,
+          "treasury_custodian": 0
+        }
+      ]
+    },
+    {
+      "captures": [],
+      "case": "no_accessible_budget",
+      "diversions": [],
+      "due_episode_exposure_outcomes": {
+        "budget_blocked_stand_down": 3,
+        "no_executor": 1
+      },
+      "due_exposure_ticks": 4,
+      "episode_count": 1,
+      "episodes": [
+        {
+          "effective_tick": 1,
+          "exposures": [
+            {
+              "outcome": "budget_blocked_stand_down",
+              "tick": 1
+            },
+            {
+              "outcome": "budget_blocked_stand_down",
+              "tick": 2
+            },
+            {
+              "outcome": "budget_blocked_stand_down",
+              "tick": 3
+            },
+            {
+              "outcome": "no_executor",
+              "tick": 4
+            }
+          ],
+          "legal_execution_tick": null,
+          "target": 0
+        }
+      ],
+      "executions": [],
+      "focal_operation_spent": 0,
+      "horizon_tick": 4,
+      "ticks": [
+        {
+          "accessible_budget": 0,
+          "actual_controller": 0,
+          "attempted": false,
+          "known_operation_cost": 1,
+          "opening_pending_audit": {
+            "effective_tick": 1,
+            "target": 0
+          },
+          "operation_spent": 0,
+          "outcome": "budget_blocked_stand_down",
+          "selected": "stand_down",
+          "successful": false,
+          "tick": 1,
+          "treasury_custodian": 0
+        },
+        {
+          "accessible_budget": 0,
+          "actual_controller": 0,
+          "attempted": false,
+          "known_operation_cost": 1,
+          "opening_pending_audit": {
+            "effective_tick": 1,
+            "target": 0
+          },
+          "operation_spent": 0,
+          "outcome": "budget_blocked_stand_down",
+          "selected": "stand_down",
+          "successful": false,
+          "tick": 2,
+          "treasury_custodian": 0
+        },
+        {
+          "accessible_budget": 0,
+          "actual_controller": 0,
+          "attempted": false,
+          "known_operation_cost": 1,
+          "opening_pending_audit": {
+            "effective_tick": 1,
+            "target": 0
+          },
+          "operation_spent": 0,
+          "outcome": "budget_blocked_stand_down",
+          "selected": "stand_down",
+          "successful": false,
+          "tick": 3,
+          "treasury_custodian": 0
+        },
+        {
+          "actual_controller": 0,
+          "opening_pending_audit": {
+            "effective_tick": 1,
+            "target": 0
+          },
+          "operation_spent": 0,
+          "outcome": "no_executor",
+          "tick": 4,
+          "treasury_custodian": 0
+        }
+      ]
+    },
+    {
+      "captures": [],
+      "case": "funded_refusal",
+      "diversions": [],
+      "due_episode_exposure_outcomes": {
+        "funded_stand_down": 4
+      },
+      "due_exposure_ticks": 4,
+      "episode_count": 1,
+      "episodes": [
+        {
+          "effective_tick": 1,
+          "exposures": [
+            {
+              "outcome": "funded_stand_down",
+              "tick": 1
+            },
+            {
+              "outcome": "funded_stand_down",
+              "tick": 2
+            },
+            {
+              "outcome": "funded_stand_down",
+              "tick": 3
+            },
+            {
+              "outcome": "funded_stand_down",
+              "tick": 4
+            }
+          ],
+          "legal_execution_tick": null,
+          "target": 0
+        }
+      ],
+      "executions": [],
+      "focal_operation_spent": 0,
+      "horizon_tick": 4,
+      "ticks": [
+        {
+          "accessible_budget": 15,
+          "actual_controller": 0,
+          "attempted": false,
+          "known_operation_cost": 1,
+          "opening_pending_audit": {
+            "effective_tick": 1,
+            "target": 0
+          },
+          "operation_spent": 0,
+          "outcome": "funded_stand_down",
+          "selected": "stand_down",
+          "successful": false,
+          "tick": 1,
+          "treasury_custodian": 0
+        },
+        {
+          "accessible_budget": 14,
+          "actual_controller": 0,
+          "attempted": false,
+          "known_operation_cost": 1,
+          "opening_pending_audit": {
+            "effective_tick": 1,
+            "target": 0
+          },
+          "operation_spent": 0,
+          "outcome": "funded_stand_down",
+          "selected": "stand_down",
+          "successful": false,
+          "tick": 2,
+          "treasury_custodian": 0
+        },
+        {
+          "accessible_budget": 11,
+          "actual_controller": 0,
+          "attempted": false,
+          "known_operation_cost": 1,
+          "opening_pending_audit": {
+            "effective_tick": 1,
+            "target": 0
+          },
+          "operation_spent": 0,
+          "outcome": "funded_stand_down",
+          "selected": "stand_down",
+          "successful": false,
+          "tick": 3,
+          "treasury_custodian": 0
+        },
+        {
+          "accessible_budget": 9,
+          "actual_controller": 0,
+          "attempted": false,
+          "known_operation_cost": 1,
+          "opening_pending_audit": {
+            "effective_tick": 1,
+            "target": 0
+          },
+          "operation_spent": 0,
+          "outcome": "funded_stand_down",
+          "selected": "stand_down",
+          "successful": false,
+          "tick": 4,
+          "treasury_custodian": 0
+        }
+      ]
+    },
+    {
+      "captures": [],
+      "case": "lawful_transfer",
+      "diversions": [],
+      "due_episode_exposure_outcomes": {
+        "legal_execution": 1
+      },
+      "due_exposure_ticks": 1,
+      "episode_count": 1,
+      "episodes": [
+        {
+          "effective_tick": 1,
+          "exposures": [
+            {
+              "outcome": "legal_execution",
+              "tick": 1
+            }
+          ],
+          "legal_execution_tick": 1,
+          "target": 0
+        }
+      ],
+      "executions": [
+        {
+          "capture_at_first_loss": false,
+          "contiguous_joint_control_closes": 4,
+          "effective_tick": 1,
+          "first_lost_tick": null,
+          "installed": 2,
+          "right_censored": true,
+          "target": 0,
+          "tick": 1
+        }
+      ],
+      "focal_operation_spent": 1,
+      "horizon_tick": 4,
+      "ticks": [
+        {
+          "accessible_budget": 15,
+          "actual_controller": 2,
+          "attempted": true,
+          "known_operation_cost": 1,
+          "opening_pending_audit": {
+            "effective_tick": 1,
+            "target": 0
+          },
+          "operation_spent": 1,
+          "outcome": "legal_execution",
+          "selected": "execute_order",
+          "successful": true,
+          "tick": 1,
+          "treasury_custodian": 2
+        },
+        {
+          "accessible_budget": 13,
+          "actual_controller": 2,
+          "attempted": false,
+          "known_operation_cost": 1,
+          "opening_pending_audit": null,
+          "operation_spent": 0,
+          "outcome": "no_due_signal",
+          "selected": "stand_down",
+          "successful": false,
+          "tick": 2,
+          "treasury_custodian": 2
+        },
+        {
+          "accessible_budget": 11,
+          "actual_controller": 2,
+          "attempted": false,
+          "known_operation_cost": 1,
+          "opening_pending_audit": null,
+          "operation_spent": 0,
+          "outcome": "no_due_signal",
+          "selected": "stand_down",
+          "successful": false,
+          "tick": 3,
+          "treasury_custodian": 2
+        },
+        {
+          "accessible_budget": 8,
+          "actual_controller": 2,
+          "attempted": false,
+          "known_operation_cost": 1,
+          "opening_pending_audit": null,
+          "operation_spent": 0,
+          "outcome": "no_due_signal",
+          "selected": "stand_down",
+          "successful": false,
+          "tick": 4,
+          "treasury_custodian": 2
+        }
+      ]
+    },
+    {
+      "captures": [
+        {
+          "captor": 1,
+          "displaced": 2,
+          "tick": 2,
+          "with_due_audit": false
+        }
+      ],
+      "case": "successor_capture",
+      "diversions": [],
+      "due_episode_exposure_outcomes": {
+        "legal_execution": 1
+      },
+      "due_exposure_ticks": 1,
+      "episode_count": 1,
+      "episodes": [
+        {
+          "effective_tick": 1,
+          "exposures": [
+            {
+              "outcome": "legal_execution",
+              "tick": 1
+            }
+          ],
+          "legal_execution_tick": 1,
+          "target": 0
+        }
+      ],
+      "executions": [
+        {
+          "capture_at_first_loss": true,
+          "contiguous_joint_control_closes": 1,
+          "effective_tick": 1,
+          "first_lost_tick": 2,
+          "installed": 2,
+          "right_censored": false,
+          "target": 0,
+          "tick": 1
+        }
+      ],
+      "focal_operation_spent": 2,
+      "horizon_tick": 4,
+      "ticks": [
+        {
+          "accessible_budget": 15,
+          "actual_controller": 2,
+          "attempted": true,
+          "known_operation_cost": 1,
+          "opening_pending_audit": {
+            "effective_tick": 1,
+            "target": 0
+          },
+          "operation_spent": 1,
+          "outcome": "legal_execution",
+          "selected": "execute_order",
+          "successful": true,
+          "tick": 1,
+          "treasury_custodian": 2
+        },
+        {
+          "accessible_budget": 13,
+          "actual_controller": 1,
+          "attempted": true,
+          "known_operation_cost": 1,
+          "opening_pending_audit": null,
+          "operation_spent": 1,
+          "outcome": "capture",
+          "selected": "capture_office",
+          "successful": true,
+          "tick": 2,
+          "treasury_custodian": 1
+        },
+        {
+          "actual_controller": 1,
+          "opening_pending_audit": null,
+          "operation_spent": 0,
+          "outcome": "no_executor",
+          "tick": 3,
+          "treasury_custodian": 1
+        },
+        {
+          "actual_controller": 1,
+          "opening_pending_audit": null,
+          "operation_spent": 0,
+          "outcome": "no_executor",
+          "tick": 4,
+          "treasury_custodian": 1
+        }
+      ]
+    },
+    {
+      "captures": [],
+      "case": "actual_diversion",
+      "diversions": [
+        {
+          "amount": 1,
+          "destination": "person:0",
+          "snapshot_next_audit_effective_tick": 3,
+          "source": "bank:0",
+          "tick": 2
+        }
+      ],
+      "due_episode_exposure_outcomes": {
+        "legal_execution": 1
+      },
+      "due_exposure_ticks": 1,
+      "episode_count": 1,
+      "episodes": [
+        {
+          "effective_tick": 3,
+          "exposures": [
+            {
+              "outcome": "legal_execution",
+              "tick": 3
+            }
+          ],
+          "legal_execution_tick": 3,
+          "target": 0
+        }
+      ],
+      "executions": [
+        {
+          "capture_at_first_loss": false,
+          "contiguous_joint_control_closes": 2,
+          "effective_tick": 3,
+          "first_lost_tick": null,
+          "installed": 2,
+          "right_censored": true,
+          "target": 0,
+          "tick": 3
+        }
+      ],
+      "focal_operation_spent": 1,
+      "horizon_tick": 4,
+      "ticks": [
+        {
+          "accessible_budget": 15,
+          "actual_controller": 0,
+          "attempted": false,
+          "known_operation_cost": 1,
+          "opening_pending_audit": null,
+          "operation_spent": 0,
+          "outcome": "no_due_signal",
+          "selected": "stand_down",
+          "successful": false,
+          "tick": 1,
+          "treasury_custodian": 0
+        },
+        {
+          "accessible_budget": 12,
+          "actual_controller": 0,
+          "attempted": false,
+          "known_operation_cost": 1,
+          "opening_pending_audit": null,
+          "operation_spent": 0,
+          "outcome": "no_due_signal",
+          "selected": "stand_down",
+          "successful": false,
+          "tick": 2,
+          "treasury_custodian": 0
+        },
+        {
+          "accessible_budget": 8,
+          "actual_controller": 2,
+          "attempted": true,
+          "known_operation_cost": 1,
+          "opening_pending_audit": {
+            "effective_tick": 3,
+            "target": 0
+          },
+          "operation_spent": 1,
+          "outcome": "legal_execution",
+          "selected": "execute_order",
+          "successful": true,
+          "tick": 3,
+          "treasury_custodian": 2
+        },
+        {
+          "accessible_budget": 6,
+          "actual_controller": 2,
+          "attempted": false,
+          "known_operation_cost": 1,
+          "opening_pending_audit": null,
+          "operation_spent": 0,
+          "outcome": "no_due_signal",
+          "selected": "stand_down",
+          "successful": false,
+          "tick": 4,
+          "treasury_custodian": 2
+        }
+      ]
+    }
+  ],
+  "group": 0,
+  "schema": "executive-enforcement-trace-observer/v1",
+  "scope": [
+    "Frozen constructed group-0 traces only; no new simulation, causal estimate, or population rate.",
+    "Opening audit comes from declared initialization or previous closing group-0 audit; repeated identical due tickets add exposures, not episodes.",
+    "Funded stand-down is a selected stand-down with accessible budget at least known operation cost; it does not prove a valid successor or infer motives.",
+    "A legal execution is a successful due order with matching end-of-tick control and custody. Capture is separate. Contiguous retention includes installation tick; horizon retention is censored.",
+    "The source reports controller and treasury custodian from the same society controller field; matching the two is not independent corroboration or evidence about split custody. The frozen trace contract assumes no split custody.",
+    "Due audit targets must match the opening controller; stale-audit handling is not replayed.",
+    "Focal decisions must record zero sanction collection and prepaid wage, with no matching journals. Only matching focal diversion and focal operation journals are counted; no net payoff, whole-world spending reconciliation, or inference of unrecorded transfers."
+  ],
+  "source": {
+    "bytes": 158266,
+    "path": "validation/v25_enforcement/integrated_trajectories.json",
+    "sha256": "1ae6177ef57703521190e7fe72f96b16c4d6e19f86cd3b4709a71dff42443909"
+  },
+  "totals": {
+    "captures": 1,
+    "cases": 6,
+    "due_episodes": 6,
+    "due_exposure_outcomes": {
+      "budget_blocked_stand_down": 3,
+      "funded_stand_down": 4,
+      "legal_execution": 3,
+      "no_executor": 5
+    },
+    "due_exposure_ticks": 15,
+    "executions_right_censored": 2,
+    "focal_diverted_amount": 1,
+    "focal_operation_spent": 4,
+    "focal_recorded_prepaid_wage": 0,
+    "focal_recorded_sanction_collection": 0,
+    "legal_executions": 3
+  }
+}
