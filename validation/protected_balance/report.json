@@ -1,0 +1,270 @@
+{
+  "appendix_c_lookback_examples": [
+    {
+      "appendix_c_lookback_example": 1,
+      "lookback_earliest_inclusive": "2025-01-16",
+      "lookback_latest_inclusive": "2025-03-16",
+      "received": "2025-03-17",
+      "reviewed": "2025-03-17"
+    },
+    {
+      "appendix_c_lookback_example": 2,
+      "lookback_earliest_inclusive": "2025-09-17",
+      "lookback_latest_inclusive": "2025-11-17",
+      "received": "2025-11-17",
+      "reviewed": "2025-11-18"
+    },
+    {
+      "appendix_c_lookback_example": 3,
+      "lookback_earliest_inclusive": "2025-06-30",
+      "lookback_latest_inclusive": "2025-08-31",
+      "received": "2025-08-30",
+      "reviewed": "2025-09-01"
+    },
+    {
+      "appendix_c_lookback_example": 4,
+      "lookback_earliest_inclusive": "2025-10-13",
+      "lookback_latest_inclusive": "2025-12-13",
+      "received": "2025-12-10",
+      "reviewed": "2025-12-14"
+    }
+  ],
+  "appendix_c_protected_amount_examples": [
+    {
+      "appendix_c_protected_amount_example": 1,
+      "order_face_amount_context_only_cents": 200000,
+      "received": "2025-05-20",
+      "reported_deposits": [
+        {
+          "book_date": "2025-04-30",
+          "cents": 125000
+        },
+        {
+          "book_date": "2025-04-01",
+          "cents": 125000
+        }
+      ],
+      "result": {
+        "appendix_a_account_holder_notice_required": false,
+        "arithmetic_excess_cents": 0,
+        "balance_at_review_cents": 100000,
+        "lookback_earliest_inclusive": "2025-03-19",
+        "lookback_latest_inclusive": "2025-05-19",
+        "part_212_account_review_performed": true,
+        "protected_cents": 100000,
+        "qualifying_in_window_cents": 250000,
+        "route": "part_212_protected_amount"
+      },
+      "reviewed": "2025-05-20"
+    },
+    {
+      "appendix_c_protected_amount_example": 2,
+      "order_face_amount_context_only_cents": 800000,
+      "received": "2025-12-02",
+      "reported_deposits": [
+        {
+          "book_date": "2025-12-01",
+          "cents": 150000
+        },
+        {
+          "book_date": "2025-11-01",
+          "cents": 150000
+        },
+        {
+          "book_date": "2025-10-01",
+          "cents": 150000
+        }
+      ],
+      "result": {
+        "appendix_a_account_holder_notice_required": true,
+        "arithmetic_excess_cents": 50000,
+        "balance_at_review_cents": 500000,
+        "lookback_earliest_inclusive": "2025-10-01",
+        "lookback_latest_inclusive": "2025-12-01",
+        "part_212_account_review_performed": true,
+        "protected_cents": 450000,
+        "qualifying_in_window_cents": 450000,
+        "route": "part_212_protected_amount"
+      },
+      "reviewed": "2025-12-02"
+    },
+    {
+      "appendix_c_protected_amount_example": 3,
+      "opening_balance_cents": 600000,
+      "order_face_amount_context_only_cents": 400000,
+      "received": "2025-09-10",
+      "reported_deposits": [
+        {
+          "book_date": "2025-07-21",
+          "cents": 150000
+        },
+        {
+          "book_date": "2025-08-18",
+          "cents": 150000
+        }
+      ],
+      "result": {
+        "appendix_a_account_holder_notice_required": true,
+        "arithmetic_excess_cents": 200000,
+        "balance_at_review_cents": 500000,
+        "lookback_earliest_inclusive": "2025-07-12",
+        "lookback_latest_inclusive": "2025-09-12",
+        "part_212_account_review_performed": true,
+        "protected_cents": 300000,
+        "qualifying_in_window_cents": 300000,
+        "route": "part_212_protected_amount"
+      },
+      "reviewed": "2025-09-13",
+      "withdrawal_before_review_cents": 100000
+    },
+    {
+      "appendix_c_protected_amount_example": 4,
+      "order_face_amount_context_only_cents": 500000,
+      "received": "2025-07-01",
+      "reported_deposits": [
+        {
+          "book_date": "2025-04-30",
+          "cents": 100000
+        },
+        {
+          "book_date": "2025-06-01",
+          "cents": 100000
+        },
+        {
+          "book_date": "2025-07-01",
+          "cents": 100000
+        }
+      ],
+      "result": {
+        "appendix_a_account_holder_notice_required": true,
+        "arithmetic_excess_cents": 100000,
+        "balance_at_review_cents": 300000,
+        "lookback_earliest_inclusive": "2025-04-30",
+        "lookback_latest_inclusive": "2025-06-30",
+        "part_212_account_review_performed": true,
+        "protected_cents": 200000,
+        "qualifying_in_window_cents": 200000,
+        "route": "part_212_protected_amount"
+      },
+      "review_day_deposit_included_in_review_balance_cents": 100000,
+      "reviewed": "2025-07-01"
+    },
+    {
+      "appendix_c_protected_amount_example": 5,
+      "order_face_amount_context_only_cents": 380000,
+      "received": "2025-03-22",
+      "reported_in_window_beneficiary_groups": [
+        {
+          "qualifying_beneficiary": "order_target",
+          "reported_in_window_deposit_count": 2,
+          "reported_in_window_subtotal_cents": 300000
+        },
+        {
+          "qualifying_beneficiary": "account_co_owner",
+          "reported_in_window_deposit_count": 2,
+          "reported_in_window_subtotal_cents": 400000
+        }
+      ],
+      "result": {
+        "appendix_a_account_holder_notice_required": false,
+        "arithmetic_excess_cents": 0,
+        "balance_at_review_cents": 700000,
+        "lookback_earliest_inclusive": "2025-01-21",
+        "lookback_latest_inclusive": "2025-03-21",
+        "part_212_account_review_performed": true,
+        "protected_cents": 700000,
+        "qualifying_in_window_cents": 700000,
+        "route": "part_212_protected_amount"
+      },
+      "reviewed": "2025-03-22",
+      "source_resolution": "Four dates and individual amounts not supplied; only two in-window subtotals."
+    }
+  ],
+  "schema": "cfr-part-212-appendix-c-replay/v1",
+  "scope": [
+    "Historical date-only computation fixture, not a banking calendar, an authentication routine, or a determination about any actual account or order.",
+    "Appendix C examples give no years. Use 2025 purely to serialize month-day dates; ignore printed weekdays (the first monetary example's April 1 and April 30 weekday labels cannot coexist). Lookback includes both book-date endpoints and excludes review date, even if a same-day credit is included in the supplied balance snapshot. This is a book-date abstraction with no intraday posting records, not a decision about actual open or close times.",
+    "Appendix B is a prequalified attached Notice of Right to Garnish Federal Benefits; Appendix A is the different account-holder notice model. A customary route does not compute a protected amount or excess here, and is not a legal conclusion about garnishment or ordinary notices.",
+    "Arithmetic excess is not an authorized hold or seizure; additional exemptions and state-law handling, exact intraday posting, fees, timing compliance and overdrafts are outside scope.",
+    "Order identity, qualifying deposits and verified review-time balance are inputs. Prior reviewed IDs refer only to completed qualifying \u00a7212.6 reviews for this account. Account scope is held fixed; no continuing garnishment of later credits is modeled."
+  ],
+  "section_path_and_boundary_controls": {
+    "covered_but_zero_review_balance": {
+      "appendix_a_account_holder_notice_required": false,
+      "arithmetic_excess_cents": 0,
+      "balance_at_review_cents": 0,
+      "lookback_earliest_inclusive": "2025-10-01",
+      "lookback_latest_inclusive": "2025-12-01",
+      "part_212_account_review_performed": true,
+      "protected_cents": 0,
+      "qualifying_in_window_cents": 800,
+      "route": "part_212_protected_amount"
+    },
+    "inclusive_book_endpoints_and_review_day_excluded": {
+      "appendix_a_account_holder_notice_required": true,
+      "arithmetic_excess_cents": 1200,
+      "balance_at_review_cents": 2000,
+      "lookback_earliest_inclusive": "2025-10-01",
+      "lookback_latest_inclusive": "2025-12-01",
+      "part_212_account_review_performed": true,
+      "protected_cents": 800,
+      "qualifying_in_window_cents": 800,
+      "route": "part_212_protected_amount"
+    },
+    "new_order_fresh_review_of_same_account": {
+      "appendix_a_account_holder_notice_required": true,
+      "arithmetic_excess_cents": 1800,
+      "balance_at_review_cents": 3000,
+      "lookback_earliest_inclusive": "2025-10-02",
+      "lookback_latest_inclusive": "2025-12-02",
+      "part_212_account_review_performed": true,
+      "protected_cents": 1200,
+      "qualifying_in_window_cents": 1200,
+      "route": "part_212_protected_amount"
+    },
+    "no_qualifying_in_window_deposit": {
+      "appendix_a_account_holder_notice_required": false,
+      "arithmetic_excess_cents": null,
+      "balance_at_review_cents": 2000,
+      "lookback_earliest_inclusive": "2025-10-01",
+      "lookback_latest_inclusive": "2025-12-01",
+      "part_212_account_review_performed": true,
+      "protected_cents": null,
+      "qualifying_in_window_cents": 0,
+      "route": "customary_no_qualifying_in_window_deposit"
+    },
+    "qualified_attached_appendix_b": {
+      "appendix_a_account_holder_notice_required": null,
+      "arithmetic_excess_cents": null,
+      "balance_at_review_cents": null,
+      "lookback_earliest_inclusive": null,
+      "lookback_latest_inclusive": null,
+      "part_212_account_review_performed": false,
+      "protected_cents": null,
+      "qualifying_in_window_cents": null,
+      "route": "customary_qualified_attached_appendix_b"
+    },
+    "same_order_served_again_after_review": {
+      "appendix_a_account_holder_notice_required": false,
+      "arithmetic_excess_cents": null,
+      "balance_at_review_cents": null,
+      "lookback_earliest_inclusive": null,
+      "lookback_latest_inclusive": null,
+      "part_212_account_review_performed": false,
+      "protected_cents": null,
+      "qualifying_in_window_cents": null,
+      "route": "no_new_review_or_action_same_order"
+    }
+  },
+  "source": {
+    "appendix": "C",
+    "edition_as_of": "2025-07-01",
+    "printed_pages": [
+      66,
+      67
+    ],
+    "sha256": "795aa4d07b8e4d5c7c7424479bb14d9783386de8cd289add44d6398eaae87e93",
+    "transcription": "Manually normalized short fixture data; not live parsing.",
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title31-vol2/xhtml/CFR-2025-title31-vol2-part212.html"
+  }
+}

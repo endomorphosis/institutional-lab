@@ -1,0 +1,6 @@
+import ProtectedBalance
+
+#print axioms ProtectedBalance.amount_partition
+#print axioms ProtectedBalance.notice_exact_range
+#print axioms ProtectedBalance.full_balance_has_no_excess
+#print axioms ProtectedBalance.equal_balance_different_access
