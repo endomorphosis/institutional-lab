@@ -89,3 +89,6 @@ python3 -m empirical.eu_commitment_vintages.build_benchmark \
   | diff -u empirical/eu_commitment_vintages/benchmark.json -
 python3 -m unittest discover -s empirical/tests -p test_eu_commitment_vintages.py -v
 ```
+
+The [payment-stages companion](EU_PAYMENT_STAGES.md) independently
+reconciles the reinstatement lines and tracks a separate payment review.

@@ -1,0 +1,160 @@
+{
+  "cohesion_commitment_and_payment_appropriation_changes": {
+    "actual_disbursement_eur_observed": null,
+    "budget_year": 2026,
+    "existing_payment_appropriations_eur_observed": null,
+    "lines": [
+      {
+        "additional_commitment_appropriations_eur": 1581014834,
+        "additional_payment_appropriations_eur": 0,
+        "budget_line": "05.02.01",
+        "run375_commitment_amount_sum_eur": 1581014834,
+        "run375_original_vintage_amounts_eur": {
+          "2024": 775337620,
+          "2025": 805677214
+        }
+      },
+      {
+        "additional_commitment_appropriations_eur": 493160347,
+        "additional_payment_appropriations_eur": 0,
+        "budget_line": "05.03.01",
+        "run375_commitment_amount_sum_eur": 493160347,
+        "run375_original_vintage_amounts_eur": {
+          "2024": 241903583,
+          "2025": 251256764
+        }
+      },
+      {
+        "additional_commitment_appropriations_eur": 105527341,
+        "additional_payment_appropriations_eur": 0,
+        "budget_line": "07.02.01",
+        "run375_commitment_amount_sum_eur": 105527341,
+        "run375_original_vintage_amounts_eur": {
+          "2024": 51771573,
+          "2025": 53755768
+        }
+      },
+      {
+        "additional_commitment_appropriations_eur": 21462250,
+        "additional_payment_appropriations_eur": 0,
+        "budget_line": "09.03.01",
+        "run375_commitment_amount_sum_eur": 21462250,
+        "run375_original_vintage_amounts_eur": {
+          "2024": 10644972,
+          "2025": 10817278
+        }
+      }
+    ],
+    "printed_and_recomputed_total": {
+      "additional_commitment_appropriations_eur": 2201164772,
+      "additional_payment_appropriations_eur": 0
+    },
+    "record": "commission_draft_amending_budget_section_2_2",
+    "scope": "Changes proposed on these four lines, not the entire draft budget, a payment-authorisation decision, or a cash receipt.",
+    "zero_incremental_payment_appropriation_rows": 4
+  },
+  "comparison_scope": "Only the two Cohesion source tables are joined, by four budget lines. The RRF request is a different instrument and unit of analysis. No cross-instrument money totals, probabilities, cash or causal effects are inferred. Null means the value is not established in these records, not zero or no event.",
+  "input_receipts": {
+    "normalized_transcription": {
+      "bytes": 3689,
+      "sha256": "61913870d913cee2559a392e1f64f64b42fdf9776999ea133d0d06ba2d82d962"
+    },
+    "raw_optional_verification_scope": "Two byte-pinned sources only: draft budget HTML and preliminary RRF PDF. Calendar and methodology are manually referenced official sources.",
+    "run375_benchmark": {
+      "bytes": 9664,
+      "path": "empirical/eu_commitment_vintages/benchmark.json",
+      "sha256": "385db8a484a1383886c0ac683b0da5e4420c9e8f3d2b5910d7ffc26df948a571"
+    }
+  },
+  "rrf_preliminary_payment_request_assessment": {
+    "amounts_not_identified_by_this_record": {
+      "affected_grant_amount_eur": null,
+      "authorised_payment_eur": null,
+      "disbursement_eur": null,
+      "final_reduction_eur": null
+    },
+    "assessment": {
+      "assessment_stage": "preliminary_commission_assessment_transmitted_to_efc",
+      "country": "Hungary",
+      "first_loan_support_installment_items_in_request": 7,
+      "first_non_repayable_support_installment_items_in_request": 120,
+      "months_to_submit_observations_from_communication": 2,
+      "overall_items_in_request": 127,
+      "overall_preliminarily_positive": 126,
+      "payment_time_limit_suspended_for_amount_that_may_be_reduced_from_grant": true,
+      "procedure_may_lead_to_proportionate_reduction": true,
+      "sole_preliminarily_unsatisfactory": {
+        "installment": "non_repayable_support",
+        "milestone_id": 93
+      }
+    },
+    "closure_calendar_not_case_outcomes": {
+      "commission_payment_deadline": "2026-12-31",
+      "completion_deadline": "2026-08-31",
+      "efc_opinion_indicative_by": "2026-12-08",
+      "payment_authorisation_indicative_by": "2026-12-18",
+      "preliminary_assessment_indicative_by": "2026-11-20",
+      "request_submission_deadline": "2026-09-30"
+    },
+    "observed_dates_and_unobserved_stages_in_this_record": {
+      "disbursement_date": null,
+      "efc_opinion_date": null,
+      "final_reduction_decision_date": null,
+      "observations_period_communication_date": null,
+      "payment_authorisation_date": null,
+      "preliminary_assessment_dated": "2026-11-20",
+      "request_submitted": "2026-09-30"
+    },
+    "preliminary_item_count_breakdown": {
+      "combined": {
+        "items_in_request": 127,
+        "positive": 126
+      },
+      "first_loan_support_installment": {
+        "items_in_request": 7,
+        "positive": 7
+      },
+      "first_non_repayable_support_installment": {
+        "items_in_request": 120,
+        "positive": 119
+      },
+      "interpretation": "Grant and loan positives derived from overall counts and sole grant exception; not euro weights."
+    },
+    "scope": "A payment time-limit suspension for the potentially reduced non-repayable amount is not a final reduction, a whole-installment suspension, or an authorised or paid amount. The applicable methodology differentiates weights and adjustments by item; counts cannot be used as shares of the request's money."
+  },
+  "schema": "eu-hungary-payment-stages-benchmark-v1",
+  "sources": {
+    "draft_amending_budget": {
+      "bytes": 190828,
+      "identifier": "COM(2026) 950 final, Draft Amending Budget No 3/2026",
+      "locator": "Section 2.2, Hungary reinstatement table (four rows and total)",
+      "publisher": "European Commission / Publications Office of the European Union",
+      "raw_file": "dab.html",
+      "sha256": "6f71554752b9d46f4713cacf2a94c604f14605ec39082c4df70f180f00d2698c",
+      "url": "https://publications.europa.eu/resource/cellar/45e51e03-c3bb-11f1-bfcb-01aa75ed71a1.0001.03/DOC_1"
+    },
+    "rrf_calendar": {
+      "identifier": "C(2026) 2647 final",
+      "locator": "Sections 3.1\u20133.3, RRF closure deadlines and indicative processing schedule",
+      "publisher": "European Commission",
+      "raw_file": null,
+      "url": "https://reforms-investments.ec.europa.eu/document/download/3d001b2d-e81b-47c4-afdf-f5ec7e92a1b5_en?filename=C_2026_2647_1_HU_ACT_part1_v3.pdf"
+    },
+    "rrf_method": {
+      "identifier": "COM(2023) 99 final",
+      "locator": "Annex II, unit value, differentiated coefficients, and further adjustments",
+      "publisher": "European Commission",
+      "raw_file": null,
+      "url": "https://commission.europa.eu/system/files/2023-02/COM_2023_99_1_EN.pdf#page=16"
+    },
+    "rrf_preliminary": {
+      "bytes": 3079382,
+      "identifier": "C(2026) 8445 annex, Hungary first RRF payment request",
+      "locator": "Executive summary, PDF pages 1\u20132",
+      "publisher": "European Commission",
+      "raw_file": "rrf.pdf",
+      "sha256": "a2e923bce29470da38b540f5b5bb92079fffc92a1c69b5948faec8b57502daa7",
+      "url": "https://reforms-investments.ec.europa.eu/document/download/ca39b69b-4fa4-4c07-b245-2d465fe17451_en?filename=C_2026_8445_1_EN_annexe_acte_autonome_nlw_part1_v1.pdf"
+    }
+  }
+}
