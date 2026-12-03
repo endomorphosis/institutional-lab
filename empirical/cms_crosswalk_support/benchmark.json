@@ -1,0 +1,265 @@
+{
+  "dental": {
+    "geography": {
+      "crosswalk_level_counts_as_printed": {
+        "0": 41833,
+        "1": 29,
+        "2": 8938,
+        "4": 1519
+      },
+      "duplicate_exact_state_plan_fips_zip_rows": 0,
+      "specific_zip_groups_as_published": [],
+      "specific_zip_rows": 0,
+      "specific_zip_rows_also_having_same_plan_county_00000_row": 0,
+      "zip_00000_rows": 52319
+    },
+    "old_plan_keys": 699,
+    "old_plan_keys_all_class": {
+      "different_issuer": 0,
+      "different_plan_same_issuer": 75,
+      "no_published_destination": 68,
+      "same_plan": 556
+    },
+    "old_plan_keys_any_class": {
+      "different_issuer": 0,
+      "different_plan_same_issuer": 75,
+      "no_published_destination": 68,
+      "same_plan": 556
+    },
+    "old_plan_keys_multiple_classes": 0,
+    "old_plan_support_patterns": {
+      "different_plan_same_issuer": 75,
+      "no_published_destination": 68,
+      "same_plan": 556
+    },
+    "rows": 52319,
+    "rows_by_class": {
+      "different_issuer": 0,
+      "different_plan_same_issuer": 5326,
+      "no_published_destination": 4863,
+      "same_plan": 42130
+    },
+    "rows_by_reason_then_class": {
+      "0": {
+        "same_plan": 42130
+      },
+      "1": {
+        "different_plan_same_issuer": 5326
+      },
+      "10": {
+        "no_published_destination": 3344
+      },
+      "5": {
+        "no_published_destination": 1519
+      }
+    },
+    "state_county_codes": 2157,
+    "states": 31,
+    "states_with_no_destination_rows": {
+      "AL": {
+        "all_rows": 1911,
+        "no_destination_rows": 172,
+        "old_plan_keys_with_no_destination": 4
+      },
+      "AR": {
+        "all_rows": 1404,
+        "no_destination_rows": 225,
+        "old_plan_keys_with_no_destination": 3
+      },
+      "IA": {
+        "all_rows": 1083,
+        "no_destination_rows": 198,
+        "old_plan_keys_with_no_destination": 2
+      },
+      "IL": {
+        "all_rows": 3344,
+        "no_destination_rows": 3344,
+        "old_plan_keys_with_no_destination": 37
+      },
+      "MI": {
+        "all_rows": 2929,
+        "no_destination_rows": 320,
+        "old_plan_keys_with_no_destination": 5
+      },
+      "MS": {
+        "all_rows": 1388,
+        "no_destination_rows": 246,
+        "old_plan_keys_with_no_destination": 3
+      },
+      "OH": {
+        "all_rows": 3267,
+        "no_destination_rows": 9,
+        "old_plan_keys_with_no_destination": 1
+      },
+      "OK": {
+        "all_rows": 1788,
+        "no_destination_rows": 154,
+        "old_plan_keys_with_no_destination": 2
+      },
+      "UT": {
+        "all_rows": 678,
+        "no_destination_rows": 87,
+        "old_plan_keys_with_no_destination": 3
+      },
+      "WI": {
+        "all_rows": 1782,
+        "no_destination_rows": 108,
+        "old_plan_keys_with_no_destination": 8
+      }
+    }
+  },
+  "illinois_context_unpinned": {
+    "cms_oep_faq": "https://www.cms.gov/files/document/2026-public-use-files-faqs.pdf#page=2",
+    "state_exchange": "https://getcovered.illinois.gov/plans-and-cost/2026-plan-changes.html"
+  },
+  "old_plan_keys_shared_between_qhp_and_dental": 0,
+  "pinned_sources": {
+    "crosswalk_csv": {
+      "bytes": 21053238,
+      "sha256": "bcbb4d945f565e604af22aeb88e572d684c9c387ee5a21f7b9fdbc01d72e188b",
+      "url": "https://data.healthcare.gov/datafile/py2026/plan_id_crosswalk_PUF.csv"
+    },
+    "dictionary_pdf": {
+      "bytes": 474787,
+      "sha256": "cf881549380fd764b7449911dfb3b80a5bba8e6367fa7ad1e5ea1359eda46c29",
+      "url": "https://www.cms.gov/files/document/plan-id-crosswalk-datadictionary-py26.pdf"
+    }
+  },
+  "qhp": {
+    "geography": {
+      "crosswalk_level_counts_as_printed": {
+        "0": 68775,
+        "1": 12457,
+        "2": 25195
+      },
+      "duplicate_exact_state_plan_fips_zip_rows": 0,
+      "specific_zip_groups_as_published": [
+        {
+          "base_mapping_class": "different_plan_same_issuer",
+          "county_fips": "48209",
+          "crosswalk_level": "2",
+          "reason_code": "6",
+          "rows": 2,
+          "state": "TX",
+          "zip": "78666"
+        }
+      ],
+      "specific_zip_rows": 2,
+      "specific_zip_rows_also_having_same_plan_county_00000_row": 0,
+      "zip_00000_rows": 106425
+    },
+    "old_plan_keys": 4541,
+    "old_plan_keys_all_class": {
+      "different_issuer": 298,
+      "different_plan_same_issuer": 587,
+      "no_published_destination": 347,
+      "same_plan": 3005
+    },
+    "old_plan_keys_any_class": {
+      "different_issuer": 534,
+      "different_plan_same_issuer": 705,
+      "no_published_destination": 347,
+      "same_plan": 3259
+    },
+    "old_plan_keys_multiple_classes": 304,
+    "old_plan_support_patterns": {
+      "different_issuer": 298,
+      "different_plan_same_issuer": 587,
+      "different_plan_same_issuer+different_issuer": 50,
+      "no_published_destination": 347,
+      "same_plan": 3005,
+      "same_plan+different_issuer": 186,
+      "same_plan+different_plan_same_issuer": 68
+    },
+    "rows": 106427,
+    "rows_by_class": {
+      "different_issuer": 12674,
+      "different_plan_same_issuer": 15718,
+      "no_published_destination": 3769,
+      "same_plan": 74266
+    },
+    "rows_by_reason_then_class": {
+      "0": {
+        "same_plan": 74266
+      },
+      "1": {
+        "different_plan_same_issuer": 977
+      },
+      "10": {
+        "no_published_destination": 3769
+      },
+      "2": {
+        "different_plan_same_issuer": 8912
+      },
+      "3": {
+        "different_plan_same_issuer": 240
+      },
+      "6": {
+        "different_plan_same_issuer": 5487
+      },
+      "7": {
+        "different_plan_same_issuer": 102
+      },
+      "8": {
+        "different_issuer": 12674
+      }
+    },
+    "state_county_codes": 2157,
+    "states": 31,
+    "states_with_no_destination_rows": {
+      "IL": {
+        "all_rows": 3769,
+        "no_destination_rows": 3769,
+        "old_plan_keys_with_no_destination": 347
+      }
+    }
+  },
+  "qhp_different_issuer_support": {
+    "at_least_one_published_row_different_issuer": 534,
+    "every_published_row_different_issuer": 298,
+    "sharp_maximum_uniform_old_plan_share": {
+      "fraction": "534/4541",
+      "percent_rounded_8dp": "11.75952433"
+    },
+    "sharp_minimum_uniform_old_plan_share": {
+      "fraction": "298/4541",
+      "percent_rounded_8dp": "6.56243118"
+    },
+    "uniform_old_plan_denominator": 4541,
+    "uniform_published_row_count": 12674,
+    "uniform_published_row_denominator": 106427,
+    "uniform_published_row_share": {
+      "fraction": "12674/106427",
+      "percent_rounded_8dp": "11.90863221"
+    }
+  },
+  "qhp_excluding_illinois_sensitivity": {
+    "at_least_one_published_row_different_issuer": 534,
+    "every_published_row_different_issuer": 298,
+    "sharp_maximum_uniform_old_plan_share": {
+      "fraction": "89/699",
+      "percent_rounded_8dp": "12.73247496"
+    },
+    "sharp_minimum_uniform_old_plan_share": {
+      "fraction": "149/2097",
+      "percent_rounded_8dp": "7.10538865"
+    },
+    "uniform_old_plan_denominator": 4194,
+    "uniform_published_row_count": 12674,
+    "uniform_published_row_denominator": 102658,
+    "uniform_published_row_share": {
+      "fraction": "6337/51329",
+      "percent_rounded_8dp": "12.34584738"
+    }
+  },
+  "raw_rows_excluding_header": 158746,
+  "schema": "cms-py26-nominal-crosswalk-support-v1",
+  "scope": [
+    "PY2026 nominal base mappings from 2025 plan to 2026 plan in the published Exchange PUF. QHP (DentalPlan=N) and stand-alone dental (DentalPlan=Y) are separate.",
+    "Mapping classes compare actual base plan/issuer strings. No published destination requires both sentinel IDs. QHP code 8 and code 10 reconcile to different issuer and the sentinel, respectively, in this pinned file. Dictionary reason meanings are vintage-specific.",
+    "Geographic rows retain the source county/ZIP strings and crosswalk level. ZIP 00000 means the published county row is not ZIP-split, not proof of exhaustive options or rule precedence. Age-off and bronze-to-silver CSR alternatives are outside scope.",
+    "Select a listed old QHP plan key (state plus prior ID) uniformly, then hypothetically select any one of that key's published rows. The all/any endpoint shares are sharp only under this row-choice convention, not constraints on what an enrollee could select.",
+    "For QHPs, all no-destination rows are Illinois rows and all Illinois rows have that sentinel. Illinois moved to its own platform; this federal PUF sentinel is not evidence of missing Illinois coverage or reenrollment. The exclusion sensitivity changes the denominator, not the numerator.",
+    "A uniform published row weights plans by their number of published rows; neither this nor the uniform plan convention weights people or interprets an actual automatic enrollment. May not be read as a bound on households, issuer exits or effectuated coverage."
+  ]
+}

@@ -1,0 +1,6 @@
+import CrosswalkSupport
+
+#print axioms CrosswalkSupport.equal_plan_envelope
+#print axioms CrosswalkSupport.envelope_width
+#print axioms CrosswalkSupport.majority_iff
+#print axioms CrosswalkSupport.row_multiplicity_reverses_majority

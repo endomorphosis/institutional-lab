@@ -19,7 +19,7 @@ At a given year the same recorded counts yield different state rankings. Among 4
 
 ## What the fields do not measure
 
-An off-default selection can be another plan with the same issuer. Conversely, if the prior plan or issuer stops offering coverage, CMS may assign someone to a different plan or issuer without an active selection. A selection is not an effectuated policy, renewal among all previously covered people, issuer loss, geographic movement, or welfare. Active selection also does not establish that a person acted without assistance or had an equally useful set of choices.
+An off-default selection can be another plan with the same issuer. Conversely, if the prior plan or issuer stops offering coverage, CMS may assign someone to a different plan or issuer without an active selection. The [separate published crosswalk audit](CMS_CROSSWALK_SUPPORT.md) measures nominal prior-plan to default-issuer mapping support, not this consumer selection population. A selection is not an effectuated policy, renewal among all previously covered people, issuer loss, geographic movement, or welfare. Active selection also does not establish that a person acted without assistance or had an equally useful set of choices.
 
 CMS notes that the specific household-dependent bronze-to-silver crosswalk policy used for 2024 and 2025 is not accounted for in the PUF switching measure and was removed for 2026. The benchmark preserves both published vintages as-is. It cannot establish a stable choice rule across time or attribute changes to that policy, subsidies, the insurer menu, or any other cause.
 
