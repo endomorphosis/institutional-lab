@@ -1,0 +1,8 @@
+import ReviewDeadline
+
+#print axioms ReviewDeadline.protected_keeps_preexisting_access
+#print axioms ReviewDeadline.full_requires_invoice_and_target
+#print axioms ReviewDeadline.protected_concedes_at_most_full
+#print axioms ReviewDeadline.terminal_net
+#print axioms ReviewDeadline.late_inflow_covers_residual
+#print axioms ReviewDeadline.same_net_different_access

@@ -1,0 +1,2072 @@
+{
+  "design": {
+    "adjudicated_cases": [
+      "cleared_inability",
+      "cleared_compliance",
+      "substantiated_refusal"
+    ],
+    "essential_invoice": 5,
+    "initial_cash_cases": [
+      4,
+      5,
+      8,
+      9
+    ],
+    "later_certain_inflow": 9,
+    "ledger_stage_order": [
+      "after_hold_post",
+      "after_service_cutoff",
+      "after_certain_inflow",
+      "after_invoice_cure_before_review",
+      "after_final_review"
+    ],
+    "maximum_hold": 4,
+    "policies": [
+      "stay",
+      "full_hold",
+      "protected_hold"
+    ]
+  },
+  "fixtures": [
+    {
+      "cases": {
+        "cleared_compliance": {
+          "full_hold": {
+            "adjudicated_case": "cleared_compliance",
+            "cash_required_for_service": 5,
+            "deposit_applied_to_penalty": 0,
+            "deposit_released": 4,
+            "final_liquid_cash": 8,
+            "final_penalty": 0,
+            "incremental_service_loss_from_hold": false,
+            "initial_cash_insufficient_without_hold": true,
+            "late_invoice_payment": 5,
+            "ledger_endpoints": {
+              "after_certain_inflow": {
+                "held": 4,
+                "inflow_received": 9,
+                "invoice_paid": 0,
+                "liquid": 9,
+                "penalty_remitted": 0
+              },
+              "after_final_review": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 8,
+                "penalty_remitted": 0
+              },
+              "after_hold_post": {
+                "held": 4,
+                "inflow_received": 0,
+                "invoice_paid": 0,
+                "liquid": 0,
+                "penalty_remitted": 0
+              },
+              "after_invoice_cure_before_review": {
+                "held": 4,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 4,
+                "penalty_remitted": 0
+              },
+              "after_service_cutoff": {
+                "held": 4,
+                "inflow_received": 0,
+                "invoice_paid": 0,
+                "liquid": 0,
+                "penalty_remitted": 0
+              }
+            },
+            "penalty_paid_from_liquid_at_review": 0,
+            "placed_hold": 4,
+            "policy": "full_hold",
+            "same_flag_assumed": true,
+            "service_at_deadline": false,
+            "short_of_maximum_hold": 0,
+            "timely_invoice_payment": 0
+          },
+          "protected_hold": {
+            "adjudicated_case": "cleared_compliance",
+            "cash_required_for_service": 5,
+            "deposit_applied_to_penalty": 0,
+            "deposit_released": 0,
+            "final_liquid_cash": 8,
+            "final_penalty": 0,
+            "incremental_service_loss_from_hold": false,
+            "initial_cash_insufficient_without_hold": true,
+            "late_invoice_payment": 5,
+            "ledger_endpoints": {
+              "after_certain_inflow": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 0,
+                "liquid": 13,
+                "penalty_remitted": 0
+              },
+              "after_final_review": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 8,
+                "penalty_remitted": 0
+              },
+              "after_hold_post": {
+                "held": 0,
+                "inflow_received": 0,
+                "invoice_paid": 0,
+                "liquid": 4,
+                "penalty_remitted": 0
+              },
+              "after_invoice_cure_before_review": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 8,
+                "penalty_remitted": 0
+              },
+              "after_service_cutoff": {
+                "held": 0,
+                "inflow_received": 0,
+                "invoice_paid": 0,
+                "liquid": 4,
+                "penalty_remitted": 0
+              }
+            },
+            "penalty_paid_from_liquid_at_review": 0,
+            "placed_hold": 0,
+            "policy": "protected_hold",
+            "same_flag_assumed": true,
+            "service_at_deadline": false,
+            "short_of_maximum_hold": 4,
+            "timely_invoice_payment": 0
+          },
+          "stay": {
+            "adjudicated_case": "cleared_compliance",
+            "cash_required_for_service": 5,
+            "deposit_applied_to_penalty": 0,
+            "deposit_released": 0,
+            "final_liquid_cash": 8,
+            "final_penalty": 0,
+            "incremental_service_loss_from_hold": false,
+            "initial_cash_insufficient_without_hold": true,
+            "late_invoice_payment": 5,
+            "ledger_endpoints": {
+              "after_certain_inflow": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 0,
+                "liquid": 13,
+                "penalty_remitted": 0
+              },
+              "after_final_review": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 8,
+                "penalty_remitted": 0
+              },
+              "after_hold_post": {
+                "held": 0,
+                "inflow_received": 0,
+                "invoice_paid": 0,
+                "liquid": 4,
+                "penalty_remitted": 0
+              },
+              "after_invoice_cure_before_review": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 8,
+                "penalty_remitted": 0
+              },
+              "after_service_cutoff": {
+                "held": 0,
+                "inflow_received": 0,
+                "invoice_paid": 0,
+                "liquid": 4,
+                "penalty_remitted": 0
+              }
+            },
+            "penalty_paid_from_liquid_at_review": 0,
+            "placed_hold": 0,
+            "policy": "stay",
+            "same_flag_assumed": true,
+            "service_at_deadline": false,
+            "short_of_maximum_hold": 4,
+            "timely_invoice_payment": 0
+          }
+        },
+        "cleared_inability": {
+          "full_hold": {
+            "adjudicated_case": "cleared_inability",
+            "cash_required_for_service": 5,
+            "deposit_applied_to_penalty": 0,
+            "deposit_released": 4,
+            "final_liquid_cash": 8,
+            "final_penalty": 0,
+            "incremental_service_loss_from_hold": false,
+            "initial_cash_insufficient_without_hold": true,
+            "late_invoice_payment": 5,
+            "ledger_endpoints": {
+              "after_certain_inflow": {
+                "held": 4,
+                "inflow_received": 9,
+                "invoice_paid": 0,
+                "liquid": 9,
+                "penalty_remitted": 0
+              },
+              "after_final_review": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 8,
+                "penalty_remitted": 0
+              },
+              "after_hold_post": {
+                "held": 4,
+                "inflow_received": 0,
+                "invoice_paid": 0,
+                "liquid": 0,
+                "penalty_remitted": 0
+              },
+              "after_invoice_cure_before_review": {
+                "held": 4,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 4,
+                "penalty_remitted": 0
+              },
+              "after_service_cutoff": {
+                "held": 4,
+                "inflow_received": 0,
+                "invoice_paid": 0,
+                "liquid": 0,
+                "penalty_remitted": 0
+              }
+            },
+            "penalty_paid_from_liquid_at_review": 0,
+            "placed_hold": 4,
+            "policy": "full_hold",
+            "same_flag_assumed": true,
+            "service_at_deadline": false,
+            "short_of_maximum_hold": 0,
+            "timely_invoice_payment": 0
+          },
+          "protected_hold": {
+            "adjudicated_case": "cleared_inability",
+            "cash_required_for_service": 5,
+            "deposit_applied_to_penalty": 0,
+            "deposit_released": 0,
+            "final_liquid_cash": 8,
+            "final_penalty": 0,
+            "incremental_service_loss_from_hold": false,
+            "initial_cash_insufficient_without_hold": true,
+            "late_invoice_payment": 5,
+            "ledger_endpoints": {
+              "after_certain_inflow": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 0,
+                "liquid": 13,
+                "penalty_remitted": 0
+              },
+              "after_final_review": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 8,
+                "penalty_remitted": 0
+              },
+              "after_hold_post": {
+                "held": 0,
+                "inflow_received": 0,
+                "invoice_paid": 0,
+                "liquid": 4,
+                "penalty_remitted": 0
+              },
+              "after_invoice_cure_before_review": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 8,
+                "penalty_remitted": 0
+              },
+              "after_service_cutoff": {
+                "held": 0,
+                "inflow_received": 0,
+                "invoice_paid": 0,
+                "liquid": 4,
+                "penalty_remitted": 0
+              }
+            },
+            "penalty_paid_from_liquid_at_review": 0,
+            "placed_hold": 0,
+            "policy": "protected_hold",
+            "same_flag_assumed": true,
+            "service_at_deadline": false,
+            "short_of_maximum_hold": 4,
+            "timely_invoice_payment": 0
+          },
+          "stay": {
+            "adjudicated_case": "cleared_inability",
+            "cash_required_for_service": 5,
+            "deposit_applied_to_penalty": 0,
+            "deposit_released": 0,
+            "final_liquid_cash": 8,
+            "final_penalty": 0,
+            "incremental_service_loss_from_hold": false,
+            "initial_cash_insufficient_without_hold": true,
+            "late_invoice_payment": 5,
+            "ledger_endpoints": {
+              "after_certain_inflow": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 0,
+                "liquid": 13,
+                "penalty_remitted": 0
+              },
+              "after_final_review": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 8,
+                "penalty_remitted": 0
+              },
+              "after_hold_post": {
+                "held": 0,
+                "inflow_received": 0,
+                "invoice_paid": 0,
+                "liquid": 4,
+                "penalty_remitted": 0
+              },
+              "after_invoice_cure_before_review": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 8,
+                "penalty_remitted": 0
+              },
+              "after_service_cutoff": {
+                "held": 0,
+                "inflow_received": 0,
+                "invoice_paid": 0,
+                "liquid": 4,
+                "penalty_remitted": 0
+              }
+            },
+            "penalty_paid_from_liquid_at_review": 0,
+            "placed_hold": 0,
+            "policy": "stay",
+            "same_flag_assumed": true,
+            "service_at_deadline": false,
+            "short_of_maximum_hold": 4,
+            "timely_invoice_payment": 0
+          }
+        },
+        "substantiated_refusal": {
+          "full_hold": {
+            "adjudicated_case": "substantiated_refusal",
+            "cash_required_for_service": 5,
+            "deposit_applied_to_penalty": 4,
+            "deposit_released": 0,
+            "final_liquid_cash": 4,
+            "final_penalty": 4,
+            "incremental_service_loss_from_hold": false,
+            "initial_cash_insufficient_without_hold": true,
+            "late_invoice_payment": 5,
+            "ledger_endpoints": {
+              "after_certain_inflow": {
+                "held": 4,
+                "inflow_received": 9,
+                "invoice_paid": 0,
+                "liquid": 9,
+                "penalty_remitted": 0
+              },
+              "after_final_review": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 4,
+                "penalty_remitted": 4
+              },
+              "after_hold_post": {
+                "held": 4,
+                "inflow_received": 0,
+                "invoice_paid": 0,
+                "liquid": 0,
+                "penalty_remitted": 0
+              },
+              "after_invoice_cure_before_review": {
+                "held": 4,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 4,
+                "penalty_remitted": 0
+              },
+              "after_service_cutoff": {
+                "held": 4,
+                "inflow_received": 0,
+                "invoice_paid": 0,
+                "liquid": 0,
+                "penalty_remitted": 0
+              }
+            },
+            "penalty_paid_from_liquid_at_review": 0,
+            "placed_hold": 4,
+            "policy": "full_hold",
+            "same_flag_assumed": true,
+            "service_at_deadline": false,
+            "short_of_maximum_hold": 0,
+            "timely_invoice_payment": 0
+          },
+          "protected_hold": {
+            "adjudicated_case": "substantiated_refusal",
+            "cash_required_for_service": 5,
+            "deposit_applied_to_penalty": 0,
+            "deposit_released": 0,
+            "final_liquid_cash": 4,
+            "final_penalty": 4,
+            "incremental_service_loss_from_hold": false,
+            "initial_cash_insufficient_without_hold": true,
+            "late_invoice_payment": 5,
+            "ledger_endpoints": {
+              "after_certain_inflow": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 0,
+                "liquid": 13,
+                "penalty_remitted": 0
+              },
+              "after_final_review": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 4,
+                "penalty_remitted": 4
+              },
+              "after_hold_post": {
+                "held": 0,
+                "inflow_received": 0,
+                "invoice_paid": 0,
+                "liquid": 4,
+                "penalty_remitted": 0
+              },
+              "after_invoice_cure_before_review": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 8,
+                "penalty_remitted": 0
+              },
+              "after_service_cutoff": {
+                "held": 0,
+                "inflow_received": 0,
+                "invoice_paid": 0,
+                "liquid": 4,
+                "penalty_remitted": 0
+              }
+            },
+            "penalty_paid_from_liquid_at_review": 4,
+            "placed_hold": 0,
+            "policy": "protected_hold",
+            "same_flag_assumed": true,
+            "service_at_deadline": false,
+            "short_of_maximum_hold": 4,
+            "timely_invoice_payment": 0
+          },
+          "stay": {
+            "adjudicated_case": "substantiated_refusal",
+            "cash_required_for_service": 5,
+            "deposit_applied_to_penalty": 0,
+            "deposit_released": 0,
+            "final_liquid_cash": 4,
+            "final_penalty": 4,
+            "incremental_service_loss_from_hold": false,
+            "initial_cash_insufficient_without_hold": true,
+            "late_invoice_payment": 5,
+            "ledger_endpoints": {
+              "after_certain_inflow": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 0,
+                "liquid": 13,
+                "penalty_remitted": 0
+              },
+              "after_final_review": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 4,
+                "penalty_remitted": 4
+              },
+              "after_hold_post": {
+                "held": 0,
+                "inflow_received": 0,
+                "invoice_paid": 0,
+                "liquid": 4,
+                "penalty_remitted": 0
+              },
+              "after_invoice_cure_before_review": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 8,
+                "penalty_remitted": 0
+              },
+              "after_service_cutoff": {
+                "held": 0,
+                "inflow_received": 0,
+                "invoice_paid": 0,
+                "liquid": 4,
+                "penalty_remitted": 0
+              }
+            },
+            "penalty_paid_from_liquid_at_review": 4,
+            "placed_hold": 0,
+            "policy": "stay",
+            "same_flag_assumed": true,
+            "service_at_deadline": false,
+            "short_of_maximum_hold": 4,
+            "timely_invoice_payment": 0
+          }
+        }
+      },
+      "full_hold_vs_protected_hold_collateral_difference": 4,
+      "initial_cash": 4,
+      "preexisting_service_shortfall_without_hold": true
+    },
+    {
+      "cases": {
+        "cleared_compliance": {
+          "full_hold": {
+            "adjudicated_case": "cleared_compliance",
+            "cash_required_for_service": 5,
+            "deposit_applied_to_penalty": 0,
+            "deposit_released": 4,
+            "final_liquid_cash": 9,
+            "final_penalty": 0,
+            "incremental_service_loss_from_hold": true,
+            "initial_cash_insufficient_without_hold": false,
+            "late_invoice_payment": 5,
+            "ledger_endpoints": {
+              "after_certain_inflow": {
+                "held": 4,
+                "inflow_received": 9,
+                "invoice_paid": 0,
+                "liquid": 10,
+                "penalty_remitted": 0
+              },
+              "after_final_review": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 9,
+                "penalty_remitted": 0
+              },
+              "after_hold_post": {
+                "held": 4,
+                "inflow_received": 0,
+                "invoice_paid": 0,
+                "liquid": 1,
+                "penalty_remitted": 0
+              },
+              "after_invoice_cure_before_review": {
+                "held": 4,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 5,
+                "penalty_remitted": 0
+              },
+              "after_service_cutoff": {
+                "held": 4,
+                "inflow_received": 0,
+                "invoice_paid": 0,
+                "liquid": 1,
+                "penalty_remitted": 0
+              }
+            },
+            "penalty_paid_from_liquid_at_review": 0,
+            "placed_hold": 4,
+            "policy": "full_hold",
+            "same_flag_assumed": true,
+            "service_at_deadline": false,
+            "short_of_maximum_hold": 0,
+            "timely_invoice_payment": 0
+          },
+          "protected_hold": {
+            "adjudicated_case": "cleared_compliance",
+            "cash_required_for_service": 5,
+            "deposit_applied_to_penalty": 0,
+            "deposit_released": 0,
+            "final_liquid_cash": 9,
+            "final_penalty": 0,
+            "incremental_service_loss_from_hold": false,
+            "initial_cash_insufficient_without_hold": false,
+            "late_invoice_payment": 0,
+            "ledger_endpoints": {
+              "after_certain_inflow": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 9,
+                "penalty_remitted": 0
+              },
+              "after_final_review": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 9,
+                "penalty_remitted": 0
+              },
+              "after_hold_post": {
+                "held": 0,
+                "inflow_received": 0,
+                "invoice_paid": 0,
+                "liquid": 5,
+                "penalty_remitted": 0
+              },
+              "after_invoice_cure_before_review": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 9,
+                "penalty_remitted": 0
+              },
+              "after_service_cutoff": {
+                "held": 0,
+                "inflow_received": 0,
+                "invoice_paid": 5,
+                "liquid": 0,
+                "penalty_remitted": 0
+              }
+            },
+            "penalty_paid_from_liquid_at_review": 0,
+            "placed_hold": 0,
+            "policy": "protected_hold",
+            "same_flag_assumed": true,
+            "service_at_deadline": true,
+            "short_of_maximum_hold": 4,
+            "timely_invoice_payment": 5
+          },
+          "stay": {
+            "adjudicated_case": "cleared_compliance",
+            "cash_required_for_service": 5,
+            "deposit_applied_to_penalty": 0,
+            "deposit_released": 0,
+            "final_liquid_cash": 9,
+            "final_penalty": 0,
+            "incremental_service_loss_from_hold": false,
+            "initial_cash_insufficient_without_hold": false,
+            "late_invoice_payment": 0,
+            "ledger_endpoints": {
+              "after_certain_inflow": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 9,
+                "penalty_remitted": 0
+              },
+              "after_final_review": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 9,
+                "penalty_remitted": 0
+              },
+              "after_hold_post": {
+                "held": 0,
+                "inflow_received": 0,
+                "invoice_paid": 0,
+                "liquid": 5,
+                "penalty_remitted": 0
+              },
+              "after_invoice_cure_before_review": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 9,
+                "penalty_remitted": 0
+              },
+              "after_service_cutoff": {
+                "held": 0,
+                "inflow_received": 0,
+                "invoice_paid": 5,
+                "liquid": 0,
+                "penalty_remitted": 0
+              }
+            },
+            "penalty_paid_from_liquid_at_review": 0,
+            "placed_hold": 0,
+            "policy": "stay",
+            "same_flag_assumed": true,
+            "service_at_deadline": true,
+            "short_of_maximum_hold": 4,
+            "timely_invoice_payment": 5
+          }
+        },
+        "cleared_inability": {
+          "full_hold": {
+            "adjudicated_case": "cleared_inability",
+            "cash_required_for_service": 5,
+            "deposit_applied_to_penalty": 0,
+            "deposit_released": 4,
+            "final_liquid_cash": 9,
+            "final_penalty": 0,
+            "incremental_service_loss_from_hold": true,
+            "initial_cash_insufficient_without_hold": false,
+            "late_invoice_payment": 5,
+            "ledger_endpoints": {
+              "after_certain_inflow": {
+                "held": 4,
+                "inflow_received": 9,
+                "invoice_paid": 0,
+                "liquid": 10,
+                "penalty_remitted": 0
+              },
+              "after_final_review": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 9,
+                "penalty_remitted": 0
+              },
+              "after_hold_post": {
+                "held": 4,
+                "inflow_received": 0,
+                "invoice_paid": 0,
+                "liquid": 1,
+                "penalty_remitted": 0
+              },
+              "after_invoice_cure_before_review": {
+                "held": 4,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 5,
+                "penalty_remitted": 0
+              },
+              "after_service_cutoff": {
+                "held": 4,
+                "inflow_received": 0,
+                "invoice_paid": 0,
+                "liquid": 1,
+                "penalty_remitted": 0
+              }
+            },
+            "penalty_paid_from_liquid_at_review": 0,
+            "placed_hold": 4,
+            "policy": "full_hold",
+            "same_flag_assumed": true,
+            "service_at_deadline": false,
+            "short_of_maximum_hold": 0,
+            "timely_invoice_payment": 0
+          },
+          "protected_hold": {
+            "adjudicated_case": "cleared_inability",
+            "cash_required_for_service": 5,
+            "deposit_applied_to_penalty": 0,
+            "deposit_released": 0,
+            "final_liquid_cash": 9,
+            "final_penalty": 0,
+            "incremental_service_loss_from_hold": false,
+            "initial_cash_insufficient_without_hold": false,
+            "late_invoice_payment": 0,
+            "ledger_endpoints": {
+              "after_certain_inflow": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 9,
+                "penalty_remitted": 0
+              },
+              "after_final_review": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 9,
+                "penalty_remitted": 0
+              },
+              "after_hold_post": {
+                "held": 0,
+                "inflow_received": 0,
+                "invoice_paid": 0,
+                "liquid": 5,
+                "penalty_remitted": 0
+              },
+              "after_invoice_cure_before_review": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 9,
+                "penalty_remitted": 0
+              },
+              "after_service_cutoff": {
+                "held": 0,
+                "inflow_received": 0,
+                "invoice_paid": 5,
+                "liquid": 0,
+                "penalty_remitted": 0
+              }
+            },
+            "penalty_paid_from_liquid_at_review": 0,
+            "placed_hold": 0,
+            "policy": "protected_hold",
+            "same_flag_assumed": true,
+            "service_at_deadline": true,
+            "short_of_maximum_hold": 4,
+            "timely_invoice_payment": 5
+          },
+          "stay": {
+            "adjudicated_case": "cleared_inability",
+            "cash_required_for_service": 5,
+            "deposit_applied_to_penalty": 0,
+            "deposit_released": 0,
+            "final_liquid_cash": 9,
+            "final_penalty": 0,
+            "incremental_service_loss_from_hold": false,
+            "initial_cash_insufficient_without_hold": false,
+            "late_invoice_payment": 0,
+            "ledger_endpoints": {
+              "after_certain_inflow": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 9,
+                "penalty_remitted": 0
+              },
+              "after_final_review": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 9,
+                "penalty_remitted": 0
+              },
+              "after_hold_post": {
+                "held": 0,
+                "inflow_received": 0,
+                "invoice_paid": 0,
+                "liquid": 5,
+                "penalty_remitted": 0
+              },
+              "after_invoice_cure_before_review": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 9,
+                "penalty_remitted": 0
+              },
+              "after_service_cutoff": {
+                "held": 0,
+                "inflow_received": 0,
+                "invoice_paid": 5,
+                "liquid": 0,
+                "penalty_remitted": 0
+              }
+            },
+            "penalty_paid_from_liquid_at_review": 0,
+            "placed_hold": 0,
+            "policy": "stay",
+            "same_flag_assumed": true,
+            "service_at_deadline": true,
+            "short_of_maximum_hold": 4,
+            "timely_invoice_payment": 5
+          }
+        },
+        "substantiated_refusal": {
+          "full_hold": {
+            "adjudicated_case": "substantiated_refusal",
+            "cash_required_for_service": 5,
+            "deposit_applied_to_penalty": 4,
+            "deposit_released": 0,
+            "final_liquid_cash": 5,
+            "final_penalty": 4,
+            "incremental_service_loss_from_hold": true,
+            "initial_cash_insufficient_without_hold": false,
+            "late_invoice_payment": 5,
+            "ledger_endpoints": {
+              "after_certain_inflow": {
+                "held": 4,
+                "inflow_received": 9,
+                "invoice_paid": 0,
+                "liquid": 10,
+                "penalty_remitted": 0
+              },
+              "after_final_review": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 5,
+                "penalty_remitted": 4
+              },
+              "after_hold_post": {
+                "held": 4,
+                "inflow_received": 0,
+                "invoice_paid": 0,
+                "liquid": 1,
+                "penalty_remitted": 0
+              },
+              "after_invoice_cure_before_review": {
+                "held": 4,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 5,
+                "penalty_remitted": 0
+              },
+              "after_service_cutoff": {
+                "held": 4,
+                "inflow_received": 0,
+                "invoice_paid": 0,
+                "liquid": 1,
+                "penalty_remitted": 0
+              }
+            },
+            "penalty_paid_from_liquid_at_review": 0,
+            "placed_hold": 4,
+            "policy": "full_hold",
+            "same_flag_assumed": true,
+            "service_at_deadline": false,
+            "short_of_maximum_hold": 0,
+            "timely_invoice_payment": 0
+          },
+          "protected_hold": {
+            "adjudicated_case": "substantiated_refusal",
+            "cash_required_for_service": 5,
+            "deposit_applied_to_penalty": 0,
+            "deposit_released": 0,
+            "final_liquid_cash": 5,
+            "final_penalty": 4,
+            "incremental_service_loss_from_hold": false,
+            "initial_cash_insufficient_without_hold": false,
+            "late_invoice_payment": 0,
+            "ledger_endpoints": {
+              "after_certain_inflow": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 9,
+                "penalty_remitted": 0
+              },
+              "after_final_review": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 5,
+                "penalty_remitted": 4
+              },
+              "after_hold_post": {
+                "held": 0,
+                "inflow_received": 0,
+                "invoice_paid": 0,
+                "liquid": 5,
+                "penalty_remitted": 0
+              },
+              "after_invoice_cure_before_review": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 9,
+                "penalty_remitted": 0
+              },
+              "after_service_cutoff": {
+                "held": 0,
+                "inflow_received": 0,
+                "invoice_paid": 5,
+                "liquid": 0,
+                "penalty_remitted": 0
+              }
+            },
+            "penalty_paid_from_liquid_at_review": 4,
+            "placed_hold": 0,
+            "policy": "protected_hold",
+            "same_flag_assumed": true,
+            "service_at_deadline": true,
+            "short_of_maximum_hold": 4,
+            "timely_invoice_payment": 5
+          },
+          "stay": {
+            "adjudicated_case": "substantiated_refusal",
+            "cash_required_for_service": 5,
+            "deposit_applied_to_penalty": 0,
+            "deposit_released": 0,
+            "final_liquid_cash": 5,
+            "final_penalty": 4,
+            "incremental_service_loss_from_hold": false,
+            "initial_cash_insufficient_without_hold": false,
+            "late_invoice_payment": 0,
+            "ledger_endpoints": {
+              "after_certain_inflow": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 9,
+                "penalty_remitted": 0
+              },
+              "after_final_review": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 5,
+                "penalty_remitted": 4
+              },
+              "after_hold_post": {
+                "held": 0,
+                "inflow_received": 0,
+                "invoice_paid": 0,
+                "liquid": 5,
+                "penalty_remitted": 0
+              },
+              "after_invoice_cure_before_review": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 9,
+                "penalty_remitted": 0
+              },
+              "after_service_cutoff": {
+                "held": 0,
+                "inflow_received": 0,
+                "invoice_paid": 5,
+                "liquid": 0,
+                "penalty_remitted": 0
+              }
+            },
+            "penalty_paid_from_liquid_at_review": 4,
+            "placed_hold": 0,
+            "policy": "stay",
+            "same_flag_assumed": true,
+            "service_at_deadline": true,
+            "short_of_maximum_hold": 4,
+            "timely_invoice_payment": 5
+          }
+        }
+      },
+      "full_hold_vs_protected_hold_collateral_difference": 4,
+      "initial_cash": 5,
+      "preexisting_service_shortfall_without_hold": false
+    },
+    {
+      "cases": {
+        "cleared_compliance": {
+          "full_hold": {
+            "adjudicated_case": "cleared_compliance",
+            "cash_required_for_service": 5,
+            "deposit_applied_to_penalty": 0,
+            "deposit_released": 4,
+            "final_liquid_cash": 12,
+            "final_penalty": 0,
+            "incremental_service_loss_from_hold": true,
+            "initial_cash_insufficient_without_hold": false,
+            "late_invoice_payment": 5,
+            "ledger_endpoints": {
+              "after_certain_inflow": {
+                "held": 4,
+                "inflow_received": 9,
+                "invoice_paid": 0,
+                "liquid": 13,
+                "penalty_remitted": 0
+              },
+              "after_final_review": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 12,
+                "penalty_remitted": 0
+              },
+              "after_hold_post": {
+                "held": 4,
+                "inflow_received": 0,
+                "invoice_paid": 0,
+                "liquid": 4,
+                "penalty_remitted": 0
+              },
+              "after_invoice_cure_before_review": {
+                "held": 4,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 8,
+                "penalty_remitted": 0
+              },
+              "after_service_cutoff": {
+                "held": 4,
+                "inflow_received": 0,
+                "invoice_paid": 0,
+                "liquid": 4,
+                "penalty_remitted": 0
+              }
+            },
+            "penalty_paid_from_liquid_at_review": 0,
+            "placed_hold": 4,
+            "policy": "full_hold",
+            "same_flag_assumed": true,
+            "service_at_deadline": false,
+            "short_of_maximum_hold": 0,
+            "timely_invoice_payment": 0
+          },
+          "protected_hold": {
+            "adjudicated_case": "cleared_compliance",
+            "cash_required_for_service": 5,
+            "deposit_applied_to_penalty": 0,
+            "deposit_released": 3,
+            "final_liquid_cash": 12,
+            "final_penalty": 0,
+            "incremental_service_loss_from_hold": false,
+            "initial_cash_insufficient_without_hold": false,
+            "late_invoice_payment": 0,
+            "ledger_endpoints": {
+              "after_certain_inflow": {
+                "held": 3,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 9,
+                "penalty_remitted": 0
+              },
+              "after_final_review": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 12,
+                "penalty_remitted": 0
+              },
+              "after_hold_post": {
+                "held": 3,
+                "inflow_received": 0,
+                "invoice_paid": 0,
+                "liquid": 5,
+                "penalty_remitted": 0
+              },
+              "after_invoice_cure_before_review": {
+                "held": 3,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 9,
+                "penalty_remitted": 0
+              },
+              "after_service_cutoff": {
+                "held": 3,
+                "inflow_received": 0,
+                "invoice_paid": 5,
+                "liquid": 0,
+                "penalty_remitted": 0
+              }
+            },
+            "penalty_paid_from_liquid_at_review": 0,
+            "placed_hold": 3,
+            "policy": "protected_hold",
+            "same_flag_assumed": true,
+            "service_at_deadline": true,
+            "short_of_maximum_hold": 1,
+            "timely_invoice_payment": 5
+          },
+          "stay": {
+            "adjudicated_case": "cleared_compliance",
+            "cash_required_for_service": 5,
+            "deposit_applied_to_penalty": 0,
+            "deposit_released": 0,
+            "final_liquid_cash": 12,
+            "final_penalty": 0,
+            "incremental_service_loss_from_hold": false,
+            "initial_cash_insufficient_without_hold": false,
+            "late_invoice_payment": 0,
+            "ledger_endpoints": {
+              "after_certain_inflow": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 12,
+                "penalty_remitted": 0
+              },
+              "after_final_review": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 12,
+                "penalty_remitted": 0
+              },
+              "after_hold_post": {
+                "held": 0,
+                "inflow_received": 0,
+                "invoice_paid": 0,
+                "liquid": 8,
+                "penalty_remitted": 0
+              },
+              "after_invoice_cure_before_review": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 12,
+                "penalty_remitted": 0
+              },
+              "after_service_cutoff": {
+                "held": 0,
+                "inflow_received": 0,
+                "invoice_paid": 5,
+                "liquid": 3,
+                "penalty_remitted": 0
+              }
+            },
+            "penalty_paid_from_liquid_at_review": 0,
+            "placed_hold": 0,
+            "policy": "stay",
+            "same_flag_assumed": true,
+            "service_at_deadline": true,
+            "short_of_maximum_hold": 4,
+            "timely_invoice_payment": 5
+          }
+        },
+        "cleared_inability": {
+          "full_hold": {
+            "adjudicated_case": "cleared_inability",
+            "cash_required_for_service": 5,
+            "deposit_applied_to_penalty": 0,
+            "deposit_released": 4,
+            "final_liquid_cash": 12,
+            "final_penalty": 0,
+            "incremental_service_loss_from_hold": true,
+            "initial_cash_insufficient_without_hold": false,
+            "late_invoice_payment": 5,
+            "ledger_endpoints": {
+              "after_certain_inflow": {
+                "held": 4,
+                "inflow_received": 9,
+                "invoice_paid": 0,
+                "liquid": 13,
+                "penalty_remitted": 0
+              },
+              "after_final_review": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 12,
+                "penalty_remitted": 0
+              },
+              "after_hold_post": {
+                "held": 4,
+                "inflow_received": 0,
+                "invoice_paid": 0,
+                "liquid": 4,
+                "penalty_remitted": 0
+              },
+              "after_invoice_cure_before_review": {
+                "held": 4,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 8,
+                "penalty_remitted": 0
+              },
+              "after_service_cutoff": {
+                "held": 4,
+                "inflow_received": 0,
+                "invoice_paid": 0,
+                "liquid": 4,
+                "penalty_remitted": 0
+              }
+            },
+            "penalty_paid_from_liquid_at_review": 0,
+            "placed_hold": 4,
+            "policy": "full_hold",
+            "same_flag_assumed": true,
+            "service_at_deadline": false,
+            "short_of_maximum_hold": 0,
+            "timely_invoice_payment": 0
+          },
+          "protected_hold": {
+            "adjudicated_case": "cleared_inability",
+            "cash_required_for_service": 5,
+            "deposit_applied_to_penalty": 0,
+            "deposit_released": 3,
+            "final_liquid_cash": 12,
+            "final_penalty": 0,
+            "incremental_service_loss_from_hold": false,
+            "initial_cash_insufficient_without_hold": false,
+            "late_invoice_payment": 0,
+            "ledger_endpoints": {
+              "after_certain_inflow": {
+                "held": 3,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 9,
+                "penalty_remitted": 0
+              },
+              "after_final_review": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 12,
+                "penalty_remitted": 0
+              },
+              "after_hold_post": {
+                "held": 3,
+                "inflow_received": 0,
+                "invoice_paid": 0,
+                "liquid": 5,
+                "penalty_remitted": 0
+              },
+              "after_invoice_cure_before_review": {
+                "held": 3,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 9,
+                "penalty_remitted": 0
+              },
+              "after_service_cutoff": {
+                "held": 3,
+                "inflow_received": 0,
+                "invoice_paid": 5,
+                "liquid": 0,
+                "penalty_remitted": 0
+              }
+            },
+            "penalty_paid_from_liquid_at_review": 0,
+            "placed_hold": 3,
+            "policy": "protected_hold",
+            "same_flag_assumed": true,
+            "service_at_deadline": true,
+            "short_of_maximum_hold": 1,
+            "timely_invoice_payment": 5
+          },
+          "stay": {
+            "adjudicated_case": "cleared_inability",
+            "cash_required_for_service": 5,
+            "deposit_applied_to_penalty": 0,
+            "deposit_released": 0,
+            "final_liquid_cash": 12,
+            "final_penalty": 0,
+            "incremental_service_loss_from_hold": false,
+            "initial_cash_insufficient_without_hold": false,
+            "late_invoice_payment": 0,
+            "ledger_endpoints": {
+              "after_certain_inflow": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 12,
+                "penalty_remitted": 0
+              },
+              "after_final_review": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 12,
+                "penalty_remitted": 0
+              },
+              "after_hold_post": {
+                "held": 0,
+                "inflow_received": 0,
+                "invoice_paid": 0,
+                "liquid": 8,
+                "penalty_remitted": 0
+              },
+              "after_invoice_cure_before_review": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 12,
+                "penalty_remitted": 0
+              },
+              "after_service_cutoff": {
+                "held": 0,
+                "inflow_received": 0,
+                "invoice_paid": 5,
+                "liquid": 3,
+                "penalty_remitted": 0
+              }
+            },
+            "penalty_paid_from_liquid_at_review": 0,
+            "placed_hold": 0,
+            "policy": "stay",
+            "same_flag_assumed": true,
+            "service_at_deadline": true,
+            "short_of_maximum_hold": 4,
+            "timely_invoice_payment": 5
+          }
+        },
+        "substantiated_refusal": {
+          "full_hold": {
+            "adjudicated_case": "substantiated_refusal",
+            "cash_required_for_service": 5,
+            "deposit_applied_to_penalty": 4,
+            "deposit_released": 0,
+            "final_liquid_cash": 8,
+            "final_penalty": 4,
+            "incremental_service_loss_from_hold": true,
+            "initial_cash_insufficient_without_hold": false,
+            "late_invoice_payment": 5,
+            "ledger_endpoints": {
+              "after_certain_inflow": {
+                "held": 4,
+                "inflow_received": 9,
+                "invoice_paid": 0,
+                "liquid": 13,
+                "penalty_remitted": 0
+              },
+              "after_final_review": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 8,
+                "penalty_remitted": 4
+              },
+              "after_hold_post": {
+                "held": 4,
+                "inflow_received": 0,
+                "invoice_paid": 0,
+                "liquid": 4,
+                "penalty_remitted": 0
+              },
+              "after_invoice_cure_before_review": {
+                "held": 4,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 8,
+                "penalty_remitted": 0
+              },
+              "after_service_cutoff": {
+                "held": 4,
+                "inflow_received": 0,
+                "invoice_paid": 0,
+                "liquid": 4,
+                "penalty_remitted": 0
+              }
+            },
+            "penalty_paid_from_liquid_at_review": 0,
+            "placed_hold": 4,
+            "policy": "full_hold",
+            "same_flag_assumed": true,
+            "service_at_deadline": false,
+            "short_of_maximum_hold": 0,
+            "timely_invoice_payment": 0
+          },
+          "protected_hold": {
+            "adjudicated_case": "substantiated_refusal",
+            "cash_required_for_service": 5,
+            "deposit_applied_to_penalty": 3,
+            "deposit_released": 0,
+            "final_liquid_cash": 8,
+            "final_penalty": 4,
+            "incremental_service_loss_from_hold": false,
+            "initial_cash_insufficient_without_hold": false,
+            "late_invoice_payment": 0,
+            "ledger_endpoints": {
+              "after_certain_inflow": {
+                "held": 3,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 9,
+                "penalty_remitted": 0
+              },
+              "after_final_review": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 8,
+                "penalty_remitted": 4
+              },
+              "after_hold_post": {
+                "held": 3,
+                "inflow_received": 0,
+                "invoice_paid": 0,
+                "liquid": 5,
+                "penalty_remitted": 0
+              },
+              "after_invoice_cure_before_review": {
+                "held": 3,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 9,
+                "penalty_remitted": 0
+              },
+              "after_service_cutoff": {
+                "held": 3,
+                "inflow_received": 0,
+                "invoice_paid": 5,
+                "liquid": 0,
+                "penalty_remitted": 0
+              }
+            },
+            "penalty_paid_from_liquid_at_review": 1,
+            "placed_hold": 3,
+            "policy": "protected_hold",
+            "same_flag_assumed": true,
+            "service_at_deadline": true,
+            "short_of_maximum_hold": 1,
+            "timely_invoice_payment": 5
+          },
+          "stay": {
+            "adjudicated_case": "substantiated_refusal",
+            "cash_required_for_service": 5,
+            "deposit_applied_to_penalty": 0,
+            "deposit_released": 0,
+            "final_liquid_cash": 8,
+            "final_penalty": 4,
+            "incremental_service_loss_from_hold": false,
+            "initial_cash_insufficient_without_hold": false,
+            "late_invoice_payment": 0,
+            "ledger_endpoints": {
+              "after_certain_inflow": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 12,
+                "penalty_remitted": 0
+              },
+              "after_final_review": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 8,
+                "penalty_remitted": 4
+              },
+              "after_hold_post": {
+                "held": 0,
+                "inflow_received": 0,
+                "invoice_paid": 0,
+                "liquid": 8,
+                "penalty_remitted": 0
+              },
+              "after_invoice_cure_before_review": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 12,
+                "penalty_remitted": 0
+              },
+              "after_service_cutoff": {
+                "held": 0,
+                "inflow_received": 0,
+                "invoice_paid": 5,
+                "liquid": 3,
+                "penalty_remitted": 0
+              }
+            },
+            "penalty_paid_from_liquid_at_review": 4,
+            "placed_hold": 0,
+            "policy": "stay",
+            "same_flag_assumed": true,
+            "service_at_deadline": true,
+            "short_of_maximum_hold": 4,
+            "timely_invoice_payment": 5
+          }
+        }
+      },
+      "full_hold_vs_protected_hold_collateral_difference": 1,
+      "initial_cash": 8,
+      "preexisting_service_shortfall_without_hold": false
+    },
+    {
+      "cases": {
+        "cleared_compliance": {
+          "full_hold": {
+            "adjudicated_case": "cleared_compliance",
+            "cash_required_for_service": 5,
+            "deposit_applied_to_penalty": 0,
+            "deposit_released": 4,
+            "final_liquid_cash": 13,
+            "final_penalty": 0,
+            "incremental_service_loss_from_hold": false,
+            "initial_cash_insufficient_without_hold": false,
+            "late_invoice_payment": 0,
+            "ledger_endpoints": {
+              "after_certain_inflow": {
+                "held": 4,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 9,
+                "penalty_remitted": 0
+              },
+              "after_final_review": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 13,
+                "penalty_remitted": 0
+              },
+              "after_hold_post": {
+                "held": 4,
+                "inflow_received": 0,
+                "invoice_paid": 0,
+                "liquid": 5,
+                "penalty_remitted": 0
+              },
+              "after_invoice_cure_before_review": {
+                "held": 4,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 9,
+                "penalty_remitted": 0
+              },
+              "after_service_cutoff": {
+                "held": 4,
+                "inflow_received": 0,
+                "invoice_paid": 5,
+                "liquid": 0,
+                "penalty_remitted": 0
+              }
+            },
+            "penalty_paid_from_liquid_at_review": 0,
+            "placed_hold": 4,
+            "policy": "full_hold",
+            "same_flag_assumed": true,
+            "service_at_deadline": true,
+            "short_of_maximum_hold": 0,
+            "timely_invoice_payment": 5
+          },
+          "protected_hold": {
+            "adjudicated_case": "cleared_compliance",
+            "cash_required_for_service": 5,
+            "deposit_applied_to_penalty": 0,
+            "deposit_released": 4,
+            "final_liquid_cash": 13,
+            "final_penalty": 0,
+            "incremental_service_loss_from_hold": false,
+            "initial_cash_insufficient_without_hold": false,
+            "late_invoice_payment": 0,
+            "ledger_endpoints": {
+              "after_certain_inflow": {
+                "held": 4,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 9,
+                "penalty_remitted": 0
+              },
+              "after_final_review": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 13,
+                "penalty_remitted": 0
+              },
+              "after_hold_post": {
+                "held": 4,
+                "inflow_received": 0,
+                "invoice_paid": 0,
+                "liquid": 5,
+                "penalty_remitted": 0
+              },
+              "after_invoice_cure_before_review": {
+                "held": 4,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 9,
+                "penalty_remitted": 0
+              },
+              "after_service_cutoff": {
+                "held": 4,
+                "inflow_received": 0,
+                "invoice_paid": 5,
+                "liquid": 0,
+                "penalty_remitted": 0
+              }
+            },
+            "penalty_paid_from_liquid_at_review": 0,
+            "placed_hold": 4,
+            "policy": "protected_hold",
+            "same_flag_assumed": true,
+            "service_at_deadline": true,
+            "short_of_maximum_hold": 0,
+            "timely_invoice_payment": 5
+          },
+          "stay": {
+            "adjudicated_case": "cleared_compliance",
+            "cash_required_for_service": 5,
+            "deposit_applied_to_penalty": 0,
+            "deposit_released": 0,
+            "final_liquid_cash": 13,
+            "final_penalty": 0,
+            "incremental_service_loss_from_hold": false,
+            "initial_cash_insufficient_without_hold": false,
+            "late_invoice_payment": 0,
+            "ledger_endpoints": {
+              "after_certain_inflow": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 13,
+                "penalty_remitted": 0
+              },
+              "after_final_review": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 13,
+                "penalty_remitted": 0
+              },
+              "after_hold_post": {
+                "held": 0,
+                "inflow_received": 0,
+                "invoice_paid": 0,
+                "liquid": 9,
+                "penalty_remitted": 0
+              },
+              "after_invoice_cure_before_review": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 13,
+                "penalty_remitted": 0
+              },
+              "after_service_cutoff": {
+                "held": 0,
+                "inflow_received": 0,
+                "invoice_paid": 5,
+                "liquid": 4,
+                "penalty_remitted": 0
+              }
+            },
+            "penalty_paid_from_liquid_at_review": 0,
+            "placed_hold": 0,
+            "policy": "stay",
+            "same_flag_assumed": true,
+            "service_at_deadline": true,
+            "short_of_maximum_hold": 4,
+            "timely_invoice_payment": 5
+          }
+        },
+        "cleared_inability": {
+          "full_hold": {
+            "adjudicated_case": "cleared_inability",
+            "cash_required_for_service": 5,
+            "deposit_applied_to_penalty": 0,
+            "deposit_released": 4,
+            "final_liquid_cash": 13,
+            "final_penalty": 0,
+            "incremental_service_loss_from_hold": false,
+            "initial_cash_insufficient_without_hold": false,
+            "late_invoice_payment": 0,
+            "ledger_endpoints": {
+              "after_certain_inflow": {
+                "held": 4,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 9,
+                "penalty_remitted": 0
+              },
+              "after_final_review": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 13,
+                "penalty_remitted": 0
+              },
+              "after_hold_post": {
+                "held": 4,
+                "inflow_received": 0,
+                "invoice_paid": 0,
+                "liquid": 5,
+                "penalty_remitted": 0
+              },
+              "after_invoice_cure_before_review": {
+                "held": 4,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 9,
+                "penalty_remitted": 0
+              },
+              "after_service_cutoff": {
+                "held": 4,
+                "inflow_received": 0,
+                "invoice_paid": 5,
+                "liquid": 0,
+                "penalty_remitted": 0
+              }
+            },
+            "penalty_paid_from_liquid_at_review": 0,
+            "placed_hold": 4,
+            "policy": "full_hold",
+            "same_flag_assumed": true,
+            "service_at_deadline": true,
+            "short_of_maximum_hold": 0,
+            "timely_invoice_payment": 5
+          },
+          "protected_hold": {
+            "adjudicated_case": "cleared_inability",
+            "cash_required_for_service": 5,
+            "deposit_applied_to_penalty": 0,
+            "deposit_released": 4,
+            "final_liquid_cash": 13,
+            "final_penalty": 0,
+            "incremental_service_loss_from_hold": false,
+            "initial_cash_insufficient_without_hold": false,
+            "late_invoice_payment": 0,
+            "ledger_endpoints": {
+              "after_certain_inflow": {
+                "held": 4,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 9,
+                "penalty_remitted": 0
+              },
+              "after_final_review": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 13,
+                "penalty_remitted": 0
+              },
+              "after_hold_post": {
+                "held": 4,
+                "inflow_received": 0,
+                "invoice_paid": 0,
+                "liquid": 5,
+                "penalty_remitted": 0
+              },
+              "after_invoice_cure_before_review": {
+                "held": 4,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 9,
+                "penalty_remitted": 0
+              },
+              "after_service_cutoff": {
+                "held": 4,
+                "inflow_received": 0,
+                "invoice_paid": 5,
+                "liquid": 0,
+                "penalty_remitted": 0
+              }
+            },
+            "penalty_paid_from_liquid_at_review": 0,
+            "placed_hold": 4,
+            "policy": "protected_hold",
+            "same_flag_assumed": true,
+            "service_at_deadline": true,
+            "short_of_maximum_hold": 0,
+            "timely_invoice_payment": 5
+          },
+          "stay": {
+            "adjudicated_case": "cleared_inability",
+            "cash_required_for_service": 5,
+            "deposit_applied_to_penalty": 0,
+            "deposit_released": 0,
+            "final_liquid_cash": 13,
+            "final_penalty": 0,
+            "incremental_service_loss_from_hold": false,
+            "initial_cash_insufficient_without_hold": false,
+            "late_invoice_payment": 0,
+            "ledger_endpoints": {
+              "after_certain_inflow": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 13,
+                "penalty_remitted": 0
+              },
+              "after_final_review": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 13,
+                "penalty_remitted": 0
+              },
+              "after_hold_post": {
+                "held": 0,
+                "inflow_received": 0,
+                "invoice_paid": 0,
+                "liquid": 9,
+                "penalty_remitted": 0
+              },
+              "after_invoice_cure_before_review": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 13,
+                "penalty_remitted": 0
+              },
+              "after_service_cutoff": {
+                "held": 0,
+                "inflow_received": 0,
+                "invoice_paid": 5,
+                "liquid": 4,
+                "penalty_remitted": 0
+              }
+            },
+            "penalty_paid_from_liquid_at_review": 0,
+            "placed_hold": 0,
+            "policy": "stay",
+            "same_flag_assumed": true,
+            "service_at_deadline": true,
+            "short_of_maximum_hold": 4,
+            "timely_invoice_payment": 5
+          }
+        },
+        "substantiated_refusal": {
+          "full_hold": {
+            "adjudicated_case": "substantiated_refusal",
+            "cash_required_for_service": 5,
+            "deposit_applied_to_penalty": 4,
+            "deposit_released": 0,
+            "final_liquid_cash": 9,
+            "final_penalty": 4,
+            "incremental_service_loss_from_hold": false,
+            "initial_cash_insufficient_without_hold": false,
+            "late_invoice_payment": 0,
+            "ledger_endpoints": {
+              "after_certain_inflow": {
+                "held": 4,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 9,
+                "penalty_remitted": 0
+              },
+              "after_final_review": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 9,
+                "penalty_remitted": 4
+              },
+              "after_hold_post": {
+                "held": 4,
+                "inflow_received": 0,
+                "invoice_paid": 0,
+                "liquid": 5,
+                "penalty_remitted": 0
+              },
+              "after_invoice_cure_before_review": {
+                "held": 4,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 9,
+                "penalty_remitted": 0
+              },
+              "after_service_cutoff": {
+                "held": 4,
+                "inflow_received": 0,
+                "invoice_paid": 5,
+                "liquid": 0,
+                "penalty_remitted": 0
+              }
+            },
+            "penalty_paid_from_liquid_at_review": 0,
+            "placed_hold": 4,
+            "policy": "full_hold",
+            "same_flag_assumed": true,
+            "service_at_deadline": true,
+            "short_of_maximum_hold": 0,
+            "timely_invoice_payment": 5
+          },
+          "protected_hold": {
+            "adjudicated_case": "substantiated_refusal",
+            "cash_required_for_service": 5,
+            "deposit_applied_to_penalty": 4,
+            "deposit_released": 0,
+            "final_liquid_cash": 9,
+            "final_penalty": 4,
+            "incremental_service_loss_from_hold": false,
+            "initial_cash_insufficient_without_hold": false,
+            "late_invoice_payment": 0,
+            "ledger_endpoints": {
+              "after_certain_inflow": {
+                "held": 4,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 9,
+                "penalty_remitted": 0
+              },
+              "after_final_review": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 9,
+                "penalty_remitted": 4
+              },
+              "after_hold_post": {
+                "held": 4,
+                "inflow_received": 0,
+                "invoice_paid": 0,
+                "liquid": 5,
+                "penalty_remitted": 0
+              },
+              "after_invoice_cure_before_review": {
+                "held": 4,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 9,
+                "penalty_remitted": 0
+              },
+              "after_service_cutoff": {
+                "held": 4,
+                "inflow_received": 0,
+                "invoice_paid": 5,
+                "liquid": 0,
+                "penalty_remitted": 0
+              }
+            },
+            "penalty_paid_from_liquid_at_review": 0,
+            "placed_hold": 4,
+            "policy": "protected_hold",
+            "same_flag_assumed": true,
+            "service_at_deadline": true,
+            "short_of_maximum_hold": 0,
+            "timely_invoice_payment": 5
+          },
+          "stay": {
+            "adjudicated_case": "substantiated_refusal",
+            "cash_required_for_service": 5,
+            "deposit_applied_to_penalty": 0,
+            "deposit_released": 0,
+            "final_liquid_cash": 9,
+            "final_penalty": 4,
+            "incremental_service_loss_from_hold": false,
+            "initial_cash_insufficient_without_hold": false,
+            "late_invoice_payment": 0,
+            "ledger_endpoints": {
+              "after_certain_inflow": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 13,
+                "penalty_remitted": 0
+              },
+              "after_final_review": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 9,
+                "penalty_remitted": 4
+              },
+              "after_hold_post": {
+                "held": 0,
+                "inflow_received": 0,
+                "invoice_paid": 0,
+                "liquid": 9,
+                "penalty_remitted": 0
+              },
+              "after_invoice_cure_before_review": {
+                "held": 0,
+                "inflow_received": 9,
+                "invoice_paid": 5,
+                "liquid": 13,
+                "penalty_remitted": 0
+              },
+              "after_service_cutoff": {
+                "held": 0,
+                "inflow_received": 0,
+                "invoice_paid": 5,
+                "liquid": 4,
+                "penalty_remitted": 0
+              }
+            },
+            "penalty_paid_from_liquid_at_review": 4,
+            "placed_hold": 0,
+            "policy": "stay",
+            "same_flag_assumed": true,
+            "service_at_deadline": true,
+            "short_of_maximum_hold": 4,
+            "timely_invoice_payment": 5
+          }
+        }
+      },
+      "full_hold_vs_protected_hold_collateral_difference": 0,
+      "initial_cash": 9,
+      "preexisting_service_shortfall_without_hold": false
+    }
+  ],
+  "schema": "household-review-service-deadline-v1",
+  "scope": [
+    "Synthetic flagged reference cases with correct final adjudication and certain later cash; not estimated rates, a policy recommendation, or a general proof of collectability.",
+    "Underlying screened conduct is separate from the essential-service invoice. Cleared inability and cleared compliance have no final penalty; only substantiated willing refusal does.",
+    "A late payment cures cash arrears at the same prescribed invoice amount but does not retroactively restore service access in the missed window.",
+    "Protected hold reserves current invoice cash before posting provisional collateral; it can post less than the full hold. Terminal penalty collection is held fixed here, not proof that collateral has no value in other settings.",
+    "All balances are exact cash units; no borrowing, fee, service valuation, or additional funds beyond the stated certain inflow."
+  ]
+}
