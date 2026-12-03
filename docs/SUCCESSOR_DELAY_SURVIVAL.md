@@ -80,3 +80,6 @@ regime effect. No new world ran and no simulation default changed.
 
 [Exact report](../empirical/succession/successor_delay_survival_report.json):
 `python3 -m empirical.succession.successor_delay_survival`.
+
+The [composition and survival replay](SUCCESSOR_COMPOSITION_SURVIVAL.md)
+checks the same retention assumptions under equal polity weighting.
