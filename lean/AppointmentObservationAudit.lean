@@ -1,0 +1,7 @@
+import AppointmentObservation
+
+#print axioms AppointmentObservation.finding_does_not_advance
+#print axioms AppointmentObservation.appointment_not_yet_entry
+#print axioms AppointmentObservation.elapsed_partition
+#print axioms AppointmentObservation.ordinary_threshold_spec
+#print axioms AppointmentObservation.two_thirds_threshold_spec

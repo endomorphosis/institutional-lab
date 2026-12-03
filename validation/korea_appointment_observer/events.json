@@ -1,0 +1,68 @@
+{
+  "schema": "korea-ma-appointment-event-transcription/v1",
+  "subject": "Ma Eun-hyuk",
+  "events": [
+    {
+      "kind": "assembly_election",
+      "date": "2024-12-26",
+      "source": "omission.pdf",
+      "detail": {"elected": ["Ma Eun-hyuk", "Jeong Gye-seon", "Cho Han-chang"]}
+    },
+    {
+      "kind": "acting_office_suspension_and_transition",
+      "date": "2024-12-27",
+      "source": "omission.pdf",
+      "detail": {"suspended": "Han Duck-soo", "acting_successor": "Choi Sang-mok"}
+    },
+    {
+      "kind": "appointments_of_other_elected_candidates",
+      "date": "2025-01-01",
+      "source": "omission.pdf",
+      "detail": {"appointing_actor": "Choi Sang-mok", "other_appointees": ["Jeong Gye-seon", "Cho Han-chang"]}
+    },
+    {
+      "kind": "omission_competence_ruling",
+      "date": "2025-02-27",
+      "source": "omission.pdf",
+      "detail": {
+        "case": "2025Hun-Ra1",
+        "operative_infringement_finding_unanimous": true,
+        "separate_admissibility_reasoning_judges": 3,
+        "status_declaration_or_immediate_appointment_request": "inadmissible",
+        "duty_to_act_in_line_with_ruling_under_article_66_2": true
+      }
+    },
+    {
+      "kind": "acting_office_restoration",
+      "date": "2025-03-24",
+      "source": "han.html",
+      "detail": {
+        "case": "2024Hun-Na9",
+        "acting_officer_restored": "Han Duck-soo",
+        "final_court_disposition": "impeachment_petition_rejected",
+        "court_positions": {"reject_on_merits": 5, "uphold_removal": 1, "inadmissible": 2},
+        "assembly_affirmative_votes_reported": 192,
+        "assembly_votes_cast_reported": 192,
+        "assembly_reference_seats_for_arithmetic": 300
+      }
+    },
+    {
+      "kind": "executive_report_of_appointment_act",
+      "date": "2025-04-08",
+      "source": "appointment.pdf",
+      "detail": {
+        "appointing_actor": "Han Duck-soo",
+        "appointee": "Ma Eun-hyuk",
+        "evidence_type": "acting_president_public_statement_reporting_completed_act"
+      }
+    },
+    {
+      "kind": "court_history_entry",
+      "date": "2025-04-09",
+      "source": "court-history.html",
+      "detail": {"entered": "Ma Eun-hyuk", "record_label": "court_history_records_taking_office"}
+    }
+  ],
+  "checkpoint_dates": ["2024-12-25", "2024-12-26", "2024-12-27", "2025-01-01", "2025-02-27",
+                       "2025-03-24", "2025-04-07", "2025-04-08", "2025-04-09"]
+}

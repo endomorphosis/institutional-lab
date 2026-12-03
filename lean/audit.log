@@ -1400,3 +1400,8 @@
 'CoalitionOutcomeSupport.lower_le_upper' does not depend on any axioms
 'CoalitionOutcomeSupport.admissible_total_bounds' depends on axioms: [propext]
 'CoalitionOutcomeSupport.rowwise_extremes_attained' does not depend on any axioms
+'AppointmentObservation.finding_does_not_advance' depends on axioms: [propext, Quot.sound]
+'AppointmentObservation.appointment_not_yet_entry' depends on axioms: [propext, Quot.sound]
+'AppointmentObservation.elapsed_partition' depends on axioms: [propext, Quot.sound]
+'AppointmentObservation.ordinary_threshold_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AppointmentObservation.two_thirds_threshold_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
