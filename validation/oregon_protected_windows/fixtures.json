@@ -1,0 +1,61 @@
+{
+  "schema": "oregon-protected-window-fixtures/v1",
+  "cases": [
+    {
+      "case": "first_of_month_federal_deposit",
+      "review_date": "2027-03-01",
+      "garnishment_applicability_date": "2027-03-01",
+      "same_effective_and_review_balance_cents": 500000,
+      "deposits": [{"book_date": "2027-01-15", "amount_cents": 350000, "category": "federal_benefit_both"}]
+    },
+    {
+      "case": "first_of_month_oregon_only_workers_compensation",
+      "review_date": "2027-03-01",
+      "garnishment_applicability_date": "2027-03-01",
+      "same_effective_and_review_balance_cents": 500000,
+      "deposits": [{"book_date": "2027-01-15", "amount_cents": 350000, "category": "oregon_only_workers_compensation"}]
+    },
+    {
+      "case": "first_of_month_different_windows_same_amount",
+      "review_date": "2027-03-01",
+      "garnishment_applicability_date": "2027-03-01",
+      "same_effective_and_review_balance_cents": 500000,
+      "deposits": [{"book_date": "2027-02-15", "amount_cents": 350000, "category": "federal_benefit_both"}]
+    },
+    {
+      "case": "non_first_of_month",
+      "review_date": "2027-03-02",
+      "garnishment_applicability_date": "2027-03-02",
+      "same_effective_and_review_balance_cents": 500000,
+      "deposits": [{"book_date": "2027-01-15", "amount_cents": 350000, "category": "federal_benefit_both"}]
+    },
+    {
+      "case": "literal_second_prior_month_clamps",
+      "review_date": "2027-04-01",
+      "garnishment_applicability_date": "2027-04-01",
+      "same_effective_and_review_balance_cents": 500000,
+      "deposits": [{"book_date": "2027-02-28", "amount_cents": 350000, "category": "federal_benefit_both"}]
+    },
+    {
+      "case": "pre_adjustment_garnishment_reviewed_in_july",
+      "review_date": "2025-07-02",
+      "garnishment_applicability_date": "2025-06-30",
+      "same_effective_and_review_balance_cents": 500000,
+      "deposits": []
+    },
+    {
+      "case": "adjusted_garnishment_same_review_date",
+      "review_date": "2025-07-02",
+      "garnishment_applicability_date": "2025-07-01",
+      "same_effective_and_review_balance_cents": 500000,
+      "deposits": []
+    },
+    {
+      "case": "after_published_oregon_schedule",
+      "review_date": "2027-07-01",
+      "garnishment_applicability_date": "2027-07-01",
+      "same_effective_and_review_balance_cents": 500000,
+      "deposits": [{"book_date": "2027-06-15", "amount_cents": 350000, "category": "federal_benefit_both"}]
+    }
+  ]
+}

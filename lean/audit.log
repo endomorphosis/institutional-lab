@@ -1394,3 +1394,6 @@
 'ProtectedBalance.notice_exact_range' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ProtectedBalance.full_balance_has_no_excess' depends on axioms: [propext]
 'ProtectedBalance.equal_balance_different_access' does not depend on any axioms
+'LookbackDisagreement.state_floor_monotone' depends on axioms: [propext, Quot.sound]
+'LookbackDisagreement.state_floor_strict_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LookbackDisagreement.nested_floor_identity' depends on axioms: [propext, Quot.sound]

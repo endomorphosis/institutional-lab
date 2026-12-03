@@ -1,0 +1,5 @@
+import LookbackDisagreement
+
+#print axioms LookbackDisagreement.state_floor_monotone
+#print axioms LookbackDisagreement.state_floor_strict_iff
+#print axioms LookbackDisagreement.nested_floor_identity

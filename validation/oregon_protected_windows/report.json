@@ -1,0 +1,466 @@
+{
+  "cases": [
+    {
+      "case": "first_of_month_federal_deposit",
+      "conditional_same_snapshot_nested_floor_not_disposition_cents": {
+        "with_oregon_prescribed_form_wording": 350000,
+        "with_oregon_statute_literal": 350000
+      },
+      "deposits": [
+        {
+          "amount_cents": 350000,
+          "book_date": "2027-01-15",
+          "category": "federal_benefit_both"
+        }
+      ],
+      "garnishment_applicability_date": "2027-03-01",
+      "oregon_base_cents": 260000,
+      "oregon_base_schedule_status": "published_amount",
+      "oregon_modeled_amount_disagreement": true,
+      "oregon_window_disagreement": true,
+      "review_date": "2027-03-01",
+      "same_effective_and_review_balance_cents": 500000,
+      "source_comparison_review_flag": true,
+      "source_readings": {
+        "federal_part_212": {
+          "first_book_date_inclusive": "2026-12-28",
+          "included_deposit_zero_based_indices": [
+            0
+          ],
+          "last_book_date_inclusive": "2027-02-28",
+          "modeled_protected_snapshot_portion_cents": 350000,
+          "qualifying_window_sum_cents": 350000,
+          "status": "computed_qualifying_deposit_path"
+        },
+        "oregon_prescribed_form_wording": {
+          "first_book_date_inclusive": "2026-12-28",
+          "included_deposit_zero_based_indices": [
+            0
+          ],
+          "last_book_date_inclusive": "2027-02-28",
+          "modeled_protected_snapshot_portion_cents": 350000,
+          "qualifying_window_sum_cents": 350000,
+          "status": "computed_assumed_ordinary_path"
+        },
+        "oregon_statute_literal": {
+          "first_book_date_inclusive": "2027-01-28",
+          "included_deposit_zero_based_indices": [],
+          "last_book_date_inclusive": "2027-02-28",
+          "modeled_protected_snapshot_portion_cents": 260000,
+          "qualifying_window_sum_cents": 0,
+          "status": "computed_assumed_ordinary_path"
+        }
+      }
+    },
+    {
+      "case": "first_of_month_oregon_only_workers_compensation",
+      "conditional_same_snapshot_nested_floor_not_disposition_cents": {
+        "with_oregon_prescribed_form_wording": null,
+        "with_oregon_statute_literal": null
+      },
+      "deposits": [
+        {
+          "amount_cents": 350000,
+          "book_date": "2027-01-15",
+          "category": "oregon_only_workers_compensation"
+        }
+      ],
+      "garnishment_applicability_date": "2027-03-01",
+      "oregon_base_cents": 260000,
+      "oregon_base_schedule_status": "published_amount",
+      "oregon_modeled_amount_disagreement": true,
+      "oregon_window_disagreement": true,
+      "review_date": "2027-03-01",
+      "same_effective_and_review_balance_cents": 500000,
+      "source_comparison_review_flag": true,
+      "source_readings": {
+        "federal_part_212": {
+          "first_book_date_inclusive": "2026-12-28",
+          "included_deposit_zero_based_indices": [],
+          "last_book_date_inclusive": "2027-02-28",
+          "modeled_protected_snapshot_portion_cents": null,
+          "qualifying_window_sum_cents": 0,
+          "status": "no_qualifying_deposit_customary_path"
+        },
+        "oregon_prescribed_form_wording": {
+          "first_book_date_inclusive": "2026-12-28",
+          "included_deposit_zero_based_indices": [
+            0
+          ],
+          "last_book_date_inclusive": "2027-02-28",
+          "modeled_protected_snapshot_portion_cents": 350000,
+          "qualifying_window_sum_cents": 350000,
+          "status": "computed_assumed_ordinary_path"
+        },
+        "oregon_statute_literal": {
+          "first_book_date_inclusive": "2027-01-28",
+          "included_deposit_zero_based_indices": [],
+          "last_book_date_inclusive": "2027-02-28",
+          "modeled_protected_snapshot_portion_cents": 260000,
+          "qualifying_window_sum_cents": 0,
+          "status": "computed_assumed_ordinary_path"
+        }
+      }
+    },
+    {
+      "case": "first_of_month_different_windows_same_amount",
+      "conditional_same_snapshot_nested_floor_not_disposition_cents": {
+        "with_oregon_prescribed_form_wording": 350000,
+        "with_oregon_statute_literal": 350000
+      },
+      "deposits": [
+        {
+          "amount_cents": 350000,
+          "book_date": "2027-02-15",
+          "category": "federal_benefit_both"
+        }
+      ],
+      "garnishment_applicability_date": "2027-03-01",
+      "oregon_base_cents": 260000,
+      "oregon_base_schedule_status": "published_amount",
+      "oregon_modeled_amount_disagreement": false,
+      "oregon_window_disagreement": true,
+      "review_date": "2027-03-01",
+      "same_effective_and_review_balance_cents": 500000,
+      "source_comparison_review_flag": true,
+      "source_readings": {
+        "federal_part_212": {
+          "first_book_date_inclusive": "2026-12-28",
+          "included_deposit_zero_based_indices": [
+            0
+          ],
+          "last_book_date_inclusive": "2027-02-28",
+          "modeled_protected_snapshot_portion_cents": 350000,
+          "qualifying_window_sum_cents": 350000,
+          "status": "computed_qualifying_deposit_path"
+        },
+        "oregon_prescribed_form_wording": {
+          "first_book_date_inclusive": "2026-12-28",
+          "included_deposit_zero_based_indices": [
+            0
+          ],
+          "last_book_date_inclusive": "2027-02-28",
+          "modeled_protected_snapshot_portion_cents": 350000,
+          "qualifying_window_sum_cents": 350000,
+          "status": "computed_assumed_ordinary_path"
+        },
+        "oregon_statute_literal": {
+          "first_book_date_inclusive": "2027-01-28",
+          "included_deposit_zero_based_indices": [
+            0
+          ],
+          "last_book_date_inclusive": "2027-02-28",
+          "modeled_protected_snapshot_portion_cents": 350000,
+          "qualifying_window_sum_cents": 350000,
+          "status": "computed_assumed_ordinary_path"
+        }
+      }
+    },
+    {
+      "case": "non_first_of_month",
+      "conditional_same_snapshot_nested_floor_not_disposition_cents": {
+        "with_oregon_prescribed_form_wording": 350000,
+        "with_oregon_statute_literal": 350000
+      },
+      "deposits": [
+        {
+          "amount_cents": 350000,
+          "book_date": "2027-01-15",
+          "category": "federal_benefit_both"
+        }
+      ],
+      "garnishment_applicability_date": "2027-03-02",
+      "oregon_base_cents": 260000,
+      "oregon_base_schedule_status": "published_amount",
+      "oregon_modeled_amount_disagreement": false,
+      "oregon_window_disagreement": false,
+      "review_date": "2027-03-02",
+      "same_effective_and_review_balance_cents": 500000,
+      "source_comparison_review_flag": false,
+      "source_readings": {
+        "federal_part_212": {
+          "first_book_date_inclusive": "2027-01-01",
+          "included_deposit_zero_based_indices": [
+            0
+          ],
+          "last_book_date_inclusive": "2027-03-01",
+          "modeled_protected_snapshot_portion_cents": 350000,
+          "qualifying_window_sum_cents": 350000,
+          "status": "computed_qualifying_deposit_path"
+        },
+        "oregon_prescribed_form_wording": {
+          "first_book_date_inclusive": "2027-01-01",
+          "included_deposit_zero_based_indices": [
+            0
+          ],
+          "last_book_date_inclusive": "2027-03-01",
+          "modeled_protected_snapshot_portion_cents": 350000,
+          "qualifying_window_sum_cents": 350000,
+          "status": "computed_assumed_ordinary_path"
+        },
+        "oregon_statute_literal": {
+          "first_book_date_inclusive": "2027-01-01",
+          "included_deposit_zero_based_indices": [
+            0
+          ],
+          "last_book_date_inclusive": "2027-03-01",
+          "modeled_protected_snapshot_portion_cents": 350000,
+          "qualifying_window_sum_cents": 350000,
+          "status": "computed_assumed_ordinary_path"
+        }
+      }
+    },
+    {
+      "case": "literal_second_prior_month_clamps",
+      "conditional_same_snapshot_nested_floor_not_disposition_cents": {
+        "with_oregon_prescribed_form_wording": 350000,
+        "with_oregon_statute_literal": 350000
+      },
+      "deposits": [
+        {
+          "amount_cents": 350000,
+          "book_date": "2027-02-28",
+          "category": "federal_benefit_both"
+        }
+      ],
+      "garnishment_applicability_date": "2027-04-01",
+      "oregon_base_cents": 260000,
+      "oregon_base_schedule_status": "published_amount",
+      "oregon_modeled_amount_disagreement": false,
+      "oregon_window_disagreement": true,
+      "review_date": "2027-04-01",
+      "same_effective_and_review_balance_cents": 500000,
+      "source_comparison_review_flag": true,
+      "source_readings": {
+        "federal_part_212": {
+          "first_book_date_inclusive": "2027-01-31",
+          "included_deposit_zero_based_indices": [
+            0
+          ],
+          "last_book_date_inclusive": "2027-03-31",
+          "modeled_protected_snapshot_portion_cents": 350000,
+          "qualifying_window_sum_cents": 350000,
+          "status": "computed_qualifying_deposit_path"
+        },
+        "oregon_prescribed_form_wording": {
+          "first_book_date_inclusive": "2027-01-31",
+          "included_deposit_zero_based_indices": [
+            0
+          ],
+          "last_book_date_inclusive": "2027-03-31",
+          "modeled_protected_snapshot_portion_cents": 350000,
+          "qualifying_window_sum_cents": 350000,
+          "status": "computed_assumed_ordinary_path"
+        },
+        "oregon_statute_literal": {
+          "first_book_date_inclusive": "2027-02-28",
+          "included_deposit_zero_based_indices": [
+            0
+          ],
+          "last_book_date_inclusive": "2027-03-31",
+          "modeled_protected_snapshot_portion_cents": 350000,
+          "qualifying_window_sum_cents": 350000,
+          "status": "computed_assumed_ordinary_path"
+        }
+      }
+    },
+    {
+      "case": "pre_adjustment_garnishment_reviewed_in_july",
+      "conditional_same_snapshot_nested_floor_not_disposition_cents": {
+        "with_oregon_prescribed_form_wording": null,
+        "with_oregon_statute_literal": null
+      },
+      "deposits": [],
+      "garnishment_applicability_date": "2025-06-30",
+      "oregon_base_cents": 250000,
+      "oregon_base_schedule_status": "published_amount",
+      "oregon_modeled_amount_disagreement": false,
+      "oregon_window_disagreement": false,
+      "review_date": "2025-07-02",
+      "same_effective_and_review_balance_cents": 500000,
+      "source_comparison_review_flag": false,
+      "source_readings": {
+        "federal_part_212": {
+          "first_book_date_inclusive": "2025-05-01",
+          "included_deposit_zero_based_indices": [],
+          "last_book_date_inclusive": "2025-07-01",
+          "modeled_protected_snapshot_portion_cents": null,
+          "qualifying_window_sum_cents": 0,
+          "status": "no_qualifying_deposit_customary_path"
+        },
+        "oregon_prescribed_form_wording": {
+          "first_book_date_inclusive": "2025-05-01",
+          "included_deposit_zero_based_indices": [],
+          "last_book_date_inclusive": "2025-07-01",
+          "modeled_protected_snapshot_portion_cents": 250000,
+          "qualifying_window_sum_cents": 0,
+          "status": "computed_assumed_ordinary_path"
+        },
+        "oregon_statute_literal": {
+          "first_book_date_inclusive": "2025-05-01",
+          "included_deposit_zero_based_indices": [],
+          "last_book_date_inclusive": "2025-07-01",
+          "modeled_protected_snapshot_portion_cents": 250000,
+          "qualifying_window_sum_cents": 0,
+          "status": "computed_assumed_ordinary_path"
+        }
+      }
+    },
+    {
+      "case": "adjusted_garnishment_same_review_date",
+      "conditional_same_snapshot_nested_floor_not_disposition_cents": {
+        "with_oregon_prescribed_form_wording": null,
+        "with_oregon_statute_literal": null
+      },
+      "deposits": [],
+      "garnishment_applicability_date": "2025-07-01",
+      "oregon_base_cents": 260000,
+      "oregon_base_schedule_status": "published_amount",
+      "oregon_modeled_amount_disagreement": false,
+      "oregon_window_disagreement": false,
+      "review_date": "2025-07-02",
+      "same_effective_and_review_balance_cents": 500000,
+      "source_comparison_review_flag": false,
+      "source_readings": {
+        "federal_part_212": {
+          "first_book_date_inclusive": "2025-05-01",
+          "included_deposit_zero_based_indices": [],
+          "last_book_date_inclusive": "2025-07-01",
+          "modeled_protected_snapshot_portion_cents": null,
+          "qualifying_window_sum_cents": 0,
+          "status": "no_qualifying_deposit_customary_path"
+        },
+        "oregon_prescribed_form_wording": {
+          "first_book_date_inclusive": "2025-05-01",
+          "included_deposit_zero_based_indices": [],
+          "last_book_date_inclusive": "2025-07-01",
+          "modeled_protected_snapshot_portion_cents": 260000,
+          "qualifying_window_sum_cents": 0,
+          "status": "computed_assumed_ordinary_path"
+        },
+        "oregon_statute_literal": {
+          "first_book_date_inclusive": "2025-05-01",
+          "included_deposit_zero_based_indices": [],
+          "last_book_date_inclusive": "2025-07-01",
+          "modeled_protected_snapshot_portion_cents": 260000,
+          "qualifying_window_sum_cents": 0,
+          "status": "computed_assumed_ordinary_path"
+        }
+      }
+    },
+    {
+      "case": "after_published_oregon_schedule",
+      "conditional_same_snapshot_nested_floor_not_disposition_cents": {
+        "with_oregon_prescribed_form_wording": null,
+        "with_oregon_statute_literal": null
+      },
+      "deposits": [
+        {
+          "amount_cents": 350000,
+          "book_date": "2027-06-15",
+          "category": "federal_benefit_both"
+        }
+      ],
+      "garnishment_applicability_date": "2027-07-01",
+      "oregon_base_cents": null,
+      "oregon_base_schedule_status": "not_yet_determined_in_pinned_table",
+      "oregon_modeled_amount_disagreement": null,
+      "oregon_window_disagreement": true,
+      "review_date": "2027-07-01",
+      "same_effective_and_review_balance_cents": 500000,
+      "source_comparison_review_flag": true,
+      "source_readings": {
+        "federal_part_212": {
+          "first_book_date_inclusive": "2027-04-30",
+          "included_deposit_zero_based_indices": [
+            0
+          ],
+          "last_book_date_inclusive": "2027-06-30",
+          "modeled_protected_snapshot_portion_cents": 350000,
+          "qualifying_window_sum_cents": 350000,
+          "status": "computed_qualifying_deposit_path"
+        },
+        "oregon_prescribed_form_wording": {
+          "first_book_date_inclusive": "2027-04-30",
+          "included_deposit_zero_based_indices": [
+            0
+          ],
+          "last_book_date_inclusive": "2027-06-30",
+          "modeled_protected_snapshot_portion_cents": null,
+          "qualifying_window_sum_cents": 350000,
+          "status": "not_yet_determined_in_pinned_table"
+        },
+        "oregon_statute_literal": {
+          "first_book_date_inclusive": "2027-05-30",
+          "included_deposit_zero_based_indices": [
+            0
+          ],
+          "last_book_date_inclusive": "2027-06-30",
+          "modeled_protected_snapshot_portion_cents": null,
+          "qualifying_window_sum_cents": 350000,
+          "status": "not_yet_determined_in_pinned_table"
+        }
+      }
+    }
+  ],
+  "pinned_oregon_base_schedule": [
+    {
+      "base_cents": 250000,
+      "end_exclusive": "2025-07-01",
+      "start_inclusive": "2025-01-01"
+    },
+    {
+      "base_cents": 260000,
+      "end_exclusive": "2026-07-01",
+      "start_inclusive": "2025-07-01"
+    },
+    {
+      "base_cents": 260000,
+      "end_exclusive": "2027-07-01",
+      "start_inclusive": "2026-07-01"
+    }
+  ],
+  "pinned_sources": {
+    "federal.xhtml": {
+      "bytes": 89331,
+      "pin_covers": [
+        "31 CFR 212.3",
+        "31 CFR 212.9"
+      ],
+      "sha256": "795aa4d07b8e4d5c7c7424479bb14d9783386de8cd289add44d6398eaae87e93",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title31-vol2/xhtml/CFR-2025-title31-vol2-part212.html",
+      "version": "2025 annual edition as of 2025-07-01"
+    },
+    "or-table.pdf": {
+      "bytes": 86671,
+      "sha256": "22bfe598341d0a61fe271c9611ec510a3b6bdaabafe3db679ee1ec9e46a50fc0",
+      "url": "https://www.courts.oregon.gov/Documents/Base-Protected-Account-Balance-Exemption-Adjustments-Table.pdf",
+      "version": "OJD schedule with known amounts through June 2027"
+    },
+    "or18.html": {
+      "bytes": 1173035,
+      "pin_covers": [
+        "ORS 18.785(2)(d)",
+        "ORS 18.838 instruction (4)"
+      ],
+      "sha256": "2ee60d26f4827abdba597b9cd72262b37b4db767fc6cd6b3da8a0745dfa69c0f",
+      "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors018.html",
+      "version": "2025 Oregon Revised Statutes, Chapter 18"
+    }
+  },
+  "schema": "oregon-protected-window-source-version-replay/v1",
+  "scope": [
+    "Hypothetical date-only accounting fixtures, not a choice of legally controlling source and not authorization to freeze, release, or transfer funds. The review flag identifies a source-window difference or an unavailable scheduled amount, not a comprehensive compliance decision.",
+    "All dates are preclassified book dates; both endpoints included, review day excluded. No bank calendar, intraday ordering, qualification authentication, or exemption determination.",
+    "Assume an ordinary covered single account with no special notice or attestation; the statutory internal cross-reference and any alternative routing, other state-law rights and action rules are outside scope. Both state readings keep the source's modeled ordinary base plus above-base in-window amounts, limited to the dollars in this fixture's common snapshot.",
+    "Oregon base uses the supplied garnishment applicability date, not the review date. The table marks before January 2025 N/A and does not provide amounts from July 2027 onward.",
+    "Federal calculations use the review balance, while the modeled Oregon ordinary calculation has an effective-garnishment balance basis. The fixture makes them equal, not generally equivalent.",
+    "Under the stipulated same-account, same-snapshot, nested-dollar floors, and only when both branches calculate an amount, the illustrative overlap-safe combined minimum floor is their maximum, not a sum. This is not a conclusion about conflict, preemption, legal entitlement or disposition under 31 CFR 212.9.",
+    "Pinned source digests are optionally verified against supplied files; the fixture uses a manual source-rule transcription and does not refresh the law or schedule."
+  ],
+  "source_rules": {
+    "federal_part_212": "Counts two months back from the preceding date as in the federal lookback definition. No qualifying payment routes to customary handling, not a zero floor.",
+    "oregon_prescribed_form_wording": "Reads the form parenthetical as counting two months back from the preceding date itself, clamped to month end. The form also cross-references ORS 18.785(2)(d).",
+    "oregon_statute_literal": "Ends the previous day; takes its day number in the second month preceding the review month, clamped to month end."
+  }
+}
