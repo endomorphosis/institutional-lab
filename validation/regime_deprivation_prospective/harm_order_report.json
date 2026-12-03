@@ -1,0 +1,916 @@
+{
+  "coordinate_order": [
+    "death",
+    "streak",
+    "either",
+    "both"
+  ],
+  "definitions": {
+    "both": "death and streak",
+    "death": "dead by final tick",
+    "either": "death or streak or both",
+    "identity": "death + streak = either + both for counts, changes and contrasts",
+    "streak": "at least two adjacent reached meal phases of zero intake; absence breaks adjacency"
+  },
+  "design_sha256": "71dd938130fc2cb35509e26d466f6a956d2b7a5328e311e65c8c1e325444ad54",
+  "ecology_seed_block_contrasts": [
+    {
+      "environment": "abundant",
+      "neo_minus_comparator": {
+        "hereditary": {
+          "coordinate_orientation": "neo_weakly_lower_change_on_all_coordinates",
+          "difference_of_changes_counts": {
+            "both": -2,
+            "death": -8,
+            "either": -7,
+            "streak": -1
+          },
+          "difference_of_changes_rates": {
+            "both": "-1/30",
+            "death": "-2/15",
+            "either": "-7/60",
+            "streak": "-1/60"
+          }
+        },
+        "resident_vote": {
+          "coordinate_orientation": "neo_weakly_lower_change_on_all_coordinates",
+          "difference_of_changes_counts": {
+            "both": -1,
+            "death": -2,
+            "either": -2,
+            "streak": -1
+          },
+          "difference_of_changes_rates": {
+            "both": "-1/60",
+            "death": "-1/30",
+            "either": "-1/30",
+            "streak": "-1/60"
+          }
+        }
+      },
+      "seed": 3899425298
+    },
+    {
+      "environment": "abundant",
+      "neo_minus_comparator": {
+        "hereditary": {
+          "coordinate_orientation": "neo_weakly_higher_change_on_all_coordinates",
+          "difference_of_changes_counts": {
+            "both": 14,
+            "death": 9,
+            "either": 10,
+            "streak": 15
+          },
+          "difference_of_changes_rates": {
+            "both": "7/30",
+            "death": "3/20",
+            "either": "1/6",
+            "streak": "1/4"
+          }
+        },
+        "resident_vote": {
+          "coordinate_orientation": "mixed",
+          "difference_of_changes_counts": {
+            "both": 2,
+            "death": 0,
+            "either": -2,
+            "streak": 0
+          },
+          "difference_of_changes_rates": {
+            "both": "1/30",
+            "death": "0",
+            "either": "-1/30",
+            "streak": "0"
+          }
+        }
+      },
+      "seed": 1975801966
+    },
+    {
+      "environment": "abundant",
+      "neo_minus_comparator": {
+        "hereditary": {
+          "coordinate_orientation": "neo_weakly_lower_change_on_all_coordinates",
+          "difference_of_changes_counts": {
+            "both": 0,
+            "death": -2,
+            "either": -4,
+            "streak": -2
+          },
+          "difference_of_changes_rates": {
+            "both": "0",
+            "death": "-1/30",
+            "either": "-1/15",
+            "streak": "-1/30"
+          }
+        },
+        "resident_vote": {
+          "coordinate_orientation": "neo_weakly_lower_change_on_all_coordinates",
+          "difference_of_changes_counts": {
+            "both": -1,
+            "death": -6,
+            "either": -8,
+            "streak": -3
+          },
+          "difference_of_changes_rates": {
+            "both": "-1/60",
+            "death": "-1/10",
+            "either": "-2/15",
+            "streak": "-1/20"
+          }
+        }
+      },
+      "seed": 3740559324
+    },
+    {
+      "environment": "abundant",
+      "neo_minus_comparator": {
+        "hereditary": {
+          "coordinate_orientation": "neo_weakly_lower_change_on_all_coordinates",
+          "difference_of_changes_counts": {
+            "both": -3,
+            "death": -8,
+            "either": -9,
+            "streak": -4
+          },
+          "difference_of_changes_rates": {
+            "both": "-1/20",
+            "death": "-2/15",
+            "either": "-3/20",
+            "streak": "-1/15"
+          }
+        },
+        "resident_vote": {
+          "coordinate_orientation": "neo_weakly_lower_change_on_all_coordinates",
+          "difference_of_changes_counts": {
+            "both": 0,
+            "death": -5,
+            "either": -6,
+            "streak": -1
+          },
+          "difference_of_changes_rates": {
+            "both": "0",
+            "death": "-1/12",
+            "either": "-1/10",
+            "streak": "-1/60"
+          }
+        }
+      },
+      "seed": 4127216189
+    },
+    {
+      "environment": "abundant",
+      "neo_minus_comparator": {
+        "hereditary": {
+          "coordinate_orientation": "neo_weakly_lower_change_on_all_coordinates",
+          "difference_of_changes_counts": {
+            "both": -5,
+            "death": -3,
+            "either": -2,
+            "streak": -4
+          },
+          "difference_of_changes_rates": {
+            "both": "-1/12",
+            "death": "-1/20",
+            "either": "-1/30",
+            "streak": "-1/15"
+          }
+        },
+        "resident_vote": {
+          "coordinate_orientation": "neo_weakly_lower_change_on_all_coordinates",
+          "difference_of_changes_counts": {
+            "both": -3,
+            "death": -2,
+            "either": -5,
+            "streak": -6
+          },
+          "difference_of_changes_rates": {
+            "both": "-1/20",
+            "death": "-1/30",
+            "either": "-1/12",
+            "streak": "-1/10"
+          }
+        }
+      },
+      "seed": 1459607026
+    },
+    {
+      "environment": "abundant",
+      "neo_minus_comparator": {
+        "hereditary": {
+          "coordinate_orientation": "mixed",
+          "difference_of_changes_counts": {
+            "both": 5,
+            "death": -1,
+            "either": -2,
+            "streak": 4
+          },
+          "difference_of_changes_rates": {
+            "both": "1/12",
+            "death": "-1/60",
+            "either": "-1/30",
+            "streak": "1/15"
+          }
+        },
+        "resident_vote": {
+          "coordinate_orientation": "mixed",
+          "difference_of_changes_counts": {
+            "both": -5,
+            "death": 1,
+            "either": -3,
+            "streak": -9
+          },
+          "difference_of_changes_rates": {
+            "both": "-1/12",
+            "death": "1/60",
+            "either": "-1/20",
+            "streak": "-3/20"
+          }
+        }
+      },
+      "seed": 1756159417
+    },
+    {
+      "environment": "abundant",
+      "neo_minus_comparator": {
+        "hereditary": {
+          "coordinate_orientation": "mixed",
+          "difference_of_changes_counts": {
+            "both": 2,
+            "death": -3,
+            "either": -6,
+            "streak": -1
+          },
+          "difference_of_changes_rates": {
+            "both": "1/30",
+            "death": "-1/20",
+            "either": "-1/10",
+            "streak": "-1/60"
+          }
+        },
+        "resident_vote": {
+          "coordinate_orientation": "neo_weakly_lower_change_on_all_coordinates",
+          "difference_of_changes_counts": {
+            "both": -6,
+            "death": -5,
+            "either": -6,
+            "streak": -7
+          },
+          "difference_of_changes_rates": {
+            "both": "-1/10",
+            "death": "-1/12",
+            "either": "-1/10",
+            "streak": "-7/60"
+          }
+        }
+      },
+      "seed": 903429319
+    },
+    {
+      "environment": "abundant",
+      "neo_minus_comparator": {
+        "hereditary": {
+          "coordinate_orientation": "mixed",
+          "difference_of_changes_counts": {
+            "both": 6,
+            "death": 2,
+            "either": -1,
+            "streak": 3
+          },
+          "difference_of_changes_rates": {
+            "both": "1/10",
+            "death": "1/30",
+            "either": "-1/60",
+            "streak": "1/20"
+          }
+        },
+        "resident_vote": {
+          "coordinate_orientation": "neo_weakly_lower_change_on_all_coordinates",
+          "difference_of_changes_counts": {
+            "both": -1,
+            "death": -3,
+            "either": -5,
+            "streak": -3
+          },
+          "difference_of_changes_rates": {
+            "both": "-1/60",
+            "death": "-1/20",
+            "either": "-1/12",
+            "streak": "-1/20"
+          }
+        }
+      },
+      "seed": 1165728921
+    },
+    {
+      "environment": "constrained",
+      "neo_minus_comparator": {
+        "hereditary": {
+          "coordinate_orientation": "neo_weakly_higher_change_on_all_coordinates",
+          "difference_of_changes_counts": {
+            "both": 8,
+            "death": 6,
+            "either": 10,
+            "streak": 12
+          },
+          "difference_of_changes_rates": {
+            "both": "2/15",
+            "death": "1/10",
+            "either": "1/6",
+            "streak": "1/5"
+          }
+        },
+        "resident_vote": {
+          "coordinate_orientation": "neo_weakly_higher_change_on_all_coordinates",
+          "difference_of_changes_counts": {
+            "both": 10,
+            "death": 10,
+            "either": 0,
+            "streak": 0
+          },
+          "difference_of_changes_rates": {
+            "both": "1/6",
+            "death": "1/6",
+            "either": "0",
+            "streak": "0"
+          }
+        }
+      },
+      "seed": 3899425298
+    },
+    {
+      "environment": "constrained",
+      "neo_minus_comparator": {
+        "hereditary": {
+          "coordinate_orientation": "neo_weakly_higher_change_on_all_coordinates",
+          "difference_of_changes_counts": {
+            "both": 17,
+            "death": 7,
+            "either": 9,
+            "streak": 19
+          },
+          "difference_of_changes_rates": {
+            "both": "17/60",
+            "death": "7/60",
+            "either": "3/20",
+            "streak": "19/60"
+          }
+        },
+        "resident_vote": {
+          "coordinate_orientation": "neo_weakly_higher_change_on_all_coordinates",
+          "difference_of_changes_counts": {
+            "both": 2,
+            "death": 5,
+            "either": 8,
+            "streak": 5
+          },
+          "difference_of_changes_rates": {
+            "both": "1/30",
+            "death": "1/12",
+            "either": "2/15",
+            "streak": "1/12"
+          }
+        }
+      },
+      "seed": 1975801966
+    },
+    {
+      "environment": "constrained",
+      "neo_minus_comparator": {
+        "hereditary": {
+          "coordinate_orientation": "mixed",
+          "difference_of_changes_counts": {
+            "both": 2,
+            "death": -9,
+            "either": -4,
+            "streak": 7
+          },
+          "difference_of_changes_rates": {
+            "both": "1/30",
+            "death": "-3/20",
+            "either": "-1/15",
+            "streak": "7/60"
+          }
+        },
+        "resident_vote": {
+          "coordinate_orientation": "mixed",
+          "difference_of_changes_counts": {
+            "both": 2,
+            "death": -9,
+            "either": -6,
+            "streak": 5
+          },
+          "difference_of_changes_rates": {
+            "both": "1/30",
+            "death": "-3/20",
+            "either": "-1/10",
+            "streak": "1/12"
+          }
+        }
+      },
+      "seed": 3740559324
+    },
+    {
+      "environment": "constrained",
+      "neo_minus_comparator": {
+        "hereditary": {
+          "coordinate_orientation": "neo_weakly_lower_change_on_all_coordinates",
+          "difference_of_changes_counts": {
+            "both": -3,
+            "death": -7,
+            "either": -9,
+            "streak": -5
+          },
+          "difference_of_changes_rates": {
+            "both": "-1/20",
+            "death": "-7/60",
+            "either": "-3/20",
+            "streak": "-1/12"
+          }
+        },
+        "resident_vote": {
+          "coordinate_orientation": "mixed",
+          "difference_of_changes_counts": {
+            "both": -4,
+            "death": 0,
+            "either": 2,
+            "streak": -2
+          },
+          "difference_of_changes_rates": {
+            "both": "-1/15",
+            "death": "0",
+            "either": "1/30",
+            "streak": "-1/30"
+          }
+        }
+      },
+      "seed": 4127216189
+    },
+    {
+      "environment": "constrained",
+      "neo_minus_comparator": {
+        "hereditary": {
+          "coordinate_orientation": "mixed",
+          "difference_of_changes_counts": {
+            "both": 1,
+            "death": 0,
+            "either": -8,
+            "streak": -7
+          },
+          "difference_of_changes_rates": {
+            "both": "1/60",
+            "death": "0",
+            "either": "-2/15",
+            "streak": "-7/60"
+          }
+        },
+        "resident_vote": {
+          "coordinate_orientation": "neo_weakly_lower_change_on_all_coordinates",
+          "difference_of_changes_counts": {
+            "both": -4,
+            "death": -9,
+            "either": -12,
+            "streak": -7
+          },
+          "difference_of_changes_rates": {
+            "both": "-1/15",
+            "death": "-3/20",
+            "either": "-1/5",
+            "streak": "-7/60"
+          }
+        }
+      },
+      "seed": 1459607026
+    },
+    {
+      "environment": "constrained",
+      "neo_minus_comparator": {
+        "hereditary": {
+          "coordinate_orientation": "neo_weakly_higher_change_on_all_coordinates",
+          "difference_of_changes_counts": {
+            "both": 8,
+            "death": 4,
+            "either": 1,
+            "streak": 5
+          },
+          "difference_of_changes_rates": {
+            "both": "2/15",
+            "death": "1/15",
+            "either": "1/60",
+            "streak": "1/12"
+          }
+        },
+        "resident_vote": {
+          "coordinate_orientation": "neo_weakly_higher_change_on_all_coordinates",
+          "difference_of_changes_counts": {
+            "both": 3,
+            "death": 5,
+            "either": 7,
+            "streak": 5
+          },
+          "difference_of_changes_rates": {
+            "both": "1/20",
+            "death": "1/12",
+            "either": "7/60",
+            "streak": "1/12"
+          }
+        }
+      },
+      "seed": 1756159417
+    },
+    {
+      "environment": "constrained",
+      "neo_minus_comparator": {
+        "hereditary": {
+          "coordinate_orientation": "mixed",
+          "difference_of_changes_counts": {
+            "both": -1,
+            "death": -4,
+            "either": -2,
+            "streak": 1
+          },
+          "difference_of_changes_rates": {
+            "both": "-1/60",
+            "death": "-1/15",
+            "either": "-1/30",
+            "streak": "1/60"
+          }
+        },
+        "resident_vote": {
+          "coordinate_orientation": "neo_weakly_lower_change_on_all_coordinates",
+          "difference_of_changes_counts": {
+            "both": -7,
+            "death": -11,
+            "either": -13,
+            "streak": -9
+          },
+          "difference_of_changes_rates": {
+            "both": "-7/60",
+            "death": "-11/60",
+            "either": "-13/60",
+            "streak": "-3/20"
+          }
+        }
+      },
+      "seed": 903429319
+    },
+    {
+      "environment": "constrained",
+      "neo_minus_comparator": {
+        "hereditary": {
+          "coordinate_orientation": "neo_weakly_lower_change_on_all_coordinates",
+          "difference_of_changes_counts": {
+            "both": -3,
+            "death": -6,
+            "either": -17,
+            "streak": -14
+          },
+          "difference_of_changes_rates": {
+            "both": "-1/20",
+            "death": "-1/10",
+            "either": "-17/60",
+            "streak": "-7/30"
+          }
+        },
+        "resident_vote": {
+          "coordinate_orientation": "neo_weakly_lower_change_on_all_coordinates",
+          "difference_of_changes_counts": {
+            "both": -3,
+            "death": -5,
+            "either": -13,
+            "streak": -11
+          },
+          "difference_of_changes_rates": {
+            "both": "-1/20",
+            "death": "-1/12",
+            "either": "-13/60",
+            "streak": "-11/60"
+          }
+        }
+      },
+      "seed": 1165728921
+    }
+  ],
+  "ecology_seed_block_orientation_counts": {
+    "hereditary": {
+      "all_tied": 0,
+      "mixed": 6,
+      "neo_weakly_higher_change_on_all_coordinates": 4,
+      "neo_weakly_lower_change_on_all_coordinates": 6
+    },
+    "resident_vote": {
+      "all_tied": 0,
+      "mixed": 4,
+      "neo_weakly_higher_change_on_all_coordinates": 3,
+      "neo_weakly_lower_change_on_all_coordinates": 9
+    }
+  },
+  "founder_pairs_per_origin_per_block": 60,
+  "preflight_sha256": "6714ee60c5d0547c73a12042c421e936e7ae71c37bfcee1b0c1858028731d48f",
+  "reconstructed_matrix_sha256": "1020270d6d9edf2f8cc1b3f0edcb02e5107015c17f921560a796f2c7d84a30c7",
+  "schema": "institutional-lab/founder-deprivation-post-hoc-harm-order/v1",
+  "scope": [
+    "Post hoc use of the pinned synthetic prospective execution trace; no new worlds or revised prospective scoring.",
+    "Within fixed founding origins compute exit-on minus exit-off changes in binary harm frequencies; then compare neo-monarchy minus each comparator. Denominators count founder-by-placement pairs, not unique residents across placements. Balanced origin denominators preserve equal-ecology weighting when pooled.",
+    "Negative means lower relative change in that coordinate, not necessarily lower harm in either arm. Weak coordinatewise direction describes four aggregate differences of changes only; it establishes neither participant-level improvements, welfare dominance, sampling evidence, nor empirical outcomes.",
+    "These four coordinates are not independent. They satisfy inclusion-exclusion exactly; block rows reuse the same two environments and seed schedule."
+  ],
+  "scopes": {
+    "abundant": {
+      "founder_pairs_per_origin": 480,
+      "neo_minus_comparator": {
+        "hereditary": {
+          "coordinate_orientation": "mixed",
+          "difference_of_changes_counts": {
+            "both": 17,
+            "death": -14,
+            "either": -21,
+            "streak": 10
+          },
+          "difference_of_changes_rates": {
+            "both": "17/480",
+            "death": "-7/240",
+            "either": "-7/160",
+            "streak": "1/48"
+          }
+        },
+        "resident_vote": {
+          "coordinate_orientation": "neo_weakly_lower_change_on_all_coordinates",
+          "difference_of_changes_counts": {
+            "both": -15,
+            "death": -22,
+            "either": -37,
+            "streak": -30
+          },
+          "difference_of_changes_rates": {
+            "both": "-1/32",
+            "death": "-11/240",
+            "either": "-37/480",
+            "streak": "-1/16"
+          }
+        }
+      },
+      "origin_counts": {
+        "hereditary": {
+          "exit_on_minus_off": {
+            "both": -9,
+            "death": -5,
+            "either": -2,
+            "streak": -6
+          },
+          "off": {
+            "both": 48,
+            "death": 190,
+            "either": 199,
+            "streak": 57
+          },
+          "on": {
+            "both": 39,
+            "death": 185,
+            "either": 197,
+            "streak": 51
+          }
+        },
+        "neo_monarchy": {
+          "exit_on_minus_off": {
+            "both": 8,
+            "death": -19,
+            "either": -23,
+            "streak": 4
+          },
+          "off": {
+            "both": 30,
+            "death": 194,
+            "either": 210,
+            "streak": 46
+          },
+          "on": {
+            "both": 38,
+            "death": 175,
+            "either": 187,
+            "streak": 50
+          }
+        },
+        "resident_vote": {
+          "exit_on_minus_off": {
+            "both": 23,
+            "death": 3,
+            "either": 14,
+            "streak": 34
+          },
+          "off": {
+            "both": 8,
+            "death": 170,
+            "either": 174,
+            "streak": 12
+          },
+          "on": {
+            "both": 31,
+            "death": 173,
+            "either": 188,
+            "streak": 46
+          }
+        }
+      }
+    },
+    "constrained": {
+      "founder_pairs_per_origin": 480,
+      "neo_minus_comparator": {
+        "hereditary": {
+          "coordinate_orientation": "mixed",
+          "difference_of_changes_counts": {
+            "both": 29,
+            "death": -9,
+            "either": -20,
+            "streak": 18
+          },
+          "difference_of_changes_rates": {
+            "both": "29/480",
+            "death": "-3/160",
+            "either": "-1/24",
+            "streak": "3/80"
+          }
+        },
+        "resident_vote": {
+          "coordinate_orientation": "neo_weakly_lower_change_on_all_coordinates",
+          "difference_of_changes_counts": {
+            "both": -1,
+            "death": -14,
+            "either": -27,
+            "streak": -14
+          },
+          "difference_of_changes_rates": {
+            "both": "-1/480",
+            "death": "-7/240",
+            "either": "-9/160",
+            "streak": "-7/240"
+          }
+        }
+      },
+      "origin_counts": {
+        "hereditary": {
+          "exit_on_minus_off": {
+            "both": 26,
+            "death": 25,
+            "either": 61,
+            "streak": 62
+          },
+          "off": {
+            "both": 117,
+            "death": 209,
+            "either": 267,
+            "streak": 175
+          },
+          "on": {
+            "both": 143,
+            "death": 234,
+            "either": 328,
+            "streak": 237
+          }
+        },
+        "neo_monarchy": {
+          "exit_on_minus_off": {
+            "both": 55,
+            "death": 16,
+            "either": 41,
+            "streak": 80
+          },
+          "off": {
+            "both": 81,
+            "death": 208,
+            "either": 272,
+            "streak": 145
+          },
+          "on": {
+            "both": 136,
+            "death": 224,
+            "either": 313,
+            "streak": 225
+          }
+        },
+        "resident_vote": {
+          "exit_on_minus_off": {
+            "both": 56,
+            "death": 30,
+            "either": 68,
+            "streak": 94
+          },
+          "off": {
+            "both": 77,
+            "death": 205,
+            "either": 275,
+            "streak": 147
+          },
+          "on": {
+            "both": 133,
+            "death": 235,
+            "either": 343,
+            "streak": 241
+          }
+        }
+      }
+    },
+    "pooled": {
+      "founder_pairs_per_origin": 960,
+      "neo_minus_comparator": {
+        "hereditary": {
+          "coordinate_orientation": "mixed",
+          "difference_of_changes_counts": {
+            "both": 46,
+            "death": -23,
+            "either": -41,
+            "streak": 28
+          },
+          "difference_of_changes_rates": {
+            "both": "23/480",
+            "death": "-23/960",
+            "either": "-41/960",
+            "streak": "7/240"
+          }
+        },
+        "resident_vote": {
+          "coordinate_orientation": "neo_weakly_lower_change_on_all_coordinates",
+          "difference_of_changes_counts": {
+            "both": -16,
+            "death": -36,
+            "either": -64,
+            "streak": -44
+          },
+          "difference_of_changes_rates": {
+            "both": "-1/60",
+            "death": "-3/80",
+            "either": "-1/15",
+            "streak": "-11/240"
+          }
+        }
+      },
+      "origin_counts": {
+        "hereditary": {
+          "exit_on_minus_off": {
+            "both": 17,
+            "death": 20,
+            "either": 59,
+            "streak": 56
+          },
+          "off": {
+            "both": 165,
+            "death": 399,
+            "either": 466,
+            "streak": 232
+          },
+          "on": {
+            "both": 182,
+            "death": 419,
+            "either": 525,
+            "streak": 288
+          }
+        },
+        "neo_monarchy": {
+          "exit_on_minus_off": {
+            "both": 63,
+            "death": -3,
+            "either": 18,
+            "streak": 84
+          },
+          "off": {
+            "both": 111,
+            "death": 402,
+            "either": 482,
+            "streak": 191
+          },
+          "on": {
+            "both": 174,
+            "death": 399,
+            "either": 500,
+            "streak": 275
+          }
+        },
+        "resident_vote": {
+          "exit_on_minus_off": {
+            "both": 79,
+            "death": 33,
+            "either": 82,
+            "streak": 128
+          },
+          "off": {
+            "both": 85,
+            "death": 375,
+            "either": 449,
+            "streak": 159
+          },
+          "on": {
+            "both": 164,
+            "death": 408,
+            "either": 531,
+            "streak": 287
+          }
+        }
+      }
+    }
+  },
+  "source_trace": {
+    "bytes": 151248,
+    "path": "validation/regime_deprivation_prospective/execution_trace.json",
+    "sha256": "ebd2f8ed28c54a446f0a9f04d9cca0515116e7ee649aa4c946cf7e0398269e12"
+  }
+}

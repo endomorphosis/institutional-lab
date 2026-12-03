@@ -82,3 +82,7 @@ python3 -m validation.regime_deprivation_prospective.execute execute --output /t
 
 [Retained observations](../validation/regime_deprivation_prospective/execution_trace.json) ·
 [Exact score](../validation/regime_deprivation_prospective/execution_score.json)
+
+A separate [post-hoc harm-order audit](REGIME_FOUNDER_HARM_ORDER.md)
+tests whether the relative contrasts persist across monotone scores of
+death and streak status. It leaves this frozen analysis unchanged.
