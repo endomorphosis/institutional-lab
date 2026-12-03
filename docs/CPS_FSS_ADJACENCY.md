@@ -79,3 +79,7 @@ Reproduce from the dates' DOS/Windows supplement archives:
 
 The [longest-run extension](CPS_FSS_LONGEST_RUN.md) uses these frozen
 weights to bound persistence beyond adjacency without imputing dates.
+
+The [Table S-9 daily benchmark](CPS_FSS_DAILY_BENCHMARK.md) instead
+preserves all-household adult prevalence and coarse conditional duration
+from the two USDA publications. It does not identify date sequences.

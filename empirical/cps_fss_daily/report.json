@@ -1,0 +1,623 @@
+{
+  "contract": {
+    "bin_mass_sensitivity_percentage_points": "1/2",
+    "envelope_scope": "Positive-duration mass must sum to one. Whole-bin extrema allow arbitrary durations within the published intervals; no printed midpoint mean or daily rate is imposed. Differences vary both years independently.",
+    "interpretation": "No day-level or household transitions, causal or behavioral mechanism, sampling uncertainty, or real-world institutional effect is identified by this diagnostic.",
+    "literal_bin_display_half_width_percentage_points": {
+      "2023": "1/20",
+      "2024": "1/2"
+    },
+    "mean_display_half_width_days": "1/20",
+    "monthly_and_daily_display_half_width_percentage_points": "1/200",
+    "positive_day_bins": [
+      [
+        1,
+        7
+      ],
+      [
+        8,
+        14
+      ],
+      [
+        15,
+        30
+      ]
+    ],
+    "product_scope": "USDA notes describe the product of monthly prevalence and average days divided by 30 with categorized-day midpoint coding. Our product and joint display checks condition on all fields sharing compatible cohorts and scalar definitions; item-specific missingness/denominators may differ. Mechanical products are not identities inferred from the grouped publication, and mismatch does not identify its cause.",
+    "rounding_scope": "Closed display neighborhoods are sensitivity assumptions, not verified publication rounding rules or sampling intervals.",
+    "scope": "Four adult household conditions with numeric positive-duration bins; survey-weighted published estimates, not microdata or linked households."
+  },
+  "items": {
+    "adults_cut_or_skipped_meals": {
+      "2024_minus_2023": {
+        "conditional_days": [
+          "-807/100",
+          "153/20"
+        ],
+        "daily_equivalent_percentage_points": [
+          "-57857/40000",
+          "288819/200000"
+        ],
+        "displayed_daily_percentage_points": "1/100",
+        "displayed_monthly_percentage_points": "13/100",
+        "monthly_percentage_points": [
+          "3/25",
+          "7/50"
+        ]
+      },
+      "by_year": {
+        "2023": {
+          "conditional_days_envelope": [
+            "963/200",
+            "316/25"
+          ],
+          "daily_equivalent_percent_envelope": [
+            "348927/400000",
+            "28677/12500"
+          ],
+          "display_arithmetic": {
+            "monthly_percent_times_displayed_mean_days_over_30": "544/375",
+            "monthly_percent_times_unnormalized_displayed_bin_midpoint_days_over_30": "9741/6250",
+            "unnormalized_displayed_bin_midpoint_days": "1719/200"
+          },
+          "displayed": {
+            "bin_percent": [
+              "64.0",
+              "16.0",
+              "19.0"
+            ],
+            "daily_percent": "1.45",
+            "mean_days": "8.0",
+            "monthly_percent": "5.44"
+          },
+          "displayed_bin_percent_total": "99",
+          "joint_display_compatibility_half_point": {
+            "all_displays_jointly_compatible": false,
+            "daily_percent_from_joint_inputs": null,
+            "midpoint_matches_displayed_mean": false,
+            "midpoint_mean_days": [
+              "867/100",
+              "701/80"
+            ],
+            "share_simplex_feasible": true
+          },
+          "joint_display_compatibility_literal_bin_precision": {
+            "all_displays_jointly_compatible": false,
+            "daily_percent_from_joint_inputs": null,
+            "midpoint_matches_displayed_mean": false,
+            "midpoint_mean_days": null,
+            "share_simplex_feasible": false
+          },
+          "monthly_mean_daily_display_compatibility": {
+            "compatible": true,
+            "daily_percent_from_monthly_and_mean": [
+              "57611/40000",
+              "58443/40000"
+            ],
+            "published_daily_percent_interval": [
+              "289/200",
+              "291/200"
+            ]
+          },
+          "monthly_percent_interval": [
+            "1087/200",
+            "1089/200"
+          ]
+        },
+        "2024": {
+          "conditional_days_envelope": [
+            "457/100",
+            "2493/200"
+          ],
+          "daily_equivalent_percent_envelope": [
+            "169547/200000",
+            "185313/80000"
+          ],
+          "display_arithmetic": {
+            "monthly_percent_times_displayed_mean_days_over_30": "44003/30000",
+            "monthly_percent_times_unnormalized_displayed_bin_midpoint_days_over_30": "946343/600000",
+            "unnormalized_displayed_bin_midpoint_days": "1699/200"
+          },
+          "displayed": {
+            "bin_percent": [
+              "67",
+              "14",
+              "19"
+            ],
+            "daily_percent": "1.46",
+            "mean_days": "7.9",
+            "monthly_percent": "5.57"
+          },
+          "displayed_bin_percent_total": "100",
+          "joint_display_compatibility_half_point": {
+            "all_displays_jointly_compatible": false,
+            "daily_percent_from_joint_inputs": null,
+            "midpoint_matches_displayed_mean": false,
+            "midpoint_mean_days": [
+              "3361/400",
+              "687/80"
+            ],
+            "share_simplex_feasible": true
+          },
+          "joint_display_compatibility_literal_bin_precision": {
+            "all_displays_jointly_compatible": false,
+            "daily_percent_from_joint_inputs": null,
+            "midpoint_matches_displayed_mean": false,
+            "midpoint_mean_days": [
+              "3361/400",
+              "687/80"
+            ],
+            "share_simplex_feasible": true
+          },
+          "monthly_mean_daily_display_compatibility": {
+            "compatible": true,
+            "daily_percent_from_monthly_and_mean": [
+              "58247/40000",
+              "11819/8000"
+            ],
+            "published_daily_percent_interval": [
+              "291/200",
+              "293/200"
+            ]
+          },
+          "monthly_percent_interval": [
+            "1113/200",
+            "223/40"
+          ]
+        }
+      }
+    },
+    "adults_did_not_eat_whole_day": {
+      "2024_minus_2023": {
+        "conditional_days": [
+          "-1511/200",
+          "1557/200"
+        ],
+        "daily_equivalent_percentage_points": [
+          "-106927/400000",
+          "376061/1200000"
+        ],
+        "displayed_daily_percentage_points": "1/100",
+        "displayed_monthly_percentage_points": "7/100",
+        "monthly_percentage_points": [
+          "3/50",
+          "2/25"
+        ]
+      },
+      "by_year": {
+        "2023": {
+          "conditional_days_envelope": [
+            "83/20",
+            "471/40"
+          ],
+          "daily_equivalent_percent_envelope": [
+            "18011/120000",
+            "34383/80000"
+          ],
+          "display_arithmetic": {
+            "monthly_percent_times_displayed_mean_days_over_30": "7957/30000",
+            "monthly_percent_times_unnormalized_displayed_bin_midpoint_days_over_30": "43273/150000",
+            "unnormalized_displayed_bin_midpoint_days": "397/50"
+          },
+          "displayed": {
+            "bin_percent": [
+              "70.0",
+              "14.0",
+              "16.0"
+            ],
+            "daily_percent": "0.26",
+            "mean_days": "7.3",
+            "monthly_percent": "1.09"
+          },
+          "displayed_bin_percent_total": "100",
+          "joint_display_compatibility_half_point": {
+            "all_displays_jointly_compatible": false,
+            "daily_percent_from_joint_inputs": null,
+            "midpoint_matches_displayed_mean": false,
+            "midpoint_mean_days": [
+              "3139/400",
+              "3213/400"
+            ],
+            "share_simplex_feasible": true
+          },
+          "joint_display_compatibility_literal_bin_precision": {
+            "all_displays_jointly_compatible": false,
+            "daily_percent_from_joint_inputs": null,
+            "midpoint_matches_displayed_mean": false,
+            "midpoint_mean_days": [
+              "31723/4000",
+              "31797/4000"
+            ],
+            "share_simplex_feasible": true
+          },
+          "monthly_mean_daily_display_compatibility": {
+            "compatible": true,
+            "daily_percent_from_monthly_and_mean": [
+              "6293/24000",
+              "10731/40000"
+            ],
+            "published_daily_percent_interval": [
+              "51/200",
+              "53/200"
+            ]
+          },
+          "monthly_percent_interval": [
+            "217/200",
+            "219/200"
+          ]
+        },
+        "2024": {
+          "conditional_days_envelope": [
+            "211/50",
+            "2387/200"
+          ],
+          "daily_equivalent_percent_envelope": [
+            "16247/100000",
+            "556171/1200000"
+          ],
+          "display_arithmetic": {
+            "monthly_percent_times_displayed_mean_days_over_30": "667/2500",
+            "monthly_percent_times_unnormalized_displayed_bin_midpoint_days_over_30": "15573/50000",
+            "unnormalized_displayed_bin_midpoint_days": "1611/200"
+          },
+          "displayed": {
+            "bin_percent": [
+              "70",
+              "13",
+              "17"
+            ],
+            "daily_percent": "0.27",
+            "mean_days": "6.9",
+            "monthly_percent": "1.16"
+          },
+          "displayed_bin_percent_total": "100",
+          "joint_display_compatibility_half_point": {
+            "all_displays_jointly_compatible": false,
+            "daily_percent_from_joint_inputs": null,
+            "midpoint_matches_displayed_mean": false,
+            "midpoint_mean_days": [
+              "637/80",
+              "3259/400"
+            ],
+            "share_simplex_feasible": true
+          },
+          "joint_display_compatibility_literal_bin_precision": {
+            "all_displays_jointly_compatible": false,
+            "daily_percent_from_joint_inputs": null,
+            "midpoint_matches_displayed_mean": false,
+            "midpoint_mean_days": [
+              "637/80",
+              "3259/400"
+            ],
+            "share_simplex_feasible": true
+          },
+          "monthly_mean_daily_display_compatibility": {
+            "compatible": true,
+            "daily_percent_from_monthly_and_mean": [
+              "10549/40000",
+              "32387/120000"
+            ],
+            "published_daily_percent_interval": [
+              "53/200",
+              "11/40"
+            ]
+          },
+          "monthly_percent_interval": [
+            "231/200",
+            "233/200"
+          ]
+        }
+      }
+    },
+    "respondent_ate_less": {
+      "2024_minus_2023": {
+        "conditional_days": [
+          "-67/8",
+          "847/100"
+        ],
+        "daily_equivalent_percentage_points": [
+          "-1777559/1200000",
+          "433517/300000"
+        ],
+        "displayed_daily_percentage_points": "-1/50",
+        "displayed_monthly_percentage_points": "-2/25",
+        "monthly_percentage_points": [
+          "-9/100",
+          "-7/100"
+        ]
+      },
+      "by_year": {
+        "2023": {
+          "conditional_days_envelope": [
+            "1131/200",
+            "2813/200"
+          ],
+          "daily_equivalent_percent_envelope": [
+            "394719/400000",
+            "2950837/1200000"
+          ],
+          "display_arithmetic": {
+            "monthly_percent_times_displayed_mean_days_over_30": "6157/3750",
+            "monthly_percent_times_unnormalized_displayed_bin_midpoint_days_over_30": "130607/75000",
+            "unnormalized_displayed_bin_midpoint_days": "997/100"
+          },
+          "displayed": {
+            "bin_percent": [
+              "59.0",
+              "16.0",
+              "26.0"
+            ],
+            "daily_percent": "1.65",
+            "mean_days": "9.4",
+            "monthly_percent": "5.24"
+          },
+          "displayed_bin_percent_total": "101",
+          "joint_display_compatibility_half_point": {
+            "all_displays_jointly_compatible": false,
+            "daily_percent_from_joint_inputs": null,
+            "midpoint_matches_displayed_mean": false,
+            "midpoint_mean_days": [
+              "3921/400",
+              "1979/200"
+            ],
+            "share_simplex_feasible": true
+          },
+          "joint_display_compatibility_literal_bin_precision": {
+            "all_displays_jointly_compatible": false,
+            "daily_percent_from_joint_inputs": null,
+            "midpoint_matches_displayed_mean": false,
+            "midpoint_mean_days": null,
+            "share_simplex_feasible": false
+          },
+          "monthly_mean_daily_display_compatibility": {
+            "compatible": true,
+            "daily_percent_from_monthly_and_mean": [
+              "65263/40000",
+              "66087/40000"
+            ],
+            "published_daily_percent_interval": [
+              "329/200",
+              "331/200"
+            ]
+          },
+          "monthly_percent_interval": [
+            "1047/200",
+            "1049/200"
+          ]
+        },
+        "2024": {
+          "conditional_days_envelope": [
+            "569/100",
+            "113/8"
+          ],
+          "daily_equivalent_percent_envelope": [
+            "586639/600000",
+            "116729/48000"
+          ],
+          "display_arithmetic": {
+            "monthly_percent_times_displayed_mean_days_over_30": "817/500",
+            "monthly_percent_times_unnormalized_displayed_bin_midpoint_days_over_30": "85011/50000",
+            "unnormalized_displayed_bin_midpoint_days": "1977/200"
+          },
+          "displayed": {
+            "bin_percent": [
+              "57",
+              "18",
+              "25"
+            ],
+            "daily_percent": "1.63",
+            "mean_days": "9.5",
+            "monthly_percent": "5.16"
+          },
+          "displayed_bin_percent_total": "100",
+          "joint_display_compatibility_half_point": {
+            "all_displays_jointly_compatible": false,
+            "daily_percent_from_joint_inputs": null,
+            "midpoint_matches_displayed_mean": false,
+            "midpoint_mean_days": [
+              "3917/400",
+              "3991/400"
+            ],
+            "share_simplex_feasible": true
+          },
+          "joint_display_compatibility_literal_bin_precision": {
+            "all_displays_jointly_compatible": false,
+            "daily_percent_from_joint_inputs": null,
+            "midpoint_matches_displayed_mean": false,
+            "midpoint_mean_days": [
+              "3917/400",
+              "3991/400"
+            ],
+            "share_simplex_feasible": true
+          },
+          "monthly_mean_daily_display_compatibility": {
+            "compatible": true,
+            "daily_percent_from_monthly_and_mean": [
+              "64953/40000",
+              "197303/120000"
+            ],
+            "published_daily_percent_interval": [
+              "13/8",
+              "327/200"
+            ]
+          },
+          "monthly_percent_interval": [
+            "1031/200",
+            "1033/200"
+          ]
+        }
+      }
+    },
+    "respondent_hungry_did_not_eat": {
+      "2024_minus_2023": {
+        "conditional_days": [
+          "-1619/200",
+          "333/40"
+        ],
+        "daily_equivalent_percentage_points": [
+          "-960067/1200000",
+          "331593/400000"
+        ],
+        "displayed_daily_percentage_points": "0",
+        "displayed_monthly_percentage_points": "1/100",
+        "monthly_percentage_points": [
+          "0",
+          "1/50"
+        ]
+      },
+      "by_year": {
+        "2023": {
+          "conditional_days_envelope": [
+            "513/100",
+            "2659/200"
+          ],
+          "daily_equivalent_percent_envelope": [
+            "101061/200000",
+            "1576787/1200000"
+          ],
+          "display_arithmetic": {
+            "monthly_percent_times_displayed_mean_days_over_30": "629/750",
+            "monthly_percent_times_unnormalized_displayed_bin_midpoint_days_over_30": "34003/37500",
+            "unnormalized_displayed_bin_midpoint_days": "919/100"
+          },
+          "displayed": {
+            "bin_percent": [
+              "62.0",
+              "16.0",
+              "22.0"
+            ],
+            "daily_percent": "0.84",
+            "mean_days": "8.5",
+            "monthly_percent": "2.96"
+          },
+          "displayed_bin_percent_total": "100",
+          "joint_display_compatibility_half_point": {
+            "all_displays_jointly_compatible": false,
+            "daily_percent_from_joint_inputs": null,
+            "midpoint_matches_displayed_mean": false,
+            "midpoint_mean_days": [
+              "3639/400",
+              "3713/400"
+            ],
+            "share_simplex_feasible": true
+          },
+          "joint_display_compatibility_literal_bin_precision": {
+            "all_displays_jointly_compatible": false,
+            "daily_percent_from_joint_inputs": null,
+            "midpoint_matches_displayed_mean": false,
+            "midpoint_mean_days": [
+              "36723/4000",
+              "36797/4000"
+            ],
+            "share_simplex_feasible": true
+          },
+          "monthly_mean_daily_display_compatibility": {
+            "compatible": true,
+            "daily_percent_from_monthly_and_mean": [
+              "33293/40000",
+              "33801/40000"
+            ],
+            "published_daily_percent_interval": [
+              "167/200",
+              "169/200"
+            ]
+          },
+          "monthly_percent_interval": [
+            "591/200",
+            "593/200"
+          ]
+        },
+        "2024": {
+          "conditional_days_envelope": [
+            "26/5",
+            "2691/200"
+          ],
+          "daily_equivalent_percent_envelope": [
+            "7709/15000",
+            "106743/80000"
+          ],
+          "display_arithmetic": {
+            "monthly_percent_times_displayed_mean_days_over_30": "1683/2000",
+            "monthly_percent_times_unnormalized_displayed_bin_midpoint_days_over_30": "184239/200000",
+            "unnormalized_displayed_bin_midpoint_days": "1861/200"
+          },
+          "displayed": {
+            "bin_percent": [
+              "62",
+              "15",
+              "23"
+            ],
+            "daily_percent": "0.84",
+            "mean_days": "8.5",
+            "monthly_percent": "2.97"
+          },
+          "displayed_bin_percent_total": "100",
+          "joint_display_compatibility_half_point": {
+            "all_displays_jointly_compatible": false,
+            "daily_percent_from_joint_inputs": null,
+            "midpoint_matches_displayed_mean": false,
+            "midpoint_mean_days": [
+              "737/80",
+              "3759/400"
+            ],
+            "share_simplex_feasible": true
+          },
+          "joint_display_compatibility_literal_bin_precision": {
+            "all_displays_jointly_compatible": false,
+            "daily_percent_from_joint_inputs": null,
+            "midpoint_matches_displayed_mean": false,
+            "midpoint_mean_days": [
+              "737/80",
+              "3759/400"
+            ],
+            "share_simplex_feasible": true
+          },
+          "monthly_mean_daily_display_compatibility": {
+            "compatible": true,
+            "daily_percent_from_monthly_and_mean": [
+              "100217/120000",
+              "6783/8000"
+            ],
+            "published_daily_percent_interval": [
+              "167/200",
+              "169/200"
+            ]
+          },
+          "monthly_percent_interval": [
+            "593/200",
+            "119/40"
+          ]
+        }
+      }
+    }
+  },
+  "sources": {
+    "2023": {
+      "bytes": 856426,
+      "filename": "ap124.pdf",
+      "pdf_page": 21,
+      "printed_page": 17,
+      "sha256": "5e2426ce08190c6c6eae86e818e79505abb31be9a17da57f0a0b297120389068",
+      "survey_dates": [
+        "2023-12-10",
+        "2023-12-19"
+      ],
+      "table": "S-9",
+      "url": "https://ers.usda.gov/media/9108/ap-124.pdf"
+    },
+    "2024": {
+      "bytes": 529826,
+      "filename": "ap126.pdf",
+      "pdf_page": 21,
+      "printed_page": 17,
+      "sha256": "e5f8428ede1ee0e2a5ea7d35845b2849f0c830aaf1a19ee57831c759c657789d",
+      "survey_dates": [
+        "2024-12-08",
+        "2024-12-18"
+      ],
+      "table": "S-9",
+      "url": "https://ers.usda.gov/media/9160/ap-126.pdf"
+    }
+  },
+  "transcription_sha256": "5a900f6904b4a24d3e85f824f96d6083064edb43f83d5cd6faf7f756f8fdbea0"
+}
