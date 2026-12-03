@@ -282,7 +282,7 @@ python3 -m validation.enforcement_game.run_validation
 
 The [coalition extension](docs/COALITION_ENFORCEMENT.md) removes the single-pivotal-enforcer assumption for configured sites. Two or three existing actors independently choose whether to spend their own available resources supporting lawful replacement, supporting a declared capture claimant, or standing down. The optional `world.configure_security_coalition(...)` interface requires the existing executive-enforcement mode; it does not change the historical defaults or the v25 single-executor path.
 
-The [joint readiness diagnostic](docs/COALITION_READINESS.md) separates individual capability rates from joint capacity and actual equilibrium selection.
+The [joint readiness diagnostic](docs/COALITION_READINESS.md) separates individual capability rates from joint capacity and actual equilibrium selection. A separate [historical incident-overlap benchmark](docs/ERCOT_INCIDENT_OVERLAP.md) compares pooled and day-conditioned readiness analogues without fitting political parameters.
 
 The exact model retains all pure continuation equilibria, tests restricted ruler SPE and reports strictly improving joint deviations. Some identical material conditions support both strict cooperation and strict refusal equilibria. Choosing one in an integrated trajectory is a disclosed scenario convention, not evidence that coordination or bargaining is solved. No-pure-equilibrium cases remain explicitly unresolved. This coalition slice has no asset seizures; the prior single-executor feature remains available separately.
 

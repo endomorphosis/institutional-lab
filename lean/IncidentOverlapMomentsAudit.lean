@@ -1,0 +1,6 @@
+import IncidentOverlapMoments
+
+#print axioms IncidentOverlapMoments.stratification_delta
+#print axioms IncidentOverlapMoments.matching_direction_raises_baseline
+#print axioms IncidentOverlapMoments.opposite_direction_lowers_baseline
+#print axioms IncidentOverlapMoments.equal_marginals_opposite_conditioned

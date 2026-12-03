@@ -1,0 +1,722 @@
+{
+  "coverage": {
+    "affected_key_minutes_after_union": 3860527,
+    "clipped_positive_row_minutes_before_union": 3860527,
+    "input_rows": 2599,
+    "keys_with_in_window_positive_reduction": 583,
+    "listed_reporting_keys": 585,
+    "overlap_key_minutes_removed": 0,
+    "positive_reduction_rows": 2525,
+    "positive_rows_clipped_at_left": 0,
+    "positive_rows_clipped_at_right": 254,
+    "positive_rows_under_two_hours_source_duration": 535,
+    "positive_rows_wholly_outside": 0,
+    "union_segments": 1360,
+    "zero_reduction_rows_ignored": 74
+  },
+  "day_rows": [
+    {
+      "affected_key_minutes": 115372,
+      "day_index": 0,
+      "independence": {
+        "both_affected_uniform_distinct_pair": {
+          "decimal_rounded_9dp": "0.018644000",
+          "fraction": "220131173/11807078400"
+        },
+        "expected_affected_unordered_pair_count": {
+          "decimal_rounded_9dp": "3184.768127894",
+          "fraction": "220131173/69120"
+        },
+        "mean": {
+          "decimal_rounded_9dp": "80.119444444",
+          "fraction": "28843/360"
+        },
+        "second_factorial_moment": {
+          "decimal_rounded_9dp": "6369.536255787",
+          "fraction": "220131173/34560"
+        },
+        "second_raw_moment": {
+          "decimal_rounded_9dp": "6449.655700231",
+          "fraction": "222900101/34560"
+        },
+        "variance": {
+          "decimal_rounded_9dp": "30.530322145",
+          "fraction": "15826919/518400"
+        }
+      },
+      "minutes": 1440,
+      "observed": {
+        "both_affected_uniform_distinct_pair": {
+          "decimal_rounded_9dp": "0.025741968",
+          "fraction": "633203/24598080"
+        },
+        "expected_affected_unordered_pair_count": {
+          "decimal_rounded_9dp": "4397.243055556",
+          "fraction": "633203/144"
+        },
+        "mean": {
+          "decimal_rounded_9dp": "80.119444444",
+          "fraction": "28843/360"
+        },
+        "second_factorial_moment": {
+          "decimal_rounded_9dp": "8794.486111111",
+          "fraction": "633203/72"
+        },
+        "second_raw_moment": {
+          "decimal_rounded_9dp": "8874.605555556",
+          "fraction": "1597429/180"
+        },
+        "variance": {
+          "decimal_rounded_9dp": "2455.480177469",
+          "fraction": "318230231/129600"
+        }
+      },
+      "source_date": "2021-02-10"
+    },
+    {
+      "affected_key_minutes": 244801,
+      "day_index": 1,
+      "independence": {
+        "both_affected_uniform_distinct_pair": {
+          "decimal_rounded_9dp": "0.084150890",
+          "fraction": "29807284511/354212352000"
+        },
+        "expected_affected_unordered_pair_count": {
+          "decimal_rounded_9dp": "14374.654953221",
+          "fraction": "29807284511/2073600"
+        },
+        "mean": {
+          "decimal_rounded_9dp": "170.000694444",
+          "fraction": "244801/1440"
+        },
+        "second_factorial_moment": {
+          "decimal_rounded_9dp": "28749.309906443",
+          "fraction": "29807284511/1036800"
+        },
+        "second_raw_moment": {
+          "decimal_rounded_9dp": "28919.310600887",
+          "fraction": "29983541231/1036800"
+        },
+        "variance": {
+          "decimal_rounded_9dp": "19.074489294",
+          "fraction": "13184287/691200"
+        }
+      },
+      "minutes": 1440,
+      "observed": {
+        "both_affected_uniform_distinct_pair": {
+          "decimal_rounded_9dp": "0.085193190",
+          "fraction": "20955889/245980800"
+        },
+        "expected_affected_unordered_pair_count": {
+          "decimal_rounded_9dp": "14552.700694444",
+          "fraction": "20955889/1440"
+        },
+        "mean": {
+          "decimal_rounded_9dp": "170.000694444",
+          "fraction": "244801/1440"
+        },
+        "second_factorial_moment": {
+          "decimal_rounded_9dp": "29105.401388889",
+          "fraction": "20955889/720"
+        },
+        "second_raw_moment": {
+          "decimal_rounded_9dp": "29275.402083333",
+          "fraction": "14052193/480"
+        },
+        "variance": {
+          "decimal_rounded_9dp": "375.165971740",
+          "fraction": "777944159/2073600"
+        }
+      },
+      "source_date": "2021-02-11"
+    },
+    {
+      "affected_key_minutes": 278161,
+      "day_index": 2,
+      "independence": {
+        "both_affected_uniform_distinct_pair": {
+          "decimal_rounded_9dp": "0.108692741",
+          "fraction": "4277812367/39356928000"
+        },
+        "expected_affected_unordered_pair_count": {
+          "decimal_rounded_9dp": "18566.893953993",
+          "fraction": "4277812367/230400"
+        },
+        "mean": {
+          "decimal_rounded_9dp": "193.167361111",
+          "fraction": "278161/1440"
+        },
+        "second_factorial_moment": {
+          "decimal_rounded_9dp": "37133.787907986",
+          "fraction": "4277812367/115200"
+        },
+        "second_raw_moment": {
+          "decimal_rounded_9dp": "37326.955269097",
+          "fraction": "4300065247/115200"
+        },
+        "variance": {
+          "decimal_rounded_9dp": "13.325870467",
+          "fraction": "1105301/82944"
+        }
+      },
+      "minutes": 1440,
+      "observed": {
+        "both_affected_uniform_distinct_pair": {
+          "decimal_rounded_9dp": "0.108853057",
+          "fraction": "343279/3153600"
+        },
+        "expected_affected_unordered_pair_count": {
+          "decimal_rounded_9dp": "18594.279166667",
+          "fraction": "4462627/240"
+        },
+        "mean": {
+          "decimal_rounded_9dp": "193.167361111",
+          "fraction": "278161/1440"
+        },
+        "second_factorial_moment": {
+          "decimal_rounded_9dp": "37188.558333333",
+          "fraction": "4462627/120"
+        },
+        "second_raw_moment": {
+          "decimal_rounded_9dp": "37381.725694444",
+          "fraction": "10765937/288"
+        },
+        "variance": {
+          "decimal_rounded_9dp": "68.096295814",
+          "fraction": "141204479/2073600"
+        }
+      },
+      "source_date": "2021-02-12"
+    },
+    {
+      "affected_key_minutes": 321684,
+      "day_index": 3,
+      "independence": {
+        "both_affected_uniform_distinct_pair": {
+          "decimal_rounded_9dp": "0.145455758",
+          "fraction": "990812041/6811776000"
+        },
+        "expected_affected_unordered_pair_count": {
+          "decimal_rounded_9dp": "24846.752571373",
+          "fraction": "12880556533/518400"
+        },
+        "mean": {
+          "decimal_rounded_9dp": "223.391666667",
+          "fraction": "26807/120"
+        },
+        "second_factorial_moment": {
+          "decimal_rounded_9dp": "49693.505142747",
+          "fraction": "12880556533/259200"
+        },
+        "second_raw_moment": {
+          "decimal_rounded_9dp": "49916.896809414",
+          "fraction": "12938459653/259200"
+        },
+        "variance": {
+          "decimal_rounded_9dp": "13.060073302",
+          "fraction": "3385171/259200"
+        }
+      },
+      "minutes": 1440,
+      "observed": {
+        "both_affected_uniform_distinct_pair": {
+          "decimal_rounded_9dp": "0.145582972",
+          "fraction": "1492109/10249200"
+        },
+        "expected_affected_unordered_pair_count": {
+          "decimal_rounded_9dp": "24868.483333333",
+          "fraction": "1492109/60"
+        },
+        "mean": {
+          "decimal_rounded_9dp": "223.391666667",
+          "fraction": "26807/120"
+        },
+        "second_factorial_moment": {
+          "decimal_rounded_9dp": "49736.966666667",
+          "fraction": "1492109/30"
+        },
+        "second_raw_moment": {
+          "decimal_rounded_9dp": "49960.358333333",
+          "fraction": "5995243/120"
+        },
+        "variance": {
+          "decimal_rounded_9dp": "56.521597222",
+          "fraction": "813911/14400"
+        }
+      },
+      "source_date": "2021-02-13"
+    },
+    {
+      "affected_key_minutes": 352565,
+      "day_index": 4,
+      "independence": {
+        "both_affected_uniform_distinct_pair": {
+          "decimal_rounded_9dp": "0.174802512",
+          "fraction": "30958604407/177106176000"
+        },
+        "expected_affected_unordered_pair_count": {
+          "decimal_rounded_9dp": "29859.765053048",
+          "fraction": "30958604407/1036800"
+        },
+        "mean": {
+          "decimal_rounded_9dp": "244.836805556",
+          "fraction": "70513/288"
+        },
+        "second_factorial_moment": {
+          "decimal_rounded_9dp": "59719.530106096",
+          "fraction": "30958604407/518400"
+        },
+        "second_raw_moment": {
+          "decimal_rounded_9dp": "59964.366911651",
+          "fraction": "31085527807/518400"
+        },
+        "variance": {
+          "decimal_rounded_9dp": "19.305557002",
+          "fraction": "13344001/691200"
+        }
+      },
+      "minutes": 1440,
+      "observed": {
+        "both_affected_uniform_distinct_pair": {
+          "decimal_rounded_9dp": "0.175255683",
+          "fraction": "43109533/245980800"
+        },
+        "expected_affected_unordered_pair_count": {
+          "decimal_rounded_9dp": "29937.175694444",
+          "fraction": "43109533/1440"
+        },
+        "mean": {
+          "decimal_rounded_9dp": "244.836805556",
+          "fraction": "70513/288"
+        },
+        "second_factorial_moment": {
+          "decimal_rounded_9dp": "59874.351388889",
+          "fraction": "43109533/720"
+        },
+        "second_raw_moment": {
+          "decimal_rounded_9dp": "60119.188194444",
+          "fraction": "86571631/1440"
+        },
+        "variance": {
+          "decimal_rounded_9dp": "174.126839796",
+          "fraction": "72213883/414720"
+        }
+      },
+      "source_date": "2021-02-14"
+    },
+    {
+      "affected_key_minutes": 518318,
+      "day_index": 5,
+      "independence": {
+        "both_affected_uniform_distinct_pair": {
+          "decimal_rounded_9dp": "0.378263586",
+          "fraction": "167482043/442765440"
+        },
+        "expected_affected_unordered_pair_count": {
+          "decimal_rounded_9dp": "64614.985725309",
+          "fraction": "167482043/2592"
+        },
+        "mean": {
+          "decimal_rounded_9dp": "359.943055556",
+          "fraction": "259159/720"
+        },
+        "second_factorial_moment": {
+          "decimal_rounded_9dp": "129229.971450617",
+          "fraction": "167482043/1296"
+        },
+        "second_raw_moment": {
+          "decimal_rounded_9dp": "129589.914506173",
+          "fraction": "419871323/3240"
+        },
+        "variance": {
+          "decimal_rounded_9dp": "30.911263503",
+          "fraction": "16024399/518400"
+        }
+      },
+      "minutes": 1440,
+      "observed": {
+        "both_affected_uniform_distinct_pair": {
+          "decimal_rounded_9dp": "0.381003464",
+          "fraction": "93719537/245980800"
+        },
+        "expected_affected_unordered_pair_count": {
+          "decimal_rounded_9dp": "65083.011805556",
+          "fraction": "93719537/1440"
+        },
+        "mean": {
+          "decimal_rounded_9dp": "359.943055556",
+          "fraction": "259159/720"
+        },
+        "second_factorial_moment": {
+          "decimal_rounded_9dp": "130166.023611111",
+          "fraction": "93719537/720"
+        },
+        "second_raw_moment": {
+          "decimal_rounded_9dp": "130525.966666667",
+          "fraction": "3915779/30"
+        },
+        "variance": {
+          "decimal_rounded_9dp": "966.963423997",
+          "fraction": "501273839/518400"
+        }
+      },
+      "source_date": "2021-02-15"
+    },
+    {
+      "affected_key_minutes": 561209,
+      "day_index": 6,
+      "independence": {
+        "both_affected_uniform_distinct_pair": {
+          "decimal_rounded_9dp": "0.443508357",
+          "fraction": "78548069177/177106176000"
+        },
+        "expected_affected_unordered_pair_count": {
+          "decimal_rounded_9dp": "75760.097585841",
+          "fraction": "78548069177/1036800"
+        },
+        "mean": {
+          "decimal_rounded_9dp": "389.728472222",
+          "fraction": "561209/1440"
+        },
+        "second_factorial_moment": {
+          "decimal_rounded_9dp": "151520.195171682",
+          "fraction": "78548069177/518400"
+        },
+        "second_raw_moment": {
+          "decimal_rounded_9dp": "151909.923643904",
+          "fraction": "78750104417/518400"
+        },
+        "variance": {
+          "decimal_rounded_9dp": "21.641583237",
+          "fraction": "44875987/2073600"
+        }
+      },
+      "minutes": 1440,
+      "observed": {
+        "both_affected_uniform_distinct_pair": {
+          "decimal_rounded_9dp": "0.443509502",
+          "fraction": "54547411/122990400"
+        },
+        "expected_affected_unordered_pair_count": {
+          "decimal_rounded_9dp": "75760.293055556",
+          "fraction": "54547411/720"
+        },
+        "mean": {
+          "decimal_rounded_9dp": "389.728472222",
+          "fraction": "561209/1440"
+        },
+        "second_factorial_moment": {
+          "decimal_rounded_9dp": "151520.586111111",
+          "fraction": "54547411/360"
+        },
+        "second_raw_moment": {
+          "decimal_rounded_9dp": "151910.314583333",
+          "fraction": "72916951/480"
+        },
+        "variance": {
+          "decimal_rounded_9dp": "22.032522666",
+          "fraction": "45686639/2073600"
+        }
+      },
+      "source_date": "2021-02-16"
+    },
+    {
+      "affected_key_minutes": 546449,
+      "day_index": 7,
+      "independence": {
+        "both_affected_uniform_distinct_pair": {
+          "decimal_rounded_9dp": "0.420459829",
+          "fraction": "49644021679/118070784000"
+        },
+        "expected_affected_unordered_pair_count": {
+          "decimal_rounded_9dp": "71822.948030961",
+          "fraction": "49644021679/691200"
+        },
+        "mean": {
+          "decimal_rounded_9dp": "379.478472222",
+          "fraction": "546449/1440"
+        },
+        "second_factorial_moment": {
+          "decimal_rounded_9dp": "143645.896061921",
+          "fraction": "49644021679/345600"
+        },
+        "second_raw_moment": {
+          "decimal_rounded_9dp": "144025.374534144",
+          "fraction": "49775169439/345600"
+        },
+        "variance": {
+          "decimal_rounded_9dp": "21.463654032",
+          "fraction": "44507033/2073600"
+        }
+      },
+      "minutes": 1440,
+      "observed": {
+        "both_affected_uniform_distinct_pair": {
+          "decimal_rounded_9dp": "0.420971161",
+          "fraction": "11505647/27331200"
+        },
+        "expected_affected_unordered_pair_count": {
+          "decimal_rounded_9dp": "71910.293750000",
+          "fraction": "11505647/160"
+        },
+        "mean": {
+          "decimal_rounded_9dp": "379.478472222",
+          "fraction": "546449/1440"
+        },
+        "second_factorial_moment": {
+          "decimal_rounded_9dp": "143820.587500000",
+          "fraction": "11505647/80"
+        },
+        "second_raw_moment": {
+          "decimal_rounded_9dp": "144200.065972222",
+          "fraction": "41529619/288"
+        },
+        "variance": {
+          "decimal_rounded_9dp": "196.155092110",
+          "fraction": "406747199/2073600"
+        }
+      },
+      "source_date": "2021-02-17"
+    },
+    {
+      "affected_key_minutes": 494843,
+      "day_index": 8,
+      "independence": {
+        "both_affected_uniform_distinct_pair": {
+          "decimal_rounded_9dp": "0.344708308",
+          "fraction": "15262492579/44276544000"
+        },
+        "expected_affected_unordered_pair_count": {
+          "decimal_rounded_9dp": "58883.073221451",
+          "fraction": "15262492579/259200"
+        },
+        "mean": {
+          "decimal_rounded_9dp": "343.640972222",
+          "fraction": "494843/1440"
+        },
+        "second_factorial_moment": {
+          "decimal_rounded_9dp": "117766.146442901",
+          "fraction": "15262492579/129600"
+        },
+        "second_raw_moment": {
+          "decimal_rounded_9dp": "118109.787415123",
+          "fraction": "15307028449/129600"
+        },
+        "variance": {
+          "decimal_rounded_9dp": "20.669625289",
+          "fraction": "2857369/138240"
+        }
+      },
+      "minutes": 1440,
+      "observed": {
+        "both_affected_uniform_distinct_pair": {
+          "decimal_rounded_9dp": "0.345304138",
+          "fraction": "21234547/61495200"
+        },
+        "expected_affected_unordered_pair_count": {
+          "decimal_rounded_9dp": "58984.852777778",
+          "fraction": "21234547/360"
+        },
+        "mean": {
+          "decimal_rounded_9dp": "343.640972222",
+          "fraction": "494843/1440"
+        },
+        "second_factorial_moment": {
+          "decimal_rounded_9dp": "117969.705555556",
+          "fraction": "21234547/180"
+        },
+        "second_raw_moment": {
+          "decimal_rounded_9dp": "118313.346527778",
+          "fraction": "170371219/1440"
+        },
+        "variance": {
+          "decimal_rounded_9dp": "224.228737944",
+          "fraction": "464960711/2073600"
+        }
+      },
+      "source_date": "2021-02-18"
+    },
+    {
+      "affected_key_minutes": 427125,
+      "day_index": 9,
+      "independence": {
+        "both_affected_uniform_distinct_pair": {
+          "decimal_rounded_9dp": "0.256716218",
+          "fraction": "45466027651/177106176000"
+        },
+        "expected_affected_unordered_pair_count": {
+          "decimal_rounded_9dp": "43852.264323881",
+          "fraction": "45466027651/1036800"
+        },
+        "mean": {
+          "decimal_rounded_9dp": "296.614583333",
+          "fraction": "28475/96"
+        },
+        "second_factorial_moment": {
+          "decimal_rounded_9dp": "87704.528647762",
+          "fraction": "45466027651/518400"
+        },
+        "second_raw_moment": {
+          "decimal_rounded_9dp": "88001.143231096",
+          "fraction": "45619792651/518400"
+        },
+        "variance": {
+          "decimal_rounded_9dp": "20.932185089",
+          "fraction": "43404979/2073600"
+        }
+      },
+      "minutes": 1440,
+      "observed": {
+        "both_affected_uniform_distinct_pair": {
+          "decimal_rounded_9dp": "0.258527881",
+          "fraction": "12718579/49196160"
+        },
+        "expected_affected_unordered_pair_count": {
+          "decimal_rounded_9dp": "44161.732638889",
+          "fraction": "12718579/288"
+        },
+        "mean": {
+          "decimal_rounded_9dp": "296.614583333",
+          "fraction": "28475/96"
+        },
+        "second_factorial_moment": {
+          "decimal_rounded_9dp": "88323.465277778",
+          "fraction": "12718579/144"
+        },
+        "second_raw_moment": {
+          "decimal_rounded_9dp": "88620.079861111",
+          "fraction": "25522583/288"
+        },
+        "variance": {
+          "decimal_rounded_9dp": "639.868815104",
+          "fraction": "1965677/3072"
+        }
+      },
+      "source_date": "2021-02-19"
+    }
+  ],
+  "minutes_observed": 14400,
+  "observed_count_squared_minute_sum": 1179620717,
+  "observed_max_count": 403,
+  "observed_min_count": 1,
+  "schema": "ercot-reported-outage-overlap/v1",
+  "scope": [
+    "Preliminary scheduler submissions for ERCOT generation and energy storage incidents beginning within the stated horizon. Earlier starts and unreported events are outside coverage; reporting of incidents shorter than two hours was not required.",
+    "A reporting key is station plus unit. Positive MW reductions mark affected time, using a half-open clipped union per key; zero-valued rows never mark or veto reported positive time. Reported endpoints are not verified restorations.",
+    "Minute totals are unweighted numbers of listed units, not megawatts. No positive report is not proof of operation, available capacity, or readiness; this is not a fleet outage rate.",
+    "Pooled comparison makes indicators independent at whole-window per-key margins; daily comparison makes them independent at within-day per-key margins, then mixes days by duration. Neither models intentions or establishes statistical significance or a causal/weather attribution.",
+    "Pair probabilities sample two distinct keys uniformly from all listed keys, including keys without an in-window positive report."
+  ],
+  "source": {
+    "bytes": 197840,
+    "published": "2021-03-12",
+    "scheduler_capture_as_described": "2021-02-20 12:00",
+    "sha256": "dc6b650b12b0a608d3154308a6f52877ddce9871ec59a1546865bbbabf28308c",
+    "url": "https://www.ercot.com/files/docs/2021/03/12/Unit_Outage_Data_20210312.xlsx",
+    "worksheet": "OutageData"
+  },
+  "variance_decomposition": {
+    "average_independent_within_day_variance": {
+      "decimal_rounded_9dp": "21.091462336",
+      "fraction": "437352563/20736000"
+    },
+    "average_observed_within_day_variance": {
+      "decimal_rounded_9dp": "517.863947386",
+      "fraction": "10738426813/20736000"
+    },
+    "between_day_mean_variance_shared_by_observed_and_day_mixture": {
+      "decimal_rounded_9dp": "9526.839018813",
+      "fraction": "1975485338941/207360000"
+    }
+  },
+  "whole_window": {
+    "civil_day_mixture_independence": {
+      "both_affected_uniform_distinct_pair": {
+        "decimal_rounded_9dp": "0.237540220",
+        "fraction": "33655871987/141684940800"
+      },
+      "expected_affected_unordered_pair_count": {
+        "decimal_rounded_9dp": "40576.620354697",
+        "fraction": "33655871987/829440"
+      },
+      "mean": {
+        "decimal_rounded_9dp": "268.092152778",
+        "fraction": "3860527/14400"
+      },
+      "second_factorial_moment": {
+        "decimal_rounded_9dp": "81153.240709394",
+        "fraction": "33655871987/414720"
+      },
+      "second_raw_moment": {
+        "decimal_rounded_9dp": "81421.332862172",
+        "fraction": "168835275823/2073600"
+      },
+      "variance": {
+        "decimal_rounded_9dp": "9547.930481149",
+        "fraction": "659952954857/69120000"
+      }
+    },
+    "observed": {
+      "both_affected_uniform_distinct_pair": {
+        "decimal_rounded_9dp": "0.238994302",
+        "fraction": "117576019/491961600"
+      },
+      "expected_affected_unordered_pair_count": {
+        "decimal_rounded_9dp": "40825.006597222",
+        "fraction": "117576019/2880"
+      },
+      "mean": {
+        "decimal_rounded_9dp": "268.092152778",
+        "fraction": "3860527/14400"
+      },
+      "second_factorial_moment": {
+        "decimal_rounded_9dp": "81650.013194444",
+        "fraction": "117576019/1440"
+      },
+      "second_raw_moment": {
+        "decimal_rounded_9dp": "81918.105347222",
+        "fraction": "1179620717/14400"
+      },
+      "variance": {
+        "decimal_rounded_9dp": "10044.702966199",
+        "fraction": "2082869607071/207360000"
+      }
+    },
+    "observed_minus_day_mixture_variance": {
+      "decimal_rounded_9dp": "496.772485050",
+      "fraction": "41204297/82944"
+    },
+    "pooled_independence": {
+      "both_affected_uniform_distinct_pair": {
+        "decimal_rounded_9dp": "0.209846355",
+        "fraction": "7433017109231/35421235200000"
+      },
+      "expected_affected_unordered_pair_count": {
+        "decimal_rounded_9dp": "35845.954423375",
+        "fraction": "7433017109231/207360000"
+      },
+      "mean": {
+        "decimal_rounded_9dp": "268.092152778",
+        "fraction": "3860527/14400"
+      },
+      "second_factorial_moment": {
+        "decimal_rounded_9dp": "71691.908846750",
+        "fraction": "7433017109231/103680000"
+      },
+      "second_raw_moment": {
+        "decimal_rounded_9dp": "71960.000999527",
+        "fraction": "7460812903631/103680000"
+      },
+      "variance": {
+        "decimal_rounded_9dp": "86.598618504",
+        "fraction": "5985696511/69120000"
+      }
+    }
+  },
+  "window": {
+    "datetime_rule": "1900 Excel serial to nearest whole minute within 1e-6 minute tolerance; retains source clock without timezone conversion",
+    "source_clock_end_exclusive": "2021-02-20 00:00",
+    "source_clock_start_inclusive": "2021-02-10 00:00"
+  }
+}
