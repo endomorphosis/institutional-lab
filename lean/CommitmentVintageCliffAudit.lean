@@ -1,0 +1,4 @@
+import CommitmentVintageCliff
+
+#print axioms CommitmentVintageCliff.one_year_cliff
+#print axioms CommitmentVintageCliff.no_later_reentry
