@@ -83,3 +83,7 @@ weights to bound persistence beyond adjacency without imputing dates.
 The [Table S-9 daily benchmark](CPS_FSS_DAILY_BENCHMARK.md) instead
 preserves all-household adult prevalence and coarse conditional duration
 from the two USDA publications. It does not identify date sequences.
+
+The [adult-roster extension](CPS_FSS_ADULT_ROSTER.md) repeats the
+observation bounds for one adult living with children and explains why
+multiple adult calendars need different assumptions.

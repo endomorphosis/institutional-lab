@@ -1,0 +1,5 @@
+import AdultRosterCalendar
+
+#print axioms AdultRosterCalendar.alternating_union
+#print axioms AdultRosterCalendar.alternating_no_pair
+#print axioms AdultRosterCalendar.union_capacity
