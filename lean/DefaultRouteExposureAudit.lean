@@ -1,0 +1,3 @@
+import DefaultRouteExposure
+
+#print axioms DefaultRouteExposure.exposure_rectangle

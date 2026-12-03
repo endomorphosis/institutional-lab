@@ -1,0 +1,187 @@
+{
+  "advisory_context_not_joined": {
+    "counts": {
+      "claimed_migrated_accounts_households": 141796,
+      "qhp_active_reenrollees": 182167,
+      "qhp_automatic_reenrollees": 191628,
+      "qhp_new_customers": 74773,
+      "qhp_selections": 448568,
+      "qualified_dental_plan_selections": 95520
+    },
+    "period": [
+      "2025-11-01",
+      "2026-01-31"
+    ],
+    "scope": "Selections include effectuated and non-effectuated; dental can overlap QHP. Migrated accounts are households. There are no plan/county/cohort links to the crosswalk."
+  },
+  "comparison": {
+    "Dental": {
+      "federal": {
+        "blank_key_rows_excluded": 0,
+        "blank_zip_rows_excluded": 0,
+        "county_eligible_distinct_keys": 3344,
+        "county_eligible_duplicate_excess_rows": 0,
+        "county_eligible_fips": 102,
+        "county_eligible_prior_plan_ids": 37,
+        "county_eligible_rows": 3344,
+        "illinois_rows": 3344,
+        "not_no_target_rows": 0,
+        "sentinel_level_counts": {
+          "2": 3344
+        },
+        "sentinel_reason_counts": {
+          "10": 3344
+        },
+        "sentinel_rows": 3344,
+        "specific_zip_projected_keys_also_county_eligible": 0,
+        "specific_zip_projected_keys_matching_state": 0,
+        "specific_zip_projected_keys_unmatched_state": 0,
+        "specific_zip_rows_excluded": 0,
+        "zip_00000_other_level_rows_excluded": 0
+      },
+      "join": {
+        "federal_county_keys_also_in_other_state_product_type": 0,
+        "federal_match_share": "0",
+        "federal_unmatched_county_plan_keys": 3344,
+        "matched_county_plan_keys": 0,
+        "state_match_share": null,
+        "state_unmatched_county_plan_keys": 0
+      },
+      "matched_state_mapping": {
+        "distinct_joined_keys_by_support_pattern": {},
+        "distinct_joined_prior_plan_ids_by_support_pattern": {},
+        "prior_plan_ids": 0,
+        "prior_plan_ids_all_rows_different_issuer": 0,
+        "prior_plan_ids_any_row_different_issuer": 0,
+        "raw_issuer_label_checks": {
+          "blank_issuer_label_rows_among_valid_destinations": 0,
+          "different_issuer_id_same_label_rows": 0,
+          "same_issuer_id_different_label_rows": 0
+        },
+        "state_rows_by_destination_class": {
+          "blank_destination_id": 0,
+          "different_issuer": 0,
+          "different_plan_same_issuer": 0,
+          "same_plan": 0
+        },
+        "uniform_matched_state_row_share_different_issuer": null,
+        "uniform_prior_plan_sensitivity_different_issuer_share": [
+          null,
+          null
+        ]
+      },
+      "state": {
+        "blank_key_rows_excluded": 0,
+        "distinct_keys": 0,
+        "duplicate_excess_rows": 0,
+        "fips": 0,
+        "prior_plan_ids": 0,
+        "rows": 0
+      }
+    },
+    "Medical": {
+      "federal": {
+        "blank_key_rows_excluded": 0,
+        "blank_zip_rows_excluded": 0,
+        "county_eligible_distinct_keys": 3769,
+        "county_eligible_duplicate_excess_rows": 0,
+        "county_eligible_fips": 102,
+        "county_eligible_prior_plan_ids": 347,
+        "county_eligible_rows": 3769,
+        "illinois_rows": 3769,
+        "not_no_target_rows": 0,
+        "sentinel_level_counts": {
+          "2": 3769
+        },
+        "sentinel_reason_counts": {
+          "10": 3769
+        },
+        "sentinel_rows": 3769,
+        "specific_zip_projected_keys_also_county_eligible": 0,
+        "specific_zip_projected_keys_matching_state": 0,
+        "specific_zip_projected_keys_unmatched_state": 0,
+        "specific_zip_rows_excluded": 0,
+        "zip_00000_other_level_rows_excluded": 0
+      },
+      "join": {
+        "federal_county_keys_also_in_other_state_product_type": 0,
+        "federal_match_share": "1",
+        "federal_unmatched_county_plan_keys": 0,
+        "matched_county_plan_keys": 3769,
+        "state_match_share": "1",
+        "state_unmatched_county_plan_keys": 0
+      },
+      "matched_state_mapping": {
+        "distinct_joined_keys_by_support_pattern": {
+          "different_issuer": 1676,
+          "different_plan_same_issuer": 211,
+          "same_plan": 1882
+        },
+        "distinct_joined_prior_plan_ids_by_support_pattern": {
+          "different_issuer": 66,
+          "different_plan_same_issuer": 13,
+          "same_plan": 262,
+          "same_plan+different_issuer": 6
+        },
+        "prior_plan_ids": 347,
+        "prior_plan_ids_all_rows_different_issuer": 66,
+        "prior_plan_ids_any_row_different_issuer": 72,
+        "raw_issuer_label_checks": {
+          "blank_issuer_label_rows_among_valid_destinations": 0,
+          "different_issuer_id_same_label_rows": 0,
+          "same_issuer_id_different_label_rows": 71
+        },
+        "state_rows_by_destination_class": {
+          "blank_destination_id": 0,
+          "different_issuer": 1676,
+          "different_plan_same_issuer": 211,
+          "same_plan": 1882
+        },
+        "uniform_matched_state_row_share_different_issuer": "1676/3769",
+        "uniform_prior_plan_sensitivity_different_issuer_share": [
+          "66/347",
+          "72/347"
+        ]
+      },
+      "state": {
+        "blank_key_rows_excluded": 0,
+        "distinct_keys": 3769,
+        "duplicate_excess_rows": 0,
+        "fips": 102,
+        "prior_plan_ids": 347,
+        "rows": 3769
+      }
+    }
+  },
+  "pinned_sources": {
+    "cms_crosswalk": {
+      "bytes": 21053238,
+      "sha256": "bcbb4d945f565e604af22aeb88e572d684c9c387ee5a21f7b9fdbc01d72e188b",
+      "url": "https://data.healthcare.gov/datafile/py2026/plan_id_crosswalk_PUF.csv"
+    },
+    "state_advisory": {
+      "bytes": 660758,
+      "page": 8,
+      "sha256": "98ee41667b8c38b4a839943f074fa1fa54b3d1a88a113d03da7c0ece012b8415",
+      "url": "https://idoi.illinois.gov/content/dam/soi/en/web/insurance/about-us/documents/lhbeac-march-2026-final.pdf"
+    },
+    "state_json": {
+      "bytes": 777880,
+      "sha256": "e60179c8df79affd83ef456527e768bfab2faab13a1010a4d2e6f4887de3a9af",
+      "url": "https://getcovered.illinois.gov/content/soi/getcovered/en/plans-and-cost/2026-plan-changes/jcr:content/responsivegrid/container/container/data_table.datatablejson.json"
+    },
+    "state_landing": {
+      "bytes": 63617,
+      "sha256": "26bedd641454bb460ec58f55988579c73c179a7167b3cf5f22a9de68e1e02b02",
+      "url": "https://getcovered.illinois.gov/plans-and-cost/2026-plan-changes.html"
+    }
+  },
+  "schema": "illinois-py26-nominal-crosswalk-benchmark-v1",
+  "scope": [
+    "Exact within-product county FIPS and prior plan ID join; only federal nominal sentinel rows with level 2 and ZIP 00000. Blank keys, other levels, and specific/blank ZIP rows are excluded; projected ZIP matches are audit-only, not precedence.",
+    "Matches and duplicate diagnostics use distinct keys; mapping-class row counts describe published state rows of matched keys, not hypothetical row resolution. Base IDs only; no age-off/CSR alternative comparison.",
+    "Issuer comparison uses the first five HIOS ID characters, not the raw insurer-string labels or ownership.",
+    "All/any prior-plan support assumes equal prior-plan weighting and selection among published matched rows. Rows and plans are not people and equal weighting is not a population bound.",
+    "The federal no-target sentinel does not mean lack of coverage. These are published mappings, not choices, issuer exits, effectuated coverage, household opportunities, or causal mobility."
+  ]
+}

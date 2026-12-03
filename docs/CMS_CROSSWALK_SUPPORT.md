@@ -33,3 +33,7 @@ python3 -m empirical.cms_crosswalk_support.build_benchmark /path/to/py26.csv \
   | diff -u empirical/cms_crosswalk_support/benchmark.json -
 python3 -m unittest discover -s empirical/tests -p test_cms_crosswalk_support.py -v
 ```
+
+The [Illinois companion](ILLINOIS_CROSSWALK_CONTINUITY.md) matches the
+3,769 federal medical placeholder keys to the state-published catalog.
+It keeps those mappings separate from statewide selection-mode totals.
