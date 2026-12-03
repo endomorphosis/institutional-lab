@@ -1,0 +1,5 @@
+import FounderPhaseReceipt
+
+#print axioms FounderPhaseReceipt.streak_monotone
+#print axioms FounderPhaseReceipt.imputation_can_only_add
+#print axioms FounderPhaseReceipt.missing_breaks_streak

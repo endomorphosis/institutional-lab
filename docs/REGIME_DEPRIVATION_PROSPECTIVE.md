@@ -86,3 +86,6 @@ The primary inference remains a short-horizon outcome under a global
 exit intervention within a stipulated model. No observational calibration
 or causal regime effect follows. The [USDA household-day benchmark](CPS_FSS_DAILY_BENCHMARK.md) is separate: neither a coarse duration bin nor
 an eight-tick simulation is a same-person nutritional or mortality measure.
+
+The separate [execution receipt](REGIME_DEPRIVATION_PROSPECTIVE_RESULTS.md)
+reports the scored panel while preserving this protocol unchanged.

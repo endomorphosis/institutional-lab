@@ -1,0 +1,506 @@
+{
+  "design_sha256": "71dd938130fc2cb35509e26d466f6a956d2b7a5328e311e65c8c1e325444ad54",
+  "development_reports": {
+    "validation/regime_deprivation_transfer/report.json": {
+      "bytes": 102915,
+      "sha256": "c3b42c36bd91864768789703bcad4831fb692bcbb99d58db97ecb11693956d0c"
+    },
+    "validation/regime_founder_deprivation/report.json": {
+      "bytes": 21973,
+      "sha256": "d3ba606b7774e8b199c8c1aea6a1aa9aeaad5214446920a93e78305e0232b533"
+    }
+  },
+  "preflight_sha256": "6714ee60c5d0547c73a12042c421e936e7ae71c37bfcee1b0c1858028731d48f",
+  "reconstructed_matrix_sha256": "1020270d6d9edf2f8cc1b3f0edcb02e5107015c17f921560a796f2c7d84a30c7",
+  "schema": "institutional-lab/founder-deprivation-prospective-execution/v1",
+  "scope": "Synthetic outcomes under the frozen design. Native trace and closing RNG hashes are recorded receipts, not recomputed by engine-free score. No provenance authentication.",
+  "score": {
+    "block_opening_digests": [
+      {
+        "environment": "abundant",
+        "seed": 903429319,
+        "sha256": "b0e2bbc154b5f7ac09f63d6876352d6e733581183c0d93ac2153818b10ad2365"
+      },
+      {
+        "environment": "abundant",
+        "seed": 1165728921,
+        "sha256": "93324622444ac9caf66093b69a1e147d06130d752673290c9cb96666d2b75f28"
+      },
+      {
+        "environment": "abundant",
+        "seed": 1459607026,
+        "sha256": "edc7271c9c3344182d60f4cf0ed24bdb15a3aa5b28fea4355549d22e45437520"
+      },
+      {
+        "environment": "abundant",
+        "seed": 1756159417,
+        "sha256": "d06ede796cbe92e721f0b7ecef36734e10de10343e4f21affe9115ed0c0a6e0f"
+      },
+      {
+        "environment": "abundant",
+        "seed": 1975801966,
+        "sha256": "bc42a39d67309836d021665c02f0adddf0bdf1f90ee7f3cd05bf89be4e9d4919"
+      },
+      {
+        "environment": "abundant",
+        "seed": 3740559324,
+        "sha256": "c1f8a39cb712915084d53e324ad1bc929ca885bd70af9dfbc9c912dbb31d79bb"
+      },
+      {
+        "environment": "abundant",
+        "seed": 3899425298,
+        "sha256": "abc6c654241fb88c08f12f88b672a34b94f55c3af8fea45a4467f8fabee98ae2"
+      },
+      {
+        "environment": "abundant",
+        "seed": 4127216189,
+        "sha256": "9a422d23260bd6ea05b386b080688de5bb4e00ed520c1cd642a1d789eb1cbf6b"
+      },
+      {
+        "environment": "constrained",
+        "seed": 903429319,
+        "sha256": "576358e9afb2224baf67f6a5e6f55380eb3766488b32b9b43893ee81d6972a4d"
+      },
+      {
+        "environment": "constrained",
+        "seed": 1165728921,
+        "sha256": "76c55a87cc8643ee1304dff50dbf5f5adb8760df60feebb21bd1f60729973a7f"
+      },
+      {
+        "environment": "constrained",
+        "seed": 1459607026,
+        "sha256": "ec81bb22cd02c94aa7d828639ac2f650959b9d120084cdd97c08309a3f9e93fd"
+      },
+      {
+        "environment": "constrained",
+        "seed": 1756159417,
+        "sha256": "dbd666fb8c6ac5fbf5dcb4e64a1ba9b0d35eda5190fc4b8e4facfc10463a5153"
+      },
+      {
+        "environment": "constrained",
+        "seed": 1975801966,
+        "sha256": "174554e11a21ba42068117cb35a52413e70ec91db33ecf237e515f19e1b52283"
+      },
+      {
+        "environment": "constrained",
+        "seed": 3740559324,
+        "sha256": "5e7beebc87e2fd851b66ceea18ff5360e9f40dcf1c343e5d195a1f121c2818d5"
+      },
+      {
+        "environment": "constrained",
+        "seed": 3899425298,
+        "sha256": "535a6ea468bfea7f6cf980402069bcb37ad2335b09d29031c5fa8dc55147c944"
+      },
+      {
+        "environment": "constrained",
+        "seed": 4127216189,
+        "sha256": "4ea6fbcbd288afdad431fae30e454d50645b9be0104b31c5def6ba63daae750e"
+      }
+    ],
+    "comparisons": {
+      "hereditary": {
+        "by_ecology": {
+          "abundant": {
+            "death_only_q1": "-7/240",
+            "primary_sign": "negative",
+            "streak_only_q0": "1/48"
+          },
+          "constrained": {
+            "death_only_q1": "-3/160",
+            "primary_sign": "positive",
+            "streak_only_q0": "3/80"
+          }
+        },
+        "by_seed_ecology": [
+          {
+            "death_only_q1": "-2/15",
+            "environment": "abundant",
+            "primary_rate": "-3/40",
+            "primary_sign": "negative",
+            "seed": 3899425298,
+            "streak_only_q0": "-1/60"
+          },
+          {
+            "death_only_q1": "3/20",
+            "environment": "abundant",
+            "primary_rate": "1/5",
+            "primary_sign": "positive",
+            "seed": 1975801966,
+            "streak_only_q0": "1/4"
+          },
+          {
+            "death_only_q1": "-1/30",
+            "environment": "abundant",
+            "primary_rate": "-1/30",
+            "primary_sign": "negative",
+            "seed": 3740559324,
+            "streak_only_q0": "-1/30"
+          },
+          {
+            "death_only_q1": "-2/15",
+            "environment": "abundant",
+            "primary_rate": "-1/10",
+            "primary_sign": "negative",
+            "seed": 4127216189,
+            "streak_only_q0": "-1/15"
+          },
+          {
+            "death_only_q1": "-1/20",
+            "environment": "abundant",
+            "primary_rate": "-7/120",
+            "primary_sign": "negative",
+            "seed": 1459607026,
+            "streak_only_q0": "-1/15"
+          },
+          {
+            "death_only_q1": "-1/60",
+            "environment": "abundant",
+            "primary_rate": "1/40",
+            "primary_sign": "positive",
+            "seed": 1756159417,
+            "streak_only_q0": "1/15"
+          },
+          {
+            "death_only_q1": "-1/20",
+            "environment": "abundant",
+            "primary_rate": "-1/30",
+            "primary_sign": "negative",
+            "seed": 903429319,
+            "streak_only_q0": "-1/60"
+          },
+          {
+            "death_only_q1": "1/30",
+            "environment": "abundant",
+            "primary_rate": "1/24",
+            "primary_sign": "positive",
+            "seed": 1165728921,
+            "streak_only_q0": "1/20"
+          },
+          {
+            "death_only_q1": "1/10",
+            "environment": "constrained",
+            "primary_rate": "3/20",
+            "primary_sign": "positive",
+            "seed": 3899425298,
+            "streak_only_q0": "1/5"
+          },
+          {
+            "death_only_q1": "7/60",
+            "environment": "constrained",
+            "primary_rate": "13/60",
+            "primary_sign": "positive",
+            "seed": 1975801966,
+            "streak_only_q0": "19/60"
+          },
+          {
+            "death_only_q1": "-3/20",
+            "environment": "constrained",
+            "primary_rate": "-1/60",
+            "primary_sign": "negative",
+            "seed": 3740559324,
+            "streak_only_q0": "7/60"
+          },
+          {
+            "death_only_q1": "-7/60",
+            "environment": "constrained",
+            "primary_rate": "-1/10",
+            "primary_sign": "negative",
+            "seed": 4127216189,
+            "streak_only_q0": "-1/12"
+          },
+          {
+            "death_only_q1": "0",
+            "environment": "constrained",
+            "primary_rate": "-7/120",
+            "primary_sign": "negative",
+            "seed": 1459607026,
+            "streak_only_q0": "-7/60"
+          },
+          {
+            "death_only_q1": "1/15",
+            "environment": "constrained",
+            "primary_rate": "3/40",
+            "primary_sign": "positive",
+            "seed": 1756159417,
+            "streak_only_q0": "1/12"
+          },
+          {
+            "death_only_q1": "-1/15",
+            "environment": "constrained",
+            "primary_rate": "-1/40",
+            "primary_sign": "negative",
+            "seed": 903429319,
+            "streak_only_q0": "1/60"
+          },
+          {
+            "death_only_q1": "-1/10",
+            "environment": "constrained",
+            "primary_rate": "-1/6",
+            "primary_sign": "negative",
+            "seed": 1165728921,
+            "streak_only_q0": "-7/30"
+          }
+        ],
+        "death_only_q1": "-23/960",
+        "primary": {
+          "direction": "direction_contradicted",
+          "q": "1/2",
+          "rate": "1/384",
+          "sign": "positive"
+        },
+        "secondary_grid": {
+          "0": {
+            "development_rate": "1/32",
+            "development_sign": "positive",
+            "prospective_rate": "7/240",
+            "prospective_sign": "positive",
+            "relationship": "same_strict_direction"
+          },
+          "1": {
+            "development_rate": "-3/80",
+            "development_sign": "negative",
+            "prospective_rate": "-23/960",
+            "prospective_sign": "negative",
+            "relationship": "same_strict_direction"
+          },
+          "1/2": {
+            "development_rate": "-1/320",
+            "development_sign": "negative",
+            "prospective_rate": "1/384",
+            "prospective_sign": "positive",
+            "relationship": "opposite_strict_direction"
+          },
+          "1/4": {
+            "development_rate": "9/640",
+            "development_sign": "positive",
+            "prospective_rate": "61/3840",
+            "prospective_sign": "positive",
+            "relationship": "same_strict_direction"
+          },
+          "3/4": {
+            "development_rate": "-13/640",
+            "development_sign": "negative",
+            "prospective_rate": "-41/3840",
+            "prospective_sign": "negative",
+            "relationship": "same_strict_direction"
+          },
+          "5/11": {
+            "development_rate": "0",
+            "development_sign": "tie",
+            "prospective_rate": "53/10560",
+            "prospective_sign": "positive",
+            "relationship": "development_tie_no_direction"
+          }
+        },
+        "streak_only_q0": "7/240"
+      },
+      "resident_vote": {
+        "by_ecology": {
+          "abundant": {
+            "death_only_q1": "-11/240",
+            "primary_sign": "negative",
+            "streak_only_q0": "-1/16"
+          },
+          "constrained": {
+            "death_only_q1": "-7/240",
+            "primary_sign": "negative",
+            "streak_only_q0": "-7/240"
+          }
+        },
+        "by_seed_ecology": [
+          {
+            "death_only_q1": "-1/30",
+            "environment": "abundant",
+            "primary_rate": "-1/40",
+            "primary_sign": "negative",
+            "seed": 3899425298,
+            "streak_only_q0": "-1/60"
+          },
+          {
+            "death_only_q1": "0",
+            "environment": "abundant",
+            "primary_rate": "0",
+            "primary_sign": "tie",
+            "seed": 1975801966,
+            "streak_only_q0": "0"
+          },
+          {
+            "death_only_q1": "-1/10",
+            "environment": "abundant",
+            "primary_rate": "-3/40",
+            "primary_sign": "negative",
+            "seed": 3740559324,
+            "streak_only_q0": "-1/20"
+          },
+          {
+            "death_only_q1": "-1/12",
+            "environment": "abundant",
+            "primary_rate": "-1/20",
+            "primary_sign": "negative",
+            "seed": 4127216189,
+            "streak_only_q0": "-1/60"
+          },
+          {
+            "death_only_q1": "-1/30",
+            "environment": "abundant",
+            "primary_rate": "-1/15",
+            "primary_sign": "negative",
+            "seed": 1459607026,
+            "streak_only_q0": "-1/10"
+          },
+          {
+            "death_only_q1": "1/60",
+            "environment": "abundant",
+            "primary_rate": "-1/15",
+            "primary_sign": "negative",
+            "seed": 1756159417,
+            "streak_only_q0": "-3/20"
+          },
+          {
+            "death_only_q1": "-1/12",
+            "environment": "abundant",
+            "primary_rate": "-1/10",
+            "primary_sign": "negative",
+            "seed": 903429319,
+            "streak_only_q0": "-7/60"
+          },
+          {
+            "death_only_q1": "-1/20",
+            "environment": "abundant",
+            "primary_rate": "-1/20",
+            "primary_sign": "negative",
+            "seed": 1165728921,
+            "streak_only_q0": "-1/20"
+          },
+          {
+            "death_only_q1": "1/6",
+            "environment": "constrained",
+            "primary_rate": "1/12",
+            "primary_sign": "positive",
+            "seed": 3899425298,
+            "streak_only_q0": "0"
+          },
+          {
+            "death_only_q1": "1/12",
+            "environment": "constrained",
+            "primary_rate": "1/12",
+            "primary_sign": "positive",
+            "seed": 1975801966,
+            "streak_only_q0": "1/12"
+          },
+          {
+            "death_only_q1": "-3/20",
+            "environment": "constrained",
+            "primary_rate": "-1/30",
+            "primary_sign": "negative",
+            "seed": 3740559324,
+            "streak_only_q0": "1/12"
+          },
+          {
+            "death_only_q1": "0",
+            "environment": "constrained",
+            "primary_rate": "-1/60",
+            "primary_sign": "negative",
+            "seed": 4127216189,
+            "streak_only_q0": "-1/30"
+          },
+          {
+            "death_only_q1": "-3/20",
+            "environment": "constrained",
+            "primary_rate": "-2/15",
+            "primary_sign": "negative",
+            "seed": 1459607026,
+            "streak_only_q0": "-7/60"
+          },
+          {
+            "death_only_q1": "1/12",
+            "environment": "constrained",
+            "primary_rate": "1/12",
+            "primary_sign": "positive",
+            "seed": 1756159417,
+            "streak_only_q0": "1/12"
+          },
+          {
+            "death_only_q1": "-11/60",
+            "environment": "constrained",
+            "primary_rate": "-1/6",
+            "primary_sign": "negative",
+            "seed": 903429319,
+            "streak_only_q0": "-3/20"
+          },
+          {
+            "death_only_q1": "-1/12",
+            "environment": "constrained",
+            "primary_rate": "-2/15",
+            "primary_sign": "negative",
+            "seed": 1165728921,
+            "streak_only_q0": "-11/60"
+          }
+        ],
+        "death_only_q1": "-3/80",
+        "primary": {
+          "direction": "direction_supported",
+          "q": "1/2",
+          "rate": "-1/24",
+          "sign": "negative"
+        },
+        "secondary_grid": {
+          "0": {
+            "development_rate": "-43/480",
+            "development_sign": "negative",
+            "prospective_rate": "-11/240",
+            "prospective_sign": "negative",
+            "relationship": "same_strict_direction"
+          },
+          "1": {
+            "development_rate": "-3/40",
+            "development_sign": "negative",
+            "prospective_rate": "-3/80",
+            "prospective_sign": "negative",
+            "relationship": "same_strict_direction"
+          },
+          "1/2": {
+            "development_rate": "-79/960",
+            "development_sign": "negative",
+            "prospective_rate": "-1/24",
+            "prospective_sign": "negative",
+            "relationship": "same_strict_direction"
+          },
+          "1/4": {
+            "development_rate": "-11/128",
+            "development_sign": "negative",
+            "prospective_rate": "-7/160",
+            "prospective_sign": "negative",
+            "relationship": "same_strict_direction"
+          },
+          "3/4": {
+            "development_rate": "-151/1920",
+            "development_sign": "negative",
+            "prospective_rate": "-19/480",
+            "prospective_sign": "negative",
+            "relationship": "same_strict_direction"
+          },
+          "5/11": {
+            "development_rate": "-73/880",
+            "development_sign": "negative",
+            "prospective_rate": "-37/880",
+            "prospective_sign": "negative",
+            "relationship": "same_strict_direction"
+          }
+        },
+        "streak_only_q0": "-11/240"
+      }
+    },
+    "design_sha256": "71dd938130fc2cb35509e26d466f6a956d2b7a5328e311e65c8c1e325444ad54",
+    "inference_limit": "Synthetic panel, no sampling inference, no assumption comparators are independent.",
+    "receipt_limit": "Complete supplied matrices accepted structurally; their simulated provenance is not authenticated.",
+    "schema": "institutional-lab/founder-deprivation-prospective-score/v1"
+  },
+  "source_parent": "7c7955304c5f6c656549de2fb4dda7d2210ca2af",
+  "trace": {
+    "arms": 192,
+    "blocks": 16,
+    "bytes": 151248,
+    "sha256": "ebd2f8ed28c54a446f0a9f04d9cca0515116e7ee649aa4c946cf7e0398269e12"
+  }
+}
