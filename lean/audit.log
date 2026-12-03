@@ -1386,3 +1386,7 @@
 'ArrearsReach.full_cash_floor' depends on axioms: [propext, Quot.sound]
 'ArrearsReach.matched_closed_ledger' depends on axioms: [propext, Quot.sound]
 'ArrearsReach.same_aggregate_different_settlement' depends on axioms: [propext, Quot.sound]
+'MediatorAssignment.same_natural_path' does not depend on any axioms
+'MediatorAssignment.opposite_controlled_paths' does not depend on any axioms
+'MediatorAssignment.nonnegative_tables' does not depend on any axioms
+'MediatorAssignment.natural_path_not_component' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,180 @@
+{
+  "cohort": {
+    "business_as_usual_assignment": 1978,
+    "enrolled_from_printed": "February 1, 2018",
+    "enrolled_through_printed": "April 30, 2019",
+    "follow_up_years": 1,
+    "pjac_assignment": 3650,
+    "scope": "Table ES.1 early enrolled cohort, not total demonstration enrollment.",
+    "site_counts": {
+      "Arizona": 963,
+      "California": 1278,
+      "Franklin County": 908,
+      "Michigan": 825,
+      "Stark County": 904,
+      "Virginia": 750
+    },
+    "total": 5628
+  },
+  "componentwise_90_percent_sign_diagnostic": {
+    "contains_zero": [
+      "open_case_months_with_any_payment",
+      "debt_final_month"
+    ],
+    "entirely_negative": [
+      "payment_to_obligation_ratio",
+      "civil_contempt_filing",
+      "any_payment",
+      "total_amount_paid"
+    ],
+    "entirely_positive": []
+  },
+  "measurement": {
+    "california_missing_obligation_fill": "Study-enrollment information and amounts from adjacent months.",
+    "data_type": "Child support administrative records; table uses regression-adjusted group levels and differences.",
+    "debt_order_proxies_usd": {
+      "Arizona": 50,
+      "Virginia": 65
+    },
+    "open_case_months_with_any_payment": "Months with an open case and any payment divided by months with an open case in the one-year follow-up.",
+    "payment_to_obligation_ratio": "Each parent’s payments across cases over one year divided by that parent’s orders across cases over the same year. Not a ratio of group totals or mean of that parent’s monthly ratios."
+  },
+  "outcomes": [
+    {
+      "business_as_usual_level_displayed": "27.1",
+      "componentwise_interval_position": "entirely_negative",
+      "confidence_interval_90_percent_printed": [
+        "-3.7",
+        "-0.9"
+      ],
+      "displayed_subtraction_matches_printed_effect": true,
+      "effect_and_interval_unit": "percentage_points",
+      "effect_printed": "-2.3",
+      "group_level_unit": "percent",
+      "outcome": "payment_to_obligation_ratio",
+      "outcome_family": "confirmatory",
+      "pjac_level_displayed": "24.8",
+      "significance_mark_printed": "***",
+      "subtraction_minus_effect_printed": "0.0",
+      "subtraction_of_displayed_levels": "-2.3"
+    },
+    {
+      "business_as_usual_level_displayed": "25.9",
+      "componentwise_interval_position": "contains_zero",
+      "confidence_interval_90_percent_printed": [
+        "-2.0",
+        "0.4"
+      ],
+      "displayed_subtraction_matches_printed_effect": true,
+      "effect_and_interval_unit": "percentage_points",
+      "effect_printed": "-0.8",
+      "group_level_unit": "percent",
+      "outcome": "open_case_months_with_any_payment",
+      "outcome_family": "confirmatory",
+      "pjac_level_displayed": "25.1",
+      "significance_mark_printed": "",
+      "subtraction_minus_effect_printed": "0.0",
+      "subtraction_of_displayed_levels": "-0.8"
+    },
+    {
+      "business_as_usual_level_displayed": "80.0",
+      "componentwise_interval_position": "entirely_negative",
+      "confidence_interval_90_percent_printed": [
+        "-60.9",
+        "-57.2"
+      ],
+      "displayed_subtraction_matches_printed_effect": false,
+      "effect_and_interval_unit": "percentage_points",
+      "effect_printed": "-59.0",
+      "group_level_unit": "percent",
+      "outcome": "civil_contempt_filing",
+      "outcome_family": "confirmatory",
+      "pjac_level_displayed": "20.9",
+      "significance_mark_printed": "***",
+      "subtraction_minus_effect_printed": "-0.1",
+      "subtraction_of_displayed_levels": "-59.1"
+    },
+    {
+      "business_as_usual_level_displayed": "64.7",
+      "componentwise_interval_position": "entirely_negative",
+      "confidence_interval_90_percent_printed": [
+        "-4.3",
+        "-0.1"
+      ],
+      "displayed_subtraction_matches_printed_effect": true,
+      "effect_and_interval_unit": "percentage_points",
+      "effect_printed": "-2.2",
+      "group_level_unit": "percent",
+      "outcome": "any_payment",
+      "outcome_family": "secondary",
+      "pjac_level_displayed": "62.5",
+      "significance_mark_printed": "*",
+      "subtraction_minus_effect_printed": "0.0",
+      "subtraction_of_displayed_levels": "-2.2"
+    },
+    {
+      "business_as_usual_level_displayed": "1315",
+      "componentwise_interval_position": "entirely_negative",
+      "confidence_interval_90_percent_printed": [
+        "-256",
+        "-62"
+      ],
+      "displayed_subtraction_matches_printed_effect": true,
+      "effect_and_interval_unit": "USD",
+      "effect_printed": "-159",
+      "group_level_unit": "USD",
+      "outcome": "total_amount_paid",
+      "outcome_family": "secondary",
+      "pjac_level_displayed": "1156",
+      "significance_mark_printed": "***",
+      "subtraction_minus_effect_printed": "0",
+      "subtraction_of_displayed_levels": "-159"
+    },
+    {
+      "business_as_usual_level_displayed": "28230",
+      "componentwise_interval_position": "contains_zero",
+      "confidence_interval_90_percent_printed": [
+        "-485",
+        "605"
+      ],
+      "displayed_subtraction_matches_printed_effect": false,
+      "effect_and_interval_unit": "USD",
+      "effect_printed": "60",
+      "group_level_unit": "USD",
+      "outcome": "debt_final_month",
+      "outcome_family": "secondary",
+      "pjac_level_displayed": "28291",
+      "significance_mark_printed": "",
+      "subtraction_minus_effect_printed": "1",
+      "subtraction_of_displayed_levels": "61"
+    }
+  ],
+  "printed_significance_mark_legend": {
+    "*": "10 percent",
+    "**": "5 percent",
+    "***": "1 percent"
+  },
+  "schema": "mdrc-pjac-assignment-contrast-es1/v1",
+  "scope": [
+    "Publisher-reported randomized assignment contrast: offer of the bundled PJAC approach versus business-as-usual enforcement, not PJAC participation or actual contempt receipt.",
+    "The printed effects and individual 90% intervals are preserved. Differences computed from rounded group displays are shown separately and do not replace the publisher's estimates.",
+    "Interval position relative to zero is componentwise, not simultaneous coverage or a joint test. An interval containing zero does not establish equivalence or an exact zero.",
+    "The randomized comparison does not separately identify contempt's effect, mediation by service components, capacity or motivation in individuals, or effects in other populations."
+  ],
+  "source": {
+    "author": "Melanie Skemer",
+    "bytes": 947776,
+    "pdf_pages_read": [
+      12,
+      13,
+      14
+    ],
+    "printed_page": 5,
+    "published": "2023-04",
+    "publisher": "MDRC",
+    "sha256": "42b097f3a9e617623560cef03f77503464f6725275603823f649f6b2769aa73d",
+    "table": "ES.1",
+    "table_pdf_page": 13,
+    "url": "https://www.mdrc.org/sites/default/files/PJAC_Impact_Report_Exec_Sum_2023.pdf"
+  }
+}

@@ -1,0 +1,6 @@
+import MediatorAssignment
+
+#print axioms MediatorAssignment.same_natural_path
+#print axioms MediatorAssignment.opposite_controlled_paths
+#print axioms MediatorAssignment.nonnegative_tables
+#print axioms MediatorAssignment.natural_path_not_component
