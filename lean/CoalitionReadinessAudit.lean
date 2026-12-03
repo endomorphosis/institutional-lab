@@ -1,0 +1,7 @@
+import CoalitionReadiness
+
+#print axioms CoalitionReadiness.incidence_bounds
+#print axioms CoalitionReadiness.two_thirds_bounds
+#print axioms CoalitionReadiness.sharp_endpoints
+#print axioms CoalitionReadiness.strict_restraint_cutoff
+#print axioms CoalitionReadiness.no_strict_restraint_below_readiness_cutoff
