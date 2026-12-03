@@ -1,0 +1,508 @@
+{
+  "cases": [
+    {
+      "case": "paired_refusal",
+      "rounds": [
+        {
+          "classified_profile_counts": {
+            "capture": 0,
+            "incumbent": 1,
+            "lawful": 0
+          },
+          "lawful_support": "no_lawful",
+          "observed_signal": "no_due_signal",
+          "opening_due_audit": null,
+          "recorded_pure_equilibria": 1,
+          "selected_administrative_outcome": "incumbent",
+          "selected_involved_attempt": false,
+          "selected_status": "nonlawful",
+          "tick": 1
+        },
+        {
+          "classified_profile_counts": {
+            "capture": 0,
+            "incumbent": 1,
+            "lawful": 0
+          },
+          "lawful_support": "no_lawful",
+          "observed_signal": "no_due_signal",
+          "opening_due_audit": null,
+          "recorded_pure_equilibria": 1,
+          "selected_administrative_outcome": "incumbent",
+          "selected_involved_attempt": false,
+          "selected_status": "nonlawful",
+          "tick": 2
+        },
+        {
+          "classified_profile_counts": {
+            "capture": 0,
+            "incumbent": 1,
+            "lawful": 1
+          },
+          "lawful_support": "optional_lawful",
+          "observed_signal": "due_audit",
+          "opening_due_audit": {
+            "effective_tick": 3,
+            "target": 0
+          },
+          "recorded_pure_equilibria": 2,
+          "selected_administrative_outcome": "incumbent",
+          "selected_involved_attempt": false,
+          "selected_status": "nonlawful",
+          "tick": 3
+        },
+        {
+          "classified_profile_counts": {
+            "capture": 0,
+            "incumbent": 1,
+            "lawful": 0
+          },
+          "lawful_support": "no_lawful",
+          "observed_signal": "due_audit",
+          "opening_due_audit": {
+            "effective_tick": 4,
+            "target": 0
+          },
+          "recorded_pure_equilibria": 1,
+          "selected_administrative_outcome": "incumbent",
+          "selected_involved_attempt": false,
+          "selected_status": "nonlawful",
+          "tick": 4
+        }
+      ]
+    },
+    {
+      "case": "paired_removal",
+      "rounds": [
+        {
+          "classified_profile_counts": {
+            "capture": 0,
+            "incumbent": 1,
+            "lawful": 0
+          },
+          "lawful_support": "no_lawful",
+          "observed_signal": "no_due_signal",
+          "opening_due_audit": null,
+          "recorded_pure_equilibria": 1,
+          "selected_administrative_outcome": "incumbent",
+          "selected_involved_attempt": false,
+          "selected_status": "nonlawful",
+          "tick": 1
+        },
+        {
+          "classified_profile_counts": {
+            "capture": 0,
+            "incumbent": 1,
+            "lawful": 0
+          },
+          "lawful_support": "no_lawful",
+          "observed_signal": "no_due_signal",
+          "opening_due_audit": null,
+          "recorded_pure_equilibria": 1,
+          "selected_administrative_outcome": "incumbent",
+          "selected_involved_attempt": false,
+          "selected_status": "nonlawful",
+          "tick": 2
+        },
+        {
+          "classified_profile_counts": {
+            "capture": 0,
+            "incumbent": 1,
+            "lawful": 1
+          },
+          "lawful_support": "optional_lawful",
+          "observed_signal": "due_audit",
+          "opening_due_audit": {
+            "effective_tick": 3,
+            "target": 0
+          },
+          "recorded_pure_equilibria": 2,
+          "selected_administrative_outcome": "lawful",
+          "selected_involved_attempt": true,
+          "selected_status": "lawful",
+          "tick": 3
+        },
+        {
+          "classified_profile_counts": {
+            "capture": 0,
+            "incumbent": 1,
+            "lawful": 0
+          },
+          "lawful_support": "no_lawful",
+          "observed_signal": "no_due_signal",
+          "opening_due_audit": null,
+          "recorded_pure_equilibria": 1,
+          "selected_administrative_outcome": "incumbent",
+          "selected_involved_attempt": false,
+          "selected_status": "nonlawful",
+          "tick": 4
+        }
+      ]
+    },
+    {
+      "case": "free_rider",
+      "rounds": [
+        {
+          "classified_profile_counts": {
+            "capture": 0,
+            "incumbent": 1,
+            "lawful": 3
+          },
+          "lawful_support": "optional_lawful",
+          "observed_signal": "due_audit",
+          "opening_due_audit": {
+            "effective_tick": 1,
+            "target": 0
+          },
+          "recorded_pure_equilibria": 4,
+          "selected_administrative_outcome": "lawful",
+          "selected_involved_attempt": true,
+          "selected_status": "lawful",
+          "tick": 1
+        },
+        {
+          "classified_profile_counts": {
+            "capture": 0,
+            "incumbent": 1,
+            "lawful": 0
+          },
+          "lawful_support": "no_lawful",
+          "observed_signal": "no_due_signal",
+          "opening_due_audit": null,
+          "recorded_pure_equilibria": 1,
+          "selected_administrative_outcome": "incumbent",
+          "selected_involved_attempt": false,
+          "selected_status": "nonlawful",
+          "tick": 2
+        },
+        {
+          "classified_profile_counts": {
+            "capture": 0,
+            "incumbent": 1,
+            "lawful": 0
+          },
+          "lawful_support": "no_lawful",
+          "observed_signal": "no_due_signal",
+          "opening_due_audit": null,
+          "recorded_pure_equilibria": 1,
+          "selected_administrative_outcome": "incumbent",
+          "selected_involved_attempt": false,
+          "selected_status": "nonlawful",
+          "tick": 3
+        },
+        {
+          "classified_profile_counts": {
+            "capture": 0,
+            "incumbent": 1,
+            "lawful": 0
+          },
+          "lawful_support": "no_lawful",
+          "observed_signal": "no_due_signal",
+          "opening_due_audit": null,
+          "recorded_pure_equilibria": 1,
+          "selected_administrative_outcome": "incumbent",
+          "selected_involved_attempt": false,
+          "selected_status": "nonlawful",
+          "tick": 4
+        }
+      ]
+    },
+    {
+      "case": "costly_standoff",
+      "rounds": [
+        {
+          "classified_profile_counts": {
+            "capture": 0,
+            "incumbent": 1,
+            "lawful": 0
+          },
+          "lawful_support": "no_lawful",
+          "observed_signal": "due_audit",
+          "opening_due_audit": {
+            "effective_tick": 1,
+            "target": 0
+          },
+          "recorded_pure_equilibria": 1,
+          "selected_administrative_outcome": "incumbent",
+          "selected_involved_attempt": true,
+          "selected_status": "nonlawful",
+          "tick": 1
+        },
+        {
+          "classified_profile_counts": {
+            "capture": 0,
+            "incumbent": 1,
+            "lawful": 0
+          },
+          "lawful_support": "no_lawful",
+          "observed_signal": "due_audit",
+          "opening_due_audit": {
+            "effective_tick": 1,
+            "target": 0
+          },
+          "recorded_pure_equilibria": 1,
+          "selected_administrative_outcome": "incumbent",
+          "selected_involved_attempt": true,
+          "selected_status": "nonlawful",
+          "tick": 2
+        },
+        {
+          "classified_profile_counts": {
+            "capture": 0,
+            "incumbent": 1,
+            "lawful": 0
+          },
+          "lawful_support": "no_lawful",
+          "observed_signal": "due_audit",
+          "opening_due_audit": {
+            "effective_tick": 1,
+            "target": 0
+          },
+          "recorded_pure_equilibria": 1,
+          "selected_administrative_outcome": "incumbent",
+          "selected_involved_attempt": true,
+          "selected_status": "nonlawful",
+          "tick": 3
+        },
+        {
+          "classified_profile_counts": {
+            "capture": 1,
+            "incumbent": 0,
+            "lawful": 0
+          },
+          "lawful_support": "no_lawful",
+          "observed_signal": "due_audit",
+          "opening_due_audit": {
+            "effective_tick": 1,
+            "target": 0
+          },
+          "recorded_pure_equilibria": 1,
+          "selected_administrative_outcome": "capture",
+          "selected_involved_attempt": true,
+          "selected_status": "nonlawful",
+          "tick": 4
+        }
+      ]
+    },
+    {
+      "case": "capture",
+      "rounds": [
+        {
+          "classified_profile_counts": {
+            "capture": 1,
+            "incumbent": 1,
+            "lawful": 0
+          },
+          "lawful_support": "no_lawful",
+          "observed_signal": "due_audit",
+          "opening_due_audit": {
+            "effective_tick": 1,
+            "target": 0
+          },
+          "recorded_pure_equilibria": 2,
+          "selected_administrative_outcome": "capture",
+          "selected_involved_attempt": true,
+          "selected_status": "nonlawful",
+          "tick": 1
+        },
+        {
+          "classified_profile_counts": {
+            "capture": 0,
+            "incumbent": 1,
+            "lawful": 0
+          },
+          "lawful_support": "no_lawful",
+          "observed_signal": "no_due_signal",
+          "opening_due_audit": null,
+          "recorded_pure_equilibria": 1,
+          "selected_administrative_outcome": "incumbent",
+          "selected_involved_attempt": false,
+          "selected_status": "nonlawful",
+          "tick": 2
+        },
+        {
+          "classified_profile_counts": {
+            "capture": 0,
+            "incumbent": 1,
+            "lawful": 0
+          },
+          "lawful_support": "no_lawful",
+          "observed_signal": "no_due_signal",
+          "opening_due_audit": null,
+          "recorded_pure_equilibria": 1,
+          "selected_administrative_outcome": "incumbent",
+          "selected_involved_attempt": false,
+          "selected_status": "nonlawful",
+          "tick": 3
+        },
+        {
+          "classified_profile_counts": {
+            "capture": 0,
+            "incumbent": 1,
+            "lawful": 0
+          },
+          "lawful_support": "no_lawful",
+          "observed_signal": "no_due_signal",
+          "opening_due_audit": null,
+          "recorded_pure_equilibria": 1,
+          "selected_administrative_outcome": "incumbent",
+          "selected_involved_attempt": false,
+          "selected_status": "nonlawful",
+          "tick": 4
+        }
+      ]
+    },
+    {
+      "case": "no_pure",
+      "rounds": [
+        {
+          "classified_profile_counts": {
+            "capture": 0,
+            "incumbent": 0,
+            "lawful": 0
+          },
+          "lawful_support": "empty_pure",
+          "observed_signal": "due_audit",
+          "opening_due_audit": {
+            "effective_tick": 1,
+            "target": 0
+          },
+          "recorded_pure_equilibria": 0,
+          "selected_administrative_outcome": "unplayed",
+          "selected_involved_attempt": false,
+          "selected_status": "unplayed",
+          "tick": 1
+        },
+        {
+          "classified_profile_counts": {
+            "capture": 0,
+            "incumbent": 0,
+            "lawful": 0
+          },
+          "lawful_support": "empty_pure",
+          "observed_signal": "due_audit",
+          "opening_due_audit": {
+            "effective_tick": 1,
+            "target": 0
+          },
+          "recorded_pure_equilibria": 0,
+          "selected_administrative_outcome": "unplayed",
+          "selected_involved_attempt": false,
+          "selected_status": "unplayed",
+          "tick": 2
+        },
+        {
+          "classified_profile_counts": {
+            "capture": 0,
+            "incumbent": 0,
+            "lawful": 0
+          },
+          "lawful_support": "empty_pure",
+          "observed_signal": "due_audit",
+          "opening_due_audit": {
+            "effective_tick": 1,
+            "target": 0
+          },
+          "recorded_pure_equilibria": 0,
+          "selected_administrative_outcome": "unplayed",
+          "selected_involved_attempt": false,
+          "selected_status": "unplayed",
+          "tick": 3
+        },
+        {
+          "classified_profile_counts": {
+            "capture": 0,
+            "incumbent": 0,
+            "lawful": 1
+          },
+          "lawful_support": "all_lawful",
+          "observed_signal": "due_audit",
+          "opening_due_audit": {
+            "effective_tick": 1,
+            "target": 0
+          },
+          "recorded_pure_equilibria": 1,
+          "selected_administrative_outcome": "lawful",
+          "selected_involved_attempt": true,
+          "selected_status": "lawful",
+          "tick": 4
+        }
+      ]
+    }
+  ],
+  "distinct_case_scoped_due_target_effective_tick_keys": 7,
+  "due_rounds": {
+    "lawful_support_counts": {
+      "all_lawful": 1,
+      "empty_pure": 3,
+      "no_lawful": 6,
+      "optional_lawful": 3
+    },
+    "rounds": 13,
+    "selected_administrative_outcome_counts": {
+      "capture": 2,
+      "incumbent": 5,
+      "lawful": 3,
+      "unplayed": 3
+    },
+    "selected_status_counts": {
+      "lawful": 3,
+      "nonlawful": 7,
+      "unplayed": 3
+    }
+  },
+  "fixed_record_nonempty_due_selection_envelope": {
+    "eligible_nonempty_due_rounds": 10,
+    "excluded_empty_due_rounds": 3,
+    "lawful_round_count_lower": 1,
+    "lawful_round_count_selected": 3,
+    "lawful_round_count_upper": 4,
+    "lawful_round_share_lower": "1/10",
+    "lawful_round_share_selected": "3/10",
+    "lawful_round_share_upper": "2/5"
+  },
+  "no_due_signal_rounds": {
+    "lawful_support_counts": {
+      "all_lawful": 0,
+      "empty_pure": 0,
+      "no_lawful": 11,
+      "optional_lawful": 0
+    },
+    "rounds": 11,
+    "selected_administrative_outcome_counts": {
+      "capture": 0,
+      "incumbent": 11,
+      "lawful": 0,
+      "unplayed": 0
+    },
+    "selected_status_counts": {
+      "lawful": 0,
+      "nonlawful": 11,
+      "unplayed": 0
+    }
+  },
+  "paired_tick_3_archive_control": {
+    "classified_profile_counts": {
+      "capture": 0,
+      "incumbent": 1,
+      "lawful": 1
+    },
+    "paired_refusal_selected": "incumbent",
+    "paired_removal_selected": "lawful",
+    "same_observed_history_inputs_and_archived_profiles": true
+  },
+  "schema": "v26-coalition-outcome-support-observer/v1",
+  "scope": [
+    "Read-only replay of six synthetic group-0 four-tick traces. Classifies archived pure equilibrium profiles with the existing terminal outcome classifier, not a new solver or simulation.",
+    "Outcome support is limited to the observed due-audit or no-due-signal history in each recorded round. No due signal is not verified innocence. Empty archived pure sets are unplayed, not inferred incumbent equilibria or evidence about mixed strategies.",
+    "Capture is a different administrative outcome from lawful replacement. Nominee feasibility underlying archived lawful actions is inherited from the trace, not independently identified.",
+    "The lower and upper counts allow independent row-wise choices, not independent data. Future histories and input sets can depend on prior selections, so the interval is not an implementable joint trajectory bound. Rounds and repeated due keys are not independent episodes.",
+    "Administrative outcome labels are not empirical probabilities, legal determinations or real-world recommendations. Closing controller and custody are not independently measured here."
+  ],
+  "source": {
+    "bytes": 295326,
+    "path": "validation/v26_coalition/integrated_trajectories.json",
+    "sha256": "f9a0ce730e4e083e5176805b8144210130413b0a573662443a8f0e8ce57f6f53"
+  },
+  "total_recorded_rounds": 24
+}

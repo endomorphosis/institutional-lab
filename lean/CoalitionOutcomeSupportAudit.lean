@@ -1,0 +1,5 @@
+import CoalitionOutcomeSupport
+
+#print axioms CoalitionOutcomeSupport.lower_le_upper
+#print axioms CoalitionOutcomeSupport.admissible_total_bounds
+#print axioms CoalitionOutcomeSupport.rowwise_extremes_attained
