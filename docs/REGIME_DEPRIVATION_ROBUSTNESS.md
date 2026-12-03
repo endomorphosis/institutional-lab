@@ -63,3 +63,7 @@ Replay the retained analysis:
 The [joint-harm envelope](REGIME_JOINT_HARM.md) allows nonadditive
 scores and distinguishes an advantage in the change from an advantage
 in the exit-open level.
+
+The [seed-block transfer assay](REGIME_DEPRIVATION_TRANSFER.md) separately
+scores the omitted blocks, rather than treating stability in the retained
+blocks as held-out agreement.

@@ -1,0 +1,5 @@
+import DeprivationWeightTransfer
+
+#print axioms DeprivationWeightTransfer.blend_shift
+#print axioms DeprivationWeightTransfer.descending_sign
+#print axioms DeprivationWeightTransfer.opposed_between_roots
