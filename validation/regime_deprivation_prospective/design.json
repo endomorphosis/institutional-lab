@@ -1,0 +1,969 @@
+{
+  "development_reports": {
+    "validation/regime_deprivation_transfer/report.json": {
+      "bytes": 102915,
+      "sha256": "c3b42c36bd91864768789703bcad4831fb692bcbb99d58db97ecb11693956d0c"
+    },
+    "validation/regime_founder_deprivation/report.json": {
+      "bytes": 21973,
+      "sha256": "d3ba606b7774e8b199c8c1aea6a1aa9aeaad5214446920a93e78305e0232b533"
+    }
+  },
+  "development_seeds": [
+    880,
+    881,
+    882,
+    883
+  ],
+  "ecology_weight": "1/2",
+  "environments": [
+    "abundant",
+    "constrained"
+  ],
+  "exit_enabled": [
+    false,
+    true
+  ],
+  "founder_count_per_origin_per_pair": 10,
+  "implementation_reference_files": {
+    "institutional_lab/__init__.py": {
+      "bytes": 97,
+      "sha256": "047bcce8224bc3bf6eecfea03e79f95033de3b0a38f62fc0f88e3f8d947c43b7"
+    },
+    "institutional_lab/accountability.py": {
+      "bytes": 6123,
+      "sha256": "1a42391d042827dbbe63bec3f10aec91dfda45c9818ac3dc165bfe074035e6e3"
+    },
+    "institutional_lab/admission_information.py": {
+      "bytes": 2251,
+      "sha256": "7f3a5c7b037732b270ace99084d9a09c515877e2b1a45626ad513c7d01e7910e"
+    },
+    "institutional_lab/asymmetric_sale_disclosure.py": {
+      "bytes": 3672,
+      "sha256": "3bb5d1203fb9203949166e2b51712f35099a2c04719948e88ab488f2b5ad10b9"
+    },
+    "institutional_lab/ballot_voice_discipline.py": {
+      "bytes": 6700,
+      "sha256": "29447bebc6412cf6ce28c7c71182b1e6543f80b03a3ff7803f9369c1a965b03c"
+    },
+    "institutional_lab/bilateral_dynamic_policy.py": {
+      "bytes": 11847,
+      "sha256": "d28e4d2c66950c94eb3fac0b58994b80dc481290a1cee26812185ffa55730c2f"
+    },
+    "institutional_lab/bilateral_joint_distribution.py": {
+      "bytes": 10672,
+      "sha256": "d92d87e6e17b52bdd8bf38417faccee2d0318795edf8dd50a40e345140ba877a"
+    },
+    "institutional_lab/bilateral_joint_policy.py": {
+      "bytes": 13464,
+      "sha256": "ae807a197488dc2f226defddbed9bbb32f1ed544e8225a1b41e88adad299dca4"
+    },
+    "institutional_lab/bilateral_joint_residents.py": {
+      "bytes": 15083,
+      "sha256": "2be5df8478069681560b580db378b9ee25faecfaf4925e5b4b865dfdfb413a53"
+    },
+    "institutional_lab/bilateral_joint_utility.py": {
+      "bytes": 8022,
+      "sha256": "b8dc1991649446f191f35091c69903a898e69221ef31b48d7e92597693cf49ed"
+    },
+    "institutional_lab/bilateral_policy_competition.py": {
+      "bytes": 11018,
+      "sha256": "8a6f9345d7d4c9ffd98b224c8a6364d1b5e3a83e8bbf851132b9eece21c2fa09"
+    },
+    "institutional_lab/bilateral_resident_dynamics.py": {
+      "bytes": 11877,
+      "sha256": "aafc068ca46fde9b248a986f19985e2996613029ffecb0e72bf65850fd33ee1d"
+    },
+    "institutional_lab/bilateral_resident_planning.py": {
+      "bytes": 12869,
+      "sha256": "7b98945c2d7e97ef48999b968382461a2cbe3c27a0e1c7d3a69d5db02df98161"
+    },
+    "institutional_lab/boundary_claim_channel.py": {
+      "bytes": 5876,
+      "sha256": "64daaecb99b2b1a201a6ce10f5f6fc1619355002f78de8577d6b14e23e0e6b02"
+    },
+    "institutional_lab/boundary_levy.py": {
+      "bytes": 1801,
+      "sha256": "2f212d6bf862c5528b4f39d2e31a62a04d67ec9ea356504a02b40f4b7042cd75"
+    },
+    "institutional_lab/boundary_mobility.py": {
+      "bytes": 4035,
+      "sha256": "295b526afa3a5a9affdf6fe046e6c2da7400062c579efc6638651a33797b67c7"
+    },
+    "institutional_lab/boundary_waitlist.py": {
+      "bytes": 2554,
+      "sha256": "b2152e55f90480da7d44172a7336b4948336fcf3270aa235f626d8c8bfe8ce85"
+    },
+    "institutional_lab/budget_allocation_comparator.py": {
+      "bytes": 5979,
+      "sha256": "5ca2b31645327b2bb105a069cebe8994d3343cba8364d85b8748a60ac4be3114"
+    },
+    "institutional_lab/budget_seed_validation.py": {
+      "bytes": 4033,
+      "sha256": "f10df67824c43f556cf9d41c049353d629f149d7bc47c4a2997ab425ba164bbb"
+    },
+    "institutional_lab/budgeted_migration_policy.py": {
+      "bytes": 7927,
+      "sha256": "abcdd8a35db7371257b5acb56fde5f88942d725c91c6cb955d162c6aa61d5fbc"
+    },
+    "institutional_lab/capabilities.py": {
+      "bytes": 21957,
+      "sha256": "4afffa1f59d685999a1cfd603e33519eaf899e6031540066a3081f27c1dbfa3a"
+    },
+    "institutional_lab/circular_recruitment.py": {
+      "bytes": 27326,
+      "sha256": "8ec073142adbf7440fded387c1d514f6462614db64e9c4bb51edc4b3dcc1171f"
+    },
+    "institutional_lab/circular_resources.py": {
+      "bytes": 15220,
+      "sha256": "c7f9983d26b915c444f9239809c4add627c6f057026c4905b754505cd3e1e5cb"
+    },
+    "institutional_lab/claim_sale_disclosure.py": {
+      "bytes": 3831,
+      "sha256": "cc6b745f1e4e363eaba76c6a8d96c3bcc9081f7158e9e41bd8627513d551dccd"
+    },
+    "institutional_lab/claim_sale_warranty.py": {
+      "bytes": 4056,
+      "sha256": "744ba734efd0199047954922c8a7281ed3ed3cf257817df471ae056d4dad8fa8"
+    },
+    "institutional_lab/claims_finance.py": {
+      "bytes": 23855,
+      "sha256": "2dc19eb96cd58b55679458883e64b9ee0382a8e198b4eccd7b18d100b9c7bf87"
+    },
+    "institutional_lab/cli.py": {
+      "bytes": 19292,
+      "sha256": "b9b44b58e367fb6c6244b6c3e43b6b8b40e07cbccb1ac77efc7b8a7ffb08a61a"
+    },
+    "institutional_lab/cluster_fiscal_moments.py": {
+      "bytes": 3671,
+      "sha256": "bd9fc98c83433906942e563cf7145c4b5b27c231cf8e7b9de91a04c31114d285"
+    },
+    "institutional_lab/clustered_shock_cohort.py": {
+      "bytes": 1099,
+      "sha256": "340e392d2b1fd5b93804c8176e6e380062cc2185202adb4bd344ff2c2eb5d015"
+    },
+    "institutional_lab/coalition_enforcement_bridge.py": {
+      "bytes": 16553,
+      "sha256": "4c4c2a87f6a55ed501704a9d895753dc64880b92f29aaacc640bf6f677b9a3ab"
+    },
+    "institutional_lab/coalition_enforcement_game.py": {
+      "bytes": 9419,
+      "sha256": "4ab2d37b762bdaf6a6c0e996177bdb47e75503baa5da456c5d91e9a0a753e9cc"
+    },
+    "institutional_lab/coalition_outcome_support.py": {
+      "bytes": 16929,
+      "sha256": "3643d6c3ec9d93fc44208071f4eea45bc7eb58416fd3e5fde71ca445e7395fd7"
+    },
+    "institutional_lab/coalition_paths.py": {
+      "bytes": 9680,
+      "sha256": "6401e067d9fcb253edb4a996bde5ba1dd5ddd67e9aa31f370f0a2a9ac3b20e02"
+    },
+    "institutional_lab/coalition_readiness.py": {
+      "bytes": 8516,
+      "sha256": "7b0b781f5ec2fee016571a3e45464b9cae0b9eb9753330b4d95c7da5410dfd68"
+    },
+    "institutional_lab/coevolution.py": {
+      "bytes": 38013,
+      "sha256": "d099068da1a90afb4b074bbaf2191fb699e5c7cbe3da1562d5dcba27feb27248"
+    },
+    "institutional_lab/coevolution_experiments.py": {
+      "bytes": 29475,
+      "sha256": "b9f407f735ce158f79faf57071bf9eacac9b1a59bb2e39d349429dd76121b1e1"
+    },
+    "institutional_lab/cohort_composition_risk.py": {
+      "bytes": 3941,
+      "sha256": "d0691e3c570b2d4cb1094d87722be927744557bc7bdeddc9fc53cf01669fbd5e"
+    },
+    "institutional_lab/cohort_ensemble.py": {
+      "bytes": 4609,
+      "sha256": "9d82275e4b1b60fa4d8da9399a79d88deff80c53abb047ec1ecc68986002ab16"
+    },
+    "institutional_lab/cohort_labor_exit.py": {
+      "bytes": 14044,
+      "sha256": "8e0c9917e47e062f219a40d4770ba4fd6629c7384ae259a832e45c10c35e2bf4"
+    },
+    "institutional_lab/cohort_opportunity_audit.py": {
+      "bytes": 7012,
+      "sha256": "5e1244512f0a11566ca2926569ebae9824b4fdd16e6620c218c3f31cc598f5dd"
+    },
+    "institutional_lab/cohort_resolution.py": {
+      "bytes": 2161,
+      "sha256": "8a3887c9a741d418526a7dc703db7c4eae4c51f0add643f5e0721fa38011f729"
+    },
+    "institutional_lab/cohort_share_forecast.py": {
+      "bytes": 3645,
+      "sha256": "a91d0c19a0516912f549f1232b2e8826fd8efe8e46c8ed8aebe41976b66a9e23"
+    },
+    "institutional_lab/common_labor_shock.py": {
+      "bytes": 1570,
+      "sha256": "91f630196a7945f8be88fd923767adbf875db9ae11decba8957b341459c2caeb"
+    },
+    "institutional_lab/common_shock_cohort.py": {
+      "bytes": 1025,
+      "sha256": "6273d69b27783fef0f40335aeaf68d97eb93d8b0d755c3a39e73a8f5464a4468"
+    },
+    "institutional_lab/common_shock_horizons.py": {
+      "bytes": 3053,
+      "sha256": "794e81d99ffb07ea290f45e2c4223dbdb9202183ba17348c6e7b44e590c7a849"
+    },
+    "institutional_lab/common_shock_moments.py": {
+      "bytes": 2543,
+      "sha256": "c14d75d799e209e2306daf94cb265813b7a0f578b771deee41ca2f89567ba07b"
+    },
+    "institutional_lab/conflict.py": {
+      "bytes": 34135,
+      "sha256": "cc8399cc499b050de8cfa184261156b48507b7dfe7ac05c4c57c24dcb2ad265c"
+    },
+    "institutional_lab/conflict_experiments.py": {
+      "bytes": 25430,
+      "sha256": "e41775a93e7b9cc62f018a62de9bf8b2acc5adda755509e1eaa95d9c0991493b"
+    },
+    "institutional_lab/controlled_households.py": {
+      "bytes": 6256,
+      "sha256": "54c08fb1686174fa6484162b96d7772fe2f078dda90f097bbaaae5f4553d7551"
+    },
+    "institutional_lab/count_variance_bounds.py": {
+      "bytes": 2937,
+      "sha256": "830e6c1c56a6492f56ea8826c1adf7973ba7bc56f8793304d7ec15e39b758102"
+    },
+    "institutional_lab/coupled.py": {
+      "bytes": 2777,
+      "sha256": "25906490c3f892bb03a44ae2132d456e4f85692246962c110264daf1c7d855fc"
+    },
+    "institutional_lab/coupled_exit_distribution.py": {
+      "bytes": 5423,
+      "sha256": "53251acb1fc19a1e0bbf561037aca2e9147797e57cb001627c74419c6d153d18"
+    },
+    "institutional_lab/coupled_exit_revision.py": {
+      "bytes": 6271,
+      "sha256": "0487f5fd220a34e0fe2f2f04eca19028930e4296c04a028bd9f54637cd91a821"
+    },
+    "institutional_lab/declining_labor_exit.py": {
+      "bytes": 2355,
+      "sha256": "526c9ea8352032725bdb253e3ed0e76310eeb27deb70a06052f3dcf0c3a17d34"
+    },
+    "institutional_lab/delayed_exit_assay.py": {
+      "bytes": 5853,
+      "sha256": "f79500f564c6db335fd53b5baaf146abf4b4f379ca30d233bcdff9da59eb76e6"
+    },
+    "institutional_lab/demographic_calibration.py": {
+      "bytes": 11587,
+      "sha256": "a5e8c876a4cc4e6ab9032123dd8eb209a8f8facb7170eedf68998a012d94a391"
+    },
+    "institutional_lab/demographic_replacement.py": {
+      "bytes": 4106,
+      "sha256": "3d851d48a67110f4ea89f9723cf863f7e2f307b093c20d871d8ae13cd30f94d2"
+    },
+    "institutional_lab/deposit_rollover_exit.py": {
+      "bytes": 4940,
+      "sha256": "b0f1c31a6a79e94a6d34ee8c08d06294612e0e60b1f304365408f098dbd9ed32"
+    },
+    "institutional_lab/discounted_diversion.py": {
+      "bytes": 4654,
+      "sha256": "e6bafc1b2a9b33b89fdde9a4de655956d7f0690220dc3cc023d20bef68c707b1"
+    },
+    "institutional_lab/diversion_exit_factorial.py": {
+      "bytes": 4318,
+      "sha256": "baac3d49e15285f44fb6977c7ada1c28aa1751afc4f2dcac32ece46efe9f85d4"
+    },
+    "institutional_lab/duration_curve_identification.py": {
+      "bytes": 6781,
+      "sha256": "82fb65475c8b8cbf70f9ff0fd940364e892b569e563d53560d302d36b88c360b"
+    },
+    "institutional_lab/duration_endpoint_occupancy_first_passage.py": {
+      "bytes": 8768,
+      "sha256": "8fb8bc46debce48adf8b921b6f4e043d659ee2eaaaddc2097557ed52984f776f"
+    },
+    "institutional_lab/duration_identification.py": {
+      "bytes": 5017,
+      "sha256": "17f5034092cf99b7fe3b1b3fc2dc0ce525cb89c3b1f632cf8ed26eb6e3f54bf5"
+    },
+    "institutional_lab/duration_joint_occupancy_first_passage.py": {
+      "bytes": 8927,
+      "sha256": "dab4e088c444a185705b653eef35a1ce275859663883b62c848752f79618a157"
+    },
+    "institutional_lab/duration_labor.py": {
+      "bytes": 2743,
+      "sha256": "ebb2e14fcf7193a278101702321ad605966949436c2cc34456169b97106a7631"
+    },
+    "institutional_lab/duration_moment_identification.py": {
+      "bytes": 7682,
+      "sha256": "b91216a98194dab13390b080a2bb8668555a9d7d17072848a0d61238f953ac5e"
+    },
+    "institutional_lab/duration_occupancy.py": {
+      "bytes": 8927,
+      "sha256": "6ddf4b363f3b79e744f5ce0782424ba3431892e9ac61c563d12251dceda7d25a"
+    },
+    "institutional_lab/duration_occupancy_first_passage.py": {
+      "bytes": 6170,
+      "sha256": "afd363a6482a290c32a969e9972bd4f445d28c67f0b89dc69f1e64adca5b6e73"
+    },
+    "institutional_lab/empirical_demography.py": {
+      "bytes": 44094,
+      "sha256": "bb24db9c26b3a4815d28a0d0d7a2b18f68246accacf5871b70fdf4349abd30dd"
+    },
+    "institutional_lab/empirical_economics.py": {
+      "bytes": 20518,
+      "sha256": "e903ecc67b327d9b00f78210e24730ec5a202eae3dee47a66691c921747d7bac"
+    },
+    "institutional_lab/empirical_exit_capacity.py": {
+      "bytes": 10614,
+      "sha256": "736351a9ec6a9d1f7a23053d834a5161ddc4674f760d68ed060a056ed0f1e37b"
+    },
+    "institutional_lab/empirical_exit_finite_support.py": {
+      "bytes": 8527,
+      "sha256": "705b8c584c65e9dcecaea6a4ebbd3f070adc3d528100cf4fbe3fe18a4efeb2f0"
+    },
+    "institutional_lab/empirical_exit_game.py": {
+      "bytes": 9818,
+      "sha256": "83ac52cbb6d47e606da244698db3eb153c18e982b204b9c56e74605169f6f49c"
+    },
+    "institutional_lab/empirical_exit_heterogeneous.py": {
+      "bytes": 6822,
+      "sha256": "02fd05f2e57ae2d600b1785576c3a5a31158c6627b385df55f19022b0bb1d0cb"
+    },
+    "institutional_lab/empirical_exit_mean_value.py": {
+      "bytes": 6366,
+      "sha256": "739abc43fa0538ce065b052b128c6bc9dcc295f1fd8f54c163c9c1c038b37e3f"
+    },
+    "institutional_lab/empirical_exit_priority.py": {
+      "bytes": 7588,
+      "sha256": "797967b9b98417aa8447e231c4a2211997cf542d625fc2c60b402b2d49631f41"
+    },
+    "institutional_lab/empirical_household_joint.py": {
+      "bytes": 18606,
+      "sha256": "6784f7ff81c707bf2ea5bb77318d9508084a3c09064ec0a0245b5582c135c66e"
+    },
+    "institutional_lab/empirical_households.py": {
+      "bytes": 22462,
+      "sha256": "04b31fac45f470f774f6107d8a40267be1e1496d51e4684d3191a65ac46773c5"
+    },
+    "institutional_lab/empirical_institutional_revision.py": {
+      "bytes": 3025,
+      "sha256": "06ce128feaf3366eaeb7f924f880305613cfcec2f417c87832bbcdd203a2ea2b"
+    },
+    "institutional_lab/empirical_labor.py": {
+      "bytes": 6889,
+      "sha256": "e15cfc3987a02d0f088b99f9f4bf1361f683e7cda7f4b2c0f88e8dbc9e01595b"
+    },
+    "institutional_lab/empirical_labor_adaptive.py": {
+      "bytes": 2627,
+      "sha256": "34f1fd5a50034bbe1a7f6e25de6fdfb334a3f955ed2604b1b0e44a08bd61f0f1"
+    },
+    "institutional_lab/empirical_labor_blend.py": {
+      "bytes": 1014,
+      "sha256": "75453e39a336d01598a291a7f0f159cc00fbc546c762a0a3f6dc34e00e59a58a"
+    },
+    "institutional_lab/empirical_labor_cohort.py": {
+      "bytes": 5786,
+      "sha256": "2668238f4f7c584101a67b64f21e07b75aa5d43826adb11c7a7965728112d05e"
+    },
+    "institutional_lab/empirical_labor_diagnostics.py": {
+      "bytes": 3721,
+      "sha256": "e658d25a856e4b2de45fa26be2ebe761ca592a2d0ecf5db4db7cee9419eeb9cc"
+    },
+    "institutional_lab/empirical_labor_exit_bridge.py": {
+      "bytes": 7314,
+      "sha256": "2b2cd3f582efeea84b3e7bdcae599d6746da84d09f5656896883499b3fd0165f"
+    },
+    "institutional_lab/empirical_labor_open_cohort.py": {
+      "bytes": 7734,
+      "sha256": "f98896b4c9e184650c4dfcb0cad93c15b0471c9e05a7834193e2e7a775c5c034"
+    },
+    "institutional_lab/empirical_labor_total_trend.py": {
+      "bytes": 2158,
+      "sha256": "fb57b055963046161ebcf0976d5d2da0eab375859b9ca5d13b42db86762cbdde"
+    },
+    "institutional_lab/empirical_society.py": {
+      "bytes": 20567,
+      "sha256": "fd5c602bca5ef659110722894bcae60a5d93960cf0822346d1634e61d8d80598"
+    },
+    "institutional_lab/enforcement_bridge.py": {
+      "bytes": 13527,
+      "sha256": "3d7e01d19f556eec029a0c76a060ce78c3655813dfecdfdf96b37c5d8c54e252"
+    },
+    "institutional_lab/enforcement_game.py": {
+      "bytes": 8026,
+      "sha256": "01be935ae9dd527e7c19cdbcb8aee56aea818e5a20d04e50369e4cf61cf4b0e2"
+    },
+    "institutional_lab/enforcement_trace.py": {
+      "bytes": 18861,
+      "sha256": "bc467d1cb7e51a9a952239b6262ea330d2f3b2ebfc319c2026c0733c32fc780b"
+    },
+    "institutional_lab/entry_cohorts.py": {
+      "bytes": 4101,
+      "sha256": "cd486586a3c3170e44c73e49c3c879709ebda39f3133115c12ac30cae087829d"
+    },
+    "institutional_lab/evolution.py": {
+      "bytes": 12947,
+      "sha256": "6c21c700736ece94e4305fd02af12e869eaadc2ad09a258d06706dcfe12d09b2"
+    },
+    "institutional_lab/evolving_labor_coupling.py": {
+      "bytes": 1695,
+      "sha256": "df00d3ccd20bbcfd05cd18b44ecfe4109b36425ccf6b0c5666c974dcea2bb344"
+    },
+    "institutional_lab/evolving_labor_exit.py": {
+      "bytes": 14947,
+      "sha256": "9f8a68498b952000153a48a264c5d9d55801a50c0cc5ae8b2f25995d914e4756"
+    },
+    "institutional_lab/exit_admission.py": {
+      "bytes": 1867,
+      "sha256": "7541e0d00ada3aa3899ea861b01d1ffda090e961e71c94ded9992f585751e91e"
+    },
+    "institutional_lab/exit_barrier_factorial.py": {
+      "bytes": 4940,
+      "sha256": "a87ea3f215a8eebd6ef6bfe0d858c01e8d3b32635319d5d6ddda7d13a01259f0"
+    },
+    "institutional_lab/exit_boundary_assay.py": {
+      "bytes": 2283,
+      "sha256": "5abbff60252b5a48f0d1dd003b766b34bf23bc880bea354da4894b87900b6804"
+    },
+    "institutional_lab/exit_decision_score.py": {
+      "bytes": 2388,
+      "sha256": "4aecb94ea918a005dc16366edf791fbf07264567cb5842b797cf8134c044e9eb"
+    },
+    "institutional_lab/exit_horizon_assay.py": {
+      "bytes": 5560,
+      "sha256": "fff35754d7653824fbd839b56cb0d365c62926962c3ca9b6ea29a093c7f46a49"
+    },
+    "institutional_lab/exit_meal_phase_assay.py": {
+      "bytes": 1959,
+      "sha256": "df82bf08037967ef7edd65c28aacddcf10982e5b0e73363d846c6a52c9a4938b"
+    },
+    "institutional_lab/exit_placement_assay.py": {
+      "bytes": 4965,
+      "sha256": "6aa9f65d311b62eb0bcbb7958647b4cbd4c84ad999717e485e6cbadba1101ff7"
+    },
+    "institutional_lab/exit_population_assay.py": {
+      "bytes": 3042,
+      "sha256": "227724d70c40315c0cdc61a88f710698884eb261555a80fde59abbd7ab649bdc"
+    },
+    "institutional_lab/exit_randomization_assay.py": {
+      "bytes": 2806,
+      "sha256": "554f5b15c9d52fc6177f4494dd11baa4f0d9a85c60b046520f3e3aefe48a7b9d"
+    },
+    "institutional_lab/experiments.py": {
+      "bytes": 4594,
+      "sha256": "e5654f6ae4db22237b169aba5a8eba76fa2de3f90f671e655612e0cc619ceb17"
+    },
+    "institutional_lab/fairness.py": {
+      "bytes": 21159,
+      "sha256": "4b8642e20ddcb6aa8be477b30f499ad38df7321b34a387957e28f6899140cd31"
+    },
+    "institutional_lab/forecast_error_transport.py": {
+      "bytes": 2493,
+      "sha256": "9c3289bb708494525c8b97d7814afc382061bf0a0359b004f7769554c248e609"
+    },
+    "institutional_lab/full_stress_experiments.py": {
+      "bytes": 8788,
+      "sha256": "52b8066b1b0ed8f18f96b87589d9999e2333258c0134d0411d04f0d0499cccc1"
+    },
+    "institutional_lab/gain_robustness.py": {
+      "bytes": 3838,
+      "sha256": "f281ac69bed901607f7eb042e75f1e32c609975943e36deaa657dcce85602c7e"
+    },
+    "institutional_lab/governance.py": {
+      "bytes": 11905,
+      "sha256": "b4b8d138a811c22cb5e109f77350031f7af6e2af6b3bb573ec4aa48844148af3"
+    },
+    "institutional_lab/household_boundary_ledger.py": {
+      "bytes": 8180,
+      "sha256": "106aa80d5357081bb0ffd327a0d5f6fb376c4749cab0f88aba59c989eefc0207"
+    },
+    "institutional_lab/household_migration.py": {
+      "bytes": 24566,
+      "sha256": "eb04b2945b4d370fcbadef5c8a615722e86440a51c5efad0824a73d7aeb83235"
+    },
+    "institutional_lab/institutional_boundaries.py": {
+      "bytes": 3786,
+      "sha256": "2453362a1e7100cfef2dcaf723a2adc9c5fba3a8176b6d3285096cbcac838106"
+    },
+    "institutional_lab/institutional_first_passage.py": {
+      "bytes": 3020,
+      "sha256": "9842f00ea57e25b2c5ab58f708c5397d82fab1c6b90d94ff56b801068a60ea55"
+    },
+    "institutional_lab/institutional_mechanisms.py": {
+      "bytes": 37598,
+      "sha256": "62cbf756725c19bb9f7460c968545c8bf48392473f5688cd344ae894ffac69d3"
+    },
+    "institutional_lab/institutional_stationarity.py": {
+      "bytes": 5975,
+      "sha256": "1411e7baa2a1fa613e650a1b0e484247cfbff631ad4347d85118d38592d94cca"
+    },
+    "institutional_lab/institutional_transient.py": {
+      "bytes": 4606,
+      "sha256": "fc50da0b1851aa57947bf02c100475d19eccbfa5b3bf1493152fc887ea7010cf"
+    },
+    "institutional_lab/institutions.py": {
+      "bytes": 2376,
+      "sha256": "cd4210c500ae5aaf87027d6f2fff33d7702dba8fd60933489f6fc9e4466b7c0b"
+    },
+    "institutional_lab/integer_households.py": {
+      "bytes": 4502,
+      "sha256": "00bb63069f71e40cbf52cd4122e2093cf6ab5e50d42ade9cfbde2ce4ebf807df"
+    },
+    "institutional_lab/integrated_ledger.py": {
+      "bytes": 2104,
+      "sha256": "b0add0d1d55f00fb38999c0c8d0c20f11bde99f43570b228f3457efab3fcaa49"
+    },
+    "institutional_lab/integrated_runner.py": {
+      "bytes": 2426,
+      "sha256": "a7f222109dc52820ed7636528900e67760171dd03ece623283cedae803fcdc0e"
+    },
+    "institutional_lab/integrated_society.py": {
+      "bytes": 46336,
+      "sha256": "0ba45e6f07d4b184a9a534f5de10575f33f574f64fab6deea687bd7c35783710"
+    },
+    "institutional_lab/interim_escrow.py": {
+      "bytes": 4482,
+      "sha256": "3249fc930a9aab94ad9e96f31fbdeb1f48eac692d42d295989470e51928ee920"
+    },
+    "institutional_lab/joint_admission_examples.py": {
+      "bytes": 1609,
+      "sha256": "61644fb8609f4294f40e916b8869ceb5546e8690ae451ca924968223b60079b0"
+    },
+    "institutional_lab/joint_admission_policy.py": {
+      "bytes": 4738,
+      "sha256": "ee5a46965719796a9d9be515e07a780ecd42d256e060f93a45a42f29ecccb0eb"
+    },
+    "institutional_lab/joint_exit_allocation.py": {
+      "bytes": 8046,
+      "sha256": "36e9f9eebc37839ec99dfa9bc9d1643365e152c10c0d4cb95714a89904fe8bed"
+    },
+    "institutional_lab/joint_exit_examples.py": {
+      "bytes": 1918,
+      "sha256": "8fe2a07e7ea0cb7006fffa67f1a7de23f7d43c9d80af6914fb3448d143113fd9"
+    },
+    "institutional_lab/kernel.py": {
+      "bytes": 9041,
+      "sha256": "cc7127e82eddee2c9999c97ad0e47e9d282ad47e1b075815f4bdb80331099279"
+    },
+    "institutional_lab/korea_appointment_observer.py": {
+      "bytes": 14324,
+      "sha256": "9c1c300d1352b2b7b048ec117f0d134a991fc637db17268ec824aaa28d425d36"
+    },
+    "institutional_lab/labor_coupling.py": {
+      "bytes": 1474,
+      "sha256": "5f6160413cb5141ac711c9e6317d51be38509f5c9e75b27dd8c01604f1a459e1"
+    },
+    "institutional_lab/labor_exit_fiscal.py": {
+      "bytes": 3995,
+      "sha256": "ce5f69cbbbe234189faca9bb0c9678f1d32010957ce0bc0ce39b27e2c92368c6"
+    },
+    "institutional_lab/labor_exit_fiscal_moments.py": {
+      "bytes": 1431,
+      "sha256": "156ccbbb3b4b522ca2f75b6103189a17cfbf54addf3a4b26c0f20f8a69328581"
+    },
+    "institutional_lab/labor_rate_metrics.py": {
+      "bytes": 800,
+      "sha256": "4bf4fc13c7dba5bc58f1cc17edc72251f19e7d8e93e41420b8a7ef351e8ac42b"
+    },
+    "institutional_lab/labor_spell_diagnostic.py": {
+      "bytes": 2736,
+      "sha256": "fd40684b1500fbba71ca1459b69363b469bd582b2427a7f162645f1d175d9fe3"
+    },
+    "institutional_lab/liquid_stopping.py": {
+      "bytes": 4580,
+      "sha256": "5c486f172b756705cec32950e6ff7ce90e620338d3b295ff1442b9652cf00d1f"
+    },
+    "institutional_lab/lottery_cohort.py": {
+      "bytes": 1012,
+      "sha256": "f2076f67c7d30645b285e0cddcc944475d551240768bf525847b553d1ed73aba"
+    },
+    "institutional_lab/lottery_labor_exit.py": {
+      "bytes": 1931,
+      "sha256": "06e473cb49ed04d39f3ad1e3bf1cde3ba62e3dc06a20d956dc48cdfb69d4c084"
+    },
+    "institutional_lab/meal_phase_observer.py": {
+      "bytes": 5044,
+      "sha256": "bae268c058e3818a4596b3507052bac014aba58331dbbbb08796ab31ada8b7ac"
+    },
+    "institutional_lab/migration_admission_audit.py": {
+      "bytes": 5252,
+      "sha256": "bfe9929cdcbc615f57c8c639ff0ba7185f7db01b58c6ff4f26f16b77061a3e4f"
+    },
+    "institutional_lab/migration_capacity_intervention.py": {
+      "bytes": 7357,
+      "sha256": "45ea465f8075d09fdb9e827da8215ea150afb88d957dca5f4bb07964ee7a8259"
+    },
+    "institutional_lab/migration_fiscal_audit.py": {
+      "bytes": 6136,
+      "sha256": "9f6433b6465cd09ddbd4899fd8fe703d409e41382703aab4ca6774394258605a"
+    },
+    "institutional_lab/migration_readiness_factorial.py": {
+      "bytes": 7255,
+      "sha256": "96ff7542270a7a77c94fb553cfc12b50904053457c53d573ecabdc7de01ec36d"
+    },
+    "institutional_lab/mobility.py": {
+      "bytes": 7170,
+      "sha256": "a7345c58bc3e92d4e93234a88854531b82131f77995f56b06f5706d9e2c8db1c"
+    },
+    "institutional_lab/multilevel.py": {
+      "bytes": 26345,
+      "sha256": "c6a1ad36da99142385b1e6c097d55d80d0de99d639051e7cfec84570f36b6aed"
+    },
+    "institutional_lab/noisy_policy_recommendations.py": {
+      "bytes": 2571,
+      "sha256": "bacc1bb1c7aa3efd831abe70b59dcbe881c0839777ecfcd815ef2b07dc33a2e4"
+    },
+    "institutional_lab/open_endpoint_observer.py": {
+      "bytes": 2958,
+      "sha256": "4aa7b0c9d208009f075bb114e63f16d8744c1fa782ced36fac8510fecb242d43"
+    },
+    "institutional_lab/oregon_protected_windows.py": {
+      "bytes": 12088,
+      "sha256": "ba21bcc676770110e522a8beb4e30e2c2041e34595b5c87e769d2f41463f0fa3"
+    },
+    "institutional_lab/owner_incentives.py": {
+      "bytes": 2076,
+      "sha256": "9f98b7c2f1072d955839b4bc716e2f94ffc01227b0326faf5f8128a76807a0ea"
+    },
+    "institutional_lab/ownership_alignment.py": {
+      "bytes": 2908,
+      "sha256": "b2ec8002df6cfd1e31a463ac9ec90ddb964bfcd951a6c3ddc611f9d61bccb687"
+    },
+    "institutional_lab/paired_exit_assay.py": {
+      "bytes": 14690,
+      "sha256": "ab494b815773cac4e4214ae093e1f424958c4ac8e9e0b6e633b570e87e302ec8"
+    },
+    "institutional_lab/policy_correlated_equilibria.py": {
+      "bytes": 8791,
+      "sha256": "a64677e9b393b5e2c337a7d679ea780e72a3235c7196aa0a46d4325b58b4f41a"
+    },
+    "institutional_lab/policy_forgiving_signal.py": {
+      "bytes": 10899,
+      "sha256": "7967d9f9b22ce4bccfce4a28112177815ea5cc981f3a076a837b22fd5baa6d96"
+    },
+    "institutional_lab/policy_mixed_equilibria.py": {
+      "bytes": 7267,
+      "sha256": "084ba5a20b18f2ce3225ecbb8b8b7fcefef567cafb1a2a1bb904f4140542b721"
+    },
+    "institutional_lab/policy_public_signal.py": {
+      "bytes": 8791,
+      "sha256": "3a8bf9aae1f121d3059c2865d4944ff89eaa026742b6aa277384d223e3379b19"
+    },
+    "institutional_lab/policy_repeated_game.py": {
+      "bytes": 8105,
+      "sha256": "39ee9183f84cbb25937d12b4b803152e36e6a3b6814aef924b7dfcfea34bf0e5"
+    },
+    "institutional_lab/policy_revision.py": {
+      "bytes": 2896,
+      "sha256": "eceb77593af31088a488c2e9723a1aace76592db4409173eacb23edae478e0a0"
+    },
+    "institutional_lab/portfolio_policy_competition.py": {
+      "bytes": 4477,
+      "sha256": "1f0d093f475d25229cbd58d9f9dd7f810473a8ecf9b20056b451ef116783555e"
+    },
+    "institutional_lab/prevalent_duration_labor.py": {
+      "bytes": 22097,
+      "sha256": "d03be81320f528e726680096a3476de34c35dd293af2bef22948d9b25e463166"
+    },
+    "institutional_lab/protected_balance.py": {
+      "bytes": 13059,
+      "sha256": "27998648b96f3971159cafda075651f51b7911f9433e74a920fbeb570f552fc9"
+    },
+    "institutional_lab/quantile_order_sensitivity.py": {
+      "bytes": 2582,
+      "sha256": "939cff2a829fff0260ed6653c1894b7cce2384406a274b49d3b9ad42c32cf60f"
+    },
+    "institutional_lab/receipt_robustness.py": {
+      "bytes": 2640,
+      "sha256": "0dac7c3055cd58625bf351d68ca64549b0e206f577f87903805f7155661a2f73"
+    },
+    "institutional_lab/recruitment_ecology.py": {
+      "bytes": 17275,
+      "sha256": "b32f87f2afc4b6aaa2c705ef6695dc6b31768ad91ab2d10eee008c85584d0aab"
+    },
+    "institutional_lab/recruitment_experiments.py": {
+      "bytes": 14408,
+      "sha256": "be8b93491e638c21581612b50b90ffe94b89b9552d16922111f5b7daf2c8524d"
+    },
+    "institutional_lab/removal_retained_claim.py": {
+      "bytes": 7068,
+      "sha256": "20df0f5884226d5d90c6f4406ab9a01e71bcdab5b9edc4e5fd766fc2eeb02de7"
+    },
+    "institutional_lab/renewal_sensitivity.py": {
+      "bytes": 3867,
+      "sha256": "6d6a2dd7732e2c6e34da70535ae12c5bc41fb7bffe20a69ac6f95484914e03fe"
+    },
+    "institutional_lab/reproductive_ecology.py": {
+      "bytes": 41818,
+      "sha256": "72008b33391d73241b9514e80a5218a727af027c495eebbc85d7b5604aeb3800"
+    },
+    "institutional_lab/reproductive_ecology_experiments.py": {
+      "bytes": 39674,
+      "sha256": "f8934d60bc68fbf63ce7f9e947fa8f681e2b98bae183cdb76991f771bfaa8231"
+    },
+    "institutional_lab/reproductive_value.py": {
+      "bytes": 3839,
+      "sha256": "005ac948155c06c52d7132ef52a592bbcf1cd7c2360edb8c854fea7b97044246"
+    },
+    "institutional_lab/resistance.py": {
+      "bytes": 42303,
+      "sha256": "09561b4414acd78d99647fa74d52c07ce06ede8b36226e6b0cd4a058a1253cfa"
+    },
+    "institutional_lab/resistance_experiments.py": {
+      "bytes": 45587,
+      "sha256": "bf7906e99b13577842fa356f3f895deb17efac0774ca8d0daffe519a63333137"
+    },
+    "institutional_lab/review_deadline.py": {
+      "bytes": 6593,
+      "sha256": "2c6a735ef8326fed6fa098e1167b97b44acbb34b973bdaa53a38c64d9e5e9d1b"
+    },
+    "institutional_lab/robust_exit_decision.py": {
+      "bytes": 1980,
+      "sha256": "ac1f8cc2eeed6c5589894c3fd71844b0330478bdbb4f21919427c4f91128eb1d"
+    },
+    "institutional_lab/ruler_preferences.py": {
+      "bytes": 7927,
+      "sha256": "798697e6b6a5d0dfa9760a675a8c6264628325deec2615dd7d367c4b7a42f8a5"
+    },
+    "institutional_lab/sampled_initial_cohort.py": {
+      "bytes": 6056,
+      "sha256": "afb48a4ae14b692947a4493def6ae99adfc06a3913ccd064e8e5f65bea3e4857"
+    },
+    "institutional_lab/sequential_labor_exit.py": {
+      "bytes": 2414,
+      "sha256": "8ca540f4d4681c9742d5e2ce6af2a6321423abc83ea2dfd434404c82e401c22e"
+    },
+    "institutional_lab/settled_audit_factorial.py": {
+      "bytes": 2555,
+      "sha256": "bcaf590c3c08d3c6f62657308d87a525663571cf5b6f0b88890d58ea8c182e60"
+    },
+    "institutional_lab/settled_diversion_exit.py": {
+      "bytes": 7417,
+      "sha256": "7511ffdf9260559075058b8b060337a755408b5eb4c9fa62d7dc00404dec7a76"
+    },
+    "institutional_lab/share_trend_forecast.py": {
+      "bytes": 1829,
+      "sha256": "6787b40a46fdb5ab0c8cb0e2b803875544dcf54c3268d4f9c0f663d93197a856"
+    },
+    "institutional_lab/shared_exit_game.py": {
+      "bytes": 5883,
+      "sha256": "52496e953fd05bf1a307163ce1033e58e270ccf27062c6d4cfe996307f3b91d9"
+    },
+    "institutional_lab/shared_exit_revision.py": {
+      "bytes": 6068,
+      "sha256": "3bdf2bc963ddaf9732680c4a63e21a9292099f7f497391e308218b5c729a9e80"
+    },
+    "institutional_lab/shared_exit_stock.py": {
+      "bytes": 4835,
+      "sha256": "61e03c97ffe59f6537bff69e399d4046f20a01f7dfa6c0cbba6ae3fca5336733"
+    },
+    "institutional_lab/social_genetics.py": {
+      "bytes": 42401,
+      "sha256": "223deaa90ad96c29b03d8f13ecd06f99a22e2da128c8ac85d3b8d9403ea11124"
+    },
+    "institutional_lab/social_genetics_experiments.py": {
+      "bytes": 36728,
+      "sha256": "13fe78247b75ab35b28368a038032f2736099d8d69f631e9bc37e4319cf945c2"
+    },
+    "institutional_lab/societies.py": {
+      "bytes": 19020,
+      "sha256": "e7cc27039ea9e138c7f40b745bec786f16e747f294026c1084b3b36e413166d2"
+    },
+    "institutional_lab/source_margin_cohort.py": {
+      "bytes": 3922,
+      "sha256": "2aa6ac162cba13371d165b089d95f39ea2a2eff6b684e41408751502c26312b8"
+    },
+    "institutional_lab/sponsored_admission_hold.py": {
+      "bytes": 5313,
+      "sha256": "f63e3a358f300dec37aba53fb71edb25bcc6f937f1d0e0577b8f99a22d586a48"
+    },
+    "institutional_lab/sponsored_boundary_admission.py": {
+      "bytes": 4198,
+      "sha256": "e73b1ab419e94246066a340787393f9a472a166c9e6b33ffb7ada8ae21eb3ba9"
+    },
+    "institutional_lab/stable_exit_admission.py": {
+      "bytes": 4766,
+      "sha256": "090ae4648be922424393347c0f25fbb1c10d331052ffa5d0181f6daf0073403a"
+    },
+    "institutional_lab/stable_exit_portfolio.py": {
+      "bytes": 4306,
+      "sha256": "3dff626b80af33227f88dc5b81958ee12e2aa08a7474ed4463b61ede9f1b3ff4"
+    },
+    "institutional_lab/state_gated_cohort.py": {
+      "bytes": 1269,
+      "sha256": "f8ed7a6eb6b3269c4207713f978abf79dff2cac9a7e8bad9640585c316624cc6"
+    },
+    "institutional_lab/stationary_duration_labor.py": {
+      "bytes": 7187,
+      "sha256": "373523de57b620c2ae2fdfb130c7f2f8567e3218426884f7840b105f65aaadd1"
+    },
+    "institutional_lab/stock_flow_identification.py": {
+      "bytes": 2441,
+      "sha256": "e9dfa603c3d5a07972d8a74bf328a97a8fb7c57ce4243b6fba60a8e5da14fd4f"
+    },
+    "institutional_lab/stopping_exit.py": {
+      "bytes": 3418,
+      "sha256": "685419fbb1dd354660237740e5e7a44de122725bd8bebd530cb578c42e250b71"
+    },
+    "institutional_lab/stopping_occupancy.py": {
+      "bytes": 3150,
+      "sha256": "3a26466eeaa03392e1deb21c017b4a9fafb0519d410420f0ecc222317cfe03e2"
+    },
+    "institutional_lab/strategic.py": {
+      "bytes": 38555,
+      "sha256": "9795d8a178a7729ef23e1f96cd0dea814404eb208259af392071a3f15a4d9309"
+    },
+    "institutional_lab/strategic_defense_bridge_game.py": {
+      "bytes": 2597,
+      "sha256": "f6e32b3585c723bcd421ab6b5f4f01d19ca7b7ef929a534cd02a9b7fdbaae1b0"
+    },
+    "institutional_lab/strategic_defense_game.py": {
+      "bytes": 7072,
+      "sha256": "18735cb8de423f76fe07c9ec8b42a43d355b6d07aee90df1c1dfc35fe814d248"
+    },
+    "institutional_lab/strategic_experiments.py": {
+      "bytes": 21724,
+      "sha256": "3cb80e78abfc955f79f742a544b4aa8dae94a6a59578c444cd666ddb85e9e530"
+    },
+    "institutional_lab/stress_experiments.py": {
+      "bytes": 25526,
+      "sha256": "373b8a879b2e41e409f5386d52ddaeb2944d03d755f0363b6c8405fbcb53da5e"
+    },
+    "institutional_lab/synchronous_labor_exit.py": {
+      "bytes": 2208,
+      "sha256": "481a9e75e2050c5ea63b68baba02ff1ee647963cd5e8c48dc81cacb6e81b4d1b"
+    },
+    "institutional_lab/tag_baseline.py": {
+      "bytes": 6132,
+      "sha256": "24dd06b2b1ebe6dd1faf88a19bff81ab68efb28537b61338c8e0384330536828"
+    },
+    "institutional_lab/tick_randomization.py": {
+      "bytes": 2527,
+      "sha256": "ac1724fc12fb8fff0c83b01c77e4669463d742aff56997888e489b153501a068"
+    },
+    "institutional_lab/turnover_identification.py": {
+      "bytes": 2948,
+      "sha256": "45a1a6eec1bb822a51d89472942f6786cc6e34a90af65914baaa16320eec027c"
+    },
+    "institutional_lab/viability_baselines.py": {
+      "bytes": 13233,
+      "sha256": "530191e4ba84a5cae56599c940aaa83ab73fdfd6b805977e8e25482dafc7dd1d"
+    },
+    "institutional_lab/viable_invasion_experiments.py": {
+      "bytes": 26658,
+      "sha256": "b6c273926606858ca3f338aa8c690bcbd0a3a49b3fcc6065facb4765182860b2"
+    },
+    "validation/regime_deprivation_robustness/assay.py": {
+      "bytes": 5042,
+      "sha256": "8471d81f24f56d4803ddc8b4f5757126730178b850dbdfcb72fef0a601de50d9"
+    },
+    "validation/regime_deprivation_transfer/assay.py": {
+      "bytes": 9098,
+      "sha256": "39a9f7e6508d036b03b4ec925ea1a505290ddb57d607310a23e6a2bb33da49a4"
+    },
+    "validation/regime_founder_deprivation/assay.py": {
+      "bytes": 6713,
+      "sha256": "7c897d83834fab6fad849da0d4ae4f4ce17a29472bd2137d0b57bc8896228c1b"
+    },
+    "validation/regime_meal_exposure/assay.py": {
+      "bytes": 6240,
+      "sha256": "b5f336d7b0236dc94d1ea25ebae85bd13391a97b7c4f87a3d4f250af294320be"
+    },
+    "validation/regime_placement_exit/assay.py": {
+      "bytes": 7799,
+      "sha256": "4e9187df1a81c286f6b269f7f128934251a469a09d9cb09b3b4c9ff95efddf4a"
+    },
+    "validation/regime_placement_exit/design.json": {
+      "bytes": 588,
+      "sha256": "34738fde4bdfeeb44d612392bca382600ce538edd51966411c25ca77ad988a5c"
+    }
+  },
+  "origin_contrast": "neo_monarchy minus comparator in exit-on minus exit-off founder harm rates",
+  "parent": "7c7955304c5f6c656549de2fb4dda7d2210ca2af",
+  "placement_weight_within_block": "1/6",
+  "placements": [
+    [
+      "neo_monarchy",
+      "resident_vote",
+      "hereditary"
+    ],
+    [
+      "neo_monarchy",
+      "hereditary",
+      "resident_vote"
+    ],
+    [
+      "resident_vote",
+      "neo_monarchy",
+      "hereditary"
+    ],
+    [
+      "resident_vote",
+      "hereditary",
+      "neo_monarchy"
+    ],
+    [
+      "hereditary",
+      "neo_monarchy",
+      "resident_vote"
+    ],
+    [
+      "hereditary",
+      "resident_vote",
+      "neo_monarchy"
+    ]
+  ],
+  "primary_death_weight_q": "1/2",
+  "prospective_execution": "not_run",
+  "roles": [
+    "neo_monarchy",
+    "resident_vote",
+    "hereditary"
+  ],
+  "schema": "institutional-lab/founder-deprivation-prospective-design/v1",
+  "secondary_death_weight_grid_q": [
+    "0",
+    "1/4",
+    "5/11",
+    "1/2",
+    "3/4",
+    "1"
+  ],
+  "seed_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "seed_prefix_utf8": "institutional-lab/founder-deprivation-prospective/v1:",
+  "seed_weight_within_ecology": "1/8",
+  "seeds": [
+    3899425298,
+    1975801966,
+    3740559324,
+    4127216189,
+    1459607026,
+    1756159417,
+    903429319,
+    1165728921
+  ],
+  "settings": {
+    "bond_maintenance_cost": 1,
+    "conflict_enabled": true,
+    "distribution_cash_limit": 8,
+    "founders_per_group": 10,
+    "group_capacity": 32,
+    "initial_food": 24,
+    "institutional_learning": 0.0,
+    "investment_endowment": 2,
+    "partnership_limit": 2,
+    "private_tax_per_adult": 1,
+    "reproductive_enabled": true,
+    "resistance_enabled": false,
+    "social_genetics_enabled": true
+  },
+  "status_order": [
+    "alive_without_streak",
+    "alive_with_streak",
+    "dead_without_streak",
+    "dead_with_streak"
+  ],
+  "ticks": 8
+}

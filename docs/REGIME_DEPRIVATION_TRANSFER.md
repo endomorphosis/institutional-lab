@@ -67,3 +67,6 @@ measure against suitable observations.
 
 Reproduce: `python3 -m validation.regime_deprivation_transfer.assay`.
 [Exact report](../validation/regime_deprivation_transfer/report.json).
+
+The [prospective replication protocol](REGIME_DEPRIVATION_PROSPECTIVE.md)
+fixes the fresh seed list and comparison rule before scoring another panel.

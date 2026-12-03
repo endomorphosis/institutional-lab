@@ -1,0 +1,159 @@
+{
+  "denominators": {
+    "founders_per_origin_both_ecologies": 960,
+    "founders_per_origin_per_ecology": 480,
+    "founders_per_origin_per_seed_ecology_block": 60
+  },
+  "design_sha256": "71dd938130fc2cb35509e26d466f6a956d2b7a5328e311e65c8c1e325444ad54",
+  "development_grid": {
+    "hereditary": {
+      "0": {
+        "rate": "1/32",
+        "sign": "positive"
+      },
+      "1": {
+        "rate": "-3/80",
+        "sign": "negative"
+      },
+      "1/2": {
+        "rate": "-1/320",
+        "sign": "negative"
+      },
+      "1/4": {
+        "rate": "9/640",
+        "sign": "positive"
+      },
+      "3/4": {
+        "rate": "-13/640",
+        "sign": "negative"
+      },
+      "5/11": {
+        "rate": "0",
+        "sign": "tie"
+      }
+    },
+    "resident_vote": {
+      "0": {
+        "rate": "-43/480",
+        "sign": "negative"
+      },
+      "1": {
+        "rate": "-3/40",
+        "sign": "negative"
+      },
+      "1/2": {
+        "rate": "-79/960",
+        "sign": "negative"
+      },
+      "1/4": {
+        "rate": "-11/128",
+        "sign": "negative"
+      },
+      "3/4": {
+        "rate": "-151/1920",
+        "sign": "negative"
+      },
+      "5/11": {
+        "rate": "-73/880",
+        "sign": "negative"
+      }
+    }
+  },
+  "development_reports": {
+    "validation/regime_deprivation_transfer/report.json": {
+      "bytes": 102915,
+      "sha256": "c3b42c36bd91864768789703bcad4831fb692bcbb99d58db97ecb11693956d0c"
+    },
+    "validation/regime_founder_deprivation/report.json": {
+      "bytes": 21973,
+      "sha256": "d3ba606b7774e8b199c8c1aea6a1aa9aeaad5214446920a93e78305e0232b533"
+    }
+  },
+  "environments": [
+    "abundant",
+    "constrained"
+  ],
+  "exit_enabled": [
+    false,
+    true
+  ],
+  "founders_per_pair_per_origin": 10,
+  "future_paired_cells": 96,
+  "future_worlds": 192,
+  "implementation_reference_file_count": 211,
+  "placements": [
+    [
+      "neo_monarchy",
+      "resident_vote",
+      "hereditary"
+    ],
+    [
+      "neo_monarchy",
+      "hereditary",
+      "resident_vote"
+    ],
+    [
+      "resident_vote",
+      "neo_monarchy",
+      "hereditary"
+    ],
+    [
+      "resident_vote",
+      "hereditary",
+      "neo_monarchy"
+    ],
+    [
+      "hereditary",
+      "neo_monarchy",
+      "resident_vote"
+    ],
+    [
+      "hereditary",
+      "resident_vote",
+      "neo_monarchy"
+    ]
+  ],
+  "primary_death_weight_q": "1/2",
+  "primary_rule": {
+    "negative": "direction_supported",
+    "positive": "direction_contradicted",
+    "tie": "inconclusive"
+  },
+  "prospective_execution": "not_run",
+  "receipt_limit": "The reducer checks coverage and internal consistency, not authenticity of simulated execution.",
+  "result_schema": "institutional-lab/founder-deprivation-prospective-matrices/v1",
+  "schema": "institutional-lab/founder-deprivation-prospective-preflight/v1",
+  "seeds": [
+    3899425298,
+    1975801966,
+    3740559324,
+    4127216189,
+    1459607026,
+    1756159417,
+    903429319,
+    1165728921
+  ],
+  "settings": {
+    "bond_maintenance_cost": 1,
+    "conflict_enabled": true,
+    "distribution_cash_limit": 8,
+    "founders_per_group": 10,
+    "group_capacity": 32,
+    "initial_food": 24,
+    "institutional_learning": 0.0,
+    "investment_endowment": 2,
+    "partnership_limit": 2,
+    "private_tax_per_adult": 1,
+    "reproductive_enabled": true,
+    "resistance_enabled": false,
+    "social_genetics_enabled": true
+  },
+  "source_parent": "7c7955304c5f6c656549de2fb4dda7d2210ca2af",
+  "status_order_off_rows_and_on_columns": [
+    "alive_without_streak",
+    "alive_with_streak",
+    "dead_without_streak",
+    "dead_with_streak"
+  ],
+  "ticks": 8
+}

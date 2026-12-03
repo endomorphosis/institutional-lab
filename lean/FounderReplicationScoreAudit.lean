@@ -1,0 +1,6 @@
+import FounderReplicationScore
+
+#print axioms FounderReplicationScore.half_weight_sign
+#print axioms FounderReplicationScore.paired_contrast_identity
+#print axioms FounderReplicationScore.pooled_nonpositive
+#print axioms FounderReplicationScore.pooled_strict_of_no_reversal
