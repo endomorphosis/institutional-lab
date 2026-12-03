@@ -67,6 +67,8 @@ Before substantive empirical estimation:
 
 For a separate source-pinned historical benchmark, see the [Archigos 4.1 effective-leader spell clocks](../docs/ARCHIGOS_SPELL_CLOCKS.md). Regenerating that report uses pandas; the generic analyzer remains standard-library-only.
 
+For an agency-to-intermediary ledger and downstream payment sensitivity, see the [EPA IRA bank-custody benchmark](../docs/GAO_BANK_CUSTODY.md).
+
 ## Added observed demographic check (v0.11)
 
 `v11/README.md` describes retained official CDC/NCHS aggregate fertility and

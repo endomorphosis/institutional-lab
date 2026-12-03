@@ -1,0 +1,5 @@
+import BankPassThrough
+
+#print axioms BankPassThrough.possible_half_iff
+#print axioms BankPassThrough.guaranteed_half_iff
+#print axioms BankPassThrough.booked_counts_do_not_identify_half
