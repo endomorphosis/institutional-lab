@@ -96,3 +96,7 @@ benchmark checks their bytes and uses Poppler `pdftotext` to replay the
 python3 -m empirical.ca_recall_gates.benchmark /path/to/source-directory
 python3 -m unittest discover -s empirical/tests -p test_ca_recall_gates.py
 ```
+
+The [Oregon follow-up](OREGON_RECALL_SUCCESSOR_STAGES.md) adds a filing
+that did not reach circulation and a municipal removal with separate
+evidence of successor selection and service.

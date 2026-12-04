@@ -1,0 +1,5 @@
+import RecallSuccessorStages
+
+#print axioms RecallSuccessorStages.threshold_iff
+#print axioms RecallSuccessorStages.majority_under_every_completion
+#print axioms RecallSuccessorStages.installation_window

@@ -1,0 +1,89 @@
+{
+  "schema": "institutional-lab/oregon-recall-normalized-observations/v1",
+  "sources": {
+    "state_petition": {
+      "url": "https://sos.oregon.gov/elections/pages/initiatives-referendums-referrals.aspx",
+      "locator": "2026 Recall Petitions, R-2026-01, Jan. 14 and Apr. 16 entries",
+      "facts": {
+        "record": "R-2026-01",
+        "office": "Governor of Oregon",
+        "subject": "Tina Kotek",
+        "prospective_filing": "2026-01-14",
+        "signature_submission_deadline": "2026-04-14",
+        "official_closure": "2026-04-16",
+        "circulation_approved": false,
+        "published_min_valid_signatures": 292933,
+        "verified_signature_count": null,
+        "recall_vote_held": false
+      }
+    },
+    "state_vote_basis_certified_abstract": {
+      "url": "https://records.sos.state.or.us/ORSOSCMSearch/Search/DocumentStream.ashx?uri=13735454#page=4",
+      "locator": "November 8, 2022 General Election Abstract of Votes, Governor TOTAL row, physical page 4",
+      "raw_pdf": {"filename": "or-2022-abstract.pdf", "bytes": 462872, "sha256": "8d04f156cc9df40109a0275ee76271fb383d7bf0d88726b5661f54985523667f"},
+      "facts": {
+        "election_year": 2022,
+        "column_totals": {"Tina Kotek": 917074, "Donice Noelle Smith": 8051, "R Leon Noble": 6867, "Betsy Johnson": 168431, "Christine Drazan": 850347, "miscellaneous": 2113}
+      }
+    },
+    "state_vote_basis_blue_book": {
+      "url": "https://sos.oregon.gov/blue-book/government/pages/history-introduction.aspx",
+      "locator": "2022 General Election gubernatorial votes",
+      "facts": {"governor_votes": 1952833, "election_year": 2022}
+    },
+    "state_threshold_rate": {
+      "url": "https://sos.oregon.gov/elections/get-involved/pages/recall.aspx",
+      "locator": "Required valid signatures",
+      "facts": {"rate": "3/20"}
+    },
+    "city_recall_canvass": {
+      "url": "https://www.co.marion.or.us/CO/elections/Results/Documents/20240618/Official%20Cumulative%20Results-7-15-2024%2008-54-10%20AM.pdf",
+      "locator": "Official Cumulative Results, pages 1–2; report dated July 15, 2024",
+      "raw_pdf": {"filename": "gervais-june.pdf", "bytes": 229501, "sha256": "f0e2cd09d9d6e65d2c1ec902023f0cd63fccf58db349a277bc50c0342899d898"},
+      "facts": {
+        "election_date": "2024-06-18",
+        "registered_voters": 1453,
+        "returned_ballots": 446,
+        "contests": [
+          {"name": "Andrea Gilland", "office": "mayor", "yes": 272, "no": 169, "cast": 441, "undervotes": 5, "overvotes": 0, "unresolved_writeins": 0},
+          {"name": "John Harvey", "office": "city_councilor", "yes": 279, "no": 166, "cast": 445, "undervotes": 1, "overvotes": 0, "unresolved_writeins": 0},
+          {"name": "Michael Gregory", "office": "city_councilor", "yes": 271, "no": 171, "cast": 442, "undervotes": 4, "overvotes": 0, "unresolved_writeins": 0},
+          {"name": "Rob Ladd", "office": "city_councilor", "yes": 280, "no": 164, "cast": 444, "undervotes": 2, "overvotes": 0, "unresolved_writeins": 0}
+        ]
+      }
+    },
+    "city_vacancy_notice": {
+      "url": "https://www.gervaisoregon.org/media/956",
+      "locator": "Appointment of City Councilor Positions Vacated, charter excerpts and application process",
+      "facts": {
+        "record_type": "vacancy_process_notice",
+        "describes_majority_appointment_by_remaining_council_members": true,
+        "ties_application_opening_to_certification": true,
+        "names_a_selected_appointee": false
+      }
+    },
+    "city_mayor_election": {
+      "url": "https://www.co.marion.or.us/CO/elections/Results/Documents/20241105/Cumulative%20Results-12-2-2024%2007-23-18%20PM.pdf",
+      "locator": "Official Cumulative Results, physical/printed page 17, Gervais Mayor",
+      "raw_pdf": {"filename": "gervais-nov.pdf", "bytes": 453849, "sha256": "7929f2685a564400ba058e827ff036acb009026f661f9e0fd614fb25e318c40d"},
+      "facts": {
+        "election_date": "2024-11-05",
+        "registered_voters": 1476,
+        "returned_ballots": 909,
+        "cast": 805,
+        "undervotes": 104,
+        "overvotes": 0,
+        "choices": {"Brian Wagner": 417, "Robert Ladd": 223, "Tilda O Flores": 154, "miscellaneous_writeins": 11}
+      }
+    },
+    "city_mayor_minutes": {
+      "url": "https://www.gervaisoregon.org/media/1731#page=1",
+      "locator": "April 3, 2025 Gervais City Council meeting minutes, attendance and Pledge",
+      "facts": {
+        "meeting_date": "2025-04-03",
+        "mayor_named": "Brian Wagner",
+        "documented_action": "present and led the Pledge of Allegiance"
+      }
+    }
+  }
+}
