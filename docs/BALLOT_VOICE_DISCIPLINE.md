@@ -102,3 +102,7 @@ From the repository root:
 The [paired-roster follow-up](PAIRED_BALLOT_OPTION.md) holds the counted
 roster fixed across counterfactuals and tests what changes if the incumbent
 knows the resulting recall consequences before choosing.
+
+The [California recall benchmark](CALIFORNIA_RECALL_GATES.md) separately
+replays petition qualification and a later certified no-removal vote.
+It does not calibrate ballot choice or the effect of a recall threat.
