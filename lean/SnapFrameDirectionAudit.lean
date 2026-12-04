@@ -1,0 +1,6 @@
+import SnapFrameDirection
+
+#print axioms SnapFrameDirection.difference_bounds
+#print axioms SnapFrameDirection.robust_decline_iff
+#print axioms SnapFrameDirection.robust_increase_iff
+#print axioms SnapFrameDirection.opposed_frames
