@@ -1,0 +1,303 @@
+{
+  "action_order_both_players": [
+    "stand_down",
+    "support_order",
+    "support_capture"
+  ],
+  "archived_tick_4_not_a_mixed_replay": {
+    "archived_selected_operation_debit": 3,
+    "available_joint_profile_count": 3,
+    "recorded_pure_equilibria": 1,
+    "selected_outcome": "lawful",
+    "tick": 4
+  },
+  "case": "no_pure",
+  "frozen_rounds_verified": [
+    {
+      "archived_continuation": "unplayed_no_pure_solution",
+      "archived_selected_operation_debit": 0,
+      "tick": 1
+    },
+    {
+      "archived_continuation": "unplayed_no_pure_solution",
+      "archived_selected_operation_debit": 0,
+      "tick": 2
+    },
+    {
+      "archived_continuation": "unplayed_no_pure_solution",
+      "archived_selected_operation_debit": 0,
+      "tick": 3
+    }
+  ],
+  "independent_mixed_family": {
+    "all_action_regret_checks_at_endpoints_and_midpoint": [
+      {
+        "all_pure_action_expected_payoffs": [
+          [
+            "-3",
+            "-7",
+            "-3"
+          ],
+          [
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        "column_capture_mass_z": "0",
+        "column_probabilities": [
+          "1/4",
+          "3/4",
+          "0"
+        ],
+        "expected_actor_payoffs": [
+          "-3",
+          "0"
+        ],
+        "expected_synthetic_operation_debit": "69/20",
+        "product_weighted_administrative_outcome_probabilities": {
+          "capture": "0",
+          "incumbent": "11/20",
+          "lawful": "9/20"
+        },
+        "row_probabilities": [
+          "3/5",
+          "0",
+          "2/5"
+        ],
+        "unilateral_regret": [
+          "0",
+          "0"
+        ]
+      },
+      {
+        "all_pure_action_expected_payoffs": [
+          [
+            "-11/4",
+            "-13/2",
+            "-11/4"
+          ],
+          [
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        "column_capture_mass_z": "1/8",
+        "column_probabilities": [
+          "1/8",
+          "3/4",
+          "1/8"
+        ],
+        "expected_actor_payoffs": [
+          "-11/4",
+          "0"
+        ],
+        "expected_synthetic_operation_debit": "153/40",
+        "product_weighted_administrative_outcome_probabilities": {
+          "capture": "1/8",
+          "incumbent": "17/40",
+          "lawful": "9/20"
+        },
+        "row_probabilities": [
+          "3/5",
+          "0",
+          "2/5"
+        ],
+        "unilateral_regret": [
+          "0",
+          "0"
+        ]
+      },
+      {
+        "all_pure_action_expected_payoffs": [
+          [
+            "-5/2",
+            "-6",
+            "-5/2"
+          ],
+          [
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        "column_capture_mass_z": "1/4",
+        "column_probabilities": [
+          "0",
+          "3/4",
+          "1/4"
+        ],
+        "expected_actor_payoffs": [
+          "-5/2",
+          "0"
+        ],
+        "expected_synthetic_operation_debit": "21/5",
+        "product_weighted_administrative_outcome_probabilities": {
+          "capture": "1/4",
+          "incumbent": "3/10",
+          "lawful": "9/20"
+        },
+        "row_probabilities": [
+          "3/5",
+          "0",
+          "2/5"
+        ],
+        "unilateral_regret": [
+          "0",
+          "0"
+        ]
+      }
+    ],
+    "column_capture_mass_z_interval": [
+      "0",
+      "1/4"
+    ],
+    "column_order_mass_q": "3/4",
+    "column_order_minus_either_alternative_affine_in_row_stand_mass_p": [
+      "-3",
+      "5"
+    ],
+    "column_probabilities_affine_in_z_constant_then_slope": [
+      [
+        "1/4",
+        -1
+      ],
+      [
+        "3/4",
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "column_stand_and_capture_payoffs_equal_only_asserted_on_undominated_rows": true,
+    "exhaustiveness_argument": "Strict row dominance removes row order. Below the column indifference point p, column order has zero mass, but then row stand must have probability one. Above the point, column order must have probability one, but then row stand must have probability zero. Thus p equals its interior root. Both remaining row actions then have positive mass, forcing the interior q root. Column stand and capture share the residual mass in any nonnegative split; equal player payoffs do not merge their outcomes.",
+    "expected_synthetic_operation_debit_affine_in_z_constant_then_slope": [
+      "69/20",
+      3
+    ],
+    "outcome_probabilities_affine_in_z_constant_then_slope": {
+      "capture": [
+        0,
+        1
+      ],
+      "incumbent": [
+        "11/20",
+        -1
+      ],
+      "lawful": [
+        "9/20",
+        0
+      ]
+    },
+    "row_probabilities_fixed": [
+      "3/5",
+      "0",
+      "2/5"
+    ],
+    "row_stand_mass_p": "3/5",
+    "row_stand_minus_capture_affine_in_column_order_mass_q": [
+      "3",
+      "-4"
+    ],
+    "row_stand_minus_strictly_dominated_order_by_column": [
+      "7",
+      "3",
+      "5"
+    ]
+  },
+  "schema": "institutional-lab/archived-coalition-mixed-witness-v1",
+  "scope": [
+    "Static, synthetic normal-form diagnostic on archived administrative choices. No world runs, replay of unplayed choices, observed mixed selection, calibrated frequencies, policy recommendation, or real-world use.",
+    "The independent product distribution is a hypothetical mixed Nash family at one fixed decision table. The model archive did not select it; no cross-tick independence or continuation path is asserted.",
+    "The first three archived rows remain unplayed and have zero selected-operation debit. Expected synthetic debit from a hypothetical mixed family is not actual spending, financing, or a later balance.",
+    "Equal alternative column payoffs on two rows do not imply equal administrative outcomes. No full-game, joint-deviation, evolutionary, or regime result is inferred."
+  ],
+  "shared_full_terminal_table_unplayed_ticks_1_to_3": [
+    [
+      {
+        "actor_payoffs": [
+          "0",
+          "0"
+        ],
+        "administrative_controller_label": "incumbent",
+        "synthetic_operation_debit": "0"
+      },
+      {
+        "actor_payoffs": [
+          "-4",
+          "2"
+        ],
+        "administrative_controller_label": "lawful",
+        "synthetic_operation_debit": "3"
+      },
+      {
+        "actor_payoffs": [
+          "2",
+          "0"
+        ],
+        "administrative_controller_label": "capture",
+        "synthetic_operation_debit": "3"
+      }
+    ],
+    [
+      {
+        "actor_payoffs": [
+          "-7",
+          "5"
+        ],
+        "administrative_controller_label": "lawful",
+        "synthetic_operation_debit": "3"
+      },
+      {
+        "actor_payoffs": [
+          "-7",
+          "2"
+        ],
+        "administrative_controller_label": "lawful",
+        "synthetic_operation_debit": "6"
+      },
+      {
+        "actor_payoffs": [
+          "-3",
+          "-3"
+        ],
+        "administrative_controller_label": "incumbent",
+        "synthetic_operation_debit": "6"
+      }
+    ],
+    [
+      {
+        "actor_payoffs": [
+          "-3",
+          "0"
+        ],
+        "administrative_controller_label": "incumbent",
+        "synthetic_operation_debit": "3"
+      },
+      {
+        "actor_payoffs": [
+          "-3",
+          "-3"
+        ],
+        "administrative_controller_label": "incumbent",
+        "synthetic_operation_debit": "6"
+      },
+      {
+        "actor_payoffs": [
+          "-1",
+          "0"
+        ],
+        "administrative_controller_label": "capture",
+        "synthetic_operation_debit": "6"
+      }
+    ]
+  ],
+  "source_archive": {
+    "bytes": 295326,
+    "path": "validation/v26_coalition/integrated_trajectories.json",
+    "sha256": "f9a0ce730e4e083e5176805b8144210130413b0a573662443a8f0e8ce57f6f53"
+  }
+}

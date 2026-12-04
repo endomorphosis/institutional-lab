@@ -1,0 +1,5 @@
+import CoalitionMixedFamily
+
+#print axioms CoalitionMixedFamily.removed_row_strictly_dominated
+#print axioms CoalitionMixedFamily.best_responses_iff
+#print axioms CoalitionMixedFamily.lawful_mass

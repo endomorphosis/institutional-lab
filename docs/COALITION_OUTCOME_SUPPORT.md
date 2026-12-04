@@ -31,3 +31,8 @@ python3 -m unittest discover -s tests -p test_coalition_outcome_support.py -v
 ```
 
 Pinned trace SHA-256: `f9a0ce730e4e083e5176805b8144210130413b0a573662443a8f0e8ce57f6f53`.
+
+The [separate mixed-strategy diagnostic](COALITION_MIXED_WITNESS.md)
+keeps those three empty-pure rounds unplayed in the archive and
+characterizes an exact mixed Nash family for their common payoff table.
+It is not a new trajectory or an empirical replacement rate.
