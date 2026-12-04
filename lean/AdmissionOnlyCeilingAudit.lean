@@ -1,0 +1,6 @@
+import AdmissionOnlyCeiling
+
+#print axioms AdmissionOnlyCeiling.fits_iff_both
+#print axioms AdmissionOnlyCeiling.policy_at_physical_is_neutral
+#print axioms AdmissionOnlyCeiling.widening_only_capacity_predicate
+#print axioms AdmissionOnlyCeiling.over_policy_cannot_add_household
