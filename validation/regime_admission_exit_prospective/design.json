@@ -1,0 +1,180 @@
+{
+  "admission_policy_ceilings": [
+    32,
+    36
+  ],
+  "checked_reference_seeds": {
+    "validation/regime_capacity_exit_prospective/design.json": [
+      2016796655,
+      3989543499,
+      917851552,
+      2608293601
+    ],
+    "validation/regime_deprivation_prospective/design.json": [
+      3899425298,
+      1975801966,
+      3740559324,
+      4127216189,
+      1459607026,
+      1756159417,
+      903429319,
+      1165728921
+    ],
+    "validation/regime_placement_exit/design.json": [
+      880,
+      881,
+      882,
+      883
+    ],
+    "validation/regime_queue_executive_replication/report.json": [
+      2802415254,
+      3505892969,
+      1139087093,
+      3216774569,
+      3527012072,
+      828307814,
+      2187356909,
+      1354412616
+    ]
+  },
+  "environments": [
+    "abundant",
+    "constrained"
+  ],
+  "exit_enabled": [
+    false,
+    true
+  ],
+  "fixed_settings": {
+    "bond_maintenance_cost": 1,
+    "conflict_enabled": false,
+    "distribution_cash_limit": 8,
+    "founders_per_group": 10,
+    "initial_food": 24,
+    "institutional_learning": 0.0,
+    "investment_endowment": 2,
+    "partnership_limit": 2,
+    "private_tax_per_adult": 1,
+    "reproductive_enabled": true,
+    "resistance_enabled": false,
+    "social_genetics_enabled": true
+  },
+  "founders_per_opening_origin": 10,
+  "measurements": {
+    "capacity_rejection_reason_map": {
+      "admission:capacity": "physical_capacity_rejected_requests",
+      "admission:policy_capacity": "policy_capacity_rejected_requests"
+    },
+    "primary": "founder_meal_units",
+    "secondary": [
+      "founder_survivors",
+      "distinct_founder_movers"
+    ],
+    "world_movement": [
+      "household_commits",
+      "person_crossings",
+      "transport_food_units",
+      "physical_capacity_rejected_requests",
+      "policy_capacity_rejected_requests"
+    ]
+  },
+  "opening_projection": {
+    "omit_config_fields": [
+      "exit_enabled"
+    ],
+    "omit_each_site_fields": [
+      "regime",
+      "initial_regime"
+    ],
+    "omit_top_level_fields": [
+      "configured_admission_ceiling"
+    ],
+    "retain_physical_group_capacity": 36,
+    "serialization": "UTF-8 of Python JSON with sorted keys, default spaces, ASCII escapes, no trailing newline or nonfinite values"
+  },
+  "parent": "428b8f0ce1693c892271c08831f13f8c76012159",
+  "physical_group_capacity": 36,
+  "pinned_prior_protocol_and_runtime": {
+    "institutional_lab/migration_admission_ceiling.py": {
+      "bytes": 2993,
+      "sha256": "e72592ee98263645a935d459c87f6cdf9805fbc670c865e1c0a201e9ec117f54"
+    },
+    "validation/regime_capacity_exit_prospective/design.json": {
+      "bytes": 38777,
+      "sha256": "03c11b568f947df5763c2819a8d2f97f4e3b75455fb1348c79f6fa35b52febcf"
+    },
+    "validation/regime_capacity_exit_prospective/execute.py": {
+      "bytes": 16186,
+      "sha256": "f882e2e9457e7e9242344ba499207fe5dbfc736a36a2ad02bd2bea6e34a377e5"
+    },
+    "validation/regime_capacity_exit_prospective/protocol.py": {
+      "bytes": 16433,
+      "sha256": "9d800b5b654172485769129781359843554be755df8f2da03d0bebd21ec0938b"
+    }
+  },
+  "placements": [
+    [
+      "neo_monarchy",
+      "resident_vote",
+      "hereditary"
+    ],
+    [
+      "neo_monarchy",
+      "hereditary",
+      "resident_vote"
+    ],
+    [
+      "resident_vote",
+      "neo_monarchy",
+      "hereditary"
+    ],
+    [
+      "resident_vote",
+      "hereditary",
+      "neo_monarchy"
+    ],
+    [
+      "hereditary",
+      "neo_monarchy",
+      "resident_vote"
+    ],
+    [
+      "hereditary",
+      "resident_vote",
+      "neo_monarchy"
+    ]
+  ],
+  "primary": {
+    "definition": "For each comparator, ([Neo\u2212comparator at exit on]\u2212[Neo\u2212comparator at exit off])@36 minus the corresponding contrast @32. Each equal-weight ecology/seed block contains all six placements; equivalents pair a same-site Neo/comparator swap while holding the third regime site fixed.",
+    "denominator": "opening founder, summed over eight ticks, not person-time nor survivors",
+    "direction": "Positive increases the Neo-relative meal response to enabling exit; negative decreases it; zero ties exactly. No direction posited.",
+    "metric": "founder_meal_units"
+  },
+  "requirements": {
+    "check_exit_off_capacity_pairs": true,
+    "execute_once": true,
+    "independent_runner_review_before_execution": true,
+    "no_new_worlds_before_design_publication": true,
+    "retain_opening_and_tick_receipts": true
+  },
+  "roles": [
+    "neo_monarchy",
+    "resident_vote",
+    "hereditary"
+  ],
+  "schema": "institutional-lab/admission-only-exit-design/v1",
+  "seed_indices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "seed_prefix_utf8": "institutional-lab/admission-only-exit/v1:",
+  "seeds": [
+    2026277680,
+    1863523760,
+    2512114712,
+    3398000488
+  ],
+  "ticks": 8
+}

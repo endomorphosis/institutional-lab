@@ -1,0 +1,38 @@
+{
+  "admission_policy_ceilings": [
+    32,
+    36
+  ],
+  "design_sha256": "1ab33ae30fb16ced173b4679357732e799631d23e73e34dbe5abe322b2d57a97",
+  "exit_enabled": [
+    false,
+    true
+  ],
+  "founders_per_origin_per_world": 10,
+  "key_fields": [
+    "environment",
+    "seed",
+    "placement",
+    "admission_policy_ceiling",
+    "exit_enabled"
+  ],
+  "key_plan_sha256": "e17e7a3aac46ca6c4d5dec790e0766a35b6b9ea54207f7c59e4700a4755a7d67",
+  "parent": "428b8f0ce1693c892271c08831f13f8c76012159",
+  "physical_group_capacity": 36,
+  "planned_blocks": 8,
+  "planned_worlds": 192,
+  "schema": "institutional-lab/admission-only-exit-preflight/v1",
+  "seeds": [
+    2026277680,
+    1863523760,
+    2512114712,
+    3398000488
+  ],
+  "separate_rejections": {
+    "admission:capacity": "physical_capacity_rejected_requests",
+    "admission:policy_capacity": "policy_capacity_rejected_requests"
+  },
+  "status": "protocol_frozen_no_worlds_run",
+  "ticks": 8,
+  "worlds_per_block": 24
+}

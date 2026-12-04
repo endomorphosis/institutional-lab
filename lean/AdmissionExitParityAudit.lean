@@ -1,0 +1,4 @@
+import AdmissionExitParity
+
+#print axioms AdmissionExitParity.matched_off_reduces_to_on
+#print axioms AdmissionExitParity.two_capacity_reasons_disjoint
