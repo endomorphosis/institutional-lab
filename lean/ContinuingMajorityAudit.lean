@@ -1,0 +1,6 @@
+import ContinuingMajority
+
+#print axioms ContinuingMajority.strict_majority_iff
+#print axioms ContinuingMajority.moving_threshold
+#print axioms ContinuingMajority.gap_accounting
+#print axioms ContinuingMajority.fixed_shortfall_iff
