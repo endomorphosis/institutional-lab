@@ -99,3 +99,7 @@ a refinement proof. It is a controlled mechanism test inside the existing model.
 now separates the seat intervention from explicit exogenous treasury and private
 buffer endowments, with source accounting and actual within-phase substitutions.
 It retains the same limits on baseline-conditioned rather than persistent effects.
+
+The [prospective shared-capacity protocol](REGIME_CAPACITY_EXIT_PROSPECTIVE.md)
+instead plans to vary the persistent cap across all ticks, crossed with
+exit on/off. It is a different intervention and has not yet been run.

@@ -1,0 +1,5 @@
+import SharedCapacityExit
+
+#print axioms SharedCapacityExit.same_contrast_by_capacity
+#print axioms SharedCapacityExit.common_arm_effect_cancels
+#print axioms SharedCapacityExit.comparator_contrast_via_role_gaps

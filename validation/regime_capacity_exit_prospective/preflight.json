@@ -1,0 +1,164 @@
+{
+  "checked_reference_seeds": {
+    "validation/regime_deprivation_prospective/design.json": [
+      3899425298,
+      1975801966,
+      3740559324,
+      4127216189,
+      1459607026,
+      1756159417,
+      903429319,
+      1165728921
+    ],
+    "validation/regime_placement_exit/design.json": [
+      880,
+      881,
+      882,
+      883
+    ],
+    "validation/regime_queue_executive_replication/report.json": [
+      2802415254,
+      3505892969,
+      1139087093,
+      3216774569,
+      3527012072,
+      828307814,
+      2187356909,
+      1354412616
+    ]
+  },
+  "design_sha256": "03c11b568f947df5763c2819a8d2f97f4e3b75455fb1348c79f6fa35b52febcf",
+  "environments": [
+    "abundant",
+    "constrained"
+  ],
+  "exact_key_plan_sha256": "d91450adc32c0c32ffa345266ce47b8b89f552272e672f37efc14056871e8910",
+  "exit_enabled": [
+    false,
+    true
+  ],
+  "fixed_settings": {
+    "bond_maintenance_cost": 1,
+    "conflict_enabled": false,
+    "distribution_cash_limit": 8,
+    "founders_per_group": 10,
+    "initial_food": 24,
+    "institutional_learning": 0.0,
+    "investment_endowment": 2,
+    "partnership_limit": 2,
+    "private_tax_per_adult": 1,
+    "reproductive_enabled": true,
+    "resistance_enabled": false,
+    "social_genetics_enabled": true
+  },
+  "founders_per_opening_origin_per_world": 10,
+  "future_result_contract": {
+    "cell_digest_fields": [
+      "opening_sha256",
+      "native_trace_sha256",
+      "closing_rng_sha256"
+    ],
+    "cell_fields": [
+      "environment",
+      "seed",
+      "placement",
+      "group_capacity",
+      "exit_enabled",
+      "opening_sha256",
+      "opening_founders",
+      "native_trace_sha256",
+      "closing_rng_sha256",
+      "origins",
+      "world_movement"
+    ],
+    "envelope_fields": [
+      "schema",
+      "design_sha256",
+      "cells"
+    ],
+    "opening_founders": "30 ordered [native_pid, opening_site] rows; ten per site",
+    "origins_fields_by_site": [
+      "site",
+      "founders",
+      "founder_meal_units",
+      "founder_survivors",
+      "distinct_founder_movers"
+    ],
+    "schema": "institutional-lab/shared-capacity-exit-cells/v1",
+    "world_movement_fields": [
+      "household_commits",
+      "person_crossings",
+      "transport_food_units",
+      "capacity_rejected_requests"
+    ]
+  },
+  "group_capacities": [
+    32,
+    36
+  ],
+  "parent": "4d73ccef8b3cad710f0b5aa8041ca845eed3ab3f",
+  "placements": [
+    [
+      "neo_monarchy",
+      "resident_vote",
+      "hereditary"
+    ],
+    [
+      "neo_monarchy",
+      "hereditary",
+      "resident_vote"
+    ],
+    [
+      "resident_vote",
+      "neo_monarchy",
+      "hereditary"
+    ],
+    [
+      "resident_vote",
+      "hereditary",
+      "neo_monarchy"
+    ],
+    [
+      "hereditary",
+      "neo_monarchy",
+      "resident_vote"
+    ],
+    [
+      "hereditary",
+      "resident_vote",
+      "neo_monarchy"
+    ]
+  ],
+  "planned_blocks": 8,
+  "planned_worlds": 192,
+  "primary": {
+    "definition": "For each comparator, ([Neo\u2212comparator at exit on]\u2212[Neo\u2212comparator at exit off])@36 minus the corresponding contrast @32. Each equal-weight ecology/seed block contains all six placements; equivalents pair a same-site Neo/comparator swap while holding the third regime site fixed.",
+    "denominator": "opening founder, summed over eight ticks, not person-time nor survivors",
+    "direction": "Positive increases the Neo-relative meal response to enabling exit; negative decreases it; zero ties exactly. No direction posited.",
+    "metric": "founder_meal_units"
+  },
+  "runtime_reference_file_count": 208,
+  "schema": "institutional-lab/shared-capacity-exit-preflight/v1",
+  "scope": [
+    "Persistent capacity 32 versus 36 changes all uses of group_capacity, including admissions, births and recruitment; cannot isolate admission alone.",
+    "No overlap with the three pinned prior seed lists or within the design, not a broader claim about all past simulations.",
+    "Do not drop cells, runs, or founders by outcome; no seed, measurement or weight tuning.",
+    "Identical openings within a block do not synchronize within-run realized shocks after policies diverge. Result receipts do not themselves authenticate engine execution."
+  ],
+  "seeds": [
+    2016796655,
+    3989543499,
+    917851552,
+    2608293601
+  ],
+  "status": "protocol_frozen_no_worlds_run",
+  "ticks": 8,
+  "world_key_order": [
+    "environment",
+    "seed",
+    "placement",
+    "group_capacity",
+    "exit_enabled"
+  ],
+  "worlds_per_ecology_seed_block": 24
+}
