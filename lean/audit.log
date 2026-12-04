@@ -1469,3 +1469,8 @@
 'AppealFixedHorizon.count_order' depends on axioms: [propext]
 'AppealFixedHorizon.cumulative_reversal' depends on axioms: [propext]
 'AppealFixedHorizon.reversal_le_closed' depends on axioms: [propext]
+'FounderSeedLeverage.partition_total' depends on axioms: [propext, Quot.sound]
+'FounderSeedLeverage.retained_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FounderSeedLeverage.retained_minimum_attained' depends on axioms: [propext, Quot.sound]
+'FounderSeedLeverage.positive_denominator_preserves_sign' depends on axioms: [propext, Quot.sound]
+'FounderSeedLeverage.deletion_reversal' depends on axioms: [propext, Classical.choice, Quot.sound]

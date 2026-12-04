@@ -90,3 +90,7 @@ death and streak status. It leaves this frozen analysis unchanged.
 The [post-hoc streak timing audit](REGIME_FOUNDER_STREAK_TIMING.md)
 keeps the original eight-tick endpoint and checks how a separate
 first-streak comparison changes across earlier scheduled cutoffs.
+
+The [whole-seed leverage audit](REGIME_FOUNDER_SEED_LEVERAGE.md) removes
+whole matched blocks post hoc to test how few seed omissions can reverse
+each pooled contrast. The frozen panel and decision are unchanged.

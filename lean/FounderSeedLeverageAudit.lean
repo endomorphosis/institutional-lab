@@ -1,0 +1,7 @@
+import FounderSeedLeverage
+
+#print axioms FounderSeedLeverage.partition_total
+#print axioms FounderSeedLeverage.retained_bounds
+#print axioms FounderSeedLeverage.retained_minimum_attained
+#print axioms FounderSeedLeverage.positive_denominator_preserves_sign
+#print axioms FounderSeedLeverage.deletion_reversal
