@@ -79,3 +79,6 @@ Exact aggregate results and forecasts are in the [receipt](../empirical/archigos
 
 The [fit-versus-routing audit](ARCHIGOS_RETURN_ROUTING.md) crosses the
 two definitions to isolate each contribution to the five-year reversal.
+
+The [shrinkage check](ARCHIGOS_RETURN_SHRINKAGE.md) asks whether partially
+applying the five-year return split improves on entry-only forecasting.

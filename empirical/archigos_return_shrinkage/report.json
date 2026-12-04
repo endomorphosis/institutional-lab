@@ -1,0 +1,127 @@
+{
+  "common_strict_lower_gain_across_all": null,
+  "common_strict_lower_gain_by_window": {
+    "held_out": {
+      "upper": "88041575201207849732/95816079045306354691",
+      "upper_included": false
+    },
+    "right_edge": null
+  },
+  "endpoint": "inclusive fifth anniversary, five-coordinate Brier gain versus entry-only",
+  "evaluation": {
+    "held_out": {
+      "counter": {
+        "best_lower_gain_weight_in_hindsight": "6546179430737040186092/10791983248143090315363",
+        "curvature_magnitude": "1199109249793676701707/310930090677219006017024",
+        "full_split_gain_bounds": [
+          "2300375613330990056821/2798370816094971054153216",
+          "2300375613330990056821/2798370816094971054153216"
+        ],
+        "half_split_gain_bounds": [
+          "15392734474805070429005/11193483264379884216612864",
+          "15392734474805070429005/11193483264379884216612864"
+        ],
+        "lower_slope": "140831247113147/30101378680916928",
+        "n": 944,
+        "strict_lower_gain": {
+          "upper": "1",
+          "upper_included": true
+        },
+        "strict_upper_gain": {
+          "upper": "1",
+          "upper_included": true
+        },
+        "unresolved": 0,
+        "upper_slope": "140831247113147/30101378680916928"
+      },
+      "dated": {
+        "best_lower_gain_weight_in_hindsight": "44020787600603924866/95816079045306354691",
+        "curvature_magnitude": "95816079045306354691/18246715494736094110080",
+        "full_split_gain_bounds": [
+          "-7774503844098504959/18246715494736094110080",
+          "-7774503844098504959/18246715494736094110080"
+        ],
+        "half_split_gain_bounds": [
+          "26755690452369781591/24328953992981458813440",
+          "26755690452369781591/24328953992981458813440"
+        ],
+        "lower_slope": "340923991268753/70656880681588320",
+        "n": 944,
+        "strict_lower_gain": {
+          "upper": "88041575201207849732/95816079045306354691",
+          "upper_included": false
+        },
+        "strict_upper_gain": {
+          "upper": "88041575201207849732/95816079045306354691",
+          "upper_included": false
+        },
+        "unresolved": 0,
+        "upper_slope": "340923991268753/70656880681588320"
+      }
+    },
+    "right_edge": {
+      "counter": {
+        "best_lower_gain_weight_in_hindsight": "0",
+        "curvature_magnitude": "46906046166603322043/19440616464963832786648",
+        "full_split_gain_bounds": [
+          "-4727567940849461519641/174965548184674495079832",
+          "383621442903669443017/15905958925879499552712"
+        ],
+        "half_split_gain_bounds": [
+          "-9032981466199493140895/699862192738697980319328",
+          "8861826159380157644761/699862192738697980319328"
+        ],
+        "lower_slope": "-26490613965458029/1076538819540716532",
+        "n": 196,
+        "strict_lower_gain": null,
+        "strict_upper_gain": {
+          "upper": "1",
+          "upper_included": true
+        },
+        "unresolved": 97,
+        "upper_slope": "28561524232675349/1076538819540716532"
+      },
+      "dated": {
+        "best_lower_gain_weight_in_hindsight": "0",
+        "curvature_magnitude": "4600655628554589337/1463492616859886482800",
+        "full_split_gain_bounds": [
+          "-47483367301141175417/1463492616859886482800",
+          "271877389407661540681/10244448318019205379600"
+        ],
+        "half_split_gain_bounds": [
+          "-10040675441525306833/650441163048838436800",
+          "63995485357245022969/4553088141341869057600"
+        ],
+        "lower_slope": "-8302750823366/283354621377435",
+        "n": 196,
+        "strict_lower_gain": null,
+        "strict_upper_gain": {
+          "upper": "1",
+          "upper_included": true
+        },
+        "unresolved": 97,
+        "upper_slope": "824249102264837/27768752894988630"
+      }
+    }
+  },
+  "schema": "institutional-lab/archigos-return-shrinkage/v1",
+  "scope": "conditional archive completions and hindsight sensitivity, not selected out-of-sample weights",
+  "source_sha256": "3e3b4092a7ac5a7e78cd86df6e6287c69027bf6fe60c9396adf136a39b1943ad",
+  "source_url": "https://rochester.edu/college/faculty/hgoemans/Archigos_4.1_stata14.dta",
+  "training_spells": 652,
+  "weight_intervals": "open at zero; null if no positive weight qualifies",
+  "windows": {
+    "held_out": [
+      1980,
+      2009
+    ],
+    "right_edge": [
+      2010,
+      2015
+    ],
+    "training": [
+      1950,
+      1974
+    ]
+  }
+}

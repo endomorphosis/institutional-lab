@@ -1,0 +1,5 @@
+import ReturnShrinkageSupport
+
+#print axioms ReturnShrinkageSupport.gain_order_iff_slope_order
+#print axioms ReturnShrinkageSupport.nonpositive_lower_slope_no_strict_guarantee
+#print axioms ReturnShrinkageSupport.positive_gain_iff
