@@ -1,0 +1,5 @@
+import TwoChannelRevenueLoss
+
+#print axioms TwoChannelRevenueLoss.difference_of_losses
+#print axioms TwoChannelRevenueLoss.option_two_more_exposed_iff
+#print axioms TwoChannelRevenueLoss.box_envelope

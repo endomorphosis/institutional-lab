@@ -1,0 +1,30 @@
+{
+  "schema": "institutional-lab/oregon-health-finance-static/v1",
+  "pdfs": {
+    "memo": {
+      "filename": "health-memo.pdf",
+      "url": "https://www.oregon.gov/uhpgb/Documents/reports/2026-UHPGB-legislature-report/Resources/Expenditure-revenue-technical-memo.pdf",
+      "sha256": "6f6bfda9d666c8e85e78ed25024761cf93662ddf50f8a58e54bdce0b10fa10b3",
+      "bytes": 1040427,
+      "physical_pages": [33, 34, 35, 36, 37]
+    },
+    "report": {
+      "filename": "health-report.pdf",
+      "url": "https://www.oregon.gov/uhpgb/Documents/reports/2026-UHPGB-legislature-report/2026-report.pdf",
+      "sha256": "e69fce4b2ea34e786d5399cf4bed1dc14be5693b04a1981696639347519a5144",
+      "bytes": 1324720,
+      "physical_pages": [40, 41]
+    }
+  },
+  "memo_basis": "static backcast using 2022 data, memo Part 4E; not the 2032 LRO projections",
+  "columns": ["option", "hhcc_total_musd", "ept_total_musd", "combined_total_musd", "top1_hhcc_per_mille", "top1_ept_per_mille", "top1_combined_per_mille"],
+  "memo_rows": [
+    [1, 10631, 8873, 19504, 307, 83, 205],
+    [2, 8167, 11341, 19508, 339, 83, 190],
+    [3, 8171, 11341, 19512, 253, 83, 154],
+    [4, 8170, 11341, 19511, 399, 83, 215],
+    [5, 8170, 11341, 19511, 356, 83, 197]
+  ],
+  "report_r7_top1_hhcc_per_mille": [307, 339, 253, 399, 356],
+  "report_r8_top1_combined_per_mille": [205, 190, 154, 215, 197]
+}
