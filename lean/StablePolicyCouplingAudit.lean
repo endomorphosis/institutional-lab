@@ -1,0 +1,5 @@
+import StablePolicyCoupling
+
+#print axioms StablePolicyCoupling.shared_strict
+#print axioms StablePolicyCoupling.common_offset
+#print axioms StablePolicyCoupling.equal_marginal_sum

@@ -85,3 +85,6 @@ python3 -m unittest discover -s tests -p test_stable_exit_portfolio.py
 
 The [ownership alignment assay](OWNERSHIP_ALIGNMENT.md) holds routing
 and receipts fixed and instead varies which disclosed stakes link to them.
+
+The [paired-policy coupling audit](STABLE_EXIT_POLICY_COUPLING.md)
+allows stable exits in both arms and holds the selection rule fixed.
