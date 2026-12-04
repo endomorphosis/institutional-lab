@@ -1,0 +1,588 @@
+{
+  "known_counts_wave": "2023-2024",
+  "rate_wave": "2022-2023",
+  "schema": "institutional-lab/irs-county-boundary-rate-transfer/v1",
+  "scope": "Conditional prediction of reported year-two AGI in nominal USD thousands, given observed later matched-filing-unit counts. No mobility count or tax forecast.",
+  "source_sha256": "0fa14cff99e925bcbbc93cdec41847fabe67f151bcfb199d7c8cd61f3b0377fc",
+  "subsets": [
+    {
+      "cross_subset_net_error_kusd": "-447413518335045481/4526597035688",
+      "members": [
+        "41051"
+      ],
+      "scopes": {
+        "fixed_exterior_only": {
+          "lowest_absolute_net_error": [
+            "county_direction"
+          ],
+          "lowest_gross_total_error": [
+            "county_direction"
+          ],
+          "methods": {
+            "county_direction": {
+              "absolute_net_error_kusd": "9063907407387/266684407",
+              "gross_prediction_kusd": {
+                "incoming": "17518868737/11639",
+                "outgoing": "43086387792/22913"
+              },
+              "gross_total_absolute_error_kusd": "9063907407387/266684407",
+              "net_prediction_kusd": "-100072628140207/266684407",
+              "signed_net_error_kusd": "-9063907407387/266684407",
+              "strict_wrong_net_sign": false
+            },
+            "direction": {
+              "absolute_net_error_kusd": "199649340802226/2314992709",
+              "gross_prediction_kusd": {
+                "incoming": "78767843278/47869",
+                "outgoing": "91910354088/48361"
+              },
+              "gross_total_absolute_error_kusd": "316365056060024/2314992709",
+              "net_prediction_kusd": "-590365071071114/2314992709",
+              "signed_net_error_kusd": "199649340802226/2314992709",
+              "strict_wrong_net_sign": false
+            }
+          },
+          "observed_gross_kusd": {
+            "incoming": 1534037,
+            "outgoing": 1875297
+          },
+          "observed_net_kusd": -341260
+        },
+        "own_boundary": {
+          "lowest_absolute_net_error": [
+            "direction"
+          ],
+          "lowest_gross_total_error": [
+            "county_direction"
+          ],
+          "methods": {
+            "county_direction": {
+              "absolute_net_error_kusd": "160346865222993731012342023/1207172846190412117016",
+              "gross_prediction_kusd": {
+                "incoming": "93040163162641658/48724357339",
+                "outgoing": "65117558507497125/24775551944"
+              },
+              "gross_total_absolute_error_kusd": "160346865222993731012342023/1207172846190412117016",
+              "net_prediction_kusd": "-867689794448265710977867223/1207172846190412117016",
+              "signed_net_error_kusd": "-160346865222993731012342023/1207172846190412117016",
+              "strict_wrong_net_sign": false
+            },
+            "direction": {
+              "absolute_net_error_kusd": "132026918601248628226556541/10479039134198732798792",
+              "gross_prediction_kusd": {
+                "incoming": "410771989491280469/200394042569",
+                "outgoing": "138489038023816557/52292168968"
+              },
+              "gross_total_absolute_error_kusd": "1659228733335459515404244557/10479039134198732798792",
+              "net_prediction_kusd": "-6272219899284996111678728941/10479039134198732798792",
+              "signed_net_error_kusd": "-132026918601248628226556541/10479039134198732798792",
+              "strict_wrong_net_sign": false
+            }
+          },
+          "observed_gross_kusd": {
+            "incoming": 1976952,
+            "outgoing": 2562902
+          },
+          "observed_net_kusd": -585950
+        }
+      }
+    },
+    {
+      "cross_subset_net_error_kusd": "352509826065/4853432",
+      "members": [
+        "41067"
+      ],
+      "scopes": {
+        "fixed_exterior_only": {
+          "lowest_absolute_net_error": [
+            "county_direction"
+          ],
+          "lowest_gross_total_error": [
+            "county_direction"
+          ],
+          "methods": {
+            "county_direction": {
+              "absolute_net_error_kusd": "70298788957/745415",
+              "gross_prediction_kusd": {
+                "incoming": "13758675425/13553",
+                "outgoing": "71706051/55"
+              },
+              "gross_total_absolute_error_kusd": "70298788957/745415",
+              "net_prediction_kusd": "-215104960828/745415",
+              "signed_net_error_kusd": "70298788957/745415",
+              "strict_wrong_net_sign": false
+            },
+            "direction": {
+              "absolute_net_error_kusd": "306027564223082/2314992709",
+              "gross_prediction_kusd": {
+                "incoming": "47085115825/47869",
+                "outgoing": "59692448466/48361"
+              },
+              "gross_total_absolute_error_kusd": "392777804969330/2314992709",
+              "net_prediction_kusd": "-580334529206129/2314992709",
+              "signed_net_error_kusd": "306027564223082/2314992709",
+              "strict_wrong_net_sign": false
+            }
+          },
+          "observed_gross_kusd": {
+            "incoming": 1002361,
+            "outgoing": 1385240
+          },
+          "observed_net_kusd": -382879
+        },
+        "own_boundary": {
+          "lowest_absolute_net_error": [
+            "county_direction"
+          ],
+          "lowest_gross_total_error": [
+            "county_direction"
+          ],
+          "methods": {
+            "county_direction": {
+              "absolute_net_error_kusd": "603956503881392399/3617821014280",
+              "gross_prediction_kusd": {
+                "incoming": "141360708411637/91401432",
+                "outgoing": "617670713827/356235"
+              },
+              "gross_total_absolute_error_kusd": "603956503881392399/3617821014280",
+              "net_prediction_kusd": "-677595087470054841/3617821014280",
+              "signed_net_error_kusd": "603956503881392399/3617821014280",
+              "strict_wrong_net_sign": false
+            },
+            "direction": {
+              "absolute_net_error_kusd": "2301341650273694477509/11235659693627288",
+              "gross_prediction_kusd": {
+                "incoming": "489098333837201/322828536",
+                "outgoing": "521362281193582/313234197"
+              },
+              "gross_total_absolute_error_kusd": "2301341650273694477509/11235659693627288",
+              "net_prediction_kusd": "-1678699789978980632595/11235659693627288",
+              "signed_net_error_kusd": "2301341650273694477509/11235659693627288",
+              "strict_wrong_net_sign": false
+            }
+          },
+          "observed_gross_kusd": {
+            "incoming": 1472570,
+            "outgoing": 1826803
+          },
+          "observed_net_kusd": -354233
+        }
+      }
+    },
+    {
+      "cross_subset_net_error_kusd": "97779926837/3730636",
+      "members": [
+        "53011"
+      ],
+      "scopes": {
+        "fixed_exterior_only": {
+          "lowest_absolute_net_error": [
+            "county_direction"
+          ],
+          "lowest_gross_total_error": [
+            "county_direction"
+          ],
+          "methods": {
+            "county_direction": {
+              "absolute_net_error_kusd": "338854611055/19901514",
+              "gross_prediction_kusd": {
+                "incoming": "10247522757/11038",
+                "outgoing": "1612125860/1803"
+              },
+              "gross_total_absolute_error_kusd": "1390178880685/19901514",
+              "net_prediction_kusd": "681638288191/19901514",
+              "signed_net_error_kusd": "338854611055/19901514",
+              "strict_wrong_net_sign": false
+            },
+            "direction": {
+              "absolute_net_error_kusd": "342712889941598/2314992709",
+              "gross_prediction_kusd": {
+                "incoming": "38968625453/47869",
+                "outgoing": "45695568135/48361"
+              },
+              "gross_total_absolute_error_kusd": "342712889941598/2314992709",
+              "net_prediction_kusd": "-302839455521782/2314992709",
+              "signed_net_error_kusd": "-342712889941598/2314992709",
+              "strict_wrong_net_sign": true
+            }
+          },
+          "observed_gross_kusd": {
+            "incoming": 954799,
+            "outgoing": 937575
+          },
+          "observed_net_kusd": 17224
+        },
+        "own_boundary": {
+          "lowest_absolute_net_error": [
+            "county_direction"
+          ],
+          "lowest_gross_total_error": [
+            "county_direction"
+          ],
+          "methods": {
+            "county_direction": {
+              "absolute_net_error_kusd": "1605055896816656099/37122652291452",
+              "gross_prediction_kusd": {
+                "incoming": "21203977802387/15927834",
+                "outgoing": "14749674748609/13984068"
+              },
+              "gross_total_absolute_error_kusd": "1009890036678219997/12374217430484",
+              "net_prediction_kusd": "10264582751539081235/37122652291452",
+              "signed_net_error_kusd": "1605055896816656099/37122652291452",
+              "strict_wrong_net_sign": false
+            },
+            "direction": {
+              "absolute_net_error_kusd": "1052177227165954964895/8636395139932924",
+              "gross_prediction_kusd": {
+                "incoming": "84059767582397/69074967",
+                "outgoing": "1243976744523869/1125263748"
+              },
+              "gross_total_absolute_error_kusd": "3761514769647783992915/25909185419798772",
+              "net_prediction_kusd": "962417394335918350737/8636395139932924",
+              "signed_net_error_kusd": "-1052177227165954964895/8636395139932924",
+              "strict_wrong_net_sign": false
+            }
+          },
+          "observed_gross_kusd": {
+            "incoming": 1350441,
+            "outgoing": 1117173
+          },
+          "observed_net_kusd": 233268
+        }
+      }
+    },
+    {
+      "cross_subset_net_error_kusd": "-97779926837/3730636",
+      "members": [
+        "41051",
+        "41067"
+      ],
+      "scopes": {
+        "fixed_exterior_only": {
+          "lowest_absolute_net_error": [
+            "county_direction"
+          ],
+          "lowest_gross_total_error": [
+            "county_direction"
+          ],
+          "methods": {
+            "county_direction": {
+              "absolute_net_error_kusd": "1090110755067119354/18071868840355",
+              "gross_prediction_kusd": {
+                "incoming": "397570451264136/157743367",
+                "outgoing": "364795643193/114565"
+              },
+              "gross_total_absolute_error_kusd": "1669697222793120254/18071868840355",
+              "net_prediction_kusd": "-11996434275118709991/18071868840355",
+              "signed_net_error_kusd": "1090110755067119354/18071868840355",
+              "strict_wrong_net_sign": false
+            },
+            "direction": {
+              "absolute_net_error_kusd": "505676905025308/2314992709",
+              "gross_prediction_kusd": {
+                "incoming": "125852959103/47869",
+                "outgoing": "151602802554/48361"
+              },
+              "gross_total_absolute_error_kusd": "505676905025308/2314992709",
+              "net_prediction_kusd": "-1170699600277243/2314992709",
+              "signed_net_error_kusd": "505676905025308/2314992709",
+              "strict_wrong_net_sign": false
+            }
+          },
+          "observed_gross_kusd": {
+            "incoming": 2536398,
+            "outgoing": 3260537
+          },
+          "observed_net_kusd": -724139
+        },
+        "own_boundary": {
+          "lowest_absolute_net_error": [
+            "county_direction"
+          ],
+          "lowest_gross_total_error": [
+            "county_direction"
+          ],
+          "methods": {
+            "county_direction": {
+              "absolute_net_error_kusd": "2299740413822805945222009/67419564483106615780",
+              "gross_prediction_kusd": {
+                "incoming": "9840179733984024431/3670372663356",
+                "outgoing": "593001034878929/165317295"
+              },
+              "gross_total_absolute_error_kusd": "21065562031253905929877877/202258693449319847340",
+              "net_prediction_kusd": "-61086987980597821398665731/67419564483106615780",
+              "signed_net_error_kusd": "2299740413822805945222009/67419564483106615780",
+              "strict_wrong_net_sign": false
+            },
+            "direction": {
+              "absolute_net_error_kusd": "1660136648541786504455/8636395139932924",
+              "gross_prediction_kusd": {
+                "incoming": "3107240240235185/1113815892",
+                "outgoing": "246876903150764/69784923"
+              },
+              "gross_total_absolute_error_kusd": "1660136648541786504455/8636395139932924",
+              "net_prediction_kusd": "-6459655243305769780637/8636395139932924",
+              "signed_net_error_kusd": "1660136648541786504455/8636395139932924",
+              "strict_wrong_net_sign": false
+            }
+          },
+          "observed_gross_kusd": {
+            "incoming": 2715996,
+            "outgoing": 3656179
+          },
+          "observed_net_kusd": -940183
+        }
+      }
+    },
+    {
+      "cross_subset_net_error_kusd": "-352509826065/4853432",
+      "members": [
+        "41051",
+        "53011"
+      ],
+      "scopes": {
+        "fixed_exterior_only": {
+          "lowest_absolute_net_error": [
+            "county_direction"
+          ],
+          "lowest_gross_total_error": [
+            "direction"
+          ],
+          "methods": {
+            "county_direction": {
+              "absolute_net_error_kusd": "90018239154397764533/5307423459492198",
+              "gross_prediction_kusd": {
+                "incoming": "312644190487729/128471282",
+                "outgoing": "114623397019156/41312139"
+              },
+              "gross_total_absolute_error_kusd": "496594397359973953861/5307423459492198",
+              "net_prediction_kusd": "-1809814507274411635661/5307423459492198",
+              "signed_net_error_kusd": "-90018239154397764533/5307423459492198",
+              "strict_wrong_net_sign": false
+            },
+            "direction": {
+              "absolute_net_error_kusd": "143063549139372/2314992709",
+              "gross_prediction_kusd": {
+                "incoming": "117736468731/47869",
+                "outgoing": "137605922223/48361"
+              },
+              "gross_total_absolute_error_kusd": "143063549139372/2314992709",
+              "net_prediction_kusd": "-893204526592896/2314992709",
+              "signed_net_error_kusd": "-143063549139372/2314992709",
+              "strict_wrong_net_sign": false
+            }
+          },
+          "observed_gross_kusd": {
+            "incoming": 2488836,
+            "outgoing": 2812872
+          },
+          "observed_net_kusd": -324036
+        },
+        "own_boundary": {
+          "lowest_absolute_net_error": [
+            "county_direction"
+          ],
+          "lowest_gross_total_error": [
+            "county_direction"
+          ],
+          "methods": {
+            "county_direction": {
+              "absolute_net_error_kusd": "1153908161527251170658734063/12879609427925068761768",
+              "gross_prediction_kusd": {
+                "incoming": "2382918865166507333/832108493514",
+                "outgoing": "307025853114293765/92869688472"
+              },
+              "gross_total_absolute_error_kusd": "1153908161527251170658734063/12879609427925068761768",
+              "net_prediction_kusd": "-5696314573786720271696595839/12879609427925068761768",
+              "signed_net_error_kusd": "-1153908161527251170658734063/12879609427925068761768",
+              "strict_wrong_net_sign": false
+            },
+            "direction": {
+              "absolute_net_error_kusd": "1510406884617933684789/11235659693627288",
+              "gross_prediction_kusd": {
+                "incoming": "895942682890387/310047513",
+                "outgoing": "1101333916633181/326146584"
+              },
+              "gross_total_absolute_error_kusd": "1510406884617933684789/11235659693627288",
+              "net_prediction_kusd": "-5473021816685792871205/11235659693627288",
+              "signed_net_error_kusd": "-1510406884617933684789/11235659693627288",
+              "strict_wrong_net_sign": false
+            }
+          },
+          "observed_gross_kusd": {
+            "incoming": 2930399,
+            "outgoing": 3283081
+          },
+          "observed_net_kusd": -352682
+        }
+      }
+    },
+    {
+      "cross_subset_net_error_kusd": "447413518335045481/4526597035688",
+      "members": [
+        "41067",
+        "53011"
+      ],
+      "scopes": {
+        "fixed_exterior_only": {
+          "lowest_absolute_net_error": [
+            "direction"
+          ],
+          "lowest_gross_total_error": [
+            "county_direction"
+          ],
+          "methods": {
+            "county_direction": {
+              "absolute_net_error_kusd": "1651639642510343723/14834887058310",
+              "gross_prediction_kusd": {
+                "incoming": "290752935266771/149598014",
+                "outgoing": "217952932253/99165"
+              },
+              "gross_total_absolute_error_kusd": "2055105101135650493/14834887058310",
+              "net_prediction_kusd": "-3772810984795999327/14834887058310",
+              "signed_net_error_kusd": "1651639642510343723/14834887058310",
+              "strict_wrong_net_sign": false
+            },
+            "direction": {
+              "absolute_net_error_kusd": "36685325718516/2314992709",
+              "gross_prediction_kusd": {
+                "incoming": "86053741278/47869",
+                "outgoing": "105388016601/48361"
+              },
+              "gross_total_absolute_error_kusd": "701646971083648/2314992709",
+              "net_prediction_kusd": "-883173984727911/2314992709",
+              "signed_net_error_kusd": "-36685325718516/2314992709",
+              "strict_wrong_net_sign": false
+            }
+          },
+          "observed_gross_kusd": {
+            "incoming": 1957160,
+            "outgoing": 2322815
+          },
+          "observed_net_kusd": -365655
+        },
+        "own_boundary": {
+          "lowest_absolute_net_error": [
+            "direction"
+          ],
+          "lowest_gross_total_error": [
+            "county_direction"
+          ],
+          "methods": {
+            "county_direction": {
+              "absolute_net_error_kusd": "7056818061336810016010963391767/33575777891456160203483640",
+              "gross_prediction_kusd": {
+                "incoming": "217680592030190218855/80879268681016",
+                "outgoing": "1080269511395670088/415134538665"
+              },
+              "gross_total_absolute_error_kusd": "7056818061336810016010963391767/33575777891456160203483640",
+              "net_prediction_kusd": "2995324088696815596996564879167/33575777891456160203483640",
+              "signed_net_error_kusd": "7056818061336810016010963391767/33575777891456160203483640",
+              "strict_wrong_net_sign": true
+            },
+            "direction": {
+              "absolute_net_error_kusd": "869699346202984833403999021/10479039134198732798792",
+              "gross_prediction_kusd": {
+                "incoming": "131758493486349441/51760175272",
+                "outgoing": "523044837923053080/202453702661"
+              },
+              "gross_total_absolute_error_kusd": "2948901491027817953483121779/10479039134198732798792",
+              "net_prediction_kusd": "-397897622665364879601875259/10479039134198732798792",
+              "signed_net_error_kusd": "869699346202984833403999021/10479039134198732798792",
+              "strict_wrong_net_sign": false
+            }
+          },
+          "observed_gross_kusd": {
+            "incoming": 2644765,
+            "outgoing": 2765730
+          },
+          "observed_net_kusd": -120965
+        }
+      }
+    },
+    {
+      "cross_subset_net_error_kusd": "0",
+      "members": [
+        "41051",
+        "41067",
+        "53011"
+      ],
+      "scopes": {
+        "fixed_exterior_only": {
+          "lowest_absolute_net_error": [
+            "direction"
+          ],
+          "lowest_gross_total_error": [
+            "county_direction"
+          ],
+          "methods": {
+            "county_direction": {
+              "absolute_net_error_kusd": "27818590540454314176426481/359657550732488797470",
+              "gross_prediction_kusd": {
+                "incoming": "6004861384151835987/1741171284946",
+                "outgoing": "842419743827879/206560695"
+              },
+              "gross_total_absolute_error_kusd": "58352633051549244696707731/359657550732488797470",
+              "net_prediction_kusd": "-226428726935603004087078569/359657550732488797470",
+              "signed_net_error_kusd": "27818590540454314176426481/359657550732488797470",
+              "strict_wrong_net_sign": false
+            },
+            "direction": {
+              "absolute_net_error_kusd": "162964015083710/2314992709",
+              "gross_prediction_kusd": {
+                "incoming": "164821584556/47869",
+                "outgoing": "197298370689/48361"
+              },
+              "gross_total_absolute_error_kusd": "385281915023624/2314992709",
+              "net_prediction_kusd": "-1473539055799025/2314992709",
+              "signed_net_error_kusd": "162964015083710/2314992709",
+              "strict_wrong_net_sign": false
+            }
+          },
+          "observed_gross_kusd": {
+            "incoming": 3491197,
+            "outgoing": 4198112
+          },
+          "observed_net_kusd": -706915
+        },
+        "own_boundary": {
+          "lowest_absolute_net_error": [
+            "direction"
+          ],
+          "lowest_gross_total_error": [
+            "county_direction"
+          ],
+          "methods": {
+            "county_direction": {
+              "absolute_net_error_kusd": "27818590540454314176426481/359657550732488797470",
+              "gross_prediction_kusd": {
+                "incoming": "6004861384151835987/1741171284946",
+                "outgoing": "842419743827879/206560695"
+              },
+              "gross_total_absolute_error_kusd": "58352633051549244696707731/359657550732488797470",
+              "net_prediction_kusd": "-226428726935603004087078569/359657550732488797470",
+              "signed_net_error_kusd": "27818590540454314176426481/359657550732488797470",
+              "strict_wrong_net_sign": false
+            },
+            "direction": {
+              "absolute_net_error_kusd": "162964015083710/2314992709",
+              "gross_prediction_kusd": {
+                "incoming": "164821584556/47869",
+                "outgoing": "197298370689/48361"
+              },
+              "gross_total_absolute_error_kusd": "385281915023624/2314992709",
+              "net_prediction_kusd": "-1473539055799025/2314992709",
+              "signed_net_error_kusd": "162964015083710/2314992709",
+              "strict_wrong_net_sign": false
+            }
+          },
+          "observed_gross_kusd": {
+            "incoming": 3491197,
+            "outgoing": 4198112
+          },
+          "observed_net_kusd": -706915
+        }
+      }
+    }
+  ]
+}

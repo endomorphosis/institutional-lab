@@ -1,0 +1,5 @@
+import BoundaryRateTransfer
+
+#print axioms BoundaryRateTransfer.transferred_net_error
+#print axioms BoundaryRateTransfer.lower_residual_closer_iff
+#print axioms BoundaryRateTransfer.equal_error_iff

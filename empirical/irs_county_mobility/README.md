@@ -349,3 +349,7 @@ For the same panel and four source CSVs, the
 keeps mover counts and reported income separate and compares prior-wave
 income rates conditional on observed later volumes. It does not change
 the original N1 benchmark or its holdout.
+
+The [boundary rate-transfer check](../../docs/IRS_COUNTY_BOUNDARY_RATE_TRANSFER.md)
+extends that conditional comparison to every nonempty subset and shows
+why gross and net errors need separate validation at a specified boundary.
