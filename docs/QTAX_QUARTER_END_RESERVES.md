@@ -99,3 +99,8 @@ the study offline if Census revises those URLs.
 The [capped clearing exercise](QTAX_CAPPED_CLEARING.md) retains these
 collections and same-window obligations, but replaces unrestricted
 pooling with explicit limits on where cash can arrive each quarter.
+
+The [opening reserve placement exercise](QTAX_RESERVE_PLACEMENT.md) keeps
+accounts separate and compares targeted reserves with dues-proportional
+placement. It tests whether an aggregate total still suffices when the
+opening allocation is restricted.
