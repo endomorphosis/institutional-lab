@@ -1,0 +1,6 @@
+import EcologyMixModeration
+
+#print axioms EcologyMixModeration.vote_meal_threshold
+#print axioms EcologyMixModeration.hereditary_meal_threshold
+#print axioms EcologyMixModeration.vote_survival_nonnegative_only_at_endpoint
+#print axioms EcologyMixModeration.negative_endpoints_stay_negative

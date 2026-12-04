@@ -86,3 +86,6 @@ retains a founder roster per block, eight tick snapshots per arm, a
 restricted ordered movement journal with commits and exact capacity
 rejections, and the native migration outflow increments. Full opening
 state and RNG state are not embedded. The scorer selects no new worlds.
+
+For how these fixed-panel conclusions depend on the relative ecology
+weights, see [the common-mixture sensitivity check](REGIME_CAPACITY_EXIT_ECOLOGY_MIX.md).

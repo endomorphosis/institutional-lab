@@ -1,0 +1,246 @@
+{
+  "moderation_by_endpoint_and_comparator": {
+    "hereditary/distinct_founder_movers": [
+      "1/40",
+      "1/80"
+    ],
+    "hereditary/founder_meal_units": [
+      "-13/240",
+      "1/15"
+    ],
+    "hereditary/founder_survivors": [
+      "-1/48",
+      "1/240"
+    ],
+    "resident_vote/distinct_founder_movers": [
+      "1/60",
+      "1/120"
+    ],
+    "resident_vote/founder_meal_units": [
+      "-1/20",
+      "1/48"
+    ],
+    "resident_vote/founder_survivors": [
+      "-1/30",
+      "0"
+    ]
+  },
+  "pair_order": [
+    "abundant",
+    "constrained"
+  ],
+  "primary_neo_exit_on_wide_minus_narrow": [
+    "-1/240",
+    "-23/120"
+  ],
+  "primary_relative_exit_effect_per_cap": {
+    "hereditary": {
+      "32": [
+        "-1/30",
+        "-41/240"
+      ],
+      "36": [
+        "-7/80",
+        "-5/48"
+      ]
+    },
+    "resident_vote": {
+      "32": [
+        "71/80",
+        "11/24"
+      ],
+      "36": [
+        "67/80",
+        "23/48"
+      ]
+    }
+  },
+  "regions": [
+    {
+      "all_strictly_positive": false,
+      "all_weakly_nonnegative": false,
+      "bounds": [
+        "0",
+        "0"
+      ],
+      "kind": "point",
+      "negative": [
+        "resident_vote/founder_meal_units",
+        "resident_vote/founder_survivors",
+        "hereditary/founder_meal_units",
+        "hereditary/founder_survivors"
+      ],
+      "positive": [
+        "resident_vote/distinct_founder_movers",
+        "hereditary/distinct_founder_movers"
+      ],
+      "zero": []
+    },
+    {
+      "all_strictly_positive": false,
+      "all_weakly_nonnegative": false,
+      "bounds": [
+        "0",
+        "13/29"
+      ],
+      "kind": "open_interval",
+      "negative": [
+        "resident_vote/founder_meal_units",
+        "resident_vote/founder_survivors",
+        "hereditary/founder_meal_units",
+        "hereditary/founder_survivors"
+      ],
+      "positive": [
+        "resident_vote/distinct_founder_movers",
+        "hereditary/distinct_founder_movers"
+      ],
+      "zero": []
+    },
+    {
+      "all_strictly_positive": false,
+      "all_weakly_nonnegative": false,
+      "bounds": [
+        "13/29",
+        "13/29"
+      ],
+      "kind": "point",
+      "negative": [
+        "resident_vote/founder_meal_units",
+        "resident_vote/founder_survivors",
+        "hereditary/founder_survivors"
+      ],
+      "positive": [
+        "resident_vote/distinct_founder_movers",
+        "hereditary/distinct_founder_movers"
+      ],
+      "zero": [
+        "hereditary/founder_meal_units"
+      ]
+    },
+    {
+      "all_strictly_positive": false,
+      "all_weakly_nonnegative": false,
+      "bounds": [
+        "13/29",
+        "12/17"
+      ],
+      "kind": "open_interval",
+      "negative": [
+        "resident_vote/founder_meal_units",
+        "resident_vote/founder_survivors",
+        "hereditary/founder_survivors"
+      ],
+      "positive": [
+        "resident_vote/distinct_founder_movers",
+        "hereditary/founder_meal_units",
+        "hereditary/distinct_founder_movers"
+      ],
+      "zero": []
+    },
+    {
+      "all_strictly_positive": false,
+      "all_weakly_nonnegative": false,
+      "bounds": [
+        "12/17",
+        "12/17"
+      ],
+      "kind": "point",
+      "negative": [
+        "resident_vote/founder_survivors",
+        "hereditary/founder_survivors"
+      ],
+      "positive": [
+        "resident_vote/distinct_founder_movers",
+        "hereditary/founder_meal_units",
+        "hereditary/distinct_founder_movers"
+      ],
+      "zero": [
+        "resident_vote/founder_meal_units"
+      ]
+    },
+    {
+      "all_strictly_positive": false,
+      "all_weakly_nonnegative": false,
+      "bounds": [
+        "12/17",
+        "5/6"
+      ],
+      "kind": "open_interval",
+      "negative": [
+        "resident_vote/founder_survivors",
+        "hereditary/founder_survivors"
+      ],
+      "positive": [
+        "resident_vote/founder_meal_units",
+        "resident_vote/distinct_founder_movers",
+        "hereditary/founder_meal_units",
+        "hereditary/distinct_founder_movers"
+      ],
+      "zero": []
+    },
+    {
+      "all_strictly_positive": false,
+      "all_weakly_nonnegative": false,
+      "bounds": [
+        "5/6",
+        "5/6"
+      ],
+      "kind": "point",
+      "negative": [
+        "resident_vote/founder_survivors"
+      ],
+      "positive": [
+        "resident_vote/founder_meal_units",
+        "resident_vote/distinct_founder_movers",
+        "hereditary/founder_meal_units",
+        "hereditary/distinct_founder_movers"
+      ],
+      "zero": [
+        "hereditary/founder_survivors"
+      ]
+    },
+    {
+      "all_strictly_positive": false,
+      "all_weakly_nonnegative": false,
+      "bounds": [
+        "5/6",
+        "1"
+      ],
+      "kind": "open_interval",
+      "negative": [
+        "resident_vote/founder_survivors"
+      ],
+      "positive": [
+        "resident_vote/founder_meal_units",
+        "resident_vote/distinct_founder_movers",
+        "hereditary/founder_meal_units",
+        "hereditary/founder_survivors",
+        "hereditary/distinct_founder_movers"
+      ],
+      "zero": []
+    },
+    {
+      "all_strictly_positive": false,
+      "all_weakly_nonnegative": true,
+      "bounds": [
+        "1",
+        "1"
+      ],
+      "kind": "point",
+      "negative": [],
+      "positive": [
+        "resident_vote/founder_meal_units",
+        "resident_vote/distinct_founder_movers",
+        "hereditary/founder_meal_units",
+        "hereditary/founder_survivors",
+        "hereditary/distinct_founder_movers"
+      ],
+      "zero": [
+        "resident_vote/founder_survivors"
+      ]
+    }
+  ],
+  "schema": "institutional-lab/shared-capacity-exit-ecology-mix/v1",
+  "source_sha256": "e8ad4d01a47a057669e4786649addd7894bced6b23c3965f38387598bbee9691",
+  "weight": "one common constrained-ecology share used in every arm and comparator"
+}
