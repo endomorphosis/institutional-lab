@@ -1,0 +1,294 @@
+{
+  "fy25_minus_fy24_incidence_differences": {
+    "day_180": {
+      "closure_incidence": "-5171/114898",
+      "recorded_reversal_or_remand_incidence": "-383/7924"
+    },
+    "day_30": {
+      "closure_incidence": "-2399/344694",
+      "recorded_reversal_or_remand_incidence": "-5617/344694"
+    },
+    "day_60": {
+      "closure_incidence": "1336/57449",
+      "recorded_reversal_or_remand_incidence": "-8909/344694"
+    },
+    "day_90": {
+      "closure_incidence": "-95/11886",
+      "recorded_reversal_or_remand_incidence": "-11875/344694"
+    },
+    "year_end_all_incoming": {
+      "closure_incidence": "794/23193",
+      "recorded_reversal_or_remand_incidence": "-2044/59271"
+    },
+    "year_end_eligible_only": {
+      "closure_incidence": "-11951/689388",
+      "recorded_reversal_or_remand_incidence": "-4895/229796"
+    },
+    "year_end_excluded_late_only": {
+      "closure_incidence": "53317/612456",
+      "recorded_reversal_or_remand_incidence": "-81499/1837368"
+    }
+  },
+  "horizons_calendar_days_inclusive": [
+    30,
+    60,
+    90,
+    180
+  ],
+  "provenance": {
+    "bridge_report_bytes": 2853,
+    "bridge_report_sha256": "ea280d831ec2799047e6a02b6ca748d8bf7ed8b1ca1d9e04ad0a183caaf70176",
+    "raw_doj_fiscal_files": {
+      "2024": {
+        "csv_bytes": 17579470,
+        "csv_sha256": "a5edad99b862649e336e80c05320fd3128edf481005298d91bd793fb8b8d953c",
+        "xml_bytes": 851094,
+        "xml_sha256": "1bec0365eb0f3b0bee6b22b0accf6be6928f59b4356f7ce4111eab05eb55a5a4"
+      },
+      "2025": {
+        "csv_bytes": 14894547,
+        "csv_sha256": "32a02e01e57416e1f2f189f722685bbf83ac0c8e4ebe657f9160293b5a274e95",
+        "xml_bytes": 1071233,
+        "xml_sha256": "21f6de90200889dd74d412ffed33f0c683cf3e0ad19fd6b30387922499e1ca7f"
+      }
+    }
+  },
+  "schema": "institutional-lab/doj-foia-incoming-appeals-fixed-horizon/v1",
+  "scope": [
+    "DOJ OIP incoming appeals in each pinned fiscal report. One set per year: fiscal-year receipts whose 180-day calendar landmark is no later than September 30; use this same set at all day cutoffs.",
+    "Received date is day zero. A recorded closing date through and including the landmark counts as closed; later or no closure is pending at that landmark. For each closed appeal use the disposition as recorded in the fiscal file, not a separately observed date for entry of the disposition.",
+    "Recorded reversal-or-remand pools partial and full combined source labels, not reversals alone or relief actually delivered. Blank dispositions on closed rows remain unknown. Both incidences use all eligible incoming appeals, not closed-only denominators.",
+    "Year-end comparators include every incoming appeal, only the eligible cohort, and the excluded late cohort separately. September 30 comparators have unequal follow-up by receipt date.",
+    "Descriptive cohorts from separate fiscal years; not the same appeals, not a duration-adjusted causal or performance estimate, and not resident sanctions, motive, compliance, or a final remedy. No identifiers are released."
+  ],
+  "years": {
+    "2024": {
+      "cohort_cutoff_eligible": 1218,
+      "cohort_cutoff_excluded_late": 1359,
+      "fiscal_end_inclusive": "2024-09-30",
+      "fiscal_start": "2023-10-01",
+      "fixed_horizons_days": {
+        "180": {
+          "closed_count": 978,
+          "closure_incidence": "163/203",
+          "cohort_count": 1218,
+          "outcomes": {
+            "affirmed": 507,
+            "closed_without_disposition": 0,
+            "full_reversal_or_remand": 157,
+            "other_closure": 297,
+            "partial_reversal_or_remand": 17,
+            "pending": 240
+          },
+          "recorded_reversal_or_remand_count": 174,
+          "recorded_reversal_or_remand_incidence": "1/7"
+        },
+        "30": {
+          "closed_count": 200,
+          "closure_incidence": "100/609",
+          "cohort_count": 1218,
+          "outcomes": {
+            "affirmed": 103,
+            "closed_without_disposition": 0,
+            "full_reversal_or_remand": 21,
+            "other_closure": 75,
+            "partial_reversal_or_remand": 1,
+            "pending": 1018
+          },
+          "recorded_reversal_or_remand_count": 22,
+          "recorded_reversal_or_remand_incidence": "11/609"
+        },
+        "60": {
+          "closed_count": 387,
+          "closure_incidence": "129/406",
+          "cohort_count": 1218,
+          "outcomes": {
+            "affirmed": 193,
+            "closed_without_disposition": 0,
+            "full_reversal_or_remand": 51,
+            "other_closure": 141,
+            "partial_reversal_or_remand": 2,
+            "pending": 831
+          },
+          "recorded_reversal_or_remand_count": 53,
+          "recorded_reversal_or_remand_incidence": "53/1218"
+        },
+        "90": {
+          "closed_count": 580,
+          "closure_incidence": "10/21",
+          "cohort_count": 1218,
+          "outcomes": {
+            "affirmed": 308,
+            "closed_without_disposition": 0,
+            "full_reversal_or_remand": 79,
+            "other_closure": 187,
+            "partial_reversal_or_remand": 6,
+            "pending": 638
+          },
+          "recorded_reversal_or_remand_count": 85,
+          "recorded_reversal_or_remand_incidence": "85/1218"
+        }
+      },
+      "last_eligible_receipt_date_inclusive": "2024-04-03",
+      "year_end_all_incoming": {
+        "closed_count": 2107,
+        "closure_incidence": "2107/2577",
+        "cohort_count": 2577,
+        "outcomes": {
+          "affirmed": 1078,
+          "closed_without_disposition": 1,
+          "full_reversal_or_remand": 371,
+          "other_closure": 603,
+          "partial_reversal_or_remand": 54,
+          "pending": 470
+        },
+        "recorded_reversal_or_remand_count": 425,
+        "recorded_reversal_or_remand_incidence": "425/2577"
+      },
+      "year_end_eligible_only": {
+        "closed_count": 1195,
+        "closure_incidence": "1195/1218",
+        "cohort_count": 1218,
+        "outcomes": {
+          "affirmed": 637,
+          "closed_without_disposition": 0,
+          "full_reversal_or_remand": 189,
+          "other_closure": 333,
+          "partial_reversal_or_remand": 36,
+          "pending": 23
+        },
+        "recorded_reversal_or_remand_count": 225,
+        "recorded_reversal_or_remand_incidence": "75/406"
+      },
+      "year_end_excluded_late_only": {
+        "closed_count": 912,
+        "closure_incidence": "304/453",
+        "cohort_count": 1359,
+        "outcomes": {
+          "affirmed": 441,
+          "closed_without_disposition": 1,
+          "full_reversal_or_remand": 182,
+          "other_closure": 270,
+          "partial_reversal_or_remand": 18,
+          "pending": 447
+        },
+        "recorded_reversal_or_remand_count": 200,
+        "recorded_reversal_or_remand_incidence": "200/1359"
+      }
+    },
+    "2025": {
+      "cohort_cutoff_eligible": 1132,
+      "cohort_cutoff_excluded_late": 1352,
+      "fiscal_end_inclusive": "2025-09-30",
+      "fiscal_start": "2024-10-01",
+      "fixed_horizons_days": {
+        "180": {
+          "closed_count": 858,
+          "closure_incidence": "429/566",
+          "cohort_count": 1132,
+          "outcomes": {
+            "affirmed": 473,
+            "closed_without_disposition": 0,
+            "full_reversal_or_remand": 94,
+            "other_closure": 278,
+            "partial_reversal_or_remand": 13,
+            "pending": 274
+          },
+          "recorded_reversal_or_remand_count": 107,
+          "recorded_reversal_or_remand_incidence": "107/1132"
+        },
+        "30": {
+          "closed_count": 178,
+          "closure_incidence": "89/566",
+          "cohort_count": 1132,
+          "outcomes": {
+            "affirmed": 107,
+            "closed_without_disposition": 0,
+            "full_reversal_or_remand": 2,
+            "other_closure": 69,
+            "partial_reversal_or_remand": 0,
+            "pending": 954
+          },
+          "recorded_reversal_or_remand_count": 2,
+          "recorded_reversal_or_remand_incidence": "1/566"
+        },
+        "60": {
+          "closed_count": 386,
+          "closure_incidence": "193/566",
+          "cohort_count": 1132,
+          "outcomes": {
+            "affirmed": 219,
+            "closed_without_disposition": 0,
+            "full_reversal_or_remand": 19,
+            "other_closure": 147,
+            "partial_reversal_or_remand": 1,
+            "pending": 746
+          },
+          "recorded_reversal_or_remand_count": 20,
+          "recorded_reversal_or_remand_incidence": "5/283"
+        },
+        "90": {
+          "closed_count": 530,
+          "closure_incidence": "265/566",
+          "cohort_count": 1132,
+          "outcomes": {
+            "affirmed": 285,
+            "closed_without_disposition": 0,
+            "full_reversal_or_remand": 38,
+            "other_closure": 205,
+            "partial_reversal_or_remand": 2,
+            "pending": 602
+          },
+          "recorded_reversal_or_remand_count": 40,
+          "recorded_reversal_or_remand_incidence": "10/283"
+        }
+      },
+      "last_eligible_receipt_date_inclusive": "2025-04-03",
+      "year_end_all_incoming": {
+        "closed_count": 2116,
+        "closure_incidence": "23/27",
+        "cohort_count": 2484,
+        "outcomes": {
+          "affirmed": 1167,
+          "closed_without_disposition": 0,
+          "full_reversal_or_remand": 274,
+          "other_closure": 625,
+          "partial_reversal_or_remand": 50,
+          "pending": 368
+        },
+        "recorded_reversal_or_remand_count": 324,
+        "recorded_reversal_or_remand_incidence": "3/23"
+      },
+      "year_end_eligible_only": {
+        "closed_count": 1091,
+        "closure_incidence": "1091/1132",
+        "cohort_count": 1132,
+        "outcomes": {
+          "affirmed": 602,
+          "closed_without_disposition": 0,
+          "full_reversal_or_remand": 145,
+          "other_closure": 304,
+          "partial_reversal_or_remand": 40,
+          "pending": 41
+        },
+        "recorded_reversal_or_remand_count": 185,
+        "recorded_reversal_or_remand_incidence": "185/1132"
+      },
+      "year_end_excluded_late_only": {
+        "closed_count": 1025,
+        "closure_incidence": "1025/1352",
+        "cohort_count": 1352,
+        "outcomes": {
+          "affirmed": 565,
+          "closed_without_disposition": 0,
+          "full_reversal_or_remand": 129,
+          "other_closure": 321,
+          "partial_reversal_or_remand": 10,
+          "pending": 327
+        },
+        "recorded_reversal_or_remand_count": 139,
+        "recorded_reversal_or_remand_incidence": "139/1352"
+      }
+    }
+  }
+}

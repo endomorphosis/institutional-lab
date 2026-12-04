@@ -79,3 +79,7 @@ python3 -m unittest discover -s empirical/tests -p test_foia_appeal_bridge.py
 ```
 
 [Retained aggregate replay](../empirical/foia_appeal_bridge/report.json).
+
+The [fixed-horizon appeal benchmark](FOIA_APPEAL_FIXED_HORIZON.md) holds
+each eligible cohort fixed across four equal calendar-day follow-up
+windows and separates closure from reversal or remand.
