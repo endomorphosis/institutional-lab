@@ -98,3 +98,7 @@ The [PayPal disclosure audit](PAYPAL_CEO_EXIT_DISCLOSURE.md) supplies a
 corporate example of a dated office transfer and separate claims and
 accounting measures. It does not supply realized payoff estimates for
 this model.
+
+The [removal and dividend coupling assay](REMOVAL_DIVIDEND_COUPLING.md)
+keeps the replacement rate and marginal potential successor dividends fixed
+and varies which dividend states coincide with actual replacement.

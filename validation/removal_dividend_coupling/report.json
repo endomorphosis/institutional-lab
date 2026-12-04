@@ -1,0 +1,241 @@
+{
+  "cases": {
+    "retain_all_after_removal": {
+      "affine_gap": {
+        "intercept": "-2",
+        "overlap_slope": "12"
+      },
+      "all_feasible_laws_tie": false,
+      "inputs": {
+        "diversion_stay_continuation": "10",
+        "immediate_diversion_gain": "3",
+        "p_high_given_diversion": "1/2",
+        "q_actually_removed_given_diversion": "1/2",
+        "restraint_continuation": "12",
+        "retained_share_only_after_removal": "1",
+        "successor_dividend_high": "16",
+        "successor_dividend_low": "4"
+      },
+      "potential_successor_dividend_mean_given_diversion": "10",
+      "reachable_choices": [
+        "strict_restraint",
+        "tie",
+        "strict_diversion"
+      ],
+      "sharp_gap_interval": [
+        "-2",
+        "4"
+      ],
+      "sharp_overlap_interval": [
+        "0",
+        "1/2"
+      ],
+      "tie_witness": {
+        "expected_diversion_net_of_restraint": "0",
+        "expected_retained_successor_receipt_given_diversion": "4",
+        "joint_masses": {
+          "high_removed": "1/6",
+          "high_stays": "1/3",
+          "low_removed": "1/3",
+          "low_stays": "1/6"
+        },
+        "overlap": "1/6",
+        "realized_successor_dividend_given_removal": "8"
+      },
+      "witnesses": {
+        "independent": {
+          "expected_diversion_net_of_restraint": "1",
+          "expected_retained_successor_receipt_given_diversion": "5",
+          "joint_masses": {
+            "high_removed": "1/4",
+            "high_stays": "1/4",
+            "low_removed": "1/4",
+            "low_stays": "1/4"
+          },
+          "overlap": "1/4",
+          "realized_successor_dividend_given_removal": "10"
+        },
+        "lower_overlap": {
+          "expected_diversion_net_of_restraint": "-2",
+          "expected_retained_successor_receipt_given_diversion": "2",
+          "joint_masses": {
+            "high_removed": "0",
+            "high_stays": "1/2",
+            "low_removed": "1/2",
+            "low_stays": "0"
+          },
+          "overlap": "0",
+          "realized_successor_dividend_given_removal": "4"
+        },
+        "upper_overlap": {
+          "expected_diversion_net_of_restraint": "4",
+          "expected_retained_successor_receipt_given_diversion": "8",
+          "joint_masses": {
+            "high_removed": "1/2",
+            "high_stays": "0",
+            "low_removed": "0",
+            "low_stays": "1/2"
+          },
+          "overlap": "1/2",
+          "realized_successor_dividend_given_removal": "16"
+        }
+      }
+    },
+    "retain_half_after_removal": {
+      "affine_gap": {
+        "intercept": "-3",
+        "overlap_slope": "6"
+      },
+      "all_feasible_laws_tie": false,
+      "inputs": {
+        "diversion_stay_continuation": "10",
+        "immediate_diversion_gain": "3",
+        "p_high_given_diversion": "1/2",
+        "q_actually_removed_given_diversion": "1/2",
+        "restraint_continuation": "12",
+        "retained_share_only_after_removal": "1/2",
+        "successor_dividend_high": "16",
+        "successor_dividend_low": "4"
+      },
+      "potential_successor_dividend_mean_given_diversion": "10",
+      "reachable_choices": [
+        "strict_restraint",
+        "tie"
+      ],
+      "sharp_gap_interval": [
+        "-3",
+        "0"
+      ],
+      "sharp_overlap_interval": [
+        "0",
+        "1/2"
+      ],
+      "tie_witness": {
+        "expected_diversion_net_of_restraint": "0",
+        "expected_retained_successor_receipt_given_diversion": "4",
+        "joint_masses": {
+          "high_removed": "1/2",
+          "high_stays": "0",
+          "low_removed": "0",
+          "low_stays": "1/2"
+        },
+        "overlap": "1/2",
+        "realized_successor_dividend_given_removal": "16"
+      },
+      "witnesses": {
+        "independent": {
+          "expected_diversion_net_of_restraint": "-3/2",
+          "expected_retained_successor_receipt_given_diversion": "5/2",
+          "joint_masses": {
+            "high_removed": "1/4",
+            "high_stays": "1/4",
+            "low_removed": "1/4",
+            "low_stays": "1/4"
+          },
+          "overlap": "1/4",
+          "realized_successor_dividend_given_removal": "10"
+        },
+        "lower_overlap": {
+          "expected_diversion_net_of_restraint": "-3",
+          "expected_retained_successor_receipt_given_diversion": "1",
+          "joint_masses": {
+            "high_removed": "0",
+            "high_stays": "1/2",
+            "low_removed": "1/2",
+            "low_stays": "0"
+          },
+          "overlap": "0",
+          "realized_successor_dividend_given_removal": "4"
+        },
+        "upper_overlap": {
+          "expected_diversion_net_of_restraint": "0",
+          "expected_retained_successor_receipt_given_diversion": "4",
+          "joint_masses": {
+            "high_removed": "1/2",
+            "high_stays": "0",
+            "low_removed": "0",
+            "low_stays": "1/2"
+          },
+          "overlap": "1/2",
+          "realized_successor_dividend_given_removal": "16"
+        }
+      }
+    },
+    "retain_none_after_removal": {
+      "affine_gap": {
+        "intercept": "-4",
+        "overlap_slope": "0"
+      },
+      "all_feasible_laws_tie": false,
+      "inputs": {
+        "diversion_stay_continuation": "10",
+        "immediate_diversion_gain": "3",
+        "p_high_given_diversion": "1/2",
+        "q_actually_removed_given_diversion": "1/2",
+        "restraint_continuation": "12",
+        "retained_share_only_after_removal": "0",
+        "successor_dividend_high": "16",
+        "successor_dividend_low": "4"
+      },
+      "potential_successor_dividend_mean_given_diversion": "10",
+      "reachable_choices": [
+        "strict_restraint"
+      ],
+      "sharp_gap_interval": [
+        "-4",
+        "-4"
+      ],
+      "sharp_overlap_interval": [
+        "0",
+        "1/2"
+      ],
+      "tie_witness": null,
+      "witnesses": {
+        "independent": {
+          "expected_diversion_net_of_restraint": "-4",
+          "expected_retained_successor_receipt_given_diversion": "0",
+          "joint_masses": {
+            "high_removed": "1/4",
+            "high_stays": "1/4",
+            "low_removed": "1/4",
+            "low_stays": "1/4"
+          },
+          "overlap": "1/4",
+          "realized_successor_dividend_given_removal": "10"
+        },
+        "lower_overlap": {
+          "expected_diversion_net_of_restraint": "-4",
+          "expected_retained_successor_receipt_given_diversion": "0",
+          "joint_masses": {
+            "high_removed": "0",
+            "high_stays": "1/2",
+            "low_removed": "1/2",
+            "low_stays": "0"
+          },
+          "overlap": "0",
+          "realized_successor_dividend_given_removal": "4"
+        },
+        "upper_overlap": {
+          "expected_diversion_net_of_restraint": "-4",
+          "expected_retained_successor_receipt_given_diversion": "0",
+          "joint_masses": {
+            "high_removed": "1/2",
+            "high_stays": "0",
+            "low_removed": "0",
+            "low_stays": "1/2"
+          },
+          "overlap": "1/2",
+          "realized_successor_dividend_given_removal": "16"
+        }
+      }
+    }
+  },
+  "classification": "synthetic one-shot expected-private-payoff comparison",
+  "schema": "institutional-lab/removal-dividend-coupling/v1",
+  "scope": [
+    "All probabilities refer to the diversion branch. The low/high successor dividend is a latent potential value even in the cells where removal does not occur; such rows do not pay a successor dividend to the former executive. No restraint removal by construction.",
+    "The upfront diversion gain is kept in both diversion outcomes. Diversion-stay and restraint continuations are unchanged across retained-share cases; only the former executive's share after removal varies. Zero retention does not forfeit the upfront gain.",
+    "The dividend and removal marginals do not identify their co-occurrence. Lawful removal is an actual status in the toy joint law, not a recorded attempt, eligibility, or authority. The mean among removed rows is distinct from the potential-value mean and is undefined at q=0.",
+    "The four cells give feasible witnesses for both overlap endpoints and every interior overlap. Independence is one feasible completion, not implied by equal marginals. No real observations, estimated behavioral probabilities, institutional ranking, welfare claim, or new worlds."
+  ]
+}

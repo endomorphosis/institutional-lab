@@ -1,0 +1,6 @@
+import RemovalDividendCoupling
+
+#print axioms RemovalDividendCoupling.joint_law_iff_bounds
+#print axioms RemovalDividendCoupling.endpoints_attainable
+#print axioms RemovalDividendCoupling.endpoint_gap_bounds
+#print axioms RemovalDividendCoupling.full_retention_payoff
