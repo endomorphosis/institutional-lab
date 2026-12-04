@@ -72,3 +72,7 @@ parameter uncertainty would require separate studies.
 python -m validation.regime_queue_executive_replication.assay
 python -m unittest discover -s tests -p 'test_regime_queue_executive_replication.py'
 ```
+
+The [route balance audit](REGIME_QUEUE_ROUTE_BALANCE.md) uses the two
+published receipts to distinguish changes in crossings from changes in
+destination routes, without rerunning either panel.
