@@ -1,0 +1,1815 @@
+{
+  "panel": {
+    "41051": "Multnomah County, OR",
+    "41067": "Washington County, OR",
+    "53011": "Clark County, WA"
+  },
+  "schema": "institutional-lab/irs-county-domestic-boundary-lattice/v1",
+  "scope": [
+    "Retrospective accounting of published domestic county movers, with a fixed three-county frame and all seven nonempty member sets. Incoming minus outgoing is net.",
+    "A subset's own domestic boundary removes each directed internal-to-subset mover cell once from both gross totals, leaving its net unchanged relative to the sum of member domestic nets. An equivalent gross construction is the fixed-exterior-only margin plus flows between subset members and excluded counties in the fixed panel.",
+    "Fixed-exterior-only restricts member counties but excludes all partners in the original panel, even counties outside the subset. It is not generally the subset's own boundary. The two scopes coincide for the full panel.",
+    "The donor uses published domestic mover margins and requires matched support for the six non-diagonal panel cells. Unallocated exterior remains an aggregate residual; it does not reconstruct suppressed or unpublished dyads or assign destinations.",
+    "These are adjusted gross income and matched-filing-unit directions, not government revenue, resident welfare, return propensity, causal mobility effects, or predictions. Strict opposition requires opposite nonzero signs; zero is not strict reversal."
+  ],
+  "source": {
+    "bytes": 16386,
+    "path": "empirical/irs_county_mobility/agi_balance.json",
+    "sha256": "0fa14cff99e925bcbbc93cdec41847fabe67f151bcfb199d7c8cd61f3b0377fc"
+  },
+  "units": {
+    "agi_kusd": "nominal thousands of dollars, year-2 return",
+    "n1": "matched tax returns (filing units), not persons"
+  },
+  "waves": {
+    "2022-2023": {
+      "subsets": [
+        {
+          "excluded_panel_members": [
+            "41067",
+            "53011"
+          ],
+          "fixed_exterior_only": {
+            "incoming": {
+              "agi_kusd": 1620467,
+              "n1": 23278
+            },
+            "net_incoming_minus_outgoing": {
+              "agi_kusd": -442267,
+              "n1": 365
+            },
+            "net_sign": {
+              "agi_kusd": "negative",
+              "n1": "positive"
+            },
+            "outgoing": {
+              "agi_kusd": 2062734,
+              "n1": 22913
+            },
+            "strictly_opposed_n1_agi_net_signs": true
+          },
+          "internal_directed_cells_removed_from_both_gross_totals": [],
+          "internal_total_removed_from_each_direction": {
+            "agi_kusd": 0,
+            "n1": 0
+          },
+          "members": [
+            "41051"
+          ],
+          "own_boundary": {
+            "incoming": {
+              "agi_kusd": 2032134,
+              "n1": 29535
+            },
+            "net_incoming_minus_outgoing": {
+              "agi_kusd": -775788,
+              "n1": -760
+            },
+            "net_sign": {
+              "agi_kusd": "negative",
+              "n1": "negative"
+            },
+            "outgoing": {
+              "agi_kusd": 2807922,
+              "n1": 30295
+            },
+            "strictly_opposed_n1_agi_net_signs": false
+          },
+          "own_minus_fixed_bridge_via_excluded_panel_members": {
+            "directed_cells": {
+              "incoming": [
+                [
+                  "41067",
+                  "41051"
+                ],
+                [
+                  "53011",
+                  "41051"
+                ]
+              ],
+              "outgoing": [
+                [
+                  "41051",
+                  "41067"
+                ],
+                [
+                  "41051",
+                  "53011"
+                ]
+              ]
+            },
+            "incoming": {
+              "agi_kusd": 411667,
+              "n1": 6257
+            },
+            "net_incoming_minus_outgoing": {
+              "agi_kusd": -333521,
+              "n1": -1125
+            },
+            "net_sign": {
+              "agi_kusd": "negative",
+              "n1": "negative"
+            },
+            "outgoing": {
+              "agi_kusd": 745188,
+              "n1": 7382
+            },
+            "strictly_opposed_n1_agi_net_signs": false
+          },
+          "published_member_domestic_sum": {
+            "incoming": {
+              "agi_kusd": 2032134,
+              "n1": 29535
+            },
+            "net_incoming_minus_outgoing": {
+              "agi_kusd": -775788,
+              "n1": -760
+            },
+            "net_sign": {
+              "agi_kusd": "negative",
+              "n1": "negative"
+            },
+            "outgoing": {
+              "agi_kusd": 2807922,
+              "n1": 30295
+            },
+            "strictly_opposed_n1_agi_net_signs": false
+          },
+          "strict_own_vs_fixed_sign_reversal": {
+            "agi_kusd": false,
+            "n1": true
+          }
+        },
+        {
+          "excluded_panel_members": [
+            "41051",
+            "53011"
+          ],
+          "fixed_exterior_only": {
+            "incoming": {
+              "agi_kusd": 1064501,
+              "n1": 13553
+            },
+            "net_incoming_minus_outgoing": {
+              "agi_kusd": -341500,
+              "n1": -1077
+            },
+            "net_sign": {
+              "agi_kusd": "negative",
+              "n1": "negative"
+            },
+            "outgoing": {
+              "agi_kusd": 1406001,
+              "n1": 14630
+            },
+            "strictly_opposed_n1_agi_net_signs": false
+          },
+          "internal_directed_cells_removed_from_both_gross_totals": [],
+          "internal_total_removed_from_each_direction": {
+            "agi_kusd": 0,
+            "n1": 0
+          },
+          "members": [
+            "41067"
+          ],
+          "own_boundary": {
+            "incoming": {
+              "agi_kusd": 1574251,
+              "n1": 18769
+            },
+            "net_incoming_minus_outgoing": {
+              "agi_kusd": -273283,
+              "n1": -1385
+            },
+            "net_sign": {
+              "agi_kusd": "negative",
+              "n1": "negative"
+            },
+            "outgoing": {
+              "agi_kusd": 1847534,
+              "n1": 20154
+            },
+            "strictly_opposed_n1_agi_net_signs": false
+          },
+          "own_minus_fixed_bridge_via_excluded_panel_members": {
+            "directed_cells": {
+              "incoming": [
+                [
+                  "41051",
+                  "41067"
+                ],
+                [
+                  "53011",
+                  "41067"
+                ]
+              ],
+              "outgoing": [
+                [
+                  "41067",
+                  "41051"
+                ],
+                [
+                  "41067",
+                  "53011"
+                ]
+              ]
+            },
+            "incoming": {
+              "agi_kusd": 509750,
+              "n1": 5216
+            },
+            "net_incoming_minus_outgoing": {
+              "agi_kusd": 68217,
+              "n1": -308
+            },
+            "net_sign": {
+              "agi_kusd": "positive",
+              "n1": "negative"
+            },
+            "outgoing": {
+              "agi_kusd": 441533,
+              "n1": 5524
+            },
+            "strictly_opposed_n1_agi_net_signs": true
+          },
+          "published_member_domestic_sum": {
+            "incoming": {
+              "agi_kusd": 1574251,
+              "n1": 18769
+            },
+            "net_incoming_minus_outgoing": {
+              "agi_kusd": -273283,
+              "n1": -1385
+            },
+            "net_sign": {
+              "agi_kusd": "negative",
+              "n1": "negative"
+            },
+            "outgoing": {
+              "agi_kusd": 1847534,
+              "n1": 20154
+            },
+            "strictly_opposed_n1_agi_net_signs": false
+          },
+          "strict_own_vs_fixed_sign_reversal": {
+            "agi_kusd": false,
+            "n1": false
+          }
+        },
+        {
+          "excluded_panel_members": [
+            "41051",
+            "41067"
+          ],
+          "fixed_exterior_only": {
+            "incoming": {
+              "agi_kusd": 957981,
+              "n1": 11038
+            },
+            "net_incoming_minus_outgoing": {
+              "agi_kusd": 26565,
+              "n1": 220
+            },
+            "net_sign": {
+              "agi_kusd": "positive",
+              "n1": "positive"
+            },
+            "outgoing": {
+              "agi_kusd": 931416,
+              "n1": 10818
+            },
+            "strictly_opposed_n1_agi_net_signs": false
+          },
+          "internal_directed_cells_removed_from_both_gross_totals": [],
+          "internal_total_removed_from_each_direction": {
+            "agi_kusd": 0,
+            "n1": 0
+          },
+          "members": [
+            "53011"
+          ],
+          "own_boundary": {
+            "incoming": {
+              "agi_kusd": 1387386,
+              "n1": 15130
+            },
+            "net_incoming_minus_outgoing": {
+              "agi_kusd": 291869,
+              "n1": 1653
+            },
+            "net_sign": {
+              "agi_kusd": "positive",
+              "n1": "positive"
+            },
+            "outgoing": {
+              "agi_kusd": 1095517,
+              "n1": 13477
+            },
+            "strictly_opposed_n1_agi_net_signs": false
+          },
+          "own_minus_fixed_bridge_via_excluded_panel_members": {
+            "directed_cells": {
+              "incoming": [
+                [
+                  "41051",
+                  "53011"
+                ],
+                [
+                  "41067",
+                  "53011"
+                ]
+              ],
+              "outgoing": [
+                [
+                  "53011",
+                  "41051"
+                ],
+                [
+                  "53011",
+                  "41067"
+                ]
+              ]
+            },
+            "incoming": {
+              "agi_kusd": 429405,
+              "n1": 4092
+            },
+            "net_incoming_minus_outgoing": {
+              "agi_kusd": 265304,
+              "n1": 1433
+            },
+            "net_sign": {
+              "agi_kusd": "positive",
+              "n1": "positive"
+            },
+            "outgoing": {
+              "agi_kusd": 164101,
+              "n1": 2659
+            },
+            "strictly_opposed_n1_agi_net_signs": false
+          },
+          "published_member_domestic_sum": {
+            "incoming": {
+              "agi_kusd": 1387386,
+              "n1": 15130
+            },
+            "net_incoming_minus_outgoing": {
+              "agi_kusd": 291869,
+              "n1": 1653
+            },
+            "net_sign": {
+              "agi_kusd": "positive",
+              "n1": "positive"
+            },
+            "outgoing": {
+              "agi_kusd": 1095517,
+              "n1": 13477
+            },
+            "strictly_opposed_n1_agi_net_signs": false
+          },
+          "strict_own_vs_fixed_sign_reversal": {
+            "agi_kusd": false,
+            "n1": false
+          }
+        },
+        {
+          "excluded_panel_members": [
+            "53011"
+          ],
+          "fixed_exterior_only": {
+            "incoming": {
+              "agi_kusd": 2684968,
+              "n1": 36831
+            },
+            "net_incoming_minus_outgoing": {
+              "agi_kusd": -783767,
+              "n1": -712
+            },
+            "net_sign": {
+              "agi_kusd": "negative",
+              "n1": "negative"
+            },
+            "outgoing": {
+              "agi_kusd": 3468735,
+              "n1": 37543
+            },
+            "strictly_opposed_n1_agi_net_signs": false
+          },
+          "internal_directed_cells_removed_from_both_gross_totals": [
+            [
+              "41051",
+              "41067"
+            ],
+            [
+              "41067",
+              "41051"
+            ]
+          ],
+          "internal_total_removed_from_each_direction": {
+            "agi_kusd": 757316,
+            "n1": 8814
+          },
+          "members": [
+            "41051",
+            "41067"
+          ],
+          "own_boundary": {
+            "incoming": {
+              "agi_kusd": 2849069,
+              "n1": 39490
+            },
+            "net_incoming_minus_outgoing": {
+              "agi_kusd": -1049071,
+              "n1": -2145
+            },
+            "net_sign": {
+              "agi_kusd": "negative",
+              "n1": "negative"
+            },
+            "outgoing": {
+              "agi_kusd": 3898140,
+              "n1": 41635
+            },
+            "strictly_opposed_n1_agi_net_signs": false
+          },
+          "own_minus_fixed_bridge_via_excluded_panel_members": {
+            "directed_cells": {
+              "incoming": [
+                [
+                  "53011",
+                  "41051"
+                ],
+                [
+                  "53011",
+                  "41067"
+                ]
+              ],
+              "outgoing": [
+                [
+                  "41051",
+                  "53011"
+                ],
+                [
+                  "41067",
+                  "53011"
+                ]
+              ]
+            },
+            "incoming": {
+              "agi_kusd": 164101,
+              "n1": 2659
+            },
+            "net_incoming_minus_outgoing": {
+              "agi_kusd": -265304,
+              "n1": -1433
+            },
+            "net_sign": {
+              "agi_kusd": "negative",
+              "n1": "negative"
+            },
+            "outgoing": {
+              "agi_kusd": 429405,
+              "n1": 4092
+            },
+            "strictly_opposed_n1_agi_net_signs": false
+          },
+          "published_member_domestic_sum": {
+            "incoming": {
+              "agi_kusd": 3606385,
+              "n1": 48304
+            },
+            "net_incoming_minus_outgoing": {
+              "agi_kusd": -1049071,
+              "n1": -2145
+            },
+            "net_sign": {
+              "agi_kusd": "negative",
+              "n1": "negative"
+            },
+            "outgoing": {
+              "agi_kusd": 4655456,
+              "n1": 50449
+            },
+            "strictly_opposed_n1_agi_net_signs": false
+          },
+          "strict_own_vs_fixed_sign_reversal": {
+            "agi_kusd": false,
+            "n1": false
+          }
+        },
+        {
+          "excluded_panel_members": [
+            "41067"
+          ],
+          "fixed_exterior_only": {
+            "incoming": {
+              "agi_kusd": 2578448,
+              "n1": 34316
+            },
+            "net_incoming_minus_outgoing": {
+              "agi_kusd": -415702,
+              "n1": 585
+            },
+            "net_sign": {
+              "agi_kusd": "negative",
+              "n1": "positive"
+            },
+            "outgoing": {
+              "agi_kusd": 2994150,
+              "n1": 33731
+            },
+            "strictly_opposed_n1_agi_net_signs": true
+          },
+          "internal_directed_cells_removed_from_both_gross_totals": [
+            [
+              "41051",
+              "53011"
+            ],
+            [
+              "53011",
+              "41051"
+            ]
+          ],
+          "internal_total_removed_from_each_direction": {
+            "agi_kusd": 399539,
+            "n1": 4825
+          },
+          "members": [
+            "41051",
+            "53011"
+          ],
+          "own_boundary": {
+            "incoming": {
+              "agi_kusd": 3019981,
+              "n1": 39840
+            },
+            "net_incoming_minus_outgoing": {
+              "agi_kusd": -483919,
+              "n1": 893
+            },
+            "net_sign": {
+              "agi_kusd": "negative",
+              "n1": "positive"
+            },
+            "outgoing": {
+              "agi_kusd": 3503900,
+              "n1": 38947
+            },
+            "strictly_opposed_n1_agi_net_signs": true
+          },
+          "own_minus_fixed_bridge_via_excluded_panel_members": {
+            "directed_cells": {
+              "incoming": [
+                [
+                  "41067",
+                  "41051"
+                ],
+                [
+                  "41067",
+                  "53011"
+                ]
+              ],
+              "outgoing": [
+                [
+                  "41051",
+                  "41067"
+                ],
+                [
+                  "53011",
+                  "41067"
+                ]
+              ]
+            },
+            "incoming": {
+              "agi_kusd": 441533,
+              "n1": 5524
+            },
+            "net_incoming_minus_outgoing": {
+              "agi_kusd": -68217,
+              "n1": 308
+            },
+            "net_sign": {
+              "agi_kusd": "negative",
+              "n1": "positive"
+            },
+            "outgoing": {
+              "agi_kusd": 509750,
+              "n1": 5216
+            },
+            "strictly_opposed_n1_agi_net_signs": true
+          },
+          "published_member_domestic_sum": {
+            "incoming": {
+              "agi_kusd": 3419520,
+              "n1": 44665
+            },
+            "net_incoming_minus_outgoing": {
+              "agi_kusd": -483919,
+              "n1": 893
+            },
+            "net_sign": {
+              "agi_kusd": "negative",
+              "n1": "positive"
+            },
+            "outgoing": {
+              "agi_kusd": 3903439,
+              "n1": 43772
+            },
+            "strictly_opposed_n1_agi_net_signs": true
+          },
+          "strict_own_vs_fixed_sign_reversal": {
+            "agi_kusd": false,
+            "n1": false
+          }
+        },
+        {
+          "excluded_panel_members": [
+            "41051"
+          ],
+          "fixed_exterior_only": {
+            "incoming": {
+              "agi_kusd": 2022482,
+              "n1": 24591
+            },
+            "net_incoming_minus_outgoing": {
+              "agi_kusd": -314935,
+              "n1": -857
+            },
+            "net_sign": {
+              "agi_kusd": "negative",
+              "n1": "negative"
+            },
+            "outgoing": {
+              "agi_kusd": 2337417,
+              "n1": 25448
+            },
+            "strictly_opposed_n1_agi_net_signs": false
+          },
+          "internal_directed_cells_removed_from_both_gross_totals": [
+            [
+              "41067",
+              "53011"
+            ],
+            [
+              "53011",
+              "41067"
+            ]
+          ],
+          "internal_total_removed_from_each_direction": {
+            "agi_kusd": 193967,
+            "n1": 1926
+          },
+          "members": [
+            "41067",
+            "53011"
+          ],
+          "own_boundary": {
+            "incoming": {
+              "agi_kusd": 2767670,
+              "n1": 31973
+            },
+            "net_incoming_minus_outgoing": {
+              "agi_kusd": 18586,
+              "n1": 268
+            },
+            "net_sign": {
+              "agi_kusd": "positive",
+              "n1": "positive"
+            },
+            "outgoing": {
+              "agi_kusd": 2749084,
+              "n1": 31705
+            },
+            "strictly_opposed_n1_agi_net_signs": false
+          },
+          "own_minus_fixed_bridge_via_excluded_panel_members": {
+            "directed_cells": {
+              "incoming": [
+                [
+                  "41051",
+                  "41067"
+                ],
+                [
+                  "41051",
+                  "53011"
+                ]
+              ],
+              "outgoing": [
+                [
+                  "41067",
+                  "41051"
+                ],
+                [
+                  "53011",
+                  "41051"
+                ]
+              ]
+            },
+            "incoming": {
+              "agi_kusd": 745188,
+              "n1": 7382
+            },
+            "net_incoming_minus_outgoing": {
+              "agi_kusd": 333521,
+              "n1": 1125
+            },
+            "net_sign": {
+              "agi_kusd": "positive",
+              "n1": "positive"
+            },
+            "outgoing": {
+              "agi_kusd": 411667,
+              "n1": 6257
+            },
+            "strictly_opposed_n1_agi_net_signs": false
+          },
+          "published_member_domestic_sum": {
+            "incoming": {
+              "agi_kusd": 2961637,
+              "n1": 33899
+            },
+            "net_incoming_minus_outgoing": {
+              "agi_kusd": 18586,
+              "n1": 268
+            },
+            "net_sign": {
+              "agi_kusd": "positive",
+              "n1": "positive"
+            },
+            "outgoing": {
+              "agi_kusd": 2943051,
+              "n1": 33631
+            },
+            "strictly_opposed_n1_agi_net_signs": false
+          },
+          "strict_own_vs_fixed_sign_reversal": {
+            "agi_kusd": true,
+            "n1": true
+          }
+        },
+        {
+          "excluded_panel_members": [],
+          "fixed_exterior_only": {
+            "incoming": {
+              "agi_kusd": 3642949,
+              "n1": 47869
+            },
+            "net_incoming_minus_outgoing": {
+              "agi_kusd": -757202,
+              "n1": -492
+            },
+            "net_sign": {
+              "agi_kusd": "negative",
+              "n1": "negative"
+            },
+            "outgoing": {
+              "agi_kusd": 4400151,
+              "n1": 48361
+            },
+            "strictly_opposed_n1_agi_net_signs": false
+          },
+          "internal_directed_cells_removed_from_both_gross_totals": [
+            [
+              "41051",
+              "41067"
+            ],
+            [
+              "41051",
+              "53011"
+            ],
+            [
+              "41067",
+              "41051"
+            ],
+            [
+              "41067",
+              "53011"
+            ],
+            [
+              "53011",
+              "41051"
+            ],
+            [
+              "53011",
+              "41067"
+            ]
+          ],
+          "internal_total_removed_from_each_direction": {
+            "agi_kusd": 1350822,
+            "n1": 15565
+          },
+          "members": [
+            "41051",
+            "41067",
+            "53011"
+          ],
+          "own_boundary": {
+            "incoming": {
+              "agi_kusd": 3642949,
+              "n1": 47869
+            },
+            "net_incoming_minus_outgoing": {
+              "agi_kusd": -757202,
+              "n1": -492
+            },
+            "net_sign": {
+              "agi_kusd": "negative",
+              "n1": "negative"
+            },
+            "outgoing": {
+              "agi_kusd": 4400151,
+              "n1": 48361
+            },
+            "strictly_opposed_n1_agi_net_signs": false
+          },
+          "own_minus_fixed_bridge_via_excluded_panel_members": {
+            "directed_cells": {
+              "incoming": [],
+              "outgoing": []
+            },
+            "incoming": {
+              "agi_kusd": 0,
+              "n1": 0
+            },
+            "net_incoming_minus_outgoing": {
+              "agi_kusd": 0,
+              "n1": 0
+            },
+            "net_sign": {
+              "agi_kusd": "zero",
+              "n1": "zero"
+            },
+            "outgoing": {
+              "agi_kusd": 0,
+              "n1": 0
+            },
+            "strictly_opposed_n1_agi_net_signs": false
+          },
+          "published_member_domestic_sum": {
+            "incoming": {
+              "agi_kusd": 4993771,
+              "n1": 63434
+            },
+            "net_incoming_minus_outgoing": {
+              "agi_kusd": -757202,
+              "n1": -492
+            },
+            "net_sign": {
+              "agi_kusd": "negative",
+              "n1": "negative"
+            },
+            "outgoing": {
+              "agi_kusd": 5750973,
+              "n1": 63926
+            },
+            "strictly_opposed_n1_agi_net_signs": false
+          },
+          "strict_own_vs_fixed_sign_reversal": {
+            "agi_kusd": false,
+            "n1": false
+          }
+        }
+      ],
+      "summary": {
+        "strict_own_vs_fixed_sign_reversals": {
+          "agi_kusd": [
+            [
+              "41067",
+              "53011"
+            ]
+          ],
+          "n1": [
+            [
+              "41051"
+            ],
+            [
+              "41067",
+              "53011"
+            ]
+          ]
+        },
+        "strictly_opposed_n1_agi_net_signs": {
+          "fixed_exterior_only": [
+            [
+              "41051"
+            ],
+            [
+              "41051",
+              "53011"
+            ]
+          ],
+          "own_boundary": [
+            [
+              "41051",
+              "53011"
+            ]
+          ]
+        },
+        "subset_count": 7
+      }
+    },
+    "2023-2024": {
+      "subsets": [
+        {
+          "excluded_panel_members": [
+            "41067",
+            "53011"
+          ],
+          "fixed_exterior_only": {
+            "incoming": {
+              "agi_kusd": 1534037,
+              "n1": 21622
+            },
+            "net_incoming_minus_outgoing": {
+              "agi_kusd": -341260,
+              "n1": 734
+            },
+            "net_sign": {
+              "agi_kusd": "negative",
+              "n1": "positive"
+            },
+            "outgoing": {
+              "agi_kusd": 1875297,
+              "n1": 20888
+            },
+            "strictly_opposed_n1_agi_net_signs": true
+          },
+          "internal_directed_cells_removed_from_both_gross_totals": [],
+          "internal_total_removed_from_each_direction": {
+            "agi_kusd": 0,
+            "n1": 0
+          },
+          "members": [
+            "41051"
+          ],
+          "own_boundary": {
+            "incoming": {
+              "agi_kusd": 1976952,
+              "n1": 27763
+            },
+            "net_incoming_minus_outgoing": {
+              "agi_kusd": -585950,
+              "n1": -524
+            },
+            "net_sign": {
+              "agi_kusd": "negative",
+              "n1": "negative"
+            },
+            "outgoing": {
+              "agi_kusd": 2562902,
+              "n1": 28287
+            },
+            "strictly_opposed_n1_agi_net_signs": false
+          },
+          "own_minus_fixed_bridge_via_excluded_panel_members": {
+            "directed_cells": {
+              "incoming": [
+                [
+                  "41067",
+                  "41051"
+                ],
+                [
+                  "53011",
+                  "41051"
+                ]
+              ],
+              "outgoing": [
+                [
+                  "41051",
+                  "41067"
+                ],
+                [
+                  "41051",
+                  "53011"
+                ]
+              ]
+            },
+            "incoming": {
+              "agi_kusd": 442915,
+              "n1": 6141
+            },
+            "net_incoming_minus_outgoing": {
+              "agi_kusd": -244690,
+              "n1": -1258
+            },
+            "net_sign": {
+              "agi_kusd": "negative",
+              "n1": "negative"
+            },
+            "outgoing": {
+              "agi_kusd": 687605,
+              "n1": 7399
+            },
+            "strictly_opposed_n1_agi_net_signs": false
+          },
+          "published_member_domestic_sum": {
+            "incoming": {
+              "agi_kusd": 1976952,
+              "n1": 27763
+            },
+            "net_incoming_minus_outgoing": {
+              "agi_kusd": -585950,
+              "n1": -524
+            },
+            "net_sign": {
+              "agi_kusd": "negative",
+              "n1": "negative"
+            },
+            "outgoing": {
+              "agi_kusd": 2562902,
+              "n1": 28287
+            },
+            "strictly_opposed_n1_agi_net_signs": false
+          },
+          "strict_own_vs_fixed_sign_reversal": {
+            "agi_kusd": false,
+            "n1": true
+          }
+        },
+        {
+          "excluded_panel_members": [
+            "41051",
+            "53011"
+          ],
+          "fixed_exterior_only": {
+            "incoming": {
+              "agi_kusd": 1002361,
+              "n1": 12925
+            },
+            "net_incoming_minus_outgoing": {
+              "agi_kusd": -382879,
+              "n1": -641
+            },
+            "net_sign": {
+              "agi_kusd": "negative",
+              "n1": "negative"
+            },
+            "outgoing": {
+              "agi_kusd": 1385240,
+              "n1": 13566
+            },
+            "strictly_opposed_n1_agi_net_signs": false
+          },
+          "internal_directed_cells_removed_from_both_gross_totals": [],
+          "internal_total_removed_from_each_direction": {
+            "agi_kusd": 0,
+            "n1": 0
+          },
+          "members": [
+            "41067"
+          ],
+          "own_boundary": {
+            "incoming": {
+              "agi_kusd": 1472570,
+              "n1": 18357
+            },
+            "net_incoming_minus_outgoing": {
+              "agi_kusd": -354233,
+              "n1": -621
+            },
+            "net_sign": {
+              "agi_kusd": "negative",
+              "n1": "negative"
+            },
+            "outgoing": {
+              "agi_kusd": 1826803,
+              "n1": 18978
+            },
+            "strictly_opposed_n1_agi_net_signs": false
+          },
+          "own_minus_fixed_bridge_via_excluded_panel_members": {
+            "directed_cells": {
+              "incoming": [
+                [
+                  "41051",
+                  "41067"
+                ],
+                [
+                  "53011",
+                  "41067"
+                ]
+              ],
+              "outgoing": [
+                [
+                  "41067",
+                  "41051"
+                ],
+                [
+                  "41067",
+                  "53011"
+                ]
+              ]
+            },
+            "incoming": {
+              "agi_kusd": 470209,
+              "n1": 5432
+            },
+            "net_incoming_minus_outgoing": {
+              "agi_kusd": 28646,
+              "n1": 20
+            },
+            "net_sign": {
+              "agi_kusd": "positive",
+              "n1": "positive"
+            },
+            "outgoing": {
+              "agi_kusd": 441563,
+              "n1": 5412
+            },
+            "strictly_opposed_n1_agi_net_signs": false
+          },
+          "published_member_domestic_sum": {
+            "incoming": {
+              "agi_kusd": 1472570,
+              "n1": 18357
+            },
+            "net_incoming_minus_outgoing": {
+              "agi_kusd": -354233,
+              "n1": -621
+            },
+            "net_sign": {
+              "agi_kusd": "negative",
+              "n1": "negative"
+            },
+            "outgoing": {
+              "agi_kusd": 1826803,
+              "n1": 18978
+            },
+            "strictly_opposed_n1_agi_net_signs": false
+          },
+          "strict_own_vs_fixed_sign_reversal": {
+            "agi_kusd": false,
+            "n1": false
+          }
+        },
+        {
+          "excluded_panel_members": [
+            "41051",
+            "41067"
+          ],
+          "fixed_exterior_only": {
+            "incoming": {
+              "agi_kusd": 954799,
+              "n1": 10697
+            },
+            "net_incoming_minus_outgoing": {
+              "agi_kusd": 17224,
+              "n1": 312
+            },
+            "net_sign": {
+              "agi_kusd": "positive",
+              "n1": "positive"
+            },
+            "outgoing": {
+              "agi_kusd": 937575,
+              "n1": 10385
+            },
+            "strictly_opposed_n1_agi_net_signs": false
+          },
+          "internal_directed_cells_removed_from_both_gross_totals": [],
+          "internal_total_removed_from_each_direction": {
+            "agi_kusd": 0,
+            "n1": 0
+          },
+          "members": [
+            "53011"
+          ],
+          "own_boundary": {
+            "incoming": {
+              "agi_kusd": 1350441,
+              "n1": 14535
+            },
+            "net_incoming_minus_outgoing": {
+              "agi_kusd": 233268,
+              "n1": 1550
+            },
+            "net_sign": {
+              "agi_kusd": "positive",
+              "n1": "positive"
+            },
+            "outgoing": {
+              "agi_kusd": 1117173,
+              "n1": 12985
+            },
+            "strictly_opposed_n1_agi_net_signs": false
+          },
+          "own_minus_fixed_bridge_via_excluded_panel_members": {
+            "directed_cells": {
+              "incoming": [
+                [
+                  "41051",
+                  "53011"
+                ],
+                [
+                  "41067",
+                  "53011"
+                ]
+              ],
+              "outgoing": [
+                [
+                  "53011",
+                  "41051"
+                ],
+                [
+                  "53011",
+                  "41067"
+                ]
+              ]
+            },
+            "incoming": {
+              "agi_kusd": 395642,
+              "n1": 3838
+            },
+            "net_incoming_minus_outgoing": {
+              "agi_kusd": 216044,
+              "n1": 1238
+            },
+            "net_sign": {
+              "agi_kusd": "positive",
+              "n1": "positive"
+            },
+            "outgoing": {
+              "agi_kusd": 179598,
+              "n1": 2600
+            },
+            "strictly_opposed_n1_agi_net_signs": false
+          },
+          "published_member_domestic_sum": {
+            "incoming": {
+              "agi_kusd": 1350441,
+              "n1": 14535
+            },
+            "net_incoming_minus_outgoing": {
+              "agi_kusd": 233268,
+              "n1": 1550
+            },
+            "net_sign": {
+              "agi_kusd": "positive",
+              "n1": "positive"
+            },
+            "outgoing": {
+              "agi_kusd": 1117173,
+              "n1": 12985
+            },
+            "strictly_opposed_n1_agi_net_signs": false
+          },
+          "strict_own_vs_fixed_sign_reversal": {
+            "agi_kusd": false,
+            "n1": false
+          }
+        },
+        {
+          "excluded_panel_members": [
+            "53011"
+          ],
+          "fixed_exterior_only": {
+            "incoming": {
+              "agi_kusd": 2536398,
+              "n1": 34547
+            },
+            "net_incoming_minus_outgoing": {
+              "agi_kusd": -724139,
+              "n1": 93
+            },
+            "net_sign": {
+              "agi_kusd": "negative",
+              "n1": "positive"
+            },
+            "outgoing": {
+              "agi_kusd": 3260537,
+              "n1": 34454
+            },
+            "strictly_opposed_n1_agi_net_signs": true
+          },
+          "internal_directed_cells_removed_from_both_gross_totals": [
+            [
+              "41051",
+              "41067"
+            ],
+            [
+              "41067",
+              "41051"
+            ]
+          ],
+          "internal_total_removed_from_each_direction": {
+            "agi_kusd": 733526,
+            "n1": 8973
+          },
+          "members": [
+            "41051",
+            "41067"
+          ],
+          "own_boundary": {
+            "incoming": {
+              "agi_kusd": 2715996,
+              "n1": 37147
+            },
+            "net_incoming_minus_outgoing": {
+              "agi_kusd": -940183,
+              "n1": -1145
+            },
+            "net_sign": {
+              "agi_kusd": "negative",
+              "n1": "negative"
+            },
+            "outgoing": {
+              "agi_kusd": 3656179,
+              "n1": 38292
+            },
+            "strictly_opposed_n1_agi_net_signs": false
+          },
+          "own_minus_fixed_bridge_via_excluded_panel_members": {
+            "directed_cells": {
+              "incoming": [
+                [
+                  "53011",
+                  "41051"
+                ],
+                [
+                  "53011",
+                  "41067"
+                ]
+              ],
+              "outgoing": [
+                [
+                  "41051",
+                  "53011"
+                ],
+                [
+                  "41067",
+                  "53011"
+                ]
+              ]
+            },
+            "incoming": {
+              "agi_kusd": 179598,
+              "n1": 2600
+            },
+            "net_incoming_minus_outgoing": {
+              "agi_kusd": -216044,
+              "n1": -1238
+            },
+            "net_sign": {
+              "agi_kusd": "negative",
+              "n1": "negative"
+            },
+            "outgoing": {
+              "agi_kusd": 395642,
+              "n1": 3838
+            },
+            "strictly_opposed_n1_agi_net_signs": false
+          },
+          "published_member_domestic_sum": {
+            "incoming": {
+              "agi_kusd": 3449522,
+              "n1": 46120
+            },
+            "net_incoming_minus_outgoing": {
+              "agi_kusd": -940183,
+              "n1": -1145
+            },
+            "net_sign": {
+              "agi_kusd": "negative",
+              "n1": "negative"
+            },
+            "outgoing": {
+              "agi_kusd": 4389705,
+              "n1": 47265
+            },
+            "strictly_opposed_n1_agi_net_signs": false
+          },
+          "strict_own_vs_fixed_sign_reversal": {
+            "agi_kusd": false,
+            "n1": true
+          }
+        },
+        {
+          "excluded_panel_members": [
+            "41067"
+          ],
+          "fixed_exterior_only": {
+            "incoming": {
+              "agi_kusd": 2488836,
+              "n1": 32319
+            },
+            "net_incoming_minus_outgoing": {
+              "agi_kusd": -324036,
+              "n1": 1046
+            },
+            "net_sign": {
+              "agi_kusd": "negative",
+              "n1": "positive"
+            },
+            "outgoing": {
+              "agi_kusd": 2812872,
+              "n1": 31273
+            },
+            "strictly_opposed_n1_agi_net_signs": true
+          },
+          "internal_directed_cells_removed_from_both_gross_totals": [
+            [
+              "41051",
+              "53011"
+            ],
+            [
+              "53011",
+              "41051"
+            ]
+          ],
+          "internal_total_removed_from_each_direction": {
+            "agi_kusd": 396994,
+            "n1": 4567
+          },
+          "members": [
+            "41051",
+            "53011"
+          ],
+          "own_boundary": {
+            "incoming": {
+              "agi_kusd": 2930399,
+              "n1": 37731
+            },
+            "net_incoming_minus_outgoing": {
+              "agi_kusd": -352682,
+              "n1": 1026
+            },
+            "net_sign": {
+              "agi_kusd": "negative",
+              "n1": "positive"
+            },
+            "outgoing": {
+              "agi_kusd": 3283081,
+              "n1": 36705
+            },
+            "strictly_opposed_n1_agi_net_signs": true
+          },
+          "own_minus_fixed_bridge_via_excluded_panel_members": {
+            "directed_cells": {
+              "incoming": [
+                [
+                  "41067",
+                  "41051"
+                ],
+                [
+                  "41067",
+                  "53011"
+                ]
+              ],
+              "outgoing": [
+                [
+                  "41051",
+                  "41067"
+                ],
+                [
+                  "53011",
+                  "41067"
+                ]
+              ]
+            },
+            "incoming": {
+              "agi_kusd": 441563,
+              "n1": 5412
+            },
+            "net_incoming_minus_outgoing": {
+              "agi_kusd": -28646,
+              "n1": -20
+            },
+            "net_sign": {
+              "agi_kusd": "negative",
+              "n1": "negative"
+            },
+            "outgoing": {
+              "agi_kusd": 470209,
+              "n1": 5432
+            },
+            "strictly_opposed_n1_agi_net_signs": false
+          },
+          "published_member_domestic_sum": {
+            "incoming": {
+              "agi_kusd": 3327393,
+              "n1": 42298
+            },
+            "net_incoming_minus_outgoing": {
+              "agi_kusd": -352682,
+              "n1": 1026
+            },
+            "net_sign": {
+              "agi_kusd": "negative",
+              "n1": "positive"
+            },
+            "outgoing": {
+              "agi_kusd": 3680075,
+              "n1": 41272
+            },
+            "strictly_opposed_n1_agi_net_signs": true
+          },
+          "strict_own_vs_fixed_sign_reversal": {
+            "agi_kusd": false,
+            "n1": false
+          }
+        },
+        {
+          "excluded_panel_members": [
+            "41051"
+          ],
+          "fixed_exterior_only": {
+            "incoming": {
+              "agi_kusd": 1957160,
+              "n1": 23622
+            },
+            "net_incoming_minus_outgoing": {
+              "agi_kusd": -365655,
+              "n1": -329
+            },
+            "net_sign": {
+              "agi_kusd": "negative",
+              "n1": "negative"
+            },
+            "outgoing": {
+              "agi_kusd": 2322815,
+              "n1": 23951
+            },
+            "strictly_opposed_n1_agi_net_signs": false
+          },
+          "internal_directed_cells_removed_from_both_gross_totals": [
+            [
+              "41067",
+              "53011"
+            ],
+            [
+              "53011",
+              "41067"
+            ]
+          ],
+          "internal_total_removed_from_each_direction": {
+            "agi_kusd": 178246,
+            "n1": 1871
+          },
+          "members": [
+            "41067",
+            "53011"
+          ],
+          "own_boundary": {
+            "incoming": {
+              "agi_kusd": 2644765,
+              "n1": 31021
+            },
+            "net_incoming_minus_outgoing": {
+              "agi_kusd": -120965,
+              "n1": 929
+            },
+            "net_sign": {
+              "agi_kusd": "negative",
+              "n1": "positive"
+            },
+            "outgoing": {
+              "agi_kusd": 2765730,
+              "n1": 30092
+            },
+            "strictly_opposed_n1_agi_net_signs": true
+          },
+          "own_minus_fixed_bridge_via_excluded_panel_members": {
+            "directed_cells": {
+              "incoming": [
+                [
+                  "41051",
+                  "41067"
+                ],
+                [
+                  "41051",
+                  "53011"
+                ]
+              ],
+              "outgoing": [
+                [
+                  "41067",
+                  "41051"
+                ],
+                [
+                  "53011",
+                  "41051"
+                ]
+              ]
+            },
+            "incoming": {
+              "agi_kusd": 687605,
+              "n1": 7399
+            },
+            "net_incoming_minus_outgoing": {
+              "agi_kusd": 244690,
+              "n1": 1258
+            },
+            "net_sign": {
+              "agi_kusd": "positive",
+              "n1": "positive"
+            },
+            "outgoing": {
+              "agi_kusd": 442915,
+              "n1": 6141
+            },
+            "strictly_opposed_n1_agi_net_signs": false
+          },
+          "published_member_domestic_sum": {
+            "incoming": {
+              "agi_kusd": 2823011,
+              "n1": 32892
+            },
+            "net_incoming_minus_outgoing": {
+              "agi_kusd": -120965,
+              "n1": 929
+            },
+            "net_sign": {
+              "agi_kusd": "negative",
+              "n1": "positive"
+            },
+            "outgoing": {
+              "agi_kusd": 2943976,
+              "n1": 31963
+            },
+            "strictly_opposed_n1_agi_net_signs": true
+          },
+          "strict_own_vs_fixed_sign_reversal": {
+            "agi_kusd": false,
+            "n1": true
+          }
+        },
+        {
+          "excluded_panel_members": [],
+          "fixed_exterior_only": {
+            "incoming": {
+              "agi_kusd": 3491197,
+              "n1": 45244
+            },
+            "net_incoming_minus_outgoing": {
+              "agi_kusd": -706915,
+              "n1": 405
+            },
+            "net_sign": {
+              "agi_kusd": "negative",
+              "n1": "positive"
+            },
+            "outgoing": {
+              "agi_kusd": 4198112,
+              "n1": 44839
+            },
+            "strictly_opposed_n1_agi_net_signs": true
+          },
+          "internal_directed_cells_removed_from_both_gross_totals": [
+            [
+              "41051",
+              "41067"
+            ],
+            [
+              "41051",
+              "53011"
+            ],
+            [
+              "41067",
+              "41051"
+            ],
+            [
+              "41067",
+              "53011"
+            ],
+            [
+              "53011",
+              "41051"
+            ],
+            [
+              "53011",
+              "41067"
+            ]
+          ],
+          "internal_total_removed_from_each_direction": {
+            "agi_kusd": 1308766,
+            "n1": 15411
+          },
+          "members": [
+            "41051",
+            "41067",
+            "53011"
+          ],
+          "own_boundary": {
+            "incoming": {
+              "agi_kusd": 3491197,
+              "n1": 45244
+            },
+            "net_incoming_minus_outgoing": {
+              "agi_kusd": -706915,
+              "n1": 405
+            },
+            "net_sign": {
+              "agi_kusd": "negative",
+              "n1": "positive"
+            },
+            "outgoing": {
+              "agi_kusd": 4198112,
+              "n1": 44839
+            },
+            "strictly_opposed_n1_agi_net_signs": true
+          },
+          "own_minus_fixed_bridge_via_excluded_panel_members": {
+            "directed_cells": {
+              "incoming": [],
+              "outgoing": []
+            },
+            "incoming": {
+              "agi_kusd": 0,
+              "n1": 0
+            },
+            "net_incoming_minus_outgoing": {
+              "agi_kusd": 0,
+              "n1": 0
+            },
+            "net_sign": {
+              "agi_kusd": "zero",
+              "n1": "zero"
+            },
+            "outgoing": {
+              "agi_kusd": 0,
+              "n1": 0
+            },
+            "strictly_opposed_n1_agi_net_signs": false
+          },
+          "published_member_domestic_sum": {
+            "incoming": {
+              "agi_kusd": 4799963,
+              "n1": 60655
+            },
+            "net_incoming_minus_outgoing": {
+              "agi_kusd": -706915,
+              "n1": 405
+            },
+            "net_sign": {
+              "agi_kusd": "negative",
+              "n1": "positive"
+            },
+            "outgoing": {
+              "agi_kusd": 5506878,
+              "n1": 60250
+            },
+            "strictly_opposed_n1_agi_net_signs": true
+          },
+          "strict_own_vs_fixed_sign_reversal": {
+            "agi_kusd": false,
+            "n1": false
+          }
+        }
+      ],
+      "summary": {
+        "strict_own_vs_fixed_sign_reversals": {
+          "agi_kusd": [],
+          "n1": [
+            [
+              "41051"
+            ],
+            [
+              "41051",
+              "41067"
+            ],
+            [
+              "41067",
+              "53011"
+            ]
+          ]
+        },
+        "strictly_opposed_n1_agi_net_signs": {
+          "fixed_exterior_only": [
+            [
+              "41051"
+            ],
+            [
+              "41051",
+              "41067"
+            ],
+            [
+              "41051",
+              "53011"
+            ],
+            [
+              "41051",
+              "41067",
+              "53011"
+            ]
+          ],
+          "own_boundary": [
+            [
+              "41051",
+              "53011"
+            ],
+            [
+              "41067",
+              "53011"
+            ],
+            [
+              "41051",
+              "41067",
+              "53011"
+            ]
+          ]
+        },
+        "subset_count": 7
+      }
+    }
+  }
+}

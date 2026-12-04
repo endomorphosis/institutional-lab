@@ -95,3 +95,7 @@ python -m empirical.irs_county_mobility.agi_balance \
 
 The [county volume bridge](IRS_COUNTY_VOLUME_BRIDGE.md) separates the
 frozen-count forecast from diagnostics using observed counts.
+
+The [county boundary audit](IRS_COUNTY_BOUNDARY_LATTICE.md) compares each
+of the seven nonempty subsets' own domestic boundary with the exterior of
+the fixed three-county panel.

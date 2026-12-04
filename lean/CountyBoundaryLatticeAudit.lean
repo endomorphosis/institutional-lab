@@ -1,0 +1,5 @@
+import CountyBoundaryLattice
+
+#print axioms CountyBoundaryLattice.union_net
+#print axioms CountyBoundaryLattice.restored_boundary_bridge
+#print axioms CountyBoundaryLattice.negative_to_positive
