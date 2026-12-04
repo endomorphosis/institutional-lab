@@ -86,3 +86,7 @@ python3 -m validation.regime_deprivation_prospective.execute execute --output /t
 A separate [post-hoc harm-order audit](REGIME_FOUNDER_HARM_ORDER.md)
 tests whether the relative contrasts persist across monotone scores of
 death and streak status. It leaves this frozen analysis unchanged.
+
+The [post-hoc streak timing audit](REGIME_FOUNDER_STREAK_TIMING.md)
+keeps the original eight-tick endpoint and checks how a separate
+first-streak comparison changes across earlier scheduled cutoffs.
