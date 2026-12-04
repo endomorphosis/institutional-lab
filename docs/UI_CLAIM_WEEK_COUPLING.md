@@ -75,3 +75,6 @@ applications. No simulator defaults or world runs change.
 Reproduce with `python -m empirical.ui_claim_week_coupling.replay`.
 Regenerate the small observation from its raw vintage with
 `python -m empirical.ui_claim_week_coupling.freeze PATH_TO_AR539_CSV`.
+
+The [carryover queue check](UI_CLAIM_CARRYOVER_QUEUE.md) applies the
+same dated arrivals to illustrative pooled and ring-fenced service.
