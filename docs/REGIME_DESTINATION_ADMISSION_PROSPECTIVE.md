@@ -1,7 +1,8 @@
 # Prospective fixed-total receiving-policy experiment
 
-**Design freeze only.** There are no outcomes, no results from a population
-sample and no model or empirical claim about a regime. The earlier
+**Prospective design and measurement harness.** The frozen arms have not
+run. There are no new model outcomes, population data or empirical claims
+about a regime. The earlier
 [admission-only panel](REGIME_ADMISSION_EXIT_RESULTS.md) varied one ceiling
 at all three sites together. This experiment instead moves admission
 headroom across sites while keeping both total policy ceilings and every
@@ -103,3 +104,26 @@ real-world institutional verdict.
 python3 -m validation.regime_destination_admission_prospective.protocol --check
 python3 -m unittest discover -s empirical/tests -p test_regime_destination_admission_design.py -v
 ```
+
+## Auditing the harness without running the experiment
+
+```sh
+python3 -m unittest discover -s empirical/tests -p test_regime_destination_admission_harness.py -v
+```
+
+The fixture assembles all 384 keys from artificial tick records. It checks a
+known nonzero contrast, fallback, death/return, fee reconciliation, malformed
+input, and one-shot archive behavior. It does not instantiate any planned world.
+
+The runner records live-site digits directly from the current living population.
+The scorer has no engine import and reconstructs sites from a different record,
+the movement journal. This cross-check cannot detect a defect shared by both
+engine outputs. The opening digest and closing RNG digest are receipts, not
+raw state, and scorer validation is not authentication.
+
+Before any planned world runs, record independent review of the exact runner
+and scorer digests. Keep the same durable checkout for the single attempt.
+If the run stops, preserve the attempt marker and any candidate archive. Do
+not rerun by deleting the marker, moving to a fresh checkout, changing seeds,
+or replacing a malformed result. A completed candidate is written without
+overwrite before scoring; the final archive is linked only after validation.
