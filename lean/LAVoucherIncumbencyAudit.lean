@@ -1,0 +1,6 @@
+import LAVoucherIncumbency
+
+#print axioms LAVoucherIncumbency.overlap_sharp
+#print axioms LAVoucherIncumbency.net_diff_not_gross
+#print axioms LAVoucherIncumbency.no_later_only_identifies_endpoints
+#print axioms LAVoucherIncumbency.two_different_feasible_tables

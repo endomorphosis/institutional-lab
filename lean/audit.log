@@ -1571,3 +1571,7 @@
 'VoucherPreapproval.sufficient_funds_control' depends on axioms: [propext]
 'VoucherPreapproval.present_possible_iff' depends on axioms: [propext]
 'VoucherPreapproval.absorbed_rules_out_ground_with_missing_inputs' depends on axioms: [propext]
+'LAVoucherIncumbency.overlap_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LAVoucherIncumbency.net_diff_not_gross' depends on axioms: [propext, Quot.sound]
+'LAVoucherIncumbency.no_later_only_identifies_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LAVoucherIncumbency.two_different_feasible_tables' does not depend on any axioms
