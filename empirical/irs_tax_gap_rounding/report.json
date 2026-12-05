@@ -1,0 +1,100 @@
+{
+  "by_tax_row": {
+    "all_taxes": {
+      "display_identity_residual_billion": "0",
+      "lower_witness": {
+        "combined_late": "179/2",
+        "gross": "696",
+        "net": "1213/2",
+        "share": "179/1392"
+      },
+      "unreconciled_display_share": "15/116",
+      "unreconciled_display_share_in_bounds": true,
+      "upper_witness": {
+        "combined_late": "181/2",
+        "gross": "696",
+        "net": "1211/2",
+        "share": "181/1392"
+      }
+    },
+    "corporation_income": {
+      "display_identity_residual_billion": "0",
+      "lower_witness": {
+        "combined_late": "19/2",
+        "gross": "50",
+        "net": "81/2",
+        "share": "19/100"
+      },
+      "unreconciled_display_share": "1/5",
+      "unreconciled_display_share_in_bounds": true,
+      "upper_witness": {
+        "combined_late": "21/2",
+        "gross": "50",
+        "net": "79/2",
+        "share": "21/100"
+      }
+    },
+    "employment": {
+      "display_identity_residual_billion": "0",
+      "lower_witness": {
+        "combined_late": "15/2",
+        "gross": "127",
+        "net": "239/2",
+        "share": "15/254"
+      },
+      "unreconciled_display_share": "8/127",
+      "unreconciled_display_share_in_bounds": true,
+      "upper_witness": {
+        "combined_late": "17/2",
+        "gross": "127",
+        "net": "237/2",
+        "share": "17/254"
+      }
+    },
+    "estate": {
+      "display_identity_residual_billion": "3/5",
+      "lower_witness": {
+        "combined_late": "81/20",
+        "gross": "9/2",
+        "net": "9/20",
+        "share": "9/10"
+      },
+      "unreconciled_display_share": "4/5",
+      "unreconciled_display_share_in_bounds": false,
+      "upper_witness": {
+        "combined_late": "9/2",
+        "gross": "97/20",
+        "net": "7/20",
+        "share": "90/97"
+      }
+    },
+    "individual_income": {
+      "display_identity_residual_billion": "-1",
+      "lower_witness": {
+        "combined_late": "135/2",
+        "gross": "1029/2",
+        "net": "447",
+        "share": "45/343"
+      },
+      "unreconciled_display_share": "34/257",
+      "unreconciled_display_share_in_bounds": false,
+      "upper_witness": {
+        "combined_late": "68",
+        "gross": "1029/2",
+        "net": "893/2",
+        "share": "136/1029"
+      }
+    }
+  },
+  "common_rate_compatible_with_all_four_tax_types": false,
+  "raw_pdf_sha256": "a0234084c64dc52244e06353519fc2b1d89e8494ebb7ad9d7d2e27c377583f44",
+  "schema": "institutional-lab/irs-tax-gap-rounding/v1",
+  "scope": "separate row envelopes; no joint cross-type reconciliation constraint",
+  "strict_row_order_if_separated": [
+    "estate",
+    "corporation_income",
+    "individual_income",
+    "all_taxes",
+    "employment"
+  ]
+}
