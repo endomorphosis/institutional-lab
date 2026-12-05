@@ -61,3 +61,35 @@ python3 -m empirical.la_voucher_incumbency.audit
 python3 -m empirical.la_voucher_incumbency.audit --source-dir ../source
 python3 -m unittest discover -s empirical/tests -p test_la_voucher_incumbency.py -v
 ```
+
+## Even known linkage would not identify whose payments fell
+
+Hold the 15 later recipients fixed as a subset of the earlier 20. This
+is deliberately stronger than the reports justify. Treat the printed
+means as exact in a constructed panel and assume positive cent amounts
+with no other person-level payment constraints. Then **any integer from
+0 to 15 linked participants** can have a lower payment amount in the
+later snapshot, even while the reported means drop by $8.39.
+
+| Synthetic panel | Earlier amount for each of the 15 linked recipients | Earlier amount for each of the five earlier-only recipients | Later amount for each linked recipient |
+|---|---:|---:|---:|
+| All linked amounts rise | $890.00 | $958.80 | $898.81 |
+| All linked amounts fall | $900.00 | $928.80 | $898.81 |
+
+For the intermediate cases, give $900.00 to any `k` linked people and
+$890.00 to the other `15 − k` in the earlier snapshot. Give the five
+earlier-only people $958.80 minus $2.00 times `k` each. These amounts
+match both reported means and counts and keep the same 15 links. The
+[Lean proof](../lean/LAVoucherIncumbency.lean) checks existence for
+every admissible count using these three groups. This establishes a
+measurement boundary: matching rosters alone would not let a society
+model infer incumbent payment changes from two cross-sectional means;
+it needs linked amounts at comparable dates. The amounts here are not
+observed transactions, examples of known program-eligible awards, annual
+outlays, adequacy measures, or evidence about any regime. No new worlds
+or payment observations were produced.
+
+```sh
+python3 -m empirical.la_voucher_incumbency.payment_witness --source-dir ../source
+python3 -m unittest discover -s empirical/tests -p test_la_voucher_payment_witness.py -v
+```

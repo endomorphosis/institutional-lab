@@ -41,4 +41,26 @@ theorem two_different_feasible_tables :
   unfold Feasible
   decide
 
+/-- A three-group payment witness: both linked groups share the later
+amount; all five earlier-only amounts are the same. All amounts are cents.
+These are constructed panels, not observations or legal constraints. -/
+def PaymentPanel (fall rise beforeFall beforeRise after earlierOnly : Int) : Prop :=
+  0 ≤ fall ∧ 0 ≤ rise ∧ fall + rise = 15 ∧
+  0 < beforeFall ∧ 0 < beforeRise ∧ 0 < after ∧ 0 < earlierOnly ∧
+  after < beforeFall ∧ beforeRise < after ∧
+  fall * beforeFall + rise * beforeRise + 5 * earlierOnly = 20 * 90720 ∧
+  15 * after = 15 * 89881
+
+theorem payment_decline_count_sharp (fall : Int) :
+    (∃ rise beforeFall beforeRise after earlierOnly,
+      PaymentPanel fall rise beforeFall beforeRise after earlierOnly) ↔
+    0 ≤ fall ∧ fall ≤ 15 := by
+  constructor
+  · rintro ⟨rise, bf, br, a, eo, hf, hr, hs, _⟩
+    omega
+  · rintro ⟨hf, hu⟩
+    refine ⟨15 - fall, 90000, 89000, 89881, 95880 - 200 * fall, ?_⟩
+    unfold PaymentPanel
+    omega
+
 end LAVoucherIncumbency
