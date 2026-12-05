@@ -1557,3 +1557,7 @@
 'SplitBenefitSchedule.full_threshold_unchanged' depends on axioms: [propext, Quot.sound]
 'SplitBenefitSchedule.low_threshold_moves_earlier' depends on axioms: [propext, Quot.sound]
 'SplitBenefitSchedule.high_threshold_unchanged' depends on axioms: [propext, Quot.sound]
+'ApprovalDocket.approval_requires_dated_vote' depends on axioms: [propext, Quot.sound]
+'ApprovalDocket.amount_partitions' depends on axioms: [propext, Quot.sound]
+'ApprovalDocket.later_cutoff_does_not_reduce_approved_amount' depends on axioms: [propext, Quot.sound]
+'ApprovalDocket.future_vote_not_counted' depends on axioms: [propext, Quot.sound]

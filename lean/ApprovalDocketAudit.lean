@@ -1,0 +1,6 @@
+import ApprovalDocket
+
+#print axioms ApprovalDocket.approval_requires_dated_vote
+#print axioms ApprovalDocket.amount_partitions
+#print axioms ApprovalDocket.later_cutoff_does_not_reduce_approved_amount
+#print axioms ApprovalDocket.future_vote_not_counted

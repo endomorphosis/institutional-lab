@@ -82,3 +82,7 @@ For a separate administrative timing benchmark, see the
 [Georgia split benefit calendar](GEORGIA_SNAP_SPLIT_CALENDAR.md).
 It distinguishes first from full scheduled availability, not control
 of an office or treasury.
+
+The [Detroit contract docket](DETROIT_FRC_APPROVAL_DOCKET.md) supplies
+a separate administrative example of a recorded deferral. It does
+not measure treasury custody or when any disbursement took place.
