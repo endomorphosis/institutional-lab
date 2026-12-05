@@ -92,3 +92,7 @@ Verify the retained outcomes without generating new worlds:
 ```sh
 python3 -m unittest discover -s empirical/tests -p test_regime_destination_admission_results.py -v
 ```
+
+For a post-hoc partition of the same archived endpoints by the roomier
+site's relation to origin and destination, see the
+[geometry replay](REGIME_DESTINATION_ADMISSION_GEOMETRY.md).

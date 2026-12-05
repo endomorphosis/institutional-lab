@@ -1,0 +1,4 @@
+import ReceivingEndpointGeometry
+#print axioms ReceivingEndpointGeometry.partition
+#print axioms ReceivingEndpointGeometry.uniform_balance
+#print axioms ReceivingEndpointGeometry.comparator_adds
