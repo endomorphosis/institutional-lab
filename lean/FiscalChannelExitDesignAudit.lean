@@ -1,0 +1,7 @@
+import FiscalChannelExitDesign
+
+#print axioms FiscalChannelExitDesign.closed_exit_reduction
+#print axioms FiscalChannelExitDesign.exit_invariant_offsets_cancel
+#print axioms FiscalChannelExitDesign.joint_invariant_offsets_cancel
+#print axioms FiscalChannelExitDesign.rail_invariant_offsets_cancel
+#print axioms FiscalChannelExitDesign.comparator_common_offset_cancels

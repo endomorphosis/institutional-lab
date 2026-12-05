@@ -1,0 +1,189 @@
+{
+  "baseline": {
+    "overrides": {
+      "conflict_enabled": false,
+      "endogenous_enforcement": false,
+      "exit_enabled": false,
+      "group_capacity": 36,
+      "horizon": 4,
+      "reproductive_enabled": true,
+      "resistance_enabled": false
+    },
+    "settings_reference": "institutional_lab/exit_placement_assay.py:SETTINGS"
+  },
+  "checked_reference_seeds": {
+    "validation/regime_admission_exit_prospective/design.json": [
+      2026277680,
+      1863523760,
+      2512114712,
+      3398000488
+    ],
+    "validation/regime_capacity_exit_prospective/design.json": [
+      2016796655,
+      3989543499,
+      917851552,
+      2608293601
+    ],
+    "validation/regime_deprivation_prospective/design.json": [
+      3899425298,
+      1975801966,
+      3740559324,
+      4127216189,
+      1459607026,
+      1756159417,
+      903429319,
+      1165728921
+    ],
+    "validation/regime_destination_admission_prospective/design.json": [
+      1667979356,
+      377273686,
+      341700965,
+      3104357978
+    ],
+    "validation/regime_placement_exit/design.json": [
+      880,
+      881,
+      882,
+      883
+    ]
+  },
+  "environments": [
+    "abundant",
+    "constrained"
+  ],
+  "execution": {
+    "baseline_worlds": 24,
+    "branches": 576,
+    "design_only": true,
+    "execute_once_after_exact_review": true,
+    "focal_openings": 72,
+    "never_run_frozen_panels": [
+      404,
+      412
+    ],
+    "phase_branches_rejoin_baseline": false
+  },
+  "focal_sites": [
+    0,
+    1,
+    2
+  ],
+  "gate": {
+    "discretionary_food_units": 1,
+    "exit_enabled": [
+      false,
+      true
+    ],
+    "joint_at_request": [
+      false,
+      true
+    ],
+    "protected_floor": "treasury_reserve + governance_food",
+    "standing_channel_live": [
+      false,
+      true
+    ],
+    "standing_food_units": 2
+  },
+  "initial_regimes": [
+    "neo_monarchy",
+    "resident_vote",
+    "hereditary"
+  ],
+  "parent": "533bb86730199bacd1e77a9f46e09ab17126f578",
+  "phase_tick": 4,
+  "pinned_inputs": {
+    "docs/SPLIT_CUSTODY_PAYMENTS.md": {
+      "bytes": 4554,
+      "sha256": "f9b8d1f707d38c0c2de2556b26989a5bff41f821571ee236d8278be3b22706b7"
+    },
+    "institutional_lab/exit_placement_assay.py": {
+      "bytes": 4965,
+      "sha256": "6aa9f65d311b62eb0bcbb7958647b4cbd4c84ad999717e485e6cbadba1101ff7"
+    },
+    "institutional_lab/household_migration.py": {
+      "bytes": 24566,
+      "sha256": "eb04b2945b4d370fcbadef5c8a615722e86440a51c5efad0824a73d7aeb83235"
+    },
+    "institutional_lab/integrated_ledger.py": {
+      "bytes": 2104,
+      "sha256": "b0add0d1d55f00fb38999c0c8d0c20f11bde99f43570b228f3457efab3fcaa49"
+    },
+    "institutional_lab/integrated_society.py": {
+      "bytes": 46336,
+      "sha256": "0ba45e6f07d4b184a9a534f5de10575f33f574f64fab6deea687bd7c35783710"
+    },
+    "validation/regime_admission_exit_prospective/design.json": {
+      "bytes": 4792,
+      "sha256": "1ab33ae30fb16ced173b4679357732e799631d23e73e34dbe5abe322b2d57a97"
+    },
+    "validation/regime_capacity_exit_prospective/design.json": {
+      "bytes": 38777,
+      "sha256": "03c11b568f947df5763c2819a8d2f97f4e3b75455fb1348c79f6fa35b52febcf"
+    },
+    "validation/regime_deprivation_prospective/design.json": {
+      "bytes": 36936,
+      "sha256": "71dd938130fc2cb35509e26d466f6a956d2b7a5328e311e65c8c1e325444ad54"
+    },
+    "validation/regime_destination_admission_prospective/design.json": {
+      "bytes": 5631,
+      "sha256": "93f67030a948743aee72c7ff7ae27c0c2f620067fb15ac687e264adec8f92389"
+    },
+    "validation/regime_placement_exit/design.json": {
+      "bytes": 588,
+      "sha256": "34738fde4bdfeeb44d612392bca382600ce538edd51966411c25ca77ad988a5c"
+    },
+    "validation/treasury_exit_readiness/assay.py": {
+      "bytes": 9293,
+      "sha256": "920495ed5d54ea06280bad65b26e1644c0bddc635d1d635d66611a1042bcd78e"
+    }
+  },
+  "placements": [
+    [
+      "neo_monarchy",
+      "resident_vote",
+      "hereditary"
+    ],
+    [
+      "neo_monarchy",
+      "hereditary",
+      "resident_vote"
+    ],
+    [
+      "resident_vote",
+      "neo_monarchy",
+      "hereditary"
+    ],
+    [
+      "resident_vote",
+      "hereditary",
+      "neo_monarchy"
+    ],
+    [
+      "hereditary",
+      "neo_monarchy",
+      "resident_vote"
+    ],
+    [
+      "hereditary",
+      "resident_vote",
+      "neo_monarchy"
+    ]
+  ],
+  "primary": {
+    "denominator": "all alive focal residents just before treatment; fixed across branches of that opening",
+    "estimand": "[(rail on minus off under split) minus (rail on minus off under joint)] of exit-on minus exit-off, then Neo minus each comparator",
+    "metric": "alive_away_after_phase_per_opening_focal_resident",
+    "pooling": "pool people within each cell and scope; report both comparisons, pooled and each ecology-seed block"
+  },
+  "schema": "institutional-lab/fiscal-channel-exit-prospective/v1",
+  "seed_indices": [
+    0,
+    1
+  ],
+  "seed_prefix_utf8": "institutional-lab/fiscal-channel-exit/v1:",
+  "seeds": [
+    1873295231,
+    4141991775
+  ]
+}
