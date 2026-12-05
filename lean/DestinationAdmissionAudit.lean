@@ -1,0 +1,4 @@
+import DestinationAdmission
+
+#print axioms DestinationAdmission.quote_local_at_fixed_load
+#print axioms DestinationAdmission.equal_sum_can_change_both_routes

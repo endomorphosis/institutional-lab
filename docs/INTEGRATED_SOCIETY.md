@@ -94,3 +94,10 @@ For each held hereditary location it compares a neo-monarchy/resident-vote
 swap, retaining fixed-founder meals and survival separately from the changing
 resident stock. In this synthetic panel the founder-meal gap changes sign
 on average, but individual swaps disagree. No new empirical calibration.
+
+## Opt-in receiving-site admission policy
+
+The [receiving-site adapter](DESTINATION_ADMISSION_CEILINGS.md) can apply
+different admission-only limits at physically indexed sites without
+changing the shared hard capacity or existing default. It is a mechanism
+for later matched comparisons, not an empirical housing or exit model.
