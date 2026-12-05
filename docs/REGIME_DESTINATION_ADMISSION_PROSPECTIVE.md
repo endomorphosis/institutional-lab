@@ -1,8 +1,9 @@
 # Prospective fixed-total receiving-policy experiment
 
-**Prospective design and measurement harness.** The frozen arms have not
-run. There are no new model outcomes, population data or empirical claims
-about a regime. The earlier
+**Prospective design and measurement harness.** This page records the
+pre-execution design. See the separate
+[one-shot simulation results](REGIME_DESTINATION_ADMISSION_RESULTS.md);
+they are not empirical calibration. The earlier
 [admission-only panel](REGIME_ADMISSION_EXIT_RESULTS.md) varied one ceiling
 at all three sites together. This experiment instead moves admission
 headroom across sites while keeping both total policy ceilings and every
