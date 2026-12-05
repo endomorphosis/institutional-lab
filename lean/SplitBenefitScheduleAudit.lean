@@ -1,0 +1,6 @@
+import SplitBenefitSchedule
+
+#print axioms SplitBenefitSchedule.split_amount_dominates
+#print axioms SplitBenefitSchedule.full_threshold_unchanged
+#print axioms SplitBenefitSchedule.low_threshold_moves_earlier
+#print axioms SplitBenefitSchedule.high_threshold_unchanged

@@ -77,3 +77,8 @@ and counts of paid versus scheduled obligations on both sides of handoffs.
 python3 -m validation.split_custody_payments.replay
 python3 -m unittest discover -s empirical/tests -p test_split_custody_payments.py -v
 ```
+
+For a separate administrative timing benchmark, see the
+[Georgia split benefit calendar](GEORGIA_SNAP_SPLIT_CALENDAR.md).
+It distinguishes first from full scheduled availability, not control
+of an office or treasury.

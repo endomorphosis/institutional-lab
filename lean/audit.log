@@ -1553,3 +1553,7 @@
 'SplitCustodyPayments.split_blocks_discretion' depends on axioms: [propext, Quot.sound]
 'SplitCustodyPayments.live_standing_can_pay' depends on axioms: [propext]
 'SplitCustodyPayments.outage_matches_joint_at_same_opening' depends on axioms: [propext]
+'SplitBenefitSchedule.split_amount_dominates' depends on axioms: [propext]
+'SplitBenefitSchedule.full_threshold_unchanged' depends on axioms: [propext, Quot.sound]
+'SplitBenefitSchedule.low_threshold_moves_earlier' depends on axioms: [propext, Quot.sound]
+'SplitBenefitSchedule.high_threshold_unchanged' depends on axioms: [propext, Quot.sound]
