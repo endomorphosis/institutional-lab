@@ -1,0 +1,4 @@
+import CmtoResidenceCoverage
+#print axioms CmtoResidenceCoverage.attainable_iff
+#print axioms CmtoResidenceCoverage.change_bound
+#print axioms CmtoResidenceCoverage.change_corners

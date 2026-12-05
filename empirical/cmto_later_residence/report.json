@@ -1,0 +1,153 @@
+{
+  "hypothetical_only": {
+    "assumptions": [
+      "Treat displayed Appendix 5 rates as if they were compatible standardized observed rates.",
+      "Coverage scenarios apply to both dates; they are not estimates or voucher retention.",
+      "Outcomes for untracked units can be either binary value at each date without transition restrictions."
+    ],
+    "equal_coverage_minimum_for_strictly_positive_final_lower_bound_is_exclusive": "1000/1313",
+    "scenarios": [
+      {
+        "change_if_date_completions_unrestricted": [
+          "-2177/4000",
+          "1823/4000"
+        ],
+        "control_coverage": "3/4",
+        "final_difference": [
+          "-61/4000",
+          "1939/4000"
+        ],
+        "initial_difference": [
+          "29/1000",
+          "529/1000"
+        ],
+        "treatment_coverage": "3/4"
+      },
+      {
+        "change_if_date_completions_unrestricted": [
+          "-559/1250",
+          "441/1250"
+        ],
+        "control_coverage": "4/5",
+        "final_difference": [
+          "63/1250",
+          "563/1250"
+        ],
+        "initial_difference": [
+          "61/625",
+          "311/625"
+        ],
+        "treatment_coverage": "4/5"
+      },
+      {
+        "change_if_date_completions_unrestricted": [
+          "-7981/20000",
+          "6019/20000"
+        ],
+        "control_coverage": "4/5",
+        "final_difference": [
+          "1509/20000",
+          "8509/20000"
+        ],
+        "initial_difference": [
+          "249/2000",
+          "949/2000"
+        ],
+        "treatment_coverage": "17/20"
+      }
+    ],
+    "unit": "fraction of opening target cohort"
+  },
+  "limits": [
+    "Appendix 5 removes lease-up conditioning but refers to the tracking rules in Figure 6.",
+    "The pooled control is a raw mean; adjusted treatment is that mean plus a housing-authority fixed-effect estimate.",
+    "No matching observed/missing arm-by-authority counts found in the public materials checked.",
+    "Qualifying-area snapshots are not linked returns, same-neighborhood residence, or political exit.",
+    "The sensitivity bounds are not estimated full-cohort effects or statistical intervals."
+  ],
+  "paper": "https://doi.org/10.1257/aer.20200407",
+  "published_snapshots": {
+    "leased_households": {
+      "initial_measure_average_move_date": "2019-02-07",
+      "reported_initial_to_final_change": -76,
+      "reported_standard_error_of_change": 73,
+      "rows": [
+        {
+          "control_observed": 197,
+          "date": "initial_lease",
+          "difference": 438,
+          "treatment_adjusted": 635
+        },
+        {
+          "control_observed": 219,
+          "date": "2020-02-07",
+          "difference": 419,
+          "treatment_adjusted": 638
+        },
+        {
+          "control_observed": 211,
+          "date": "2021-02-07",
+          "difference": 397,
+          "treatment_adjusted": 608
+        },
+        {
+          "control_observed": 224,
+          "date": "2022-02-07",
+          "difference": 362,
+          "treatment_adjusted": 586
+        }
+      ],
+      "source": {
+        "bytes": 870862,
+        "figure": "Figure 6 (printed page 1310)",
+        "filename": "cmto-aer-article.pdf",
+        "page": 30,
+        "sha256": "a8d333fa23c4d6678d2d4360e59140b152264c30257355d77bc1f0647bdfd57b",
+        "url": "https://economics.mit.edu/sites/default/files/inline-files/creating-moves-to-opportunity.pdf"
+      },
+      "unit": "tenths of a percentage point"
+    },
+    "no_lease_up_condition": {
+      "initial_measure_average_move_date": "2019-02-07",
+      "reported_initial_to_final_change": -59,
+      "reported_standard_error_of_change": 66,
+      "rows": [
+        {
+          "control_observed": 166,
+          "date": "initial_lease",
+          "difference": 372,
+          "treatment_adjusted": 538
+        },
+        {
+          "control_observed": 179,
+          "date": "2020-02-07",
+          "difference": 347,
+          "treatment_adjusted": 526
+        },
+        {
+          "control_observed": 178,
+          "date": "2021-02-07",
+          "difference": 328,
+          "treatment_adjusted": 506
+        },
+        {
+          "control_observed": 188,
+          "date": "2022-02-07",
+          "difference": 313,
+          "treatment_adjusted": 501
+        }
+      ],
+      "source": {
+        "bytes": 1647687,
+        "figure": "Online Appendix Figure 5",
+        "filename": "cmto-aer-appendix.pdf",
+        "page": 37,
+        "sha256": "540db8c80dad4f8e63556d726f340230912e9655a901e96af069f31932ef6e2c",
+        "url": "https://www.aeaweb.org/content/file?id=20485"
+      },
+      "unit": "tenths of a percentage point"
+    }
+  },
+  "replication_archive": "https://doi.org/10.3886/E193486V1",
+  "schema": "institutional-lab/cmto-later-residence/v1"
+}

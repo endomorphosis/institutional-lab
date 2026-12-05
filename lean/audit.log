@@ -1525,3 +1525,6 @@
 'DestinationAdmission.equal_sum_can_change_both_routes' depends on axioms: [propext]
 'DestinationAdmissionDesign.unchanged_off_arms_cancel' depends on axioms: [propext, Quot.sound]
 'DestinationAdmissionDesign.rotation_totals_match_uniform' does not depend on any axioms
+'CmtoResidenceCoverage.attainable_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CmtoResidenceCoverage.change_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CmtoResidenceCoverage.change_corners' depends on axioms: [propext, Classical.choice, Quot.sound]

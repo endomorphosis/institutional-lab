@@ -66,3 +66,6 @@ python -m unittest empirical.tests.test_cmto_destination
 
 The [Phase 2 replication](CMTO_PHASE_TWO_BENCHMARK.md) checks where the same
 accounting generalizes and where the overall lease-up response differs.
+
+For a separate Phase 1 follow-up sample, see the
+[later residence benchmark](CMTO_LATER_RESIDENCE_BENCHMARK.md).
