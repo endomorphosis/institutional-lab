@@ -75,3 +75,6 @@ liability fixed and varies when the host receives reimbursements.
 The [regional tax-base comparison](REGIONAL_TAX_BASE_EXIT.md) covers
 a separate fiscal exposure: how much usable base leaves the region
 when eligible capacity leaves a member jurisdiction.
+
+For empirical limits of billed rather than absorbed voucher records, see
+[the MTW portability benchmark](MTW_BILLED_PORTABILITY_BENCHMARK.md).

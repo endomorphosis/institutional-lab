@@ -1,0 +1,184 @@
+{
+  "comparison_agencies": 118,
+  "mtw_agencies": 38,
+  "port_ins": {
+    "hypothetical_fixed_reference_denominator": {
+      "billed_gap_using_arm_display_rounding_only_bp": [
+        100,
+        120
+      ],
+      "negative_guaranteed_only_if_absorbed_difference_strictly_below_bp": -120,
+      "positive_guaranteed_only_if_absorbed_difference_strictly_above_bp": -100,
+      "scenarios": [
+        {
+          "absorbed_mtw_minus_comparison_bp": 0,
+          "band_bp": [
+            100,
+            120
+          ],
+          "strict_sign": "positive"
+        },
+        {
+          "absorbed_mtw_minus_comparison_bp": -100,
+          "band_bp": [
+            0,
+            20
+          ],
+          "strict_sign": "not_strictly_identified"
+        },
+        {
+          "absorbed_mtw_minus_comparison_bp": -110,
+          "band_bp": [
+            -10,
+            10
+          ],
+          "strict_sign": "not_strictly_identified"
+        },
+        {
+          "absorbed_mtw_minus_comparison_bp": -120,
+          "band_bp": [
+            -20,
+            0
+          ],
+          "strict_sign": "not_strictly_identified"
+        },
+        {
+          "absorbed_mtw_minus_comparison_bp": -121,
+          "band_bp": [
+            -21,
+            -1
+          ],
+          "strict_sign": "negative"
+        }
+      ],
+      "units": "basis points (100 bp = 1 percentage point)"
+    },
+    "published": {
+      "mean_count": {
+        "comparison": "130.7",
+        "comparison_only_90_pct_interval": [
+          "85.1",
+          "176.2"
+        ],
+        "difference": "120.6",
+        "mtw": "251.3"
+      },
+      "mean_share_pct": {
+        "comparison": "3.2",
+        "comparison_only_90_pct_interval": [
+          "2.2",
+          "4.1"
+        ],
+        "difference": "1.1",
+        "mtw": "4.3"
+      },
+      "median_count": {
+        "comparison": "22.3",
+        "comparison_only_90_pct_interval": null,
+        "difference": "115.3",
+        "mtw": "137.6"
+      }
+    }
+  },
+  "port_outs": {
+    "hypothetical_fixed_reference_denominator": {
+      "billed_gap_using_arm_display_rounding_only_bp": [
+        -60,
+        -40
+      ],
+      "negative_guaranteed_only_if_absorbed_difference_strictly_below_bp": 40,
+      "positive_guaranteed_only_if_absorbed_difference_strictly_above_bp": 60,
+      "scenarios": [
+        {
+          "absorbed_mtw_minus_comparison_bp": 0,
+          "band_bp": [
+            -60,
+            -40
+          ],
+          "strict_sign": "negative"
+        },
+        {
+          "absorbed_mtw_minus_comparison_bp": 40,
+          "band_bp": [
+            -20,
+            0
+          ],
+          "strict_sign": "not_strictly_identified"
+        },
+        {
+          "absorbed_mtw_minus_comparison_bp": 50,
+          "band_bp": [
+            -10,
+            10
+          ],
+          "strict_sign": "not_strictly_identified"
+        },
+        {
+          "absorbed_mtw_minus_comparison_bp": 60,
+          "band_bp": [
+            0,
+            20
+          ],
+          "strict_sign": "not_strictly_identified"
+        },
+        {
+          "absorbed_mtw_minus_comparison_bp": 61,
+          "band_bp": [
+            1,
+            21
+          ],
+          "strict_sign": "positive"
+        }
+      ],
+      "units": "basis points (100 bp = 1 percentage point)"
+    },
+    "published": {
+      "mean_count": {
+        "comparison": "172.7",
+        "comparison_only_90_pct_interval": [
+          "122.7",
+          "222.7"
+        ],
+        "difference": "55.5",
+        "mtw": "228.2"
+      },
+      "mean_share_pct": {
+        "comparison": "3.1",
+        "comparison_only_90_pct_interval": [
+          "2.7",
+          "3.6"
+        ],
+        "difference": "-0.5",
+        "mtw": "2.6"
+      },
+      "median_count": {
+        "comparison": "75.3",
+        "comparison_only_90_pct_interval": null,
+        "difference": "-11.3",
+        "mtw": "64.0"
+      }
+    }
+  },
+  "schema": "institutional-lab/mtw-billed-portability/v1",
+  "scope": [
+    "Agency-level displayed means, medians and average shares, not participant move rates.",
+    "Comparison agencies are weighted; share denominator is voucher stock administered by the agency.",
+    "Exhibit omits absorbed ports in both directions; accounting channel is not residential trajectory.",
+    "Sensitivity holds reference denominators, weights and snapshot fixed while adding disjoint absorbed numerators.",
+    "Rounding uses displayed arm rates only; illustrative absorbed differentials are not estimated.",
+    "No CI for completed contrast, causal effect, simulator calibration, nor institutional ranking."
+  ],
+  "source": {
+    "bytes": 324915,
+    "data": "HUD FY 2013 and FY 2014 VMS",
+    "filename": "mtw-portability-abt.pdf",
+    "pages": [
+      31,
+      50
+    ],
+    "publication": "Abt Associates / PAHRC, July 25, 2017",
+    "sha256": "bfe9bb3d818dfe15d3aa445592175332762b11e0ee8d82f1c0ebc5aa1e66994c",
+    "table": "Exhibit 12",
+    "url": "https://www.pahrc.org/wp-content/uploads/2025/07/Testing_Performance_Measures_for_the_Moving_To_Work_Program_Report.pdf"
+  }
+}
