@@ -83,3 +83,6 @@ regime effect. No new world ran and no simulation default changed.
 
 The [composition and survival replay](SUCCESSOR_COMPOSITION_SURVIVAL.md)
 checks the same retention assumptions under equal polity weighting.
+
+The [persistent-risk comparison](SUCCESSOR_PERSISTENT_CLAIM_RISK.md)
+holds first-bin survival fixed but changes dependence within a claim.
