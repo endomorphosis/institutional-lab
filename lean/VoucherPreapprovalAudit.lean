@@ -1,0 +1,7 @@
+import VoucherPreapproval
+
+#print axioms VoucherPreapproval.payer_switch_iff
+#print axioms VoucherPreapproval.same_cost_control
+#print axioms VoucherPreapproval.sufficient_funds_control
+#print axioms VoucherPreapproval.present_possible_iff
+#print axioms VoucherPreapproval.absorbed_rules_out_ground_with_missing_inputs
