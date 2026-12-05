@@ -1,0 +1,4 @@
+import DestinationAdmissionDesign
+
+#print axioms DestinationAdmissionDesign.unchanged_off_arms_cancel
+#print axioms DestinationAdmissionDesign.rotation_totals_match_uniform
