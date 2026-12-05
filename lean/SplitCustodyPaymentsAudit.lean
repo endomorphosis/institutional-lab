@@ -1,0 +1,8 @@
+import SplitCustodyPayments
+
+#print axioms SplitCustodyPayments.joint_requires_both
+#print axioms SplitCustodyPayments.pay_le_balance
+#print axioms SplitCustodyPayments.settlement_conserves_balance
+#print axioms SplitCustodyPayments.split_blocks_discretion
+#print axioms SplitCustodyPayments.live_standing_can_pay
+#print axioms SplitCustodyPayments.outage_matches_joint_at_same_opening

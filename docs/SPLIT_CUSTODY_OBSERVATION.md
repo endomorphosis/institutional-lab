@@ -78,3 +78,7 @@ calibration or real-regime ranking follows from the fixture.
 python3 -m validation.enforcement_split_custody.observer validation/enforcement_split_custody/synthetic_trace.json --as-of 5
 python3 -m unittest discover -s empirical/tests -p test_enforcement_split_custody.py -v
 ```
+
+The separate [split-custody payment ledger](SPLIT_CUSTODY_PAYMENTS.md)
+takes a complete custody history as a synthetic input and tests what
+payment rules imply. It does not impute any missing close in this observer.

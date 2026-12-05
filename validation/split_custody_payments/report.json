@@ -1,0 +1,613 @@
+{
+  "scenarios": {
+    "channel_outage_at_split": {
+      "continuity_joint": {
+        "closes": [
+          {
+            "closing": 10,
+            "custody": 1,
+            "discretionary_paid": 3,
+            "discretionary_request": 3,
+            "discretionary_status": "paid",
+            "office": 1,
+            "opening": 15,
+            "requester": 1,
+            "standing_channel_live": true,
+            "standing_due": 2,
+            "standing_paid": 2,
+            "standing_status": "paid"
+          },
+          {
+            "closing": 10,
+            "custody": 1,
+            "discretionary_paid": 0,
+            "discretionary_request": 3,
+            "discretionary_status": "not_authorized",
+            "office": 2,
+            "opening": 10,
+            "requester": 1,
+            "standing_channel_live": false,
+            "standing_due": 2,
+            "standing_paid": 0,
+            "standing_status": "not_authorized"
+          },
+          {
+            "closing": 5,
+            "custody": 2,
+            "discretionary_paid": 3,
+            "discretionary_request": 3,
+            "discretionary_status": "paid",
+            "office": 2,
+            "opening": 10,
+            "requester": 2,
+            "standing_channel_live": true,
+            "standing_due": 2,
+            "standing_paid": 2,
+            "standing_status": "paid"
+          }
+        ],
+        "closing": 5,
+        "discretionary_paid": 6,
+        "opening": 15,
+        "standing_paid": 4
+      },
+      "custodian_all": {
+        "closes": [
+          {
+            "closing": 10,
+            "custody": 1,
+            "discretionary_paid": 3,
+            "discretionary_request": 3,
+            "discretionary_status": "paid",
+            "office": 1,
+            "opening": 15,
+            "requester": 1,
+            "standing_channel_live": true,
+            "standing_due": 2,
+            "standing_paid": 2,
+            "standing_status": "paid"
+          },
+          {
+            "closing": 5,
+            "custody": 1,
+            "discretionary_paid": 3,
+            "discretionary_request": 3,
+            "discretionary_status": "paid",
+            "office": 2,
+            "opening": 10,
+            "requester": 1,
+            "standing_channel_live": false,
+            "standing_due": 2,
+            "standing_paid": 2,
+            "standing_status": "paid"
+          },
+          {
+            "closing": 0,
+            "custody": 2,
+            "discretionary_paid": 3,
+            "discretionary_request": 3,
+            "discretionary_status": "paid",
+            "office": 2,
+            "opening": 5,
+            "requester": 2,
+            "standing_channel_live": true,
+            "standing_due": 2,
+            "standing_paid": 2,
+            "standing_status": "paid"
+          }
+        ],
+        "closing": 0,
+        "discretionary_paid": 9,
+        "opening": 15,
+        "standing_paid": 6
+      },
+      "joint_all": {
+        "closes": [
+          {
+            "closing": 10,
+            "custody": 1,
+            "discretionary_paid": 3,
+            "discretionary_request": 3,
+            "discretionary_status": "paid",
+            "office": 1,
+            "opening": 15,
+            "requester": 1,
+            "standing_channel_live": true,
+            "standing_due": 2,
+            "standing_paid": 2,
+            "standing_status": "paid"
+          },
+          {
+            "closing": 10,
+            "custody": 1,
+            "discretionary_paid": 0,
+            "discretionary_request": 3,
+            "discretionary_status": "not_authorized",
+            "office": 2,
+            "opening": 10,
+            "requester": 1,
+            "standing_channel_live": false,
+            "standing_due": 2,
+            "standing_paid": 0,
+            "standing_status": "not_authorized"
+          },
+          {
+            "closing": 5,
+            "custody": 2,
+            "discretionary_paid": 3,
+            "discretionary_request": 3,
+            "discretionary_status": "paid",
+            "office": 2,
+            "opening": 10,
+            "requester": 2,
+            "standing_channel_live": true,
+            "standing_due": 2,
+            "standing_paid": 2,
+            "standing_status": "paid"
+          }
+        ],
+        "closing": 5,
+        "discretionary_paid": 6,
+        "opening": 15,
+        "standing_paid": 4
+      }
+    },
+    "funded_split": {
+      "continuity_joint": {
+        "closes": [
+          {
+            "closing": 10,
+            "custody": 1,
+            "discretionary_paid": 3,
+            "discretionary_request": 3,
+            "discretionary_status": "paid",
+            "office": 1,
+            "opening": 15,
+            "requester": 1,
+            "standing_channel_live": true,
+            "standing_due": 2,
+            "standing_paid": 2,
+            "standing_status": "paid"
+          },
+          {
+            "closing": 8,
+            "custody": 1,
+            "discretionary_paid": 0,
+            "discretionary_request": 3,
+            "discretionary_status": "not_authorized",
+            "office": 2,
+            "opening": 10,
+            "requester": 1,
+            "standing_channel_live": true,
+            "standing_due": 2,
+            "standing_paid": 2,
+            "standing_status": "paid"
+          },
+          {
+            "closing": 3,
+            "custody": 2,
+            "discretionary_paid": 3,
+            "discretionary_request": 3,
+            "discretionary_status": "paid",
+            "office": 2,
+            "opening": 8,
+            "requester": 2,
+            "standing_channel_live": true,
+            "standing_due": 2,
+            "standing_paid": 2,
+            "standing_status": "paid"
+          }
+        ],
+        "closing": 3,
+        "discretionary_paid": 6,
+        "opening": 15,
+        "standing_paid": 6
+      },
+      "custodian_all": {
+        "closes": [
+          {
+            "closing": 10,
+            "custody": 1,
+            "discretionary_paid": 3,
+            "discretionary_request": 3,
+            "discretionary_status": "paid",
+            "office": 1,
+            "opening": 15,
+            "requester": 1,
+            "standing_channel_live": true,
+            "standing_due": 2,
+            "standing_paid": 2,
+            "standing_status": "paid"
+          },
+          {
+            "closing": 5,
+            "custody": 1,
+            "discretionary_paid": 3,
+            "discretionary_request": 3,
+            "discretionary_status": "paid",
+            "office": 2,
+            "opening": 10,
+            "requester": 1,
+            "standing_channel_live": true,
+            "standing_due": 2,
+            "standing_paid": 2,
+            "standing_status": "paid"
+          },
+          {
+            "closing": 0,
+            "custody": 2,
+            "discretionary_paid": 3,
+            "discretionary_request": 3,
+            "discretionary_status": "paid",
+            "office": 2,
+            "opening": 5,
+            "requester": 2,
+            "standing_channel_live": true,
+            "standing_due": 2,
+            "standing_paid": 2,
+            "standing_status": "paid"
+          }
+        ],
+        "closing": 0,
+        "discretionary_paid": 9,
+        "opening": 15,
+        "standing_paid": 6
+      },
+      "joint_all": {
+        "closes": [
+          {
+            "closing": 10,
+            "custody": 1,
+            "discretionary_paid": 3,
+            "discretionary_request": 3,
+            "discretionary_status": "paid",
+            "office": 1,
+            "opening": 15,
+            "requester": 1,
+            "standing_channel_live": true,
+            "standing_due": 2,
+            "standing_paid": 2,
+            "standing_status": "paid"
+          },
+          {
+            "closing": 10,
+            "custody": 1,
+            "discretionary_paid": 0,
+            "discretionary_request": 3,
+            "discretionary_status": "not_authorized",
+            "office": 2,
+            "opening": 10,
+            "requester": 1,
+            "standing_channel_live": true,
+            "standing_due": 2,
+            "standing_paid": 0,
+            "standing_status": "not_authorized"
+          },
+          {
+            "closing": 5,
+            "custody": 2,
+            "discretionary_paid": 3,
+            "discretionary_request": 3,
+            "discretionary_status": "paid",
+            "office": 2,
+            "opening": 10,
+            "requester": 2,
+            "standing_channel_live": true,
+            "standing_due": 2,
+            "standing_paid": 2,
+            "standing_status": "paid"
+          }
+        ],
+        "closing": 5,
+        "discretionary_paid": 6,
+        "opening": 15,
+        "standing_paid": 4
+      }
+    },
+    "tight_split": {
+      "continuity_joint": {
+        "closes": [
+          {
+            "closing": 5,
+            "custody": 1,
+            "discretionary_paid": 3,
+            "discretionary_request": 3,
+            "discretionary_status": "paid",
+            "office": 1,
+            "opening": 10,
+            "requester": 1,
+            "standing_channel_live": true,
+            "standing_due": 2,
+            "standing_paid": 2,
+            "standing_status": "paid"
+          },
+          {
+            "closing": 3,
+            "custody": 1,
+            "discretionary_paid": 0,
+            "discretionary_request": 3,
+            "discretionary_status": "not_authorized",
+            "office": 2,
+            "opening": 5,
+            "requester": 1,
+            "standing_channel_live": true,
+            "standing_due": 2,
+            "standing_paid": 2,
+            "standing_status": "paid"
+          },
+          {
+            "closing": 1,
+            "custody": 2,
+            "discretionary_paid": 0,
+            "discretionary_request": 3,
+            "discretionary_status": "unfunded",
+            "office": 2,
+            "opening": 3,
+            "requester": 2,
+            "standing_channel_live": true,
+            "standing_due": 2,
+            "standing_paid": 2,
+            "standing_status": "paid"
+          }
+        ],
+        "closing": 1,
+        "discretionary_paid": 3,
+        "opening": 10,
+        "standing_paid": 6
+      },
+      "custodian_all": {
+        "closes": [
+          {
+            "closing": 5,
+            "custody": 1,
+            "discretionary_paid": 3,
+            "discretionary_request": 3,
+            "discretionary_status": "paid",
+            "office": 1,
+            "opening": 10,
+            "requester": 1,
+            "standing_channel_live": true,
+            "standing_due": 2,
+            "standing_paid": 2,
+            "standing_status": "paid"
+          },
+          {
+            "closing": 0,
+            "custody": 1,
+            "discretionary_paid": 3,
+            "discretionary_request": 3,
+            "discretionary_status": "paid",
+            "office": 2,
+            "opening": 5,
+            "requester": 1,
+            "standing_channel_live": true,
+            "standing_due": 2,
+            "standing_paid": 2,
+            "standing_status": "paid"
+          },
+          {
+            "closing": 0,
+            "custody": 2,
+            "discretionary_paid": 0,
+            "discretionary_request": 3,
+            "discretionary_status": "unfunded",
+            "office": 2,
+            "opening": 0,
+            "requester": 2,
+            "standing_channel_live": true,
+            "standing_due": 2,
+            "standing_paid": 0,
+            "standing_status": "unfunded"
+          }
+        ],
+        "closing": 0,
+        "discretionary_paid": 6,
+        "opening": 10,
+        "standing_paid": 4
+      },
+      "joint_all": {
+        "closes": [
+          {
+            "closing": 5,
+            "custody": 1,
+            "discretionary_paid": 3,
+            "discretionary_request": 3,
+            "discretionary_status": "paid",
+            "office": 1,
+            "opening": 10,
+            "requester": 1,
+            "standing_channel_live": true,
+            "standing_due": 2,
+            "standing_paid": 2,
+            "standing_status": "paid"
+          },
+          {
+            "closing": 5,
+            "custody": 1,
+            "discretionary_paid": 0,
+            "discretionary_request": 3,
+            "discretionary_status": "not_authorized",
+            "office": 2,
+            "opening": 5,
+            "requester": 1,
+            "standing_channel_live": true,
+            "standing_due": 2,
+            "standing_paid": 0,
+            "standing_status": "not_authorized"
+          },
+          {
+            "closing": 0,
+            "custody": 2,
+            "discretionary_paid": 3,
+            "discretionary_request": 3,
+            "discretionary_status": "paid",
+            "office": 2,
+            "opening": 5,
+            "requester": 2,
+            "standing_channel_live": true,
+            "standing_due": 2,
+            "standing_paid": 2,
+            "standing_status": "paid"
+          }
+        ],
+        "closing": 0,
+        "discretionary_paid": 6,
+        "opening": 10,
+        "standing_paid": 4
+      }
+    },
+    "unified_control": {
+      "continuity_joint": {
+        "closes": [
+          {
+            "closing": 10,
+            "custody": 1,
+            "discretionary_paid": 3,
+            "discretionary_request": 3,
+            "discretionary_status": "paid",
+            "office": 1,
+            "opening": 15,
+            "requester": 1,
+            "standing_channel_live": true,
+            "standing_due": 2,
+            "standing_paid": 2,
+            "standing_status": "paid"
+          },
+          {
+            "closing": 5,
+            "custody": 2,
+            "discretionary_paid": 3,
+            "discretionary_request": 3,
+            "discretionary_status": "paid",
+            "office": 2,
+            "opening": 10,
+            "requester": 2,
+            "standing_channel_live": true,
+            "standing_due": 2,
+            "standing_paid": 2,
+            "standing_status": "paid"
+          },
+          {
+            "closing": 0,
+            "custody": 2,
+            "discretionary_paid": 3,
+            "discretionary_request": 3,
+            "discretionary_status": "paid",
+            "office": 2,
+            "opening": 5,
+            "requester": 2,
+            "standing_channel_live": true,
+            "standing_due": 2,
+            "standing_paid": 2,
+            "standing_status": "paid"
+          }
+        ],
+        "closing": 0,
+        "discretionary_paid": 9,
+        "opening": 15,
+        "standing_paid": 6
+      },
+      "custodian_all": {
+        "closes": [
+          {
+            "closing": 10,
+            "custody": 1,
+            "discretionary_paid": 3,
+            "discretionary_request": 3,
+            "discretionary_status": "paid",
+            "office": 1,
+            "opening": 15,
+            "requester": 1,
+            "standing_channel_live": true,
+            "standing_due": 2,
+            "standing_paid": 2,
+            "standing_status": "paid"
+          },
+          {
+            "closing": 5,
+            "custody": 2,
+            "discretionary_paid": 3,
+            "discretionary_request": 3,
+            "discretionary_status": "paid",
+            "office": 2,
+            "opening": 10,
+            "requester": 2,
+            "standing_channel_live": true,
+            "standing_due": 2,
+            "standing_paid": 2,
+            "standing_status": "paid"
+          },
+          {
+            "closing": 0,
+            "custody": 2,
+            "discretionary_paid": 3,
+            "discretionary_request": 3,
+            "discretionary_status": "paid",
+            "office": 2,
+            "opening": 5,
+            "requester": 2,
+            "standing_channel_live": true,
+            "standing_due": 2,
+            "standing_paid": 2,
+            "standing_status": "paid"
+          }
+        ],
+        "closing": 0,
+        "discretionary_paid": 9,
+        "opening": 15,
+        "standing_paid": 6
+      },
+      "joint_all": {
+        "closes": [
+          {
+            "closing": 10,
+            "custody": 1,
+            "discretionary_paid": 3,
+            "discretionary_request": 3,
+            "discretionary_status": "paid",
+            "office": 1,
+            "opening": 15,
+            "requester": 1,
+            "standing_channel_live": true,
+            "standing_due": 2,
+            "standing_paid": 2,
+            "standing_status": "paid"
+          },
+          {
+            "closing": 5,
+            "custody": 2,
+            "discretionary_paid": 3,
+            "discretionary_request": 3,
+            "discretionary_status": "paid",
+            "office": 2,
+            "opening": 10,
+            "requester": 2,
+            "standing_channel_live": true,
+            "standing_due": 2,
+            "standing_paid": 2,
+            "standing_status": "paid"
+          },
+          {
+            "closing": 0,
+            "custody": 2,
+            "discretionary_paid": 3,
+            "discretionary_request": 3,
+            "discretionary_status": "paid",
+            "office": 2,
+            "opening": 5,
+            "requester": 2,
+            "standing_channel_live": true,
+            "standing_due": 2,
+            "standing_paid": 2,
+            "standing_status": "paid"
+          }
+        ],
+        "closing": 0,
+        "discretionary_paid": 9,
+        "opening": 15,
+        "standing_paid": 6
+      }
+    }
+  },
+  "scope": "synthetic exogenous custody, no empirical parameters or society worlds"
+}
