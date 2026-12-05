@@ -1,0 +1,7 @@
+import AdmissionNumberAccounting
+
+#print axioms AdmissionNumberAccounting.local_balance
+#print axioms AdmissionNumberAccounting.aggregate_balance
+#print axioms AdmissionNumberAccounting.pooled_excess_le_local
+#print axioms AdmissionNumberAccounting.minimum_cap_characterization
+#print axioms AdmissionNumberAccounting.minimum_total_cap

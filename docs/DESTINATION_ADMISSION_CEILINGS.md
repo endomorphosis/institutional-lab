@@ -79,3 +79,8 @@ a control, not a matched probability of exit.
 ```sh
 python3 -m unittest discover -s tests -p test_destination_admission_ceiling.py -v
 ```
+
+The [Newport administrative benchmark](NEWPORT_ADMISSION_NUMBERS.md) presents
+published numbers and actual reported allocations side by side. It distinguishes
+a nominal admission number from a hard modeled ceiling without treating
+unfilled places elsewhere as observed rerouting.

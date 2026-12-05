@@ -1542,3 +1542,8 @@
 'SplitCustodyObservation.disconfirmed_iff' depends on axioms: [propext]
 'SplitCustodyObservation.continuity_confirmed_iff' depends on axioms: [propext, Quot.sound]
 'SplitCustodyObservation.continuity_disconfirmed_iff' depends on axioms: [propext]
+'AdmissionNumberAccounting.local_balance' depends on axioms: [propext, Quot.sound]
+'AdmissionNumberAccounting.aggregate_balance' depends on axioms: [propext, Quot.sound]
+'AdmissionNumberAccounting.pooled_excess_le_local' depends on axioms: [propext, Quot.sound]
+'AdmissionNumberAccounting.minimum_cap_characterization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdmissionNumberAccounting.minimum_total_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
