@@ -39,3 +39,7 @@ python -m unittest tests.test_enforcement_trace -v
 ```
 
 Source SHA-256: `1ae6177ef57703521190e7fe72f96b16c4d6e19f86cd3b4709a71dff42443909`.
+
+For an opt-in checker with distinct office and custody feeds, see the
+[split custody observation contract](SPLIT_CUSTODY_OBSERVATION.md). It
+uses synthetic data and does not retrofit independent custody into this archive.

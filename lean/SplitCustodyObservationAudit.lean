@@ -1,0 +1,5 @@
+import SplitCustodyObservation
+#print axioms SplitCustodyObservation.confirmed_iff
+#print axioms SplitCustodyObservation.disconfirmed_iff
+#print axioms SplitCustodyObservation.continuity_confirmed_iff
+#print axioms SplitCustodyObservation.continuity_disconfirmed_iff

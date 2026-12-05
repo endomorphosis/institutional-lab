@@ -1,0 +1,158 @@
+{
+  "4": {
+    "as_of": 4,
+    "confirmed_prefix_closes": 1,
+    "continuity_over_requested_closes": "unknown",
+    "first_disconfirmed_tick": null,
+    "first_unknown_tick": 2,
+    "nominated": 2,
+    "rows": [
+      {
+        "joint": "confirmed",
+        "office": {
+          "available_tick": 1,
+          "holder": 2,
+          "observed": true,
+          "status": "confirmed"
+        },
+        "tick": 1,
+        "treasury": {
+          "available_tick": 1,
+          "holder": 2,
+          "observed": true,
+          "status": "confirmed"
+        }
+      },
+      {
+        "joint": "unknown",
+        "office": {
+          "available_tick": 2,
+          "holder": 2,
+          "observed": true,
+          "status": "confirmed"
+        },
+        "tick": 2,
+        "treasury": {
+          "observed": false,
+          "status": "unknown"
+        }
+      },
+      {
+        "joint": "unknown",
+        "office": {
+          "available_tick": 3,
+          "holder": 2,
+          "observed": true,
+          "status": "confirmed"
+        },
+        "tick": 3,
+        "treasury": {
+          "observed": false,
+          "status": "unknown"
+        }
+      },
+      {
+        "joint": "confirmed",
+        "office": {
+          "available_tick": 4,
+          "holder": 2,
+          "observed": true,
+          "status": "confirmed"
+        },
+        "tick": 4,
+        "treasury": {
+          "available_tick": 4,
+          "holder": 2,
+          "observed": true,
+          "status": "confirmed"
+        }
+      }
+    ],
+    "schema": "institutional-lab/split-custody-observer/v1",
+    "source_ids": [
+      "fixture:office",
+      "fixture:treasury"
+    ],
+    "state_at_first_close": "confirmed",
+    "state_at_last_close": "confirmed"
+  },
+  "5": {
+    "as_of": 5,
+    "confirmed_prefix_closes": 1,
+    "continuity_over_requested_closes": "disconfirmed",
+    "first_disconfirmed_tick": 2,
+    "first_unknown_tick": 3,
+    "nominated": 2,
+    "rows": [
+      {
+        "joint": "confirmed",
+        "office": {
+          "available_tick": 1,
+          "holder": 2,
+          "observed": true,
+          "status": "confirmed"
+        },
+        "tick": 1,
+        "treasury": {
+          "available_tick": 1,
+          "holder": 2,
+          "observed": true,
+          "status": "confirmed"
+        }
+      },
+      {
+        "joint": "disconfirmed",
+        "office": {
+          "available_tick": 2,
+          "holder": 2,
+          "observed": true,
+          "status": "confirmed"
+        },
+        "tick": 2,
+        "treasury": {
+          "available_tick": 5,
+          "holder": 1,
+          "observed": true,
+          "status": "disconfirmed"
+        }
+      },
+      {
+        "joint": "unknown",
+        "office": {
+          "available_tick": 3,
+          "holder": 2,
+          "observed": true,
+          "status": "confirmed"
+        },
+        "tick": 3,
+        "treasury": {
+          "observed": false,
+          "status": "unknown"
+        }
+      },
+      {
+        "joint": "confirmed",
+        "office": {
+          "available_tick": 4,
+          "holder": 2,
+          "observed": true,
+          "status": "confirmed"
+        },
+        "tick": 4,
+        "treasury": {
+          "available_tick": 4,
+          "holder": 2,
+          "observed": true,
+          "status": "confirmed"
+        }
+      }
+    ],
+    "schema": "institutional-lab/split-custody-observer/v1",
+    "source_ids": [
+      "fixture:office",
+      "fixture:treasury"
+    ],
+    "state_at_first_close": "confirmed",
+    "state_at_last_close": "confirmed"
+  }
+}
