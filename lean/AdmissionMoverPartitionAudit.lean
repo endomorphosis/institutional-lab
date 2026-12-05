@@ -1,0 +1,4 @@
+import AdmissionMoverPartition
+
+#print axioms AdmissionMoverPartition.split_change
+#print axioms AdmissionMoverPartition.away_not_forced_by_positive_total
