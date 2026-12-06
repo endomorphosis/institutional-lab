@@ -1,0 +1,472 @@
+{
+  "cases": [
+    {
+      "input": {
+        "arrived": 45,
+        "baseline_expiry": 90,
+        "contract": {
+          "effective": 110,
+          "execution": {
+            "day": 112,
+            "recorded": 114
+          },
+          "payer": "billed"
+        },
+        "decision": {
+          "result": "approved",
+          "written_notice": {
+            "day": 105,
+            "recorded": 107
+          }
+        },
+        "filing": {
+          "day": 85,
+          "recorded": 85
+        },
+        "issued": 50,
+        "origin_expiry": 60
+      },
+      "name": "timely_billed",
+      "observations": [
+        {
+          "contract": null,
+          "cutoff": 85,
+          "filed_on": 85,
+          "filings_complete_through": 85,
+          "remaining_search_days": 5,
+          "resumed_expiry": null,
+          "status": "timely_filing_no_visible_notice",
+          "toll_days": null,
+          "written_notice_on": null
+        },
+        {
+          "contract": null,
+          "cutoff": 95,
+          "filed_on": 85,
+          "filings_complete_through": 95,
+          "remaining_search_days": 5,
+          "resumed_expiry": null,
+          "status": "timely_filing_no_visible_notice",
+          "toll_days": null,
+          "written_notice_on": null
+        },
+        {
+          "contract": null,
+          "cutoff": 106,
+          "filed_on": 85,
+          "filings_complete_through": 106,
+          "remaining_search_days": 5,
+          "resumed_expiry": null,
+          "status": "timely_filing_no_visible_notice",
+          "toll_days": null,
+          "written_notice_on": null
+        },
+        {
+          "contract": null,
+          "cutoff": 107,
+          "filed_on": 85,
+          "filings_complete_through": 107,
+          "remaining_search_days": null,
+          "resumed_expiry": 110,
+          "status": "written_approval_no_visible_hap",
+          "toll_days": 20,
+          "written_notice_on": 105
+        },
+        {
+          "contract": null,
+          "cutoff": 110,
+          "filed_on": 85,
+          "filings_complete_through": 110,
+          "remaining_search_days": null,
+          "resumed_expiry": 110,
+          "status": "written_approval_no_visible_hap",
+          "toll_days": 20,
+          "written_notice_on": 105
+        },
+        {
+          "contract": null,
+          "cutoff": 112,
+          "filed_on": 85,
+          "filings_complete_through": 112,
+          "remaining_search_days": null,
+          "resumed_expiry": 110,
+          "status": "written_approval_no_visible_hap",
+          "toll_days": 20,
+          "written_notice_on": 105
+        },
+        {
+          "contract": {
+            "effective": 110,
+            "execution": {
+              "day": 112,
+              "recorded": 114
+            },
+            "payer": "billed"
+          },
+          "cutoff": 114,
+          "filed_on": 85,
+          "filings_complete_through": 114,
+          "remaining_search_days": null,
+          "resumed_expiry": 110,
+          "status": "hap_effective_and_visible",
+          "toll_days": 20,
+          "written_notice_on": 105
+        }
+      ]
+    },
+    {
+      "input": {
+        "arrived": 45,
+        "baseline_expiry": 90,
+        "contract": {
+          "effective": 110,
+          "execution": {
+            "day": 112,
+            "recorded": 114
+          },
+          "payer": "absorbed"
+        },
+        "decision": {
+          "result": "approved",
+          "written_notice": {
+            "day": 105,
+            "recorded": 107
+          }
+        },
+        "filing": {
+          "day": 85,
+          "recorded": 85
+        },
+        "issued": 50,
+        "origin_expiry": 60
+      },
+      "name": "timely_absorbed",
+      "observations": [
+        {
+          "contract": null,
+          "cutoff": 95,
+          "filed_on": 85,
+          "filings_complete_through": 95,
+          "remaining_search_days": 5,
+          "resumed_expiry": null,
+          "status": "timely_filing_no_visible_notice",
+          "toll_days": null,
+          "written_notice_on": null
+        },
+        {
+          "contract": {
+            "effective": 110,
+            "execution": {
+              "day": 112,
+              "recorded": 114
+            },
+            "payer": "absorbed"
+          },
+          "cutoff": 114,
+          "filed_on": 85,
+          "filings_complete_through": 114,
+          "remaining_search_days": null,
+          "resumed_expiry": 110,
+          "status": "hap_effective_and_visible",
+          "toll_days": 20,
+          "written_notice_on": 105
+        }
+      ]
+    },
+    {
+      "input": {
+        "arrived": 45,
+        "baseline_expiry": 90,
+        "contract": {
+          "effective": 110,
+          "execution": {
+            "day": 112,
+            "recorded": 114
+          },
+          "payer": "billed"
+        },
+        "decision": {
+          "result": "approved",
+          "written_notice": {
+            "day": 60,
+            "recorded": 60
+          }
+        },
+        "filing": {
+          "day": 55,
+          "recorded": 55
+        },
+        "issued": 50,
+        "origin_expiry": 60
+      },
+      "name": "same_billed_endpoint_earlier_approval",
+      "observations": [
+        {
+          "contract": null,
+          "cutoff": 95,
+          "filed_on": 55,
+          "filings_complete_through": 95,
+          "remaining_search_days": null,
+          "resumed_expiry": 95,
+          "status": "written_approval_no_visible_hap",
+          "toll_days": 5,
+          "written_notice_on": 60
+        },
+        {
+          "contract": {
+            "effective": 110,
+            "execution": {
+              "day": 112,
+              "recorded": 114
+            },
+            "payer": "billed"
+          },
+          "cutoff": 114,
+          "filed_on": 55,
+          "filings_complete_through": 114,
+          "remaining_search_days": null,
+          "resumed_expiry": 95,
+          "status": "hap_effective_and_visible",
+          "toll_days": 5,
+          "written_notice_on": 60
+        }
+      ]
+    },
+    {
+      "input": {
+        "arrived": 45,
+        "baseline_expiry": 90,
+        "contract": null,
+        "decision": {
+          "result": "denied",
+          "written_notice": {
+            "day": 105,
+            "recorded": 105
+          }
+        },
+        "filing": {
+          "day": 85,
+          "recorded": 85
+        },
+        "issued": 50,
+        "origin_expiry": 60
+      },
+      "name": "written_denial",
+      "observations": [
+        {
+          "contract": null,
+          "cutoff": 95,
+          "filed_on": 85,
+          "filings_complete_through": 95,
+          "remaining_search_days": 5,
+          "resumed_expiry": null,
+          "status": "timely_filing_no_visible_notice",
+          "toll_days": null,
+          "written_notice_on": null
+        },
+        {
+          "contract": null,
+          "cutoff": 105,
+          "filed_on": 85,
+          "filings_complete_through": 105,
+          "remaining_search_days": 5,
+          "resumed_expiry": 110,
+          "status": "written_denial_search_open",
+          "toll_days": 20,
+          "written_notice_on": 105
+        },
+        {
+          "contract": null,
+          "cutoff": 110,
+          "filed_on": 85,
+          "filings_complete_through": 110,
+          "remaining_search_days": 0,
+          "resumed_expiry": 110,
+          "status": "written_denial_search_open",
+          "toll_days": 20,
+          "written_notice_on": 105
+        },
+        {
+          "contract": null,
+          "cutoff": 111,
+          "filed_on": 85,
+          "filings_complete_through": 111,
+          "remaining_search_days": 0,
+          "resumed_expiry": 110,
+          "status": "written_denial_search_expired",
+          "toll_days": 20,
+          "written_notice_on": 105
+        }
+      ]
+    },
+    {
+      "input": {
+        "arrived": 45,
+        "baseline_expiry": 90,
+        "contract": null,
+        "decision": null,
+        "filing": null,
+        "issued": 50,
+        "origin_expiry": 60
+      },
+      "name": "no_observed_filing",
+      "observations": [
+        {
+          "contract": null,
+          "cutoff": 90,
+          "filed_on": null,
+          "filings_complete_through": 90,
+          "remaining_search_days": 0,
+          "resumed_expiry": null,
+          "status": "search_open_no_recorded_filing",
+          "toll_days": null,
+          "written_notice_on": null
+        },
+        {
+          "contract": null,
+          "cutoff": 95,
+          "filed_on": null,
+          "filings_complete_through": 89,
+          "remaining_search_days": null,
+          "resumed_expiry": null,
+          "status": "filing_evidence_incomplete",
+          "toll_days": null,
+          "written_notice_on": null
+        },
+        {
+          "contract": null,
+          "cutoff": 95,
+          "filed_on": null,
+          "filings_complete_through": 90,
+          "remaining_search_days": null,
+          "resumed_expiry": null,
+          "status": "no_timely_filing",
+          "toll_days": null,
+          "written_notice_on": null
+        }
+      ]
+    },
+    {
+      "input": {
+        "arrived": 45,
+        "baseline_expiry": 90,
+        "contract": null,
+        "decision": null,
+        "filing": {
+          "day": 92,
+          "recorded": 92
+        },
+        "issued": 50,
+        "origin_expiry": 60
+      },
+      "name": "late_first_filing",
+      "observations": [
+        {
+          "contract": null,
+          "cutoff": 92,
+          "filed_on": 92,
+          "filings_complete_through": 92,
+          "remaining_search_days": null,
+          "resumed_expiry": null,
+          "status": "late_first_filing",
+          "toll_days": null,
+          "written_notice_on": null
+        }
+      ]
+    },
+    {
+      "input": {
+        "arrived": 45,
+        "baseline_expiry": 90,
+        "contract": {
+          "effective": 110,
+          "execution": {
+            "day": 108,
+            "recorded": 108
+          },
+          "payer": "billed"
+        },
+        "decision": {
+          "result": "approved",
+          "written_notice": {
+            "day": 105,
+            "recorded": 107
+          }
+        },
+        "filing": {
+          "day": 85,
+          "recorded": 85
+        },
+        "issued": 50,
+        "origin_expiry": 60
+      },
+      "name": "executed_before_effective",
+      "observations": [
+        {
+          "contract": {
+            "effective": 110,
+            "execution": {
+              "day": 108,
+              "recorded": 108
+            },
+            "payer": "billed"
+          },
+          "cutoff": 108,
+          "filed_on": 85,
+          "filings_complete_through": 108,
+          "remaining_search_days": null,
+          "resumed_expiry": 110,
+          "status": "hap_visible_not_yet_effective",
+          "toll_days": 20,
+          "written_notice_on": 105
+        },
+        {
+          "contract": {
+            "effective": 110,
+            "execution": {
+              "day": 108,
+              "recorded": 108
+            },
+            "payer": "billed"
+          },
+          "cutoff": 110,
+          "filed_on": 85,
+          "filings_complete_through": 110,
+          "remaining_search_days": null,
+          "resumed_expiry": 110,
+          "status": "hap_effective_and_visible",
+          "toll_days": 20,
+          "written_notice_on": 105
+        }
+      ]
+    }
+  ],
+  "evidence_class": "synthetic source-backed conformance, no household data",
+  "form": {
+    "bytes": 481132,
+    "filename": "hud-52665.pdf",
+    "page": 2,
+    "sha256": "9344ab9bc93e346098a94b87394a92913020f879b34284b56e555c6bdf8888a6",
+    "url": "https://www.hud.gov/sites/dfiles/OCHCO/documents/52665.pdf"
+  },
+  "guide": {
+    "bytes": 704551,
+    "filename": "hud-search-leasing-june-2025.pdf",
+    "pages": [
+      20,
+      21
+    ],
+    "sha256": "5166f8ef71e5403bcc33a5bc434b9e874a91139f4dbc2084f5ee468ab58cd9d9",
+    "url": "https://www.hud.gov/sites/dfiles/PIH/documents/HCV-Guidebook_Housing-Search-and-Leasing-Chapter_June-2025.pdf"
+  },
+  "guide_arithmetic_control": {
+    "reference_elapsed_day": 68,
+    "resumed_expiry_elapsed_day": 68
+  },
+  "regulations": {
+    "contract": "https://www.ecfr.gov/on/2026-12-03/title-24/subtitle-B/chapter-IX/part-982/subpart-G/section-982.305",
+    "portability": "https://www.ecfr.gov/on/2026-12-03/title-24/subtitle-B/chapter-IX/part-982/subpart-H/section-982.355",
+    "term": "https://www.ecfr.gov/on/2026-12-03/title-24/subtitle-B/chapter-IX/part-982/subpart-G/section-982.303"
+  },
+  "schema": "institutional-lab/portability-single-request-clock/v1"
+}

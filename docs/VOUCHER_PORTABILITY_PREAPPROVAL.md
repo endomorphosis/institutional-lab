@@ -73,3 +73,6 @@ python3 -m empirical.voucher_portability.preapproval
 python3 -m empirical.voucher_portability.preapproval --source-dir ../source
 python3 -m unittest discover -s empirical/tests -p test_voucher_portability_preapproval.py -v
 ```
+
+For the distinct post-issuance observation stages, see the
+[filing suspension and contract-clock fixture](VOUCHER_PORTABILITY_CLOCK.md).

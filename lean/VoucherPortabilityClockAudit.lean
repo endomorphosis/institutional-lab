@@ -1,0 +1,7 @@
+import VoucherPortabilityClock
+
+#print axioms VoucherPortabilityClock.days_remaining_preserved
+#print axioms VoucherPortabilityClock.renewed_term_window
+#print axioms VoucherPortabilityClock.no_timely_filing_requires_coverage
+#print axioms VoucherPortabilityClock.no_contract_before_execution
+#print axioms VoucherPortabilityClock.equal_endpoint_different_approval_clocks
