@@ -1,0 +1,7 @@
+import ParcoursupOfferClock
+#print axioms ParcoursupOfferClock.offer_cutoff_sharp
+#print axioms ParcoursupOfferClock.no_duplicate_unknown_mass_across_bins
+#print axioms ParcoursupOfferClock.sharp_phase_origin_overlap
+#print axioms ParcoursupOfferClock.phase_partition_link
+#print axioms ParcoursupOfferClock.local_lower_dominates_pooled_two
+#print axioms ParcoursupOfferClock.local_upper_no_larger_than_pooled_two
