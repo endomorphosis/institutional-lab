@@ -93,3 +93,6 @@ python3 -m validation.regime_admission_exit_prospective.score \
   --expected-runner-sha256 be8f2dedd739e8648e6cc0ece37dfd4a0548a941d99a4ca6468c881fc7e9598e
 python3 -m unittest discover -s empirical/tests -p 'test_regime_admission_exit_*.py' -v
 ```
+
+For who gains or loses a recorded crossing under the wider ceiling, see
+the [paired founder and denial replay](REGIME_ADMISSION_CEILING_CHURN.md).

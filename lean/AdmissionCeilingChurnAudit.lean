@@ -1,0 +1,6 @@
+import AdmissionCeilingChurn
+
+#print axioms AdmissionCeilingChurn.net_is_gains_minus_losses
+#print axioms AdmissionCeilingChurn.relative_net_split
+#print axioms AdmissionCeilingChurn.losing_count_feasible
+#print axioms AdmissionCeilingChurn.positive_net_with_losses
