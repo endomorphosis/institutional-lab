@@ -75,3 +75,8 @@ using Poppler's `pdftotext`; it emits the [aggregate report](../validation/cfpb_
 python3 -m empirical.cfpb_redress.benchmark /directory/with/named/pdfs
 python3 -m unittest discover -s empirical/tests -p test_cfpb_redress.py
 ```
+
+For a separate enforcement and custody comparison, see the
+[SEC sanctions ledger](SEC_ENFORCEMENT_LEDGER.md). It distinguishes
+year-end receivable valuations from current collections and later
+disbursements, without inferring which orders ultimately paid out.

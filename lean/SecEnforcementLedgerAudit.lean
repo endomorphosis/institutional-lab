@@ -1,0 +1,7 @@
+import SecEnforcementLedger
+
+#print axioms SecEnforcementLedger.shortfall_is_minimum
+#print axioms SecEnforcementLedger.positive_shortfall_rules_out_collections_only
+#print axioms SecEnforcementLedger.pooled_ledger_needs_other_inflow
+#print axioms SecEnforcementLedger.gross_ranking_can_reverse_net
+#print axioms SecEnforcementLedger.fy2026_displayed_shortfalls
