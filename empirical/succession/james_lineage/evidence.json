@@ -1,0 +1,67 @@
+{
+  "retrieved_utc_date": "2026-12-06",
+  "date_convention": "Source day/month with modern year numbering. No inferred effective-control timestamp.",
+  "archive": {
+    "doi": "https://doi.org/10.7910/DVN/M2E5OI",
+    "raw_url": "https://dataverse.harvard.edu/api/access/datafile/3876331",
+    "sha256": "23b5740558bba45c50af20e99f38343451d8ed4dcc965c6cfefce7b9af14b4d7"
+  },
+  "crosswalk": [
+    {"country":"England","archive_name":"James II","polity":8,"reign":281,"ruler":249,"birth":1633,"death":1701,"accession":1685,"terminal_year":1689,"source_label":1,"authors_deposition":1,"dow_deposition":1},
+    {"country":"Scotland","archive_name":"James II","polity":25,"reign":813,"ruler":744,"birth":1633,"death":1701,"accession":1685,"terminal_year":1689,"source_label":1,"authors_deposition":1,"dow_deposition":1}
+  ],
+  "sources": {
+    "commons_overview": {
+      "title":"The Convention and Bill of Rights, UK Parliament",
+      "url":"https://www.parliament.uk/about/living-heritage/evolutionofparliament/parliamentaryauthority/revolution/overview/billofrights/",
+      "locator":"6 February resolution and 13 February formal offer",
+      "kind":"institutional chronology"
+    },
+    "bill_of_rights": {
+      "title":"Bill of Rights [1688], 1 William & Mary session 2 c.2, enacted text",
+      "url":"https://www.legislation.gov.uk/aep/WillandMarSess2/1/2/enacted?view=plain",
+      "locator":"recital on James II, offer, acceptance, and dating note on 16 December 1689",
+      "kind":"enacted law"
+    },
+    "gazette_chronology": {
+      "title":"Succession to the Crown: King William III and Queen Mary II, The Gazette",
+      "url":"https://www.thegazette.co.uk/all-notices/content/104060",
+      "locator":"English formal acceptance 13 February 1689; references Gazette issue 2427",
+      "kind":"institutional chronology"
+    },
+    "rps_vote": {
+      "title":"Edinburgh 4th Apryll 1689, Records of the Parliaments of Scotland",
+      "url":"https://www.rps.ac.uk/search.php?action=fc&fn=william_and_mary_ms&google=&id=51458%3A&query=&type=ms&variants=",
+      "locator":"4 April vacancy resolution",
+      "kind":"edited parliamentary record"
+    },
+    "rps_offer": {
+      "title":"Claim of Right and offer, Records of the Parliaments of Scotland",
+      "url":"https://www.rps.ac.uk/search.php?action=print&filename=william_and_mary_trans&id=48734&type=trans",
+      "locator":"1689/3/108, parliamentary declaration approving offer",
+      "kind":"edited parliamentary record"
+    },
+    "rps_offer_date": {
+      "title":"Act on formerly episcopal lands, Records of the Parliaments of Scotland",
+      "url":"https://www.rps.ac.uk/search.php?action=print&filename=william_and_mary_ms&id=52657&type=ms",
+      "locator":"later enacted text explicitly dates the Claim of Right and offer to 11 April 1689",
+      "kind":"edited parliamentary statute"
+    },
+    "rps_acceptance": {
+      "title":"Acceptance oath, Records of the Parliaments of Scotland",
+      "url":"https://www.rps.ac.uk/search.php?action=fc&fn=william_and_mary_trans&google=&id=49503%3A&query=lands&type=trans&variants=",
+      "locator":"signed at Whitehall 11 May 1689",
+      "kind":"edited signed oath"
+    }
+  },
+  "events": [
+    {"country":"England","kind":"vacancy","date":"1689-02-06","description":"abdication","sources":["commons_overview","bill_of_rights"]},
+    {"country":"England","kind":"offer","date":"1689-02-13","description":"formal offer of the crown","sources":["commons_overview","bill_of_rights"]},
+    {"country":"England","kind":"acceptance","date":"1689-02-13","description":"formal acceptance of the crown","sources":["gazette_chronology","bill_of_rights"]},
+    {"country":"England","kind":"assent","date":"1689-12-16","description":"Royal Assent to later Bill of Rights","sources":["bill_of_rights"]},
+    {"country":"Scotland","kind":"vacancy","date":"1689-04-04","description":"forfeiture","sources":["rps_vote"]},
+    {"country":"Scotland","kind":"offer","date":"1689-04-11","description":"parliamentary declaration approving the offer","sources":["rps_offer","rps_offer_date"]},
+    {"country":"Scotland","kind":"acceptance","date":"1689-05-11","description":"signed acceptance oath","sources":["rps_acceptance"]}
+  ],
+  "cutoffs": ["1689-02-05","1689-02-06","1689-02-13","1689-04-04","1689-04-11","1689-05-11","1689-12-16"]
+}

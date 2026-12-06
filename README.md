@@ -45,6 +45,8 @@ conceal different recoverable claims. It changes no engine defaults.
 
 The [historical succession forecast audit](docs/SUCCESSION_LABEL_TRANSPORT.md) separates transport across polities from transport across eras. The archival primogeniture label improves average held-out-polity scores, but alternative deposition codings reverse the forward comparison for 1600–1699. No default turnover rate is changed.
 
+A [named two-crown succession case](docs/SUCCESSION_JAMES_LINEAGE.md) links the archive to the England and Scotland records of James's loss of office. Omitting both office spells preserves the forward coding reversal by reign but removes it under equal polity weights.
+
 The demographic component also supports [separate gross immigration and emigration scenarios](docs/gross_international_migration.md), retaining arrival/departure accounting even when net migration is zero. These are explicit assumed inputs, not gross flows inferred from Census net totals or a calibrated migration mechanism.
 
 The separate [residential mobility observation layer](empirical/residential_mobility/OBSERVATION.md)

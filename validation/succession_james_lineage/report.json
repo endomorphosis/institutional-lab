@@ -1,0 +1,236 @@
+{
+  "archive": [
+    {
+      "accession": 1685,
+      "archive_name": "James II",
+      "authors_deposition": 1,
+      "birth": 1633,
+      "country": "England",
+      "death": 1701,
+      "dow_deposition": 1,
+      "polity": 8,
+      "reign": 281,
+      "ruler": 249,
+      "source_label": 1,
+      "terminal_year": 1689
+    },
+    {
+      "accession": 1685,
+      "archive_name": "James II",
+      "authors_deposition": 1,
+      "birth": 1633,
+      "country": "Scotland",
+      "death": 1701,
+      "dow_deposition": 1,
+      "polity": 25,
+      "reign": 813,
+      "ruler": 744,
+      "source_label": 1,
+      "terminal_year": 1689
+    }
+  ],
+  "forward": {
+    "authors_deposition": {
+      "full_equal_polity_gain": "59041712800363/16353320920065472",
+      "full_n": 72,
+      "full_reign_gain": "220563172862425/168205586606387712",
+      "omit_equal_polity_gain": "130247175282475/16353320920065472",
+      "omit_n": 70,
+      "omit_reign_gain": "183900678023877/32706641840130944",
+      "omitted_pair_scores": [
+        "-3988656280/26663950681",
+        "-3988656280/26663950681"
+      ],
+      "train_resolved": 575
+    },
+    "dow_deposition": {
+      "full_equal_polity_gain": "-67165254484291/43438508693923910",
+      "full_n": 72,
+      "full_reign_gain": "-2204415443165/876070763574936",
+      "omit_equal_polity_gain": "3568551539444/4343850869392391",
+      "omit_n": 70,
+      "omit_reign_gain": "-344441379969/2555206393760230",
+      "omitted_pair_scores": [
+        "-2289556227/26663950681",
+        "-2289556227/26663950681"
+      ],
+      "train_resolved": 575
+    }
+  },
+  "timeline": {
+    "as_of": {
+      "1689-02-05": {
+        "England": {
+          "acceptance": false,
+          "assent": false,
+          "offer": false,
+          "vacancy": false
+        },
+        "Scotland": {
+          "acceptance": false,
+          "assent": false,
+          "offer": false,
+          "vacancy": false
+        }
+      },
+      "1689-02-06": {
+        "England": {
+          "acceptance": false,
+          "assent": false,
+          "offer": false,
+          "vacancy": true
+        },
+        "Scotland": {
+          "acceptance": false,
+          "assent": false,
+          "offer": false,
+          "vacancy": false
+        }
+      },
+      "1689-02-13": {
+        "England": {
+          "acceptance": true,
+          "assent": false,
+          "offer": true,
+          "vacancy": true
+        },
+        "Scotland": {
+          "acceptance": false,
+          "assent": false,
+          "offer": false,
+          "vacancy": false
+        }
+      },
+      "1689-04-04": {
+        "England": {
+          "acceptance": true,
+          "assent": false,
+          "offer": true,
+          "vacancy": true
+        },
+        "Scotland": {
+          "acceptance": false,
+          "assent": false,
+          "offer": false,
+          "vacancy": true
+        }
+      },
+      "1689-04-11": {
+        "England": {
+          "acceptance": true,
+          "assent": false,
+          "offer": true,
+          "vacancy": true
+        },
+        "Scotland": {
+          "acceptance": false,
+          "assent": false,
+          "offer": true,
+          "vacancy": true
+        }
+      },
+      "1689-05-11": {
+        "England": {
+          "acceptance": true,
+          "assent": false,
+          "offer": true,
+          "vacancy": true
+        },
+        "Scotland": {
+          "acceptance": true,
+          "assent": false,
+          "offer": true,
+          "vacancy": true
+        }
+      },
+      "1689-12-16": {
+        "England": {
+          "acceptance": true,
+          "assent": true,
+          "offer": true,
+          "vacancy": true
+        },
+        "Scotland": {
+          "acceptance": true,
+          "assent": false,
+          "offer": true,
+          "vacancy": true
+        }
+      }
+    },
+    "distance_days": {
+      "english_acceptance_to_scottish_acceptance": 87,
+      "english_decision_to_scottish_decision": 57,
+      "scottish_decision_to_scottish_acceptance": 37
+    },
+    "events": [
+      {
+        "country": "England",
+        "date": "1689-02-06",
+        "description": "abdication",
+        "kind": "vacancy",
+        "sources": [
+          "commons_overview",
+          "bill_of_rights"
+        ]
+      },
+      {
+        "country": "England",
+        "date": "1689-02-13",
+        "description": "formal offer of the crown",
+        "kind": "offer",
+        "sources": [
+          "commons_overview",
+          "bill_of_rights"
+        ]
+      },
+      {
+        "country": "England",
+        "date": "1689-02-13",
+        "description": "formal acceptance of the crown",
+        "kind": "acceptance",
+        "sources": [
+          "gazette_chronology",
+          "bill_of_rights"
+        ]
+      },
+      {
+        "country": "England",
+        "date": "1689-12-16",
+        "description": "Royal Assent to later Bill of Rights",
+        "kind": "assent",
+        "sources": [
+          "bill_of_rights"
+        ]
+      },
+      {
+        "country": "Scotland",
+        "date": "1689-04-04",
+        "description": "forfeiture",
+        "kind": "vacancy",
+        "sources": [
+          "rps_vote"
+        ]
+      },
+      {
+        "country": "Scotland",
+        "date": "1689-04-11",
+        "description": "parliamentary declaration approving the offer",
+        "kind": "offer",
+        "sources": [
+          "rps_offer",
+          "rps_offer_date"
+        ]
+      },
+      {
+        "country": "Scotland",
+        "date": "1689-05-11",
+        "description": "signed acceptance oath",
+        "kind": "acceptance",
+        "sources": [
+          "rps_acceptance"
+        ]
+      }
+    ]
+  }
+}

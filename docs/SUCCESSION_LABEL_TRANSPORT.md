@@ -83,3 +83,5 @@ python3 -m validation.succession_label_transport.independent_review --raw-tsv /p
 [Exact results](../validation/succession_label_transport/report.json) include
 every fold, both weightings and all unresolved counts. The independent
 SQLite oracle derives risk sets and computes scores from the direct squares.
+
+See the [named two-crown case audit](SUCCESSION_JAMES_LINEAGE.md) for a post hoc matched removal of James's two office spells and documentary milestone linkage.
