@@ -1,0 +1,154 @@
+{
+  "all_due_rounds": 13,
+  "common_selector_attainable_count_vectors_and_edits": [
+    {
+      "counts": [
+        1,
+        1,
+        8
+      ],
+      "minimum_changed_outcomes": 3
+    },
+    {
+      "counts": [
+        1,
+        2,
+        7
+      ],
+      "minimum_changed_outcomes": 2
+    },
+    {
+      "counts": [
+        2,
+        1,
+        7
+      ],
+      "minimum_changed_outcomes": 2
+    },
+    {
+      "counts": [
+        2,
+        2,
+        6
+      ],
+      "minimum_changed_outcomes": 1
+    },
+    {
+      "counts": [
+        3,
+        1,
+        6
+      ],
+      "minimum_changed_outcomes": 3
+    },
+    {
+      "counts": [
+        3,
+        2,
+        5
+      ],
+      "minimum_changed_outcomes": 2
+    },
+    {
+      "counts": [
+        4,
+        1,
+        5
+      ],
+      "minimum_changed_outcomes": 2
+    },
+    {
+      "counts": [
+        4,
+        2,
+        4
+      ],
+      "minimum_changed_outcomes": 1
+    }
+  ],
+  "decision_key_groups": 9,
+  "excluded_due_rounds_without_pure_support": 3,
+  "included_rounds": 10,
+  "minimum_changed_outcomes": 1,
+  "minimum_changed_outcomes_preserving_selected_counts": 2,
+  "outcome_order": [
+    "lawful",
+    "capture",
+    "incumbent"
+  ],
+  "repeated_key_groups": [
+    {
+      "common_supported_outcomes": [
+        "lawful",
+        "incumbent"
+      ],
+      "rows": [
+        {
+          "case": "paired_refusal",
+          "selected": "incumbent",
+          "tick": 3
+        },
+        {
+          "case": "paired_removal",
+          "selected": "lawful",
+          "tick": 3
+        }
+      ],
+      "selected_outcomes_agree": false
+    }
+  ],
+  "rowwise_attainable_count_vectors": [
+    [
+      1,
+      1,
+      8
+    ],
+    [
+      1,
+      2,
+      7
+    ],
+    [
+      2,
+      1,
+      7
+    ],
+    [
+      2,
+      2,
+      6
+    ],
+    [
+      3,
+      1,
+      6
+    ],
+    [
+      3,
+      2,
+      5
+    ],
+    [
+      4,
+      1,
+      5
+    ],
+    [
+      4,
+      2,
+      4
+    ]
+  ],
+  "schema": "v26-coalition-common-selector/v1",
+  "scope": "Archived nonempty due-audit rounds only, fixed decision records; no world replay.",
+  "selected_round_counts": [
+    3,
+    2,
+    5
+  ],
+  "source": {
+    "bytes": 295326,
+    "path": "validation/v26_coalition/integrated_trajectories.json",
+    "sha256": "f9a0ce730e4e083e5176805b8144210130413b0a573662443a8f0e8ce57f6f53"
+  }
+}

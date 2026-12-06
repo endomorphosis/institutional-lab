@@ -1,0 +1,7 @@
+import CoalitionCommonSelector
+
+#print axioms CoalitionCommonSelector.matched_cannot_reproduce_disagreement
+#print axioms CoalitionCommonSelector.at_least_one_change
+#print axioms CoalitionCommonSelector.keeping_counts_needs_two_changes
+#print axioms CoalitionCommonSelector.one_change_attainable
+#print axioms CoalitionCommonSelector.counts_preserved_with_two

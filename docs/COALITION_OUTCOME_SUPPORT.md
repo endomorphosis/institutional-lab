@@ -36,3 +36,7 @@ The [separate mixed-strategy diagnostic](COALITION_MIXED_WITNESS.md)
 keeps those three empty-pure rounds unplayed in the archive and
 characterizes an exact mixed Nash family for their common payoff table.
 It is not a new trajectory or an empirical replacement rate.
+
+The [common-selector audit](COALITION_COMMON_SELECTOR.md) checks whether
+matched due rounds could have used one deterministic outcome rule, and
+whether the pooled counts alone would reveal a disagreement.
