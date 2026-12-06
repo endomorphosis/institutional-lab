@@ -63,3 +63,7 @@ python3 -m unittest discover -s empirical/tests -p test_archigos_tenure_exposure
 
 The [exact report](../empirical/archigos_annual_clock/tenure_exposure_report.json)
 retains each scenario, both witness sequences, and the open reversal bands.
+
+The [temporal transfer check](ARCHIGOS_TENURE_TRANSFER.md) scores these
+frozen bounds against comparable archive anniversary dates rather than
+assuming that the original continuation margins transfer unchanged.

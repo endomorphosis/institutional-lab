@@ -34,4 +34,12 @@ theorem strict_reversal (baseline low actual gain : Nat)
     (0 : Int) < (gain : Int) - baseline ∧ (gain : Int) - actual < 0 := by
   omega
 
+/-- A disjoint archived exposure envelope below the gain and a training
+envelope above it imply opposite signs, for any two admissible values. -/
+theorem transfer_reversal (train actual trainLow archiveHigh gain : Int)
+    (tar : actual ≤ archiveHigh) (now : archiveHigh < gain)
+    (old : gain < trainLow) (fit : trainLow ≤ train) :
+    gain - train < 0 ∧ 0 < gain - actual := by
+  omega
+
 end ArchigosTenureExposure

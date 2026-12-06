@@ -1,0 +1,525 @@
+{
+  "gain": "3/2",
+  "prior_sha256": "9291f6ce9c0b9ba8c9743dd37a15fba1569abfdd91592afa289077de32519cbb",
+  "schema": "institutional-lab/archigos-tenure-transfer/v1",
+  "scope": "Previously inspected archive cohort continuation; modeled discounted unit weights only, not historical payments or transferable regime parameters.",
+  "source_sha256": "3e3b4092a7ac5a7e78cd86df6e6287c69027bf6fe60c9396adf136a39b1943ad",
+  "windows": {
+    "held_out": {
+      "Irregular": {
+        "continuation_count_bounds": [
+          [
+            68,
+            68
+          ],
+          [
+            52,
+            52
+          ],
+          [
+            46,
+            46
+          ],
+          [
+            38,
+            38
+          ],
+          [
+            32,
+            32
+          ]
+        ],
+        "n": 106,
+        "scenarios": [
+          {
+            "archival_pv": [
+              "4517037/2650000",
+              "4517037/2650000"
+            ],
+            "archive_gain_class": "strict_restraint_for_all_paths",
+            "archive_minus_constant": [
+              "14672637274797/20909774650000",
+              "14672637274797/20909774650000"
+            ],
+            "comparison": "all_archive_completions_in_frozen_band",
+            "discount": "9/10",
+            "frozen_band": [
+              "7064091/5300000",
+              "10210401/5300000"
+            ],
+            "frozen_constant": "419379147/418195493",
+            "prior_gain_class": "both_strict_signs_feasible"
+          },
+          {
+            "archival_pv": [
+              "82672591/42400000",
+              "82672591/42400000"
+            ],
+            "archive_gain_class": "strict_restraint_for_all_paths",
+            "archive_minus_constant": [
+              "280646849331271/334556394400000",
+              "280646849331271/334556394400000"
+            ],
+            "comparison": "all_archive_completions_in_frozen_band",
+            "discount": "19/20",
+            "frozen_band": [
+              "259054531/169600000",
+              "1131398453/508800000"
+            ],
+            "frozen_constant": "14867186367/13382255776",
+            "prior_gain_class": "strict_restraint_for_all_paths"
+          },
+          {
+            "archival_pv": [
+              "118/53",
+              "118/53"
+            ],
+            "archive_gain_class": "strict_restraint_for_all_paths",
+            "archive_minus_constant": [
+              "417300028/418195493",
+              "417300028/418195493"
+            ],
+            "comparison": "all_archive_completions_in_frozen_band",
+            "discount": "1",
+            "frozen_band": [
+              "278/159",
+              "407/159"
+            ],
+            "frozen_constant": "513776730/418195493",
+            "prior_gain_class": "strict_restraint_for_all_paths"
+          }
+        ],
+        "unresolved": 0
+      },
+      "Regular": {
+        "continuation_count_bounds": [
+          [
+            611,
+            611
+          ],
+          [
+            506,
+            506
+          ],
+          [
+            434,
+            434
+          ],
+          [
+            343,
+            343
+          ],
+          [
+            255,
+            255
+          ]
+        ],
+        "n": 838,
+        "scenarios": [
+          {
+            "archival_pv": [
+              "6607053/3352000",
+              "6607053/3352000"
+            ],
+            "archive_gain_class": "strict_restraint_for_all_paths",
+            "archive_minus_constant": [
+              "1162006104671669183823/2440498893101073400000",
+              "1162006104671669183823/2440498893101073400000"
+            ],
+            "comparison": "all_archive_completions_in_frozen_band",
+            "discount": "9/10",
+            "frozen_band": [
+              "14216211/9860000",
+              "22821003/9860000"
+            ],
+            "frozen_constant": "4353707924275853979/2912289848569300000",
+            "prior_gain_class": "both_strict_signs_feasible"
+          },
+          {
+            "archival_pv": [
+              "1206979541/536320000",
+              "1206979541/536320000"
+            ],
+            "archive_gain_class": "strict_restraint_for_all_paths",
+            "archive_minus_constant": [
+              "44432210989087987591923/78095964579234348800000",
+              "44432210989087987591923/78095964579234348800000"
+            ],
+            "comparison": "all_archive_completions_in_frozen_band",
+            "discount": "19/20",
+            "frozen_band": [
+              "518037451/315520000",
+              "168193567/63104000"
+            ],
+            "frozen_constant": "156708236569413691459/93193275154217600000",
+            "prior_gain_class": "strict_restraint_for_all_paths"
+          },
+          {
+            "archival_pv": [
+              "2149/838",
+              "2149/838"
+            ],
+            "archive_gain_class": "strict_restraint_for_all_paths",
+            "archive_minus_constant": [
+              "16502598608554139/24404988931010734",
+              "16502598608554139/24404988931010734"
+            ],
+            "comparison": "all_archive_completions_in_frozen_band",
+            "discount": "1",
+            "frozen_band": [
+              "921/493",
+              "1509/493"
+            ],
+            "frozen_constant": "54991062335561/29122898485693",
+            "prior_gain_class": "strict_restraint_for_all_paths"
+          }
+        ],
+        "unresolved": 0
+      }
+    },
+    "right_edge": {
+      "Irregular": {
+        "continuation_count_bounds": [
+          [
+            4,
+            4
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "n": 11,
+        "scenarios": [
+          {
+            "archival_pv": [
+              "57951/110000",
+              "458559/550000"
+            ],
+            "archive_gain_class": "strict_extraction_for_all_paths",
+            "archive_minus_constant": [
+              "-21896859155157/46001504230000",
+              "-38891223775413/230007521150000"
+            ],
+            "comparison": "archive_range_below_frozen_band",
+            "discount": "9/10",
+            "frozen_band": [
+              "7064091/5300000",
+              "10210401/5300000"
+            ],
+            "frozen_constant": "419379147/418195493",
+            "prior_gain_class": "both_strict_signs_feasible"
+          },
+          {
+            "archival_pv": [
+              "1019901/1760000",
+              "16794119/17600000"
+            ],
+            "archive_gain_class": "strict_extraction_for_all_paths",
+            "archive_minus_constant": [
+              "-391177248678807/736024067680000",
+              "-1153727627144333/7360240676800000"
+            ],
+            "comparison": "archive_range_below_frozen_band",
+            "discount": "19/20",
+            "frozen_band": [
+              "259054531/169600000",
+              "1131398453/508800000"
+            ],
+            "frozen_constant": "14867186367/13382255776",
+            "prior_gain_class": "strict_restraint_for_all_paths"
+          },
+          {
+            "archival_pv": [
+              "7/11",
+              "12/11"
+            ],
+            "archive_gain_class": "strict_extraction_for_all_paths",
+            "archive_minus_constant": [
+              "-2724175579/4600150423",
+              "-633198114/4600150423"
+            ],
+            "comparison": "archive_range_below_frozen_band",
+            "discount": "1",
+            "frozen_band": [
+              "278/159",
+              "407/159"
+            ],
+            "frozen_constant": "513776730/418195493",
+            "prior_gain_class": "strict_restraint_for_all_paths"
+          }
+        ],
+        "unresolved": 2
+      },
+      "Regular": {
+        "continuation_count_bounds": [
+          [
+            127,
+            148
+          ],
+          [
+            78,
+            128
+          ],
+          [
+            53,
+            119
+          ],
+          [
+            25,
+            108
+          ],
+          [
+            10,
+            105
+          ]
+        ],
+        "n": 185,
+        "scenarios": [
+          {
+            "archival_pv": [
+              "596061/462500",
+              "365193/148000"
+            ],
+            "archive_gain_class": "both_strict_signs_feasible",
+            "archive_minus_constant": [
+              "-22215001243961355039/107754724397064100000",
+              "52399886734467748251/53877362198532050000"
+            ],
+            "comparison": "intervals_overlap_but_full_coverage_not_established",
+            "discount": "9/10",
+            "frozen_band": [
+              "14216211/9860000",
+              "22821003/9860000"
+            ],
+            "frozen_constant": "4353707924275853979/2912289848569300000",
+            "prior_gain_class": "both_strict_signs_feasible"
+          },
+          {
+            "archival_pv": [
+              "84667629/59200000",
+              "337511231/118400000"
+            ],
+            "archive_gain_class": "both_strict_signs_feasible",
+            "archive_minus_constant": [
+              "-866671224285673120189/3448151180706051200000",
+              "40311005651259737341/34481511807060512000"
+            ],
+            "comparison": "intervals_overlap_but_full_coverage_not_established",
+            "discount": "19/20",
+            "frozen_band": [
+              "518037451/315520000",
+              "168193567/63104000"
+            ],
+            "frozen_constant": "156708236569413691459/93193275154217600000",
+            "prior_gain_class": "strict_restraint_for_all_paths"
+          },
+          {
+            "archival_pv": [
+              "293/185",
+              "608/185"
+            ],
+            "archive_gain_class": "strict_restraint_for_all_paths",
+            "archive_minus_constant": [
+              "-1640337275770736/5387736219853205",
+              "7533375747222559/5387736219853205"
+            ],
+            "comparison": "intervals_overlap_but_full_coverage_not_established",
+            "discount": "1",
+            "frozen_band": [
+              "921/493",
+              "1509/493"
+            ],
+            "frozen_constant": "54991062335561/29122898485693",
+            "prior_gain_class": "strict_restraint_for_all_paths"
+          }
+        ],
+        "unresolved": 95
+      }
+    },
+    "training": {
+      "Irregular": {
+        "continuation_count_bounds": [
+          [
+            90,
+            90
+          ],
+          [
+            74,
+            74
+          ],
+          [
+            63,
+            63
+          ],
+          [
+            53,
+            53
+          ],
+          [
+            47,
+            47
+          ]
+        ],
+        "n": 159,
+        "scenarios": [
+          {
+            "archival_pv": [
+              "8313111/5300000",
+              "8313111/5300000"
+            ],
+            "archive_gain_class": "strict_restraint_for_all_paths",
+            "archive_minus_constant": [
+              "23656529696391/41819549300000",
+              "23656529696391/41819549300000"
+            ],
+            "comparison": "all_archive_completions_in_frozen_band",
+            "discount": "9/10",
+            "frozen_band": [
+              "7064091/5300000",
+              "10210401/5300000"
+            ],
+            "frozen_constant": "419379147/418195493",
+            "prior_gain_class": "both_strict_signs_feasible"
+          },
+          {
+            "archival_pv": [
+              "914675713/508800000",
+              "914675713/508800000"
+            ],
+            "archive_gain_class": "strict_restraint_for_all_paths",
+            "archive_minus_constant": [
+              "2757075424487953/4014676732800000",
+              "2757075424487953/4014676732800000"
+            ],
+            "comparison": "all_archive_completions_in_frozen_band",
+            "discount": "19/20",
+            "frozen_band": [
+              "259054531/169600000",
+              "1131398453/508800000"
+            ],
+            "frozen_constant": "14867186367/13382255776",
+            "prior_gain_class": "strict_restraint_for_all_paths"
+          },
+          {
+            "archival_pv": [
+              "109/53",
+              "109/53"
+            ],
+            "archive_gain_class": "strict_restraint_for_all_paths",
+            "archive_minus_constant": [
+              "346285699/418195493",
+              "346285699/418195493"
+            ],
+            "comparison": "all_archive_completions_in_frozen_band",
+            "discount": "1",
+            "frozen_band": [
+              "278/159",
+              "407/159"
+            ],
+            "frozen_constant": "513776730/418195493",
+            "prior_gain_class": "strict_restraint_for_all_paths"
+          }
+        ],
+        "unresolved": 0
+      },
+      "Regular": {
+        "continuation_count_bounds": [
+          [
+            341,
+            341
+          ],
+          [
+            280,
+            280
+          ],
+          [
+            229,
+            229
+          ],
+          [
+            182,
+            182
+          ],
+          [
+            145,
+            145
+          ]
+        ],
+        "n": 493,
+        "scenarios": [
+          {
+            "archival_pv": [
+              "3622689/1972000",
+              "3622689/1972000"
+            ],
+            "archive_gain_class": "strict_restraint_for_all_paths",
+            "archive_minus_constant": [
+              "498176565048601623/1456144924284650000",
+              "498176565048601623/1456144924284650000"
+            ],
+            "comparison": "all_archive_completions_in_frozen_band",
+            "discount": "9/10",
+            "frozen_band": [
+              "14216211/9860000",
+              "22821003/9860000"
+            ],
+            "frozen_constant": "4353707924275853979/2912289848569300000",
+            "prior_gain_class": "both_strict_signs_feasible"
+          },
+          {
+            "archival_pv": [
+              "661393439/315520000",
+              "661393439/315520000"
+            ],
+            "archive_gain_class": "strict_restraint_for_all_paths",
+            "archive_minus_constant": [
+              "4830453673118909217/11649159394277200000",
+              "4830453673118909217/11649159394277200000"
+            ],
+            "comparison": "all_archive_completions_in_frozen_band",
+            "discount": "19/20",
+            "frozen_band": [
+              "518037451/315520000",
+              "168193567/63104000"
+            ],
+            "frozen_constant": "156708236569413691459/93193275154217600000",
+            "prior_gain_class": "strict_restraint_for_all_paths"
+          },
+          {
+            "archival_pv": [
+              "1177/493",
+              "1177/493"
+            ],
+            "archive_gain_class": "strict_restraint_for_all_paths",
+            "archive_minus_constant": [
+              "14537642568416/29122898485693",
+              "14537642568416/29122898485693"
+            ],
+            "comparison": "all_archive_completions_in_frozen_band",
+            "discount": "1",
+            "frozen_band": [
+              "921/493",
+              "1509/493"
+            ],
+            "frozen_constant": "54991062335561/29122898485693",
+            "prior_gain_class": "strict_restraint_for_all_paths"
+          }
+        ],
+        "unresolved": 0
+      }
+    }
+  }
+}
