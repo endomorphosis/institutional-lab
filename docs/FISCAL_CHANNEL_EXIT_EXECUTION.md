@@ -73,3 +73,7 @@ Activation is not a result, and the scorer does not authenticate an
 archive's origin. Lean statements apply to the algebra of the declared
 contrast, not proof that this program or an empirical population follows
 it.
+
+Use the separate [cross-attach storage probe](FISCAL_CHANNEL_EXIT_STORAGE.md)
+to retain and check an out-of-band checksum before activation. A probe
+match does not waive the reviewed release, shared claim or run-log requirements.
