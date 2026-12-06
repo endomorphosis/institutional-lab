@@ -1,0 +1,5228 @@
+{
+  "scenarios": {
+    "handoff_at_10": {
+      "continuity_joint/newest_first/0": {
+        "authority_policy": "continuity_joint",
+        "closing_cash": 1,
+        "closing_pending_is_right_censored": false,
+        "max_wait": 0,
+        "opening_cash": 10,
+        "priority": "newest_first",
+        "totals": {
+          "booked": 6,
+          "discretionary": 3,
+          "expired": 0,
+          "paid_late": 0,
+          "paid_on_time": 6,
+          "paid_standing": 6,
+          "pending_standing": 0,
+          "top_up": 0
+        },
+        "trace": [
+          {
+            "closing_cash": 5,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 2,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 2,
+              "paid_standing": 2,
+              "pending_standing": 0,
+              "top_up": 0
+            },
+            "custody": 1,
+            "discretionary_allowed": true,
+            "discretionary_request": 3,
+            "discretionary_status": "paid",
+            "expired_at_open": [],
+            "office": 1,
+            "opening_cash": 10,
+            "requester": 1,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 1,
+                "due": 1,
+                "status": "paid_on_time"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 1,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 3,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 4,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 4,
+              "paid_standing": 4,
+              "pending_standing": 0,
+              "top_up": 0
+            },
+            "custody": 1,
+            "discretionary_allowed": false,
+            "discretionary_request": 3,
+            "discretionary_status": "not_authorized",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 5,
+            "requester": 1,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 2,
+                "due": 2,
+                "status": "paid_on_time"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 2,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 1,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 6,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 6,
+              "paid_standing": 6,
+              "pending_standing": 0,
+              "top_up": 0
+            },
+            "custody": 2,
+            "discretionary_allowed": true,
+            "discretionary_request": 3,
+            "discretionary_status": "unfunded",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 3,
+            "requester": 2,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 3,
+                "due": 3,
+                "status": "paid_on_time"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 3,
+            "top_up": 0
+          }
+        ]
+      },
+      "continuity_joint/newest_first/1": {
+        "authority_policy": "continuity_joint",
+        "closing_cash": 1,
+        "closing_pending_is_right_censored": false,
+        "max_wait": 1,
+        "opening_cash": 10,
+        "priority": "newest_first",
+        "totals": {
+          "booked": 6,
+          "discretionary": 3,
+          "expired": 0,
+          "paid_late": 0,
+          "paid_on_time": 6,
+          "paid_standing": 6,
+          "pending_standing": 0,
+          "top_up": 0
+        },
+        "trace": [
+          {
+            "closing_cash": 5,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 2,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 2,
+              "paid_standing": 2,
+              "pending_standing": 0,
+              "top_up": 0
+            },
+            "custody": 1,
+            "discretionary_allowed": true,
+            "discretionary_request": 3,
+            "discretionary_status": "paid",
+            "expired_at_open": [],
+            "office": 1,
+            "opening_cash": 10,
+            "requester": 1,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 2,
+                "due": 1,
+                "status": "paid_on_time"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 1,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 3,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 4,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 4,
+              "paid_standing": 4,
+              "pending_standing": 0,
+              "top_up": 0
+            },
+            "custody": 1,
+            "discretionary_allowed": false,
+            "discretionary_request": 3,
+            "discretionary_status": "not_authorized",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 5,
+            "requester": 1,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 3,
+                "due": 2,
+                "status": "paid_on_time"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 2,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 1,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 6,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 6,
+              "paid_standing": 6,
+              "pending_standing": 0,
+              "top_up": 0
+            },
+            "custody": 2,
+            "discretionary_allowed": true,
+            "discretionary_request": 3,
+            "discretionary_status": "unfunded",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 3,
+            "requester": 2,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 4,
+                "due": 3,
+                "status": "paid_on_time"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 3,
+            "top_up": 0
+          }
+        ]
+      },
+      "continuity_joint/oldest_first/0": {
+        "authority_policy": "continuity_joint",
+        "closing_cash": 1,
+        "closing_pending_is_right_censored": false,
+        "max_wait": 0,
+        "opening_cash": 10,
+        "priority": "oldest_first",
+        "totals": {
+          "booked": 6,
+          "discretionary": 3,
+          "expired": 0,
+          "paid_late": 0,
+          "paid_on_time": 6,
+          "paid_standing": 6,
+          "pending_standing": 0,
+          "top_up": 0
+        },
+        "trace": [
+          {
+            "closing_cash": 5,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 2,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 2,
+              "paid_standing": 2,
+              "pending_standing": 0,
+              "top_up": 0
+            },
+            "custody": 1,
+            "discretionary_allowed": true,
+            "discretionary_request": 3,
+            "discretionary_status": "paid",
+            "expired_at_open": [],
+            "office": 1,
+            "opening_cash": 10,
+            "requester": 1,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 1,
+                "due": 1,
+                "status": "paid_on_time"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 1,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 3,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 4,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 4,
+              "paid_standing": 4,
+              "pending_standing": 0,
+              "top_up": 0
+            },
+            "custody": 1,
+            "discretionary_allowed": false,
+            "discretionary_request": 3,
+            "discretionary_status": "not_authorized",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 5,
+            "requester": 1,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 2,
+                "due": 2,
+                "status": "paid_on_time"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 2,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 1,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 6,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 6,
+              "paid_standing": 6,
+              "pending_standing": 0,
+              "top_up": 0
+            },
+            "custody": 2,
+            "discretionary_allowed": true,
+            "discretionary_request": 3,
+            "discretionary_status": "unfunded",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 3,
+            "requester": 2,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 3,
+                "due": 3,
+                "status": "paid_on_time"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 3,
+            "top_up": 0
+          }
+        ]
+      },
+      "continuity_joint/oldest_first/1": {
+        "authority_policy": "continuity_joint",
+        "closing_cash": 1,
+        "closing_pending_is_right_censored": false,
+        "max_wait": 1,
+        "opening_cash": 10,
+        "priority": "oldest_first",
+        "totals": {
+          "booked": 6,
+          "discretionary": 3,
+          "expired": 0,
+          "paid_late": 0,
+          "paid_on_time": 6,
+          "paid_standing": 6,
+          "pending_standing": 0,
+          "top_up": 0
+        },
+        "trace": [
+          {
+            "closing_cash": 5,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 2,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 2,
+              "paid_standing": 2,
+              "pending_standing": 0,
+              "top_up": 0
+            },
+            "custody": 1,
+            "discretionary_allowed": true,
+            "discretionary_request": 3,
+            "discretionary_status": "paid",
+            "expired_at_open": [],
+            "office": 1,
+            "opening_cash": 10,
+            "requester": 1,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 2,
+                "due": 1,
+                "status": "paid_on_time"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 1,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 3,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 4,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 4,
+              "paid_standing": 4,
+              "pending_standing": 0,
+              "top_up": 0
+            },
+            "custody": 1,
+            "discretionary_allowed": false,
+            "discretionary_request": 3,
+            "discretionary_status": "not_authorized",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 5,
+            "requester": 1,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 3,
+                "due": 2,
+                "status": "paid_on_time"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 2,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 1,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 6,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 6,
+              "paid_standing": 6,
+              "pending_standing": 0,
+              "top_up": 0
+            },
+            "custody": 2,
+            "discretionary_allowed": true,
+            "discretionary_request": 3,
+            "discretionary_status": "unfunded",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 3,
+            "requester": 2,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 4,
+                "due": 3,
+                "status": "paid_on_time"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 3,
+            "top_up": 0
+          }
+        ]
+      },
+      "custodian_all/newest_first/0": {
+        "authority_policy": "custodian_all",
+        "closing_cash": 0,
+        "closing_pending_is_right_censored": true,
+        "max_wait": 0,
+        "opening_cash": 10,
+        "priority": "newest_first",
+        "totals": {
+          "booked": 6,
+          "discretionary": 6,
+          "expired": 0,
+          "paid_late": 0,
+          "paid_on_time": 4,
+          "paid_standing": 4,
+          "pending_standing": 2,
+          "top_up": 0
+        },
+        "trace": [
+          {
+            "closing_cash": 5,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 2,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 2,
+              "paid_standing": 2,
+              "pending_standing": 0,
+              "top_up": 0
+            },
+            "custody": 1,
+            "discretionary_allowed": true,
+            "discretionary_request": 3,
+            "discretionary_status": "paid",
+            "expired_at_open": [],
+            "office": 1,
+            "opening_cash": 10,
+            "requester": 1,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 1,
+                "due": 1,
+                "status": "paid_on_time"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 1,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 0,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 4,
+              "discretionary": 6,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 4,
+              "paid_standing": 4,
+              "pending_standing": 0,
+              "top_up": 0
+            },
+            "custody": 1,
+            "discretionary_allowed": true,
+            "discretionary_request": 3,
+            "discretionary_status": "paid",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 5,
+            "requester": 1,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 2,
+                "due": 2,
+                "status": "paid_on_time"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 2,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 0,
+            "closing_pending_claims": [
+              {
+                "amount": 2,
+                "deadline": 3,
+                "due": 3
+              }
+            ],
+            "cumulative": {
+              "booked": 6,
+              "discretionary": 6,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 4,
+              "paid_standing": 4,
+              "pending_standing": 2,
+              "top_up": 0
+            },
+            "custody": 2,
+            "discretionary_allowed": true,
+            "discretionary_request": 3,
+            "discretionary_status": "unfunded",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 0,
+            "requester": 2,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 3,
+                "due": 3,
+                "status": "unfunded"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 3,
+            "top_up": 0
+          }
+        ]
+      },
+      "custodian_all/newest_first/1": {
+        "authority_policy": "custodian_all",
+        "closing_cash": 0,
+        "closing_pending_is_right_censored": true,
+        "max_wait": 1,
+        "opening_cash": 10,
+        "priority": "newest_first",
+        "totals": {
+          "booked": 6,
+          "discretionary": 6,
+          "expired": 0,
+          "paid_late": 0,
+          "paid_on_time": 4,
+          "paid_standing": 4,
+          "pending_standing": 2,
+          "top_up": 0
+        },
+        "trace": [
+          {
+            "closing_cash": 5,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 2,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 2,
+              "paid_standing": 2,
+              "pending_standing": 0,
+              "top_up": 0
+            },
+            "custody": 1,
+            "discretionary_allowed": true,
+            "discretionary_request": 3,
+            "discretionary_status": "paid",
+            "expired_at_open": [],
+            "office": 1,
+            "opening_cash": 10,
+            "requester": 1,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 2,
+                "due": 1,
+                "status": "paid_on_time"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 1,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 0,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 4,
+              "discretionary": 6,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 4,
+              "paid_standing": 4,
+              "pending_standing": 0,
+              "top_up": 0
+            },
+            "custody": 1,
+            "discretionary_allowed": true,
+            "discretionary_request": 3,
+            "discretionary_status": "paid",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 5,
+            "requester": 1,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 3,
+                "due": 2,
+                "status": "paid_on_time"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 2,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 0,
+            "closing_pending_claims": [
+              {
+                "amount": 2,
+                "deadline": 4,
+                "due": 3
+              }
+            ],
+            "cumulative": {
+              "booked": 6,
+              "discretionary": 6,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 4,
+              "paid_standing": 4,
+              "pending_standing": 2,
+              "top_up": 0
+            },
+            "custody": 2,
+            "discretionary_allowed": true,
+            "discretionary_request": 3,
+            "discretionary_status": "unfunded",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 0,
+            "requester": 2,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 4,
+                "due": 3,
+                "status": "unfunded"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 3,
+            "top_up": 0
+          }
+        ]
+      },
+      "custodian_all/oldest_first/0": {
+        "authority_policy": "custodian_all",
+        "closing_cash": 0,
+        "closing_pending_is_right_censored": true,
+        "max_wait": 0,
+        "opening_cash": 10,
+        "priority": "oldest_first",
+        "totals": {
+          "booked": 6,
+          "discretionary": 6,
+          "expired": 0,
+          "paid_late": 0,
+          "paid_on_time": 4,
+          "paid_standing": 4,
+          "pending_standing": 2,
+          "top_up": 0
+        },
+        "trace": [
+          {
+            "closing_cash": 5,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 2,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 2,
+              "paid_standing": 2,
+              "pending_standing": 0,
+              "top_up": 0
+            },
+            "custody": 1,
+            "discretionary_allowed": true,
+            "discretionary_request": 3,
+            "discretionary_status": "paid",
+            "expired_at_open": [],
+            "office": 1,
+            "opening_cash": 10,
+            "requester": 1,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 1,
+                "due": 1,
+                "status": "paid_on_time"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 1,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 0,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 4,
+              "discretionary": 6,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 4,
+              "paid_standing": 4,
+              "pending_standing": 0,
+              "top_up": 0
+            },
+            "custody": 1,
+            "discretionary_allowed": true,
+            "discretionary_request": 3,
+            "discretionary_status": "paid",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 5,
+            "requester": 1,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 2,
+                "due": 2,
+                "status": "paid_on_time"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 2,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 0,
+            "closing_pending_claims": [
+              {
+                "amount": 2,
+                "deadline": 3,
+                "due": 3
+              }
+            ],
+            "cumulative": {
+              "booked": 6,
+              "discretionary": 6,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 4,
+              "paid_standing": 4,
+              "pending_standing": 2,
+              "top_up": 0
+            },
+            "custody": 2,
+            "discretionary_allowed": true,
+            "discretionary_request": 3,
+            "discretionary_status": "unfunded",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 0,
+            "requester": 2,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 3,
+                "due": 3,
+                "status": "unfunded"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 3,
+            "top_up": 0
+          }
+        ]
+      },
+      "custodian_all/oldest_first/1": {
+        "authority_policy": "custodian_all",
+        "closing_cash": 0,
+        "closing_pending_is_right_censored": true,
+        "max_wait": 1,
+        "opening_cash": 10,
+        "priority": "oldest_first",
+        "totals": {
+          "booked": 6,
+          "discretionary": 6,
+          "expired": 0,
+          "paid_late": 0,
+          "paid_on_time": 4,
+          "paid_standing": 4,
+          "pending_standing": 2,
+          "top_up": 0
+        },
+        "trace": [
+          {
+            "closing_cash": 5,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 2,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 2,
+              "paid_standing": 2,
+              "pending_standing": 0,
+              "top_up": 0
+            },
+            "custody": 1,
+            "discretionary_allowed": true,
+            "discretionary_request": 3,
+            "discretionary_status": "paid",
+            "expired_at_open": [],
+            "office": 1,
+            "opening_cash": 10,
+            "requester": 1,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 2,
+                "due": 1,
+                "status": "paid_on_time"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 1,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 0,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 4,
+              "discretionary": 6,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 4,
+              "paid_standing": 4,
+              "pending_standing": 0,
+              "top_up": 0
+            },
+            "custody": 1,
+            "discretionary_allowed": true,
+            "discretionary_request": 3,
+            "discretionary_status": "paid",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 5,
+            "requester": 1,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 3,
+                "due": 2,
+                "status": "paid_on_time"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 2,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 0,
+            "closing_pending_claims": [
+              {
+                "amount": 2,
+                "deadline": 4,
+                "due": 3
+              }
+            ],
+            "cumulative": {
+              "booked": 6,
+              "discretionary": 6,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 4,
+              "paid_standing": 4,
+              "pending_standing": 2,
+              "top_up": 0
+            },
+            "custody": 2,
+            "discretionary_allowed": true,
+            "discretionary_request": 3,
+            "discretionary_status": "unfunded",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 0,
+            "requester": 2,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 4,
+                "due": 3,
+                "status": "unfunded"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 3,
+            "top_up": 0
+          }
+        ]
+      },
+      "joint_all/newest_first/0": {
+        "authority_policy": "joint_all",
+        "closing_cash": 0,
+        "closing_pending_is_right_censored": false,
+        "max_wait": 0,
+        "opening_cash": 10,
+        "priority": "newest_first",
+        "totals": {
+          "booked": 6,
+          "discretionary": 6,
+          "expired": 2,
+          "paid_late": 0,
+          "paid_on_time": 4,
+          "paid_standing": 4,
+          "pending_standing": 0,
+          "top_up": 0
+        },
+        "trace": [
+          {
+            "closing_cash": 5,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 2,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 2,
+              "paid_standing": 2,
+              "pending_standing": 0,
+              "top_up": 0
+            },
+            "custody": 1,
+            "discretionary_allowed": true,
+            "discretionary_request": 3,
+            "discretionary_status": "paid",
+            "expired_at_open": [],
+            "office": 1,
+            "opening_cash": 10,
+            "requester": 1,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 1,
+                "due": 1,
+                "status": "paid_on_time"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 1,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 5,
+            "closing_pending_claims": [
+              {
+                "amount": 2,
+                "deadline": 2,
+                "due": 2
+              }
+            ],
+            "cumulative": {
+              "booked": 4,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 2,
+              "paid_standing": 2,
+              "pending_standing": 2,
+              "top_up": 0
+            },
+            "custody": 1,
+            "discretionary_allowed": false,
+            "discretionary_request": 3,
+            "discretionary_status": "not_authorized",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 5,
+            "requester": 1,
+            "scheduled_standing": 2,
+            "standing_allowed": false,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 2,
+                "due": 2,
+                "status": "not_authorized"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 2,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 0,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 6,
+              "discretionary": 6,
+              "expired": 2,
+              "paid_late": 0,
+              "paid_on_time": 4,
+              "paid_standing": 4,
+              "pending_standing": 0,
+              "top_up": 0
+            },
+            "custody": 2,
+            "discretionary_allowed": true,
+            "discretionary_request": 3,
+            "discretionary_status": "paid",
+            "expired_at_open": [
+              {
+                "amount": 2,
+                "due": 2
+              }
+            ],
+            "office": 2,
+            "opening_cash": 5,
+            "requester": 2,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 3,
+                "due": 3,
+                "status": "paid_on_time"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 3,
+            "top_up": 0
+          }
+        ]
+      },
+      "joint_all/newest_first/1": {
+        "authority_policy": "joint_all",
+        "closing_cash": 1,
+        "closing_pending_is_right_censored": false,
+        "max_wait": 1,
+        "opening_cash": 10,
+        "priority": "newest_first",
+        "totals": {
+          "booked": 6,
+          "discretionary": 3,
+          "expired": 0,
+          "paid_late": 2,
+          "paid_on_time": 4,
+          "paid_standing": 6,
+          "pending_standing": 0,
+          "top_up": 0
+        },
+        "trace": [
+          {
+            "closing_cash": 5,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 2,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 2,
+              "paid_standing": 2,
+              "pending_standing": 0,
+              "top_up": 0
+            },
+            "custody": 1,
+            "discretionary_allowed": true,
+            "discretionary_request": 3,
+            "discretionary_status": "paid",
+            "expired_at_open": [],
+            "office": 1,
+            "opening_cash": 10,
+            "requester": 1,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 2,
+                "due": 1,
+                "status": "paid_on_time"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 1,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 5,
+            "closing_pending_claims": [
+              {
+                "amount": 2,
+                "deadline": 3,
+                "due": 2
+              }
+            ],
+            "cumulative": {
+              "booked": 4,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 2,
+              "paid_standing": 2,
+              "pending_standing": 2,
+              "top_up": 0
+            },
+            "custody": 1,
+            "discretionary_allowed": false,
+            "discretionary_request": 3,
+            "discretionary_status": "not_authorized",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 5,
+            "requester": 1,
+            "scheduled_standing": 2,
+            "standing_allowed": false,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 3,
+                "due": 2,
+                "status": "not_authorized"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 2,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 1,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 6,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 2,
+              "paid_on_time": 4,
+              "paid_standing": 6,
+              "pending_standing": 0,
+              "top_up": 0
+            },
+            "custody": 2,
+            "discretionary_allowed": true,
+            "discretionary_request": 3,
+            "discretionary_status": "unfunded",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 5,
+            "requester": 2,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 4,
+                "due": 3,
+                "status": "paid_on_time"
+              },
+              {
+                "amount": 2,
+                "deadline": 3,
+                "due": 2,
+                "status": "paid_late"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 3,
+            "top_up": 0
+          }
+        ]
+      },
+      "joint_all/oldest_first/0": {
+        "authority_policy": "joint_all",
+        "closing_cash": 0,
+        "closing_pending_is_right_censored": false,
+        "max_wait": 0,
+        "opening_cash": 10,
+        "priority": "oldest_first",
+        "totals": {
+          "booked": 6,
+          "discretionary": 6,
+          "expired": 2,
+          "paid_late": 0,
+          "paid_on_time": 4,
+          "paid_standing": 4,
+          "pending_standing": 0,
+          "top_up": 0
+        },
+        "trace": [
+          {
+            "closing_cash": 5,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 2,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 2,
+              "paid_standing": 2,
+              "pending_standing": 0,
+              "top_up": 0
+            },
+            "custody": 1,
+            "discretionary_allowed": true,
+            "discretionary_request": 3,
+            "discretionary_status": "paid",
+            "expired_at_open": [],
+            "office": 1,
+            "opening_cash": 10,
+            "requester": 1,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 1,
+                "due": 1,
+                "status": "paid_on_time"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 1,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 5,
+            "closing_pending_claims": [
+              {
+                "amount": 2,
+                "deadline": 2,
+                "due": 2
+              }
+            ],
+            "cumulative": {
+              "booked": 4,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 2,
+              "paid_standing": 2,
+              "pending_standing": 2,
+              "top_up": 0
+            },
+            "custody": 1,
+            "discretionary_allowed": false,
+            "discretionary_request": 3,
+            "discretionary_status": "not_authorized",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 5,
+            "requester": 1,
+            "scheduled_standing": 2,
+            "standing_allowed": false,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 2,
+                "due": 2,
+                "status": "not_authorized"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 2,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 0,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 6,
+              "discretionary": 6,
+              "expired": 2,
+              "paid_late": 0,
+              "paid_on_time": 4,
+              "paid_standing": 4,
+              "pending_standing": 0,
+              "top_up": 0
+            },
+            "custody": 2,
+            "discretionary_allowed": true,
+            "discretionary_request": 3,
+            "discretionary_status": "paid",
+            "expired_at_open": [
+              {
+                "amount": 2,
+                "due": 2
+              }
+            ],
+            "office": 2,
+            "opening_cash": 5,
+            "requester": 2,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 3,
+                "due": 3,
+                "status": "paid_on_time"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 3,
+            "top_up": 0
+          }
+        ]
+      },
+      "joint_all/oldest_first/1": {
+        "authority_policy": "joint_all",
+        "closing_cash": 1,
+        "closing_pending_is_right_censored": false,
+        "max_wait": 1,
+        "opening_cash": 10,
+        "priority": "oldest_first",
+        "totals": {
+          "booked": 6,
+          "discretionary": 3,
+          "expired": 0,
+          "paid_late": 2,
+          "paid_on_time": 4,
+          "paid_standing": 6,
+          "pending_standing": 0,
+          "top_up": 0
+        },
+        "trace": [
+          {
+            "closing_cash": 5,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 2,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 2,
+              "paid_standing": 2,
+              "pending_standing": 0,
+              "top_up": 0
+            },
+            "custody": 1,
+            "discretionary_allowed": true,
+            "discretionary_request": 3,
+            "discretionary_status": "paid",
+            "expired_at_open": [],
+            "office": 1,
+            "opening_cash": 10,
+            "requester": 1,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 2,
+                "due": 1,
+                "status": "paid_on_time"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 1,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 5,
+            "closing_pending_claims": [
+              {
+                "amount": 2,
+                "deadline": 3,
+                "due": 2
+              }
+            ],
+            "cumulative": {
+              "booked": 4,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 2,
+              "paid_standing": 2,
+              "pending_standing": 2,
+              "top_up": 0
+            },
+            "custody": 1,
+            "discretionary_allowed": false,
+            "discretionary_request": 3,
+            "discretionary_status": "not_authorized",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 5,
+            "requester": 1,
+            "scheduled_standing": 2,
+            "standing_allowed": false,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 3,
+                "due": 2,
+                "status": "not_authorized"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 2,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 1,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 6,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 2,
+              "paid_on_time": 4,
+              "paid_standing": 6,
+              "pending_standing": 0,
+              "top_up": 0
+            },
+            "custody": 2,
+            "discretionary_allowed": true,
+            "discretionary_request": 3,
+            "discretionary_status": "unfunded",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 5,
+            "requester": 2,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 3,
+                "due": 2,
+                "status": "paid_late"
+              },
+              {
+                "amount": 2,
+                "deadline": 4,
+                "due": 3,
+                "status": "paid_on_time"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 3,
+            "top_up": 0
+          }
+        ]
+      }
+    },
+    "live_channel_but_no_custodian": {
+      "continuity_joint/newest_first/1": {
+        "authority_policy": "continuity_joint",
+        "closing_cash": 3,
+        "closing_pending_is_right_censored": false,
+        "max_wait": 1,
+        "opening_cash": 5,
+        "priority": "newest_first",
+        "totals": {
+          "booked": 2,
+          "discretionary": 0,
+          "expired": 0,
+          "paid_late": 0,
+          "paid_on_time": 2,
+          "paid_standing": 2,
+          "pending_standing": 0,
+          "top_up": 0
+        },
+        "trace": [
+          {
+            "closing_cash": 3,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 2,
+              "discretionary": 0,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 2,
+              "paid_standing": 2,
+              "pending_standing": 0,
+              "top_up": 0
+            },
+            "custody": null,
+            "discretionary_allowed": false,
+            "discretionary_request": 3,
+            "discretionary_status": "not_authorized",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 5,
+            "requester": 2,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 2,
+                "due": 1,
+                "status": "paid_on_time"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 1,
+            "top_up": 0
+          }
+        ]
+      },
+      "continuity_joint/oldest_first/1": {
+        "authority_policy": "continuity_joint",
+        "closing_cash": 3,
+        "closing_pending_is_right_censored": false,
+        "max_wait": 1,
+        "opening_cash": 5,
+        "priority": "oldest_first",
+        "totals": {
+          "booked": 2,
+          "discretionary": 0,
+          "expired": 0,
+          "paid_late": 0,
+          "paid_on_time": 2,
+          "paid_standing": 2,
+          "pending_standing": 0,
+          "top_up": 0
+        },
+        "trace": [
+          {
+            "closing_cash": 3,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 2,
+              "discretionary": 0,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 2,
+              "paid_standing": 2,
+              "pending_standing": 0,
+              "top_up": 0
+            },
+            "custody": null,
+            "discretionary_allowed": false,
+            "discretionary_request": 3,
+            "discretionary_status": "not_authorized",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 5,
+            "requester": 2,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 2,
+                "due": 1,
+                "status": "paid_on_time"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 1,
+            "top_up": 0
+          }
+        ]
+      },
+      "custodian_all/newest_first/1": {
+        "authority_policy": "custodian_all",
+        "closing_cash": 5,
+        "closing_pending_is_right_censored": true,
+        "max_wait": 1,
+        "opening_cash": 5,
+        "priority": "newest_first",
+        "totals": {
+          "booked": 2,
+          "discretionary": 0,
+          "expired": 0,
+          "paid_late": 0,
+          "paid_on_time": 0,
+          "paid_standing": 0,
+          "pending_standing": 2,
+          "top_up": 0
+        },
+        "trace": [
+          {
+            "closing_cash": 5,
+            "closing_pending_claims": [
+              {
+                "amount": 2,
+                "deadline": 2,
+                "due": 1
+              }
+            ],
+            "cumulative": {
+              "booked": 2,
+              "discretionary": 0,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 0,
+              "paid_standing": 0,
+              "pending_standing": 2,
+              "top_up": 0
+            },
+            "custody": null,
+            "discretionary_allowed": false,
+            "discretionary_request": 3,
+            "discretionary_status": "not_authorized",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 5,
+            "requester": 2,
+            "scheduled_standing": 2,
+            "standing_allowed": false,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 2,
+                "due": 1,
+                "status": "not_authorized"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 1,
+            "top_up": 0
+          }
+        ]
+      },
+      "custodian_all/oldest_first/1": {
+        "authority_policy": "custodian_all",
+        "closing_cash": 5,
+        "closing_pending_is_right_censored": true,
+        "max_wait": 1,
+        "opening_cash": 5,
+        "priority": "oldest_first",
+        "totals": {
+          "booked": 2,
+          "discretionary": 0,
+          "expired": 0,
+          "paid_late": 0,
+          "paid_on_time": 0,
+          "paid_standing": 0,
+          "pending_standing": 2,
+          "top_up": 0
+        },
+        "trace": [
+          {
+            "closing_cash": 5,
+            "closing_pending_claims": [
+              {
+                "amount": 2,
+                "deadline": 2,
+                "due": 1
+              }
+            ],
+            "cumulative": {
+              "booked": 2,
+              "discretionary": 0,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 0,
+              "paid_standing": 0,
+              "pending_standing": 2,
+              "top_up": 0
+            },
+            "custody": null,
+            "discretionary_allowed": false,
+            "discretionary_request": 3,
+            "discretionary_status": "not_authorized",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 5,
+            "requester": 2,
+            "scheduled_standing": 2,
+            "standing_allowed": false,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 2,
+                "due": 1,
+                "status": "not_authorized"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 1,
+            "top_up": 0
+          }
+        ]
+      },
+      "joint_all/newest_first/1": {
+        "authority_policy": "joint_all",
+        "closing_cash": 5,
+        "closing_pending_is_right_censored": true,
+        "max_wait": 1,
+        "opening_cash": 5,
+        "priority": "newest_first",
+        "totals": {
+          "booked": 2,
+          "discretionary": 0,
+          "expired": 0,
+          "paid_late": 0,
+          "paid_on_time": 0,
+          "paid_standing": 0,
+          "pending_standing": 2,
+          "top_up": 0
+        },
+        "trace": [
+          {
+            "closing_cash": 5,
+            "closing_pending_claims": [
+              {
+                "amount": 2,
+                "deadline": 2,
+                "due": 1
+              }
+            ],
+            "cumulative": {
+              "booked": 2,
+              "discretionary": 0,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 0,
+              "paid_standing": 0,
+              "pending_standing": 2,
+              "top_up": 0
+            },
+            "custody": null,
+            "discretionary_allowed": false,
+            "discretionary_request": 3,
+            "discretionary_status": "not_authorized",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 5,
+            "requester": 2,
+            "scheduled_standing": 2,
+            "standing_allowed": false,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 2,
+                "due": 1,
+                "status": "not_authorized"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 1,
+            "top_up": 0
+          }
+        ]
+      },
+      "joint_all/oldest_first/1": {
+        "authority_policy": "joint_all",
+        "closing_cash": 5,
+        "closing_pending_is_right_censored": true,
+        "max_wait": 1,
+        "opening_cash": 5,
+        "priority": "oldest_first",
+        "totals": {
+          "booked": 2,
+          "discretionary": 0,
+          "expired": 0,
+          "paid_late": 0,
+          "paid_on_time": 0,
+          "paid_standing": 0,
+          "pending_standing": 2,
+          "top_up": 0
+        },
+        "trace": [
+          {
+            "closing_cash": 5,
+            "closing_pending_claims": [
+              {
+                "amount": 2,
+                "deadline": 2,
+                "due": 1
+              }
+            ],
+            "cumulative": {
+              "booked": 2,
+              "discretionary": 0,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 0,
+              "paid_standing": 0,
+              "pending_standing": 2,
+              "top_up": 0
+            },
+            "custody": null,
+            "discretionary_allowed": false,
+            "discretionary_request": 3,
+            "discretionary_status": "not_authorized",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 5,
+            "requester": 2,
+            "scheduled_standing": 2,
+            "standing_allowed": false,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 2,
+                "due": 1,
+                "status": "not_authorized"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 1,
+            "top_up": 0
+          }
+        ]
+      }
+    },
+    "scarce_followup_at_8": {
+      "continuity_joint/newest_first/1": {
+        "authority_policy": "continuity_joint",
+        "closing_cash": 1,
+        "closing_pending_is_right_censored": false,
+        "max_wait": 1,
+        "opening_cash": 8,
+        "priority": "newest_first",
+        "totals": {
+          "booked": 6,
+          "discretionary": 3,
+          "expired": 0,
+          "paid_late": 2,
+          "paid_on_time": 4,
+          "paid_standing": 6,
+          "pending_standing": 0,
+          "top_up": 2
+        },
+        "trace": [
+          {
+            "closing_cash": 3,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 2,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 2,
+              "paid_standing": 2,
+              "pending_standing": 0,
+              "top_up": 0
+            },
+            "custody": 1,
+            "discretionary_allowed": true,
+            "discretionary_request": 3,
+            "discretionary_status": "paid",
+            "expired_at_open": [],
+            "office": 1,
+            "opening_cash": 8,
+            "requester": 1,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 2,
+                "due": 1,
+                "status": "paid_on_time"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 1,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 1,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 4,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 4,
+              "paid_standing": 4,
+              "pending_standing": 0,
+              "top_up": 0
+            },
+            "custody": 1,
+            "discretionary_allowed": false,
+            "discretionary_request": 3,
+            "discretionary_status": "not_authorized",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 3,
+            "requester": 1,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 3,
+                "due": 2,
+                "status": "paid_on_time"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 2,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 1,
+            "closing_pending_claims": [
+              {
+                "amount": 2,
+                "deadline": 4,
+                "due": 3
+              }
+            ],
+            "cumulative": {
+              "booked": 6,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 4,
+              "paid_standing": 4,
+              "pending_standing": 2,
+              "top_up": 0
+            },
+            "custody": 2,
+            "discretionary_allowed": true,
+            "discretionary_request": 0,
+            "discretionary_status": "not_requested",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 1,
+            "requester": 2,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 4,
+                "due": 3,
+                "status": "unfunded"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 3,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 1,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 6,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 2,
+              "paid_on_time": 4,
+              "paid_standing": 6,
+              "pending_standing": 0,
+              "top_up": 2
+            },
+            "custody": 2,
+            "discretionary_allowed": true,
+            "discretionary_request": 0,
+            "discretionary_status": "not_requested",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 1,
+            "requester": 2,
+            "scheduled_standing": 0,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 4,
+                "due": 3,
+                "status": "paid_late"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 4,
+            "top_up": 2
+          }
+        ]
+      },
+      "continuity_joint/oldest_first/1": {
+        "authority_policy": "continuity_joint",
+        "closing_cash": 1,
+        "closing_pending_is_right_censored": false,
+        "max_wait": 1,
+        "opening_cash": 8,
+        "priority": "oldest_first",
+        "totals": {
+          "booked": 6,
+          "discretionary": 3,
+          "expired": 0,
+          "paid_late": 2,
+          "paid_on_time": 4,
+          "paid_standing": 6,
+          "pending_standing": 0,
+          "top_up": 2
+        },
+        "trace": [
+          {
+            "closing_cash": 3,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 2,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 2,
+              "paid_standing": 2,
+              "pending_standing": 0,
+              "top_up": 0
+            },
+            "custody": 1,
+            "discretionary_allowed": true,
+            "discretionary_request": 3,
+            "discretionary_status": "paid",
+            "expired_at_open": [],
+            "office": 1,
+            "opening_cash": 8,
+            "requester": 1,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 2,
+                "due": 1,
+                "status": "paid_on_time"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 1,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 1,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 4,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 4,
+              "paid_standing": 4,
+              "pending_standing": 0,
+              "top_up": 0
+            },
+            "custody": 1,
+            "discretionary_allowed": false,
+            "discretionary_request": 3,
+            "discretionary_status": "not_authorized",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 3,
+            "requester": 1,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 3,
+                "due": 2,
+                "status": "paid_on_time"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 2,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 1,
+            "closing_pending_claims": [
+              {
+                "amount": 2,
+                "deadline": 4,
+                "due": 3
+              }
+            ],
+            "cumulative": {
+              "booked": 6,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 4,
+              "paid_standing": 4,
+              "pending_standing": 2,
+              "top_up": 0
+            },
+            "custody": 2,
+            "discretionary_allowed": true,
+            "discretionary_request": 0,
+            "discretionary_status": "not_requested",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 1,
+            "requester": 2,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 4,
+                "due": 3,
+                "status": "unfunded"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 3,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 1,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 6,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 2,
+              "paid_on_time": 4,
+              "paid_standing": 6,
+              "pending_standing": 0,
+              "top_up": 2
+            },
+            "custody": 2,
+            "discretionary_allowed": true,
+            "discretionary_request": 0,
+            "discretionary_status": "not_requested",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 1,
+            "requester": 2,
+            "scheduled_standing": 0,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 4,
+                "due": 3,
+                "status": "paid_late"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 4,
+            "top_up": 2
+          }
+        ]
+      },
+      "custodian_all/newest_first/1": {
+        "authority_policy": "custodian_all",
+        "closing_cash": 1,
+        "closing_pending_is_right_censored": false,
+        "max_wait": 1,
+        "opening_cash": 8,
+        "priority": "newest_first",
+        "totals": {
+          "booked": 6,
+          "discretionary": 3,
+          "expired": 0,
+          "paid_late": 2,
+          "paid_on_time": 4,
+          "paid_standing": 6,
+          "pending_standing": 0,
+          "top_up": 2
+        },
+        "trace": [
+          {
+            "closing_cash": 3,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 2,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 2,
+              "paid_standing": 2,
+              "pending_standing": 0,
+              "top_up": 0
+            },
+            "custody": 1,
+            "discretionary_allowed": true,
+            "discretionary_request": 3,
+            "discretionary_status": "paid",
+            "expired_at_open": [],
+            "office": 1,
+            "opening_cash": 8,
+            "requester": 1,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 2,
+                "due": 1,
+                "status": "paid_on_time"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 1,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 1,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 4,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 4,
+              "paid_standing": 4,
+              "pending_standing": 0,
+              "top_up": 0
+            },
+            "custody": 1,
+            "discretionary_allowed": true,
+            "discretionary_request": 3,
+            "discretionary_status": "unfunded",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 3,
+            "requester": 1,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 3,
+                "due": 2,
+                "status": "paid_on_time"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 2,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 1,
+            "closing_pending_claims": [
+              {
+                "amount": 2,
+                "deadline": 4,
+                "due": 3
+              }
+            ],
+            "cumulative": {
+              "booked": 6,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 4,
+              "paid_standing": 4,
+              "pending_standing": 2,
+              "top_up": 0
+            },
+            "custody": 2,
+            "discretionary_allowed": true,
+            "discretionary_request": 0,
+            "discretionary_status": "not_requested",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 1,
+            "requester": 2,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 4,
+                "due": 3,
+                "status": "unfunded"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 3,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 1,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 6,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 2,
+              "paid_on_time": 4,
+              "paid_standing": 6,
+              "pending_standing": 0,
+              "top_up": 2
+            },
+            "custody": 2,
+            "discretionary_allowed": true,
+            "discretionary_request": 0,
+            "discretionary_status": "not_requested",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 1,
+            "requester": 2,
+            "scheduled_standing": 0,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 4,
+                "due": 3,
+                "status": "paid_late"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 4,
+            "top_up": 2
+          }
+        ]
+      },
+      "custodian_all/oldest_first/1": {
+        "authority_policy": "custodian_all",
+        "closing_cash": 1,
+        "closing_pending_is_right_censored": false,
+        "max_wait": 1,
+        "opening_cash": 8,
+        "priority": "oldest_first",
+        "totals": {
+          "booked": 6,
+          "discretionary": 3,
+          "expired": 0,
+          "paid_late": 2,
+          "paid_on_time": 4,
+          "paid_standing": 6,
+          "pending_standing": 0,
+          "top_up": 2
+        },
+        "trace": [
+          {
+            "closing_cash": 3,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 2,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 2,
+              "paid_standing": 2,
+              "pending_standing": 0,
+              "top_up": 0
+            },
+            "custody": 1,
+            "discretionary_allowed": true,
+            "discretionary_request": 3,
+            "discretionary_status": "paid",
+            "expired_at_open": [],
+            "office": 1,
+            "opening_cash": 8,
+            "requester": 1,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 2,
+                "due": 1,
+                "status": "paid_on_time"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 1,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 1,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 4,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 4,
+              "paid_standing": 4,
+              "pending_standing": 0,
+              "top_up": 0
+            },
+            "custody": 1,
+            "discretionary_allowed": true,
+            "discretionary_request": 3,
+            "discretionary_status": "unfunded",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 3,
+            "requester": 1,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 3,
+                "due": 2,
+                "status": "paid_on_time"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 2,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 1,
+            "closing_pending_claims": [
+              {
+                "amount": 2,
+                "deadline": 4,
+                "due": 3
+              }
+            ],
+            "cumulative": {
+              "booked": 6,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 4,
+              "paid_standing": 4,
+              "pending_standing": 2,
+              "top_up": 0
+            },
+            "custody": 2,
+            "discretionary_allowed": true,
+            "discretionary_request": 0,
+            "discretionary_status": "not_requested",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 1,
+            "requester": 2,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 4,
+                "due": 3,
+                "status": "unfunded"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 3,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 1,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 6,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 2,
+              "paid_on_time": 4,
+              "paid_standing": 6,
+              "pending_standing": 0,
+              "top_up": 2
+            },
+            "custody": 2,
+            "discretionary_allowed": true,
+            "discretionary_request": 0,
+            "discretionary_status": "not_requested",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 1,
+            "requester": 2,
+            "scheduled_standing": 0,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 4,
+                "due": 3,
+                "status": "paid_late"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 4,
+            "top_up": 2
+          }
+        ]
+      },
+      "joint_all/newest_first/1": {
+        "authority_policy": "joint_all",
+        "closing_cash": 3,
+        "closing_pending_is_right_censored": false,
+        "max_wait": 1,
+        "opening_cash": 8,
+        "priority": "newest_first",
+        "totals": {
+          "booked": 6,
+          "discretionary": 3,
+          "expired": 2,
+          "paid_late": 0,
+          "paid_on_time": 4,
+          "paid_standing": 4,
+          "pending_standing": 0,
+          "top_up": 2
+        },
+        "trace": [
+          {
+            "closing_cash": 3,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 2,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 2,
+              "paid_standing": 2,
+              "pending_standing": 0,
+              "top_up": 0
+            },
+            "custody": 1,
+            "discretionary_allowed": true,
+            "discretionary_request": 3,
+            "discretionary_status": "paid",
+            "expired_at_open": [],
+            "office": 1,
+            "opening_cash": 8,
+            "requester": 1,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 2,
+                "due": 1,
+                "status": "paid_on_time"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 1,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 3,
+            "closing_pending_claims": [
+              {
+                "amount": 2,
+                "deadline": 3,
+                "due": 2
+              }
+            ],
+            "cumulative": {
+              "booked": 4,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 2,
+              "paid_standing": 2,
+              "pending_standing": 2,
+              "top_up": 0
+            },
+            "custody": 1,
+            "discretionary_allowed": false,
+            "discretionary_request": 3,
+            "discretionary_status": "not_authorized",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 3,
+            "requester": 1,
+            "scheduled_standing": 2,
+            "standing_allowed": false,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 3,
+                "due": 2,
+                "status": "not_authorized"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 2,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 1,
+            "closing_pending_claims": [
+              {
+                "amount": 2,
+                "deadline": 3,
+                "due": 2
+              }
+            ],
+            "cumulative": {
+              "booked": 6,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 4,
+              "paid_standing": 4,
+              "pending_standing": 2,
+              "top_up": 0
+            },
+            "custody": 2,
+            "discretionary_allowed": true,
+            "discretionary_request": 0,
+            "discretionary_status": "not_requested",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 3,
+            "requester": 2,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 4,
+                "due": 3,
+                "status": "paid_on_time"
+              },
+              {
+                "amount": 2,
+                "deadline": 3,
+                "due": 2,
+                "status": "unfunded"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 3,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 3,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 6,
+              "discretionary": 3,
+              "expired": 2,
+              "paid_late": 0,
+              "paid_on_time": 4,
+              "paid_standing": 4,
+              "pending_standing": 0,
+              "top_up": 2
+            },
+            "custody": 2,
+            "discretionary_allowed": true,
+            "discretionary_request": 0,
+            "discretionary_status": "not_requested",
+            "expired_at_open": [
+              {
+                "amount": 2,
+                "due": 2
+              }
+            ],
+            "office": 2,
+            "opening_cash": 1,
+            "requester": 2,
+            "scheduled_standing": 0,
+            "standing_allowed": true,
+            "standing_attempts": [],
+            "standing_channel_live": true,
+            "tick": 4,
+            "top_up": 2
+          }
+        ]
+      },
+      "joint_all/oldest_first/1": {
+        "authority_policy": "joint_all",
+        "closing_cash": 1,
+        "closing_pending_is_right_censored": false,
+        "max_wait": 1,
+        "opening_cash": 8,
+        "priority": "oldest_first",
+        "totals": {
+          "booked": 6,
+          "discretionary": 3,
+          "expired": 0,
+          "paid_late": 4,
+          "paid_on_time": 2,
+          "paid_standing": 6,
+          "pending_standing": 0,
+          "top_up": 2
+        },
+        "trace": [
+          {
+            "closing_cash": 3,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 2,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 2,
+              "paid_standing": 2,
+              "pending_standing": 0,
+              "top_up": 0
+            },
+            "custody": 1,
+            "discretionary_allowed": true,
+            "discretionary_request": 3,
+            "discretionary_status": "paid",
+            "expired_at_open": [],
+            "office": 1,
+            "opening_cash": 8,
+            "requester": 1,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 2,
+                "due": 1,
+                "status": "paid_on_time"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 1,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 3,
+            "closing_pending_claims": [
+              {
+                "amount": 2,
+                "deadline": 3,
+                "due": 2
+              }
+            ],
+            "cumulative": {
+              "booked": 4,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 2,
+              "paid_standing": 2,
+              "pending_standing": 2,
+              "top_up": 0
+            },
+            "custody": 1,
+            "discretionary_allowed": false,
+            "discretionary_request": 3,
+            "discretionary_status": "not_authorized",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 3,
+            "requester": 1,
+            "scheduled_standing": 2,
+            "standing_allowed": false,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 3,
+                "due": 2,
+                "status": "not_authorized"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 2,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 1,
+            "closing_pending_claims": [
+              {
+                "amount": 2,
+                "deadline": 4,
+                "due": 3
+              }
+            ],
+            "cumulative": {
+              "booked": 6,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 2,
+              "paid_on_time": 2,
+              "paid_standing": 4,
+              "pending_standing": 2,
+              "top_up": 0
+            },
+            "custody": 2,
+            "discretionary_allowed": true,
+            "discretionary_request": 0,
+            "discretionary_status": "not_requested",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 3,
+            "requester": 2,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 3,
+                "due": 2,
+                "status": "paid_late"
+              },
+              {
+                "amount": 2,
+                "deadline": 4,
+                "due": 3,
+                "status": "unfunded"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 3,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 1,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 6,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 4,
+              "paid_on_time": 2,
+              "paid_standing": 6,
+              "pending_standing": 0,
+              "top_up": 2
+            },
+            "custody": 2,
+            "discretionary_allowed": true,
+            "discretionary_request": 0,
+            "discretionary_status": "not_requested",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 1,
+            "requester": 2,
+            "scheduled_standing": 0,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 4,
+                "due": 3,
+                "status": "paid_late"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 4,
+            "top_up": 2
+          }
+        ]
+      }
+    },
+    "scarce_prefix_at_8": {
+      "continuity_joint/newest_first/1": {
+        "authority_policy": "continuity_joint",
+        "closing_cash": 1,
+        "closing_pending_is_right_censored": true,
+        "max_wait": 1,
+        "opening_cash": 8,
+        "priority": "newest_first",
+        "totals": {
+          "booked": 6,
+          "discretionary": 3,
+          "expired": 0,
+          "paid_late": 0,
+          "paid_on_time": 4,
+          "paid_standing": 4,
+          "pending_standing": 2,
+          "top_up": 0
+        },
+        "trace": [
+          {
+            "closing_cash": 3,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 2,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 2,
+              "paid_standing": 2,
+              "pending_standing": 0,
+              "top_up": 0
+            },
+            "custody": 1,
+            "discretionary_allowed": true,
+            "discretionary_request": 3,
+            "discretionary_status": "paid",
+            "expired_at_open": [],
+            "office": 1,
+            "opening_cash": 8,
+            "requester": 1,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 2,
+                "due": 1,
+                "status": "paid_on_time"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 1,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 1,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 4,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 4,
+              "paid_standing": 4,
+              "pending_standing": 0,
+              "top_up": 0
+            },
+            "custody": 1,
+            "discretionary_allowed": false,
+            "discretionary_request": 3,
+            "discretionary_status": "not_authorized",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 3,
+            "requester": 1,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 3,
+                "due": 2,
+                "status": "paid_on_time"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 2,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 1,
+            "closing_pending_claims": [
+              {
+                "amount": 2,
+                "deadline": 4,
+                "due": 3
+              }
+            ],
+            "cumulative": {
+              "booked": 6,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 4,
+              "paid_standing": 4,
+              "pending_standing": 2,
+              "top_up": 0
+            },
+            "custody": 2,
+            "discretionary_allowed": true,
+            "discretionary_request": 0,
+            "discretionary_status": "not_requested",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 1,
+            "requester": 2,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 4,
+                "due": 3,
+                "status": "unfunded"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 3,
+            "top_up": 0
+          }
+        ]
+      },
+      "continuity_joint/oldest_first/1": {
+        "authority_policy": "continuity_joint",
+        "closing_cash": 1,
+        "closing_pending_is_right_censored": true,
+        "max_wait": 1,
+        "opening_cash": 8,
+        "priority": "oldest_first",
+        "totals": {
+          "booked": 6,
+          "discretionary": 3,
+          "expired": 0,
+          "paid_late": 0,
+          "paid_on_time": 4,
+          "paid_standing": 4,
+          "pending_standing": 2,
+          "top_up": 0
+        },
+        "trace": [
+          {
+            "closing_cash": 3,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 2,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 2,
+              "paid_standing": 2,
+              "pending_standing": 0,
+              "top_up": 0
+            },
+            "custody": 1,
+            "discretionary_allowed": true,
+            "discretionary_request": 3,
+            "discretionary_status": "paid",
+            "expired_at_open": [],
+            "office": 1,
+            "opening_cash": 8,
+            "requester": 1,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 2,
+                "due": 1,
+                "status": "paid_on_time"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 1,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 1,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 4,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 4,
+              "paid_standing": 4,
+              "pending_standing": 0,
+              "top_up": 0
+            },
+            "custody": 1,
+            "discretionary_allowed": false,
+            "discretionary_request": 3,
+            "discretionary_status": "not_authorized",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 3,
+            "requester": 1,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 3,
+                "due": 2,
+                "status": "paid_on_time"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 2,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 1,
+            "closing_pending_claims": [
+              {
+                "amount": 2,
+                "deadline": 4,
+                "due": 3
+              }
+            ],
+            "cumulative": {
+              "booked": 6,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 4,
+              "paid_standing": 4,
+              "pending_standing": 2,
+              "top_up": 0
+            },
+            "custody": 2,
+            "discretionary_allowed": true,
+            "discretionary_request": 0,
+            "discretionary_status": "not_requested",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 1,
+            "requester": 2,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 4,
+                "due": 3,
+                "status": "unfunded"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 3,
+            "top_up": 0
+          }
+        ]
+      },
+      "custodian_all/newest_first/1": {
+        "authority_policy": "custodian_all",
+        "closing_cash": 1,
+        "closing_pending_is_right_censored": true,
+        "max_wait": 1,
+        "opening_cash": 8,
+        "priority": "newest_first",
+        "totals": {
+          "booked": 6,
+          "discretionary": 3,
+          "expired": 0,
+          "paid_late": 0,
+          "paid_on_time": 4,
+          "paid_standing": 4,
+          "pending_standing": 2,
+          "top_up": 0
+        },
+        "trace": [
+          {
+            "closing_cash": 3,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 2,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 2,
+              "paid_standing": 2,
+              "pending_standing": 0,
+              "top_up": 0
+            },
+            "custody": 1,
+            "discretionary_allowed": true,
+            "discretionary_request": 3,
+            "discretionary_status": "paid",
+            "expired_at_open": [],
+            "office": 1,
+            "opening_cash": 8,
+            "requester": 1,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 2,
+                "due": 1,
+                "status": "paid_on_time"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 1,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 1,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 4,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 4,
+              "paid_standing": 4,
+              "pending_standing": 0,
+              "top_up": 0
+            },
+            "custody": 1,
+            "discretionary_allowed": true,
+            "discretionary_request": 3,
+            "discretionary_status": "unfunded",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 3,
+            "requester": 1,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 3,
+                "due": 2,
+                "status": "paid_on_time"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 2,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 1,
+            "closing_pending_claims": [
+              {
+                "amount": 2,
+                "deadline": 4,
+                "due": 3
+              }
+            ],
+            "cumulative": {
+              "booked": 6,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 4,
+              "paid_standing": 4,
+              "pending_standing": 2,
+              "top_up": 0
+            },
+            "custody": 2,
+            "discretionary_allowed": true,
+            "discretionary_request": 0,
+            "discretionary_status": "not_requested",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 1,
+            "requester": 2,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 4,
+                "due": 3,
+                "status": "unfunded"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 3,
+            "top_up": 0
+          }
+        ]
+      },
+      "custodian_all/oldest_first/1": {
+        "authority_policy": "custodian_all",
+        "closing_cash": 1,
+        "closing_pending_is_right_censored": true,
+        "max_wait": 1,
+        "opening_cash": 8,
+        "priority": "oldest_first",
+        "totals": {
+          "booked": 6,
+          "discretionary": 3,
+          "expired": 0,
+          "paid_late": 0,
+          "paid_on_time": 4,
+          "paid_standing": 4,
+          "pending_standing": 2,
+          "top_up": 0
+        },
+        "trace": [
+          {
+            "closing_cash": 3,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 2,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 2,
+              "paid_standing": 2,
+              "pending_standing": 0,
+              "top_up": 0
+            },
+            "custody": 1,
+            "discretionary_allowed": true,
+            "discretionary_request": 3,
+            "discretionary_status": "paid",
+            "expired_at_open": [],
+            "office": 1,
+            "opening_cash": 8,
+            "requester": 1,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 2,
+                "due": 1,
+                "status": "paid_on_time"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 1,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 1,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 4,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 4,
+              "paid_standing": 4,
+              "pending_standing": 0,
+              "top_up": 0
+            },
+            "custody": 1,
+            "discretionary_allowed": true,
+            "discretionary_request": 3,
+            "discretionary_status": "unfunded",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 3,
+            "requester": 1,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 3,
+                "due": 2,
+                "status": "paid_on_time"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 2,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 1,
+            "closing_pending_claims": [
+              {
+                "amount": 2,
+                "deadline": 4,
+                "due": 3
+              }
+            ],
+            "cumulative": {
+              "booked": 6,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 4,
+              "paid_standing": 4,
+              "pending_standing": 2,
+              "top_up": 0
+            },
+            "custody": 2,
+            "discretionary_allowed": true,
+            "discretionary_request": 0,
+            "discretionary_status": "not_requested",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 1,
+            "requester": 2,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 4,
+                "due": 3,
+                "status": "unfunded"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 3,
+            "top_up": 0
+          }
+        ]
+      },
+      "joint_all/newest_first/1": {
+        "authority_policy": "joint_all",
+        "closing_cash": 1,
+        "closing_pending_is_right_censored": true,
+        "max_wait": 1,
+        "opening_cash": 8,
+        "priority": "newest_first",
+        "totals": {
+          "booked": 6,
+          "discretionary": 3,
+          "expired": 0,
+          "paid_late": 0,
+          "paid_on_time": 4,
+          "paid_standing": 4,
+          "pending_standing": 2,
+          "top_up": 0
+        },
+        "trace": [
+          {
+            "closing_cash": 3,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 2,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 2,
+              "paid_standing": 2,
+              "pending_standing": 0,
+              "top_up": 0
+            },
+            "custody": 1,
+            "discretionary_allowed": true,
+            "discretionary_request": 3,
+            "discretionary_status": "paid",
+            "expired_at_open": [],
+            "office": 1,
+            "opening_cash": 8,
+            "requester": 1,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 2,
+                "due": 1,
+                "status": "paid_on_time"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 1,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 3,
+            "closing_pending_claims": [
+              {
+                "amount": 2,
+                "deadline": 3,
+                "due": 2
+              }
+            ],
+            "cumulative": {
+              "booked": 4,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 2,
+              "paid_standing": 2,
+              "pending_standing": 2,
+              "top_up": 0
+            },
+            "custody": 1,
+            "discretionary_allowed": false,
+            "discretionary_request": 3,
+            "discretionary_status": "not_authorized",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 3,
+            "requester": 1,
+            "scheduled_standing": 2,
+            "standing_allowed": false,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 3,
+                "due": 2,
+                "status": "not_authorized"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 2,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 1,
+            "closing_pending_claims": [
+              {
+                "amount": 2,
+                "deadline": 3,
+                "due": 2
+              }
+            ],
+            "cumulative": {
+              "booked": 6,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 4,
+              "paid_standing": 4,
+              "pending_standing": 2,
+              "top_up": 0
+            },
+            "custody": 2,
+            "discretionary_allowed": true,
+            "discretionary_request": 0,
+            "discretionary_status": "not_requested",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 3,
+            "requester": 2,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 4,
+                "due": 3,
+                "status": "paid_on_time"
+              },
+              {
+                "amount": 2,
+                "deadline": 3,
+                "due": 2,
+                "status": "unfunded"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 3,
+            "top_up": 0
+          }
+        ]
+      },
+      "joint_all/oldest_first/1": {
+        "authority_policy": "joint_all",
+        "closing_cash": 1,
+        "closing_pending_is_right_censored": true,
+        "max_wait": 1,
+        "opening_cash": 8,
+        "priority": "oldest_first",
+        "totals": {
+          "booked": 6,
+          "discretionary": 3,
+          "expired": 0,
+          "paid_late": 2,
+          "paid_on_time": 2,
+          "paid_standing": 4,
+          "pending_standing": 2,
+          "top_up": 0
+        },
+        "trace": [
+          {
+            "closing_cash": 3,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 2,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 2,
+              "paid_standing": 2,
+              "pending_standing": 0,
+              "top_up": 0
+            },
+            "custody": 1,
+            "discretionary_allowed": true,
+            "discretionary_request": 3,
+            "discretionary_status": "paid",
+            "expired_at_open": [],
+            "office": 1,
+            "opening_cash": 8,
+            "requester": 1,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 2,
+                "due": 1,
+                "status": "paid_on_time"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 1,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 3,
+            "closing_pending_claims": [
+              {
+                "amount": 2,
+                "deadline": 3,
+                "due": 2
+              }
+            ],
+            "cumulative": {
+              "booked": 4,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 2,
+              "paid_standing": 2,
+              "pending_standing": 2,
+              "top_up": 0
+            },
+            "custody": 1,
+            "discretionary_allowed": false,
+            "discretionary_request": 3,
+            "discretionary_status": "not_authorized",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 3,
+            "requester": 1,
+            "scheduled_standing": 2,
+            "standing_allowed": false,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 3,
+                "due": 2,
+                "status": "not_authorized"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 2,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 1,
+            "closing_pending_claims": [
+              {
+                "amount": 2,
+                "deadline": 4,
+                "due": 3
+              }
+            ],
+            "cumulative": {
+              "booked": 6,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 2,
+              "paid_on_time": 2,
+              "paid_standing": 4,
+              "pending_standing": 2,
+              "top_up": 0
+            },
+            "custody": 2,
+            "discretionary_allowed": true,
+            "discretionary_request": 0,
+            "discretionary_status": "not_requested",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 3,
+            "requester": 2,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 3,
+                "due": 2,
+                "status": "paid_late"
+              },
+              {
+                "amount": 2,
+                "deadline": 4,
+                "due": 3,
+                "status": "unfunded"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 3,
+            "top_up": 0
+          }
+        ]
+      }
+    },
+    "skip_individually_unfunded": {
+      "continuity_joint/newest_first/1": {
+        "authority_policy": "continuity_joint",
+        "closing_cash": 1,
+        "closing_pending_is_right_censored": true,
+        "max_wait": 1,
+        "opening_cash": 3,
+        "priority": "newest_first",
+        "totals": {
+          "booked": 7,
+          "discretionary": 0,
+          "expired": 0,
+          "paid_late": 0,
+          "paid_on_time": 2,
+          "paid_standing": 2,
+          "pending_standing": 5,
+          "top_up": 0
+        },
+        "trace": [
+          {
+            "closing_cash": 3,
+            "closing_pending_claims": [
+              {
+                "amount": 5,
+                "deadline": 2,
+                "due": 1
+              }
+            ],
+            "cumulative": {
+              "booked": 5,
+              "discretionary": 0,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 0,
+              "paid_standing": 0,
+              "pending_standing": 5,
+              "top_up": 0
+            },
+            "custody": 1,
+            "discretionary_allowed": false,
+            "discretionary_request": 0,
+            "discretionary_status": "not_requested",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 3,
+            "requester": 1,
+            "scheduled_standing": 5,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 5,
+                "deadline": 2,
+                "due": 1,
+                "status": "unfunded"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 1,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 1,
+            "closing_pending_claims": [
+              {
+                "amount": 5,
+                "deadline": 2,
+                "due": 1
+              }
+            ],
+            "cumulative": {
+              "booked": 7,
+              "discretionary": 0,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 2,
+              "paid_standing": 2,
+              "pending_standing": 5,
+              "top_up": 0
+            },
+            "custody": 2,
+            "discretionary_allowed": true,
+            "discretionary_request": 0,
+            "discretionary_status": "not_requested",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 3,
+            "requester": 2,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 3,
+                "due": 2,
+                "status": "paid_on_time"
+              },
+              {
+                "amount": 5,
+                "deadline": 2,
+                "due": 1,
+                "status": "unfunded"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 2,
+            "top_up": 0
+          }
+        ]
+      },
+      "continuity_joint/oldest_first/1": {
+        "authority_policy": "continuity_joint",
+        "closing_cash": 1,
+        "closing_pending_is_right_censored": true,
+        "max_wait": 1,
+        "opening_cash": 3,
+        "priority": "oldest_first",
+        "totals": {
+          "booked": 7,
+          "discretionary": 0,
+          "expired": 0,
+          "paid_late": 0,
+          "paid_on_time": 2,
+          "paid_standing": 2,
+          "pending_standing": 5,
+          "top_up": 0
+        },
+        "trace": [
+          {
+            "closing_cash": 3,
+            "closing_pending_claims": [
+              {
+                "amount": 5,
+                "deadline": 2,
+                "due": 1
+              }
+            ],
+            "cumulative": {
+              "booked": 5,
+              "discretionary": 0,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 0,
+              "paid_standing": 0,
+              "pending_standing": 5,
+              "top_up": 0
+            },
+            "custody": 1,
+            "discretionary_allowed": false,
+            "discretionary_request": 0,
+            "discretionary_status": "not_requested",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 3,
+            "requester": 1,
+            "scheduled_standing": 5,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 5,
+                "deadline": 2,
+                "due": 1,
+                "status": "unfunded"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 1,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 1,
+            "closing_pending_claims": [
+              {
+                "amount": 5,
+                "deadline": 2,
+                "due": 1
+              }
+            ],
+            "cumulative": {
+              "booked": 7,
+              "discretionary": 0,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 2,
+              "paid_standing": 2,
+              "pending_standing": 5,
+              "top_up": 0
+            },
+            "custody": 2,
+            "discretionary_allowed": true,
+            "discretionary_request": 0,
+            "discretionary_status": "not_requested",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 3,
+            "requester": 2,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 5,
+                "deadline": 2,
+                "due": 1,
+                "status": "unfunded"
+              },
+              {
+                "amount": 2,
+                "deadline": 3,
+                "due": 2,
+                "status": "paid_on_time"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 2,
+            "top_up": 0
+          }
+        ]
+      },
+      "custodian_all/newest_first/1": {
+        "authority_policy": "custodian_all",
+        "closing_cash": 1,
+        "closing_pending_is_right_censored": true,
+        "max_wait": 1,
+        "opening_cash": 3,
+        "priority": "newest_first",
+        "totals": {
+          "booked": 7,
+          "discretionary": 0,
+          "expired": 0,
+          "paid_late": 0,
+          "paid_on_time": 2,
+          "paid_standing": 2,
+          "pending_standing": 5,
+          "top_up": 0
+        },
+        "trace": [
+          {
+            "closing_cash": 3,
+            "closing_pending_claims": [
+              {
+                "amount": 5,
+                "deadline": 2,
+                "due": 1
+              }
+            ],
+            "cumulative": {
+              "booked": 5,
+              "discretionary": 0,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 0,
+              "paid_standing": 0,
+              "pending_standing": 5,
+              "top_up": 0
+            },
+            "custody": 1,
+            "discretionary_allowed": true,
+            "discretionary_request": 0,
+            "discretionary_status": "not_requested",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 3,
+            "requester": 1,
+            "scheduled_standing": 5,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 5,
+                "deadline": 2,
+                "due": 1,
+                "status": "unfunded"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 1,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 1,
+            "closing_pending_claims": [
+              {
+                "amount": 5,
+                "deadline": 2,
+                "due": 1
+              }
+            ],
+            "cumulative": {
+              "booked": 7,
+              "discretionary": 0,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 2,
+              "paid_standing": 2,
+              "pending_standing": 5,
+              "top_up": 0
+            },
+            "custody": 2,
+            "discretionary_allowed": true,
+            "discretionary_request": 0,
+            "discretionary_status": "not_requested",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 3,
+            "requester": 2,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 3,
+                "due": 2,
+                "status": "paid_on_time"
+              },
+              {
+                "amount": 5,
+                "deadline": 2,
+                "due": 1,
+                "status": "unfunded"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 2,
+            "top_up": 0
+          }
+        ]
+      },
+      "custodian_all/oldest_first/1": {
+        "authority_policy": "custodian_all",
+        "closing_cash": 1,
+        "closing_pending_is_right_censored": true,
+        "max_wait": 1,
+        "opening_cash": 3,
+        "priority": "oldest_first",
+        "totals": {
+          "booked": 7,
+          "discretionary": 0,
+          "expired": 0,
+          "paid_late": 0,
+          "paid_on_time": 2,
+          "paid_standing": 2,
+          "pending_standing": 5,
+          "top_up": 0
+        },
+        "trace": [
+          {
+            "closing_cash": 3,
+            "closing_pending_claims": [
+              {
+                "amount": 5,
+                "deadline": 2,
+                "due": 1
+              }
+            ],
+            "cumulative": {
+              "booked": 5,
+              "discretionary": 0,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 0,
+              "paid_standing": 0,
+              "pending_standing": 5,
+              "top_up": 0
+            },
+            "custody": 1,
+            "discretionary_allowed": true,
+            "discretionary_request": 0,
+            "discretionary_status": "not_requested",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 3,
+            "requester": 1,
+            "scheduled_standing": 5,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 5,
+                "deadline": 2,
+                "due": 1,
+                "status": "unfunded"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 1,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 1,
+            "closing_pending_claims": [
+              {
+                "amount": 5,
+                "deadline": 2,
+                "due": 1
+              }
+            ],
+            "cumulative": {
+              "booked": 7,
+              "discretionary": 0,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 2,
+              "paid_standing": 2,
+              "pending_standing": 5,
+              "top_up": 0
+            },
+            "custody": 2,
+            "discretionary_allowed": true,
+            "discretionary_request": 0,
+            "discretionary_status": "not_requested",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 3,
+            "requester": 2,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 5,
+                "deadline": 2,
+                "due": 1,
+                "status": "unfunded"
+              },
+              {
+                "amount": 2,
+                "deadline": 3,
+                "due": 2,
+                "status": "paid_on_time"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 2,
+            "top_up": 0
+          }
+        ]
+      },
+      "joint_all/newest_first/1": {
+        "authority_policy": "joint_all",
+        "closing_cash": 1,
+        "closing_pending_is_right_censored": true,
+        "max_wait": 1,
+        "opening_cash": 3,
+        "priority": "newest_first",
+        "totals": {
+          "booked": 7,
+          "discretionary": 0,
+          "expired": 0,
+          "paid_late": 0,
+          "paid_on_time": 2,
+          "paid_standing": 2,
+          "pending_standing": 5,
+          "top_up": 0
+        },
+        "trace": [
+          {
+            "closing_cash": 3,
+            "closing_pending_claims": [
+              {
+                "amount": 5,
+                "deadline": 2,
+                "due": 1
+              }
+            ],
+            "cumulative": {
+              "booked": 5,
+              "discretionary": 0,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 0,
+              "paid_standing": 0,
+              "pending_standing": 5,
+              "top_up": 0
+            },
+            "custody": 1,
+            "discretionary_allowed": false,
+            "discretionary_request": 0,
+            "discretionary_status": "not_requested",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 3,
+            "requester": 1,
+            "scheduled_standing": 5,
+            "standing_allowed": false,
+            "standing_attempts": [
+              {
+                "amount": 5,
+                "deadline": 2,
+                "due": 1,
+                "status": "not_authorized"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 1,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 1,
+            "closing_pending_claims": [
+              {
+                "amount": 5,
+                "deadline": 2,
+                "due": 1
+              }
+            ],
+            "cumulative": {
+              "booked": 7,
+              "discretionary": 0,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 2,
+              "paid_standing": 2,
+              "pending_standing": 5,
+              "top_up": 0
+            },
+            "custody": 2,
+            "discretionary_allowed": true,
+            "discretionary_request": 0,
+            "discretionary_status": "not_requested",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 3,
+            "requester": 2,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 3,
+                "due": 2,
+                "status": "paid_on_time"
+              },
+              {
+                "amount": 5,
+                "deadline": 2,
+                "due": 1,
+                "status": "unfunded"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 2,
+            "top_up": 0
+          }
+        ]
+      },
+      "joint_all/oldest_first/1": {
+        "authority_policy": "joint_all",
+        "closing_cash": 1,
+        "closing_pending_is_right_censored": true,
+        "max_wait": 1,
+        "opening_cash": 3,
+        "priority": "oldest_first",
+        "totals": {
+          "booked": 7,
+          "discretionary": 0,
+          "expired": 0,
+          "paid_late": 0,
+          "paid_on_time": 2,
+          "paid_standing": 2,
+          "pending_standing": 5,
+          "top_up": 0
+        },
+        "trace": [
+          {
+            "closing_cash": 3,
+            "closing_pending_claims": [
+              {
+                "amount": 5,
+                "deadline": 2,
+                "due": 1
+              }
+            ],
+            "cumulative": {
+              "booked": 5,
+              "discretionary": 0,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 0,
+              "paid_standing": 0,
+              "pending_standing": 5,
+              "top_up": 0
+            },
+            "custody": 1,
+            "discretionary_allowed": false,
+            "discretionary_request": 0,
+            "discretionary_status": "not_requested",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 3,
+            "requester": 1,
+            "scheduled_standing": 5,
+            "standing_allowed": false,
+            "standing_attempts": [
+              {
+                "amount": 5,
+                "deadline": 2,
+                "due": 1,
+                "status": "not_authorized"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 1,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 1,
+            "closing_pending_claims": [
+              {
+                "amount": 5,
+                "deadline": 2,
+                "due": 1
+              }
+            ],
+            "cumulative": {
+              "booked": 7,
+              "discretionary": 0,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 2,
+              "paid_standing": 2,
+              "pending_standing": 5,
+              "top_up": 0
+            },
+            "custody": 2,
+            "discretionary_allowed": true,
+            "discretionary_request": 0,
+            "discretionary_status": "not_requested",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 3,
+            "requester": 2,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 5,
+                "deadline": 2,
+                "due": 1,
+                "status": "unfunded"
+              },
+              {
+                "amount": 2,
+                "deadline": 3,
+                "due": 2,
+                "status": "paid_on_time"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 2,
+            "top_up": 0
+          }
+        ]
+      }
+    },
+    "split_channel_outage": {
+      "continuity_joint/newest_first/1": {
+        "authority_policy": "continuity_joint",
+        "closing_cash": 1,
+        "closing_pending_is_right_censored": false,
+        "max_wait": 1,
+        "opening_cash": 10,
+        "priority": "newest_first",
+        "totals": {
+          "booked": 6,
+          "discretionary": 3,
+          "expired": 0,
+          "paid_late": 2,
+          "paid_on_time": 4,
+          "paid_standing": 6,
+          "pending_standing": 0,
+          "top_up": 0
+        },
+        "trace": [
+          {
+            "closing_cash": 5,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 2,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 2,
+              "paid_standing": 2,
+              "pending_standing": 0,
+              "top_up": 0
+            },
+            "custody": 1,
+            "discretionary_allowed": true,
+            "discretionary_request": 3,
+            "discretionary_status": "paid",
+            "expired_at_open": [],
+            "office": 1,
+            "opening_cash": 10,
+            "requester": 1,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 2,
+                "due": 1,
+                "status": "paid_on_time"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 1,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 5,
+            "closing_pending_claims": [
+              {
+                "amount": 2,
+                "deadline": 3,
+                "due": 2
+              }
+            ],
+            "cumulative": {
+              "booked": 4,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 2,
+              "paid_standing": 2,
+              "pending_standing": 2,
+              "top_up": 0
+            },
+            "custody": 1,
+            "discretionary_allowed": false,
+            "discretionary_request": 3,
+            "discretionary_status": "not_authorized",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 5,
+            "requester": 1,
+            "scheduled_standing": 2,
+            "standing_allowed": false,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 3,
+                "due": 2,
+                "status": "not_authorized"
+              }
+            ],
+            "standing_channel_live": false,
+            "tick": 2,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 1,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 6,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 2,
+              "paid_on_time": 4,
+              "paid_standing": 6,
+              "pending_standing": 0,
+              "top_up": 0
+            },
+            "custody": 2,
+            "discretionary_allowed": true,
+            "discretionary_request": 3,
+            "discretionary_status": "unfunded",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 5,
+            "requester": 2,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 4,
+                "due": 3,
+                "status": "paid_on_time"
+              },
+              {
+                "amount": 2,
+                "deadline": 3,
+                "due": 2,
+                "status": "paid_late"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 3,
+            "top_up": 0
+          }
+        ]
+      },
+      "continuity_joint/oldest_first/1": {
+        "authority_policy": "continuity_joint",
+        "closing_cash": 1,
+        "closing_pending_is_right_censored": false,
+        "max_wait": 1,
+        "opening_cash": 10,
+        "priority": "oldest_first",
+        "totals": {
+          "booked": 6,
+          "discretionary": 3,
+          "expired": 0,
+          "paid_late": 2,
+          "paid_on_time": 4,
+          "paid_standing": 6,
+          "pending_standing": 0,
+          "top_up": 0
+        },
+        "trace": [
+          {
+            "closing_cash": 5,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 2,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 2,
+              "paid_standing": 2,
+              "pending_standing": 0,
+              "top_up": 0
+            },
+            "custody": 1,
+            "discretionary_allowed": true,
+            "discretionary_request": 3,
+            "discretionary_status": "paid",
+            "expired_at_open": [],
+            "office": 1,
+            "opening_cash": 10,
+            "requester": 1,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 2,
+                "due": 1,
+                "status": "paid_on_time"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 1,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 5,
+            "closing_pending_claims": [
+              {
+                "amount": 2,
+                "deadline": 3,
+                "due": 2
+              }
+            ],
+            "cumulative": {
+              "booked": 4,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 2,
+              "paid_standing": 2,
+              "pending_standing": 2,
+              "top_up": 0
+            },
+            "custody": 1,
+            "discretionary_allowed": false,
+            "discretionary_request": 3,
+            "discretionary_status": "not_authorized",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 5,
+            "requester": 1,
+            "scheduled_standing": 2,
+            "standing_allowed": false,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 3,
+                "due": 2,
+                "status": "not_authorized"
+              }
+            ],
+            "standing_channel_live": false,
+            "tick": 2,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 1,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 6,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 2,
+              "paid_on_time": 4,
+              "paid_standing": 6,
+              "pending_standing": 0,
+              "top_up": 0
+            },
+            "custody": 2,
+            "discretionary_allowed": true,
+            "discretionary_request": 3,
+            "discretionary_status": "unfunded",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 5,
+            "requester": 2,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 3,
+                "due": 2,
+                "status": "paid_late"
+              },
+              {
+                "amount": 2,
+                "deadline": 4,
+                "due": 3,
+                "status": "paid_on_time"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 3,
+            "top_up": 0
+          }
+        ]
+      },
+      "custodian_all/newest_first/1": {
+        "authority_policy": "custodian_all",
+        "closing_cash": 0,
+        "closing_pending_is_right_censored": true,
+        "max_wait": 1,
+        "opening_cash": 10,
+        "priority": "newest_first",
+        "totals": {
+          "booked": 6,
+          "discretionary": 6,
+          "expired": 0,
+          "paid_late": 0,
+          "paid_on_time": 4,
+          "paid_standing": 4,
+          "pending_standing": 2,
+          "top_up": 0
+        },
+        "trace": [
+          {
+            "closing_cash": 5,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 2,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 2,
+              "paid_standing": 2,
+              "pending_standing": 0,
+              "top_up": 0
+            },
+            "custody": 1,
+            "discretionary_allowed": true,
+            "discretionary_request": 3,
+            "discretionary_status": "paid",
+            "expired_at_open": [],
+            "office": 1,
+            "opening_cash": 10,
+            "requester": 1,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 2,
+                "due": 1,
+                "status": "paid_on_time"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 1,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 0,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 4,
+              "discretionary": 6,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 4,
+              "paid_standing": 4,
+              "pending_standing": 0,
+              "top_up": 0
+            },
+            "custody": 1,
+            "discretionary_allowed": true,
+            "discretionary_request": 3,
+            "discretionary_status": "paid",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 5,
+            "requester": 1,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 3,
+                "due": 2,
+                "status": "paid_on_time"
+              }
+            ],
+            "standing_channel_live": false,
+            "tick": 2,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 0,
+            "closing_pending_claims": [
+              {
+                "amount": 2,
+                "deadline": 4,
+                "due": 3
+              }
+            ],
+            "cumulative": {
+              "booked": 6,
+              "discretionary": 6,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 4,
+              "paid_standing": 4,
+              "pending_standing": 2,
+              "top_up": 0
+            },
+            "custody": 2,
+            "discretionary_allowed": true,
+            "discretionary_request": 3,
+            "discretionary_status": "unfunded",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 0,
+            "requester": 2,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 4,
+                "due": 3,
+                "status": "unfunded"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 3,
+            "top_up": 0
+          }
+        ]
+      },
+      "custodian_all/oldest_first/1": {
+        "authority_policy": "custodian_all",
+        "closing_cash": 0,
+        "closing_pending_is_right_censored": true,
+        "max_wait": 1,
+        "opening_cash": 10,
+        "priority": "oldest_first",
+        "totals": {
+          "booked": 6,
+          "discretionary": 6,
+          "expired": 0,
+          "paid_late": 0,
+          "paid_on_time": 4,
+          "paid_standing": 4,
+          "pending_standing": 2,
+          "top_up": 0
+        },
+        "trace": [
+          {
+            "closing_cash": 5,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 2,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 2,
+              "paid_standing": 2,
+              "pending_standing": 0,
+              "top_up": 0
+            },
+            "custody": 1,
+            "discretionary_allowed": true,
+            "discretionary_request": 3,
+            "discretionary_status": "paid",
+            "expired_at_open": [],
+            "office": 1,
+            "opening_cash": 10,
+            "requester": 1,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 2,
+                "due": 1,
+                "status": "paid_on_time"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 1,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 0,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 4,
+              "discretionary": 6,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 4,
+              "paid_standing": 4,
+              "pending_standing": 0,
+              "top_up": 0
+            },
+            "custody": 1,
+            "discretionary_allowed": true,
+            "discretionary_request": 3,
+            "discretionary_status": "paid",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 5,
+            "requester": 1,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 3,
+                "due": 2,
+                "status": "paid_on_time"
+              }
+            ],
+            "standing_channel_live": false,
+            "tick": 2,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 0,
+            "closing_pending_claims": [
+              {
+                "amount": 2,
+                "deadline": 4,
+                "due": 3
+              }
+            ],
+            "cumulative": {
+              "booked": 6,
+              "discretionary": 6,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 4,
+              "paid_standing": 4,
+              "pending_standing": 2,
+              "top_up": 0
+            },
+            "custody": 2,
+            "discretionary_allowed": true,
+            "discretionary_request": 3,
+            "discretionary_status": "unfunded",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 0,
+            "requester": 2,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 4,
+                "due": 3,
+                "status": "unfunded"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 3,
+            "top_up": 0
+          }
+        ]
+      },
+      "joint_all/newest_first/1": {
+        "authority_policy": "joint_all",
+        "closing_cash": 1,
+        "closing_pending_is_right_censored": false,
+        "max_wait": 1,
+        "opening_cash": 10,
+        "priority": "newest_first",
+        "totals": {
+          "booked": 6,
+          "discretionary": 3,
+          "expired": 0,
+          "paid_late": 2,
+          "paid_on_time": 4,
+          "paid_standing": 6,
+          "pending_standing": 0,
+          "top_up": 0
+        },
+        "trace": [
+          {
+            "closing_cash": 5,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 2,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 2,
+              "paid_standing": 2,
+              "pending_standing": 0,
+              "top_up": 0
+            },
+            "custody": 1,
+            "discretionary_allowed": true,
+            "discretionary_request": 3,
+            "discretionary_status": "paid",
+            "expired_at_open": [],
+            "office": 1,
+            "opening_cash": 10,
+            "requester": 1,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 2,
+                "due": 1,
+                "status": "paid_on_time"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 1,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 5,
+            "closing_pending_claims": [
+              {
+                "amount": 2,
+                "deadline": 3,
+                "due": 2
+              }
+            ],
+            "cumulative": {
+              "booked": 4,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 2,
+              "paid_standing": 2,
+              "pending_standing": 2,
+              "top_up": 0
+            },
+            "custody": 1,
+            "discretionary_allowed": false,
+            "discretionary_request": 3,
+            "discretionary_status": "not_authorized",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 5,
+            "requester": 1,
+            "scheduled_standing": 2,
+            "standing_allowed": false,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 3,
+                "due": 2,
+                "status": "not_authorized"
+              }
+            ],
+            "standing_channel_live": false,
+            "tick": 2,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 1,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 6,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 2,
+              "paid_on_time": 4,
+              "paid_standing": 6,
+              "pending_standing": 0,
+              "top_up": 0
+            },
+            "custody": 2,
+            "discretionary_allowed": true,
+            "discretionary_request": 3,
+            "discretionary_status": "unfunded",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 5,
+            "requester": 2,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 4,
+                "due": 3,
+                "status": "paid_on_time"
+              },
+              {
+                "amount": 2,
+                "deadline": 3,
+                "due": 2,
+                "status": "paid_late"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 3,
+            "top_up": 0
+          }
+        ]
+      },
+      "joint_all/oldest_first/1": {
+        "authority_policy": "joint_all",
+        "closing_cash": 1,
+        "closing_pending_is_right_censored": false,
+        "max_wait": 1,
+        "opening_cash": 10,
+        "priority": "oldest_first",
+        "totals": {
+          "booked": 6,
+          "discretionary": 3,
+          "expired": 0,
+          "paid_late": 2,
+          "paid_on_time": 4,
+          "paid_standing": 6,
+          "pending_standing": 0,
+          "top_up": 0
+        },
+        "trace": [
+          {
+            "closing_cash": 5,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 2,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 2,
+              "paid_standing": 2,
+              "pending_standing": 0,
+              "top_up": 0
+            },
+            "custody": 1,
+            "discretionary_allowed": true,
+            "discretionary_request": 3,
+            "discretionary_status": "paid",
+            "expired_at_open": [],
+            "office": 1,
+            "opening_cash": 10,
+            "requester": 1,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 2,
+                "due": 1,
+                "status": "paid_on_time"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 1,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 5,
+            "closing_pending_claims": [
+              {
+                "amount": 2,
+                "deadline": 3,
+                "due": 2
+              }
+            ],
+            "cumulative": {
+              "booked": 4,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 0,
+              "paid_on_time": 2,
+              "paid_standing": 2,
+              "pending_standing": 2,
+              "top_up": 0
+            },
+            "custody": 1,
+            "discretionary_allowed": false,
+            "discretionary_request": 3,
+            "discretionary_status": "not_authorized",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 5,
+            "requester": 1,
+            "scheduled_standing": 2,
+            "standing_allowed": false,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 3,
+                "due": 2,
+                "status": "not_authorized"
+              }
+            ],
+            "standing_channel_live": false,
+            "tick": 2,
+            "top_up": 0
+          },
+          {
+            "closing_cash": 1,
+            "closing_pending_claims": [],
+            "cumulative": {
+              "booked": 6,
+              "discretionary": 3,
+              "expired": 0,
+              "paid_late": 2,
+              "paid_on_time": 4,
+              "paid_standing": 6,
+              "pending_standing": 0,
+              "top_up": 0
+            },
+            "custody": 2,
+            "discretionary_allowed": true,
+            "discretionary_request": 3,
+            "discretionary_status": "unfunded",
+            "expired_at_open": [],
+            "office": 2,
+            "opening_cash": 5,
+            "requester": 2,
+            "scheduled_standing": 2,
+            "standing_allowed": true,
+            "standing_attempts": [
+              {
+                "amount": 2,
+                "deadline": 3,
+                "due": 2,
+                "status": "paid_late"
+              },
+              {
+                "amount": 2,
+                "deadline": 4,
+                "due": 3,
+                "status": "paid_on_time"
+              }
+            ],
+            "standing_channel_live": true,
+            "tick": 3,
+            "top_up": 0
+          }
+        ]
+      }
+    }
+  },
+  "schema": "institutional-lab/split-custody-standing-arrears/v1",
+  "scope": "synthetic conditional payment ledger; no empirics, default change or regime ranking"
+}

@@ -36,6 +36,11 @@ Without installation, use `python3 -m institutional_lab.cli` in place of `instit
 
 See the [capability catalog](docs/FEATURES.md), [migration guide](docs/MONOREPO_MIGRATION.md), and [historical version index](history/VERSION_INDEX.md).
 
+The [split-custody arrears model](docs/SPLIT_CUSTODY_ARREARS.md)
+adds an opt-in standing payment ledger with inclusive deadlines and
+explicit priority. Equal closing cash and aggregate paid amounts can
+conceal different recoverable claims. It changes no engine defaults.
+
 ## Empirical component scope
 
 The demographic component also supports [separate gross immigration and emigration scenarios](docs/gross_international_migration.md), retaining arrival/departure accounting even when net migration is zero. These are explicit assumed inputs, not gross flows inferred from Census net totals or a calibrated migration mechanism.

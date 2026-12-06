@@ -1,0 +1,8 @@
+import CustodyArrears
+
+#print axioms CustodyArrears.deadline_and_late
+#print axioms CustodyArrears.try_claims_conservation
+#print axioms CustodyArrears.expiry_partition
+#print axioms CustodyArrears.close_conservation
+#print axioms CustodyArrears.scarce_priority_witness
+#print axioms CustodyArrears.an_unaffordable_head_does_not_block
