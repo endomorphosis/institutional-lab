@@ -43,6 +43,8 @@ conceal different recoverable claims. It changes no engine defaults.
 
 The [expiring-offer experiment](docs/EXPIRING_EXIT_OFFER.md) holds three jurisdictions and two possible destinations fixed. Whether a fallback stays live until the preferred offer arrives can change exit and reverse the incumbent's incentive in either direction, depending on signed net losses. This is a separate synthetic test.
 
+A [fallback-reservation follow-up](docs/EXIT_HOLD_DISPLACEMENT.md) adds a second prospective mover and a fixed destination seat. A provisional hold helps its holder but can lower total departures if the next applicant’s deadline passes before release. The French admissions example supplies a procedural precedent, not a displacement estimate.
+
 ## Empirical component scope
 
 The [historical succession forecast audit](docs/SUCCESSION_LABEL_TRANSPORT.md) separates transport across polities from transport across eras. The archival primogeniture label improves average held-out-polity scores, but alternative deposition codings reverse the forward comparison for 1600–1699. No default turnover rate is changed.

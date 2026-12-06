@@ -1,0 +1,8 @@
+import ExitHoldDisplacement
+#print axioms ExitHoldDisplacement.late_reoffer_implies_early
+#print axioms ExitHoldDisplacement.early_only_boundary
+#print axioms ExitHoldDisplacement.y_can_refill_same_total
+#print axioms ExitHoldDisplacement.early_only_strictly_displaces
+#print axioms ExitHoldDisplacement.no_reoffer_in_either_arm
+#print axioms ExitHoldDisplacement.loss_delta_if_refilled
+#print axioms ExitHoldDisplacement.loss_delta_if_expired
