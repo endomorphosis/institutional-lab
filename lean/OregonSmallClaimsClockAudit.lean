@@ -1,0 +1,7 @@
+import OregonSmallClaimsClock
+
+#print axioms OregonSmallClaimsClock.duration_by_filing
+#print axioms OregonSmallClaimsClock.inclusive_service_endpoints
+#print axioms OregonSmallClaimsClock.filing_version_disagreement
+#print axioms OregonSmallClaimsClock.service_evaluation_only_impossible
+#print axioms OregonSmallClaimsClock.cutoff_boundary_witness

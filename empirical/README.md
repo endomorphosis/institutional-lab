@@ -165,3 +165,8 @@ status and listed principal from demand cohorts and collected cash.
 The [PayPal CEO handover audit](../docs/PAYPAL_CEO_EXIT_DISCLOSURE.md)
 separates office and employment dates, a conditional separation-package
 valuation, and the issuer's expense adjustment.
+
+The [Oregon small-claims clock fixture](../docs/OREGON_SMALL_CLAIMS_CLOCK.md)
+separates the filing event that selects a statutory version from the
+qualifying service event that starts the response period. The source
+rules are documented; the deadline comparisons are synthetic.
