@@ -76,6 +76,8 @@ See the [CLI/profile guide](docs/EMPIRICAL_DEMOGRAPHY.md), [source manifest](emp
 
 The [UK Commons recall audit](docs/UK_RECALL_SIGNING.md) separates statutory signatures, postal verification, and early termination after resignation. In two completed 2023 petitions neither observed channel could clear the threshold alone when the remaining signatures are held fixed. This is not a behavioral response or a regime comparison.
 
+The [San Francisco same-card recall audit](docs/SF2021_RECALL_CVR.md) checks aggregate overlap bounds against certified 2021 cast-vote records. More than half of valid replacement votes also recorded a No on removal. Separate candidate overlaps differ sharply despite near-equal totals; this is a city-specific measurement check, not a causal or regime comparison.
+
 ### Household, income and labor boundaries
 The [wage-remedy recipient audit](docs/FLSA_RECIPIENT_OVERLAP.md) separates published back wages from distinct recipient reach. Conditional integer bounds expose how much the result depends on treating four reported categories as exhaustive; neither assumption is an identified enforcement parameter.
 The [SNAP audit-frame benchmark](docs/SNAP_QC_FRAME_DIRECTIONS.md) keeps payment accuracy and errors in negative actions separate. Their published year-to-year directions diverged in 25 of 53 jurisdictions; the comparison does not identify shared denominators or a regime effect.
