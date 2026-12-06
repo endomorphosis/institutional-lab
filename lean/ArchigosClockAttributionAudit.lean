@@ -1,0 +1,5 @@
+import ArchigosClockAttribution
+
+#print axioms ArchigosClockAttribution.sum_is_total
+#print axioms ArchigosClockAttribution.difference_is_matched
+#print axioms ArchigosClockAttribution.duration_larger_iff

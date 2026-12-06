@@ -69,3 +69,7 @@ all paired score bounds.
 python3 -m empirical.archigos_annual_clock.audit
 python3 -m unittest discover -s empirical/tests -p test_archigos_annual_clock.py -v
 ```
+
+The [matched component swap](ARCHIGOS_CLOCK_ATTRIBUTION.md) separates
+the effect on forecast scores of fitting five-year continuation from
+the effect of fitting the conditional mix among late exits.
