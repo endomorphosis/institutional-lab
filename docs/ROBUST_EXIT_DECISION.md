@@ -91,3 +91,7 @@ and conditional regret guarantees, and check target non-leakage.
 [Finite-horizon stopping](STOPPING_EXIT.md) lets retention preserve later exit
 options. Its rectangular maximin-payoff objective is distinct from this
 one-period pure-action minimax-regret objective.
+
+The [matched mixed-action comparison](MIXED_EXIT_REGRET.md) keeps the same
+uncertainty sets and development targets. It separates the exact reduction
+in worst-case regret from the change in regret at the observed values.
