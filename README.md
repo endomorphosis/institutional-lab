@@ -41,6 +41,8 @@ adds an opt-in standing payment ledger with inclusive deadlines and
 explicit priority. Equal closing cash and aggregate paid amounts can
 conceal different recoverable claims. It changes no engine defaults.
 
+The [expiring-offer experiment](docs/EXPIRING_EXIT_OFFER.md) holds three jurisdictions and two possible destinations fixed. Whether a fallback stays live until the preferred offer arrives can change exit and reverse the incumbent's incentive in either direction, depending on signed net losses. This is a separate synthetic test.
+
 ## Empirical component scope
 
 The [historical succession forecast audit](docs/SUCCESSION_LABEL_TRANSPORT.md) separates transport across polities from transport across eras. The archival primogeniture label improves average held-out-polity scores, but alternative deposition codings reverse the forward comparison for 1600–1699. No default turnover rate is changed.

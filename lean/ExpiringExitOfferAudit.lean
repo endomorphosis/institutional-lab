@@ -1,0 +1,7 @@
+import ExpiringExitOffer
+#print axioms ExpiringExitOffer.short_wait_strict_iff
+#print axioms ExpiringExitOffer.live_wait_strict_iff
+#print axioms ExpiringExitOffer.live_wait_strict_of_success
+#print axioms ExpiringExitOffer.retention_loss_difference
+#print axioms ExpiringExitOffer.retention_improves_discipline_iff
+#print axioms ExpiringExitOffer.retention_zero_loss_same_margin
