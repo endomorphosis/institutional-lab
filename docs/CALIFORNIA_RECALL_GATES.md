@@ -100,3 +100,7 @@ python3 -m unittest discover -s empirical/tests -p test_ca_recall_gates.py
 The [Oregon follow-up](OREGON_RECALL_SUCCESSOR_STAGES.md) adds a filing
 that did not reach circulation and a municipal removal with separate
 evidence of successor selection and service.
+
+The [2003 California overlap diagnostic](CALIFORNIA_2003_RECALL_OVERLAP.md)
+adds a successful recall and distinguishes votes for removal and votes
+for the successor from evidence that the same ballots supported both.

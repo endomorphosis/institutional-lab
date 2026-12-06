@@ -170,3 +170,7 @@ The [Oregon small-claims clock fixture](../docs/OREGON_SMALL_CLAIMS_CLOCK.md)
 separates the filing event that selects a statutory version from the
 qualifying service event that starts the response period. The source
 rules are documented; the deadline comparisons are synthetic.
+
+The [2003 California recall overlap diagnostic](../docs/CALIFORNIA_2003_RECALL_OVERLAP.md)
+compares statewide and county-level bounds on support for both removal
+and the recorded successor, without reconstructing individual ballots.
