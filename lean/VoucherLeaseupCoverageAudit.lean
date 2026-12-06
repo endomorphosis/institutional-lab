@@ -1,0 +1,6 @@
+import VoucherLeaseupCoverage
+
+#print axioms VoucherLeaseupCoverage.all_rows_lower
+#print axioms VoucherLeaseupCoverage.all_rows_upper
+#print axioms VoucherLeaseupCoverage.endpoint_witnesses
+#print axioms VoucherLeaseupCoverage.two_order_decomposition

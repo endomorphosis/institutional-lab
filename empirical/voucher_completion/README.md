@@ -108,3 +108,7 @@ checks every closure mask at several ceilings.
 python -m empirical.voucher_completion.throughput
 python -m empirical.voucher_completion.throughput_review
 ```
+
+For a separate 2018–2022 public agency workbook, see the
+[one-year lease-up coverage benchmark](../../docs/VOUCHER_PHA_LEASEUP.md).
+It does not combine its denominators with this 2019 HUD timing series.
