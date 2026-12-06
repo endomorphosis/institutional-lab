@@ -74,6 +74,8 @@ The v0.20 starter target is **provisional U.S. national**, not a universal human
 
 See the [CLI/profile guide](docs/EMPIRICAL_DEMOGRAPHY.md), [source manifest](empirical/v20/source_manifest.json), [calibration scope](empirical/v20/CALIBRATION_SCOPE.md), [parameter registry](empirical/v20/PARAMETER_REGISTRY.json), and [bounded numerical acceptance report](validation/empirical_demography/acceptance.json). Economic, political, mating, cultural and inherited behavioral mechanisms remain empirically unidentified. Numerical convergence is not empirical uncertainty or whole-society validation.
 
+The [UK Commons recall audit](docs/UK_RECALL_SIGNING.md) separates statutory signatures, postal verification, and early termination after resignation. In two completed 2023 petitions neither observed channel could clear the threshold alone when the remaining signatures are held fixed. This is not a behavioral response or a regime comparison.
+
 ### Household, income and labor boundaries
 The [wage-remedy recipient audit](docs/FLSA_RECIPIENT_OVERLAP.md) separates published back wages from distinct recipient reach. Conditional integer bounds expose how much the result depends on treating four reported categories as exhaustive; neither assumption is an identified enforcement parameter.
 The [SNAP audit-frame benchmark](docs/SNAP_QC_FRAME_DIRECTIONS.md) keeps payment accuracy and errors in negative actions separate. Their published year-to-year directions diverged in 25 of 53 jurisdictions; the comparison does not identify shared denominators or a regime effect.
