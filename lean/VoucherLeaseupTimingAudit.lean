@@ -1,0 +1,6 @@
+import VoucherLeaseupTiming
+
+#print axioms VoucherLeaseupTiming.twice_tv_at_boundary
+#print axioms VoucherLeaseupTiming.fixed_shape_excluded
+#print axioms VoucherLeaseupTiming.day90_bands_exclude_same_shape
+#print axioms VoucherLeaseupTiming.residual_sign_dual

@@ -95,3 +95,6 @@ python3 -m empirical.voucher_pha_leaseup.benchmark /tmp/voucher-pha.xlsx > /tmp/
 cmp /tmp/voucher-pha-report.json empirical/voucher_pha_leaseup/report.json
 python3 -m unittest discover -s empirical/tests -p test_voucher_pha_leaseup.py -v
 ```
+
+For the separate published time-to-lease-up checkpoints, see the
+[fixed timing profile transfer test](VOUCHER_LEASEUP_TIMING.md).
