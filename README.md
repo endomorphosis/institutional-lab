@@ -78,6 +78,8 @@ The [UK Commons recall audit](docs/UK_RECALL_SIGNING.md) separates statutory sig
 
 The [San Francisco same-card recall audit](docs/SF2021_RECALL_CVR.md) checks aggregate overlap bounds against certified 2021 cast-vote records. More than half of valid replacement votes also recorded a No on removal. Separate candidate overlaps differ sharply despite near-equal totals; this is a city-specific measurement check, not a causal or regime comparison.
 
+The [El Dorado comparison](docs/EL_DORADO_2021_RECALL_CVR.md) checks the same ballot rules in a second county. Certified margins alone rule out transferring the San Francisco share of replacement ballots also voting No; county records measure the gap.
+
 ### Household, income and labor boundaries
 The [wage-remedy recipient audit](docs/FLSA_RECIPIENT_OVERLAP.md) separates published back wages from distinct recipient reach. Conditional integer bounds expose how much the result depends on treating four reported categories as exhaustive; neither assumption is an identified enforcement parameter.
 The [SNAP audit-frame benchmark](docs/SNAP_QC_FRAME_DIRECTIONS.md) keeps payment accuracy and errors in negative actions separate. Their published year-to-year directions diverged in 25 of 53 jurisdictions; the comparison does not identify shared denominators or a regime effect.
