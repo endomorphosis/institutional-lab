@@ -80,3 +80,7 @@ when incomplete follow-up also leaves landmark membership unresolved.
 
 The [return-clock benchmark](ARCHIGOS_RETURN_CLOCK.md) tests whether
 a previously held spell improves these path forecasts beyond entry type.
+
+The [constant annual clock benchmark](ARCHIGOS_ANNUAL_CLOCK.md) checks
+whether repeating the same first-year competing risks can replace the
+separate five-year fit.
