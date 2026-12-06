@@ -1,0 +1,185 @@
+{
+  "example_immediate_gain": "3/2",
+  "forecast_sha256": "f4f73eddae4a56d944ca0a992194ba5d86691959d30a6988031bd354acce6b6a",
+  "rows": {
+    "Irregular": {
+      "five_year_continuation": "47/159",
+      "one_year_continuation": "30/53",
+      "scenarios": [
+        {
+          "bounded_gain_example": "both_strict_signs_feasible",
+          "constant_annual_pv": "419379147/418195493",
+          "constant_gain_example": "strict_extraction_for_all_paths",
+          "discount": "9/10",
+          "open_gain_interval_constant_extracts_all_compatible_paths_restrain": [
+            "419379147/418195493",
+            "7064091/5300000"
+          ],
+          "open_gain_interval_constant_restrains_all_compatible_paths_extract": null,
+          "two_horizon_pv": {
+            "lower": "7064091/5300000",
+            "lower_witness": [
+              "30/53",
+              "47/159",
+              "47/159",
+              "47/159",
+              "47/159"
+            ],
+            "upper": "10210401/5300000",
+            "upper_witness": [
+              "30/53",
+              "30/53",
+              "30/53",
+              "30/53",
+              "47/159"
+            ]
+          }
+        },
+        {
+          "bounded_gain_example": "strict_restraint_for_all_paths",
+          "constant_annual_pv": "14867186367/13382255776",
+          "constant_gain_example": "strict_extraction_for_all_paths",
+          "discount": "19/20",
+          "open_gain_interval_constant_extracts_all_compatible_paths_restrain": [
+            "14867186367/13382255776",
+            "259054531/169600000"
+          ],
+          "open_gain_interval_constant_restrains_all_compatible_paths_extract": null,
+          "two_horizon_pv": {
+            "lower": "259054531/169600000",
+            "lower_witness": [
+              "30/53",
+              "47/159",
+              "47/159",
+              "47/159",
+              "47/159"
+            ],
+            "upper": "1131398453/508800000",
+            "upper_witness": [
+              "30/53",
+              "30/53",
+              "30/53",
+              "30/53",
+              "47/159"
+            ]
+          }
+        },
+        {
+          "bounded_gain_example": "strict_restraint_for_all_paths",
+          "constant_annual_pv": "513776730/418195493",
+          "constant_gain_example": "strict_extraction_for_all_paths",
+          "discount": "1",
+          "open_gain_interval_constant_extracts_all_compatible_paths_restrain": [
+            "513776730/418195493",
+            "278/159"
+          ],
+          "open_gain_interval_constant_restrains_all_compatible_paths_extract": null,
+          "two_horizon_pv": {
+            "lower": "278/159",
+            "lower_witness": [
+              "30/53",
+              "47/159",
+              "47/159",
+              "47/159",
+              "47/159"
+            ],
+            "upper": "407/159",
+            "upper_witness": [
+              "30/53",
+              "30/53",
+              "30/53",
+              "30/53",
+              "47/159"
+            ]
+          }
+        }
+      ]
+    },
+    "Regular": {
+      "five_year_continuation": "5/17",
+      "one_year_continuation": "341/493",
+      "scenarios": [
+        {
+          "bounded_gain_example": "both_strict_signs_feasible",
+          "constant_annual_pv": "4353707924275853979/2912289848569300000",
+          "constant_gain_example": "strict_extraction_for_all_paths",
+          "discount": "9/10",
+          "open_gain_interval_constant_extracts_all_compatible_paths_restrain": null,
+          "open_gain_interval_constant_restrains_all_compatible_paths_extract": null,
+          "two_horizon_pv": {
+            "lower": "14216211/9860000",
+            "lower_witness": [
+              "341/493",
+              "5/17",
+              "5/17",
+              "5/17",
+              "5/17"
+            ],
+            "upper": "22821003/9860000",
+            "upper_witness": [
+              "341/493",
+              "341/493",
+              "341/493",
+              "341/493",
+              "5/17"
+            ]
+          }
+        },
+        {
+          "bounded_gain_example": "strict_restraint_for_all_paths",
+          "constant_annual_pv": "156708236569413691459/93193275154217600000",
+          "constant_gain_example": "strict_restraint_for_all_paths",
+          "discount": "19/20",
+          "open_gain_interval_constant_extracts_all_compatible_paths_restrain": null,
+          "open_gain_interval_constant_restrains_all_compatible_paths_extract": null,
+          "two_horizon_pv": {
+            "lower": "518037451/315520000",
+            "lower_witness": [
+              "341/493",
+              "5/17",
+              "5/17",
+              "5/17",
+              "5/17"
+            ],
+            "upper": "168193567/63104000",
+            "upper_witness": [
+              "341/493",
+              "341/493",
+              "341/493",
+              "341/493",
+              "5/17"
+            ]
+          }
+        },
+        {
+          "bounded_gain_example": "strict_restraint_for_all_paths",
+          "constant_annual_pv": "54991062335561/29122898485693",
+          "constant_gain_example": "strict_restraint_for_all_paths",
+          "discount": "1",
+          "open_gain_interval_constant_extracts_all_compatible_paths_restrain": null,
+          "open_gain_interval_constant_restrains_all_compatible_paths_extract": null,
+          "two_horizon_pv": {
+            "lower": "921/493",
+            "lower_witness": [
+              "341/493",
+              "5/17",
+              "5/17",
+              "5/17",
+              "5/17"
+            ],
+            "upper": "1509/493",
+            "upper_witness": [
+              "341/493",
+              "341/493",
+              "341/493",
+              "341/493",
+              "5/17"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "schema": "institutional-lab/archigos-tenure-exposure/v1",
+  "scope": "Stipulated net incumbent exposure, not an observed payment, actual political choice, transferable regime parameter or cause of leader turnover."
+}

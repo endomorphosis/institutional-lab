@@ -73,3 +73,7 @@ python3 -m unittest discover -s empirical/tests -p test_archigos_annual_clock.py
 The [matched component swap](ARCHIGOS_CLOCK_ATTRIBUTION.md) separates
 the effect on forecast scores of fitting five-year continuation from
 the effect of fitting the conditional mix among late exits.
+
+The [tenure exposure benchmark](ARCHIGOS_TENURE_EXPOSURE.md) shows
+how the two continuation margins bound a hypothetical incumbent's
+discounted exposure without inventing a year-by-year clock.
