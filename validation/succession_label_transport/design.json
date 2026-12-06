@@ -1,0 +1,12 @@
+{
+  "archive": "Sundell et al., Dataverse V1, DOI 10.7910/DVN/M2E5OI",
+  "derived_csv_sha256": "530eeae1cee2f606756b6d447d9a8a9deec9711008c4196535023356a96685f2",
+  "event": "deposition by fifth inclusive calendar-year bin from observed accession; terminal date after horizon is not a fifth-bin event",
+  "separate_codings": ["authors_deposition", "dow_deposition"],
+  "training": "Resolved outcomes only. Fixed Beta(1,1) predictive mean. Exclude all late starts in every fold. No re-estimation after scoring.",
+  "leave_polity_out": "Hold the entire archival polity out. Train pooled and label forecasts on other polities; train century and century-by-label forecasts on the same eligible rows. Empty century uses pooled; empty century-by-label uses matched century baseline. Count fallbacks.",
+  "forward_cutoffs": [1500, 1600, 1700],
+  "forward_protocol": "No year-specific forecasts in forward splits: fit pooled and label on accessions whose full five-bin window ended before the cutoff, score accessions in cutoff through cutoff+99.",
+  "score": "Positive difference means baseline Brier minus labeled Brier. Pair on the same realized label. Bound each unresolved binary endpoint using both outcomes, independently across reigns; report resolved-only and exact cohort bounds. Summarize reign-weighted and polity-equal separately.",
+  "scope": "Retrospective frozen recipe, not independently collected validation, uncertainty interval, regime effect, or evidence that archival rule labels can be measured ex ante."
+}

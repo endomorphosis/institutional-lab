@@ -43,6 +43,8 @@ conceal different recoverable claims. It changes no engine defaults.
 
 ## Empirical component scope
 
+The [historical succession forecast audit](docs/SUCCESSION_LABEL_TRANSPORT.md) separates transport across polities from transport across eras. The archival primogeniture label improves average held-out-polity scores, but alternative deposition codings reverse the forward comparison for 1600–1699. No default turnover rate is changed.
+
 The demographic component also supports [separate gross immigration and emigration scenarios](docs/gross_international_migration.md), retaining arrival/departure accounting even when net migration is zero. These are explicit assumed inputs, not gross flows inferred from Census net totals or a calibrated migration mechanism.
 
 The separate [residential mobility observation layer](empirical/residential_mobility/OBSERVATION.md)

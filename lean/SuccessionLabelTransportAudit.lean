@@ -1,0 +1,4 @@
+import SuccessionLabelTransport
+#print axioms SuccessionLabelTransport.paired_total_bounded
+#print axioms SuccessionLabelTransport.paired_endpoints_attainable
+#print axioms SuccessionLabelTransport.cutoff_embargo
