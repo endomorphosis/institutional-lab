@@ -1617,3 +1617,5 @@
 'SecEnforcementLedger.pooled_ledger_needs_other_inflow' depends on axioms: [propext, Quot.sound]
 'SecEnforcementLedger.gross_ranking_can_reverse_net' depends on axioms: [propext, Quot.sound]
 'SecEnforcementLedger.fy2026_displayed_shortfalls' does not depend on any axioms
+'SecFairFundCustody.signed_payment_bridge' depends on axioms: [propext, Quot.sound]
+'SecFairFundCustody.lower_payout_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

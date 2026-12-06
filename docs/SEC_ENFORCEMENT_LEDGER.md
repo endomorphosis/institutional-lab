@@ -87,3 +87,8 @@ python3 -m empirical.sec_enforcement_ledger.benchmark | diff -u validation/sec_e
 python3 -m empirical.sec_enforcement_ledger.benchmark --source-dir /path/to/three-pinned-pdfs | diff -u validation/sec_enforcement_ledger/report.json -
 python3 -m unittest discover -s empirical/tests -p test_sec_enforcement_ledger.py -v
 ```
+
+For one selected case with a linked approval and final accounting, see
+the [North East Capital Fair Fund bridge](SEC_NORTHEAST_FAIR_FUND.md).
+Those records distinguish authorized and successful dollars without
+revealing dated individual payouts.
