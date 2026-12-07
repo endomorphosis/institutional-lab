@@ -1,0 +1,8 @@
+import NhsRttAgeBands
+
+#print axioms NhsRttAgeBands.roundedIntervalIntersection
+#print axioms NhsRttAgeBands.earlyAndLongBracket
+#print axioms NhsRttAgeBands.sharpBandCounts
+#print axioms NhsRttAgeBands.nestedTailPartitions
+#print axioms NhsRttAgeBands.strictTailSensitivity
+#print axioms NhsRttAgeBands.unchangedUpperWhenAggregateBinds

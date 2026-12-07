@@ -119,6 +119,7 @@ The [USPTO reopening clock](docs/PATENT_REOPEN_CLOCK.md) checks when a historica
 The [NHS transfer-fallback diagnostic](docs/NHS_TRANSFER_FALLBACK.md) separates requests, moves and improved options at matched offers.
 
 The [NHS transfer funnel](docs/NHS_TRANSFER_FUNNEL.md) separates requests, identified capacity and accepted offers; its headroom bounds are mechanical, not estimated intervention effects.
+The [NHS wait-band diagnostic](docs/NHS_RTT_AGE_BANDS.md) bounds a national pathway denominator without equating it with a local transfer-eligible patient cohort.
 
 ### Household, income and labor boundaries
 The [wage-remedy recipient audit](docs/FLSA_RECIPIENT_OVERLAP.md) separates published back wages from distinct recipient reach. Conditional integer bounds expose how much the result depends on treating four reported categories as exhaustive; neither assumption is an identified enforcement parameter.
