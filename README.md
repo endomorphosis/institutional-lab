@@ -49,6 +49,8 @@ A [fallback-reservation follow-up](docs/EXIT_HOLD_DISPLACEMENT.md) adds a second
 
 The [2025 Parcoursup offer-clock audit](docs/PARCOURSUP_OFFER_CLOCK.md) uses 14,252 formation rows to separate when eventual choices were offered from how soon all candidates received offers. Formation-level margins force overlap between phase labels and calendar timing that pooled totals hide. No linked displacement or registration outcome is inferred. The [aid-status timing follow-up](docs/PARCOURSUP_AID_TIMING.md) shows that the same margins leave the direction of the group timing gap unidentified. The [cohort audit](docs/PARCOURSUP_COHORT_BRIDGE.md) finds no same-label capacity deficits but does not infer a linked take-up rate.
 
+The [Medicaid appeal remedy audit](docs/MEDICAID_APPEAL_REMEDY.md) bounds favorable rulings for previously authorized service interruptions from public plan-level margins. It does not infer whether care was restored.
+
 The [historical succession forecast audit](docs/SUCCESSION_LABEL_TRANSPORT.md) separates transport across polities from transport across eras. The archival primogeniture label improves average held-out-polity scores, but alternative deposition codings reverse the forward comparison for 1600–1699. No default turnover rate is changed.
 
 A [named two-crown succession case](docs/SUCCESSION_JAMES_LINEAGE.md) links the archive to the England and Scotland records of James's loss of office. Omitting both office spells preserves the forward coding reversal by reign but removes it under equal polity weights.
