@@ -112,6 +112,7 @@ The [SHED two-wave panel audit](docs/SHED_PANEL.md) checks whether an earlier st
 The [endogenous holding-deposit choice assay](docs/HOLD_CHOICE.md) tests when bypassing an uncertain offer avoids a liquidity bottleneck and when delay still changes the extraction incentive. It is a synthetic mechanism test, not evidence on actual household moves.
 
 The [FedRAMP export reuse audit](docs/FEDRAMP_REUSE.md) separates record flags, expiration clocks and grouped agency keys. The results are descriptive bounds on recorded timestamps, not findings of valid use, costs or policy effectiveness.
+The [five-export follow-up](docs/FEDRAMP_REUSE_PANEL.md) separates clock-driven loss of recorded timestamp witnesses from changes in the register itself.
 
 ### Household, income and labor boundaries
 The [wage-remedy recipient audit](docs/FLSA_RECIPIENT_OVERLAP.md) separates published back wages from distinct recipient reach. Conditional integer bounds expose how much the result depends on treating four reported categories as exhaustive; neither assumption is an identified enforcement parameter.

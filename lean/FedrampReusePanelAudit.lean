@@ -1,0 +1,9 @@
+import FedrampReusePanel
+
+#print axioms FedrampReusePanel.fixed_witness_monotone
+#print axioms FedrampReusePanel.fixed_pair_witness_monotone
+#print axioms FedrampReusePanel.blank_never_witnesses
+#print axioms FedrampReusePanel.equality_witnesses
+#print axioms FedrampReusePanel.signed_clock_telescope
+#print axioms FedrampReusePanel.rearrange_adding_removing
+#print axioms FedrampReusePanel.net_fall_can_have_addition
