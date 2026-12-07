@@ -1781,3 +1781,11 @@
 'PatentReopenClock.missing_is_not_zero' depends on axioms: [propext]
 'PatentReopenClock.on_time_is_zero' depends on axioms: [propext, Quot.sound]
 'PatentReopenClock.historical_scored_ordinals' does not depend on any axioms
+'NhsTransferFallback.protected_value_dominates' depends on axioms: [propext, Quot.sound]
+'NhsTransferFallback.release_request_implies_protected_request' depends on axioms: [propext, Quot.sound]
+'NhsTransferFallback.clipping_preserves_protection' depends on axioms: [propext, Quot.sound]
+'NhsTransferFallback.strictly_improving_moves_do_not_fall' depends on axioms: [propext, Quot.sound]
+'NhsTransferFallback.same_request_extra_moves_are_weakly_more' depends on axioms: [propext, Quot.sound]
+'NhsTransferFallback.choosing_more_moves_can_lower_gain' does not depend on any axioms
+'NhsTransferFallback.protection_can_enable_more_moves' does not depend on any axioms
+'NhsTransferFallback.exact_request_tie_stays' depends on axioms: [propext]

@@ -1,0 +1,10 @@
+import NhsTransferFallback
+
+#print axioms NhsTransferFallback.protected_value_dominates
+#print axioms NhsTransferFallback.release_request_implies_protected_request
+#print axioms NhsTransferFallback.clipping_preserves_protection
+#print axioms NhsTransferFallback.strictly_improving_moves_do_not_fall
+#print axioms NhsTransferFallback.same_request_extra_moves_are_weakly_more
+#print axioms NhsTransferFallback.choosing_more_moves_can_lower_gain
+#print axioms NhsTransferFallback.protection_can_enable_more_moves
+#print axioms NhsTransferFallback.exact_request_tie_stays
