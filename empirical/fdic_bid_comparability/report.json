@@ -1,0 +1,891 @@
+{
+  "projection_sha256": "f4eaa151945b71f10ac4af028d00ea51f550b1de39d58c72709e616eff3279f6",
+  "schema": "institutional-lab/fdic-bid-comparability/v1",
+  "scopes": {
+    "all_deposits_label": {
+      "lower_nominal": [
+        "O05",
+        "O06",
+        "O07",
+        "O08"
+      ],
+      "lower_percent": [
+        "O06",
+        "O07"
+      ],
+      "no_single_published_percent": [],
+      "nominal_gaps_m": {
+        "O02": 2900,
+        "O03": 5600,
+        "O04": 2600,
+        "O05": -11850,
+        "O06": -6350,
+        "O07": -10700,
+        "O08": -12000
+      },
+      "rows": [
+        "W",
+        "O02",
+        "O03",
+        "O04",
+        "O05",
+        "O06",
+        "O07",
+        "O08"
+      ],
+      "same_printed_assets": [
+        "W",
+        "O04"
+      ],
+      "sensitivity": [
+        {
+          "best_rank_all_relative_offsets_m": 0,
+          "best_strict_rank": 5,
+          "bound_m": 0,
+          "guaranteed_strictly_lower": [
+            "O05",
+            "O06",
+            "O07",
+            "O08"
+          ],
+          "possibly_strictly_lower": [
+            "O05",
+            "O06",
+            "O07",
+            "O08"
+          ],
+          "tie_possible": [],
+          "worst_rank_all_relative_offsets_m": 0,
+          "worst_strict_rank": 5
+        },
+        {
+          "best_rank_all_relative_offsets_m": 500,
+          "best_strict_rank": 5,
+          "bound_m": 500,
+          "guaranteed_strictly_lower": [
+            "O05",
+            "O06",
+            "O07",
+            "O08"
+          ],
+          "possibly_strictly_lower": [
+            "O05",
+            "O06",
+            "O07",
+            "O08"
+          ],
+          "tie_possible": [],
+          "worst_rank_all_relative_offsets_m": -500,
+          "worst_strict_rank": 5
+        },
+        {
+          "best_rank_all_relative_offsets_m": 1000,
+          "best_strict_rank": 5,
+          "bound_m": 1000,
+          "guaranteed_strictly_lower": [
+            "O05",
+            "O06",
+            "O07",
+            "O08"
+          ],
+          "possibly_strictly_lower": [
+            "O05",
+            "O06",
+            "O07",
+            "O08"
+          ],
+          "tie_possible": [],
+          "worst_rank_all_relative_offsets_m": -1000,
+          "worst_strict_rank": 5
+        },
+        {
+          "best_rank_all_relative_offsets_m": 2500,
+          "best_strict_rank": 5,
+          "bound_m": 2500,
+          "guaranteed_strictly_lower": [
+            "O05",
+            "O06",
+            "O07",
+            "O08"
+          ],
+          "possibly_strictly_lower": [
+            "O05",
+            "O06",
+            "O07",
+            "O08"
+          ],
+          "tie_possible": [],
+          "worst_rank_all_relative_offsets_m": -2500,
+          "worst_strict_rank": 5
+        },
+        {
+          "best_rank_all_relative_offsets_m": 2600,
+          "best_strict_rank": 5,
+          "bound_m": 2600,
+          "guaranteed_strictly_lower": [
+            "O05",
+            "O06",
+            "O07",
+            "O08"
+          ],
+          "possibly_strictly_lower": [
+            "O05",
+            "O06",
+            "O07",
+            "O08"
+          ],
+          "tie_possible": [
+            "O04"
+          ],
+          "worst_rank_all_relative_offsets_m": -2600,
+          "worst_strict_rank": 5
+        },
+        {
+          "best_rank_all_relative_offsets_m": 2900,
+          "best_strict_rank": 5,
+          "bound_m": 2900,
+          "guaranteed_strictly_lower": [
+            "O05",
+            "O06",
+            "O07",
+            "O08"
+          ],
+          "possibly_strictly_lower": [
+            "O04",
+            "O05",
+            "O06",
+            "O07",
+            "O08"
+          ],
+          "tie_possible": [
+            "O02",
+            "O04"
+          ],
+          "worst_rank_all_relative_offsets_m": -2900,
+          "worst_strict_rank": 6
+        },
+        {
+          "best_rank_all_relative_offsets_m": 3000,
+          "best_strict_rank": 5,
+          "bound_m": 3000,
+          "guaranteed_strictly_lower": [
+            "O05",
+            "O06",
+            "O07",
+            "O08"
+          ],
+          "possibly_strictly_lower": [
+            "O02",
+            "O04",
+            "O05",
+            "O06",
+            "O07",
+            "O08"
+          ],
+          "tie_possible": [
+            "O02",
+            "O04"
+          ],
+          "worst_rank_all_relative_offsets_m": -3000,
+          "worst_strict_rank": 7
+        },
+        {
+          "best_rank_all_relative_offsets_m": 5000,
+          "best_strict_rank": 5,
+          "bound_m": 5000,
+          "guaranteed_strictly_lower": [
+            "O05",
+            "O06",
+            "O07",
+            "O08"
+          ],
+          "possibly_strictly_lower": [
+            "O02",
+            "O04",
+            "O05",
+            "O06",
+            "O07",
+            "O08"
+          ],
+          "tie_possible": [
+            "O02",
+            "O04"
+          ],
+          "worst_rank_all_relative_offsets_m": -5000,
+          "worst_strict_rank": 7
+        },
+        {
+          "best_rank_all_relative_offsets_m": 10000,
+          "best_strict_rank": 4,
+          "bound_m": 10000,
+          "guaranteed_strictly_lower": [
+            "O05",
+            "O07",
+            "O08"
+          ],
+          "possibly_strictly_lower": [
+            "O02",
+            "O03",
+            "O04",
+            "O05",
+            "O06",
+            "O07",
+            "O08"
+          ],
+          "tie_possible": [
+            "O02",
+            "O03",
+            "O04",
+            "O06"
+          ],
+          "worst_rank_all_relative_offsets_m": -10000,
+          "worst_strict_rank": 8
+        },
+        {
+          "best_rank_all_relative_offsets_m": 15000,
+          "best_strict_rank": 1,
+          "bound_m": 15000,
+          "guaranteed_strictly_lower": [],
+          "possibly_strictly_lower": [
+            "O02",
+            "O03",
+            "O04",
+            "O05",
+            "O06",
+            "O07",
+            "O08"
+          ],
+          "tie_possible": [
+            "O02",
+            "O03",
+            "O04",
+            "O05",
+            "O06",
+            "O07",
+            "O08"
+          ],
+          "worst_rank_all_relative_offsets_m": -15000,
+          "worst_strict_rank": 8
+        }
+      ],
+      "tie_relative_offset_m": {
+        "O02": -2900,
+        "O03": -5600,
+        "O04": -2600,
+        "O05": 11850,
+        "O06": 6350,
+        "O07": 10700,
+        "O08": 12000
+      }
+    },
+    "all_pa": {
+      "lower_nominal": [
+        "O01",
+        "O05",
+        "O06",
+        "O07",
+        "O08",
+        "O09"
+      ],
+      "lower_percent": [
+        "O06",
+        "O07"
+      ],
+      "no_single_published_percent": [
+        "O09"
+      ],
+      "nominal_gaps_m": {
+        "O01": -16035,
+        "O02": 2900,
+        "O03": 5600,
+        "O04": 2600,
+        "O05": -11850,
+        "O06": -6350,
+        "O07": -10700,
+        "O08": -12000,
+        "O09": -6650
+      },
+      "rows": [
+        "W",
+        "O01",
+        "O02",
+        "O03",
+        "O04",
+        "O05",
+        "O06",
+        "O07",
+        "O08",
+        "O09"
+      ],
+      "same_printed_assets": [
+        "W",
+        "O04"
+      ],
+      "sensitivity": [
+        {
+          "best_rank_all_relative_offsets_m": 0,
+          "best_strict_rank": 7,
+          "bound_m": 0,
+          "guaranteed_strictly_lower": [
+            "O01",
+            "O05",
+            "O06",
+            "O07",
+            "O08",
+            "O09"
+          ],
+          "possibly_strictly_lower": [
+            "O01",
+            "O05",
+            "O06",
+            "O07",
+            "O08",
+            "O09"
+          ],
+          "tie_possible": [],
+          "worst_rank_all_relative_offsets_m": 0,
+          "worst_strict_rank": 7
+        },
+        {
+          "best_rank_all_relative_offsets_m": 500,
+          "best_strict_rank": 7,
+          "bound_m": 500,
+          "guaranteed_strictly_lower": [
+            "O01",
+            "O05",
+            "O06",
+            "O07",
+            "O08",
+            "O09"
+          ],
+          "possibly_strictly_lower": [
+            "O01",
+            "O05",
+            "O06",
+            "O07",
+            "O08",
+            "O09"
+          ],
+          "tie_possible": [],
+          "worst_rank_all_relative_offsets_m": -500,
+          "worst_strict_rank": 7
+        },
+        {
+          "best_rank_all_relative_offsets_m": 1000,
+          "best_strict_rank": 7,
+          "bound_m": 1000,
+          "guaranteed_strictly_lower": [
+            "O01",
+            "O05",
+            "O06",
+            "O07",
+            "O08",
+            "O09"
+          ],
+          "possibly_strictly_lower": [
+            "O01",
+            "O05",
+            "O06",
+            "O07",
+            "O08",
+            "O09"
+          ],
+          "tie_possible": [],
+          "worst_rank_all_relative_offsets_m": -1000,
+          "worst_strict_rank": 7
+        },
+        {
+          "best_rank_all_relative_offsets_m": 2500,
+          "best_strict_rank": 7,
+          "bound_m": 2500,
+          "guaranteed_strictly_lower": [
+            "O01",
+            "O05",
+            "O06",
+            "O07",
+            "O08",
+            "O09"
+          ],
+          "possibly_strictly_lower": [
+            "O01",
+            "O05",
+            "O06",
+            "O07",
+            "O08",
+            "O09"
+          ],
+          "tie_possible": [],
+          "worst_rank_all_relative_offsets_m": -2500,
+          "worst_strict_rank": 7
+        },
+        {
+          "best_rank_all_relative_offsets_m": 2600,
+          "best_strict_rank": 7,
+          "bound_m": 2600,
+          "guaranteed_strictly_lower": [
+            "O01",
+            "O05",
+            "O06",
+            "O07",
+            "O08",
+            "O09"
+          ],
+          "possibly_strictly_lower": [
+            "O01",
+            "O05",
+            "O06",
+            "O07",
+            "O08",
+            "O09"
+          ],
+          "tie_possible": [
+            "O04"
+          ],
+          "worst_rank_all_relative_offsets_m": -2600,
+          "worst_strict_rank": 7
+        },
+        {
+          "best_rank_all_relative_offsets_m": 2900,
+          "best_strict_rank": 7,
+          "bound_m": 2900,
+          "guaranteed_strictly_lower": [
+            "O01",
+            "O05",
+            "O06",
+            "O07",
+            "O08",
+            "O09"
+          ],
+          "possibly_strictly_lower": [
+            "O01",
+            "O04",
+            "O05",
+            "O06",
+            "O07",
+            "O08",
+            "O09"
+          ],
+          "tie_possible": [
+            "O02",
+            "O04"
+          ],
+          "worst_rank_all_relative_offsets_m": -2900,
+          "worst_strict_rank": 8
+        },
+        {
+          "best_rank_all_relative_offsets_m": 3000,
+          "best_strict_rank": 7,
+          "bound_m": 3000,
+          "guaranteed_strictly_lower": [
+            "O01",
+            "O05",
+            "O06",
+            "O07",
+            "O08",
+            "O09"
+          ],
+          "possibly_strictly_lower": [
+            "O01",
+            "O02",
+            "O04",
+            "O05",
+            "O06",
+            "O07",
+            "O08",
+            "O09"
+          ],
+          "tie_possible": [
+            "O02",
+            "O04"
+          ],
+          "worst_rank_all_relative_offsets_m": -3000,
+          "worst_strict_rank": 9
+        },
+        {
+          "best_rank_all_relative_offsets_m": 5000,
+          "best_strict_rank": 7,
+          "bound_m": 5000,
+          "guaranteed_strictly_lower": [
+            "O01",
+            "O05",
+            "O06",
+            "O07",
+            "O08",
+            "O09"
+          ],
+          "possibly_strictly_lower": [
+            "O01",
+            "O02",
+            "O04",
+            "O05",
+            "O06",
+            "O07",
+            "O08",
+            "O09"
+          ],
+          "tie_possible": [
+            "O02",
+            "O04"
+          ],
+          "worst_rank_all_relative_offsets_m": -5000,
+          "worst_strict_rank": 9
+        },
+        {
+          "best_rank_all_relative_offsets_m": 10000,
+          "best_strict_rank": 5,
+          "bound_m": 10000,
+          "guaranteed_strictly_lower": [
+            "O01",
+            "O05",
+            "O07",
+            "O08"
+          ],
+          "possibly_strictly_lower": [
+            "O01",
+            "O02",
+            "O03",
+            "O04",
+            "O05",
+            "O06",
+            "O07",
+            "O08",
+            "O09"
+          ],
+          "tie_possible": [
+            "O02",
+            "O03",
+            "O04",
+            "O06",
+            "O09"
+          ],
+          "worst_rank_all_relative_offsets_m": -10000,
+          "worst_strict_rank": 10
+        },
+        {
+          "best_rank_all_relative_offsets_m": 15000,
+          "best_strict_rank": 2,
+          "bound_m": 15000,
+          "guaranteed_strictly_lower": [
+            "O01"
+          ],
+          "possibly_strictly_lower": [
+            "O01",
+            "O02",
+            "O03",
+            "O04",
+            "O05",
+            "O06",
+            "O07",
+            "O08",
+            "O09"
+          ],
+          "tie_possible": [
+            "O02",
+            "O03",
+            "O04",
+            "O05",
+            "O06",
+            "O07",
+            "O08",
+            "O09"
+          ],
+          "worst_rank_all_relative_offsets_m": -15000,
+          "worst_strict_rank": 10
+        }
+      ],
+      "tie_relative_offset_m": {
+        "O01": 16035,
+        "O02": -2900,
+        "O03": -5600,
+        "O04": -2600,
+        "O05": 11850,
+        "O06": 6350,
+        "O07": 10700,
+        "O08": 12000,
+        "O09": 6650
+      }
+    },
+    "same_printed_single_assets": {
+      "lower_nominal": [],
+      "lower_percent": [],
+      "no_single_published_percent": [],
+      "nominal_gaps_m": {
+        "O04": 2600
+      },
+      "rows": [
+        "W",
+        "O04"
+      ],
+      "same_printed_assets": [
+        "W",
+        "O04"
+      ],
+      "sensitivity": [
+        {
+          "best_rank_all_relative_offsets_m": 0,
+          "best_strict_rank": 1,
+          "bound_m": 0,
+          "guaranteed_strictly_lower": [],
+          "possibly_strictly_lower": [],
+          "tie_possible": [],
+          "worst_rank_all_relative_offsets_m": 0,
+          "worst_strict_rank": 1
+        },
+        {
+          "best_rank_all_relative_offsets_m": 500,
+          "best_strict_rank": 1,
+          "bound_m": 500,
+          "guaranteed_strictly_lower": [],
+          "possibly_strictly_lower": [],
+          "tie_possible": [],
+          "worst_rank_all_relative_offsets_m": -500,
+          "worst_strict_rank": 1
+        },
+        {
+          "best_rank_all_relative_offsets_m": 1000,
+          "best_strict_rank": 1,
+          "bound_m": 1000,
+          "guaranteed_strictly_lower": [],
+          "possibly_strictly_lower": [],
+          "tie_possible": [],
+          "worst_rank_all_relative_offsets_m": -1000,
+          "worst_strict_rank": 1
+        },
+        {
+          "best_rank_all_relative_offsets_m": 2500,
+          "best_strict_rank": 1,
+          "bound_m": 2500,
+          "guaranteed_strictly_lower": [],
+          "possibly_strictly_lower": [],
+          "tie_possible": [],
+          "worst_rank_all_relative_offsets_m": -2500,
+          "worst_strict_rank": 1
+        },
+        {
+          "best_rank_all_relative_offsets_m": 2600,
+          "best_strict_rank": 1,
+          "bound_m": 2600,
+          "guaranteed_strictly_lower": [],
+          "possibly_strictly_lower": [],
+          "tie_possible": [
+            "O04"
+          ],
+          "worst_rank_all_relative_offsets_m": -2600,
+          "worst_strict_rank": 1
+        },
+        {
+          "best_rank_all_relative_offsets_m": 2900,
+          "best_strict_rank": 1,
+          "bound_m": 2900,
+          "guaranteed_strictly_lower": [],
+          "possibly_strictly_lower": [
+            "O04"
+          ],
+          "tie_possible": [
+            "O04"
+          ],
+          "worst_rank_all_relative_offsets_m": -2900,
+          "worst_strict_rank": 2
+        },
+        {
+          "best_rank_all_relative_offsets_m": 3000,
+          "best_strict_rank": 1,
+          "bound_m": 3000,
+          "guaranteed_strictly_lower": [],
+          "possibly_strictly_lower": [
+            "O04"
+          ],
+          "tie_possible": [
+            "O04"
+          ],
+          "worst_rank_all_relative_offsets_m": -3000,
+          "worst_strict_rank": 2
+        },
+        {
+          "best_rank_all_relative_offsets_m": 5000,
+          "best_strict_rank": 1,
+          "bound_m": 5000,
+          "guaranteed_strictly_lower": [],
+          "possibly_strictly_lower": [
+            "O04"
+          ],
+          "tie_possible": [
+            "O04"
+          ],
+          "worst_rank_all_relative_offsets_m": -5000,
+          "worst_strict_rank": 2
+        },
+        {
+          "best_rank_all_relative_offsets_m": 10000,
+          "best_strict_rank": 1,
+          "bound_m": 10000,
+          "guaranteed_strictly_lower": [],
+          "possibly_strictly_lower": [
+            "O04"
+          ],
+          "tie_possible": [
+            "O04"
+          ],
+          "worst_rank_all_relative_offsets_m": -10000,
+          "worst_strict_rank": 2
+        },
+        {
+          "best_rank_all_relative_offsets_m": 15000,
+          "best_strict_rank": 1,
+          "bound_m": 15000,
+          "guaranteed_strictly_lower": [],
+          "possibly_strictly_lower": [
+            "O04"
+          ],
+          "tie_possible": [
+            "O04"
+          ],
+          "worst_rank_all_relative_offsets_m": -15000,
+          "worst_strict_rank": 2
+        }
+      ],
+      "tie_relative_offset_m": {
+        "O04": -2600
+      }
+    },
+    "same_printed_terms": {
+      "lower_nominal": [],
+      "lower_percent": [],
+      "no_single_published_percent": [],
+      "nominal_gaps_m": {
+        "O02": 2900
+      },
+      "rows": [
+        "W",
+        "O02"
+      ],
+      "same_printed_assets": [
+        "W"
+      ],
+      "sensitivity": [
+        {
+          "best_rank_all_relative_offsets_m": 0,
+          "best_strict_rank": 1,
+          "bound_m": 0,
+          "guaranteed_strictly_lower": [],
+          "possibly_strictly_lower": [],
+          "tie_possible": [],
+          "worst_rank_all_relative_offsets_m": 0,
+          "worst_strict_rank": 1
+        },
+        {
+          "best_rank_all_relative_offsets_m": 500,
+          "best_strict_rank": 1,
+          "bound_m": 500,
+          "guaranteed_strictly_lower": [],
+          "possibly_strictly_lower": [],
+          "tie_possible": [],
+          "worst_rank_all_relative_offsets_m": -500,
+          "worst_strict_rank": 1
+        },
+        {
+          "best_rank_all_relative_offsets_m": 1000,
+          "best_strict_rank": 1,
+          "bound_m": 1000,
+          "guaranteed_strictly_lower": [],
+          "possibly_strictly_lower": [],
+          "tie_possible": [],
+          "worst_rank_all_relative_offsets_m": -1000,
+          "worst_strict_rank": 1
+        },
+        {
+          "best_rank_all_relative_offsets_m": 2500,
+          "best_strict_rank": 1,
+          "bound_m": 2500,
+          "guaranteed_strictly_lower": [],
+          "possibly_strictly_lower": [],
+          "tie_possible": [],
+          "worst_rank_all_relative_offsets_m": -2500,
+          "worst_strict_rank": 1
+        },
+        {
+          "best_rank_all_relative_offsets_m": 2600,
+          "best_strict_rank": 1,
+          "bound_m": 2600,
+          "guaranteed_strictly_lower": [],
+          "possibly_strictly_lower": [],
+          "tie_possible": [],
+          "worst_rank_all_relative_offsets_m": -2600,
+          "worst_strict_rank": 1
+        },
+        {
+          "best_rank_all_relative_offsets_m": 2900,
+          "best_strict_rank": 1,
+          "bound_m": 2900,
+          "guaranteed_strictly_lower": [],
+          "possibly_strictly_lower": [],
+          "tie_possible": [
+            "O02"
+          ],
+          "worst_rank_all_relative_offsets_m": -2900,
+          "worst_strict_rank": 1
+        },
+        {
+          "best_rank_all_relative_offsets_m": 3000,
+          "best_strict_rank": 1,
+          "bound_m": 3000,
+          "guaranteed_strictly_lower": [],
+          "possibly_strictly_lower": [
+            "O02"
+          ],
+          "tie_possible": [
+            "O02"
+          ],
+          "worst_rank_all_relative_offsets_m": -3000,
+          "worst_strict_rank": 2
+        },
+        {
+          "best_rank_all_relative_offsets_m": 5000,
+          "best_strict_rank": 1,
+          "bound_m": 5000,
+          "guaranteed_strictly_lower": [],
+          "possibly_strictly_lower": [
+            "O02"
+          ],
+          "tie_possible": [
+            "O02"
+          ],
+          "worst_rank_all_relative_offsets_m": -5000,
+          "worst_strict_rank": 2
+        },
+        {
+          "best_rank_all_relative_offsets_m": 10000,
+          "best_strict_rank": 1,
+          "bound_m": 10000,
+          "guaranteed_strictly_lower": [],
+          "possibly_strictly_lower": [
+            "O02"
+          ],
+          "tie_possible": [
+            "O02"
+          ],
+          "worst_rank_all_relative_offsets_m": -10000,
+          "worst_strict_rank": 2
+        },
+        {
+          "best_rank_all_relative_offsets_m": 15000,
+          "best_strict_rank": 1,
+          "bound_m": 15000,
+          "guaranteed_strictly_lower": [],
+          "possibly_strictly_lower": [
+            "O02"
+          ],
+          "tie_possible": [
+            "O02"
+          ],
+          "worst_rank_all_relative_offsets_m": -15000,
+          "worst_strict_rank": 2
+        }
+      ],
+      "tie_relative_offset_m": {
+        "O02": -2900
+      }
+    }
+  },
+  "usd_unit": "millions"
+}

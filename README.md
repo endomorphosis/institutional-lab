@@ -51,7 +51,7 @@ The [2025 Parcoursup offer-clock audit](docs/PARCOURSUP_OFFER_CLOCK.md) uses 14,
 
 The [Medicaid appeal remedy audit](docs/MEDICAID_APPEAL_REMEDY.md) bounds favorable rulings for previously authorized service interruptions from public plan-level margins. It does not infer whether care was restored.
 
-The [FDIC resolution-clock audit](docs/FDIC_RESOLUTION_CLOCK.md) shows why a terminal private-acquisition code does not establish an immediate private successor or voluntary depositor exit.
+The [FDIC resolution-clock audit](docs/FDIC_RESOLUTION_CLOCK.md) shows why a terminal private-acquisition code does not establish an immediate private successor or voluntary depositor exit. The [bid comparability audit](docs/FDIC_BID_COMPARABILITY.md) shows how the public discount ranking changes when displayed asset purchases and bid terms are screened separately; it does not reconstruct the FDIC cost test.
 
 The [historical succession forecast audit](docs/SUCCESSION_LABEL_TRANSPORT.md) separates transport across polities from transport across eras. The archival primogeniture label improves average held-out-polity scores, but alternative deposition codings reverse the forward comparison for 1600–1699. No default turnover rate is changed.
 

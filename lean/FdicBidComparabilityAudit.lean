@@ -1,0 +1,8 @@
+import FdicBidComparability
+
+#print axioms FdicBidComparability.always_lower
+#print axioms FdicBidComparability.can_be_lower
+#print axioms FdicBidComparability.can_tie
+#print axioms FdicBidComparability.endpoint_lower_implications
+#print axioms FdicBidComparability.comparator_reversal_threshold
+#print axioms FdicBidComparability.strict_lower_not_inferred_at_tie
