@@ -105,6 +105,8 @@ The [timely exit bridge assay](docs/EXIT_GUARANTOR_CLOCK.md) shows that the same
 
 The [SHED liquidity audit](docs/SHED_LIQUIDITY.md) links adults’ separate responses about hypothetical borrowing and help during actual bill trouble. The two measures have similar margins but contrast at the individual level; neither supplies paired-mover calibration.
 
+The [holding-deposit refund clock](docs/REFUND_CLOCK.md) separates compliant mailing from spendable cash at a fallback offer deadline, and tests when the difference removes the modeled discipline from exit. This is a statutory mechanism and synthetic boundary case, not an estimate of actual refund or move times.
+
 ### Household, income and labor boundaries
 The [wage-remedy recipient audit](docs/FLSA_RECIPIENT_OVERLAP.md) separates published back wages from distinct recipient reach. Conditional integer bounds expose how much the result depends on treating four reported categories as exhaustive; neither assumption is an identified enforcement parameter.
 The [SNAP audit-frame benchmark](docs/SNAP_QC_FRAME_DIRECTIONS.md) keeps payment accuracy and errors in negative actions separate. Their published year-to-year directions diverged in 25 of 53 jurisdictions; the comparison does not identify shared denominators or a regime effect.
