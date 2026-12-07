@@ -1,0 +1,8 @@
+import NycAhsDeadline
+
+#print axioms NycAhsDeadline.equal_rate_order_contradiction
+#print axioms NycAhsDeadline.master_count_cap
+#print axioms NycAhsDeadline.complete_case_gap
+#print axioms NycAhsDeadline.lower_attained
+#print axioms NycAhsDeadline.missing_half_split_reverses
+#print axioms NycAhsDeadline.numerator_monotone_in_missing_success
