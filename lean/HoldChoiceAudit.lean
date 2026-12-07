@@ -1,0 +1,9 @@
+import HoldChoice
+#print axioms HoldChoice.early_hold_advantage
+#print axioms HoldChoice.early_hold_beats_direct
+#print axioms HoldChoice.late_threshold_iff
+#print axioms HoldChoice.early_fallback_addition_nonnegative
+#print axioms HoldChoice.direct_substitution_preserves_exit_mass
+#print axioms HoldChoice.margin_equal_exit
+#print axioms HoldChoice.margin_clock_change
+#print axioms HoldChoice.delay_can_strengthen_discipline

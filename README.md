@@ -109,6 +109,8 @@ The [holding-deposit refund clock](docs/REFUND_CLOCK.md) separates compliant mai
 
 The [SHED two-wave panel audit](docs/SHED_PANEL.md) checks whether an earlier stated borrowing option identifies later reports of family or friend help. It compares prior and concurrent answers on the same routed cohort without treating either response as a relocation funding rate.
 
+The [endogenous holding-deposit choice assay](docs/HOLD_CHOICE.md) tests when bypassing an uncertain offer avoids a liquidity bottleneck and when delay still changes the extraction incentive. It is a synthetic mechanism test, not evidence on actual household moves.
+
 ### Household, income and labor boundaries
 The [wage-remedy recipient audit](docs/FLSA_RECIPIENT_OVERLAP.md) separates published back wages from distinct recipient reach. Conditional integer bounds expose how much the result depends on treating four reported categories as exhaustive; neither assumption is an identified enforcement parameter.
 The [SNAP audit-frame benchmark](docs/SNAP_QC_FRAME_DIRECTIONS.md) keeps payment accuracy and errors in negative actions separate. Their published year-to-year directions diverged in 25 of 53 jurisdictions; the comparison does not identify shared denominators or a regime effect.
