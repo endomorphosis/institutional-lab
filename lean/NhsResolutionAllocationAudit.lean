@@ -1,0 +1,8 @@
+import NhsResolutionAllocation
+
+#print axioms NhsResolutionAllocation.overlapSharp
+#print axioms NhsResolutionAllocation.exactDifference
+#print axioms NhsResolutionAllocation.splitCannotRaiseGuaranteed
+#print axioms NhsResolutionAllocation.splitPossibleUpper
+#print axioms NhsResolutionAllocation.splitPossibleAttained
+#print axioms NhsResolutionAllocation.strictUniformOrientation
