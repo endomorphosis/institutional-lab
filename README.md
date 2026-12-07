@@ -101,6 +101,8 @@ The [El Dorado comparison](docs/EL_DORADO_2021_RECALL_CVR.md) checks the same ba
 
 The [appeal-delivery clock assay](docs/APPEAL_DELIVERY_CLOCK.md) holds a favorable order fixed while varying whether actual service can arrive before an outside offer expires. In the matched model, quicker remedies can strengthen or weaken the incumbent’s incentive to restrain. No empirical rates or engine defaults change.
 
+The [timely exit bridge assay](docs/EXIT_GUARANTOR_CLOCK.md) shows that the same individual self-funding rates can support different incumbent choices when a first departure unlocks a second. This is a synthetic joint-liquidity boundary, not a new calibration.
+
 ### Household, income and labor boundaries
 The [wage-remedy recipient audit](docs/FLSA_RECIPIENT_OVERLAP.md) separates published back wages from distinct recipient reach. Conditional integer bounds expose how much the result depends on treating four reported categories as exhaustive; neither assumption is an identified enforcement parameter.
 The [SNAP audit-frame benchmark](docs/SNAP_QC_FRAME_DIRECTIONS.md) keeps payment accuracy and errors in negative actions separate. Their published year-to-year directions diverged in 25 of 53 jurisdictions; the comparison does not identify shared denominators or a regime effect.

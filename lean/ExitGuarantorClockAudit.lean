@@ -1,0 +1,8 @@
+import ExitGuarantorClock
+#print axioms ExitGuarantorClock.four_cells_feasible_iff
+#print axioms ExitGuarantorClock.marginals_and_mass
+#print axioms ExitGuarantorClock.extra_exit_is_bridge_cell
+#print axioms ExitGuarantorClock.extra_is_antitone
+#print axioms ExitGuarantorClock.margin_difference
+#print axioms ExitGuarantorClock.positive_loss_strengthens
+#print axioms ExitGuarantorClock.negative_loss_weakens
