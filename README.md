@@ -115,6 +115,7 @@ The [FedRAMP export reuse audit](docs/FEDRAMP_REUSE.md) separates record flags, 
 The [five-export follow-up](docs/FEDRAMP_REUSE_PANEL.md) separates clock-driven loss of recorded timestamp witnesses from changes in the register itself.
 The [NYC move-in deadline audit](docs/NYC_AHS_DEADLINE.md) separates a conditional ranking in reported complete cases from nonidentified rankings across all placements.
 The [CityFHEPS hold-payment clock](docs/CITYFHEPS_HOLD.md) separates a financeable hold, a signed lease, an actual move, and a collected refund.
+The [USPTO reopening clock](docs/PATENT_REOPEN_CLOCK.md) checks when a historical payment stops being a valid clock trigger.
 
 ### Household, income and labor boundaries
 The [wage-remedy recipient audit](docs/FLSA_RECIPIENT_OVERLAP.md) separates published back wages from distinct recipient reach. Conditional integer bounds expose how much the result depends on treating four reported categories as exhaustive; neither assumption is an identified enforcement parameter.

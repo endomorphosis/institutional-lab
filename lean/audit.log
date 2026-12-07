@@ -1774,3 +1774,10 @@
 'CityFhepsHold.extra_hold_failure_gap' depends on axioms: [propext, Quot.sound]
 'CityFhepsHold.full_recovery_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CityFhepsHold.late_gate_preserves_principal' depends on axioms: [propext]
+'PatentReopenClock.binding_iff' depends on axioms: [propext]
+'PatentReopenClock.stale_receipt_never_binds' depends on axioms: [propext]
+'PatentReopenClock.unconfirmed_requirements_never_bind' depends on axioms: [propext]
+'PatentReopenClock.reset_loses_bound_date' does not depend on any axioms
+'PatentReopenClock.missing_is_not_zero' depends on axioms: [propext]
+'PatentReopenClock.on_time_is_zero' depends on axioms: [propext, Quot.sound]
+'PatentReopenClock.historical_scored_ordinals' does not depend on any axioms

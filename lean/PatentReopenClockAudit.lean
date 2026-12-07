@@ -1,0 +1,9 @@
+import PatentReopenClock
+
+#print axioms PatentReopenClock.binding_iff
+#print axioms PatentReopenClock.stale_receipt_never_binds
+#print axioms PatentReopenClock.unconfirmed_requirements_never_bind
+#print axioms PatentReopenClock.reset_loses_bound_date
+#print axioms PatentReopenClock.missing_is_not_zero
+#print axioms PatentReopenClock.on_time_is_zero
+#print axioms PatentReopenClock.historical_scored_ordinals
