@@ -121,6 +121,7 @@ The [NHS transfer-fallback diagnostic](docs/NHS_TRANSFER_FALLBACK.md) separates 
 The [NHS transfer funnel](docs/NHS_TRANSFER_FUNNEL.md) separates requests, identified capacity and accepted offers; its headroom bounds are mechanical, not estimated intervention effects.
 The [NHS wait-band diagnostic](docs/NHS_RTT_AGE_BANDS.md) bounds a national pathway denominator without equating it with a local transfer-eligible patient cohort.
 The [NHS matched-coverage comparison](docs/NHS_RESOLUTION_ALLOCATION.md) separates guaranteed, possible and uniform-selection outcomes with take-up unobserved.
+The [exit-priority signal experiment](docs/EXIT_PRIORITY_SIGNAL.md) distinguishes equal classifier accuracy from equal extraction incentives and linked exits in the fixed admission fixture.
 
 ### Household, income and labor boundaries
 The [wage-remedy recipient audit](docs/FLSA_RECIPIENT_OVERLAP.md) separates published back wages from distinct recipient reach. Conditional integer bounds expose how much the result depends on treating four reported categories as exhaustive; neither assumption is an identified enforcement parameter.

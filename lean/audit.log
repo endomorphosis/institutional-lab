@@ -1810,3 +1810,9 @@
 'NhsResolutionAllocation.splitPossibleUpper' depends on axioms: [propext, Quot.sound]
 'NhsResolutionAllocation.splitPossibleAttained' depends on axioms: [propext, Quot.sound]
 'NhsResolutionAllocation.strictUniformOrientation' depends on axioms: [propext]
+'PrioritySignal.pooled_edge_independent_of_signal' depends on axioms: [propext, Quot.sound]
+'PrioritySignal.high_signal_never_strictly_extracts' depends on axioms: [propext, Quot.sound]
+'PrioritySignal.low_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrioritySignal.symmetric_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrioritySignal.selected_losses_below_pool' depends on axioms: [propext, Quot.sound]
+'PrioritySignal.equal_accuracy_can_reverse' does not depend on any axioms

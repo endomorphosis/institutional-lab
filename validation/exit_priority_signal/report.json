@@ -1,0 +1,2782 @@
+{
+  "schema": "institutional-lab/exit-priority-signal/v1",
+  "source": {
+    "path": "validation/joint_admission_policy/report.json",
+    "sha256": "3fa53cf36c7a7ef600731b03065acfb2ce7ee90bcabe25249c951190ecf5c43a",
+    "case": "expected_not_every_draw",
+    "gain": 5,
+    "losses": [
+      2,
+      10
+    ],
+    "prior": [
+      "1/2",
+      "1/2"
+    ]
+  },
+  "headline": {
+    "grid_rows": 45,
+    "strict_extraction_rows": 25,
+    "action_tie_rows": 3,
+    "distinct_optimal_exit_rate_rows": 1
+  },
+  "rows": [
+    {
+      "p": "0",
+      "q": "1",
+      "accuracy": "1/2",
+      "maps": [
+        {
+          "policy": [
+            0,
+            0
+          ],
+          "gain": "0",
+          "exit_rate": "0",
+          "linked_loss": "0",
+          "mean_loss_given_exit": null
+        },
+        {
+          "policy": [
+            0,
+            1
+          ],
+          "gain": "-1",
+          "exit_rate": "1",
+          "linked_loss": "6",
+          "mean_loss_given_exit": "6"
+        },
+        {
+          "policy": [
+            1,
+            0
+          ],
+          "gain": "0",
+          "exit_rate": "0",
+          "linked_loss": "0",
+          "mean_loss_given_exit": null
+        },
+        {
+          "policy": [
+            1,
+            1
+          ],
+          "gain": "-1",
+          "exit_rate": "1",
+          "linked_loss": "6",
+          "mean_loss_given_exit": "6"
+        }
+      ],
+      "canonical": [
+        0,
+        0
+      ],
+      "optimal_maps": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "exit_rate_range": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "p": "1/8",
+      "q": "7/8",
+      "accuracy": "1/2",
+      "maps": [
+        {
+          "policy": [
+            0,
+            0
+          ],
+          "gain": "0",
+          "exit_rate": "0",
+          "linked_loss": "0",
+          "mean_loss_given_exit": null
+        },
+        {
+          "policy": [
+            0,
+            1
+          ],
+          "gain": "-7/8",
+          "exit_rate": "7/8",
+          "linked_loss": "21/4",
+          "mean_loss_given_exit": "6"
+        },
+        {
+          "policy": [
+            1,
+            0
+          ],
+          "gain": "-1/8",
+          "exit_rate": "1/8",
+          "linked_loss": "3/4",
+          "mean_loss_given_exit": "6"
+        },
+        {
+          "policy": [
+            1,
+            1
+          ],
+          "gain": "-1",
+          "exit_rate": "1",
+          "linked_loss": "6",
+          "mean_loss_given_exit": "6"
+        }
+      ],
+      "canonical": [
+        0,
+        0
+      ],
+      "optimal_maps": [
+        [
+          0,
+          0
+        ]
+      ],
+      "exit_rate_range": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "p": "1/8",
+      "q": "1",
+      "accuracy": "9/16",
+      "maps": [
+        {
+          "policy": [
+            0,
+            0
+          ],
+          "gain": "0",
+          "exit_rate": "0",
+          "linked_loss": "0",
+          "mean_loss_given_exit": null
+        },
+        {
+          "policy": [
+            0,
+            1
+          ],
+          "gain": "-19/16",
+          "exit_rate": "15/16",
+          "linked_loss": "47/8",
+          "mean_loss_given_exit": "94/15"
+        },
+        {
+          "policy": [
+            1,
+            0
+          ],
+          "gain": "3/16",
+          "exit_rate": "1/16",
+          "linked_loss": "1/8",
+          "mean_loss_given_exit": "2"
+        },
+        {
+          "policy": [
+            1,
+            1
+          ],
+          "gain": "-1",
+          "exit_rate": "1",
+          "linked_loss": "6",
+          "mean_loss_given_exit": "6"
+        }
+      ],
+      "canonical": [
+        1,
+        0
+      ],
+      "optimal_maps": [
+        [
+          1,
+          0
+        ]
+      ],
+      "exit_rate_range": [
+        "1/16",
+        "1/16"
+      ]
+    },
+    {
+      "p": "1/4",
+      "q": "3/4",
+      "accuracy": "1/2",
+      "maps": [
+        {
+          "policy": [
+            0,
+            0
+          ],
+          "gain": "0",
+          "exit_rate": "0",
+          "linked_loss": "0",
+          "mean_loss_given_exit": null
+        },
+        {
+          "policy": [
+            0,
+            1
+          ],
+          "gain": "-3/4",
+          "exit_rate": "3/4",
+          "linked_loss": "9/2",
+          "mean_loss_given_exit": "6"
+        },
+        {
+          "policy": [
+            1,
+            0
+          ],
+          "gain": "-1/4",
+          "exit_rate": "1/4",
+          "linked_loss": "3/2",
+          "mean_loss_given_exit": "6"
+        },
+        {
+          "policy": [
+            1,
+            1
+          ],
+          "gain": "-1",
+          "exit_rate": "1",
+          "linked_loss": "6",
+          "mean_loss_given_exit": "6"
+        }
+      ],
+      "canonical": [
+        0,
+        0
+      ],
+      "optimal_maps": [
+        [
+          0,
+          0
+        ]
+      ],
+      "exit_rate_range": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "p": "1/4",
+      "q": "7/8",
+      "accuracy": "9/16",
+      "maps": [
+        {
+          "policy": [
+            0,
+            0
+          ],
+          "gain": "0",
+          "exit_rate": "0",
+          "linked_loss": "0",
+          "mean_loss_given_exit": null
+        },
+        {
+          "policy": [
+            0,
+            1
+          ],
+          "gain": "-17/16",
+          "exit_rate": "13/16",
+          "linked_loss": "41/8",
+          "mean_loss_given_exit": "82/13"
+        },
+        {
+          "policy": [
+            1,
+            0
+          ],
+          "gain": "1/16",
+          "exit_rate": "3/16",
+          "linked_loss": "7/8",
+          "mean_loss_given_exit": "14/3"
+        },
+        {
+          "policy": [
+            1,
+            1
+          ],
+          "gain": "-1",
+          "exit_rate": "1",
+          "linked_loss": "6",
+          "mean_loss_given_exit": "6"
+        }
+      ],
+      "canonical": [
+        1,
+        0
+      ],
+      "optimal_maps": [
+        [
+          1,
+          0
+        ]
+      ],
+      "exit_rate_range": [
+        "3/16",
+        "3/16"
+      ]
+    },
+    {
+      "p": "1/4",
+      "q": "1",
+      "accuracy": "5/8",
+      "maps": [
+        {
+          "policy": [
+            0,
+            0
+          ],
+          "gain": "0",
+          "exit_rate": "0",
+          "linked_loss": "0",
+          "mean_loss_given_exit": null
+        },
+        {
+          "policy": [
+            0,
+            1
+          ],
+          "gain": "-11/8",
+          "exit_rate": "7/8",
+          "linked_loss": "23/4",
+          "mean_loss_given_exit": "46/7"
+        },
+        {
+          "policy": [
+            1,
+            0
+          ],
+          "gain": "3/8",
+          "exit_rate": "1/8",
+          "linked_loss": "1/4",
+          "mean_loss_given_exit": "2"
+        },
+        {
+          "policy": [
+            1,
+            1
+          ],
+          "gain": "-1",
+          "exit_rate": "1",
+          "linked_loss": "6",
+          "mean_loss_given_exit": "6"
+        }
+      ],
+      "canonical": [
+        1,
+        0
+      ],
+      "optimal_maps": [
+        [
+          1,
+          0
+        ]
+      ],
+      "exit_rate_range": [
+        "1/8",
+        "1/8"
+      ]
+    },
+    {
+      "p": "3/8",
+      "q": "5/8",
+      "accuracy": "1/2",
+      "maps": [
+        {
+          "policy": [
+            0,
+            0
+          ],
+          "gain": "0",
+          "exit_rate": "0",
+          "linked_loss": "0",
+          "mean_loss_given_exit": null
+        },
+        {
+          "policy": [
+            0,
+            1
+          ],
+          "gain": "-5/8",
+          "exit_rate": "5/8",
+          "linked_loss": "15/4",
+          "mean_loss_given_exit": "6"
+        },
+        {
+          "policy": [
+            1,
+            0
+          ],
+          "gain": "-3/8",
+          "exit_rate": "3/8",
+          "linked_loss": "9/4",
+          "mean_loss_given_exit": "6"
+        },
+        {
+          "policy": [
+            1,
+            1
+          ],
+          "gain": "-1",
+          "exit_rate": "1",
+          "linked_loss": "6",
+          "mean_loss_given_exit": "6"
+        }
+      ],
+      "canonical": [
+        0,
+        0
+      ],
+      "optimal_maps": [
+        [
+          0,
+          0
+        ]
+      ],
+      "exit_rate_range": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "p": "3/8",
+      "q": "3/4",
+      "accuracy": "9/16",
+      "maps": [
+        {
+          "policy": [
+            0,
+            0
+          ],
+          "gain": "0",
+          "exit_rate": "0",
+          "linked_loss": "0",
+          "mean_loss_given_exit": null
+        },
+        {
+          "policy": [
+            0,
+            1
+          ],
+          "gain": "-15/16",
+          "exit_rate": "11/16",
+          "linked_loss": "35/8",
+          "mean_loss_given_exit": "70/11"
+        },
+        {
+          "policy": [
+            1,
+            0
+          ],
+          "gain": "-1/16",
+          "exit_rate": "5/16",
+          "linked_loss": "13/8",
+          "mean_loss_given_exit": "26/5"
+        },
+        {
+          "policy": [
+            1,
+            1
+          ],
+          "gain": "-1",
+          "exit_rate": "1",
+          "linked_loss": "6",
+          "mean_loss_given_exit": "6"
+        }
+      ],
+      "canonical": [
+        0,
+        0
+      ],
+      "optimal_maps": [
+        [
+          0,
+          0
+        ]
+      ],
+      "exit_rate_range": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "p": "3/8",
+      "q": "7/8",
+      "accuracy": "5/8",
+      "maps": [
+        {
+          "policy": [
+            0,
+            0
+          ],
+          "gain": "0",
+          "exit_rate": "0",
+          "linked_loss": "0",
+          "mean_loss_given_exit": null
+        },
+        {
+          "policy": [
+            0,
+            1
+          ],
+          "gain": "-5/4",
+          "exit_rate": "3/4",
+          "linked_loss": "5",
+          "mean_loss_given_exit": "20/3"
+        },
+        {
+          "policy": [
+            1,
+            0
+          ],
+          "gain": "1/4",
+          "exit_rate": "1/4",
+          "linked_loss": "1",
+          "mean_loss_given_exit": "4"
+        },
+        {
+          "policy": [
+            1,
+            1
+          ],
+          "gain": "-1",
+          "exit_rate": "1",
+          "linked_loss": "6",
+          "mean_loss_given_exit": "6"
+        }
+      ],
+      "canonical": [
+        1,
+        0
+      ],
+      "optimal_maps": [
+        [
+          1,
+          0
+        ]
+      ],
+      "exit_rate_range": [
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "p": "3/8",
+      "q": "1",
+      "accuracy": "11/16",
+      "maps": [
+        {
+          "policy": [
+            0,
+            0
+          ],
+          "gain": "0",
+          "exit_rate": "0",
+          "linked_loss": "0",
+          "mean_loss_given_exit": null
+        },
+        {
+          "policy": [
+            0,
+            1
+          ],
+          "gain": "-25/16",
+          "exit_rate": "13/16",
+          "linked_loss": "45/8",
+          "mean_loss_given_exit": "90/13"
+        },
+        {
+          "policy": [
+            1,
+            0
+          ],
+          "gain": "9/16",
+          "exit_rate": "3/16",
+          "linked_loss": "3/8",
+          "mean_loss_given_exit": "2"
+        },
+        {
+          "policy": [
+            1,
+            1
+          ],
+          "gain": "-1",
+          "exit_rate": "1",
+          "linked_loss": "6",
+          "mean_loss_given_exit": "6"
+        }
+      ],
+      "canonical": [
+        1,
+        0
+      ],
+      "optimal_maps": [
+        [
+          1,
+          0
+        ]
+      ],
+      "exit_rate_range": [
+        "3/16",
+        "3/16"
+      ]
+    },
+    {
+      "p": "1/2",
+      "q": "1/2",
+      "accuracy": "1/2",
+      "maps": [
+        {
+          "policy": [
+            0,
+            0
+          ],
+          "gain": "0",
+          "exit_rate": "0",
+          "linked_loss": "0",
+          "mean_loss_given_exit": null
+        },
+        {
+          "policy": [
+            0,
+            1
+          ],
+          "gain": "-1/2",
+          "exit_rate": "1/2",
+          "linked_loss": "3",
+          "mean_loss_given_exit": "6"
+        },
+        {
+          "policy": [
+            1,
+            0
+          ],
+          "gain": "-1/2",
+          "exit_rate": "1/2",
+          "linked_loss": "3",
+          "mean_loss_given_exit": "6"
+        },
+        {
+          "policy": [
+            1,
+            1
+          ],
+          "gain": "-1",
+          "exit_rate": "1",
+          "linked_loss": "6",
+          "mean_loss_given_exit": "6"
+        }
+      ],
+      "canonical": [
+        0,
+        0
+      ],
+      "optimal_maps": [
+        [
+          0,
+          0
+        ]
+      ],
+      "exit_rate_range": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "p": "1/2",
+      "q": "5/8",
+      "accuracy": "9/16",
+      "maps": [
+        {
+          "policy": [
+            0,
+            0
+          ],
+          "gain": "0",
+          "exit_rate": "0",
+          "linked_loss": "0",
+          "mean_loss_given_exit": null
+        },
+        {
+          "policy": [
+            0,
+            1
+          ],
+          "gain": "-13/16",
+          "exit_rate": "9/16",
+          "linked_loss": "29/8",
+          "mean_loss_given_exit": "58/9"
+        },
+        {
+          "policy": [
+            1,
+            0
+          ],
+          "gain": "-3/16",
+          "exit_rate": "7/16",
+          "linked_loss": "19/8",
+          "mean_loss_given_exit": "38/7"
+        },
+        {
+          "policy": [
+            1,
+            1
+          ],
+          "gain": "-1",
+          "exit_rate": "1",
+          "linked_loss": "6",
+          "mean_loss_given_exit": "6"
+        }
+      ],
+      "canonical": [
+        0,
+        0
+      ],
+      "optimal_maps": [
+        [
+          0,
+          0
+        ]
+      ],
+      "exit_rate_range": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "p": "1/2",
+      "q": "3/4",
+      "accuracy": "5/8",
+      "maps": [
+        {
+          "policy": [
+            0,
+            0
+          ],
+          "gain": "0",
+          "exit_rate": "0",
+          "linked_loss": "0",
+          "mean_loss_given_exit": null
+        },
+        {
+          "policy": [
+            0,
+            1
+          ],
+          "gain": "-9/8",
+          "exit_rate": "5/8",
+          "linked_loss": "17/4",
+          "mean_loss_given_exit": "34/5"
+        },
+        {
+          "policy": [
+            1,
+            0
+          ],
+          "gain": "1/8",
+          "exit_rate": "3/8",
+          "linked_loss": "7/4",
+          "mean_loss_given_exit": "14/3"
+        },
+        {
+          "policy": [
+            1,
+            1
+          ],
+          "gain": "-1",
+          "exit_rate": "1",
+          "linked_loss": "6",
+          "mean_loss_given_exit": "6"
+        }
+      ],
+      "canonical": [
+        1,
+        0
+      ],
+      "optimal_maps": [
+        [
+          1,
+          0
+        ]
+      ],
+      "exit_rate_range": [
+        "3/8",
+        "3/8"
+      ]
+    },
+    {
+      "p": "1/2",
+      "q": "7/8",
+      "accuracy": "11/16",
+      "maps": [
+        {
+          "policy": [
+            0,
+            0
+          ],
+          "gain": "0",
+          "exit_rate": "0",
+          "linked_loss": "0",
+          "mean_loss_given_exit": null
+        },
+        {
+          "policy": [
+            0,
+            1
+          ],
+          "gain": "-23/16",
+          "exit_rate": "11/16",
+          "linked_loss": "39/8",
+          "mean_loss_given_exit": "78/11"
+        },
+        {
+          "policy": [
+            1,
+            0
+          ],
+          "gain": "7/16",
+          "exit_rate": "5/16",
+          "linked_loss": "9/8",
+          "mean_loss_given_exit": "18/5"
+        },
+        {
+          "policy": [
+            1,
+            1
+          ],
+          "gain": "-1",
+          "exit_rate": "1",
+          "linked_loss": "6",
+          "mean_loss_given_exit": "6"
+        }
+      ],
+      "canonical": [
+        1,
+        0
+      ],
+      "optimal_maps": [
+        [
+          1,
+          0
+        ]
+      ],
+      "exit_rate_range": [
+        "5/16",
+        "5/16"
+      ]
+    },
+    {
+      "p": "1/2",
+      "q": "1",
+      "accuracy": "3/4",
+      "maps": [
+        {
+          "policy": [
+            0,
+            0
+          ],
+          "gain": "0",
+          "exit_rate": "0",
+          "linked_loss": "0",
+          "mean_loss_given_exit": null
+        },
+        {
+          "policy": [
+            0,
+            1
+          ],
+          "gain": "-7/4",
+          "exit_rate": "3/4",
+          "linked_loss": "11/2",
+          "mean_loss_given_exit": "22/3"
+        },
+        {
+          "policy": [
+            1,
+            0
+          ],
+          "gain": "3/4",
+          "exit_rate": "1/4",
+          "linked_loss": "1/2",
+          "mean_loss_given_exit": "2"
+        },
+        {
+          "policy": [
+            1,
+            1
+          ],
+          "gain": "-1",
+          "exit_rate": "1",
+          "linked_loss": "6",
+          "mean_loss_given_exit": "6"
+        }
+      ],
+      "canonical": [
+        1,
+        0
+      ],
+      "optimal_maps": [
+        [
+          1,
+          0
+        ]
+      ],
+      "exit_rate_range": [
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "p": "5/8",
+      "q": "3/8",
+      "accuracy": "1/2",
+      "maps": [
+        {
+          "policy": [
+            0,
+            0
+          ],
+          "gain": "0",
+          "exit_rate": "0",
+          "linked_loss": "0",
+          "mean_loss_given_exit": null
+        },
+        {
+          "policy": [
+            0,
+            1
+          ],
+          "gain": "-3/8",
+          "exit_rate": "3/8",
+          "linked_loss": "9/4",
+          "mean_loss_given_exit": "6"
+        },
+        {
+          "policy": [
+            1,
+            0
+          ],
+          "gain": "-5/8",
+          "exit_rate": "5/8",
+          "linked_loss": "15/4",
+          "mean_loss_given_exit": "6"
+        },
+        {
+          "policy": [
+            1,
+            1
+          ],
+          "gain": "-1",
+          "exit_rate": "1",
+          "linked_loss": "6",
+          "mean_loss_given_exit": "6"
+        }
+      ],
+      "canonical": [
+        0,
+        0
+      ],
+      "optimal_maps": [
+        [
+          0,
+          0
+        ]
+      ],
+      "exit_rate_range": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "p": "5/8",
+      "q": "1/2",
+      "accuracy": "9/16",
+      "maps": [
+        {
+          "policy": [
+            0,
+            0
+          ],
+          "gain": "0",
+          "exit_rate": "0",
+          "linked_loss": "0",
+          "mean_loss_given_exit": null
+        },
+        {
+          "policy": [
+            0,
+            1
+          ],
+          "gain": "-11/16",
+          "exit_rate": "7/16",
+          "linked_loss": "23/8",
+          "mean_loss_given_exit": "46/7"
+        },
+        {
+          "policy": [
+            1,
+            0
+          ],
+          "gain": "-5/16",
+          "exit_rate": "9/16",
+          "linked_loss": "25/8",
+          "mean_loss_given_exit": "50/9"
+        },
+        {
+          "policy": [
+            1,
+            1
+          ],
+          "gain": "-1",
+          "exit_rate": "1",
+          "linked_loss": "6",
+          "mean_loss_given_exit": "6"
+        }
+      ],
+      "canonical": [
+        0,
+        0
+      ],
+      "optimal_maps": [
+        [
+          0,
+          0
+        ]
+      ],
+      "exit_rate_range": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "p": "5/8",
+      "q": "5/8",
+      "accuracy": "5/8",
+      "maps": [
+        {
+          "policy": [
+            0,
+            0
+          ],
+          "gain": "0",
+          "exit_rate": "0",
+          "linked_loss": "0",
+          "mean_loss_given_exit": null
+        },
+        {
+          "policy": [
+            0,
+            1
+          ],
+          "gain": "-1",
+          "exit_rate": "1/2",
+          "linked_loss": "7/2",
+          "mean_loss_given_exit": "7"
+        },
+        {
+          "policy": [
+            1,
+            0
+          ],
+          "gain": "0",
+          "exit_rate": "1/2",
+          "linked_loss": "5/2",
+          "mean_loss_given_exit": "5"
+        },
+        {
+          "policy": [
+            1,
+            1
+          ],
+          "gain": "-1",
+          "exit_rate": "1",
+          "linked_loss": "6",
+          "mean_loss_given_exit": "6"
+        }
+      ],
+      "canonical": [
+        0,
+        0
+      ],
+      "optimal_maps": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "exit_rate_range": [
+        "0",
+        "1/2"
+      ]
+    },
+    {
+      "p": "5/8",
+      "q": "3/4",
+      "accuracy": "11/16",
+      "maps": [
+        {
+          "policy": [
+            0,
+            0
+          ],
+          "gain": "0",
+          "exit_rate": "0",
+          "linked_loss": "0",
+          "mean_loss_given_exit": null
+        },
+        {
+          "policy": [
+            0,
+            1
+          ],
+          "gain": "-21/16",
+          "exit_rate": "9/16",
+          "linked_loss": "33/8",
+          "mean_loss_given_exit": "22/3"
+        },
+        {
+          "policy": [
+            1,
+            0
+          ],
+          "gain": "5/16",
+          "exit_rate": "7/16",
+          "linked_loss": "15/8",
+          "mean_loss_given_exit": "30/7"
+        },
+        {
+          "policy": [
+            1,
+            1
+          ],
+          "gain": "-1",
+          "exit_rate": "1",
+          "linked_loss": "6",
+          "mean_loss_given_exit": "6"
+        }
+      ],
+      "canonical": [
+        1,
+        0
+      ],
+      "optimal_maps": [
+        [
+          1,
+          0
+        ]
+      ],
+      "exit_rate_range": [
+        "7/16",
+        "7/16"
+      ]
+    },
+    {
+      "p": "5/8",
+      "q": "7/8",
+      "accuracy": "3/4",
+      "maps": [
+        {
+          "policy": [
+            0,
+            0
+          ],
+          "gain": "0",
+          "exit_rate": "0",
+          "linked_loss": "0",
+          "mean_loss_given_exit": null
+        },
+        {
+          "policy": [
+            0,
+            1
+          ],
+          "gain": "-13/8",
+          "exit_rate": "5/8",
+          "linked_loss": "19/4",
+          "mean_loss_given_exit": "38/5"
+        },
+        {
+          "policy": [
+            1,
+            0
+          ],
+          "gain": "5/8",
+          "exit_rate": "3/8",
+          "linked_loss": "5/4",
+          "mean_loss_given_exit": "10/3"
+        },
+        {
+          "policy": [
+            1,
+            1
+          ],
+          "gain": "-1",
+          "exit_rate": "1",
+          "linked_loss": "6",
+          "mean_loss_given_exit": "6"
+        }
+      ],
+      "canonical": [
+        1,
+        0
+      ],
+      "optimal_maps": [
+        [
+          1,
+          0
+        ]
+      ],
+      "exit_rate_range": [
+        "3/8",
+        "3/8"
+      ]
+    },
+    {
+      "p": "5/8",
+      "q": "1",
+      "accuracy": "13/16",
+      "maps": [
+        {
+          "policy": [
+            0,
+            0
+          ],
+          "gain": "0",
+          "exit_rate": "0",
+          "linked_loss": "0",
+          "mean_loss_given_exit": null
+        },
+        {
+          "policy": [
+            0,
+            1
+          ],
+          "gain": "-31/16",
+          "exit_rate": "11/16",
+          "linked_loss": "43/8",
+          "mean_loss_given_exit": "86/11"
+        },
+        {
+          "policy": [
+            1,
+            0
+          ],
+          "gain": "15/16",
+          "exit_rate": "5/16",
+          "linked_loss": "5/8",
+          "mean_loss_given_exit": "2"
+        },
+        {
+          "policy": [
+            1,
+            1
+          ],
+          "gain": "-1",
+          "exit_rate": "1",
+          "linked_loss": "6",
+          "mean_loss_given_exit": "6"
+        }
+      ],
+      "canonical": [
+        1,
+        0
+      ],
+      "optimal_maps": [
+        [
+          1,
+          0
+        ]
+      ],
+      "exit_rate_range": [
+        "5/16",
+        "5/16"
+      ]
+    },
+    {
+      "p": "3/4",
+      "q": "1/4",
+      "accuracy": "1/2",
+      "maps": [
+        {
+          "policy": [
+            0,
+            0
+          ],
+          "gain": "0",
+          "exit_rate": "0",
+          "linked_loss": "0",
+          "mean_loss_given_exit": null
+        },
+        {
+          "policy": [
+            0,
+            1
+          ],
+          "gain": "-1/4",
+          "exit_rate": "1/4",
+          "linked_loss": "3/2",
+          "mean_loss_given_exit": "6"
+        },
+        {
+          "policy": [
+            1,
+            0
+          ],
+          "gain": "-3/4",
+          "exit_rate": "3/4",
+          "linked_loss": "9/2",
+          "mean_loss_given_exit": "6"
+        },
+        {
+          "policy": [
+            1,
+            1
+          ],
+          "gain": "-1",
+          "exit_rate": "1",
+          "linked_loss": "6",
+          "mean_loss_given_exit": "6"
+        }
+      ],
+      "canonical": [
+        0,
+        0
+      ],
+      "optimal_maps": [
+        [
+          0,
+          0
+        ]
+      ],
+      "exit_rate_range": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "p": "3/4",
+      "q": "3/8",
+      "accuracy": "9/16",
+      "maps": [
+        {
+          "policy": [
+            0,
+            0
+          ],
+          "gain": "0",
+          "exit_rate": "0",
+          "linked_loss": "0",
+          "mean_loss_given_exit": null
+        },
+        {
+          "policy": [
+            0,
+            1
+          ],
+          "gain": "-9/16",
+          "exit_rate": "5/16",
+          "linked_loss": "17/8",
+          "mean_loss_given_exit": "34/5"
+        },
+        {
+          "policy": [
+            1,
+            0
+          ],
+          "gain": "-7/16",
+          "exit_rate": "11/16",
+          "linked_loss": "31/8",
+          "mean_loss_given_exit": "62/11"
+        },
+        {
+          "policy": [
+            1,
+            1
+          ],
+          "gain": "-1",
+          "exit_rate": "1",
+          "linked_loss": "6",
+          "mean_loss_given_exit": "6"
+        }
+      ],
+      "canonical": [
+        0,
+        0
+      ],
+      "optimal_maps": [
+        [
+          0,
+          0
+        ]
+      ],
+      "exit_rate_range": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "p": "3/4",
+      "q": "1/2",
+      "accuracy": "5/8",
+      "maps": [
+        {
+          "policy": [
+            0,
+            0
+          ],
+          "gain": "0",
+          "exit_rate": "0",
+          "linked_loss": "0",
+          "mean_loss_given_exit": null
+        },
+        {
+          "policy": [
+            0,
+            1
+          ],
+          "gain": "-7/8",
+          "exit_rate": "3/8",
+          "linked_loss": "11/4",
+          "mean_loss_given_exit": "22/3"
+        },
+        {
+          "policy": [
+            1,
+            0
+          ],
+          "gain": "-1/8",
+          "exit_rate": "5/8",
+          "linked_loss": "13/4",
+          "mean_loss_given_exit": "26/5"
+        },
+        {
+          "policy": [
+            1,
+            1
+          ],
+          "gain": "-1",
+          "exit_rate": "1",
+          "linked_loss": "6",
+          "mean_loss_given_exit": "6"
+        }
+      ],
+      "canonical": [
+        0,
+        0
+      ],
+      "optimal_maps": [
+        [
+          0,
+          0
+        ]
+      ],
+      "exit_rate_range": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "p": "3/4",
+      "q": "5/8",
+      "accuracy": "11/16",
+      "maps": [
+        {
+          "policy": [
+            0,
+            0
+          ],
+          "gain": "0",
+          "exit_rate": "0",
+          "linked_loss": "0",
+          "mean_loss_given_exit": null
+        },
+        {
+          "policy": [
+            0,
+            1
+          ],
+          "gain": "-19/16",
+          "exit_rate": "7/16",
+          "linked_loss": "27/8",
+          "mean_loss_given_exit": "54/7"
+        },
+        {
+          "policy": [
+            1,
+            0
+          ],
+          "gain": "3/16",
+          "exit_rate": "9/16",
+          "linked_loss": "21/8",
+          "mean_loss_given_exit": "14/3"
+        },
+        {
+          "policy": [
+            1,
+            1
+          ],
+          "gain": "-1",
+          "exit_rate": "1",
+          "linked_loss": "6",
+          "mean_loss_given_exit": "6"
+        }
+      ],
+      "canonical": [
+        1,
+        0
+      ],
+      "optimal_maps": [
+        [
+          1,
+          0
+        ]
+      ],
+      "exit_rate_range": [
+        "9/16",
+        "9/16"
+      ]
+    },
+    {
+      "p": "3/4",
+      "q": "3/4",
+      "accuracy": "3/4",
+      "maps": [
+        {
+          "policy": [
+            0,
+            0
+          ],
+          "gain": "0",
+          "exit_rate": "0",
+          "linked_loss": "0",
+          "mean_loss_given_exit": null
+        },
+        {
+          "policy": [
+            0,
+            1
+          ],
+          "gain": "-3/2",
+          "exit_rate": "1/2",
+          "linked_loss": "4",
+          "mean_loss_given_exit": "8"
+        },
+        {
+          "policy": [
+            1,
+            0
+          ],
+          "gain": "1/2",
+          "exit_rate": "1/2",
+          "linked_loss": "2",
+          "mean_loss_given_exit": "4"
+        },
+        {
+          "policy": [
+            1,
+            1
+          ],
+          "gain": "-1",
+          "exit_rate": "1",
+          "linked_loss": "6",
+          "mean_loss_given_exit": "6"
+        }
+      ],
+      "canonical": [
+        1,
+        0
+      ],
+      "optimal_maps": [
+        [
+          1,
+          0
+        ]
+      ],
+      "exit_rate_range": [
+        "1/2",
+        "1/2"
+      ]
+    },
+    {
+      "p": "3/4",
+      "q": "7/8",
+      "accuracy": "13/16",
+      "maps": [
+        {
+          "policy": [
+            0,
+            0
+          ],
+          "gain": "0",
+          "exit_rate": "0",
+          "linked_loss": "0",
+          "mean_loss_given_exit": null
+        },
+        {
+          "policy": [
+            0,
+            1
+          ],
+          "gain": "-29/16",
+          "exit_rate": "9/16",
+          "linked_loss": "37/8",
+          "mean_loss_given_exit": "74/9"
+        },
+        {
+          "policy": [
+            1,
+            0
+          ],
+          "gain": "13/16",
+          "exit_rate": "7/16",
+          "linked_loss": "11/8",
+          "mean_loss_given_exit": "22/7"
+        },
+        {
+          "policy": [
+            1,
+            1
+          ],
+          "gain": "-1",
+          "exit_rate": "1",
+          "linked_loss": "6",
+          "mean_loss_given_exit": "6"
+        }
+      ],
+      "canonical": [
+        1,
+        0
+      ],
+      "optimal_maps": [
+        [
+          1,
+          0
+        ]
+      ],
+      "exit_rate_range": [
+        "7/16",
+        "7/16"
+      ]
+    },
+    {
+      "p": "3/4",
+      "q": "1",
+      "accuracy": "7/8",
+      "maps": [
+        {
+          "policy": [
+            0,
+            0
+          ],
+          "gain": "0",
+          "exit_rate": "0",
+          "linked_loss": "0",
+          "mean_loss_given_exit": null
+        },
+        {
+          "policy": [
+            0,
+            1
+          ],
+          "gain": "-17/8",
+          "exit_rate": "5/8",
+          "linked_loss": "21/4",
+          "mean_loss_given_exit": "42/5"
+        },
+        {
+          "policy": [
+            1,
+            0
+          ],
+          "gain": "9/8",
+          "exit_rate": "3/8",
+          "linked_loss": "3/4",
+          "mean_loss_given_exit": "2"
+        },
+        {
+          "policy": [
+            1,
+            1
+          ],
+          "gain": "-1",
+          "exit_rate": "1",
+          "linked_loss": "6",
+          "mean_loss_given_exit": "6"
+        }
+      ],
+      "canonical": [
+        1,
+        0
+      ],
+      "optimal_maps": [
+        [
+          1,
+          0
+        ]
+      ],
+      "exit_rate_range": [
+        "3/8",
+        "3/8"
+      ]
+    },
+    {
+      "p": "7/8",
+      "q": "1/8",
+      "accuracy": "1/2",
+      "maps": [
+        {
+          "policy": [
+            0,
+            0
+          ],
+          "gain": "0",
+          "exit_rate": "0",
+          "linked_loss": "0",
+          "mean_loss_given_exit": null
+        },
+        {
+          "policy": [
+            0,
+            1
+          ],
+          "gain": "-1/8",
+          "exit_rate": "1/8",
+          "linked_loss": "3/4",
+          "mean_loss_given_exit": "6"
+        },
+        {
+          "policy": [
+            1,
+            0
+          ],
+          "gain": "-7/8",
+          "exit_rate": "7/8",
+          "linked_loss": "21/4",
+          "mean_loss_given_exit": "6"
+        },
+        {
+          "policy": [
+            1,
+            1
+          ],
+          "gain": "-1",
+          "exit_rate": "1",
+          "linked_loss": "6",
+          "mean_loss_given_exit": "6"
+        }
+      ],
+      "canonical": [
+        0,
+        0
+      ],
+      "optimal_maps": [
+        [
+          0,
+          0
+        ]
+      ],
+      "exit_rate_range": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "p": "7/8",
+      "q": "1/4",
+      "accuracy": "9/16",
+      "maps": [
+        {
+          "policy": [
+            0,
+            0
+          ],
+          "gain": "0",
+          "exit_rate": "0",
+          "linked_loss": "0",
+          "mean_loss_given_exit": null
+        },
+        {
+          "policy": [
+            0,
+            1
+          ],
+          "gain": "-7/16",
+          "exit_rate": "3/16",
+          "linked_loss": "11/8",
+          "mean_loss_given_exit": "22/3"
+        },
+        {
+          "policy": [
+            1,
+            0
+          ],
+          "gain": "-9/16",
+          "exit_rate": "13/16",
+          "linked_loss": "37/8",
+          "mean_loss_given_exit": "74/13"
+        },
+        {
+          "policy": [
+            1,
+            1
+          ],
+          "gain": "-1",
+          "exit_rate": "1",
+          "linked_loss": "6",
+          "mean_loss_given_exit": "6"
+        }
+      ],
+      "canonical": [
+        0,
+        0
+      ],
+      "optimal_maps": [
+        [
+          0,
+          0
+        ]
+      ],
+      "exit_rate_range": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "p": "7/8",
+      "q": "3/8",
+      "accuracy": "5/8",
+      "maps": [
+        {
+          "policy": [
+            0,
+            0
+          ],
+          "gain": "0",
+          "exit_rate": "0",
+          "linked_loss": "0",
+          "mean_loss_given_exit": null
+        },
+        {
+          "policy": [
+            0,
+            1
+          ],
+          "gain": "-3/4",
+          "exit_rate": "1/4",
+          "linked_loss": "2",
+          "mean_loss_given_exit": "8"
+        },
+        {
+          "policy": [
+            1,
+            0
+          ],
+          "gain": "-1/4",
+          "exit_rate": "3/4",
+          "linked_loss": "4",
+          "mean_loss_given_exit": "16/3"
+        },
+        {
+          "policy": [
+            1,
+            1
+          ],
+          "gain": "-1",
+          "exit_rate": "1",
+          "linked_loss": "6",
+          "mean_loss_given_exit": "6"
+        }
+      ],
+      "canonical": [
+        0,
+        0
+      ],
+      "optimal_maps": [
+        [
+          0,
+          0
+        ]
+      ],
+      "exit_rate_range": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "p": "7/8",
+      "q": "1/2",
+      "accuracy": "11/16",
+      "maps": [
+        {
+          "policy": [
+            0,
+            0
+          ],
+          "gain": "0",
+          "exit_rate": "0",
+          "linked_loss": "0",
+          "mean_loss_given_exit": null
+        },
+        {
+          "policy": [
+            0,
+            1
+          ],
+          "gain": "-17/16",
+          "exit_rate": "5/16",
+          "linked_loss": "21/8",
+          "mean_loss_given_exit": "42/5"
+        },
+        {
+          "policy": [
+            1,
+            0
+          ],
+          "gain": "1/16",
+          "exit_rate": "11/16",
+          "linked_loss": "27/8",
+          "mean_loss_given_exit": "54/11"
+        },
+        {
+          "policy": [
+            1,
+            1
+          ],
+          "gain": "-1",
+          "exit_rate": "1",
+          "linked_loss": "6",
+          "mean_loss_given_exit": "6"
+        }
+      ],
+      "canonical": [
+        1,
+        0
+      ],
+      "optimal_maps": [
+        [
+          1,
+          0
+        ]
+      ],
+      "exit_rate_range": [
+        "11/16",
+        "11/16"
+      ]
+    },
+    {
+      "p": "7/8",
+      "q": "5/8",
+      "accuracy": "3/4",
+      "maps": [
+        {
+          "policy": [
+            0,
+            0
+          ],
+          "gain": "0",
+          "exit_rate": "0",
+          "linked_loss": "0",
+          "mean_loss_given_exit": null
+        },
+        {
+          "policy": [
+            0,
+            1
+          ],
+          "gain": "-11/8",
+          "exit_rate": "3/8",
+          "linked_loss": "13/4",
+          "mean_loss_given_exit": "26/3"
+        },
+        {
+          "policy": [
+            1,
+            0
+          ],
+          "gain": "3/8",
+          "exit_rate": "5/8",
+          "linked_loss": "11/4",
+          "mean_loss_given_exit": "22/5"
+        },
+        {
+          "policy": [
+            1,
+            1
+          ],
+          "gain": "-1",
+          "exit_rate": "1",
+          "linked_loss": "6",
+          "mean_loss_given_exit": "6"
+        }
+      ],
+      "canonical": [
+        1,
+        0
+      ],
+      "optimal_maps": [
+        [
+          1,
+          0
+        ]
+      ],
+      "exit_rate_range": [
+        "5/8",
+        "5/8"
+      ]
+    },
+    {
+      "p": "7/8",
+      "q": "3/4",
+      "accuracy": "13/16",
+      "maps": [
+        {
+          "policy": [
+            0,
+            0
+          ],
+          "gain": "0",
+          "exit_rate": "0",
+          "linked_loss": "0",
+          "mean_loss_given_exit": null
+        },
+        {
+          "policy": [
+            0,
+            1
+          ],
+          "gain": "-27/16",
+          "exit_rate": "7/16",
+          "linked_loss": "31/8",
+          "mean_loss_given_exit": "62/7"
+        },
+        {
+          "policy": [
+            1,
+            0
+          ],
+          "gain": "11/16",
+          "exit_rate": "9/16",
+          "linked_loss": "17/8",
+          "mean_loss_given_exit": "34/9"
+        },
+        {
+          "policy": [
+            1,
+            1
+          ],
+          "gain": "-1",
+          "exit_rate": "1",
+          "linked_loss": "6",
+          "mean_loss_given_exit": "6"
+        }
+      ],
+      "canonical": [
+        1,
+        0
+      ],
+      "optimal_maps": [
+        [
+          1,
+          0
+        ]
+      ],
+      "exit_rate_range": [
+        "9/16",
+        "9/16"
+      ]
+    },
+    {
+      "p": "7/8",
+      "q": "7/8",
+      "accuracy": "7/8",
+      "maps": [
+        {
+          "policy": [
+            0,
+            0
+          ],
+          "gain": "0",
+          "exit_rate": "0",
+          "linked_loss": "0",
+          "mean_loss_given_exit": null
+        },
+        {
+          "policy": [
+            0,
+            1
+          ],
+          "gain": "-2",
+          "exit_rate": "1/2",
+          "linked_loss": "9/2",
+          "mean_loss_given_exit": "9"
+        },
+        {
+          "policy": [
+            1,
+            0
+          ],
+          "gain": "1",
+          "exit_rate": "1/2",
+          "linked_loss": "3/2",
+          "mean_loss_given_exit": "3"
+        },
+        {
+          "policy": [
+            1,
+            1
+          ],
+          "gain": "-1",
+          "exit_rate": "1",
+          "linked_loss": "6",
+          "mean_loss_given_exit": "6"
+        }
+      ],
+      "canonical": [
+        1,
+        0
+      ],
+      "optimal_maps": [
+        [
+          1,
+          0
+        ]
+      ],
+      "exit_rate_range": [
+        "1/2",
+        "1/2"
+      ]
+    },
+    {
+      "p": "7/8",
+      "q": "1",
+      "accuracy": "15/16",
+      "maps": [
+        {
+          "policy": [
+            0,
+            0
+          ],
+          "gain": "0",
+          "exit_rate": "0",
+          "linked_loss": "0",
+          "mean_loss_given_exit": null
+        },
+        {
+          "policy": [
+            0,
+            1
+          ],
+          "gain": "-37/16",
+          "exit_rate": "9/16",
+          "linked_loss": "41/8",
+          "mean_loss_given_exit": "82/9"
+        },
+        {
+          "policy": [
+            1,
+            0
+          ],
+          "gain": "21/16",
+          "exit_rate": "7/16",
+          "linked_loss": "7/8",
+          "mean_loss_given_exit": "2"
+        },
+        {
+          "policy": [
+            1,
+            1
+          ],
+          "gain": "-1",
+          "exit_rate": "1",
+          "linked_loss": "6",
+          "mean_loss_given_exit": "6"
+        }
+      ],
+      "canonical": [
+        1,
+        0
+      ],
+      "optimal_maps": [
+        [
+          1,
+          0
+        ]
+      ],
+      "exit_rate_range": [
+        "7/16",
+        "7/16"
+      ]
+    },
+    {
+      "p": "1",
+      "q": "0",
+      "accuracy": "1/2",
+      "maps": [
+        {
+          "policy": [
+            0,
+            0
+          ],
+          "gain": "0",
+          "exit_rate": "0",
+          "linked_loss": "0",
+          "mean_loss_given_exit": null
+        },
+        {
+          "policy": [
+            0,
+            1
+          ],
+          "gain": "0",
+          "exit_rate": "0",
+          "linked_loss": "0",
+          "mean_loss_given_exit": null
+        },
+        {
+          "policy": [
+            1,
+            0
+          ],
+          "gain": "-1",
+          "exit_rate": "1",
+          "linked_loss": "6",
+          "mean_loss_given_exit": "6"
+        },
+        {
+          "policy": [
+            1,
+            1
+          ],
+          "gain": "-1",
+          "exit_rate": "1",
+          "linked_loss": "6",
+          "mean_loss_given_exit": "6"
+        }
+      ],
+      "canonical": [
+        0,
+        0
+      ],
+      "optimal_maps": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "exit_rate_range": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "p": "1",
+      "q": "1/8",
+      "accuracy": "9/16",
+      "maps": [
+        {
+          "policy": [
+            0,
+            0
+          ],
+          "gain": "0",
+          "exit_rate": "0",
+          "linked_loss": "0",
+          "mean_loss_given_exit": null
+        },
+        {
+          "policy": [
+            0,
+            1
+          ],
+          "gain": "-5/16",
+          "exit_rate": "1/16",
+          "linked_loss": "5/8",
+          "mean_loss_given_exit": "10"
+        },
+        {
+          "policy": [
+            1,
+            0
+          ],
+          "gain": "-11/16",
+          "exit_rate": "15/16",
+          "linked_loss": "43/8",
+          "mean_loss_given_exit": "86/15"
+        },
+        {
+          "policy": [
+            1,
+            1
+          ],
+          "gain": "-1",
+          "exit_rate": "1",
+          "linked_loss": "6",
+          "mean_loss_given_exit": "6"
+        }
+      ],
+      "canonical": [
+        0,
+        0
+      ],
+      "optimal_maps": [
+        [
+          0,
+          0
+        ]
+      ],
+      "exit_rate_range": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "p": "1",
+      "q": "1/4",
+      "accuracy": "5/8",
+      "maps": [
+        {
+          "policy": [
+            0,
+            0
+          ],
+          "gain": "0",
+          "exit_rate": "0",
+          "linked_loss": "0",
+          "mean_loss_given_exit": null
+        },
+        {
+          "policy": [
+            0,
+            1
+          ],
+          "gain": "-5/8",
+          "exit_rate": "1/8",
+          "linked_loss": "5/4",
+          "mean_loss_given_exit": "10"
+        },
+        {
+          "policy": [
+            1,
+            0
+          ],
+          "gain": "-3/8",
+          "exit_rate": "7/8",
+          "linked_loss": "19/4",
+          "mean_loss_given_exit": "38/7"
+        },
+        {
+          "policy": [
+            1,
+            1
+          ],
+          "gain": "-1",
+          "exit_rate": "1",
+          "linked_loss": "6",
+          "mean_loss_given_exit": "6"
+        }
+      ],
+      "canonical": [
+        0,
+        0
+      ],
+      "optimal_maps": [
+        [
+          0,
+          0
+        ]
+      ],
+      "exit_rate_range": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "p": "1",
+      "q": "3/8",
+      "accuracy": "11/16",
+      "maps": [
+        {
+          "policy": [
+            0,
+            0
+          ],
+          "gain": "0",
+          "exit_rate": "0",
+          "linked_loss": "0",
+          "mean_loss_given_exit": null
+        },
+        {
+          "policy": [
+            0,
+            1
+          ],
+          "gain": "-15/16",
+          "exit_rate": "3/16",
+          "linked_loss": "15/8",
+          "mean_loss_given_exit": "10"
+        },
+        {
+          "policy": [
+            1,
+            0
+          ],
+          "gain": "-1/16",
+          "exit_rate": "13/16",
+          "linked_loss": "33/8",
+          "mean_loss_given_exit": "66/13"
+        },
+        {
+          "policy": [
+            1,
+            1
+          ],
+          "gain": "-1",
+          "exit_rate": "1",
+          "linked_loss": "6",
+          "mean_loss_given_exit": "6"
+        }
+      ],
+      "canonical": [
+        0,
+        0
+      ],
+      "optimal_maps": [
+        [
+          0,
+          0
+        ]
+      ],
+      "exit_rate_range": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "p": "1",
+      "q": "1/2",
+      "accuracy": "3/4",
+      "maps": [
+        {
+          "policy": [
+            0,
+            0
+          ],
+          "gain": "0",
+          "exit_rate": "0",
+          "linked_loss": "0",
+          "mean_loss_given_exit": null
+        },
+        {
+          "policy": [
+            0,
+            1
+          ],
+          "gain": "-5/4",
+          "exit_rate": "1/4",
+          "linked_loss": "5/2",
+          "mean_loss_given_exit": "10"
+        },
+        {
+          "policy": [
+            1,
+            0
+          ],
+          "gain": "1/4",
+          "exit_rate": "3/4",
+          "linked_loss": "7/2",
+          "mean_loss_given_exit": "14/3"
+        },
+        {
+          "policy": [
+            1,
+            1
+          ],
+          "gain": "-1",
+          "exit_rate": "1",
+          "linked_loss": "6",
+          "mean_loss_given_exit": "6"
+        }
+      ],
+      "canonical": [
+        1,
+        0
+      ],
+      "optimal_maps": [
+        [
+          1,
+          0
+        ]
+      ],
+      "exit_rate_range": [
+        "3/4",
+        "3/4"
+      ]
+    },
+    {
+      "p": "1",
+      "q": "5/8",
+      "accuracy": "13/16",
+      "maps": [
+        {
+          "policy": [
+            0,
+            0
+          ],
+          "gain": "0",
+          "exit_rate": "0",
+          "linked_loss": "0",
+          "mean_loss_given_exit": null
+        },
+        {
+          "policy": [
+            0,
+            1
+          ],
+          "gain": "-25/16",
+          "exit_rate": "5/16",
+          "linked_loss": "25/8",
+          "mean_loss_given_exit": "10"
+        },
+        {
+          "policy": [
+            1,
+            0
+          ],
+          "gain": "9/16",
+          "exit_rate": "11/16",
+          "linked_loss": "23/8",
+          "mean_loss_given_exit": "46/11"
+        },
+        {
+          "policy": [
+            1,
+            1
+          ],
+          "gain": "-1",
+          "exit_rate": "1",
+          "linked_loss": "6",
+          "mean_loss_given_exit": "6"
+        }
+      ],
+      "canonical": [
+        1,
+        0
+      ],
+      "optimal_maps": [
+        [
+          1,
+          0
+        ]
+      ],
+      "exit_rate_range": [
+        "11/16",
+        "11/16"
+      ]
+    },
+    {
+      "p": "1",
+      "q": "3/4",
+      "accuracy": "7/8",
+      "maps": [
+        {
+          "policy": [
+            0,
+            0
+          ],
+          "gain": "0",
+          "exit_rate": "0",
+          "linked_loss": "0",
+          "mean_loss_given_exit": null
+        },
+        {
+          "policy": [
+            0,
+            1
+          ],
+          "gain": "-15/8",
+          "exit_rate": "3/8",
+          "linked_loss": "15/4",
+          "mean_loss_given_exit": "10"
+        },
+        {
+          "policy": [
+            1,
+            0
+          ],
+          "gain": "7/8",
+          "exit_rate": "5/8",
+          "linked_loss": "9/4",
+          "mean_loss_given_exit": "18/5"
+        },
+        {
+          "policy": [
+            1,
+            1
+          ],
+          "gain": "-1",
+          "exit_rate": "1",
+          "linked_loss": "6",
+          "mean_loss_given_exit": "6"
+        }
+      ],
+      "canonical": [
+        1,
+        0
+      ],
+      "optimal_maps": [
+        [
+          1,
+          0
+        ]
+      ],
+      "exit_rate_range": [
+        "5/8",
+        "5/8"
+      ]
+    },
+    {
+      "p": "1",
+      "q": "7/8",
+      "accuracy": "15/16",
+      "maps": [
+        {
+          "policy": [
+            0,
+            0
+          ],
+          "gain": "0",
+          "exit_rate": "0",
+          "linked_loss": "0",
+          "mean_loss_given_exit": null
+        },
+        {
+          "policy": [
+            0,
+            1
+          ],
+          "gain": "-35/16",
+          "exit_rate": "7/16",
+          "linked_loss": "35/8",
+          "mean_loss_given_exit": "10"
+        },
+        {
+          "policy": [
+            1,
+            0
+          ],
+          "gain": "19/16",
+          "exit_rate": "9/16",
+          "linked_loss": "13/8",
+          "mean_loss_given_exit": "26/9"
+        },
+        {
+          "policy": [
+            1,
+            1
+          ],
+          "gain": "-1",
+          "exit_rate": "1",
+          "linked_loss": "6",
+          "mean_loss_given_exit": "6"
+        }
+      ],
+      "canonical": [
+        1,
+        0
+      ],
+      "optimal_maps": [
+        [
+          1,
+          0
+        ]
+      ],
+      "exit_rate_range": [
+        "9/16",
+        "9/16"
+      ]
+    },
+    {
+      "p": "1",
+      "q": "1",
+      "accuracy": "1",
+      "maps": [
+        {
+          "policy": [
+            0,
+            0
+          ],
+          "gain": "0",
+          "exit_rate": "0",
+          "linked_loss": "0",
+          "mean_loss_given_exit": null
+        },
+        {
+          "policy": [
+            0,
+            1
+          ],
+          "gain": "-5/2",
+          "exit_rate": "1/2",
+          "linked_loss": "5",
+          "mean_loss_given_exit": "10"
+        },
+        {
+          "policy": [
+            1,
+            0
+          ],
+          "gain": "3/2",
+          "exit_rate": "1/2",
+          "linked_loss": "1",
+          "mean_loss_given_exit": "2"
+        },
+        {
+          "policy": [
+            1,
+            1
+          ],
+          "gain": "-1",
+          "exit_rate": "1",
+          "linked_loss": "6",
+          "mean_loss_given_exit": "6"
+        }
+      ],
+      "canonical": [
+        1,
+        0
+      ],
+      "optimal_maps": [
+        [
+          1,
+          0
+        ]
+      ],
+      "exit_rate_range": [
+        "1/2",
+        "1/2"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+import ExitPrioritySignal
+
+#print axioms PrioritySignal.pooled_edge_independent_of_signal
+#print axioms PrioritySignal.high_signal_never_strictly_extracts
+#print axioms PrioritySignal.low_threshold
+#print axioms PrioritySignal.symmetric_boundary
+#print axioms PrioritySignal.selected_losses_below_pool
+#print axioms PrioritySignal.equal_accuracy_can_reverse
