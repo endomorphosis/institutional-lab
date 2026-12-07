@@ -47,7 +47,7 @@ A [fallback-reservation follow-up](docs/EXIT_HOLD_DISPLACEMENT.md) adds a second
 
 ## Empirical component scope
 
-The [2025 Parcoursup offer-clock audit](docs/PARCOURSUP_OFFER_CLOCK.md) uses 14,252 formation rows to separate when eventual choices were offered from how soon all candidates received offers. Formation-level margins force overlap between phase labels and calendar timing that pooled totals hide. No linked displacement or registration outcome is inferred. The [aid-status timing follow-up](docs/PARCOURSUP_AID_TIMING.md) shows that the same margins leave the direction of the group timing gap unidentified.
+The [2025 Parcoursup offer-clock audit](docs/PARCOURSUP_OFFER_CLOCK.md) uses 14,252 formation rows to separate when eventual choices were offered from how soon all candidates received offers. Formation-level margins force overlap between phase labels and calendar timing that pooled totals hide. No linked displacement or registration outcome is inferred. The [aid-status timing follow-up](docs/PARCOURSUP_AID_TIMING.md) shows that the same margins leave the direction of the group timing gap unidentified. The [cohort audit](docs/PARCOURSUP_COHORT_BRIDGE.md) finds no same-label capacity deficits but does not infer a linked take-up rate.
 
 The [historical succession forecast audit](docs/SUCCESSION_LABEL_TRANSPORT.md) separates transport across polities from transport across eras. The archival primogeniture label improves average held-out-polity scores, but alternative deposition codings reverse the forward comparison for 1600–1699. No default turnover rate is changed.
 

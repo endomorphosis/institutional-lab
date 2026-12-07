@@ -1,0 +1,7 @@
+import ParcoursupCohortBridge
+#print axioms ParcoursupCohortBridge.no_capacity_violation_iff
+#print axioms ParcoursupCohortBridge.necessary_off_diagonal
+#print axioms ParcoursupCohortBridge.diagonal_witness
+#print axioms ParcoursupCohortBridge.pooling_can_only_reduce_lower_bound
+#print axioms ParcoursupCohortBridge.residual_capacity
+#print axioms ParcoursupCohortBridge.equal_margins_distinct_assignments
