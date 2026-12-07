@@ -1,0 +1,7 @@
+import ShedLiquidity
+#print axioms ShedLiquidity.band_bounds
+#print axioms ShedLiquidity.band_lower_attained
+#print axioms ShedLiquidity.band_upper_attained
+#print axioms ShedLiquidity.routed_joint_identity
+#print axioms ShedLiquidity.routed_weight_partition
+#print axioms ShedLiquidity.survey_overlap_above_independence
