@@ -1,0 +1,7 @@
+import FdicResolutionClock
+
+#print axioms FdicResolutionClock.immediate_mass_le_upper
+#print axioms FdicResolutionClock.complement_upper
+#print axioms FdicResolutionClock.upper_attainable_from_exclusions_only
+#print axioms FdicResolutionClock.separate_clocks
+#print axioms FdicResolutionClock.two_bank_weight_exclusion
