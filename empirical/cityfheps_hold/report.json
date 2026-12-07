@@ -1,0 +1,203 @@
+{
+  "grid_pairs": 2400,
+  "observations": {
+    "audit": {
+      "actual_collections_for_flagged_cases_reported": false,
+      "agency_disputed_exit_code": true,
+      "approximate_incentives_dollars": 45000000,
+      "approximate_landlords": 24000,
+      "flagged_augmented_cases": 916,
+      "payout_window": "2019-01 to 2024-03",
+      "reported_flagged_amount_dollars_approximate": 1700000,
+      "sample_ineligible_incentive_dollars": 2467
+    },
+    "corrective_plan": {
+      "actual_collections_for_flagged_cases_reported": false,
+      "augmented_lease_tag_reported": true,
+      "future_system_restriction_described": true,
+      "referral_procedure_reported": true,
+      "version": "2025-05-28"
+    },
+    "voucher": {
+      "hra_payment_guarantee_created_by_form": false,
+      "issue_stage": "lease_signing_after_eligibility_inspection_and_document_gates",
+      "nominal_months_rent": 1,
+      "signed_nonmove_refund_required": true,
+      "version": "2018-09-27"
+    }
+  },
+  "totals": {
+    "advance_only_hold_failure_late_cash_sufficient": 60,
+    "advance_only_hold_failure_timely": 120,
+    "advance_only_hold_failure_timely_fully_collected": 60,
+    "advance_only_hold_failure_timely_open": 60,
+    "common_signings": 960,
+    "extra_holds": 360,
+    "extra_moves": 120,
+    "extra_signings": 240,
+    "fewer_moves": 0,
+    "same_ledger_after_common_signing": 960
+  },
+  "witnesses": {
+    "additional_move": {
+      "advance": {
+        "advance": 3,
+        "collected": 0,
+        "cost": 4,
+        "held": true,
+        "initial": 2,
+        "landlord_cash": 1,
+        "moved": true,
+        "outstanding": 0,
+        "public_net": 3,
+        "recovery_cash": 1,
+        "refund_face": 0,
+        "signed": true,
+        "signing": 0
+      },
+      "case": [
+        2,
+        4,
+        3,
+        0,
+        "move",
+        "by_cutoff"
+      ],
+      "signing": {
+        "advance": 0,
+        "collected": 0,
+        "cost": 0,
+        "held": false,
+        "initial": 2,
+        "landlord_cash": 2,
+        "moved": false,
+        "outstanding": 0,
+        "public_net": 0,
+        "recovery_cash": 2,
+        "refund_face": 0,
+        "signed": false,
+        "signing": 0
+      }
+    },
+    "both_can_hold": {
+      "advance": {
+        "advance": 3,
+        "collected": 3,
+        "cost": 4,
+        "held": true,
+        "initial": 4,
+        "landlord_cash": 0,
+        "moved": false,
+        "outstanding": 0,
+        "public_net": 0,
+        "recovery_cash": 3,
+        "refund_face": 3,
+        "signed": true,
+        "signing": 0
+      },
+      "case": [
+        4,
+        4,
+        3,
+        0,
+        "no_move",
+        "by_cutoff"
+      ],
+      "signing": {
+        "advance": 0,
+        "collected": 3,
+        "cost": 4,
+        "held": true,
+        "initial": 4,
+        "landlord_cash": 0,
+        "moved": false,
+        "outstanding": 0,
+        "public_net": 0,
+        "recovery_cash": 3,
+        "refund_face": 3,
+        "signed": true,
+        "signing": 3
+      }
+    },
+    "fully_funded_but_late": {
+      "advance": {
+        "advance": 3,
+        "collected": 0,
+        "cost": 4,
+        "held": true,
+        "initial": 2,
+        "landlord_cash": 3,
+        "moved": false,
+        "outstanding": 3,
+        "public_net": 3,
+        "recovery_cash": 3,
+        "refund_face": 3,
+        "signed": true,
+        "signing": 0
+      },
+      "case": [
+        2,
+        4,
+        3,
+        2,
+        "no_move",
+        "after_cutoff"
+      ],
+      "signing": {
+        "advance": 0,
+        "collected": 0,
+        "cost": 0,
+        "held": false,
+        "initial": 2,
+        "landlord_cash": 4,
+        "moved": false,
+        "outstanding": 0,
+        "public_net": 0,
+        "recovery_cash": 4,
+        "refund_face": 0,
+        "signed": false,
+        "signing": 0
+      }
+    },
+    "partial_refund": {
+      "advance": {
+        "advance": 3,
+        "collected": 1,
+        "cost": 4,
+        "held": true,
+        "initial": 2,
+        "landlord_cash": 0,
+        "moved": false,
+        "outstanding": 2,
+        "public_net": 2,
+        "recovery_cash": 1,
+        "refund_face": 3,
+        "signed": true,
+        "signing": 0
+      },
+      "case": [
+        2,
+        4,
+        3,
+        0,
+        "no_move",
+        "by_cutoff"
+      ],
+      "signing": {
+        "advance": 0,
+        "collected": 0,
+        "cost": 0,
+        "held": false,
+        "initial": 2,
+        "landlord_cash": 2,
+        "moved": false,
+        "outstanding": 0,
+        "public_net": 0,
+        "recovery_cash": 2,
+        "refund_face": 0,
+        "signed": false,
+        "signing": 0
+      }
+    }
+  }
+}

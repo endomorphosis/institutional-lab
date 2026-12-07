@@ -1,0 +1,9 @@
+import CityFhepsHold
+
+#print axioms CityFhepsHold.advance_enables_hold_iff
+#print axioms CityFhepsHold.matched_post_signing_cash
+#print axioms CityFhepsHold.collection_cannot_exceed_face_or_cash
+#print axioms CityFhepsHold.principal_conservation
+#print axioms CityFhepsHold.extra_hold_failure_gap
+#print axioms CityFhepsHold.full_recovery_iff
+#print axioms CityFhepsHold.late_gate_preserves_principal
