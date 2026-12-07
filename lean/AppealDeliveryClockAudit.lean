@@ -1,0 +1,9 @@
+import AppealDeliveryClock
+
+#print axioms AppealDeliveryClock.outcome_partition
+#print axioms AppealDeliveryClock.early_resident_advantage
+#print axioms AppealDeliveryClock.early_resident_strict_interior
+#print axioms AppealDeliveryClock.late_first_tie
+#print axioms AppealDeliveryClock.late_exit_change
+#print axioms AppealDeliveryClock.late_await_change
+#print axioms AppealDeliveryClock.discipline_reversal

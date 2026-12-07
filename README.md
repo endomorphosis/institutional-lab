@@ -99,6 +99,8 @@ The [San Francisco same-card recall audit](docs/SF2021_RECALL_CVR.md) checks agg
 
 The [El Dorado comparison](docs/EL_DORADO_2021_RECALL_CVR.md) checks the same ballot rules in a second county. Certified margins alone rule out transferring the San Francisco share of replacement ballots also voting No; county records measure the gap.
 
+The [appeal-delivery clock assay](docs/APPEAL_DELIVERY_CLOCK.md) holds a favorable order fixed while varying whether actual service can arrive before an outside offer expires. In the matched model, quicker remedies can strengthen or weaken the incumbent’s incentive to restrain. No empirical rates or engine defaults change.
+
 ### Household, income and labor boundaries
 The [wage-remedy recipient audit](docs/FLSA_RECIPIENT_OVERLAP.md) separates published back wages from distinct recipient reach. Conditional integer bounds expose how much the result depends on treating four reported categories as exhaustive; neither assumption is an identified enforcement parameter.
 The [SNAP audit-frame benchmark](docs/SNAP_QC_FRAME_DIRECTIONS.md) keeps payment accuracy and errors in negative actions separate. Their published year-to-year directions diverged in 25 of 53 jurisdictions; the comparison does not identify shared denominators or a regime effect.
