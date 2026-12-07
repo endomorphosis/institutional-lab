@@ -1,0 +1,7 @@
+import ParcoursupAidTiming
+#print axioms ParcoursupAidTiming.member_bounds
+#print axioms ParcoursupAidTiming.ordered_witness
+#print axioms ParcoursupAidTiming.ordered_prefix_nested
+#print axioms ParcoursupAidTiming.score_order
+#print axioms ParcoursupAidTiming.first_group_strictly_ahead
+#print axioms ParcoursupAidTiming.last_group_strictly_behind
