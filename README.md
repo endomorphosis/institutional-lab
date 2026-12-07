@@ -118,6 +118,8 @@ The [CityFHEPS hold-payment clock](docs/CITYFHEPS_HOLD.md) separates a financeab
 The [USPTO reopening clock](docs/PATENT_REOPEN_CLOCK.md) checks when a historical payment stops being a valid clock trigger.
 The [NHS transfer-fallback diagnostic](docs/NHS_TRANSFER_FALLBACK.md) separates requests, moves and improved options at matched offers.
 
+The [NHS transfer funnel](docs/NHS_TRANSFER_FUNNEL.md) separates requests, identified capacity and accepted offers; its headroom bounds are mechanical, not estimated intervention effects.
+
 ### Household, income and labor boundaries
 The [wage-remedy recipient audit](docs/FLSA_RECIPIENT_OVERLAP.md) separates published back wages from distinct recipient reach. Conditional integer bounds expose how much the result depends on treating four reported categories as exhaustive; neither assumption is an identified enforcement parameter.
 The [SNAP audit-frame benchmark](docs/SNAP_QC_FRAME_DIRECTIONS.md) keeps payment accuracy and errors in negative actions separate. Their published year-to-year directions diverged in 25 of 53 jurisdictions; the comparison does not identify shared denominators or a regime effect.

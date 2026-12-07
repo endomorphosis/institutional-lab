@@ -1,0 +1,9 @@
+import NhsTransferFunnel
+
+#print axioms InstitutionalLab.NhsTransferFunnel.nested_gaps
+#print axioms InstitutionalLab.NhsTransferFunnel.capacity_only_sharp
+#print axioms InstitutionalLab.NhsTransferFunnel.joint_sharp
+#print axioms InstitutionalLab.NhsTransferFunnel.target_possible
+#print axioms InstitutionalLab.NhsTransferFunnel.target_guaranteed
+#print axioms InstitutionalLab.NhsTransferFunnel.willingness_ceiling
+#print axioms InstitutionalLab.NhsTransferFunnel.fixed_half_target_cutoffs

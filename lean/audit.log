@@ -1789,3 +1789,12 @@
 'NhsTransferFallback.choosing_more_moves_can_lower_gain' does not depend on any axioms
 'NhsTransferFallback.protection_can_enable_more_moves' does not depend on any axioms
 'NhsTransferFallback.exact_request_tie_stays' depends on axioms: [propext]
+'InstitutionalLab.NhsTransferFunnel.nested_gaps' depends on axioms: [propext, Quot.sound]
+'InstitutionalLab.NhsTransferFunnel.capacity_only_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InstitutionalLab.NhsTransferFunnel.joint_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InstitutionalLab.NhsTransferFunnel.target_possible' depends on axioms: [propext, Quot.sound]
+'InstitutionalLab.NhsTransferFunnel.target_guaranteed' depends on axioms: [propext, Quot.sound]
+'InstitutionalLab.NhsTransferFunnel.willingness_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InstitutionalLab.NhsTransferFunnel.fixed_half_target_cutoffs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
