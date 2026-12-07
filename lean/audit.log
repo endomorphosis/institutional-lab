@@ -1747,3 +1747,10 @@
 'HoldChoice.margin_equal_exit' depends on axioms: [propext]
 'HoldChoice.margin_clock_change' depends on axioms: [propext, Quot.sound]
 'HoldChoice.delay_can_strengthen_discipline' depends on axioms: [propext, Quot.sound]
+'FedrampReuse.completion_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FedrampReuse.lower_attained' depends on axioms: [propext, Quot.sound]
+'FedrampReuse.upper_attained' does not depend on any axioms
+'FedrampReuse.unknown_widens_upper' depends on axioms: [propext, Quot.sound]
+'FedrampReuse.earlier_only_never_in_upper' depends on axioms: [propext, Quot.sound]
+'FedrampReuse.setting_all_blanks_earlier_keeps_definite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FedrampReuse.witness_may_not_count_all_keys' depends on axioms: [propext, Classical.choice, Quot.sound]
