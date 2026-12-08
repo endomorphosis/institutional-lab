@@ -1,0 +1,9 @@
+import ReceiptCalibrationGate
+
+#print axioms ReceiptCalibrationGate.descriptive_requires_published
+#print axioms ReceiptCalibrationGate.matched_fields_equal
+#print axioms ReceiptCalibrationGate.matched_fields_known
+#print axioms ReceiptCalibrationGate.equal_known_fields_match
+#print axioms ReceiptCalibrationGate.published_known_match_iff
+#print axioms ReceiptCalibrationGate.synthetic_cannot_match
+#print axioms ReceiptCalibrationGate.fitting_never_authorized

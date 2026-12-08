@@ -1,0 +1,492 @@
+{
+  "calibration_performed": false,
+  "comparisons": [
+    {
+      "calibration_authorized": false,
+      "evidence_kind": "published_aggregate",
+      "findings": [
+        {
+          "field": "cohort",
+          "issue": "mismatch"
+        },
+        {
+          "field": "weighting",
+          "issue": "mismatch"
+        },
+        {
+          "field": "clock",
+          "issue": "mismatch"
+        },
+        {
+          "field": "followup",
+          "issue": "unknown_source"
+        }
+      ],
+      "id": "interview_to_day14",
+      "prior_audit": "smartcard_paid_yet_weights",
+      "publication_display": {
+        "control_centers": [
+          ".9",
+          ".9",
+          ".9",
+          ".9"
+        ],
+        "locator": "Table E.2, cols 3 to 6"
+      },
+      "source": {
+        "clock": {
+          "event": "survey_interview",
+          "kind": "individual_interview"
+        },
+        "cohort": "included_paid_status_estimation_weeks",
+        "comparison": "descriptive_control_arm",
+        "endpoint": "reported_payment_receipt",
+        "followup": null,
+        "setting": "smartcards_nregs_study",
+        "statistic": "indicator_share",
+        "unit": "individual_week",
+        "weighting": "official_payment_amount"
+      },
+      "status": "not_comparable",
+      "target": {
+        "clock": {
+          "boundary": "inclusive",
+          "days": 14,
+          "kind": "fixed_days",
+          "origin": "end_of_study_week"
+        },
+        "cohort": "all_owed_work_weeks",
+        "comparison": "descriptive_control_arm",
+        "endpoint": "reported_payment_receipt",
+        "followup": "complete_through_requested_day",
+        "setting": "smartcards_nregs_study",
+        "statistic": "indicator_share",
+        "unit": "individual_week",
+        "weighting": "unit_count"
+      }
+    },
+    {
+      "calibration_authorized": false,
+      "evidence_kind": "published_aggregate",
+      "findings": [
+        {
+          "field": "cohort",
+          "issue": "mismatch"
+        },
+        {
+          "field": "statistic",
+          "issue": "mismatch"
+        },
+        {
+          "field": "weighting",
+          "issue": "unknown_source"
+        },
+        {
+          "field": "clock",
+          "issue": "mismatch"
+        },
+        {
+          "field": "followup",
+          "issue": "unknown_source"
+        }
+      ],
+      "id": "mean_lag_to_day14",
+      "prior_audit": "smartcard_payment_deadline",
+      "publication_display": {
+        "control_centers": [
+          "34",
+          "34"
+        ],
+        "locator": "Table 2, cols 5 and 6"
+      },
+      "source": {
+        "clock": {
+          "end_event": "payment_received",
+          "kind": "elapsed_days",
+          "origin": "end_of_study_week"
+        },
+        "cohort": "included_payment_lag_estimation_weeks",
+        "comparison": "descriptive_control_arm",
+        "endpoint": "reported_payment_receipt",
+        "followup": null,
+        "setting": "smartcards_nregs_study",
+        "statistic": "mean_duration_days",
+        "unit": "individual_week",
+        "weighting": null
+      },
+      "status": "not_comparable",
+      "target": {
+        "clock": {
+          "boundary": "inclusive",
+          "days": 14,
+          "kind": "fixed_days",
+          "origin": "end_of_study_week"
+        },
+        "cohort": "all_owed_work_weeks",
+        "comparison": "descriptive_control_arm",
+        "endpoint": "reported_payment_receipt",
+        "followup": "complete_through_requested_day",
+        "setting": "smartcards_nregs_study",
+        "statistic": "indicator_share",
+        "unit": "individual_week",
+        "weighting": "unit_count"
+      }
+    },
+    {
+      "calibration_authorized": false,
+      "evidence_kind": "published_aggregate",
+      "findings": [
+        {
+          "field": "cohort",
+          "issue": "mismatch"
+        },
+        {
+          "field": "statistic",
+          "issue": "mismatch"
+        },
+        {
+          "field": "weighting",
+          "issue": "unknown_source"
+        },
+        {
+          "field": "clock",
+          "issue": "mismatch"
+        },
+        {
+          "field": "followup",
+          "issue": "unknown_source"
+        }
+      ],
+      "id": "deviation_to_day14",
+      "prior_audit": "smartcard_payment_deadline",
+      "publication_display": {
+        "control_centers": [
+          "12",
+          "12"
+        ],
+        "locator": "Table 2, cols 7 and 8"
+      },
+      "source": {
+        "clock": {
+          "end_event": "payment_received",
+          "kind": "elapsed_days",
+          "origin": "end_of_study_week"
+        },
+        "cohort": "included_payment_lag_estimation_weeks",
+        "comparison": "descriptive_control_arm",
+        "endpoint": "reported_payment_receipt",
+        "followup": null,
+        "setting": "smartcards_nregs_study",
+        "statistic": "mean_abs_deviation_from_weekly_local_median_days",
+        "unit": "individual_week",
+        "weighting": null
+      },
+      "status": "not_comparable",
+      "target": {
+        "clock": {
+          "boundary": "inclusive",
+          "days": 14,
+          "kind": "fixed_days",
+          "origin": "end_of_study_week"
+        },
+        "cohort": "all_owed_work_weeks",
+        "comparison": "descriptive_control_arm",
+        "endpoint": "reported_payment_receipt",
+        "followup": "complete_through_requested_day",
+        "setting": "smartcards_nregs_study",
+        "statistic": "indicator_share",
+        "unit": "individual_week",
+        "weighting": "unit_count"
+      }
+    },
+    {
+      "calibration_authorized": false,
+      "evidence_kind": "published_aggregate",
+      "findings": [
+        {
+          "field": "endpoint",
+          "issue": "mismatch"
+        }
+      ],
+      "id": "housing_judgment_to_actual",
+      "prior_audit": "counsel_possession",
+      "publication_display": {
+        "control": 27,
+        "endpoint": "judgment",
+        "id": "housing_judgment",
+        "locator": "Captioned Table 2, p26/PDF 26",
+        "scope": "complaint_at_intake",
+        "site": "housing",
+        "treated": 32,
+        "weight": "unweighted"
+      },
+      "source": {
+        "clock": {
+          "kind": "coded_endpoint",
+          "protocol": "study_end_of_dispute_coding"
+        },
+        "cohort": "complaint_at_intake",
+        "comparison": "assigned_full_counsel_offer_vs_assigned_control",
+        "endpoint": "evictor_judgment",
+        "followup": "published_outcome_coding_only",
+        "setting": "massachusetts_housing_court_counsel_offer_trial",
+        "statistic": "assignment_contrast_pp",
+        "unit": "published_study_case",
+        "weighting": "unit_count"
+      },
+      "status": "not_comparable",
+      "target": {
+        "clock": {
+          "kind": "coded_endpoint",
+          "protocol": "study_end_of_dispute_coding"
+        },
+        "cohort": "complaint_at_intake",
+        "comparison": "assigned_full_counsel_offer_vs_assigned_control",
+        "endpoint": "coded_evictor_actual_possession",
+        "followup": "published_outcome_coding_only",
+        "setting": "massachusetts_housing_court_counsel_offer_trial",
+        "statistic": "assignment_contrast_pp",
+        "unit": "published_study_case",
+        "weighting": "unit_count"
+      }
+    },
+    {
+      "calibration_authorized": false,
+      "evidence_kind": "published_aggregate",
+      "findings": [
+        {
+          "field": "cohort",
+          "issue": "mismatch"
+        }
+      ],
+      "id": "housing_broad_to_complaint",
+      "prior_audit": "counsel_possession",
+      "publication_display": {
+        "control": 66,
+        "endpoint": "actual",
+        "id": "housing_all_actual",
+        "locator": "Captioned Table 2, p26/PDF 26",
+        "scope": "notice_and_complaint",
+        "site": "housing",
+        "treated": 67,
+        "weight": "unweighted"
+      },
+      "source": {
+        "clock": {
+          "kind": "coded_endpoint",
+          "protocol": "study_end_of_dispute_coding"
+        },
+        "cohort": "notice_and_complaint",
+        "comparison": "assigned_full_counsel_offer_vs_assigned_control",
+        "endpoint": "coded_evictor_actual_possession",
+        "followup": "published_outcome_coding_only",
+        "setting": "massachusetts_housing_court_counsel_offer_trial",
+        "statistic": "assignment_contrast_pp",
+        "unit": "published_study_case",
+        "weighting": "unit_count"
+      },
+      "status": "not_comparable",
+      "target": {
+        "clock": {
+          "kind": "coded_endpoint",
+          "protocol": "study_end_of_dispute_coding"
+        },
+        "cohort": "complaint_at_intake",
+        "comparison": "assigned_full_counsel_offer_vs_assigned_control",
+        "endpoint": "coded_evictor_actual_possession",
+        "followup": "published_outcome_coding_only",
+        "setting": "massachusetts_housing_court_counsel_offer_trial",
+        "statistic": "assignment_contrast_pp",
+        "unit": "published_study_case",
+        "weighting": "unit_count"
+      }
+    },
+    {
+      "calibration_authorized": false,
+      "evidence_kind": "published_aggregate",
+      "findings": [],
+      "id": "housing_exact_published_descriptor",
+      "prior_audit": "counsel_possession",
+      "publication_display": {
+        "control": 66,
+        "endpoint": "actual",
+        "id": "housing_complaint_actual",
+        "locator": "Footnote 40, pp43\u201344/PDF 43\u201344",
+        "scope": "complaint_at_intake",
+        "site": "housing",
+        "treated": 74,
+        "weight": "unweighted"
+      },
+      "source": {
+        "clock": {
+          "kind": "coded_endpoint",
+          "protocol": "study_end_of_dispute_coding"
+        },
+        "cohort": "complaint_at_intake",
+        "comparison": "assigned_full_counsel_offer_vs_assigned_control",
+        "endpoint": "coded_evictor_actual_possession",
+        "followup": "published_outcome_coding_only",
+        "setting": "massachusetts_housing_court_counsel_offer_trial",
+        "statistic": "assignment_contrast_pp",
+        "unit": "published_study_case",
+        "weighting": "unit_count"
+      },
+      "status": "descriptive_match_only",
+      "target": {
+        "clock": {
+          "kind": "coded_endpoint",
+          "protocol": "study_end_of_dispute_coding"
+        },
+        "cohort": "complaint_at_intake",
+        "comparison": "assigned_full_counsel_offer_vs_assigned_control",
+        "endpoint": "coded_evictor_actual_possession",
+        "followup": "published_outcome_coding_only",
+        "setting": "massachusetts_housing_court_counsel_offer_trial",
+        "statistic": "assignment_contrast_pp",
+        "unit": "published_study_case",
+        "weighting": "unit_count"
+      }
+    },
+    {
+      "calibration_authorized": false,
+      "evidence_kind": "conditional_bound",
+      "findings": [
+        {
+          "field": "evidence_kind",
+          "issue": "not_published_observation"
+        }
+      ],
+      "id": "conditional_bound_mirror",
+      "prior_audit": "smartcard_paid_yet_weights",
+      "publication_display": null,
+      "source": {
+        "clock": {
+          "event": "survey_interview",
+          "kind": "individual_interview"
+        },
+        "cohort": "stipulated_positive_weight_rows",
+        "comparison": "descriptive_control_arm",
+        "endpoint": "reported_payment_receipt",
+        "followup": "stipulated_complete_by_interview",
+        "setting": "smartcards_nregs_study",
+        "statistic": "indicator_share",
+        "unit": "individual_week",
+        "weighting": "unit_count"
+      },
+      "status": "not_published_observation",
+      "target": {
+        "clock": {
+          "event": "survey_interview",
+          "kind": "individual_interview"
+        },
+        "cohort": "stipulated_positive_weight_rows",
+        "comparison": "descriptive_control_arm",
+        "endpoint": "reported_payment_receipt",
+        "followup": "stipulated_complete_by_interview",
+        "setting": "smartcards_nregs_study",
+        "statistic": "indicator_share",
+        "unit": "individual_week",
+        "weighting": "unit_count"
+      }
+    },
+    {
+      "calibration_authorized": false,
+      "evidence_kind": "synthetic",
+      "findings": [
+        {
+          "field": "evidence_kind",
+          "issue": "not_published_observation"
+        }
+      ],
+      "id": "synthetic_deadline_control",
+      "prior_audit": null,
+      "publication_display": null,
+      "source": {
+        "clock": {
+          "boundary": "inclusive",
+          "days": 14,
+          "kind": "fixed_days",
+          "origin": "end_of_study_week"
+        },
+        "cohort": "all_owed_work_weeks",
+        "comparison": "descriptive_control_arm",
+        "endpoint": "reported_payment_receipt",
+        "followup": "complete_through_requested_day",
+        "setting": "smartcards_nregs_study",
+        "statistic": "indicator_share",
+        "unit": "individual_week",
+        "weighting": "unit_count"
+      },
+      "status": "not_published_observation",
+      "target": {
+        "clock": {
+          "boundary": "inclusive",
+          "days": 14,
+          "kind": "fixed_days",
+          "origin": "end_of_study_week"
+        },
+        "cohort": "all_owed_work_weeks",
+        "comparison": "descriptive_control_arm",
+        "endpoint": "reported_payment_receipt",
+        "followup": "complete_through_requested_day",
+        "setting": "smartcards_nregs_study",
+        "statistic": "indicator_share",
+        "unit": "individual_week",
+        "weighting": "unit_count"
+      }
+    },
+    {
+      "calibration_authorized": false,
+      "evidence_kind": "published_aggregate",
+      "findings": [
+        {
+          "field": "followup",
+          "issue": "unknown_both"
+        }
+      ],
+      "id": "unresolved_followup_mirror",
+      "prior_audit": "counsel_possession",
+      "publication_display": null,
+      "source": {
+        "clock": {
+          "kind": "coded_endpoint",
+          "protocol": "study_end_of_dispute_coding"
+        },
+        "cohort": "complaint_at_intake",
+        "comparison": "assigned_full_counsel_offer_vs_assigned_control",
+        "endpoint": "coded_evictor_actual_possession",
+        "followup": null,
+        "setting": "massachusetts_housing_court_counsel_offer_trial",
+        "statistic": "assignment_contrast_pp",
+        "unit": "published_study_case",
+        "weighting": "unit_count"
+      },
+      "status": "not_comparable",
+      "target": {
+        "clock": {
+          "kind": "coded_endpoint",
+          "protocol": "study_end_of_dispute_coding"
+        },
+        "cohort": "complaint_at_intake",
+        "comparison": "assigned_full_counsel_offer_vs_assigned_control",
+        "endpoint": "coded_evictor_actual_possession",
+        "followup": null,
+        "setting": "massachusetts_housing_court_counsel_offer_trial",
+        "statistic": "assignment_contrast_pp",
+        "unit": "published_study_case",
+        "weighting": "unit_count"
+      }
+    }
+  ],
+  "locked_comparisons": 9,
+  "prior_audit_pins": {
+    "validation/counsel_possession/report.json": "fc1ad57d82f3203ce26c79e737d7d33c1115ff6f6e530e29e398417c72db2fda",
+    "validation/counsel_possession/source.json": "4d6a71b4bdc8c8a972f7d5e8e9bb4b9f1b0d9280b98e8acee1676475e4e180d2",
+    "validation/smartcard_paid_yet_weights/report.json": "7e25a857118efef777adedf769b836215f4fb7a4581e2a5448aad27d7e068165",
+    "validation/smartcard_paid_yet_weights/source.json": "72522689d63b0bdd6a7f2b6d9aa992032de485149bcbdcac2c03e99b3dfa8c3d",
+    "validation/smartcard_payment_deadline/report.json": "30674d108c3be68f6f67c624098b313ea321b8652da287d4041f18fef7bd49d4",
+    "validation/smartcard_payment_deadline/source.json": "10d62d768afa33e5ba79175dacb0580c5f039d0b844f49d7acfc6626c8807dda"
+  },
+  "schema": 1,
+  "simulation_run": false
+}
