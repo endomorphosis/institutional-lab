@@ -130,7 +130,7 @@ The [Gujarat penalty-stage benchmark](docs/GUJARAT_PENALTY_RISK_SETS.md) separat
 The [UK recall replacement benchmark](docs/UK_RECALL_REPLACEMENT.md) distinguishes threshold victories from resignations, personal turnover and party transitions.
 The [Gervais recall joint-support benchmark](docs/GERVAIS_RECALL_JOINT.md) bounds overlapping Yes votes from four recall margins without assuming a common bloc.
 The [mayor–council recall alignment benchmark](docs/GERVAIS_RECALL_ALIGNMENT.md) shows that the same margins allow opposite signs of cross-office support.
-The [NHS adaptive allocation experiment](docs/NHS_ADAPTIVE_ALLOCATION.md) separates response learning from finite-pool depletion using equal action budgets.
+The [NHS adaptive allocation experiment](docs/NHS_ADAPTIVE_ALLOCATION.md) separates response learning from finite-pool depletion using equal action budgets. The [feedback timing stress test](docs/NHS_FEEDBACK_DELAY.md) isolates the effect of getting the previous result one choice later.
 
 ### Household, income and labor boundaries
 The [wage-remedy recipient audit](docs/FLSA_RECIPIENT_OVERLAP.md) separates published back wages from distinct recipient reach. Conditional integer bounds expose how much the result depends on treating four reported categories as exhaustive; neither assumption is an identified enforcement parameter.

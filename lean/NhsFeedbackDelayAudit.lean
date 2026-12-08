@@ -1,0 +1,5 @@
+import NhsFeedbackDelay
+#print axioms NhsFeedbackDelay.delayed_value_sandwich
+#print axioms NhsFeedbackDelay.strict_immediate_gain_partitions
+#print axioms NhsFeedbackDelay.final_blind_choice_fixed
+#print axioms NhsFeedbackDelay.identical_information_ties
