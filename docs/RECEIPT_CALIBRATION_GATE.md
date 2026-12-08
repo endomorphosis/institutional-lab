@@ -59,3 +59,5 @@ python -m unittest discover -s tests -p test_receipt_calibration_gate.py -v
 ```
 
 For the specific Smartcards input gap, see the [day-14 coverage audit](SMARTCARD_DAY14_COVERAGE.md). It checks public dictionaries and synthetic coverage rules, not a reconstruction of the trial cohort.
+
+The [invoice-weight audit](NHS_INVOICE_WEIGHTS.md) is a worked application: weighting by invoice value is not weighting by count, and a paid-in-year measure cannot establish coverage of all owed invoices.

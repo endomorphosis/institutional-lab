@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "trust": "sherwood_forest_hospitals_nhs_foundation_trust",
+  "unit": "trade_invoice_paid_in_reporting_year",
+  "clock": "better_payment_practice_terms_otherwise_30_days_after_later_of_goods_or_valid_invoice",
+  "amount_unit": "reported_thousand_pounds",
+  "sources": {
+    "current": {
+      "file": "sherwood-2025-26.pdf",
+      "url": "https://www.sfh-tr.nhs.uk/media/qmiharsp/sfh-ft-final-annual-report-and-accounts-2025-26-laid-in-parliament-13072026pdf-1.pdf#page=26",
+      "sha256": "a837f1784cc2e1493d9738212f00c2623c636425e254864b996c6d49933f58b2",
+      "pdf_page": 26,
+      "printed_page": 22
+    },
+    "prior": {
+      "file": "sherwood-2024-25.pdf",
+      "url": "https://www.sfh-tr.nhs.uk/media/gd4g2uu5/annual-report-and-accounts-2024-2025.pdf#page=29",
+      "sha256": "441f26d62d5e4f8e168c0da9d5e6b62287d478f7772a3a3abdb1ced447ca7de8",
+      "pdf_page": 29,
+      "printed_page": 29
+    }
+  },
+  "rows": [
+    {"period":"fy2024_25","type":"non_nhs","from":"prior","paid_count":66694,"timely_count":17790,"paid_value":324466,"timely_value":235856,"display_pct":[27,73]},
+    {"period":"fy2024_25","type":"nhs","from":"prior","paid_count":2250,"timely_count":632,"paid_value":30258,"timely_value":24196,"display_pct":[28,80]},
+    {"period":"fy2025_26","type":"non_nhs","from":"current","paid_count":68055,"timely_count":35241,"paid_value":320083,"timely_value":253161,"display_pct":[52,79]},
+    {"period":"fy2025_26","type":"nhs","from":"current","paid_count":1759,"timely_count":833,"paid_value":28059,"timely_value":20494,"display_pct":[47,73]}
+  ],
+  "layout_notes": {
+    "current_reprint": "The last digits of the two prior-year non-NHS monetary amounts wrap onto following physical rows; prior original supplies the intact amounts.",
+    "current_nhs": "Current table has NHS target counts and values on an unlabeled line; NHS target percentage values sit on the following line beside the previous logical label."
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "amount_unit": "reported_thousand_pounds",
+  "compatibility": {
+    "amount_vs_count": {
+      "calibration_authorized": false,
+      "findings": [
+        {
+          "field": "weighting",
+          "issue": "mismatch"
+        }
+      ],
+      "status": "not_comparable"
+    },
+    "count_vs_itself": {
+      "calibration_authorized": false,
+      "findings": [],
+      "status": "descriptive_match_only"
+    },
+    "paid_vs_all_owed": {
+      "calibration_authorized": false,
+      "findings": [
+        {
+          "field": "cohort",
+          "issue": "mismatch"
+        },
+        {
+          "field": "followup",
+          "issue": "mismatch"
+        }
+      ],
+      "status": "not_comparable"
+    },
+    "terms_vs_fixed_30_days": {
+      "calibration_authorized": false,
+      "findings": [
+        {
+          "field": "clock",
+          "issue": "mismatch"
+        }
+      ],
+      "status": "not_comparable"
+    }
+  },
+  "is_causal": false,
+  "is_simulation": false,
+  "paid_scope": "trade_invoice_paid_in_reporting_year",
+  "rows": [
+    {
+      "count_share": "8895/33347",
+      "counterparty": "non_nhs",
+      "late_count": 48904,
+      "late_mean_reported_thousand_pounds": "44305/24452",
+      "late_value": 88610,
+      "paid_count": 66694,
+      "paid_value": 324466,
+      "period": "fy2024_25",
+      "sign_certificate": 9957929924,
+      "timely_count": 17790,
+      "timely_mean_reported_thousand_pounds": "117928/8895",
+      "timely_to_late_mean_ratio": "2883575456/394092975",
+      "timely_value": 235856,
+      "value_minus_count_pp": "248948248100/5409983851",
+      "value_share": "117928/162233"
+    },
+    {
+      "count_share": "316/1125",
+      "counterparty": "nhs",
+      "late_count": 1618,
+      "late_mean_reported_thousand_pounds": "3031/809",
+      "late_value": 6062,
+      "paid_count": 2250,
+      "paid_value": 30258,
+      "period": "fy2024_25",
+      "sign_certificate": 35317944,
+      "timely_count": 632,
+      "timely_mean_reported_thousand_pounds": "6049/158",
+      "timely_to_late_mean_ratio": "4893641/478898",
+      "timely_value": 24196,
+      "value_minus_count_pp": "436024/8405",
+      "value_share": "12098/15129"
+    },
+    {
+      "count_share": "11747/22685",
+      "counterparty": "non_nhs",
+      "late_count": 32814,
+      "late_mean_reported_thousand_pounds": "33461/16407",
+      "late_value": 66922,
+      "paid_count": 68055,
+      "paid_value": 320083,
+      "period": "fy2025_26",
+      "sign_certificate": 5948826852,
+      "timely_count": 35241,
+      "timely_mean_reported_thousand_pounds": "84387/11747",
+      "timely_to_late_mean_ratio": "1384537509/393066367",
+      "timely_value": 253161,
+      "value_minus_count_pp": "39658845680/1452216571",
+      "value_share": "253161/320083"
+    },
+    {
+      "count_share": "833/1759",
+      "counterparty": "nhs",
+      "late_count": 926,
+      "late_mean_reported_thousand_pounds": "7565/926",
+      "late_value": 7565,
+      "paid_count": 1759,
+      "paid_value": 28059,
+      "period": "fy2025_26",
+      "sign_certificate": 12675799,
+      "timely_count": 833,
+      "timely_mean_reported_thousand_pounds": "20494/833",
+      "timely_to_late_mean_ratio": "18977444/6301645",
+      "timely_value": 20494,
+      "value_minus_count_pp": "1267579900/49355781",
+      "value_share": "20494/28059"
+    }
+  ],
+  "schema": 1,
+  "source_sha256": "27cd15aca49096702abf0dcace24bd9228d160fe9bddfa6e2ee6160ecf63047d",
+  "year_changes_pp": {
+    "nhs": {
+      "count_pp": "1525124/79155",
+      "value_pp": "-980135200/141501537"
+    },
+    "non_nhs": {
+      "count_pp": "3798882680/151295339",
+      "value_pp": "332432048900/51928025339"
+    }
+  }
+}

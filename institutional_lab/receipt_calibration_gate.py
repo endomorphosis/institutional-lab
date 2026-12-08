@@ -21,7 +21,8 @@ CLOCK_KEYS = {
 STATISTICS = frozenset({"indicator_share", "mean_duration_days",
                         "mean_abs_deviation_from_weekly_local_median_days",
                         "assignment_contrast_pp"})
-WEIGHTING = frozenset({"unit_count", "official_payment_amount", "design_weighted"})
+WEIGHTING = frozenset({"unit_count", "official_payment_amount", "design_weighted",
+                       "paid_invoice_value"})
 IDENTIFIER = re.compile(r"[a-z][a-z0-9_]*", re.ASCII)
 
 
