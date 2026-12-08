@@ -126,6 +126,7 @@ The [Archigos score-coarsening audit](docs/ARCHIGOS_SCORE_COARSENING.md) separat
 The [exit-only Archigos comparison](docs/ARCHIGOS_EXIT_ONLY.md) scores category forecasts conditional on exit and bounds the changing cohort denominator.
 The [linked SHED savings-readiness audit](docs/SHED_READINESS.md) separates net stability from individual transitions and bounds the ambiguous savings band.
 The [priority audit](docs/PRIORITY_AUDIT.md) shows why selective exit records cannot identify the sign of a different rule's payoff.
+The [Gujarat penalty-stage benchmark](docs/GUJARAT_PENALTY_RISK_SETS.md) separates survivor-only punishment rates, original-cohort exposure and unique-chain reach.
 
 ### Household, income and labor boundaries
 The [wage-remedy recipient audit](docs/FLSA_RECIPIENT_OVERLAP.md) separates published back wages from distinct recipient reach. Conditional integer bounds expose how much the result depends on treating four reported categories as exhaustive; neither assumption is an identified enforcement parameter.

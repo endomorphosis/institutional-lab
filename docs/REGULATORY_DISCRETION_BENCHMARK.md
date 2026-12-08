@@ -16,6 +16,9 @@ not underlying plant records. It extends the
 scrutiny, detected violations, enforcement actions, and an independent
 end-line outcome separate. They need not move in proportion.
 
+The separate [Table I risk-set benchmark](GUJARAT_PENALTY_RISK_SETS.md)
+tracks coded action counts across rounds, not assignment effects.
+
 ## Which outcomes responded?
 
 These are the adjusted assignment effects and reported standard errors
