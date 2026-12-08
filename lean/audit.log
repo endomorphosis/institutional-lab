@@ -1851,3 +1851,10 @@
 'UkRecallReplacement.one_bypass_adds_exactly_one' depends on axioms: [propext]
 'UkRecallReplacement.same_party_does_not_identify_same_incumbent' does not depend on any axioms
 'UkRecallReplacement.label_baseline_can_change_transition' does not depend on any axioms
+'GervaisRecallJoint.at_least_three_moment_lower' depends on axioms: [propext, Quot.sound]
+'GervaisRecallJoint.at_least_three_moment_upper' depends on axioms: [propext, Quot.sound]
+'GervaisRecallJoint.at_least_three_gervais_outer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GervaisRecallJoint.equal_margins_different_unanimity' does not depend on any axioms
+'GervaisRecallJoint.returned_ballot_majority_not_fixed_by_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

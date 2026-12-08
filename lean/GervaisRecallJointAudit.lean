@@ -1,0 +1,7 @@
+import GervaisRecallJoint
+
+#print axioms GervaisRecallJoint.at_least_three_moment_lower
+#print axioms GervaisRecallJoint.at_least_three_moment_upper
+#print axioms GervaisRecallJoint.at_least_three_gervais_outer
+#print axioms GervaisRecallJoint.equal_margins_different_unanimity
+#print axioms GervaisRecallJoint.returned_ballot_majority_not_fixed_by_range
