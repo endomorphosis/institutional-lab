@@ -1,0 +1,164 @@
+{
+  "note": "Conditional common-estimator bridge using rounded margins; not raw linkage, new inference or a measured mechanism.",
+  "panels": {
+    "NREGS": {
+      "adjusted": {
+        "columns": [
+          2,
+          4,
+          6
+        ],
+        "reason": "baseline GP mean of respective dependent variable",
+        "status": "not_a_certified_common_design"
+      },
+      "printed": {
+        "cases": [
+          5143,
+          5107,
+          5143,
+          5107,
+          5143,
+          5107
+        ],
+        "control_mean": [
+          "127",
+          "127",
+          "146",
+          "146",
+          "-20",
+          "-20"
+        ],
+        "effect": [
+          "11",
+          "9.6",
+          "35",
+          "35",
+          "-24",
+          "-25"
+        ],
+        "se": [
+          "12",
+          "12",
+          "16",
+          "16",
+          "13",
+          "13"
+        ],
+        "unit": "rupees per household-week"
+      },
+      "unadjusted": {
+        "central_correlation": "77/128",
+        "central_covariance": "231/2",
+        "columns": [
+          1,
+          3,
+          5
+        ],
+        "correlation_rounding_range": [
+          "761/1426",
+          "33/50"
+        ],
+        "covariance_rounding_range": [
+          "761/8",
+          "1089/8"
+        ],
+        "difference_of_variances_lower": "761/4",
+        "equal_reported_count": 5143,
+        "independent_gap_variance": "400",
+        "paired_reported_gap_variance": "169",
+        "rounded_common_control_gap_range": [
+          "-20",
+          "-39/2"
+        ],
+        "rounded_common_gap_effect_range": [
+          "-49/2",
+          "-47/2"
+        ],
+        "rounded_effect_difference_range": [
+          "-25",
+          "-23"
+        ]
+      }
+    },
+    "SSP": {
+      "adjusted": {
+        "columns": [
+          2,
+          4,
+          6
+        ],
+        "reason": "baseline GP mean of respective dependent variable",
+        "status": "not_a_certified_common_design"
+      },
+      "printed": {
+        "cases": [
+          3330,
+          3135,
+          3330,
+          3135,
+          3330,
+          3135
+        ],
+        "control_mean": [
+          "251",
+          "251",
+          "236",
+          "236",
+          "15",
+          "15"
+        ],
+        "effect": [
+          "4.3",
+          "5.1",
+          "12",
+          "12",
+          "-7.5",
+          "-7"
+        ],
+        "se": [
+          "5.3",
+          "5.4",
+          "5.9",
+          "6.1",
+          "3.9",
+          "3.9"
+        ],
+        "unit": "rupees per beneficiary-month"
+      },
+      "unadjusted": {
+        "central_correlation": "4769/6254",
+        "central_covariance": "4769/200",
+        "columns": [
+          1,
+          3,
+          5
+        ],
+        "correlation_rounding_range": [
+          "203/270",
+          "19681/25466"
+        ],
+        "covariance_rounding_range": [
+          "18473/800",
+          "19681/800"
+        ],
+        "difference_of_variances_lower": "18473/400",
+        "equal_reported_count": 3330,
+        "independent_gap_variance": "629/10",
+        "paired_reported_gap_variance": "1521/100",
+        "rounded_common_control_gap_range": [
+          "29/2",
+          "31/2"
+        ],
+        "rounded_common_gap_effect_range": [
+          "-151/20",
+          "-149/20"
+        ],
+        "rounded_effect_difference_range": [
+          "-33/4",
+          "-143/20"
+        ]
+      }
+    }
+  },
+  "schema": 1
+}

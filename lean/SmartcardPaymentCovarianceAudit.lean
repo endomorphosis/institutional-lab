@@ -1,0 +1,6 @@
+import SmartcardPaymentCovariance
+#print axioms SmartcardPaymentCovariance.matched_gap_change
+#print axioms SmartcardPaymentCovariance.positive_covariance_iff
+#print axioms SmartcardPaymentCovariance.nregs_rounding_positive
+#print axioms SmartcardPaymentCovariance.ssp_rounding_positive
+#print axioms SmartcardPaymentCovariance.nregs_printed_center
