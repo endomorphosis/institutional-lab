@@ -1,0 +1,7 @@
+import SmartcardDay14Coverage
+
+#print axioms SmartcardDay14Coverage.paid_day_14_is_timely
+#print axioms SmartcardDay14Coverage.unpaid_needs_later_date
+#print axioms SmartcardDay14Coverage.future_receipt_is_unknown
+#print axioms SmartcardDay14Coverage.day_14_interview_asymmetry
+#print axioms SmartcardDay14Coverage.sharp_completion_counts

@@ -1931,3 +1931,8 @@
 'ReceiptCalibrationGate.published_known_match_iff' depends on axioms: [propext, Quot.sound]
 'ReceiptCalibrationGate.synthetic_cannot_match' does not depend on any axioms
 'ReceiptCalibrationGate.fitting_never_authorized' does not depend on any axioms
+'SmartcardDay14Coverage.paid_day_14_is_timely' depends on axioms: [propext]
+'SmartcardDay14Coverage.unpaid_needs_later_date' depends on axioms: [propext]
+'SmartcardDay14Coverage.future_receipt_is_unknown' depends on axioms: [propext]
+'SmartcardDay14Coverage.day_14_interview_asymmetry' does not depend on any axioms
+'SmartcardDay14Coverage.sharp_completion_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
