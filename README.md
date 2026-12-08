@@ -125,6 +125,7 @@ The [exit-priority signal experiment](docs/EXIT_PRIORITY_SIGNAL.md) distinguishe
 The [Archigos score-coarsening audit](docs/ARCHIGOS_SCORE_COARSENING.md) separates forecasting exit timing, category, and whether a leader spell has ended.
 The [exit-only Archigos comparison](docs/ARCHIGOS_EXIT_ONLY.md) scores category forecasts conditional on exit and bounds the changing cohort denominator.
 The [linked SHED savings-readiness audit](docs/SHED_READINESS.md) separates net stability from individual transitions and bounds the ambiguous savings band.
+The [priority audit](docs/PRIORITY_AUDIT.md) shows why selective exit records cannot identify the sign of a different rule's payoff.
 
 ### Household, income and labor boundaries
 The [wage-remedy recipient audit](docs/FLSA_RECIPIENT_OVERLAP.md) separates published back wages from distinct recipient reach. Conditional integer bounds expose how much the result depends on treating four reported categories as exhaustive; neither assumption is an identified enforcement parameter.

@@ -1,0 +1,8 @@
+import PriorityAudit
+
+#print axioms PriorityAudit.audit_counts_sharp
+#print axioms PriorityAudit.optional_rationality_same_integer_cutoff
+#print axioms PriorityAudit.exact_forced_sign
+#print axioms PriorityAudit.extreme_payoffs
+#print axioms PriorityAudit.incomplete_audit_can_leave_tie_and_gain
+#print axioms PriorityAudit.complete_audit_identifies
