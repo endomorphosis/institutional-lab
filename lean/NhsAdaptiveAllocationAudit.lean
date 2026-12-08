@@ -1,0 +1,7 @@
+import NhsAdaptiveAllocation
+
+#print axioms NhsAdaptiveAllocation.feedback_weakly_dominates_fixed
+#print axioms NhsAdaptiveAllocation.strict_crossing_with_positive_weights
+#print axioms NhsAdaptiveAllocation.same_known_rates_no_two_action_reallocation_gain
+#print axioms NhsAdaptiveAllocation.known_finite_two_action_exact_scaled
+#print axioms NhsAdaptiveAllocation.one_action_feedback_no_earlier_observation
