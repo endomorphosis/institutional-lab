@@ -1,0 +1,7 @@
+import ShedReadiness
+
+#print axioms ShedReadiness.net_equals_gain_minus_loss
+#print axioms ShedReadiness.gross_switch_bounds_signed_net
+#print axioms ShedReadiness.both_ready_marginal_bound
+#print axioms ShedReadiness.summing_transition_measure_keeps_bounds
+#print axioms ShedReadiness.zero_net_does_not_exclude_churn
