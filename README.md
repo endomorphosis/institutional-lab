@@ -136,7 +136,7 @@ The [shared review queue assay](docs/APPEAL_REVIEW_PRIORITY.md) tests how a fixe
 
 The [randomized counsel-offer endpoint audit](docs/COUNSEL_POSSESSION.md) separates court possession orders from coded possession at the end of a dispute and rejects mismatched intake scopes.
 
-The [village plebiscite robustness audit](docs/PLEBISCITE_ROBUSTNESS.md) separates project choice and reported appraisal, and shows what changes between regressions when their paired errors are unknown.
+The [village plebiscite robustness audit](docs/PLEBISCITE_ROBUSTNESS.md) separates project choice and reported appraisal, and shows what changes between regressions when their paired errors are unknown. The [available project-type audit](docs/PLEBISCITE_AGENDA.md) shows why even a known mean menu difference need not reveal which group's menu was narrower more often.
 
 ### Household, income and labor boundaries
 The [wage-remedy recipient audit](docs/FLSA_RECIPIENT_OVERLAP.md) separates published back wages from distinct recipient reach. Conditional integer bounds expose how much the result depends on treating four reported categories as exhaustive; neither assumption is an identified enforcement parameter.
