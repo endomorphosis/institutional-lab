@@ -1,0 +1,8 @@
+import SmartcardPaymentDeadline
+#print axioms SmartcardPaymentDeadline.deadline_costs_lower_deviation
+#print axioms SmartcardPaymentDeadline.aggregate_deadline_bound
+#print axioms SmartcardPaymentDeadline.fixed_reference_ceiling
+#print axioms SmartcardPaymentDeadline.variable_reference_row_count
+#print axioms SmartcardPaymentDeadline.variable_reference_lag_sum
+#print axioms SmartcardPaymentDeadline.variable_reference_deviation_sum
+#print axioms SmartcardPaymentDeadline.variable_reference_timely_sum

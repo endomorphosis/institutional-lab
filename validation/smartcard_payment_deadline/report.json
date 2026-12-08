@@ -1,0 +1,242 @@
+{
+  "empirical_deadline_share": null,
+  "fixed_reference_bounds": {
+    "lower": 0,
+    "lower_deviation_budget": 6,
+    "reference_day": 34,
+    "upper": "3/10"
+  },
+  "limitation": "Synthetic timing observations at exact printed centers; no fitted treatment or control distribution.",
+  "printed": {
+    "cases": [
+      14213,
+      7201,
+      14213,
+      7201
+    ],
+    "control_mean": [
+      "34",
+      "34",
+      "12",
+      "12"
+    ],
+    "effect": [
+      "-5.8",
+      "-10",
+      "-2.5",
+      "-4.7"
+    ],
+    "se": [
+      "3.5",
+      "3.5",
+      ".99",
+      "1.6"
+    ]
+  },
+  "schema": 1,
+  "source_scope": {
+    "columns": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "deadline_inclusive_days": 14,
+    "deviation_reference": "week_specific_mandal_level_median_lag",
+    "lag_end": "payment_received",
+    "lag_start": "end_of_study_week",
+    "panel": "NREGS",
+    "schema": 1,
+    "time_unit": "days",
+    "unit": "individual-week"
+  },
+  "variable_reference_ceiling": {
+    "attained": false,
+    "support_ceiling_assumed": false,
+    "supremum": 1
+  },
+  "witnesses": [
+    {
+      "id": "fixed_reference_lower",
+      "summary": {
+        "absolute_deviation_total": 96,
+        "count": 8,
+        "lag_total": 272,
+        "mean_absolute_deviation": "12",
+        "mean_lag": "34",
+        "timely_count": 0,
+        "timely_share": "0"
+      },
+      "weeks": [
+        [
+          34,
+          [
+            [
+              18,
+              3
+            ],
+            [
+              34,
+              2
+            ],
+            [
+              50,
+              3
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "fixed_reference_sharp_upper",
+      "summary": {
+        "absolute_deviation_total": 120,
+        "count": 10,
+        "lag_total": 340,
+        "mean_absolute_deviation": "12",
+        "mean_lag": "34",
+        "timely_count": 3,
+        "timely_share": "3/10"
+      },
+      "weeks": [
+        [
+          34,
+          [
+            [
+              14,
+              3
+            ],
+            [
+              34,
+              4
+            ],
+            [
+              54,
+              3
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "variable_reference_n2",
+      "summary": {
+        "absolute_deviation_total": 192,
+        "count": 16,
+        "lag_total": 544,
+        "mean_absolute_deviation": "12",
+        "mean_lag": "34",
+        "timely_count": 8,
+        "timely_share": "1/2"
+      },
+      "weeks": [
+        [
+          14,
+          [
+            [
+              14,
+              8
+            ]
+          ]
+        ],
+        [
+          54,
+          [
+            [
+              22,
+              3
+            ],
+            [
+              54,
+              2
+            ],
+            [
+              86,
+              3
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "variable_reference_n4",
+      "summary": {
+        "absolute_deviation_total": 384,
+        "count": 32,
+        "lag_total": 1088,
+        "mean_absolute_deviation": "12",
+        "mean_lag": "34",
+        "timely_count": 24,
+        "timely_share": "3/4"
+      },
+      "weeks": [
+        [
+          14,
+          [
+            [
+              14,
+              24
+            ]
+          ]
+        ],
+        [
+          94,
+          [
+            [
+              30,
+              3
+            ],
+            [
+              94,
+              2
+            ],
+            [
+              158,
+              3
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "variable_reference_n20",
+      "summary": {
+        "absolute_deviation_total": 1920,
+        "count": 160,
+        "lag_total": 5440,
+        "mean_absolute_deviation": "12",
+        "mean_lag": "34",
+        "timely_count": 152,
+        "timely_share": "19/20"
+      },
+      "weeks": [
+        [
+          14,
+          [
+            [
+              14,
+              152
+            ]
+          ]
+        ],
+        [
+          414,
+          [
+            [
+              94,
+              3
+            ],
+            [
+              414,
+              2
+            ],
+            [
+              734,
+              3
+            ]
+          ]
+        ]
+      ]
+    }
+  ]
+}
