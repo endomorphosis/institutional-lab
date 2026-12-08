@@ -1,0 +1,8 @@
+import SmartcardPaidYetWeights
+#print axioms SmartcardPaidYetWeights.equal_weights_identify_count_center
+#print axioms SmartcardPaidYetWeights.ratio_three_central_count_bounds
+#print axioms SmartcardPaidYetWeights.ratio_nine_central_count_bounds
+#print axioms SmartcardPaidYetWeights.ratio_three_display_envelope
+#print axioms SmartcardPaidYetWeights.ratio_nine_display_envelope
+#print axioms SmartcardPaidYetWeights.ratio_nine_low_count_witness
+#print axioms SmartcardPaidYetWeights.ratio_nine_high_count_witness
