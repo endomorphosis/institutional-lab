@@ -1,0 +1,56 @@
+{
+  "totals": {
+    "all": 52294,
+    "binary_initial": 29504,
+    "appealed": 3606
+  },
+  "rows": {
+    "approved": {
+      "appeal_rate": "2238/5633",
+      "opposite_given_appeal": "65/373",
+      "opposite_given_initial": "390/5633"
+    },
+    "denied": {
+      "appeal_rate": "456/7957",
+      "opposite_given_appeal": "305/1368",
+      "opposite_given_initial": "305/23871"
+    }
+  },
+  "gross_binary_flip": 695,
+  "signed_binary_approval_change": -85,
+  "nonbinary_loss_of_approval": 106,
+  "carry_forward_final_approvals": 5442,
+  "carry_forward_net_approval_change": -191,
+  "pooled_binary_flip_rates": {
+    "all": "695/52294",
+    "binary_initial": "695/29504",
+    "appealed": "695/3606"
+  },
+  "discrepancy": {
+    "denied_terminal_sum": 1388,
+    "denied_header": 1368,
+    "excess": 20
+  },
+  "rounding_sensitivity": {
+    "single_cell_repairs": [
+      {
+        "status": "other",
+        "count": 107
+      }
+    ],
+    "compatible_tables": 1638,
+    "denied_to_approved_bounds": [
+      295,
+      307
+    ],
+    "gross_binary_flip_bounds": [
+      685,
+      697
+    ],
+    "signed_binary_approval_change_bounds": [
+      -95,
+      -83
+    ],
+    "paired_ranking_robust": true
+  }
+}

@@ -1,0 +1,6 @@
+import AppealDisposition
+#print axioms AppealDisposition.approval_carry_forward
+#print axioms AppealDisposition.gross_at_least_signed
+#print axioms AppealDisposition.same_net_different_gross
+#print axioms AppealDisposition.opposite_rate_order_changes
+#print axioms AppealDisposition.opposite_rate_order_robust
