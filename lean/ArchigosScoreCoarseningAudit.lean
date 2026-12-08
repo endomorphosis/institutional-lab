@@ -1,0 +1,7 @@
+import ArchigosScoreCoarsening
+
+#print axioms ArchigosScoreCoarsening.merge_errors
+#print axioms ArchigosScoreCoarsening.merge_squared_error
+#print axioms ArchigosScoreCoarsening.onehot_squared_form
+#print axioms ArchigosScoreCoarsening.shared_path_within_component_relaxation
+#print axioms ArchigosScoreCoarsening.coarsening_can_reverse_squared_order
