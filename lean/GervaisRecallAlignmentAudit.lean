@@ -1,0 +1,7 @@
+import GervaisRecallAlignment
+
+#print axioms GervaisRecallAlignment.council_moment_cap
+#print axioms GervaisRecallAlignment.totals_force_eighteen
+#print axioms GervaisRecallAlignment.non_yes_scaled_contrast
+#print axioms GervaisRecallAlignment.explicit_no_scaled_contrast
+#print axioms GervaisRecallAlignment.both_signs_at_abstract_endpoints

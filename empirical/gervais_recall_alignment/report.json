@@ -1,0 +1,73 @@
+{
+  "returned_ballots": 446,
+  "yes": [
+    272,
+    279,
+    271,
+    280
+  ],
+  "no": [
+    169,
+    166,
+    171,
+    164
+  ],
+  "undervotes": [
+    5,
+    1,
+    4,
+    2
+  ],
+  "threshold": 2,
+  "components": {
+    "mayor_yes": {
+      "denominator": 272,
+      "lower": 18,
+      "upper": 272
+    },
+    "mayor_non_yes": {
+      "denominator": 174,
+      "lower": 0,
+      "upper": 174
+    },
+    "mayor_no": {
+      "denominator": 169,
+      "lower": 0,
+      "upper": 169
+    }
+  },
+  "contrasts": {
+    "non_yes": {
+      "lower": "-127/136",
+      "upper": "1"
+    },
+    "explicit_no": {
+      "lower": "-127/136",
+      "upper": "1"
+    }
+  },
+  "witnesses": {
+    "lower": {
+      "NYYY": 169,
+      "UYYY": 5,
+      "YNNY": 88,
+      "YNYN": 78,
+      "YUYN": 1,
+      "YYNN": 83,
+      "YYUN": 2,
+      "YYUU": 2,
+      "YYYY": 18
+    },
+    "upper": {
+      "NNNN": 154,
+      "NNNY": 7,
+      "NUNY": 1,
+      "NYNN": 4,
+      "NYUN": 1,
+      "NYUU": 2,
+      "UNNN": 5,
+      "YYUY": 1,
+      "YYYY": 271
+    }
+  }
+}
