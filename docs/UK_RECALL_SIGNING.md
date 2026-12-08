@@ -95,6 +95,9 @@ readings, statute interpretation, causal participation, removal hazard,
 replacement timing, or any governance-regime claim. The audit changes no
 model defaults and starts no simulation worlds.
 
+The [replacement benchmark](UK_RECALL_REPLACEMENT.md) separately follows the
+threshold outcomes to immediate selection and checks two party baselines.
+
 ## Reproduce
 
 See the [source manifest](../empirical/uk_recall_signing/sources.json).
