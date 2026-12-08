@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "papers": {
+    "district": {
+      "url": "https://harvardlawreview.org/wp-content/uploads/2013/02/vol126_%20greiner_wolos_pattanayak_hennessy.pdf",
+      "sha256": "9db51c09807c04483a50d6805ee0a6f1bb76794144b3eed6878147d63e0b6a33"
+    },
+    "housing": {
+      "url": "https://homelinemn.org/wp-content/uploads/1-Greiner-Housing-Court-Article.pdf",
+      "sha256": "b82b46a2270a0b44ed503d43a589e3a985ed995967c69893f15113ddbbd10ae1"
+    }
+  },
+  "rows": [
+    {"id":"district_actual","site":"district","scope":"study_cases","weight":"unweighted","endpoint":"actual","treated":34,"control":62,"locator":"Table 3, p927/PDF 27"},
+    {"id":"district_judgment","site":"district","scope":"study_cases","weight":"unweighted","endpoint":"judgment","treated":17,"control":75,"locator":"Table 3, p927/PDF 27"},
+    {"id":"district_writ","site":"district","scope":"study_cases","weight":"unweighted","endpoint":"writ","treated":12,"control":60,"locator":"Table 3 continuation, p928/PDF 28"},
+    {"id":"district_weighted_actual","site":"district","scope":"study_cases","weight":"weighted","endpoint":"actual","treated":38,"control":60,"locator":"Footnote 88, p928/PDF 28"},
+    {"id":"housing_all_actual","site":"housing","scope":"notice_and_complaint","weight":"unweighted","endpoint":"actual","treated":67,"control":66,"locator":"Captioned Table 2, p26/PDF 26"},
+    {"id":"housing_judgment","site":"housing","scope":"complaint_at_intake","weight":"unweighted","endpoint":"judgment","treated":32,"control":27,"locator":"Captioned Table 2, p26/PDF 26"},
+    {"id":"housing_writ","site":"housing","scope":"complaint_at_intake","weight":"unweighted","endpoint":"writ","treated":29,"control":23,"locator":"Captioned Table 2, p26/PDF 26"},
+    {"id":"housing_complaint_actual","site":"housing","scope":"complaint_at_intake","weight":"unweighted","endpoint":"actual","treated":74,"control":66,"locator":"Footnote 40, pp43–44/PDF 43–44"}
+  ]
+}

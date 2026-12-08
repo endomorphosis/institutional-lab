@@ -1,0 +1,5 @@
+import CounselPossession
+#print axioms CounselPossession.contrast_gap
+#print axioms CounselPossession.display_gap_bound
+#print axioms CounselPossession.strict_negative_guard
+#print axioms CounselPossession.touching_zero_does_not_certify_strict

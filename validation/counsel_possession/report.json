@@ -1,0 +1,92 @@
+{
+  "comparisons": [
+    {
+      "actual": "district_actual",
+      "display_only_bounds_pp": [
+        "-32",
+        "-28"
+      ],
+      "display_only_strict_sign": "negative",
+      "legal": "district_judgment",
+      "proxy_minus_actual_pp": -30,
+      "status": "same_published_scope"
+    },
+    {
+      "actual": "district_actual",
+      "display_only_bounds_pp": [
+        "-22",
+        "-18"
+      ],
+      "display_only_strict_sign": "negative",
+      "legal": "district_writ",
+      "proxy_minus_actual_pp": -20,
+      "status": "same_published_scope"
+    },
+    {
+      "actual": "housing_complaint_actual",
+      "display_only_bounds_pp": [
+        "-5",
+        "-1"
+      ],
+      "display_only_strict_sign": "negative",
+      "legal": "housing_judgment",
+      "proxy_minus_actual_pp": -3,
+      "status": "same_published_scope"
+    },
+    {
+      "actual": "housing_complaint_actual",
+      "display_only_bounds_pp": [
+        "-4",
+        "0"
+      ],
+      "display_only_strict_sign": "not_strict",
+      "legal": "housing_writ",
+      "proxy_minus_actual_pp": -2,
+      "status": "same_published_scope"
+    },
+    {
+      "actual": "housing_all_actual",
+      "legal": "housing_judgment",
+      "mismatches": [
+        "scope"
+      ],
+      "status": "incompatible_published_scope"
+    },
+    {
+      "actual": "housing_all_actual",
+      "legal": "housing_writ",
+      "mismatches": [
+        "scope"
+      ],
+      "status": "incompatible_published_scope"
+    },
+    {
+      "actual": "district_weighted_actual",
+      "legal": "district_judgment",
+      "mismatches": [
+        "weight"
+      ],
+      "status": "incompatible_published_scope"
+    },
+    {
+      "actual": "district_weighted_actual",
+      "legal": "district_writ",
+      "mismatches": [
+        "weight"
+      ],
+      "status": "incompatible_published_scope"
+    }
+  ],
+  "endpoint_contrasts_pp": {
+    "district_actual": -28,
+    "district_judgment": -58,
+    "district_weighted_actual": -22,
+    "district_writ": -48,
+    "housing_all_actual": 1,
+    "housing_complaint_actual": 8,
+    "housing_judgment": 5,
+    "housing_writ": 6
+  },
+  "note": "Published assignment margins; display tolerance is not sampling uncertainty.",
+  "schema": 1
+}
