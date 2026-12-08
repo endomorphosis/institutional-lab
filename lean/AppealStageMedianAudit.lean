@@ -1,0 +1,5 @@
+import AppealStageMedian
+#print axioms AppealStageMedian.pointwise_delay_bound
+#print axioms AppealStageMedian.middle_ranks_in_tie_block
+#print axioms AppealStageMedian.doubled_median_order
+#print axioms AppealStageMedian.same_later_clock_endpoints
