@@ -1,0 +1,6 @@
+import PlebisciteCovariance
+#print axioms PlebisciteCovariance.variance_endpoints
+#print axioms PlebisciteCovariance.strict_crossing_rearrangement
+#print axioms PlebisciteCovariance.crossing_for_every_variance
+#print axioms PlebisciteCovariance.no_crossing_at_or_below_lower
+#print axioms PlebisciteCovariance.boundary_can_tie
