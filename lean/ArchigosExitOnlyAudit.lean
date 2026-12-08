@@ -1,0 +1,7 @@
+import ArchigosExitOnly
+
+#print axioms ArchigosExitOnly.swap_weakly_lowers_sum
+#print axioms ArchigosExitOnly.denominator_count_keeps_bound
+#print axioms ArchigosExitOnly.added_exit_mean_comparison
+#print axioms ArchigosExitOnly.no_exit_excludes_positive_denominator
+#print axioms ArchigosExitOnly.endpoint_means_need_not_bound_intermediate
