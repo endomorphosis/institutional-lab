@@ -54,7 +54,8 @@ closure is not verified, the diagnostic does not return even that
 conditional range. On day-level data the result would concern
 calendar-bin separation, not an exact number of hours. The evaluator
 handles at most eight labeled releases, permits verified fixed links,
-and refuses a rate for inconsistent or empty inputs.
+and refuses a rate for inconsistent or empty inputs. For a different observation contract that allows
+unlinked releases and offers, see the [partial reoffer bounds](PARTIAL_REOFFER_BOUNDS.md).
 
 ## Validation and application boundary
 

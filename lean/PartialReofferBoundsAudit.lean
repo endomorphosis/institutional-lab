@@ -1,0 +1,8 @@
+import PartialReofferBounds
+
+#print axioms PartialReofferBounds.audited_count_bounds
+#print axioms PartialReofferBounds.tighter_count_window_refines
+#print axioms PartialReofferBounds.cutoff_coverage_monotone
+#print axioms PartialReofferBounds.open_observables_allow_both_contrast_signs
+#print axioms PartialReofferBounds.one_late_link_does_not_establish_a_timely_dispatch
+#print axioms PartialReofferBounds.full_link_contrast_is_nonnegative_in_toy
