@@ -1,0 +1,9 @@
+import MatchedAgendaOverride
+#print axioms MatchedAgendaOverride.nominal_has_no_vote
+#print axioms MatchedAgendaOverride.nominal_can_qualify_without_passage
+#print axioms MatchedAgendaOverride.passage_needs_majority
+#print axioms MatchedAgendaOverride.no_service_without_readiness
+#print axioms MatchedAgendaOverride.service_follows_passage
+#print axioms MatchedAgendaOverride.matched_majority_clocks
+#print axioms MatchedAgendaOverride.inclusive_boundary
+#print axioms MatchedAgendaOverride.day_four_passage_without_service
