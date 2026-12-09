@@ -1,0 +1,8 @@
+import StandbyExitNotice
+
+#print axioms StandbyExitNotice.standby_adds_b_use
+#print axioms StandbyExitNotice.timely_preserves_exits
+#print axioms StandbyExitNotice.late_loses_joint_ready_exits
+#print axioms StandbyExitNotice.closed_c_standby_adds_exits
+#print axioms StandbyExitNotice.late_standby_can_win_privately
+#print axioms StandbyExitNotice.two_ticket_witness

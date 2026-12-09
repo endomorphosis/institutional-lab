@@ -1945,3 +1945,9 @@
 'ChargeEnforcementCoverage.audit_resolved_only_served_higher' does not depend on any axioms
 'ChargeEnforcementCoverage.audit_admissible_completions_reverse_rank' does not depend on any axioms
 'ChargeEnforcementCoverage.audit_full_frame_completion_endpoints' does not depend on any axioms
+'StandbyExitNotice.standby_adds_b_use' depends on axioms: [propext, Quot.sound]
+'StandbyExitNotice.timely_preserves_exits' depends on axioms: [propext, Quot.sound]
+'StandbyExitNotice.late_loses_joint_ready_exits' depends on axioms: [propext, Quot.sound]
+'StandbyExitNotice.closed_c_standby_adds_exits' depends on axioms: [propext, Quot.sound]
+'StandbyExitNotice.late_standby_can_win_privately' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StandbyExitNotice.two_ticket_witness' does not depend on any axioms
