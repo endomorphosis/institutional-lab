@@ -1,0 +1,122 @@
+{
+  "published_descriptive": {
+    "exhibit_4_8": {
+      "agency_count": 50,
+      "denominator": "new ports plus average count of existing billed port-ins",
+      "minutes": {
+        "max": 925,
+        "mean": 155,
+        "median": 100,
+        "min": 4,
+        "p25": 25,
+        "p75": 228,
+        "printed_ci_95": [
+          102,
+          209
+        ]
+      },
+      "rms_weeks": 8,
+      "unit": "mixed minutes per port-in count, not per billed unit-month"
+    },
+    "ongoing_heavy_subset": {
+      "agency_count": 9,
+      "approx_billing_minutes_per_year_assuming_most_time_recurring": 202,
+      "approx_incremental_minutes_per_year_vs_own_household": 102,
+      "avoided_regular_frontline_minutes_per_year": 100,
+      "mixed_mean_minutes": 31,
+      "not_separately_measured": true
+    },
+    "source": {
+      "bytes": 5566670,
+      "edition": "August 2015 final report, section 4.2.3 and Exhibit 4-8",
+      "filename": "hud-admin-fee-study-2015.pdf",
+      "pdf_pages": [
+        113,
+        114
+      ],
+      "printed_pages": [
+        70,
+        71
+      ],
+      "sha256": "2d2c7b3e97fe9b98fc5075d4430ec98effa75983c9876b0d633a8ecb37d642e9",
+      "url": "https://www.huduser.gov/portal/publications/pdf/AdminFeeStudy_2015.pdf#page=114"
+    }
+  },
+  "scope": "no actual unit-month costs, 2026 workload, settlement, behavior, or regime effects",
+  "synthetic_only": {
+    "assumed_cents_per_billing_minute": 50,
+    "assumed_full_fee_credit_cents_per_billed_month": 3574,
+    "externally_bounded_new_work": {
+      "attainable_billing_minutes": [
+        70,
+        240
+      ],
+      "billing_minutes_per_unit_month_bounds": [
+        "35",
+        "120"
+      ],
+      "status": "conditional_billing_bounds",
+      "two_month_pooled_minutes_per_count": "155"
+    },
+    "full_partition_range": {
+      "attainable_billing_minutes": [
+        0,
+        310
+      ],
+      "billing_minutes_per_unit_month_bounds": [
+        "0",
+        "155"
+      ],
+      "status": "conditional_billing_bounds",
+      "two_month_pooled_minutes_per_count": "155"
+    },
+    "incomplete_scope": {
+      "attainable_billing_minutes": null,
+      "billing_minutes_per_unit_month_bounds": null,
+      "status": "work_scope_not_closed",
+      "two_month_pooled_minutes_per_count": "155"
+    },
+    "matched_endpoint_witnesses": [
+      {
+        "assumed_billing_labor_cents_per_unit_month": "1750",
+        "assumed_fee_less_billing_labor_cents_per_unit_month": "1824",
+        "billed_unit_months": 2,
+        "billing_minutes": 70,
+        "billing_minutes_per_unit_month": "35",
+        "mixed_minutes_per_count": "155",
+        "new_minutes": 240,
+        "total_minutes": 310
+      },
+      {
+        "assumed_billing_labor_cents_per_unit_month": "6000",
+        "assumed_fee_less_billing_labor_cents_per_unit_month": "-2426",
+        "billed_unit_months": 2,
+        "billing_minutes": 240,
+        "billing_minutes_per_unit_month": "120",
+        "mixed_minutes_per_count": "155",
+        "new_minutes": 70,
+        "total_minutes": 310
+      }
+    ],
+    "no_billed_months": {
+      "attainable_billing_minutes": null,
+      "billing_minutes_per_unit_month_bounds": null,
+      "status": "no_billed_unit_months",
+      "two_month_pooled_minutes_per_count": "310"
+    },
+    "unmatched_windows": {
+      "attainable_billing_minutes": null,
+      "billing_minutes_per_unit_month_bounds": null,
+      "status": "insufficient_evidence",
+      "two_month_pooled_minutes_per_count": null
+    },
+    "window": {
+      "billed_unit_months": 2,
+      "closed_work_buckets": true,
+      "minutes": 310,
+      "new_cases": 1,
+      "new_minutes_bounds": null,
+      "same_window": true
+    }
+  }
+}
