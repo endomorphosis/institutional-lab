@@ -1,0 +1,10 @@
+import SenateAuthorityBasis
+
+#print axioms SenateAuthorityBasis.cut_bounds
+#print axioms SenateAuthorityBasis.exposures_sum
+#print axioms SenateAuthorityBasis.distinct_gate_dates
+#print axioms SenateAuthorityBasis.same_observer
+#print axioms SenateAuthorityBasis.basis_switch_same_actor
+#print axioms SenateAuthorityBasis.later_cut
+#print axioms SenateAuthorityBasis.example_exposures
+#print axioms SenateAuthorityBasis.same_observation_different_basis
