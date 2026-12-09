@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "source": "NYC Comptroller performance audit FK25PAR20005",
+  "url": "https://comptroller.nyc.gov/wp-content/uploads/documents/CCRB-NYPD-Final-Report-FK25PAR20005.pdf",
+  "sha256": "e434fd6f69147cb02e72dc707cb92c47555d840705566577a1b3365e860674a5",
+  "published": "2025-12-30",
+  "audit_scope": ["2024-01-01", "2025-09-30"],
+  "recommendation_frame": ["2024-01-04", "2025-05-29"],
+  "unit": "serious_charge_recommendation_case",
+  "endpoint": "reported_discipline_imposed_not_penalty_delivery",
+  "pdf_pages": {"scope":38,"footnote19":29,"table10":30,"table11":31},
+  "printed_pages": {"scope":33,"footnote19":24,"table10":25,"table11":26},
+  "recommended": 650,
+  "officers_described": 560,
+  "service_status_known": 627,
+  "service_status_missing": 23,
+  "served_total": 541,
+  "served": {
+    "discipline": [
+      ["plea_command_discipline_a", 19],
+      ["plea_command_discipline_b", 26],
+      ["plea_formalized_training", 14],
+      ["plea_charges_and_specifications", 5],
+      ["retained_by_commissioner_with_discipline", 5]
+    ],
+    "no_discipline": [
+      ["retained_by_commissioner_without_discipline", 1],
+      ["dismissed_by_apu", 1],
+      ["found_not_guilty", 4],
+      ["plea_no_discipline", 3],
+      ["resigned", 2]
+    ],
+    "pending": [["pending_apu",375],["pending_nypd",86]]
+  },
+  "internally_retained_without_service_total": 86,
+  "internally_retained_without_service": {
+    "discipline": [["formalized_training",3],["command_discipline_a",47],["command_discipline_b",7]],
+    "no_discipline": [["retained_without_discipline",29]],
+    "pending": []
+  }
+}

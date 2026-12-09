@@ -1,0 +1,122 @@
+{
+  "all_recommendations": {
+    "conditional_eventual_bounds": [
+      "63/325",
+      "61/65"
+    ],
+    "confirmed_share": "63/325",
+    "discipline": 126,
+    "no_discipline": 40,
+    "resolved": 166,
+    "resolved_share": "63/83",
+    "total": 650,
+    "unresolved": 484
+  },
+  "compatibility": {
+    "audit_snapshot_is_not_fixed_horizon": {
+      "calibration_authorized": false,
+      "findings": [
+        {
+          "field": "endpoint",
+          "issue": "mismatch"
+        },
+        {
+          "field": "clock",
+          "issue": "mismatch"
+        },
+        {
+          "field": "followup",
+          "issue": "mismatch"
+        }
+      ],
+      "status": "not_comparable"
+    },
+    "bounds_are_not_observations": {
+      "calibration_authorized": false,
+      "findings": [
+        {
+          "field": "evidence_kind",
+          "issue": "not_published_observation"
+        }
+      ],
+      "status": "not_published_observation"
+    },
+    "reported_flags_match_their_own_description": {
+      "calibration_authorized": false,
+      "findings": [],
+      "status": "descriptive_match_only"
+    },
+    "resolved_is_not_full_frame": {
+      "calibration_authorized": false,
+      "findings": [
+        {
+          "field": "cohort",
+          "issue": "mismatch"
+        },
+        {
+          "field": "followup",
+          "issue": "mismatch"
+        }
+      ],
+      "status": "not_comparable"
+    },
+    "service_is_not_discipline": {
+      "calibration_authorized": false,
+      "findings": [
+        {
+          "field": "cohort",
+          "issue": "mismatch"
+        },
+        {
+          "field": "endpoint",
+          "issue": "mismatch"
+        }
+      ],
+      "status": "not_comparable"
+    }
+  },
+  "flags_are_reported_dispositions_not_penalty_delivery": true,
+  "frame_label": "serious_charge_recommendation_case",
+  "is_causal": false,
+  "is_simulation": false,
+  "known_route_eventual_gap_bounds": [
+    "-24903/46526",
+    "14743/46526"
+  ],
+  "known_route_resolved_gap": "687/3440",
+  "known_service": 627,
+  "missing_service_and_outcome": 23,
+  "retained_unserved": {
+    "conditional_eventual_bounds": [
+      "57/86",
+      "57/86"
+    ],
+    "confirmed_share": "57/86",
+    "discipline": 57,
+    "no_discipline": 29,
+    "resolved": 86,
+    "resolved_share": "57/86",
+    "total": 86,
+    "unresolved": 0
+  },
+  "schema": 1,
+  "served": {
+    "conditional_eventual_bounds": [
+      "69/541",
+      "530/541"
+    ],
+    "confirmed_share": "69/541",
+    "discipline": 69,
+    "no_discipline": 11,
+    "resolved": 80,
+    "resolved_share": "69/80",
+    "total": 541,
+    "unresolved": 461
+  },
+  "service_bounds_on_full_frame": [
+    "541/650",
+    "282/325"
+  ],
+  "service_recorded_among_known": "541/627",
+  "source_sha256": "fa38ba501797f7bf30102f0fa16069864942162555af5e9973c99c49f1a850a0"
+}
