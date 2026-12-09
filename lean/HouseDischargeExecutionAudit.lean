@@ -1,0 +1,10 @@
+import HouseDischargeExecution
+
+#print axioms HouseDischargeExecution.completed_iff
+#print axioms HouseDischargeExecution.preflight_stops
+#print axioms HouseDischargeExecution.offset_stops
+#print axioms HouseDischargeExecution.failed_votes
+#print axioms HouseDischargeExecution.tied_fails
+#print axioms HouseDischargeExecution.held_yea_robust
+#print axioms HouseDischargeExecution.signature_edge
+#print axioms HouseDischargeExecution.three_tallies

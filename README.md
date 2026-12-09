@@ -57,6 +57,8 @@ The [Commons oath-clock audit](docs/COMMONS_OATH_CLOCK.md) separates vacancy, wr
 
 The [House agenda-threshold audit](docs/HOUSE_AGENDA_THRESHOLD.md) records a successor’s pivotal 218th petition signature, actual calendar entry, and two nonpivotal floor ballots. Later passage used suspension, not discharge.
 
+The [House discharge-execution audit](docs/HOUSE_DISCHARGE_EXECUTION.md) follows an exercised discharge petition through notice, discharge, separate rule adoption and House passage. It links the signers to three distinct voting coalitions without treating a reached threshold as a completed outcome.
+
 The [Senate authority-basis audit](docs/SENATE_AUTHORITY_BASIS.md) distinguishes a changed officeholder from a changed basis of authority. Appointment and election can occur in sequence for the same person, with identical office-coverage counts.
 
 The [historical succession forecast audit](docs/SUCCESSION_LABEL_TRANSPORT.md) separates transport across polities from transport across eras. The archival primogeniture label improves average held-out-polity scores, but alternative deposition codings reverse the forward comparison for 1600–1699. No default turnover rate is changed.
