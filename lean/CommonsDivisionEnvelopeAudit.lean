@@ -1,0 +1,10 @@
+import CommonsDivisionEnvelope
+
+#print axioms CommonsDivisionEnvelope.deletion_envelope
+#print axioms CommonsDivisionEnvelope.replacement_envelope
+#print axioms CommonsDivisionEnvelope.deletion_keeps_sign
+#print axioms CommonsDivisionEnvelope.replacement_keeps_sign
+#print axioms CommonsDivisionEnvelope.sharp_extremes
+#print axioms CommonsDivisionEnvelope.tie_and_flip
+#print axioms CommonsDivisionEnvelope.margins_exceed_six
+#print axioms CommonsDivisionEnvelope.recorded_case_sign

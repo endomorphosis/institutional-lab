@@ -53,7 +53,7 @@ The [Medicaid appeal remedy audit](docs/MEDICAID_APPEAL_REMEDY.md) bounds favora
 
 The [FDIC resolution-clock audit](docs/FDIC_RESOLUTION_CLOCK.md) shows why a terminal private-acquisition code does not establish an immediate private successor or voluntary depositor exit. The [bid comparability audit](docs/FDIC_BID_COMPARABILITY.md) shows how the public discount ranking changes when displayed asset purchases and bid terms are screened separately; it does not reconstruct the FDIC cost test. The [dividend deadline audit](docs/FDIC_DIVIDEND_DEADLINE.md) separates posted recovery rates from spendable cash at a replacement deadline. The [insured-access coverage audit](docs/FDIC_ACCESS_COVERAGE.md) distinguishes first-access targets from counting people and their covered balances at a deadline.
 
-The [Commons oath-clock audit](docs/COMMONS_OATH_CLOCK.md) separates vacancy, writ motion, poll and authority to participate in Chamber proceedings; a common 46-day gap contains no intervening sitting dates.
+The [Commons oath-clock audit](docs/COMMONS_OATH_CLOCK.md) separates vacancy, writ motion, poll and authority to participate in Chamber proceedings; a common 46-day gap contains no intervening sitting dates. The [division-envelope audit](docs/COMMONS_DIVISION_ENVELOPE.md) checks those successors' recorded votes and separates participation from a fixed-count pivot.
 
 The [historical succession forecast audit](docs/SUCCESSION_LABEL_TRANSPORT.md) separates transport across polities from transport across eras. The archival primogeniture label improves average held-out-polity scores, but alternative deposition codings reverse the forward comparison for 1600–1699. No default turnover rate is changed.
 
