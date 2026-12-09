@@ -1,0 +1,9 @@
+import ProtectedExitFallback
+
+#print axioms ProtectedExitFallback.reoffer_at_deadline
+#print axioms ProtectedExitFallback.on_time_transfers_fallback_without_losing_exits
+#print axioms ProtectedExitFallback.late_release_loses_only_y_ticket_exits
+#print axioms ProtectedExitFallback.protection_beats_direct_iff
+#print axioms ProtectedExitFallback.unprotected_beats_direct_iff
+#print axioms ProtectedExitFallback.late_reoffer_margin_change
+#print axioms ProtectedExitFallback.four_ticket_witness

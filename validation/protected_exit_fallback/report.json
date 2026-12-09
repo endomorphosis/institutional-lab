@@ -1,0 +1,217 @@
+{
+  "full_grid_sha256": "a73c117edd92e8354a8671d07f4f14e4d897e157e681b5937fa67feea07195b6",
+  "physical_rows": 70,
+  "routes": [
+    "xb",
+    "yb",
+    "yc",
+    "zc"
+  ],
+  "scaled_gain_yb_loss_zc_loss": [
+    [
+      41,
+      6,
+      5
+    ],
+    [
+      41,
+      6,
+      -5
+    ],
+    [
+      41,
+      -6,
+      5
+    ],
+    [
+      41,
+      -6,
+      -5
+    ],
+    [
+      45,
+      6,
+      5
+    ],
+    [
+      45,
+      6,
+      -5
+    ],
+    [
+      45,
+      -6,
+      5
+    ],
+    [
+      45,
+      -6,
+      -5
+    ]
+  ],
+  "scope": "synthetic, no fitted parameters or society result",
+  "summary": {
+    "exclusive_lag0": {
+      "fewer_exits": 0,
+      "more_exits": 20,
+      "more_y_fewer_z": 0,
+      "pairs": 70,
+      "same_exits": 50,
+      "strict_deterrence_added": 4,
+      "strict_deterrence_lost": 0
+    },
+    "exclusive_lag1": {
+      "fewer_exits": 0,
+      "more_exits": 0,
+      "more_y_fewer_z": 0,
+      "pairs": 70,
+      "same_exits": 70,
+      "strict_deterrence_added": 0,
+      "strict_deterrence_lost": 0
+    },
+    "unprotected_lag0": {
+      "fewer_exits": 0,
+      "more_exits": 3,
+      "more_y_fewer_z": 7,
+      "pairs": 85,
+      "same_exits": 82,
+      "strict_deterrence_added": 1,
+      "strict_deterrence_lost": 0
+    },
+    "unprotected_lag1": {
+      "fewer_exits": 17,
+      "more_exits": 0,
+      "more_y_fewer_z": 7,
+      "pairs": 85,
+      "same_exits": 68,
+      "strict_deterrence_added": 0,
+      "strict_deterrence_lost": 3
+    }
+  },
+  "tapes": [
+    [
+      false,
+      false
+    ],
+    [
+      false,
+      true
+    ],
+    [
+      true,
+      false
+    ],
+    [
+      true,
+      true
+    ]
+  ],
+  "worked_fixture": [
+    {
+      "best": {
+        "exclusive": [
+          {
+            "b_use": "1/2",
+            "choice": "direct_c",
+            "exits": "3/2",
+            "margin_negative_z": "9/4",
+            "margin_primary": "9/4",
+            "routes": {
+              "xb": "1/2",
+              "yb": "0",
+              "yc": "1",
+              "zc": "0"
+            },
+            "y_score": "4"
+          }
+        ],
+        "protected": [
+          {
+            "b_use": "1",
+            "choice": "standby_b",
+            "exits": "2",
+            "margin_negative_z": "19/4",
+            "margin_primary": "-1/4",
+            "routes": {
+              "xb": "1/2",
+              "yb": "1/2",
+              "yc": "1/2",
+              "zc": "1/2"
+            },
+            "y_score": "7"
+          }
+        ],
+        "unprotected": [
+          {
+            "b_use": "1",
+            "choice": "standby_b",
+            "exits": "2",
+            "margin_negative_z": "41/4",
+            "margin_primary": "1/4",
+            "routes": {
+              "xb": "1/2",
+              "yb": "1/2",
+              "yc": "0",
+              "zc": "1"
+            },
+            "y_score": "5"
+          }
+        ]
+      },
+      "lag": 0
+    },
+    {
+      "best": {
+        "exclusive": [
+          {
+            "b_use": "1/2",
+            "choice": "direct_c",
+            "exits": "3/2",
+            "margin_negative_z": "9/4",
+            "margin_primary": "9/4",
+            "routes": {
+              "xb": "1/2",
+              "yb": "0",
+              "yc": "1",
+              "zc": "0"
+            },
+            "y_score": "4"
+          }
+        ],
+        "protected": [
+          {
+            "b_use": "1",
+            "choice": "standby_b",
+            "exits": "3/2",
+            "margin_negative_z": "9/4",
+            "margin_primary": "9/4",
+            "routes": {
+              "xb": "1/2",
+              "yb": "1/2",
+              "yc": "1/2",
+              "zc": "0"
+            },
+            "y_score": "7"
+          }
+        ],
+        "unprotected": [
+          {
+            "b_use": "1",
+            "choice": "standby_b",
+            "exits": "2",
+            "margin_negative_z": "41/4",
+            "margin_primary": "1/4",
+            "routes": {
+              "xb": "1/2",
+              "yb": "1/2",
+              "yc": "0",
+              "zc": "1"
+            },
+            "y_score": "5"
+          }
+        ]
+      },
+      "lag": 1
+    }
+  ]
+}
