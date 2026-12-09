@@ -1,0 +1,9 @@
+import JointClearingExit
+
+#print axioms JointClearingExit.sharp_overlap
+#print axioms JointClearingExit.total_departure_mass
+#print axioms JointClearingExit.any_departure_mass
+#print axioms JointClearingExit.any_nonincreasing
+#print axioms JointClearingExit.any_loss_nonincreasing
+#print axioms JointClearingExit.both_loss_nondecreasing
+#print axioms JointClearingExit.frozen_signs
