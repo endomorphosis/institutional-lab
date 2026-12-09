@@ -1,0 +1,140 @@
+{
+  "scope": "public_metadata_and_synthetic_batch_only",
+  "source_receipt": {
+    "raw_2025": {
+      "authorized_data_access_required": true,
+      "doi": "10.34724/CASD.526.6433.V1",
+      "field_presence_in_vintage_unverified": true,
+      "source_level_only": true,
+      "year": 2025
+    },
+    "stat_2019_wishes": {
+      "applies_to_2025": false,
+      "clock_labels": {
+        "DAT_PROP_VOE": {
+          "granularity": "calendar_date_label",
+          "meaning": "candidate_operation_date"
+        },
+        "DAT_REP_VOE": {
+          "granularity": "calendar_date_label",
+          "meaning": "candidate_response_date"
+        },
+        "DAT_VOE": {
+          "granularity": "calendar_date_label",
+          "meaning": "proposal_date"
+        }
+      },
+      "complete_slot_linked_clock_verified": false,
+      "fields_in_table": 36,
+      "other_verified_labels": [
+        "IDENT_CAN",
+        "COD_INS_FORM_VOE",
+        "COD_GRP_VOE",
+        "TYP_PHASE",
+        "SITU_VOE",
+        "ANC_SITU_VOE",
+        "SITU_FIN_VOE"
+      ]
+    },
+    "stat_2025": {
+      "authorized_data_access_required": true,
+      "doi": "10.34724/CASD.469.6359.V1",
+      "field_presence_in_vintage_unverified": true,
+      "source_level_only": true,
+      "year": 2025
+    }
+  },
+  "synthetic_witness": {
+    "closed_linked_early": {
+      "admissible_assignments": 1,
+      "attainable_timely_counts": [
+        2
+      ],
+      "endpoint_assignments": {
+        "lower": [
+          0,
+          1
+        ],
+        "upper": [
+          0,
+          1
+        ]
+      },
+      "releases": 2,
+      "status": "conditional_bounds",
+      "timely_count_bounds": [
+        2,
+        2
+      ],
+      "timely_share_bounds": [
+        "1",
+        "1"
+      ]
+    },
+    "closed_linked_late": {
+      "admissible_assignments": 1,
+      "attainable_timely_counts": [
+        1
+      ],
+      "endpoint_assignments": {
+        "lower": [
+          1,
+          0
+        ],
+        "upper": [
+          1,
+          0
+        ]
+      },
+      "releases": 2,
+      "status": "conditional_bounds",
+      "timely_count_bounds": [
+        1,
+        1
+      ],
+      "timely_share_bounds": [
+        "1/2",
+        "1/2"
+      ]
+    },
+    "closed_unlinked": {
+      "admissible_assignments": 2,
+      "attainable_timely_counts": [
+        1,
+        2
+      ],
+      "endpoint_assignments": {
+        "lower": [
+          1,
+          0
+        ],
+        "upper": [
+          0,
+          1
+        ]
+      },
+      "releases": 2,
+      "status": "conditional_bounds",
+      "timely_count_bounds": [
+        1,
+        2
+      ],
+      "timely_share_bounds": [
+        "1/2",
+        "1"
+      ]
+    },
+    "first_reoffers": [
+      2,
+      3
+    ],
+    "inclusive_ticks": 2,
+    "releases": [
+      0,
+      1
+    ],
+    "unverified": {
+      "status": "unverified_closed_batch"
+    }
+  }
+}

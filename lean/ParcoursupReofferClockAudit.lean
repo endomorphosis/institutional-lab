@@ -1,0 +1,7 @@
+import ParcoursupReofferClock
+
+#print axioms ParcoursupReofferClock.before_release_is_not_timely
+#print axioms ParcoursupReofferClock.inclusive_clock
+#print axioms ParcoursupReofferClock.one_tick_after_is_late
+#print axioms ParcoursupReofferClock.reordering_preserves_offer_projection
+#print axioms ParcoursupReofferClock.both_matchings_ordered_same_observables_different_timing
