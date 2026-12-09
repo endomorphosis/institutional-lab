@@ -1,0 +1,10 @@
+import HouseDischargeCohort
+
+#print axioms HouseDischargeCohort.direct_requires_gates
+#print axioms HouseDischargeCohort.pooled_either
+#print axioms HouseDischargeCohort.pooled_not_direct
+#print axioms HouseDischargeCohort.suspension_ratio
+#print axioms HouseDischargeCohort.fixed_denominator
+#print axioms HouseDischargeCohort.fixed_minima
+#print axioms HouseDischargeCohort.signer_only_fails
+#print axioms HouseDischargeCohort.reduced_cast_can_pass

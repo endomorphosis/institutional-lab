@@ -59,6 +59,8 @@ The [House agenda-threshold audit](docs/HOUSE_AGENDA_THRESHOLD.md) records a suc
 
 The [House discharge-execution audit](docs/HOUSE_DISCHARGE_EXECUTION.md) follows an exercised discharge petition through notice, discharge, separate rule adoption and House passage. It links the signers to three distinct voting coalitions without treating a reached threshold as a completed outcome.
 
+The [closed House discharge cohort](docs/HOUSE_DISCHARGE_COHORT.md) counts all 20 filings in the 118th House and separates two calendar entries, two same-bill passages under suspension, and zero recorded direct completions. A Lean witness shows why pooled passage cannot identify the route.
+
 The [Senate authority-basis audit](docs/SENATE_AUTHORITY_BASIS.md) distinguishes a changed officeholder from a changed basis of authority. Appointment and election can occur in sequence for the same person, with identical office-coverage counts.
 
 The [historical succession forecast audit](docs/SUCCESSION_LABEL_TRANSPORT.md) separates transport across polities from transport across eras. The archival primogeniture label improves average held-out-polity scores, but alternative deposition codings reverse the forward comparison for 1600–1699. No default turnover rate is changed.
