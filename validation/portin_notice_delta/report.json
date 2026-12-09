@@ -1,0 +1,290 @@
+{
+  "boundary": "given an accepted whole-period HAP change; no linked actual cash, date adjudication, migration, or political effect",
+  "documentary_boundary": {
+    "decrease_example": {
+      "effective": "2016-10-01",
+      "illustrated_decrease_cents": 5000,
+      "illustrated_future_offset_cents": 20000,
+      "revised_forms_received": "2017-01-10"
+    },
+    "empirically_paid_offsets_or_claims": null,
+    "increase_example": {
+      "effective": "2016-10-01",
+      "first_increased_payment_month_in_hud_example": "2017-01",
+      "revised_forms_received": "2016-12-09"
+    },
+    "notice_window_business_days": 10
+  },
+  "institutional_sources": {
+    "hacc_adopted_plan": {
+      "board_date": "2026-04-09",
+      "bytes": 7969767,
+      "effective_plan_date": "2026-07-01",
+      "filename": "hacc-2026.pdf",
+      "pdf_pages": [
+        436,
+        437
+      ],
+      "printed_pages": [
+        "10-24",
+        "10-25"
+      ],
+      "sha256": "8fa45318a46232edecb5b946701a437781465cbcd2b36a914009a03253190ebc",
+      "url": "https://dochub.clackamas.us/documents/drupal/8ee6f7d1-0c36-48e4-9677-336b95fb9858#page=437"
+    },
+    "hud_notice": {
+      "bytes": 685820,
+      "date": "2016-06-06",
+      "filename": "hud-portability.pdf",
+      "notice": "PIH 2016-09",
+      "pdf_pages": [
+        36,
+        37
+      ],
+      "printed_pages": [
+        36,
+        37
+      ],
+      "section": "14.e",
+      "sha256": "dcbb00f3c4e944339587f9327fb7f930e1e6d501f7d7b2d10d337aa6f07b1df4",
+      "url": "https://www.hud.gov/sites/documents/16-09pihn.pdf#page=36"
+    }
+  },
+  "schema": "institutional-lab/portin-notice-delta/v1",
+  "synthetic_only": {
+    "down_late": {
+      "at_highest_authorized": {
+        "authorized_hap_cents": 32000,
+        "authorized_unpaid_cents": 0,
+        "excess_cash_subject_to_offset_cents": 8000,
+        "owner_cost_above_authority_cents": 0
+      },
+      "at_lowest_authorized": {
+        "authorized_hap_cents": 32000,
+        "authorized_unpaid_cents": 0,
+        "excess_cash_subject_to_offset_cents": 8000,
+        "owner_cost_above_authority_cents": 0
+      },
+      "attributed_origin_hap_cash_cents": 40000,
+      "authorized_amount_scenarios": {
+        "count": 1,
+        "first_cents": 32000,
+        "step_cents": 0
+      },
+      "direction": "decrease",
+      "host_paid_owner_cents": 32000,
+      "identified_authorized_amount": true,
+      "linked_old_rate_periods": null,
+      "notice_status": "late",
+      "signed_host_cash_gap_before_offsets_cents": -8000
+    },
+    "down_timely": {
+      "at_highest_authorized": {
+        "authorized_hap_cents": 32000,
+        "authorized_unpaid_cents": 0,
+        "excess_cash_subject_to_offset_cents": 8000,
+        "owner_cost_above_authority_cents": 0
+      },
+      "at_lowest_authorized": {
+        "authorized_hap_cents": 32000,
+        "authorized_unpaid_cents": 0,
+        "excess_cash_subject_to_offset_cents": 8000,
+        "owner_cost_above_authority_cents": 0
+      },
+      "attributed_origin_hap_cash_cents": 40000,
+      "authorized_amount_scenarios": {
+        "count": 1,
+        "first_cents": 32000,
+        "step_cents": 0
+      },
+      "direction": "decrease",
+      "host_paid_owner_cents": 32000,
+      "identified_authorized_amount": true,
+      "linked_old_rate_periods": null,
+      "notice_status": "timely",
+      "signed_host_cash_gap_before_offsets_cents": -8000
+    },
+    "unchanged_late": {
+      "at_highest_authorized": {
+        "authorized_hap_cents": 40000,
+        "authorized_unpaid_cents": 0,
+        "excess_cash_subject_to_offset_cents": 0,
+        "owner_cost_above_authority_cents": 0
+      },
+      "at_lowest_authorized": {
+        "authorized_hap_cents": 40000,
+        "authorized_unpaid_cents": 0,
+        "excess_cash_subject_to_offset_cents": 0,
+        "owner_cost_above_authority_cents": 0
+      },
+      "attributed_origin_hap_cash_cents": 40000,
+      "authorized_amount_scenarios": {
+        "count": 1,
+        "first_cents": 40000,
+        "step_cents": 0
+      },
+      "direction": "unchanged",
+      "host_paid_owner_cents": 40000,
+      "identified_authorized_amount": true,
+      "linked_old_rate_periods": null,
+      "notice_status": "late",
+      "signed_host_cash_gap_before_offsets_cents": 0
+    },
+    "up_first_late_day_one_old_rate_period": {
+      "at_highest_authorized": {
+        "authorized_hap_cents": 46000,
+        "authorized_unpaid_cents": 6000,
+        "excess_cash_subject_to_offset_cents": 0,
+        "owner_cost_above_authority_cents": 2000
+      },
+      "at_lowest_authorized": {
+        "authorized_hap_cents": 46000,
+        "authorized_unpaid_cents": 6000,
+        "excess_cash_subject_to_offset_cents": 0,
+        "owner_cost_above_authority_cents": 2000
+      },
+      "attributed_origin_hap_cash_cents": 40000,
+      "authorized_amount_scenarios": {
+        "count": 1,
+        "first_cents": 46000,
+        "step_cents": 0
+      },
+      "direction": "increase",
+      "host_paid_owner_cents": 48000,
+      "identified_authorized_amount": true,
+      "linked_old_rate_periods": 1,
+      "notice_status": "late",
+      "signed_host_cash_gap_before_offsets_cents": 8000
+    },
+    "up_late_link_unknown": {
+      "at_highest_authorized": {
+        "authorized_hap_cents": 48000,
+        "authorized_unpaid_cents": 8000,
+        "excess_cash_subject_to_offset_cents": 0,
+        "owner_cost_above_authority_cents": 0
+      },
+      "at_lowest_authorized": {
+        "authorized_hap_cents": 40000,
+        "authorized_unpaid_cents": 0,
+        "excess_cash_subject_to_offset_cents": 0,
+        "owner_cost_above_authority_cents": 8000
+      },
+      "attributed_origin_hap_cash_cents": 40000,
+      "authorized_amount_scenarios": {
+        "count": 5,
+        "first_cents": 40000,
+        "step_cents": 2000
+      },
+      "direction": "increase",
+      "host_paid_owner_cents": 48000,
+      "identified_authorized_amount": false,
+      "linked_old_rate_periods": null,
+      "notice_status": "late",
+      "signed_host_cash_gap_before_offsets_cents": 8000
+    },
+    "up_late_two_old_rate_periods": {
+      "at_highest_authorized": {
+        "authorized_hap_cents": 44000,
+        "authorized_unpaid_cents": 4000,
+        "excess_cash_subject_to_offset_cents": 0,
+        "owner_cost_above_authority_cents": 4000
+      },
+      "at_lowest_authorized": {
+        "authorized_hap_cents": 44000,
+        "authorized_unpaid_cents": 4000,
+        "excess_cash_subject_to_offset_cents": 0,
+        "owner_cost_above_authority_cents": 4000
+      },
+      "attributed_origin_hap_cash_cents": 40000,
+      "authorized_amount_scenarios": {
+        "count": 1,
+        "first_cents": 44000,
+        "step_cents": 0
+      },
+      "direction": "increase",
+      "host_paid_owner_cents": 48000,
+      "identified_authorized_amount": true,
+      "linked_old_rate_periods": 2,
+      "notice_status": "late",
+      "signed_host_cash_gap_before_offsets_cents": 8000
+    },
+    "up_notice_timing_unknown": {
+      "at_highest_authorized": {
+        "authorized_hap_cents": 48000,
+        "authorized_unpaid_cents": 8000,
+        "excess_cash_subject_to_offset_cents": 0,
+        "owner_cost_above_authority_cents": 0
+      },
+      "at_lowest_authorized": {
+        "authorized_hap_cents": 40000,
+        "authorized_unpaid_cents": 0,
+        "excess_cash_subject_to_offset_cents": 0,
+        "owner_cost_above_authority_cents": 8000
+      },
+      "attributed_origin_hap_cash_cents": 40000,
+      "authorized_amount_scenarios": {
+        "count": 5,
+        "first_cents": 40000,
+        "step_cents": 2000
+      },
+      "direction": "increase",
+      "host_paid_owner_cents": 48000,
+      "identified_authorized_amount": false,
+      "linked_old_rate_periods": null,
+      "notice_status": "unverified",
+      "signed_host_cash_gap_before_offsets_cents": 8000
+    },
+    "up_same_authority_less_cash": {
+      "at_highest_authorized": {
+        "authorized_hap_cents": 44000,
+        "authorized_unpaid_cents": 14000,
+        "excess_cash_subject_to_offset_cents": 0,
+        "owner_cost_above_authority_cents": 4000
+      },
+      "at_lowest_authorized": {
+        "authorized_hap_cents": 44000,
+        "authorized_unpaid_cents": 14000,
+        "excess_cash_subject_to_offset_cents": 0,
+        "owner_cost_above_authority_cents": 4000
+      },
+      "attributed_origin_hap_cash_cents": 30000,
+      "authorized_amount_scenarios": {
+        "count": 1,
+        "first_cents": 44000,
+        "step_cents": 0
+      },
+      "direction": "increase",
+      "host_paid_owner_cents": 48000,
+      "identified_authorized_amount": true,
+      "linked_old_rate_periods": 2,
+      "notice_status": "late",
+      "signed_host_cash_gap_before_offsets_cents": 18000
+    },
+    "up_timely": {
+      "at_highest_authorized": {
+        "authorized_hap_cents": 48000,
+        "authorized_unpaid_cents": 8000,
+        "excess_cash_subject_to_offset_cents": 0,
+        "owner_cost_above_authority_cents": 0
+      },
+      "at_lowest_authorized": {
+        "authorized_hap_cents": 48000,
+        "authorized_unpaid_cents": 8000,
+        "excess_cash_subject_to_offset_cents": 0,
+        "owner_cost_above_authority_cents": 0
+      },
+      "attributed_origin_hap_cash_cents": 40000,
+      "authorized_amount_scenarios": {
+        "count": 1,
+        "first_cents": 48000,
+        "step_cents": 0
+      },
+      "direction": "increase",
+      "host_paid_owner_cents": 48000,
+      "identified_authorized_amount": true,
+      "linked_old_rate_periods": null,
+      "notice_status": "timely",
+      "signed_host_cash_gap_before_offsets_cents": 8000
+    }
+  }
+}
