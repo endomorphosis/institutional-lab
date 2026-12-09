@@ -1,0 +1,9 @@
+import DispatchAuthority
+
+#print axioms DispatchAuthority.reserve_vs_call
+#print axioms DispatchAuthority.call_profitable_if_private_value_exceeds_cost
+#print axioms DispatchAuthority.source_with_positive_loss_dislikes_advance_staffing
+#print axioms DispatchAuthority.positive_expected_return_does_not_make_call_affordable
+#print axioms DispatchAuthority.same_cash_opposite_response
+#print axioms DispatchAuthority.staffing_cost_ties_are_possible
+#print axioms DispatchAuthority.host_absorbs_cost_and_origin_margin_crosses
