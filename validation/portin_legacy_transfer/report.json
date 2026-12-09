@@ -1,0 +1,218 @@
+{
+  "boundary": "not observed HAP payment, agency solvency, sanctions reach, or a regime effect",
+  "sources": {
+    "guide": {
+      "billing_ends_at_unit_transfer": true,
+      "not_a_payment_receipt": true,
+      "prior_amounts_due_remain_initial_pha_responsibility": true,
+      "source": {
+        "bytes": 711898,
+        "edition": "May 2019 Moves and Portability, section 7.6",
+        "filename": "hud-moves-may2019.pdf",
+        "pdf_pages": [
+          27,
+          28
+        ],
+        "sha256": "c2b93c7d9f228af87ead37ac975307b8245e7599ea3573952f12e3745e65a6c5",
+        "url": "https://www.hud.gov/sites/dfiles/PIH/documents/HCV_Guidebook_Moves_and_Portability.pdf#page=27"
+      },
+      "transfer_changes_units_and_budget_authority": true
+    },
+    "historical_case": {
+      "arrears_recovered_cents_from_this_transfer_finding": null,
+      "cash_available_at_due_date_cents": null,
+      "pdf_page": 14,
+      "reported_program_transfer_effective": "2011-01-01",
+      "scope": "separate historical program transfer, not an observed section 7.6 petition",
+      "source": {
+        "bytes": 3315618,
+        "filename": "sanford.pdf",
+        "issue_date": "2011-10-28",
+        "pdf_pages": [
+          13,
+          14
+        ],
+        "report": "2012-AT-1002",
+        "sha256": "c0ce56fd18abebec8e200f751db163f85f4c67679aca3e27d0adf4f637206460",
+        "url": "https://www.hudoig.gov/sites/default/files/documents/audit-reports/2012-1002.pdf#page=13"
+      }
+    }
+  },
+  "synthetic_only": {
+    "authority_without_known_receipts": {
+      "diagnosis": {
+        "at_due": null,
+        "budget_authority_cents": 10000,
+        "effective_day": 0,
+        "status": "insufficient_evidence",
+        "through_review": null,
+        "units": 1
+      },
+      "inputs": {
+        "budget_authority_cents": 10000,
+        "current_hap_due_cents": 10000,
+        "due_day": 10,
+        "effective_day": 0,
+        "matched_closed_window": true,
+        "opening_legacy_claim_cents": 6000,
+        "receipts": null,
+        "review_day": 20,
+        "spendable_at_transfer_cents": 0,
+        "units": 1
+      }
+    },
+    "later_transfer": {
+      "diagnosis": {
+        "at_due": null,
+        "budget_authority_cents": 10000,
+        "effective_day": 11,
+        "status": "transfer_after_deadline",
+        "through_review": null,
+        "units": 1
+      },
+      "inputs": {
+        "budget_authority_cents": 10000,
+        "current_hap_due_cents": 10000,
+        "due_day": 10,
+        "effective_day": 11,
+        "matched_closed_window": true,
+        "opening_legacy_claim_cents": 6000,
+        "receipts": null,
+        "review_day": 20,
+        "spendable_at_transfer_cents": 0,
+        "units": 1
+      }
+    },
+    "legacy_cash_on_due_day": {
+      "diagnosis": {
+        "at_due": {
+          "cash_gap_for_due_cents": 0,
+          "cash_usable_for_due_cents": 10000,
+          "current_hap_funding_cents": 8000,
+          "legacy_claim_remainder_cents": 4000,
+          "legacy_recovery_cents": 2000,
+          "minimum_legacy_cash_needed_cents": 2000
+        },
+        "budget_authority_cents": 10000,
+        "effective_day": 0,
+        "status": "conditional_deadline_cash",
+        "through_review": {
+          "legacy_claim_remainder_cents": 4000,
+          "receipts_by_type_cents": {
+            "current_hap_funding": 8000,
+            "legacy_recovery": 2000
+          }
+        },
+        "units": 1
+      },
+      "inputs": {
+        "budget_authority_cents": 10000,
+        "current_hap_due_cents": 10000,
+        "due_day": 10,
+        "effective_day": 0,
+        "matched_closed_window": true,
+        "opening_legacy_claim_cents": 6000,
+        "receipts": [
+          {
+            "cents": 8000,
+            "key": "future",
+            "source": "current_hap_funding",
+            "usable_day": 8
+          },
+          {
+            "cents": 2000,
+            "key": "old",
+            "source": "legacy_recovery",
+            "usable_day": 10
+          }
+        ],
+        "review_day": 20,
+        "spendable_at_transfer_cents": 0,
+        "units": 1
+      }
+    },
+    "nonmatching_coverage": {
+      "diagnosis": {
+        "at_due": null,
+        "budget_authority_cents": 10000,
+        "effective_day": 0,
+        "status": "insufficient_evidence",
+        "through_review": null,
+        "units": 1
+      },
+      "inputs": {
+        "budget_authority_cents": 10000,
+        "current_hap_due_cents": 10000,
+        "due_day": 10,
+        "effective_day": 0,
+        "matched_closed_window": false,
+        "opening_legacy_claim_cents": 6000,
+        "receipts": [
+          {
+            "cents": 8000,
+            "key": "future",
+            "source": "current_hap_funding",
+            "usable_day": 8
+          },
+          {
+            "cents": 2000,
+            "key": "old",
+            "source": "legacy_recovery",
+            "usable_day": 10
+          }
+        ],
+        "review_day": 20,
+        "spendable_at_transfer_cents": 0,
+        "units": 1
+      }
+    },
+    "same_legacy_cash_late": {
+      "diagnosis": {
+        "at_due": {
+          "cash_gap_for_due_cents": 2000,
+          "cash_usable_for_due_cents": 8000,
+          "current_hap_funding_cents": 8000,
+          "legacy_claim_remainder_cents": 6000,
+          "legacy_recovery_cents": 0,
+          "minimum_legacy_cash_needed_cents": 2000
+        },
+        "budget_authority_cents": 10000,
+        "effective_day": 0,
+        "status": "conditional_deadline_cash",
+        "through_review": {
+          "legacy_claim_remainder_cents": 4000,
+          "receipts_by_type_cents": {
+            "current_hap_funding": 8000,
+            "legacy_recovery": 2000
+          }
+        },
+        "units": 1
+      },
+      "inputs": {
+        "budget_authority_cents": 10000,
+        "current_hap_due_cents": 10000,
+        "due_day": 10,
+        "effective_day": 0,
+        "matched_closed_window": true,
+        "opening_legacy_claim_cents": 6000,
+        "receipts": [
+          {
+            "cents": 8000,
+            "key": "future",
+            "source": "current_hap_funding",
+            "usable_day": 8
+          },
+          {
+            "cents": 2000,
+            "key": "old",
+            "source": "legacy_recovery",
+            "usable_day": 11
+          }
+        ],
+        "review_day": 20,
+        "spendable_at_transfer_cents": 0,
+        "units": 1
+      }
+    }
+  }
+}

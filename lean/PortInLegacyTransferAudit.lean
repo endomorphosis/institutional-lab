@@ -1,0 +1,8 @@
+import PortInLegacyTransfer
+
+#print axioms PortInLegacyTransfer.gap_by_recovery
+#print axioms PortInLegacyTransfer.closes_iff
+#print axioms PortInLegacyTransfer.uncloseable_if_claim_too_small
+#print axioms PortInLegacyTransfer.outstanding_conserved
+#print axioms PortInLegacyTransfer.later_receipt_not_usable
+#print axioms PortInLegacyTransfer.same_review_different_due_gap
