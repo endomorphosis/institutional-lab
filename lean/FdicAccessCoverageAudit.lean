@@ -1,0 +1,10 @@
+import FdicAccessCoverage
+
+#print axioms FdicAccessCoverage.verified_ignores_choice
+#print axioms FdicAccessCoverage.deadline_witness
+#print axioms FdicAccessCoverage.completion_bounded
+#print axioms FdicAccessCoverage.all_late_lower
+#print axioms FdicAccessCoverage.all_timely_upper
+#print axioms FdicAccessCoverage.sharp_aligned
+#print axioms FdicAccessCoverage.fixture_bounds
+#print axioms FdicAccessCoverage.fixture_interior
