@@ -1,0 +1,8 @@
+import HR82PaymentDelivery
+#print axioms HR82PaymentDelivery.different_unit_never_comparable
+#print axioms HR82PaymentDelivery.no_link_never_comparable
+#print axioms HR82PaymentDelivery.paid_people_not_sent_payments
+#print axioms HR82PaymentDelivery.sent_payments_not_existing_records
+#print axioms HR82PaymentDelivery.legislative_gaps
+#print axioms HR82PaymentDelivery.post_enactment_gaps
+#print axioms HR82PaymentDelivery.distinct_payment_milestones
