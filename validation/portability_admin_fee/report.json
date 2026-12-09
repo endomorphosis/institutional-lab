@@ -1,0 +1,299 @@
+{
+  "reported_not_estimated": "No agency invoices, cash, expenses, move outcomes, or fitted parameters",
+  "source": {
+    "factors": [
+      {
+        "marked_estimated_in_table": false,
+        "month": 1,
+        "numerator_of_100000": 88634
+      },
+      {
+        "marked_estimated_in_table": false,
+        "month": 2,
+        "numerator_of_100000": 88634
+      },
+      {
+        "marked_estimated_in_table": false,
+        "month": 3,
+        "numerator_of_100000": 88634
+      },
+      {
+        "marked_estimated_in_table": false,
+        "month": 4,
+        "numerator_of_100000": 85634
+      },
+      {
+        "marked_estimated_in_table": false,
+        "month": 5,
+        "numerator_of_100000": 85634
+      },
+      {
+        "marked_estimated_in_table": false,
+        "month": 6,
+        "numerator_of_100000": 85634
+      },
+      {
+        "marked_estimated_in_table": true,
+        "month": 7,
+        "numerator_of_100000": 85000
+      },
+      {
+        "marked_estimated_in_table": true,
+        "month": 8,
+        "numerator_of_100000": 85000
+      },
+      {
+        "marked_estimated_in_table": true,
+        "month": 9,
+        "numerator_of_100000": 85000
+      },
+      {
+        "marked_estimated_in_table": true,
+        "month": 10,
+        "numerator_of_100000": 85000
+      },
+      {
+        "marked_estimated_in_table": true,
+        "month": 11,
+        "numerator_of_100000": 85000
+      },
+      {
+        "marked_estimated_in_table": true,
+        "month": 12,
+        "numerator_of_100000": 85000
+      }
+    ],
+    "hud_guidance": {
+      "bytes": 76376,
+      "filename": "cy2026-portability-fee.pdf",
+      "label": "October 2026 publication, pages 1\u20132",
+      "sha256": "7c9b2519a0ff034cde9f677076d044e3579215cdcd63b6e493d163c4559e0d73",
+      "url": "https://www.hud.gov/sites/default/files/PIH/documents/CY2026-HCV-PortabilityAFDescription.pdf"
+    },
+    "printed_example_only_cents": 3574,
+    "regulation": "https://www.govinfo.gov/content/pkg/CFR-2025-title24-vol4/xhtml/CFR-2025-title24-vol4-part982-subpartH.html",
+    "regulation_edition_and_scope": "2025 CFR \u00a7982.355(e)(3)"
+  },
+  "synthetic_fixed_processing_costs": {
+    "absorbed": {
+      "assumed_processing_cents": 3600,
+      "billing": "absorbed",
+      "default_fee_cents": 0,
+      "hap_on_first": true,
+      "host_column_b_cents": 4205,
+      "isolated_fee_and_cost_lines": null,
+      "observed_through": "2027-01-05",
+      "origin_column_b_cents": 6059,
+      "recorded_credit_cents": null,
+      "reference_quote": {
+        "binding_cap": "host",
+        "factor_month": 12,
+        "factor_numerator_of_100000": 85000,
+        "marked_estimated_in_table": true,
+        "rounded_fee_cents": 3574,
+        "unrounded_fee_cents": "14297/4"
+      },
+      "schedule_status": "not_a_default_billed_unit_month",
+      "service_month_start": "2026-12-01",
+      "terms": "default"
+    },
+    "assume_full_default_settlement_by_cutoff": [
+      {
+        "assumed_processing_cents": 3600,
+        "billing": "billed",
+        "default_fee_cents": 3727,
+        "hap_on_first": true,
+        "host_column_b_cents": 4205,
+        "isolated_fee_and_cost_lines": {
+          "combined_cents": -3600,
+          "host_fee_less_assumed_cost_cents": 127,
+          "origin_fee_flow_cents": -3727
+        },
+        "observed_through": "2027-01-05",
+        "origin_column_b_cents": 6059,
+        "recorded_credit_cents": 3727,
+        "reference_quote": {
+          "binding_cap": "host",
+          "factor_month": 1,
+          "factor_numerator_of_100000": 88634,
+          "marked_estimated_in_table": false,
+          "rounded_fee_cents": 3727,
+          "unrounded_fee_cents": "37270597/10000"
+        },
+        "schedule_status": "default_quote",
+        "service_month_start": "2026-01-01",
+        "terms": "default"
+      },
+      {
+        "assumed_processing_cents": 3600,
+        "billing": "billed",
+        "default_fee_cents": 3601,
+        "hap_on_first": true,
+        "host_column_b_cents": 4205,
+        "isolated_fee_and_cost_lines": {
+          "combined_cents": -3600,
+          "host_fee_less_assumed_cost_cents": 1,
+          "origin_fee_flow_cents": -3601
+        },
+        "observed_through": "2027-01-05",
+        "origin_column_b_cents": 6059,
+        "recorded_credit_cents": 3601,
+        "reference_quote": {
+          "binding_cap": "host",
+          "factor_month": 4,
+          "factor_numerator_of_100000": 85634,
+          "marked_estimated_in_table": false,
+          "rounded_fee_cents": 3601,
+          "unrounded_fee_cents": "36009097/10000"
+        },
+        "schedule_status": "default_quote",
+        "service_month_start": "2026-04-01",
+        "terms": "default"
+      },
+      {
+        "assumed_processing_cents": 3600,
+        "billing": "billed",
+        "default_fee_cents": 3574,
+        "hap_on_first": true,
+        "host_column_b_cents": 4205,
+        "isolated_fee_and_cost_lines": {
+          "combined_cents": -3600,
+          "host_fee_less_assumed_cost_cents": -26,
+          "origin_fee_flow_cents": -3574
+        },
+        "observed_through": "2027-01-05",
+        "origin_column_b_cents": 6059,
+        "recorded_credit_cents": 3574,
+        "reference_quote": {
+          "binding_cap": "host",
+          "factor_month": 12,
+          "factor_numerator_of_100000": 85000,
+          "marked_estimated_in_table": true,
+          "rounded_fee_cents": 3574,
+          "unrounded_fee_cents": "14297/4"
+        },
+        "schedule_status": "default_quote",
+        "service_month_start": "2026-12-01",
+        "terms": "default"
+      }
+    ],
+    "december_credit_not_observed": {
+      "assumed_processing_cents": 3600,
+      "billing": "billed",
+      "default_fee_cents": 3574,
+      "hap_on_first": true,
+      "host_column_b_cents": 4205,
+      "isolated_fee_and_cost_lines": null,
+      "observed_through": "2027-01-05",
+      "origin_column_b_cents": 6059,
+      "recorded_credit_cents": null,
+      "reference_quote": {
+        "binding_cap": "host",
+        "factor_month": 12,
+        "factor_numerator_of_100000": 85000,
+        "marked_estimated_in_table": true,
+        "rounded_fee_cents": 3574,
+        "unrounded_fee_cents": "14297/4"
+      },
+      "schedule_status": "default_quote",
+      "service_month_start": "2026-12-01",
+      "terms": "default"
+    },
+    "december_verified_no_credit_yet": {
+      "assumed_processing_cents": 3600,
+      "billing": "billed",
+      "default_fee_cents": 3574,
+      "hap_on_first": true,
+      "host_column_b_cents": 4205,
+      "isolated_fee_and_cost_lines": {
+        "combined_cents": -3600,
+        "host_fee_less_assumed_cost_cents": -3600,
+        "origin_fee_flow_cents": 0
+      },
+      "observed_through": "2026-12-08",
+      "origin_column_b_cents": 6059,
+      "recorded_credit_cents": 0,
+      "reference_quote": {
+        "binding_cap": "host",
+        "factor_month": 12,
+        "factor_numerator_of_100000": 85000,
+        "marked_estimated_in_table": true,
+        "rounded_fee_cents": 3574,
+        "unrounded_fee_cents": "14297/4"
+      },
+      "schedule_status": "default_quote",
+      "service_month_start": "2026-12-01",
+      "terms": "default"
+    },
+    "different_terms": {
+      "assumed_processing_cents": 3600,
+      "billing": "billed",
+      "default_fee_cents": null,
+      "hap_on_first": true,
+      "host_column_b_cents": 4205,
+      "isolated_fee_and_cost_lines": {
+        "combined_cents": -3600,
+        "host_fee_less_assumed_cost_cents": 200,
+        "origin_fee_flow_cents": -3800
+      },
+      "observed_through": "2027-01-05",
+      "origin_column_b_cents": 6059,
+      "recorded_credit_cents": 3800,
+      "reference_quote": {
+        "binding_cap": "host",
+        "factor_month": 12,
+        "factor_numerator_of_100000": 85000,
+        "marked_estimated_in_table": true,
+        "rounded_fee_cents": 3574,
+        "unrounded_fee_cents": "14297/4"
+      },
+      "schedule_status": "agreement_outside_default_formula",
+      "service_month_start": "2026-12-01",
+      "terms": "other"
+    },
+    "not_under_hap_on_first": {
+      "assumed_processing_cents": 3600,
+      "billing": "billed",
+      "default_fee_cents": 0,
+      "hap_on_first": false,
+      "host_column_b_cents": 4205,
+      "isolated_fee_and_cost_lines": null,
+      "observed_through": "2027-01-05",
+      "origin_column_b_cents": 6059,
+      "recorded_credit_cents": null,
+      "reference_quote": {
+        "binding_cap": "host",
+        "factor_month": 12,
+        "factor_numerator_of_100000": 85000,
+        "marked_estimated_in_table": true,
+        "rounded_fee_cents": 3574,
+        "unrounded_fee_cents": "14297/4"
+      },
+      "schedule_status": "not_a_default_billed_unit_month",
+      "service_month_start": "2026-12-01",
+      "terms": "default"
+    },
+    "unknown_first_day": {
+      "assumed_processing_cents": 3600,
+      "billing": "billed",
+      "default_fee_cents": null,
+      "hap_on_first": null,
+      "host_column_b_cents": 4205,
+      "isolated_fee_and_cost_lines": null,
+      "observed_through": "2027-01-05",
+      "origin_column_b_cents": 6059,
+      "recorded_credit_cents": null,
+      "reference_quote": {
+        "binding_cap": "host",
+        "factor_month": 12,
+        "factor_numerator_of_100000": 85000,
+        "marked_estimated_in_table": true,
+        "rounded_fee_cents": 3574,
+        "unrounded_fee_cents": "14297/4"
+      },
+      "schedule_status": "insufficient_evidence",
+      "service_month_start": "2026-12-01",
+      "terms": "default"
+    }
+  }
+}

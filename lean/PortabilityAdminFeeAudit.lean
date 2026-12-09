@@ -1,0 +1,8 @@
+import PortabilityAdminFee
+
+#print axioms PortabilityAdminFee.bounded_by_both_scaled_caps
+#print axioms PortabilityAdminFee.first_day_gate
+#print axioms PortabilityAdminFee.positive_schedule_does_not_identify_a_receipt
+#print axioms PortabilityAdminFee.transfer_cancels_but_processing_cost_does_not
+#print axioms PortabilityAdminFee.illustrative_margin_changes_sign
+#print axioms PortabilityAdminFee.origin_cap_and_role_asymmetry
