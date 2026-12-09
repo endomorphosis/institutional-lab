@@ -1,0 +1,10 @@
+import HouseAgendaThreshold
+
+#print axioms HouseAgendaThreshold.one_signature
+#print axioms HouseAgendaThreshold.petition_not_seated
+#print axioms HouseAgendaThreshold.suspension_exact
+#print axioms HouseAgendaThreshold.insert_bounds
+#print axioms HouseAgendaThreshold.roll285_majority
+#print axioms HouseAgendaThreshold.roll289_suspension
+#print axioms HouseAgendaThreshold.suspension_boundary
+#print axioms HouseAgendaThreshold.calendar_sum
