@@ -1,0 +1,229 @@
+{
+  "boundary": "not a payment rate, clearing date estimate, fee estimate, causal or regime result",
+  "historical_audit": {
+    "focal_attributable_cents_bounds": null,
+    "identified_unposted_received_dollars_strictly_greater_than": 39000,
+    "no_deposit_roster_or_unit_month_allocation_released_in_this_finding": true,
+    "postings_of_identified_deposits_dollars": {
+      "general_ledger": 0,
+      "subsidiary_receivable_ledger": 0
+    },
+    "program": "interagency HAP reimbursement, not administrative fees",
+    "same_cohort_denominator_dollars": null,
+    "source": {
+      "bytes": 3315618,
+      "filename": "sanford.pdf",
+      "issue_date": "2011-10-28",
+      "pdf_pages": [
+        13,
+        14
+      ],
+      "report": "2012-AT-1002",
+      "sha256": "c0ce56fd18abebec8e200f751db163f85f4c67679aca3e27d0adf4f637206460",
+      "url": "https://www.hudoig.gov/sites/default/files/documents/audit-reports/2012-1002.pdf#page=13"
+    }
+  },
+  "synthetic_only": {
+    "books_only_bank_unobserved": {
+      "diagnosis": {
+        "cleared_received_cents": null,
+        "focal_attributable_cents_bounds": null,
+        "general_ledger_posted_cents": 0,
+        "status": "insufficient_evidence",
+        "subsidiary_ledger_posted_cents": 0
+      },
+      "inputs": {
+        "closed_divisible_allocation": true,
+        "focal_unpaid_cents": 10000,
+        "gl_posted_cents": 0,
+        "other_unpaid_cents": 15000,
+        "receipts": null,
+        "same_cutoff_and_scope": true,
+        "subsidiary_posted_cents": 0
+      }
+    },
+    "books_updated_same_cash_and_evidence": {
+      "diagnosis": {
+        "cleared_received_cents": 15000,
+        "focal_attributable_cents_bounds": [
+          6000,
+          10000
+        ],
+        "general_ledger_posted_cents": 15000,
+        "status": "conditional_focal_bounds",
+        "subsidiary_ledger_posted_cents": 15000
+      },
+      "inputs": {
+        "closed_divisible_allocation": true,
+        "focal_unpaid_cents": 10000,
+        "gl_posted_cents": 15000,
+        "other_unpaid_cents": 15000,
+        "receipts": [
+          {
+            "cents": 6000,
+            "eligible": "focal_only",
+            "key": "r1"
+          },
+          {
+            "cents": 9000,
+            "eligible": "either",
+            "key": "r2"
+          }
+        ],
+        "same_cutoff_and_scope": true,
+        "subsidiary_posted_cents": 15000
+      }
+    },
+    "either_destination": {
+      "diagnosis": {
+        "cleared_received_cents": 15000,
+        "focal_attributable_cents_bounds": [
+          0,
+          10000
+        ],
+        "general_ledger_posted_cents": 0,
+        "status": "conditional_focal_bounds",
+        "subsidiary_ledger_posted_cents": 0
+      },
+      "inputs": {
+        "closed_divisible_allocation": true,
+        "focal_unpaid_cents": 10000,
+        "gl_posted_cents": 0,
+        "other_unpaid_cents": 15000,
+        "receipts": [
+          {
+            "cents": 6000,
+            "eligible": "either",
+            "key": "r1"
+          },
+          {
+            "cents": 9000,
+            "eligible": "either",
+            "key": "r2"
+          }
+        ],
+        "same_cutoff_and_scope": true,
+        "subsidiary_posted_cents": 0
+      }
+    },
+    "forced_amount_exceeds_cap": {
+      "diagnosis": {
+        "cleared_received_cents": 15000,
+        "focal_attributable_cents_bounds": null,
+        "general_ledger_posted_cents": 0,
+        "status": "inconsistent_closed_allocation",
+        "subsidiary_ledger_posted_cents": 0
+      },
+      "inputs": {
+        "closed_divisible_allocation": true,
+        "focal_unpaid_cents": 5000,
+        "gl_posted_cents": 0,
+        "other_unpaid_cents": 15000,
+        "receipts": [
+          {
+            "cents": 6000,
+            "eligible": "focal_only",
+            "key": "r1"
+          },
+          {
+            "cents": 9000,
+            "eligible": "either",
+            "key": "r2"
+          }
+        ],
+        "same_cutoff_and_scope": true,
+        "subsidiary_posted_cents": 0
+      }
+    },
+    "scope_incomplete": {
+      "diagnosis": {
+        "cleared_received_cents": 15000,
+        "focal_attributable_cents_bounds": null,
+        "general_ledger_posted_cents": 0,
+        "status": "allocation_scope_not_established",
+        "subsidiary_ledger_posted_cents": 0
+      },
+      "inputs": {
+        "closed_divisible_allocation": false,
+        "focal_unpaid_cents": 10000,
+        "gl_posted_cents": 0,
+        "other_unpaid_cents": 15000,
+        "receipts": [
+          {
+            "cents": 6000,
+            "eligible": "focal_only",
+            "key": "r1"
+          },
+          {
+            "cents": 9000,
+            "eligible": "either",
+            "key": "r2"
+          }
+        ],
+        "same_cutoff_and_scope": true,
+        "subsidiary_posted_cents": 0
+      }
+    },
+    "supported_remittance_restriction": {
+      "diagnosis": {
+        "cleared_received_cents": 15000,
+        "focal_attributable_cents_bounds": [
+          6000,
+          10000
+        ],
+        "general_ledger_posted_cents": 0,
+        "status": "conditional_focal_bounds",
+        "subsidiary_ledger_posted_cents": 0
+      },
+      "inputs": {
+        "closed_divisible_allocation": true,
+        "focal_unpaid_cents": 10000,
+        "gl_posted_cents": 0,
+        "other_unpaid_cents": 15000,
+        "receipts": [
+          {
+            "cents": 6000,
+            "eligible": "focal_only",
+            "key": "r1"
+          },
+          {
+            "cents": 9000,
+            "eligible": "either",
+            "key": "r2"
+          }
+        ],
+        "same_cutoff_and_scope": true,
+        "subsidiary_posted_cents": 0
+      }
+    },
+    "unknown_first_remittance": {
+      "diagnosis": {
+        "cleared_received_cents": 15000,
+        "focal_attributable_cents_bounds": null,
+        "general_ledger_posted_cents": 0,
+        "status": "allocation_scope_not_established",
+        "subsidiary_ledger_posted_cents": 0
+      },
+      "inputs": {
+        "closed_divisible_allocation": true,
+        "focal_unpaid_cents": 10000,
+        "gl_posted_cents": 0,
+        "other_unpaid_cents": 15000,
+        "receipts": [
+          {
+            "cents": 6000,
+            "eligible": null,
+            "key": "r1"
+          },
+          {
+            "cents": 9000,
+            "eligible": "either",
+            "key": "r2"
+          }
+        ],
+        "same_cutoff_and_scope": true,
+        "subsidiary_posted_cents": 0
+      }
+    }
+  }
+}

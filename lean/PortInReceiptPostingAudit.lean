@@ -1,0 +1,7 @@
+import PortInReceiptPosting
+
+#print axioms PortInReceiptPosting.split_iff_le_sum
+#print axioms PortInReceiptPosting.feasible_implies_consistent
+#print axioms PortInReceiptPosting.exact_attribution
+#print axioms PortInReceiptPosting.consistent_has_allocation
+#print axioms PortInReceiptPosting.remittance_changes_lower_bound
