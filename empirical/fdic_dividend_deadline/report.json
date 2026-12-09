@@ -1,0 +1,198 @@
+{
+  "observed_fdic_display": {
+    "as_of": [
+      {
+        "day": 0,
+        "total_paid_as_displayed": null
+      },
+      {
+        "day": 30,
+        "total_paid_as_displayed": null
+      },
+      {
+        "day": 157,
+        "total_paid_as_displayed": null
+      },
+      {
+        "day": 158,
+        "total_paid_as_displayed": 32936
+      },
+      {
+        "day": 180,
+        "total_paid_as_displayed": 32936
+      },
+      {
+        "day": 365,
+        "total_paid_as_displayed": 32936
+      },
+      {
+        "day": 382,
+        "total_paid_as_displayed": 49128
+      },
+      {
+        "day": 730,
+        "total_paid_as_displayed": 49128
+      },
+      {
+        "day": 942,
+        "total_paid_as_displayed": 49128
+      },
+      {
+        "day": 943,
+        "total_paid_as_displayed": 53271
+      },
+      {
+        "day": 3352,
+        "total_paid_as_displayed": 77809
+      },
+      {
+        "day": 5165,
+        "total_paid_as_displayed": 78497
+      }
+    ],
+    "closed": "2009-01-23",
+    "first_reported_total_at_least_half_day": 943,
+    "fund": "10030",
+    "postings": [
+      {
+        "day": 158,
+        "displayed_total_minus_running_sum": 0,
+        "dividend_type": "TRADITIONAL",
+        "paid": 32936,
+        "pay_date": "2009-06-30",
+        "running_sum_of_displayed_paid": 32936,
+        "source_priority_label": "DEPOSITORS",
+        "total_paid_as_displayed": 32936
+      },
+      {
+        "day": 382,
+        "displayed_total_minus_running_sum": 0,
+        "dividend_type": "TRADITIONAL",
+        "paid": 16192,
+        "pay_date": "2010-02-09",
+        "running_sum_of_displayed_paid": 49128,
+        "source_priority_label": "DEPOSITOR",
+        "total_paid_as_displayed": 49128
+      },
+      {
+        "day": 943,
+        "displayed_total_minus_running_sum": 0,
+        "dividend_type": "TRADITIONAL",
+        "paid": 4143,
+        "pay_date": "2011-08-24",
+        "running_sum_of_displayed_paid": 53271,
+        "source_priority_label": "DEPOSITOR",
+        "total_paid_as_displayed": 53271
+      },
+      {
+        "day": 1301,
+        "displayed_total_minus_running_sum": 0,
+        "dividend_type": "TRADITIONAL",
+        "paid": 8244,
+        "pay_date": "2012-08-16",
+        "running_sum_of_displayed_paid": 61515,
+        "source_priority_label": "DEPOSITOR",
+        "total_paid_as_displayed": 61515
+      },
+      {
+        "day": 1756,
+        "displayed_total_minus_running_sum": 0,
+        "dividend_type": "TRADITIONAL",
+        "paid": 7207,
+        "pay_date": "2013-11-14",
+        "running_sum_of_displayed_paid": 68722,
+        "source_priority_label": "DEPOSITOR",
+        "total_paid_as_displayed": 68722
+      },
+      {
+        "day": 2091,
+        "displayed_total_minus_running_sum": 0,
+        "dividend_type": "TRADITIONAL",
+        "paid": 2746,
+        "pay_date": "2014-10-15",
+        "running_sum_of_displayed_paid": 71468,
+        "source_priority_label": "DEPOSITOR",
+        "total_paid_as_displayed": 71468
+      },
+      {
+        "day": 2505,
+        "displayed_total_minus_running_sum": 0,
+        "dividend_type": "TRADITIONAL",
+        "paid": 3450,
+        "pay_date": "2015-12-03",
+        "running_sum_of_displayed_paid": 74918,
+        "source_priority_label": "DEPOSITOR",
+        "total_paid_as_displayed": 74918
+      },
+      {
+        "day": 3352,
+        "displayed_total_minus_running_sum": 2,
+        "dividend_type": "TRADITIONAL",
+        "paid": 2889,
+        "pay_date": "2018-03-29",
+        "running_sum_of_displayed_paid": 77807,
+        "source_priority_label": "DEPOSITOR",
+        "total_paid_as_displayed": 77809
+      },
+      {
+        "day": 5165,
+        "displayed_total_minus_running_sum": 2,
+        "dividend_type": "FINAL",
+        "paid": 688,
+        "pay_date": "2023-03-16",
+        "running_sum_of_displayed_paid": 78495,
+        "source_priority_label": "DEPOSITOR",
+        "total_paid_as_displayed": 78497
+      }
+    ],
+    "rate_unit": "thousandths of a percentage point"
+  },
+  "projection_sha256": "5f2c9a1332e2be28c750cacbcde79910289b073d92d70c2e0624901f453faebd",
+  "schema": "institutional-lab/fdic-dividend-deadline/v1",
+  "synthetic_deadline_funding": {
+    "basis": "stipulated already-allowed claim; displayed increments; not observed receipts",
+    "cases": [
+      {
+        "at_cutoff": {
+          "cash_cents": 52936,
+          "funded": true,
+          "gap_cents": 0,
+          "receipts_cents": 32936
+        },
+        "first_clear_day": 158,
+        "lag_days": 0,
+        "terminal_gross_cash_cents": 98495,
+        "terminal_receipts_cents": 78495
+      },
+      {
+        "at_cutoff": {
+          "cash_cents": 52936,
+          "funded": true,
+          "gap_cents": 0,
+          "receipts_cents": 32936
+        },
+        "first_clear_day": 365,
+        "lag_days": 207,
+        "terminal_gross_cash_cents": 98495,
+        "terminal_receipts_cents": 78495
+      },
+      {
+        "at_cutoff": {
+          "cash_cents": 20000,
+          "funded": false,
+          "gap_cents": 30000,
+          "receipts_cents": 0
+        },
+        "first_clear_day": 366,
+        "lag_days": 208,
+        "terminal_gross_cash_cents": 98495,
+        "terminal_receipts_cents": 78495
+      }
+    ],
+    "claim_cents": 100000,
+    "cutoff_day_inclusive": 365,
+    "due_cents": 50000,
+    "opening_cents": 20000,
+    "terminal_inspection_day": 5373
+  }
+}

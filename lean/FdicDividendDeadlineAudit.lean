@@ -1,0 +1,9 @@
+import FdicDividendDeadline
+
+#print axioms FdicDividendDeadline.deadline_monotone
+#print axioms FdicDividendDeadline.funding_persists
+#print axioms FdicDividendDeadline.late_head_unchanged
+#print axioms FdicDividendDeadline.all_cleared_total
+#print axioms FdicDividendDeadline.matched_terminal
+#print axioms FdicDividendDeadline.one_credit_timing
+#print axioms FdicDividendDeadline.matched_witness
