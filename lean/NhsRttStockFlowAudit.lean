@@ -1,0 +1,9 @@
+import NhsRttStockFlow
+
+#print axioms NhsRttStockFlow.residual_equals_stock_decline_plus_start_excess
+#print axioms NhsRttStockFlow.residual_adds_over_two_functions
+#print axioms NhsRttStockFlow.signed_components_attain_minima
+#print axioms NhsRttStockFlow.any_balancing_components_bound
+#print axioms NhsRttStockFlow.common_cancellation_preserves_residual
+#print axioms NhsRttStockFlow.treated_within_reported_bounds
+#print axioms NhsRttStockFlow.both_treatment_endpoints_respect_same_completion_split
