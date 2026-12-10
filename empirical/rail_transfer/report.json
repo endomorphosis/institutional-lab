@@ -1,0 +1,813 @@
+{
+  "boundaries": {
+    "actual_passenger_exposure": false,
+    "causal_ownership_effect": false,
+    "changes_model_defaults": false,
+    "reproduces_published_quarterly_statistics": false
+  },
+  "events": {
+    "Greater Anglia": {
+      "calendar_quarter_bounds": [
+        "2025-10-01",
+        "2026-01-01"
+      ],
+      "calendar_quarter_days_pre_post": [
+        11,
+        81
+      ],
+      "last_before_vs_first_after": {
+        "after": {
+          "recorded_station_stops": 266145,
+          "trains_full_cancelled": 622,
+          "trains_part_cancelled": 349,
+          "trains_planned": 34386
+        },
+        "before": {
+          "recorded_station_stops": 265782,
+          "trains_full_cancelled": 586,
+          "trains_part_cancelled": 424,
+          "trains_planned": 34346
+        },
+        "full_rate_change": "303254/295255389",
+        "interior_zero_weight": "606508/1296455",
+        "partial_rate_change": "-1296455/590510778",
+        "weighted_rate_change": {
+          "0": "303254/295255389",
+          "1": "-689947/590510778",
+          "1/2": "-27813/393673852"
+        }
+      },
+      "period_days": [
+        28,
+        28,
+        28,
+        28
+      ],
+      "synthetic_transfer_one_day_later_first_post_period_days_pre_post": [
+        1,
+        27
+      ],
+      "two_period_pooled": {
+        "after": {
+          "recorded_station_stops": 537615,
+          "trains_full_cancelled": 974,
+          "trains_part_cancelled": 695,
+          "trains_planned": 68561
+        },
+        "before": {
+          "recorded_station_stops": 532830,
+          "trains_full_cancelled": 1144,
+          "trains_part_cancelled": 667,
+          "trains_planned": 68857
+        },
+        "full_rate_change": "-307218/127592021",
+        "interior_zero_weight": null,
+        "partial_rate_change": "57444/127592021",
+        "weighted_rate_change": {
+          "0": "-307218/127592021",
+          "1": "-249774/127592021",
+          "1/2": "-278496/127592021"
+        }
+      },
+      "window_periods": [
+        "Apr 2025 to Mar 2026 (Period 06)",
+        "Apr 2025 to Mar 2026 (Period 07)",
+        "Apr 2025 to Mar 2026 (Period 08)",
+        "Apr 2025 to Mar 2026 (Period 09)"
+      ]
+    },
+    "South Western Railway": {
+      "calendar_quarter_bounds": [
+        "2025-04-01",
+        "2025-07-01"
+      ],
+      "calendar_quarter_days_pre_post": [
+        54,
+        37
+      ],
+      "illustrative_quarter_train_exposure": {
+        "actual_quarter_train_share_observed": false,
+        "partial_days_in_quarter": 9,
+        "partial_period_days": 28,
+        "partial_post_period_planned_total": 44004,
+        "post_share_days_prorated_planned": "66709/165325",
+        "post_share_without_daily_counts": [
+          "14345/42521",
+          "9671/19063"
+        ],
+        "whole_post_planned": 43035,
+        "whole_pre_planned": 84528
+      },
+      "last_before_vs_first_after": {
+        "after": {
+          "recorded_station_stops": 551157,
+          "trains_full_cancelled": 842,
+          "trains_part_cancelled": 1353,
+          "trains_planned": 43035
+        },
+        "before": {
+          "recorded_station_stops": 558075,
+          "trains_full_cancelled": 387,
+          "trains_part_cancelled": 932,
+          "trains_planned": 43616
+        },
+        "full_rate_change": "20070127/1877014560",
+        "interior_zero_weight": null,
+        "partial_rate_change": "1575319/156417880",
+        "weighted_rate_change": {
+          "0": "20070127/1877014560",
+          "1": "7794791/375402912",
+          "1/2": "29522041/1877014560"
+        }
+      },
+      "period_days": [
+        26,
+        28,
+        28,
+        28
+      ],
+      "synthetic_transfer_one_day_later_first_post_period_days_pre_post": [
+        1,
+        27
+      ],
+      "two_period_pooled": {
+        "after": {
+          "recorded_station_stops": 1101785,
+          "trains_full_cancelled": 2614,
+          "trains_part_cancelled": 2862,
+          "trains_planned": 87039
+        },
+        "before": {
+          "recorded_station_stops": 1062182,
+          "trains_full_cancelled": 1387,
+          "trains_part_cancelled": 2112,
+          "trains_planned": 84528
+        },
+        "full_rate_change": "3712337/272490096",
+        "interior_zero_weight": null,
+        "partial_rate_change": "134474/17030631",
+        "weighted_rate_change": {
+          "0": "3712337/272490096",
+          "1": "5863921/272490096",
+          "1/2": "1596043/90830032"
+        }
+      },
+      "window_periods": [
+        "Apr 2025 to Mar 2026 (Period 01)",
+        "Apr 2025 to Mar 2026 (Period 02)",
+        "Apr 2025 to Mar 2026 (Period 03)",
+        "Apr 2025 to Mar 2026 (Period 04)"
+      ]
+    },
+    "West Midlands Trains": {
+      "calendar_quarter_bounds": [
+        "2026-01-01",
+        "2026-04-01"
+      ],
+      "calendar_quarter_days_pre_post": [
+        31,
+        59
+      ],
+      "last_before_vs_first_after": {
+        "after": {
+          "recorded_station_stops": 361266,
+          "trains_full_cancelled": 560,
+          "trains_part_cancelled": 777,
+          "trains_planned": 32097
+        },
+        "before": {
+          "recorded_station_stops": 343786,
+          "trains_full_cancelled": 1387,
+          "trains_part_cancelled": 743,
+          "trains_planned": 31630
+        },
+        "full_rate_change": "-26805739/1015228110",
+        "interior_zero_weight": null,
+        "partial_rate_change": "242813/338409370",
+        "weighted_rate_change": {
+          "0": "-26805739/1015228110",
+          "1": "-2607730/101522811",
+          "1/2": "-52883039/2030456220"
+        }
+      },
+      "period_days": [
+        28,
+        28,
+        28,
+        31
+      ],
+      "synthetic_transfer_one_day_later_first_post_period_days_pre_post": [
+        1,
+        27
+      ],
+      "two_period_pooled": {
+        "after": {
+          "recorded_station_stops": 752073,
+          "trains_full_cancelled": 1591,
+          "trains_part_cancelled": 1606,
+          "trains_planned": 67241
+        },
+        "before": {
+          "recorded_station_stops": 663260,
+          "trains_full_cancelled": 2265,
+          "trains_part_cancelled": 1456,
+          "trains_planned": 60546
+        },
+        "full_rate_change": "-18657393/1357057862",
+        "interior_zero_weight": null,
+        "partial_rate_change": "-333010/2035586793",
+        "weighted_rate_change": {
+          "0": "-18657393/1357057862",
+          "1": "-56638199/4071173586",
+          "1/2": "-2963431/214272294"
+        }
+      },
+      "window_periods": [
+        "Apr 2025 to Mar 2026 (Period 10)",
+        "Apr 2025 to Mar 2026 (Period 11)",
+        "Apr 2025 to Mar 2026 (Period 12)",
+        "Apr 2025 to Mar 2026 (Period 13)"
+      ]
+    },
+    "c2c": {
+      "calendar_quarter_bounds": [
+        "2025-07-01",
+        "2025-10-01"
+      ],
+      "calendar_quarter_days_pre_post": [
+        19,
+        73
+      ],
+      "last_before_vs_first_after": {
+        "after": {
+          "recorded_station_stops": 122201,
+          "trains_full_cancelled": 93,
+          "trains_part_cancelled": 128,
+          "trains_planned": 9094
+        },
+        "before": {
+          "recorded_station_stops": 124638,
+          "trains_full_cancelled": 62,
+          "trains_part_cancelled": 124,
+          "trains_planned": 9250
+        },
+        "full_rate_change": "148211/42059750",
+        "interior_zero_weight": null,
+        "partial_rate_change": "14086/21029875",
+        "weighted_rate_change": {
+          "0": "148211/42059750",
+          "1": "176383/42059750",
+          "1/2": "162297/42059750"
+        }
+      },
+      "period_days": [
+        28,
+        28,
+        28,
+        28
+      ],
+      "synthetic_transfer_one_day_later_first_post_period_days_pre_post": [
+        1,
+        27
+      ],
+      "two_period_pooled": {
+        "after": {
+          "recorded_station_stops": 243669,
+          "trains_full_cancelled": 155,
+          "trains_part_cancelled": 223,
+          "trains_planned": 18207
+        },
+        "before": {
+          "recorded_station_stops": 247866,
+          "trains_full_cancelled": 142,
+          "trains_part_cancelled": 251,
+          "trains_planned": 18357
+        },
+        "full_rate_change": "86647/111408633",
+        "interior_zero_weight": "86647/158782",
+        "partial_rate_change": "-158782/111408633",
+        "weighted_rate_change": {
+          "0": "86647/111408633",
+          "1": "-1145/1768391",
+          "1/2": "7256/111408633"
+        }
+      },
+      "window_periods": [
+        "Apr 2025 to Mar 2026 (Period 03)",
+        "Apr 2025 to Mar 2026 (Period 04)",
+        "Apr 2025 to Mar 2026 (Period 05)",
+        "Apr 2025 to Mar 2026 (Period 06)"
+      ]
+    }
+  },
+  "source": {
+    "periods": {
+      "Apr 2025 to Mar 2026 (Period 01)": [
+        "2025-04-01",
+        "2025-04-26"
+      ],
+      "Apr 2025 to Mar 2026 (Period 02)": [
+        "2025-04-27",
+        "2025-05-24"
+      ],
+      "Apr 2025 to Mar 2026 (Period 03)": [
+        "2025-05-25",
+        "2025-06-21"
+      ],
+      "Apr 2025 to Mar 2026 (Period 04)": [
+        "2025-06-22",
+        "2025-07-19"
+      ],
+      "Apr 2025 to Mar 2026 (Period 05)": [
+        "2025-07-20",
+        "2025-08-16"
+      ],
+      "Apr 2025 to Mar 2026 (Period 06)": [
+        "2025-08-17",
+        "2025-09-13"
+      ],
+      "Apr 2025 to Mar 2026 (Period 07)": [
+        "2025-09-14",
+        "2025-10-11"
+      ],
+      "Apr 2025 to Mar 2026 (Period 08)": [
+        "2025-10-12",
+        "2025-11-08"
+      ],
+      "Apr 2025 to Mar 2026 (Period 09)": [
+        "2025-11-09",
+        "2025-12-06"
+      ],
+      "Apr 2025 to Mar 2026 (Period 10)": [
+        "2025-12-07",
+        "2026-01-03"
+      ],
+      "Apr 2025 to Mar 2026 (Period 11)": [
+        "2026-01-04",
+        "2026-01-31"
+      ],
+      "Apr 2025 to Mar 2026 (Period 12)": [
+        "2026-02-01",
+        "2026-02-28"
+      ],
+      "Apr 2025 to Mar 2026 (Period 13)": [
+        "2026-03-01",
+        "2026-03-31"
+      ]
+    },
+    "sub_operator_rows": [
+      {
+        "operator": "Greater Anglia",
+        "period": "Apr 2025 to Mar 2026 (Period 06)",
+        "recorded_station_stops": 59998,
+        "sub_operator": "GE Outer",
+        "trains_full_cancelled": 83,
+        "trains_part_cancelled": 30,
+        "trains_planned": 8396
+      },
+      {
+        "operator": "Greater Anglia",
+        "period": "Apr 2025 to Mar 2026 (Period 06)",
+        "recorded_station_stops": 14522,
+        "sub_operator": "Intercity",
+        "trains_full_cancelled": 22,
+        "trains_part_cancelled": 14,
+        "trains_planned": 2055
+      },
+      {
+        "operator": "Greater Anglia",
+        "period": "Apr 2025 to Mar 2026 (Period 06)",
+        "recorded_station_stops": 50949,
+        "sub_operator": "Rural",
+        "trains_full_cancelled": 36,
+        "trains_part_cancelled": 14,
+        "trains_planned": 7290
+      },
+      {
+        "operator": "Greater Anglia",
+        "period": "Apr 2025 to Mar 2026 (Period 06)",
+        "recorded_station_stops": 37226,
+        "sub_operator": "Southend and Metro",
+        "trains_full_cancelled": 26,
+        "trains_part_cancelled": 19,
+        "trains_planned": 4460
+      },
+      {
+        "operator": "Greater Anglia",
+        "period": "Apr 2025 to Mar 2026 (Period 06)",
+        "recorded_station_stops": 104353,
+        "sub_operator": "West Anglia (inc. Stansted Express)",
+        "trains_full_cancelled": 391,
+        "trains_part_cancelled": 166,
+        "trains_planned": 12310
+      },
+      {
+        "operator": "Greater Anglia",
+        "period": "Apr 2025 to Mar 2026 (Period 07)",
+        "recorded_station_stops": 59225,
+        "sub_operator": "GE Outer",
+        "trains_full_cancelled": 108,
+        "trains_part_cancelled": 72,
+        "trains_planned": 8312
+      },
+      {
+        "operator": "Greater Anglia",
+        "period": "Apr 2025 to Mar 2026 (Period 07)",
+        "recorded_station_stops": 13981,
+        "sub_operator": "Intercity",
+        "trains_full_cancelled": 63,
+        "trains_part_cancelled": 39,
+        "trains_planned": 2078
+      },
+      {
+        "operator": "Greater Anglia",
+        "period": "Apr 2025 to Mar 2026 (Period 07)",
+        "recorded_station_stops": 49814,
+        "sub_operator": "Rural",
+        "trains_full_cancelled": 96,
+        "trains_part_cancelled": 33,
+        "trains_planned": 7155
+      },
+      {
+        "operator": "Greater Anglia",
+        "period": "Apr 2025 to Mar 2026 (Period 07)",
+        "recorded_station_stops": 36658,
+        "sub_operator": "Southend and Metro",
+        "trains_full_cancelled": 42,
+        "trains_part_cancelled": 46,
+        "trains_planned": 4445
+      },
+      {
+        "operator": "Greater Anglia",
+        "period": "Apr 2025 to Mar 2026 (Period 07)",
+        "recorded_station_stops": 106104,
+        "sub_operator": "West Anglia (inc. Stansted Express)",
+        "trains_full_cancelled": 277,
+        "trains_part_cancelled": 234,
+        "trains_planned": 12356
+      },
+      {
+        "operator": "Greater Anglia",
+        "period": "Apr 2025 to Mar 2026 (Period 08)",
+        "recorded_station_stops": 62003,
+        "sub_operator": "GE Outer",
+        "trains_full_cancelled": 82,
+        "trains_part_cancelled": 39,
+        "trains_planned": 8490
+      },
+      {
+        "operator": "Greater Anglia",
+        "period": "Apr 2025 to Mar 2026 (Period 08)",
+        "recorded_station_stops": 14777,
+        "sub_operator": "Intercity",
+        "trains_full_cancelled": 18,
+        "trains_part_cancelled": 12,
+        "trains_planned": 1900
+      },
+      {
+        "operator": "Greater Anglia",
+        "period": "Apr 2025 to Mar 2026 (Period 08)",
+        "recorded_station_stops": 48468,
+        "sub_operator": "Rural",
+        "trains_full_cancelled": 47,
+        "trains_part_cancelled": 27,
+        "trains_planned": 7218
+      },
+      {
+        "operator": "Greater Anglia",
+        "period": "Apr 2025 to Mar 2026 (Period 08)",
+        "recorded_station_stops": 37255,
+        "sub_operator": "Southend and Metro",
+        "trains_full_cancelled": 79,
+        "trains_part_cancelled": 24,
+        "trains_planned": 4471
+      },
+      {
+        "operator": "Greater Anglia",
+        "period": "Apr 2025 to Mar 2026 (Period 08)",
+        "recorded_station_stops": 103642,
+        "sub_operator": "West Anglia (inc. Stansted Express)",
+        "trains_full_cancelled": 396,
+        "trains_part_cancelled": 247,
+        "trains_planned": 12307
+      },
+      {
+        "operator": "Greater Anglia",
+        "period": "Apr 2025 to Mar 2026 (Period 09)",
+        "recorded_station_stops": 63073,
+        "sub_operator": "GE Outer",
+        "trains_full_cancelled": 68,
+        "trains_part_cancelled": 79,
+        "trains_planned": 8552
+      },
+      {
+        "operator": "Greater Anglia",
+        "period": "Apr 2025 to Mar 2026 (Period 09)",
+        "recorded_station_stops": 14020,
+        "sub_operator": "Intercity",
+        "trains_full_cancelled": 8,
+        "trains_part_cancelled": 5,
+        "trains_planned": 1821
+      },
+      {
+        "operator": "Greater Anglia",
+        "period": "Apr 2025 to Mar 2026 (Period 09)",
+        "recorded_station_stops": 49493,
+        "sub_operator": "Rural",
+        "trains_full_cancelled": 41,
+        "trains_part_cancelled": 19,
+        "trains_planned": 7156
+      },
+      {
+        "operator": "Greater Anglia",
+        "period": "Apr 2025 to Mar 2026 (Period 09)",
+        "recorded_station_stops": 38513,
+        "sub_operator": "Southend and Metro",
+        "trains_full_cancelled": 16,
+        "trains_part_cancelled": 13,
+        "trains_planned": 4384
+      },
+      {
+        "operator": "Greater Anglia",
+        "period": "Apr 2025 to Mar 2026 (Period 09)",
+        "recorded_station_stops": 106371,
+        "sub_operator": "West Anglia (inc. Stansted Express)",
+        "trains_full_cancelled": 219,
+        "trains_part_cancelled": 230,
+        "trains_planned": 12262
+      },
+      {
+        "operator": "South Western Railway",
+        "period": "Apr 2025 to Mar 2026 (Period 01)",
+        "recorded_station_stops": 145567,
+        "sub_operator": "Mainline",
+        "trains_full_cancelled": 154,
+        "trains_part_cancelled": 224,
+        "trains_planned": 13006
+      },
+      {
+        "operator": "South Western Railway",
+        "period": "Apr 2025 to Mar 2026 (Period 01)",
+        "recorded_station_stops": 28745,
+        "sub_operator": "South Hampshire & IOW",
+        "trains_full_cancelled": 57,
+        "trains_part_cancelled": 25,
+        "trains_planned": 2909
+      },
+      {
+        "operator": "South Western Railway",
+        "period": "Apr 2025 to Mar 2026 (Period 01)",
+        "recorded_station_stops": 329795,
+        "sub_operator": "Suburban (including Windsor and Surbiton lines)",
+        "trains_full_cancelled": 789,
+        "trains_part_cancelled": 931,
+        "trains_planned": 24997
+      },
+      {
+        "operator": "South Western Railway",
+        "period": "Apr 2025 to Mar 2026 (Period 02)",
+        "recorded_station_stops": 158542,
+        "sub_operator": "Mainline",
+        "trains_full_cancelled": 106,
+        "trains_part_cancelled": 261,
+        "trains_planned": 13936
+      },
+      {
+        "operator": "South Western Railway",
+        "period": "Apr 2025 to Mar 2026 (Period 02)",
+        "recorded_station_stops": 34051,
+        "sub_operator": "South Hampshire & IOW",
+        "trains_full_cancelled": 17,
+        "trains_part_cancelled": 45,
+        "trains_planned": 3024
+      },
+      {
+        "operator": "South Western Railway",
+        "period": "Apr 2025 to Mar 2026 (Period 02)",
+        "recorded_station_stops": 365482,
+        "sub_operator": "Suburban (including Windsor and Surbiton lines)",
+        "trains_full_cancelled": 264,
+        "trains_part_cancelled": 626,
+        "trains_planned": 26656
+      },
+      {
+        "operator": "South Western Railway",
+        "period": "Apr 2025 to Mar 2026 (Period 03)",
+        "recorded_station_stops": 159661,
+        "sub_operator": "Mainline",
+        "trains_full_cancelled": 325,
+        "trains_part_cancelled": 512,
+        "trains_planned": 13902
+      },
+      {
+        "operator": "South Western Railway",
+        "period": "Apr 2025 to Mar 2026 (Period 03)",
+        "recorded_station_stops": 34575,
+        "sub_operator": "South Hampshire & IOW",
+        "trains_full_cancelled": 32,
+        "trains_part_cancelled": 77,
+        "trains_planned": 3085
+      },
+      {
+        "operator": "South Western Railway",
+        "period": "Apr 2025 to Mar 2026 (Period 03)",
+        "recorded_station_stops": 356921,
+        "sub_operator": "Suburban (including Windsor and Surbiton lines)",
+        "trains_full_cancelled": 485,
+        "trains_part_cancelled": 764,
+        "trains_planned": 26048
+      },
+      {
+        "operator": "South Western Railway",
+        "period": "Apr 2025 to Mar 2026 (Period 04)",
+        "recorded_station_stops": 157061,
+        "sub_operator": "Mainline",
+        "trains_full_cancelled": 559,
+        "trains_part_cancelled": 649,
+        "trains_planned": 13958
+      },
+      {
+        "operator": "South Western Railway",
+        "period": "Apr 2025 to Mar 2026 (Period 04)",
+        "recorded_station_stops": 33435,
+        "sub_operator": "South Hampshire & IOW",
+        "trains_full_cancelled": 101,
+        "trains_part_cancelled": 61,
+        "trains_planned": 3054
+      },
+      {
+        "operator": "South Western Railway",
+        "period": "Apr 2025 to Mar 2026 (Period 04)",
+        "recorded_station_stops": 360132,
+        "sub_operator": "Suburban (including Windsor and Surbiton lines)",
+        "trains_full_cancelled": 1112,
+        "trains_part_cancelled": 799,
+        "trains_planned": 26992
+      },
+      {
+        "operator": "West Midlands Trains",
+        "period": "Apr 2025 to Mar 2026 (Period 10)",
+        "recorded_station_stops": 51509,
+        "sub_operator": "LSE",
+        "trains_full_cancelled": 351,
+        "trains_part_cancelled": 150,
+        "trains_planned": 5609
+      },
+      {
+        "operator": "West Midlands Trains",
+        "period": "Apr 2025 to Mar 2026 (Period 10)",
+        "recorded_station_stops": 267965,
+        "sub_operator": "West Midlands Regional",
+        "trains_full_cancelled": 527,
+        "trains_part_cancelled": 563,
+        "trains_planned": 23307
+      },
+      {
+        "operator": "West Midlands Trains",
+        "period": "Apr 2025 to Mar 2026 (Period 11)",
+        "recorded_station_stops": 61485,
+        "sub_operator": "LSE",
+        "trains_full_cancelled": 356,
+        "trains_part_cancelled": 190,
+        "trains_planned": 6775
+      },
+      {
+        "operator": "West Midlands Trains",
+        "period": "Apr 2025 to Mar 2026 (Period 11)",
+        "recorded_station_stops": 282301,
+        "sub_operator": "West Midlands Regional",
+        "trains_full_cancelled": 1031,
+        "trains_part_cancelled": 553,
+        "trains_planned": 24855
+      },
+      {
+        "operator": "West Midlands Trains",
+        "period": "Apr 2025 to Mar 2026 (Period 12)",
+        "recorded_station_stops": 63128,
+        "sub_operator": "LSE",
+        "trains_full_cancelled": 326,
+        "trains_part_cancelled": 216,
+        "trains_planned": 6746
+      },
+      {
+        "operator": "West Midlands Trains",
+        "period": "Apr 2025 to Mar 2026 (Period 12)",
+        "recorded_station_stops": 298138,
+        "sub_operator": "West Midlands Regional",
+        "trains_full_cancelled": 234,
+        "trains_part_cancelled": 561,
+        "trains_planned": 25351
+      },
+      {
+        "operator": "West Midlands Trains",
+        "period": "Apr 2025 to Mar 2026 (Period 13)",
+        "recorded_station_stops": 69243,
+        "sub_operator": "LSE",
+        "trains_full_cancelled": 280,
+        "trains_part_cancelled": 183,
+        "trains_planned": 7406
+      },
+      {
+        "operator": "West Midlands Trains",
+        "period": "Apr 2025 to Mar 2026 (Period 13)",
+        "recorded_station_stops": 321564,
+        "sub_operator": "West Midlands Regional",
+        "trains_full_cancelled": 751,
+        "trains_part_cancelled": 646,
+        "trains_planned": 27738
+      },
+      {
+        "operator": "c2c",
+        "period": "Apr 2025 to Mar 2026 (Period 03)",
+        "recorded_station_stops": 123228,
+        "sub_operator": "c2c",
+        "trains_full_cancelled": 80,
+        "trains_part_cancelled": 127,
+        "trains_planned": 9107
+      },
+      {
+        "operator": "c2c",
+        "period": "Apr 2025 to Mar 2026 (Period 04)",
+        "recorded_station_stops": 124638,
+        "sub_operator": "c2c",
+        "trains_full_cancelled": 62,
+        "trains_part_cancelled": 124,
+        "trains_planned": 9250
+      },
+      {
+        "operator": "c2c",
+        "period": "Apr 2025 to Mar 2026 (Period 05)",
+        "recorded_station_stops": 122201,
+        "sub_operator": "c2c",
+        "trains_full_cancelled": 93,
+        "trains_part_cancelled": 128,
+        "trains_planned": 9094
+      },
+      {
+        "operator": "c2c",
+        "period": "Apr 2025 to Mar 2026 (Period 06)",
+        "recorded_station_stops": 121468,
+        "sub_operator": "c2c",
+        "trains_full_cancelled": 62,
+        "trains_part_cancelled": 95,
+        "trains_planned": 9113
+      }
+    ],
+    "transfers": {
+      "Greater Anglia": {
+        "date": "2025-10-12",
+        "reported_entity": "GA Trains Limited"
+      },
+      "South Western Railway": {
+        "date": "2025-05-25",
+        "reported_entity": "South Western Railway Limited"
+      },
+      "West Midlands Trains": {
+        "date": "2026-02-01",
+        "reported_entity": "WM Trains Limited"
+      },
+      "c2c": {
+        "date": "2025-07-20",
+        "reported_entity": "c2c Railway Limited"
+      }
+    }
+  },
+  "source_pin": {
+    "aliases": {
+      "GA Trains Limited": "Greater Anglia",
+      "South Western Railway Limited": "South Western Railway",
+      "WM Trains Limited": "West Midlands Trains",
+      "c2c Railway Limited": "c2c"
+    },
+    "calendar_sheet": "Railway_period_dates",
+    "files": {
+      "3167.json": {
+        "bytes": 1760113,
+        "sha256": "13e6bea6e3b889299dc8dabf9b191fb09d977ea3f67234c7f37b9e3644b4dc3d",
+        "url": "https://api.dataportal.orr.gov.uk/api/tables/performance/3167"
+      },
+      "periods.ods": {
+        "bytes": 18801,
+        "sha256": "50df92bff342b5989d66d2f23329d0fcbf034caef08ee6cf0ad6009aa1e1e28e",
+        "url": "https://dataportal.orr.gov.uk/media/2250/railway-period-dates.ods"
+      },
+      "quarterly.pdf": {
+        "bytes": 734107,
+        "sha256": "1ac0f908cfe2c91204cf202a4a12e83fa5b9038727a0570bc4018d2b5164ad50",
+        "url": "https://dataportal.orr.gov.uk/media/w0bg30gk/performance-stats-release-2025-26-apr-jun.pdf"
+      },
+      "transfer.pdf": {
+        "bytes": 432552,
+        "sha256": "ae390e666b1c1f5e0fb20111dadd01fab76417dd31fa2edb956a47c8f24c92f4",
+        "url": "https://www.orr.gov.uk/sites/default/files/2026-02/access-rights-planning-and-use-factsheet-december-2025.pdf"
+      }
+    },
+    "fiscal_year": "Apr 2025 to Mar 2026",
+    "method_pages": [
+      11,
+      12
+    ],
+    "source_note": "Pinned exact data API snapshot; the live history may revise. No original workbook or PDF is committed.",
+    "transfer_page": 20
+  }
+}
