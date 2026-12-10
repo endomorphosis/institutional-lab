@@ -1,0 +1,9 @@
+import OregonLotteryCoverage
+
+#print axioms OregonLotteryCoverage.nested_endpoint_split
+#print axioms OregonLotteryCoverage.same_linear_contrast
+#print axioms OregonLotteryCoverage.published_adult_contrasts
+#print axioms OregonLotteryCoverage.published_lottery_partition
+#print axioms OregonLotteryCoverage.published_ratio_overlaps
+#print axioms OregonLotteryCoverage.published_household_frame_counts
+#print axioms OregonLotteryCoverage.published_household_point_differences

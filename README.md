@@ -67,6 +67,8 @@ The [H.R. 82 payment delivery audit](docs/HR82_PAYMENT_DELIVERY.md) follows the 
 
 The [shared agenda service assay](docs/AGENDA_SERVICE_CAPACITY.md) separates earlier eligibility from actual appointments and tests whether one resident's faster service displaces another's under a fixed regional cap.
 
+The [Oregon Medicaid lottery audit](docs/OREGON_LOTTERY_COVERAGE.md) separates selection, enrollment, later coverage and linked household spillovers, without reading them as treatment appointments.
+
 The [Senate authority-basis audit](docs/SENATE_AUTHORITY_BASIS.md) distinguishes a changed officeholder from a changed basis of authority. Appointment and election can occur in sequence for the same person, with identical office-coverage counts.
 
 The [historical succession forecast audit](docs/SUCCESSION_LABEL_TRANSPORT.md) separates transport across polities from transport across eras. The archival primogeniture label improves average held-out-polity scores, but alternative deposition codings reverse the forward comparison for 1600–1699. No default turnover rate is changed.
