@@ -1,0 +1,9 @@
+import NhsRttEpisode
+
+#print axioms NhsRttEpisode.absent_reporting_period
+#print axioms NhsRttEpisode.restart_cannot_increase_reported_wait
+#print axioms NhsRttEpisode.exact_threshold_inclusive
+#print axioms NhsRttEpisode.one_reset_strictly_raises_share
+#print axioms NhsRttEpisode.removing_old_weakly_raises_share
+#print axioms NhsRttEpisode.held_snapshot_ages
+#print axioms NhsRttEpisode.held_treatment_clocks
