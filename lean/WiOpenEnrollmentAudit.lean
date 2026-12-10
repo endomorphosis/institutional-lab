@@ -1,0 +1,10 @@
+import WiOpenEnrollment
+
+#print axioms WiOpenEnrollment.signed_adjustment_once
+#print axioms WiOpenEnrollment.balanced_funds_zero_net
+#print axioms WiOpenEnrollment.positive_rate_preserves_positive_count
+#print axioms WiOpenEnrollment.negative_count_behind_suppression
+#print axioms WiOpenEnrollment.positive_count_behind_suppression
+#print axioms WiOpenEnrollment.equal_toy_count_does_not_imply_equal_aid
+#print axioms WiOpenEnrollment.published_gross_arithmetic
+#print axioms WiOpenEnrollment.mosinee_book_arithmetic

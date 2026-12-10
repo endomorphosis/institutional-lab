@@ -69,7 +69,7 @@ For a separate source-pinned historical benchmark, see the [Archigos 4.1 effecti
 
 For an agency-to-intermediary ledger and downstream payment sensitivity, see the [EPA IRA bank-custody benchmark](../docs/GAO_BANK_CUSTODY.md).
 
-For active choice versus automatic renewal, see the [CMS Marketplace default-choice benchmark](../docs/CMS_DEFAULT_CHOICE.md). The [Medicare Part D reassignment benchmark](../docs/PARTD_REASSIGNMENT.md) independently audits a change in the default rule and synthetic owner-routing bounds. The [rail transfer audit](../docs/RAIL_TRANSFER.md) checks four ownership dates against actual reporting windows and the cancellation metric.
+For active choice versus automatic renewal, see the [CMS Marketplace default-choice benchmark](../docs/CMS_DEFAULT_CHOICE.md). The [Medicare Part D reassignment benchmark](../docs/PARTD_REASSIGNMENT.md) independently audits a change in the default rule and synthetic owner-routing bounds. The [rail transfer audit](../docs/RAIL_TRANSFER.md) checks four ownership dates against actual reporting windows and the cancellation metric. The [Wisconsin open-enrollment aid audit](../docs/WI_OPEN_ENROLLMENT.md) matches district headcounts to reconciled funding without treating either as bank receipts.
 
 ## Added observed demographic check (v0.11)
 
