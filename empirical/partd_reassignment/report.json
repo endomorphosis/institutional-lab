@@ -1,0 +1,135 @@
+{
+  "boundaries": {
+    "measures_issuer_exit": false,
+    "measures_voluntary_geographic_exit": false,
+    "reestimates_regressions": false,
+    "sets_simulation_defaults": false
+  },
+  "december_panel_b_worst_fit_point_sums_milli": {
+    "changed_plan": 957,
+    "made_active_choice": 62
+  },
+  "january_derived": {
+    "active_nonbenchmark_switch_coefficient_milli_difference": 4,
+    "active_ratio_closure_nearest_rounding_and_exact_additivity": [
+      "47/1920",
+      "49/1920"
+    ],
+    "active_to_total_switch_coefficient_ratio": "1/40",
+    "passive_to_total_switch_coefficient_ratio": "39/40",
+    "rounding_band_is_confidence_interval": false
+  },
+  "source": {
+    "table_2": {
+      "observations": 460729,
+      "outcomes_milli": {
+        "active_benchmark_switch": {
+          "control_average": 4,
+          "estimate": 20,
+          "standard_error": 1
+        },
+        "active_plan_switch": {
+          "control_average": 6,
+          "estimate": 24,
+          "standard_error": 1
+        },
+        "any_plan_switch": {
+          "control_average": 6,
+          "estimate": 960,
+          "standard_error": 1
+        },
+        "passive_reassignment": {
+          "control_average": 0,
+          "estimate": 936,
+          "standard_error": 1
+        }
+      }
+    },
+    "table_5": {
+      "observations": 460729,
+      "outcomes_milli": {
+        "changed_plan": {
+          "control_average": 11,
+          "panel_a_estimate": 955,
+          "panel_a_standard_error": 1,
+          "panel_b_main": 955,
+          "panel_b_main_standard_error": 1,
+          "panel_b_worst_fit_interaction": 2,
+          "panel_b_worst_fit_interaction_standard_error": 2
+        },
+        "made_active_choice": {
+          "control_average": 10,
+          "panel_a_estimate": 50,
+          "panel_a_standard_error": 1,
+          "panel_b_main": 47,
+          "panel_b_main_standard_error": 1,
+          "panel_b_worst_fit_interaction": 15,
+          "panel_b_worst_fit_interaction_standard_error": 2
+        }
+      }
+    }
+  },
+  "source_pin": {
+    "bytes": 1020185,
+    "doi": "10.1257/aer.20210013",
+    "sha256": "110fcd4ceb4fc8a27695819d307ca2be77575cc927890c3e7ad144fbfc17d936",
+    "table_2": {
+      "pdf_page": 41,
+      "printed_page": 40
+    },
+    "table_5": {
+      "pdf_page": 44,
+      "printed_page": 43
+    },
+    "url": "https://zarekcb.github.io/PartDDefaults_Web.pdf",
+    "version": "July 6, 2023 author manuscript"
+  },
+  "synthetic_projection": {
+    "all_external": {
+      "active_other_owner_new_plan": 24,
+      "active_plan_moves": 24,
+      "active_same_owner_new_plan": 0,
+      "all_plan_moves": 960,
+      "other_owner_moves": 960,
+      "passive_other_owner_new_plan": 936,
+      "passive_same_owner_new_plan": 0,
+      "stay_in_original_plan": 40
+    },
+    "all_internal": {
+      "active_other_owner_new_plan": 0,
+      "active_plan_moves": 24,
+      "active_same_owner_new_plan": 24,
+      "all_plan_moves": 960,
+      "other_owner_moves": 0,
+      "passive_other_owner_new_plan": 0,
+      "passive_same_owner_new_plan": 936,
+      "stay_in_original_plan": 40
+    },
+    "fixed_mid_owner_move_band_for_active_external": [
+      0,
+      24
+    ],
+    "mid_active_external": {
+      "active_other_owner_new_plan": 24,
+      "active_plan_moves": 24,
+      "active_same_owner_new_plan": 0,
+      "all_plan_moves": 960,
+      "other_owner_moves": 480,
+      "passive_other_owner_new_plan": 456,
+      "passive_same_owner_new_plan": 480,
+      "stay_in_original_plan": 40
+    },
+    "mid_active_internal": {
+      "active_other_owner_new_plan": 0,
+      "active_plan_moves": 24,
+      "active_same_owner_new_plan": 24,
+      "all_plan_moves": 960,
+      "other_owner_moves": 480,
+      "passive_other_owner_new_plan": 480,
+      "passive_same_owner_new_plan": 456,
+      "stay_in_original_plan": 40
+    },
+    "observed_owner_routing": false,
+    "population": 1000
+  }
+}

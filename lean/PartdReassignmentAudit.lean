@@ -1,0 +1,8 @@
+import PartdReassignment
+
+#print axioms PartdReassignment.overlap_exact
+#print axioms PartdReassignment.owner_loss_not_identified
+#print axioms PartdReassignment.even_owner_total_can_leave_active_route_unidentified
+#print axioms PartdReassignment.four_cells_partition_moves
+#print axioms PartdReassignment.owner_loss_only_external
+#print axioms PartdReassignment.printed_january_split
