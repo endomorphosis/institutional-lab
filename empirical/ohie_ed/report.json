@@ -1,0 +1,226 @@
+{
+  "claims": {
+    "causal_scope": "assignment ITT; coverage IV local to compliers under identification assumptions",
+    "count_scope": "raw recorded visit accounting distinct from outcome-specific capped counts",
+    "designation": "external empirical validation targets; no simulator defaults changed",
+    "prohibited_transport": [
+      "statewide ED rates",
+      "appointment completion or waits",
+      "queue capacity",
+      "clinical welfare",
+      "regime ranking",
+      "coverage-clock discrepancy resolution"
+    ]
+  },
+  "derived": {
+    "ed_calendar_days_inclusive": 570,
+    "itt_binary_both_types_pp_rounding_only_common_design": [
+      "-3/20",
+      "3/20"
+    ],
+    "ohie_outside_ed_analysis": 50276,
+    "persons_with_any_visit_ranges_from_rounded_control_margins": {
+      "all": [
+        5175,
+        5189
+      ],
+      "inpatient": [
+        1119,
+        1134
+      ],
+      "outpatient": [
+        4799,
+        4813
+      ]
+    },
+    "persons_with_both_types_range_from_rounded_control_margins": [
+      729,
+      772
+    ],
+    "raw_minus_trimmed_control_count_ranges": {
+      "all": [
+        659,
+        673
+      ],
+      "inpatient": [
+        32,
+        46
+      ],
+      "outpatient": [
+        604,
+        618
+      ]
+    },
+    "trimmed_control_encounter_totals_from_printed_means": {
+      "all": [
+        15343,
+        15357
+      ],
+      "inpatient": [
+        1886,
+        1900
+      ],
+      "outpatient": [
+        13466,
+        13480
+      ]
+    },
+    "trimmed_count_all_minus_parts": {
+      "baseline_iv": {
+        "center_thousandths": "6",
+        "rounding_support_thousandths": [
+          "9/2",
+          "15/2"
+        ],
+        "zero_compatible": false
+      },
+      "baseline_lottery": {
+        "center_thousandths": "2",
+        "rounding_support_thousandths": [
+          "1/2",
+          "7/2"
+        ],
+        "zero_compatible": false
+      },
+      "control": {
+        "center_thousandths": "-1",
+        "rounding_support_thousandths": [
+          "-5/2",
+          "1/2"
+        ],
+        "zero_compatible": true
+      },
+      "lottery_common_covariates": {
+        "center_thousandths": "-2",
+        "rounding_support_thousandths": [
+          "-7/2",
+          "-1/2"
+        ],
+        "zero_compatible": false
+      }
+    }
+  },
+  "observed": {
+    "cap_rules": {
+      "all": {
+        "control_people_capped": 10,
+        "per_person_cap": 44
+      },
+      "inpatient": {
+        "control_people_capped": 2,
+        "per_person_cap": 18
+      },
+      "outpatient": {
+        "control_people_capped": 10,
+        "per_person_cap": 40
+      }
+    },
+    "clocks": {
+      "baseline_end": "2008-03-09",
+      "baseline_start": "2007-01-01",
+      "ed_end": "2009-09-30",
+      "ed_start": "2008-03-10",
+      "main_ever_coverage_end": "2009-09-30",
+      "selected_mean_months_since_notice": "15.6",
+      "selected_sd_months_since_notice": "2.0",
+      "supplement_prose_ever_coverage_end": "2009-07-30"
+    },
+    "estimates": {
+      "all": {
+        "control_incidence_percent": "34.5",
+        "control_visits_per_person": "1.022",
+        "control_visits_sd": "2.632",
+        "incidence_p": "0.003",
+        "iv_incidence_pp": "7.0",
+        "iv_incidence_se": "2.4",
+        "iv_visits_per_person": "0.408",
+        "iv_visits_se": "0.116",
+        "lottery_incidence_pp": "1.7",
+        "lottery_incidence_se": "0.6",
+        "lottery_visits_per_person": "0.101",
+        "lottery_visits_se": "0.029",
+        "visits_p": "<0.001"
+      },
+      "inpatient": {
+        "control_incidence_percent": "7.5",
+        "control_visits_per_person": "0.126",
+        "control_visits_sd": "0.602",
+        "incidence_p": "0.385",
+        "iv_incidence_pp": "-1.2",
+        "iv_incidence_se": "1.3",
+        "iv_visits_per_person": "-0.023",
+        "iv_visits_se": "0.028",
+        "lottery_incidence_pp": "-0.3",
+        "lottery_incidence_se": "0.3",
+        "lottery_visits_per_person": "-0.006",
+        "lottery_visits_se": "0.007",
+        "visits_p": "0.396"
+      },
+      "outpatient": {
+        "control_incidence_percent": "32.0",
+        "control_visits_per_person": "0.897",
+        "control_visits_sd": "2.362",
+        "incidence_p": "<0.001",
+        "iv_incidence_pp": "8.2",
+        "iv_incidence_se": "2.4",
+        "iv_visits_per_person": "0.425",
+        "iv_visits_se": "0.107",
+        "lottery_incidence_pp": "2.0",
+        "lottery_incidence_se": "0.6",
+        "lottery_visits_per_person": "0.105",
+        "lottery_visits_se": "0.026",
+        "visits_p": "<0.001"
+      }
+    },
+    "first_stage": {
+      "table_S2_all_lottery_pp": "24.6",
+      "table_S3_note_lottery_pp": "24.7",
+      "table_S7": {
+        "at_end": {
+          "control_mean_percent": "11.1",
+          "lottery_pp": "14.3",
+          "se_pp": "0.5"
+        },
+        "ever_any": {
+          "control_mean_percent": "15.1",
+          "lottery_pp": "24.7",
+          "se_pp": "0.6"
+        },
+        "ever_standard": {
+          "control_mean_percent": "2.4",
+          "lottery_pp": "25.2",
+          "se_pp": "0.5"
+        }
+      }
+    },
+    "no_outcome_baseline_itt": {
+      "all": {
+        "lottery_incidence_pp": "1.9",
+        "lottery_visits_per_person": "0.084"
+      },
+      "inpatient": {
+        "lottery_incidence_pp": "-0.3",
+        "lottery_visits_per_person": "-0.009"
+      },
+      "outpatient": {
+        "lottery_incidence_pp": "2.2",
+        "lottery_visits_per_person": "0.095"
+      }
+    },
+    "raw_control_visits": {
+      "all": 16016,
+      "inpatient": 1932,
+      "outpatient": 14084
+    },
+    "sample": {
+      "controls": 15020,
+      "ed_hospitals_observed": 12,
+      "ed_individuals": 24646,
+      "ohie_individuals": 74922,
+      "proxy_threshold_percent": 98,
+      "selected": 9626,
+      "state_hospitals_used_for_proxy": 58,
+      "zip_codes_at_lottery": 70
+    }
+  }
+}
