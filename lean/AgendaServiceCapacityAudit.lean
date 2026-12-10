@@ -1,0 +1,8 @@
+import AgendaServiceCapacity
+
+#print axioms AgendaServiceCapacity.earlier_preserves_feasible
+#print axioms AgendaServiceCapacity.earlier_preserves_attainable_count
+#print axioms AgendaServiceCapacity.central_weakly_earlier
+#print axioms AgendaServiceCapacity.central_faster_but_fewer
+#print axioms AgendaServiceCapacity.equally_many_different_people
+#print axioms AgendaServiceCapacity.central_faster_and_more
