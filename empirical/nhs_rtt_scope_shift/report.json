@@ -1,0 +1,153 @@
+{
+  "comparisons": {
+    "feb_to_mar": {
+      "minimum_omitted_stock_delta_to_increase": 917,
+      "omitted_stock_delta_to_tie": 916,
+      "published_change": -916
+    },
+    "jan_to_feb": {
+      "minimum_omitted_stock_delta_to_increase": 36199,
+      "omitted_stock_delta_to_tie": 36198,
+      "published_change": -36198
+    },
+    "jan_to_mar": {
+      "minimum_omitted_stock_delta_to_increase": 37115,
+      "omitted_stock_delta_to_tie": 37114,
+      "published_change": -37114
+    }
+  },
+  "feb_assumed_addback_stress": {
+    "change_interval": [
+      -698,
+      302
+    ],
+    "inputs": [
+      35500,
+      36500
+    ],
+    "statistical_interval": false
+  },
+  "feb_point_scenario_change": -198,
+  "feb_published_change_outside_named_groups": 12308,
+  "feb_tail_point_scenarios": {
+    "104": {
+      "illustrative_add_back": null,
+      "illustrative_change": null,
+      "published_change": -124
+    },
+    "52": {
+      "illustrative_add_back": 4400,
+      "illustrative_change": -11944,
+      "published_change": -16344
+    },
+    "65": {
+      "illustrative_add_back": 2500,
+      "illustrative_change": -14709,
+      "published_change": -17209
+    },
+    "78": {
+      "illustrative_add_back": 1400,
+      "illustrative_change": -2644,
+      "published_change": -4044
+    }
+  },
+  "schema": "nhs-rtt-scope-shift-v1",
+  "source": {
+    "notice_scope": {
+      "expected_community_paediatric_approx": 43000,
+      "feb_excluded_approx": 36000,
+      "feb_tail_excluded_approx": {
+        "52": 4400,
+        "65": 2500,
+        "78": 1400
+      },
+      "feb_two_group_reported_changes": {
+        "Other - Other Services": {
+          "104": -107,
+          "52": -2341,
+          "65": -1975,
+          "78": -1328,
+          "stock": -6006
+        },
+        "Other - Paediatric Services": {
+          "104": 1,
+          "52": -3852,
+          "65": -1953,
+          "78": -441,
+          "stock": -42500
+        },
+        "Total of above categories": {
+          "104": -106,
+          "52": -6193,
+          "65": -3928,
+          "78": -1769,
+          "stock": -48506
+        }
+      },
+      "march_most_of_remaining_approx": 7000
+    },
+    "published": {
+      "2024-01": {
+        "other_groups": {
+          "Other - Other Services": 179176,
+          "Other - Paediatric Services": 412394
+        },
+        "stock": 7575914,
+        "tails": {
+          "104": 376,
+          "52": 321394,
+          "65": 92213,
+          "78": 14013
+        },
+        "within_18_pct_printed": "57.0"
+      },
+      "2024-02": {
+        "other_groups": {
+          "Other - Other Services": 173170,
+          "Other - Paediatric Services": 369894
+        },
+        "stock": 7539716,
+        "tails": {
+          "104": 252,
+          "52": 305050,
+          "65": 75004,
+          "78": 9969
+        },
+        "within_18_pct_printed": "57.6"
+      },
+      "2024-03": {
+        "other_groups": {
+          "Other - Other Services": 177922,
+          "Other - Paediatric Services": 364323
+        },
+        "stock": 7538800,
+        "tails": {
+          "104": 232,
+          "52": 309300,
+          "65": 48968,
+          "78": 4770
+        },
+        "within_18_pct_printed": "57.2"
+      }
+    },
+    "weekly_management": {
+      "acute_trust": 36780,
+      "codes": [
+        290,
+        504
+      ],
+      "community_trust": 6210,
+      "includes_estimates": true,
+      "no_records_in_504": true,
+      "reference": "RTT Period week ending 04 February 2024",
+      "total": 42990,
+      "used_as_actual_month_end_exclusion": false
+    }
+  },
+  "source_sha256": {
+    "2024-01": "bfdbcbe849871b1aa4c3ef2ac71382c27db1c5a32c28339bfd569981979899a6",
+    "2024-02": "f7699a998675b635db6e8095c7137698220dc54d7180ea161a90a7dcd2f95b47",
+    "2024-03": "236108f956e6980d97e2e3aea04e331461715304183b75e7913fd69ebdf2a415",
+    "weekly_management": "d3c649dff024e139f3be7f1120dc207a2631a6fb2a5e15bd85ff179c49434685"
+  }
+}

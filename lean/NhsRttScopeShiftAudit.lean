@@ -1,0 +1,9 @@
+import NhsRttScopeShift
+
+#print axioms NhsRttScopeShift.frame_change_decomposition
+#print axioms NhsRttScopeShift.omitted_delta_break_even
+#print axioms NhsRttScopeShift.omitted_delta_reversal
+#print axioms NhsRttScopeShift.same_omitted_stock_leaves_change
+#print axioms NhsRttScopeShift.additive_stock_differences
+#print axioms NhsRttScopeShift.additive_interval
+#print axioms NhsRttScopeShift.fixed_reports_allow_opposite_signs
