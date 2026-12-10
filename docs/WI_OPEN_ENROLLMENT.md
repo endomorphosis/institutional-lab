@@ -98,3 +98,8 @@ python3 -m empirical.wi_open_enrollment.replay --source-dir /path/to/originals \
 WI_OPEN_ENROLLMENT_SOURCE_DIR=/path/to/originals \
   python3 -m unittest empirical.tests.test_wi_open_enrollment
 ```
+
+[Follow-up: separate fund exposure](WI_FUND_EXPOSURE.md) checks which
+district balances keep their sign if Fund 27 is weighted differently and
+replays a separate three-jurisdiction incentive example. It does not infer a
+private stake from the accounting.

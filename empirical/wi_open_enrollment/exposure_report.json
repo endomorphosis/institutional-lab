@@ -1,0 +1,299 @@
+{
+  "booked_balance_sensitivity": {
+    "cents_by_fund_statewide": [
+      0,
+      0
+    ],
+    "classification": {
+      "always_negative": 229,
+      "always_positive": 190,
+      "always_zero": 1,
+      "endpoint_tie": 0,
+      "strict_sign_switch": 1
+    },
+    "endpoint_and_tie_weights": [
+      {
+        "negative": 230,
+        "positive": 190,
+        "weight": "0",
+        "zero": 1
+      },
+      {
+        "negative": 229,
+        "positive": 190,
+        "weight": "5555/13744",
+        "zero": 2
+      },
+      {
+        "negative": 229,
+        "positive": 191,
+        "weight": "1",
+        "zero": 1
+      }
+    ],
+    "finite_boundaries": [
+      {
+        "district": "Mosinee",
+        "district_code": 3787,
+        "f10_cents": -555500,
+        "f27_cents": 1374400,
+        "kind": "strict_sign_switch",
+        "weight": "5555/13744"
+      }
+    ],
+    "open_intervals": [
+      {
+        "left": "0",
+        "negative": 230,
+        "positive": 190,
+        "right": "5555/13744",
+        "witness": "5555/27488",
+        "zero": 1
+      },
+      {
+        "left": "5555/13744",
+        "negative": 229,
+        "positive": 191,
+        "right": "1",
+        "witness": "19299/27488",
+        "zero": 1
+      }
+    ]
+  },
+  "districts": 421,
+  "schema": "institutional-lab/wi-fund-exposure/v1",
+  "scope": {
+    "bank_receipts_observed": false,
+    "causal_or_regime_effect_estimated": false,
+    "incremental_district_effect_estimated": false,
+    "private_owner_pass_through_observed": false,
+    "weight_estimated": false
+  },
+  "source_projection_sha256": "ccb2a3dc4e568818339f4d8527b2465e75db1cffcab7e116086429946bc24548",
+  "synthetic_offer_weights": {
+    "extraction_gain_cents": 600000,
+    "f10_cents": -555500,
+    "f27_cents": 1374400,
+    "live_tie_weight": "3555/13744",
+    "route_c_owner_loss_cents": 1000000,
+    "rows": [
+      {
+        "deadline": "short",
+        "draw_routes": {
+          "failure": "stay",
+          "success": "C"
+        },
+        "exit_given_extraction": "1/2",
+        "hypothetical_b_net_cents": "-555500",
+        "owner_comparison": "extract",
+        "owner_margin_cents": "100000",
+        "resident": "wait",
+        "weight_f27": "0"
+      },
+      {
+        "deadline": "live",
+        "draw_routes": {
+          "failure": "B",
+          "success": "C"
+        },
+        "exit_given_extraction": "1",
+        "hypothetical_b_net_cents": "-555500",
+        "owner_comparison": "restrain",
+        "owner_margin_cents": "-177750",
+        "resident": "wait",
+        "weight_f27": "0"
+      },
+      {
+        "deadline": "short",
+        "draw_routes": {
+          "failure": "stay",
+          "success": "C"
+        },
+        "exit_given_extraction": "1/2",
+        "hypothetical_b_net_cents": "-211900",
+        "owner_comparison": "extract",
+        "owner_margin_cents": "100000",
+        "resident": "wait",
+        "weight_f27": "1/4"
+      },
+      {
+        "deadline": "live",
+        "draw_routes": {
+          "failure": "B",
+          "success": "C"
+        },
+        "exit_given_extraction": "1",
+        "hypothetical_b_net_cents": "-211900",
+        "owner_comparison": "restrain",
+        "owner_margin_cents": "-5950",
+        "resident": "wait",
+        "weight_f27": "1/4"
+      },
+      {
+        "deadline": "short",
+        "draw_routes": {
+          "failure": "stay",
+          "success": "C"
+        },
+        "exit_given_extraction": "1/2",
+        "hypothetical_b_net_cents": "-200000",
+        "owner_comparison": "extract",
+        "owner_margin_cents": "100000",
+        "resident": "wait",
+        "weight_f27": "3555/13744"
+      },
+      {
+        "deadline": "live",
+        "draw_routes": {
+          "failure": "B",
+          "success": "C"
+        },
+        "exit_given_extraction": "1",
+        "hypothetical_b_net_cents": "-200000",
+        "owner_comparison": "tie",
+        "owner_margin_cents": "0",
+        "resident": "wait",
+        "weight_f27": "3555/13744"
+      },
+      {
+        "deadline": "short",
+        "draw_routes": {
+          "failure": "stay",
+          "success": "C"
+        },
+        "exit_given_extraction": "1/2",
+        "hypothetical_b_net_cents": "0",
+        "owner_comparison": "extract",
+        "owner_margin_cents": "100000",
+        "resident": "wait",
+        "weight_f27": "5555/13744"
+      },
+      {
+        "deadline": "live",
+        "draw_routes": {
+          "failure": "B",
+          "success": "C"
+        },
+        "exit_given_extraction": "1",
+        "hypothetical_b_net_cents": "0",
+        "owner_comparison": "extract",
+        "owner_margin_cents": "100000",
+        "resident": "wait",
+        "weight_f27": "5555/13744"
+      },
+      {
+        "deadline": "short",
+        "draw_routes": {
+          "failure": "stay",
+          "success": "C"
+        },
+        "exit_given_extraction": "1/2",
+        "hypothetical_b_net_cents": "818900",
+        "owner_comparison": "extract",
+        "owner_margin_cents": "100000",
+        "resident": "wait",
+        "weight_f27": "1"
+      },
+      {
+        "deadline": "live",
+        "draw_routes": {
+          "failure": "B",
+          "success": "C"
+        },
+        "exit_given_extraction": "1",
+        "hypothetical_b_net_cents": "818900",
+        "owner_comparison": "extract",
+        "owner_margin_cents": "509450",
+        "resident": "wait",
+        "weight_f27": "1"
+      }
+    ]
+  },
+  "synthetic_zero_private_link": {
+    "extraction_gain_cents": 600000,
+    "f10_cents": 0,
+    "f27_cents": 0,
+    "live_tie_weight": null,
+    "route_c_owner_loss_cents": 0,
+    "rows": [
+      {
+        "deadline": "short",
+        "draw_routes": {
+          "failure": "stay",
+          "success": "C"
+        },
+        "exit_given_extraction": "1/2",
+        "hypothetical_b_net_cents": "0",
+        "owner_comparison": "extract",
+        "owner_margin_cents": "600000",
+        "resident": "wait",
+        "weight_f27": "0"
+      },
+      {
+        "deadline": "live",
+        "draw_routes": {
+          "failure": "B",
+          "success": "C"
+        },
+        "exit_given_extraction": "1",
+        "hypothetical_b_net_cents": "0",
+        "owner_comparison": "extract",
+        "owner_margin_cents": "600000",
+        "resident": "wait",
+        "weight_f27": "0"
+      },
+      {
+        "deadline": "short",
+        "draw_routes": {
+          "failure": "stay",
+          "success": "C"
+        },
+        "exit_given_extraction": "1/2",
+        "hypothetical_b_net_cents": "0",
+        "owner_comparison": "extract",
+        "owner_margin_cents": "600000",
+        "resident": "wait",
+        "weight_f27": "1/4"
+      },
+      {
+        "deadline": "live",
+        "draw_routes": {
+          "failure": "B",
+          "success": "C"
+        },
+        "exit_given_extraction": "1",
+        "hypothetical_b_net_cents": "0",
+        "owner_comparison": "extract",
+        "owner_margin_cents": "600000",
+        "resident": "wait",
+        "weight_f27": "1/4"
+      },
+      {
+        "deadline": "short",
+        "draw_routes": {
+          "failure": "stay",
+          "success": "C"
+        },
+        "exit_given_extraction": "1/2",
+        "hypothetical_b_net_cents": "0",
+        "owner_comparison": "extract",
+        "owner_margin_cents": "600000",
+        "resident": "wait",
+        "weight_f27": "1"
+      },
+      {
+        "deadline": "live",
+        "draw_routes": {
+          "failure": "B",
+          "success": "C"
+        },
+        "exit_given_extraction": "1",
+        "hypothetical_b_net_cents": "0",
+        "owner_comparison": "extract",
+        "owner_margin_cents": "600000",
+        "resident": "wait",
+        "weight_f27": "1"
+      }
+    ]
+  }
+}

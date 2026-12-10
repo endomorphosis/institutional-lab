@@ -1,0 +1,10 @@
+import WiFundExposure
+
+#print axioms WiFundExposure.interpolate_endpoints
+#print axioms WiFundExposure.weighted_stays_nonnegative
+#print axioms WiFundExposure.weighted_stays_nonpositive
+#print axioms WiFundExposure.zero_weighted_difference_iff
+#print axioms WiFundExposure.mosinee_book_strict_negative_iff
+#print axioms WiFundExposure.fixture_live_strict_restraint_iff
+#print axioms WiFundExposure.fixture_live_tie_iff
+#print axioms WiFundExposure.zero_private_link
