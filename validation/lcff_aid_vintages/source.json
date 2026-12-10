@@ -1,0 +1,15 @@
+{
+  "fiscal_year": "2025-26",
+  "workbook": "https://www.cde.ca.gov/fg/aa/pa/documents/lcffsummary2526.xlsx",
+  "listing": "https://www.cde.ca.gov/fg/aa/pa/lcffsumdata.asp",
+  "calculation_guide": "https://www.cde.ca.gov/fg/aa/pa/calc25p2.asp",
+  "cds_key_definition": "https://www.cde.ca.gov/ds/si/ds/fspubschls.asp",
+  "workbook_sha256": "f0eb9d4d8bf5931a40f665b3f74cdc7f66bdb1367400acdd05ef9ecb9efd6fb4",
+  "workbook_bytes": 783995,
+  "sheet_names": ["LCFF Summary 2025-26 P-1", "LCFF Summary 2025-26 P-2"],
+  "worksheet_columns": "A:E identity; F:I numeric grade-span inclusion screen; J funded ADA; P:S entitlement, local revenue, EPA entitlement, net state aid; T additional minimum state aid kept separate",
+  "cohort": "Key exact County/District/School segments, school = 0000000, Charter Number = N/A, numeric four funded grade spans (including reported zero). Require same-key two certifications with complete target values; reject duplicates; retain excluded and unmatched counts, no blank-to-zero imputations.",
+  "question": "Can the change in certified LCFF net state aid proxy the sign of a same-record change in funded attendance or total entitlement? Report both sign tables, full denominator including zero, and paired allocation reconciliation (max of zero and entitlement less local revenue and EPA). No arbitrary assignment when the identity does not reconcile.",
+  "worked_case": "Among complete pairs with funded ADA and total entitlement both up but net state aid down, show the district with the largest absolute net state-aid reduction, tie by CDS. Retain residual and additional minimum state aid separately; do not infer payment dates, a marginal per-ADA rate, residence, policy-induced movement, or a California buffer winner.",
+  "budget": "One workbook, two vintages, standard-library source extraction, no model default changes, independent second-reader comparison and Lean floor/accounting identities."
+}
