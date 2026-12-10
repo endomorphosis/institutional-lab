@@ -1,0 +1,9 @@
+import AttendanceFundingExit
+#print axioms AttendanceFundingExit.covers_current
+#print axioms AttendanceFundingExit.monotone
+#print axioms AttendanceFundingExit.flat
+#print axioms AttendanceFundingExit.permanent_rolling
+#print axioms AttendanceFundingExit.pulse_rolling
+#print axioms AttendanceFundingExit.permanent_scaled_pv
+#print axioms AttendanceFundingExit.deadline_reversal_and_tie
+#print axioms AttendanceFundingExit.discount_reversal
